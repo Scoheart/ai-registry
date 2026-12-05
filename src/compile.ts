@@ -479,7 +479,7 @@ export function compileCatalogFeed(primaryInput: unknown, overlaysInput: Catalog
     if (snapshot.owner !== undefined) throw new Error('Use public Arca templates for catalog builds.');
     for (const [arcaId, arca] of Object.entries(legacyToFeed(snapshot))) {
       const alias = arcaAliases.get(arcaId);
-      const id = !merged.has(arcaId) && alias && merged.has(alias) ? alias : arcaId;
+      const id = !merged.has(arcaId) && alias && (merged.has(alias) || disabled.has(alias)) ? alias : arcaId;
       if (disabled.has(arcaId) || disabled.has(id)) continue;
       const current = merged.get(id);
       const connections = current ? normalizeConnections(id, current) : [];

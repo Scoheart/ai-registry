@@ -39,6 +39,12 @@ test('preserves an overlay model added to an Arca-only provider', () => {
   assert.equal(feed.teleai.connections?.[0].protocol, 'openai-responses');
 });
 
+test('a disabled canonical provider is not reintroduced under its Arca alias', () => {
+  const feed = compilePublicCatalog(primary, { vercel: { _disabled: true } }, arca);
+  assert.equal(Object.hasOwn(feed, 'vercel'), false);
+  assert.equal(Object.hasOwn(feed, 'vercel-ai-gateway'), false);
+});
+
 test('rejects endpoint credentials and excludes account metadata', () => {
   assert.throws(() => compilePublicCatalog(primary, { openrouter: { api: 'https://user:placeholder@example.com/v1' } }, arca), /credentials/);
   const feed = compilePublicCatalog(primary, { openrouter: { owner_id: 'fixture', credential_id: 'fixture' } }, arca);

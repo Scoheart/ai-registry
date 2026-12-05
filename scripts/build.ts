@@ -1,0 +1,38 @@
+import { createHash } from 'node:crypto';
+import { readFile, rename, writeFile } from 'node:fs/promises';
+import { fileURLToPath } from 'node:url';
+import { join, resolve } from 'node:path';
+import { parseArgs } from 'node:util';
+import { compilePublicCatalog } from '../src/public-catalog.ts';
+
+const root = fileURLToPath(new URL('../', import.meta.url));
+const modelsDev = 'https://models.dev/api.json?type=all';
+const { values: { source, output } } = parseArgs({
+  options: { source: { type: 'string' }, output: { type: 'string' } },
+});
+
+async function readPrimary() {
+  if (source) return JSON.parse(await readFile(resolve(source), 'utf8'));
+  const response = await fetch(modelsDev, { redirect: 'error', signal: AbortSignal.timeout(30_000) });
+  if (!response.ok) throw new Error(`Models.dev returned HTTP ${response.status}.`);
+  return response.json();
+}
+
+const [primary, overrides, arca] = await Promise.all([
+  readPrimary(),
+  readFile(join(root, 'overrides.json'), 'utf8').then(JSON.parse),
+  readFile(join(root, 'arca-providers.json'), 'utf8').then(JSON.parse),
+]);
+const catalog = compilePublicCatalog(primary, overrides, arca);
+const json = JSON.stringify(catalog, null, 2) + '\n';
+const sha = createHash('sha256').update(json).digest('hex');
+const destination = output ? resolve(output) : join(root, 'model-providers.json');
+const checksum = destination + '.sha256';
+await writeFile(destination + '.tmp', json);
+await writeFile(checksum + '.tmp', sha + '\n');
+await rename(destination + '.tmp', destination);
+await rename(checksum + '.tmp', checksum);
+
+const providers = Object.values(catalog);
+const models = providers.reduce((count, provider) => count + Object.keys(provider.models).length, 0);
+console.log(`Built ${providers.length} providers and ${models} models. SHA-256 ${sha}`);

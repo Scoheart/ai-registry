@@ -1,5 +1,16 @@
-# Model Providers
+# AGENTS.md — Model Providers
 
-This repository publishes the public Models.dev-compatible provider and model directory. Edit `overrides.json` for shared changes. Build with `npm run build` and verify with `npm test`.
+This independent repository publishes the Models.dev-compatible public catalog consumed by AI Gateway and Free. See [README.md](./README.md) for consumer URLs, editing examples, and setup.
 
-Use public upstream metadata and public Arca templates. Keep account data, credentials, internal endpoints and tenant settings in the consuming applications. Changes to generated JSON must originate in the compiler or its inputs.
+## Where to make changes
+
+- Maintain all provider additions, multi-protocol connections, icons, corrections, and exclusions in `overlay-providers.json` using the same Models.dev-compatible `Record<providerId, Provider>` Map format as `data/model-providers.json`. Preserve canonical provider IDs and exact upstream model IDs. Confirm model names, routes, and limits against public provider documentation. Keep service credentials, private endpoints, saved connections, and account and tenant settings in the consuming applications. Keep Free-specific offer and eligibility details in the Free repository.
+- Update `src/compile.ts` for validation, alias resolution, and merge behavior. Update `src/public-catalog.ts` for output fields and URL filtering. Review how AI Gateway and Free consume the catalog before changing its public fields, IDs, or URLs.
+- Make catalog changes in the compiler or its inputs. Regenerate the snapshot and checksum together through `scripts/build.ts`.
+
+## Verify changes
+
+- Use Node.js 24.11.0 or newer and install with `npm ci --ignore-scripts`. Run `npm test` before handing off changes that affect catalog output.
+- To verify output without replacing the checked-in snapshot, run `npm run build -- --output /tmp/model-providers.json`. Add `--source <file>` to use a local Models.dev input for an offline build.
+- Review generated output for public data only. Use credential-free fixtures and keep API keys, access tokens, and secret-bearing URL parameters outside the catalog and logs.
+- The refresh workflow owns scheduled publication of `data/model-providers.json` and its checksum. Run Git operations in this repository and follow the current task's delivery scope.

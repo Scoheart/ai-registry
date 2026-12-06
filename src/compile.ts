@@ -4,6 +4,7 @@ const protocol = z.enum(['openai-compatible', 'openai-responses', 'anthropic', '
 type Protocol = z.infer<typeof protocol>;
 
 const secretPattern = /\b(?:sk-[A-Za-z0-9_-]{20,}|ops_[A-Za-z0-9_-]{20,})\b/;
+const iconFilePattern = /^[a-z0-9][a-z0-9._-]{0,119}\.(?:png|svg|webp|ico)$/i;
 
 // The data compiler needs only URL normalization, without gateway runtime or credentials.
 function parsedUrl(value: string): URL {
@@ -51,65 +52,17 @@ const nativeDefaults: Record<string, string> = {
   google: 'https://generativelanguage.googleapis.com/v1beta',
 };
 
-// Keep region and plan variants distinct even where the hostname is shared.
-const arcaAliases: ReadonlyMap<string, string> = new Map(Object.entries({
-  '302-ai': '302ai',
-  'agnes-ai': 'agnes',
-  'amd-token-factory': 'amd',
-  'amd-token-lab': 'amd-tokenlab',
-  'ant-ling': 'bailing',
-  charm: 'hyper',
-  'cheapllm-shop': 'cheapllm',
-  fireworks: 'fireworks-ai',
-  'fortytwo-engine': 'fortytwo',
-  'gmi-cloud': 'gmicloud',
-  huawei: 'huawei-maas',
-  'inference-net': 'inference',
-  'kilo-gateway': 'kilo',
-  'kimi-for-coding': 'kimi-code-plan-cn',
-  'kimi-for-coding-global': 'kimi-code-plan-global',
-  'lm-studio': 'lmstudio',
-  nanogpt: 'nano-gpt',
-  'opencode-zen': 'opencode',
-  regolo: 'regolo-ai',
-  runanywhere: 'wally',
-  'sakana-ai': 'sakana',
-  scnet: 'scnet-token-plan',
-  'stepfun-global': 'stepfun-ai',
-  'tencent-token-plan-global': 'tencent-token-plan-intl',
-  'tencent-tokenhub-cn': 'tencent-tokenhub',
-  together: 'togetherai',
-  'unbiased-pareto': 'unbiased',
-  'vercel-ai-gateway': 'vercel',
-  wafer: 'wafer.ai',
-}));
-
-export const catalogSource = z.enum(['models-dev', 'overlay', 'arca', 'arca-saved']);
+export const catalogSource = z.enum(['models-dev', 'overlay']);
 export type CatalogSource = z.infer<typeof catalogSource>;
-const publicCatalogSource = catalogSource.exclude(['arca-saved']);
-type Availability = 'ready' | 'needs_url' | 'needs_approval';
 
 const connectionSchema = z.object({
   protocol,
   base_url: z.string().nullable(),
   auth_required: z.boolean().default(true),
 });
-export type Connection = z.infer<typeof connectionSchema> & { availability?: Availability };
+export type Connection = z.infer<typeof connectionSchema>;
 const feedConnectionSchema = connectionSchema.extend({ catalog_pricing: z.literal(false).optional() });
 type FeedConnection = z.infer<typeof feedConnectionSchema>;
-
-const modalitiesSchema = z.object({
-  input: z.array(z.string()),
-  output: z.array(z.string()),
-});
-type Modalities = z.infer<typeof modalitiesSchema>;
-
-const pricingSchema = z.looseObject({
-  input: z.number().nonnegative().optional(),
-  output: z.number().nonnegative().optional(),
-  cache_read: z.number().nonnegative().optional(),
-  cache_write: z.number().nonnegative().optional(),
-});
 
 const freeAccessFields = {
   free: z.boolean().nullish(),
@@ -120,37 +73,6 @@ const modelFreeAccessFields = {
   ...freeAccessFields,
   free_conditions: z.string().trim().min(1).nullish(),
 };
-
-const catalogModelSchema = z.looseObject({
-  ...modelFreeAccessFields,
-  id: z.string(),
-  name: z.string(),
-  context_window: z.number().int().nonnegative().nullish(),
-  max_output_tokens: z.number().int().nonnegative().nullish(),
-  tools: z.boolean().optional(),
-  reasoning: z.boolean().optional(),
-  type: z.string().optional(),
-  modalities: modalitiesSchema.optional(),
-  status: z.string().optional(),
-  pricing: pricingSchema.optional(),
-});
-export type CatalogModel = z.infer<typeof catalogModelSchema>;
-
-const legacyRecordSchema = z.object({
-  ...freeAccessFields,
-  id: z.string(),
-  name: z.string(),
-  protocol: protocol.nullish(),
-  base_url: z.string().nullish(),
-  models: z.array(catalogModelSchema).optional(),
-  connections: z.array(connectionSchema).optional(),
-  template_id: z.string().optional(),
-});
-const legacySnapshotSchema = z.object({
-  version: z.literal(1),
-  owner: z.string().optional(),
-  providers: z.array(legacyRecordSchema),
-});
 
 const feedModelSchema = z.looseObject({
   ...modelFreeAccessFields,
@@ -170,9 +92,13 @@ const feedProviderSchema = z.looseObject({
   name: z.string(),
   npm: z.string().optional(),
   api: z.unknown().optional(),
+  models_url: z.string().nullish(),
+  api_key_url: z.string().nullish(),
+  doc: z.string().nullish(),
+  icon: z.string().regex(iconFilePattern).nullish(),
   connections: z.array(feedConnectionSchema).optional(),
-  source: publicCatalogSource.optional(),
-  sources: z.array(publicCatalogSource).optional(),
+  source: catalogSource.optional(),
+  sources: z.array(catalogSource).optional(),
   aliases: z.array(z.string()).optional(),
   search_names: z.array(z.string()).optional(),
   models: z.record(z.string(), feedModelSchema).default({}),
@@ -196,11 +122,18 @@ const overlayModelPatchSchema = z.looseObject({
 const overlayProviderPatchSchema = z.looseObject({
   ...freeAccessFields,
   _disabled: z.boolean().optional(),
+  _existing_only: z.boolean().optional(),
   id: z.string().optional(),
   name: z.string().optional(),
   npm: z.string().optional(),
   api: z.unknown().optional(),
-  connections: z.array(connectionSchema).optional(),
+  models_url: z.string().nullish(),
+  api_key_url: z.string().nullish(),
+  doc: z.string().nullish(),
+  icon: z.string().regex(iconFilePattern).nullish(),
+  connections: z.array(feedConnectionSchema).optional(),
+  aliases: z.array(z.string()).optional(),
+  search_names: z.array(z.string()).optional(),
   models: z.record(z.string(), overlayModelPatchSchema).optional(),
 });
 const overlayMapSchema = z.record(z.string(), overlayProviderPatchSchema);
@@ -209,23 +142,6 @@ export type CatalogFeedModel = z.infer<typeof feedModelSchema>;
 export type CatalogFeedProvider = z.infer<typeof feedProviderSchema>;
 export type CatalogFeed = Record<string, CatalogFeedProvider>;
 export type CatalogOverlayMap = Record<string, z.infer<typeof overlayProviderPatchSchema>>;
-
-type FreeAccess = Pick<CatalogFeedProvider, keyof typeof freeAccessFields>;
-type ModelFreeAccess = Pick<CatalogFeedModel, keyof typeof modelFreeAccessFields>;
-
-function listingDetails({ free, free_until }: FreeAccess): FreeAccess {
-  return {
-    ...(free !== undefined ? { free } : {}),
-    ...(free_until !== undefined ? { free_until } : {}),
-  };
-}
-
-function modelFreeAccessDetails(model: ModelFreeAccess): ModelFreeAccess {
-  return {
-    ...listingDetails(model),
-    ...(model.free_conditions !== undefined ? { free_conditions: model.free_conditions } : {}),
-  };
-}
 
 function baseUrl(value: unknown, allowLoopbackHttp = false): string | null {
   if (typeof value !== 'string' || /[<>{}]|%3[ce]|%7[bd]/i.test(value)) return null;
@@ -240,7 +156,7 @@ function baseUrl(value: unknown, allowLoopbackHttp = false): string | null {
   }
 }
 
-function normalizeConnections(id: string, provider: {
+export function normalizeConnections(id: string, provider: {
   npm?: string;
   api?: unknown;
   connections?: FeedConnection[];
@@ -266,65 +182,27 @@ function sameConnection(first: Connection, second: Connection): boolean {
     first.auth_required === second.auth_required;
 }
 
-function verifyEndpointCredentials({ api, connections }: { api?: unknown; connections?: readonly Connection[] }): void {
-  for (const endpoint of [api, ...(connections ?? []).map(route => route.base_url)]) {
+function verifyEndpointCredentials({
+  api,
+  models_url,
+  api_key_url,
+  doc,
+  connections,
+}: {
+  api?: unknown;
+  models_url?: unknown;
+  api_key_url?: unknown;
+  doc?: unknown;
+  connections?: readonly Connection[];
+}): void {
+  for (const endpoint of [api, models_url, api_key_url, doc, ...(connections ?? []).map(route => route.base_url)]) {
     if (typeof endpoint !== 'string') continue;
     const url = URL.parse(endpoint);
     if (url?.username || url?.password) throw new Error('Catalog endpoint URLs must not contain credentials.');
   }
 }
 
-function legacyToFeed(raw: unknown): CatalogFeed {
-  const parsed = legacySnapshotSchema.parse(raw);
-  const feed: CatalogFeed = {};
-  for (const record of parsed.providers) {
-    verifyEndpointCredentials({ api: record.base_url, connections: record.connections });
-    const routes: Connection[] = record.connections?.length
-      ? record.connections.map((route) => ({ ...route }))
-      : record.protocol
-        ? [{ protocol: record.protocol, base_url: record.base_url ?? null, auth_required: true }]
-        : [];
-    const primaryProtocol = record.protocol ?? routes[0]?.protocol ?? null;
-    const primaryUrl = record.base_url ?? routes[0]?.base_url ?? null;
-    const models: Record<string, CatalogFeedModel> = {};
-    for (const model of record.models ?? []) {
-      const limit: Record<string, number> = {};
-      if (model.context_window != null) limit.context = model.context_window;
-      if (model.max_output_tokens != null) limit.output = model.max_output_tokens;
-      models[model.id] = {
-        ...modelFreeAccessDetails(model),
-        id: model.id,
-        name: model.name,
-        ...(model.tools !== undefined ? { tool_call: model.tools } : {}),
-        ...(model.reasoning !== undefined ? { reasoning: model.reasoning } : {}),
-        ...(model.type ? { type: model.type } : {}),
-        ...(model.modalities ? { modalities: model.modalities } : {}),
-        ...(model.status ? { status: model.status } : {}),
-        ...(Object.keys(limit).length ? { limit } : {}),
-        ...(model.pricing ? { cost: { ...model.pricing } } : {}),
-      };
-    }
-    feed[record.id] = {
-      ...listingDetails(record),
-      id: record.id,
-      name: record.name,
-      ...(primaryProtocol ? { npm: protocolSdkDefaults[primaryProtocol] } : {}),
-      ...(primaryUrl ? { api: primaryUrl } : {}),
-      ...(routes.length ? { connections: routes } : {}),
-      models,
-    };
-  }
-  return feed;
-}
-
 function parseCatalogInput(value: unknown): CatalogFeed {
-  if (isRecord(value) && Object.hasOwn(value, 'version')) {
-    if (value.version !== 1) throw new Error('Unsupported model catalog snapshot version.');
-    if (Object.hasOwn(value, 'owner') && value.owner !== undefined) {
-      throw new Error('Private per-owner catalogs are not supported.');
-    }
-    return legacyToFeed(value);
-  }
   const parsed = feedSchema.safeParse(value);
   if (!parsed.success || !Object.keys(parsed.data).length) {
     throw new Error('Expected a non-empty Models.dev-compatible provider object.');
@@ -333,13 +211,6 @@ function parseCatalogInput(value: unknown): CatalogFeed {
 }
 
 export function parseOverlayInput(value: unknown): CatalogOverlayMap {
-  if (isRecord(value) && Object.hasOwn(value, 'version')) {
-    if (value.version !== 1) throw new Error('Unsupported model catalog overlay version.');
-    if (Object.hasOwn(value, 'owner') && value.owner !== undefined) {
-      throw new Error('Private per-owner overlays are not supported.');
-    }
-    return legacyToFeed(value);
-  }
   const parsed = overlayMapSchema.safeParse(value);
   if (!parsed.success) throw new Error('Invalid model catalog overlay.');
   return parsed.data;
@@ -371,12 +242,10 @@ function assertNoSecrets(serialized: string): void {
   }
 }
 
-export function compileCatalogFeed(primaryInput: unknown, overlaysInput: CatalogOverlayMap | CatalogOverlayMap[] = [],
-  arcaInput?: unknown): CatalogFeed {
+export function compileCatalogFeed(primaryInput: unknown, overlaysInput: CatalogOverlayMap | CatalogOverlayMap[] = []): CatalogFeed {
   const base = parseCatalogInput(primaryInput);
   const overlays = Array.isArray(overlaysInput) ? overlaysInput : [overlaysInput];
   const merged = new Map<string, CatalogFeedProvider>();
-  const disabled = new Set<string>();
 
   for (const id of Object.keys(base).sort()) {
     const provider = base[id];
@@ -393,13 +262,12 @@ export function compileCatalogFeed(primaryInput: unknown, overlaysInput: Catalog
       const patch = validatedOverlay[id];
       if (patch._disabled) {
         merged.delete(id);
-        disabled.add(id);
         continue;
       }
-      disabled.delete(id);
-      const { _disabled: _ignored, models: patchModels, ...patchRest } = patch;
+      const { _disabled: _ignored, _existing_only: existingOnly, models: patchModels, aliases: patchAliases, search_names: patchSearchNames, ...patchRest } = patch;
       const current = merged.get(id);
       if (!current) {
+        if (existingOnly) continue;
         if (!patch.name) throw new Error(`New overlay provider "${id}" must define a name.`);
         const models: Record<string, CatalogFeedModel> = {};
         for (const [modelId, modelPatch] of Object.entries(patchModels ?? {})) {
@@ -408,21 +276,42 @@ export function compileCatalogFeed(primaryInput: unknown, overlaysInput: Catalog
           const { _disabled: _mIgnored, _existing_only: _existingOnly, ...modelFields } = modelPatch;
           models[modelId] = { ...modelFields, id: modelId, name: modelPatch.name };
         }
+        const routes = patchRest.connections?.length
+          ? normalizeConnections(id, patchRest).sort((left, right) => Number(left.base_url === null) - Number(right.base_url === null))
+          : undefined;
+        const primaryProtocol = routes?.[0]?.protocol;
         merged.set(id, {
           ...patchRest,
           id,
           name: patch.name,
+          ...(!patchRest.npm && primaryProtocol ? { npm: protocolSdkDefaults[primaryProtocol] } : {}),
+          ...(routes ? { connections: routes } : {}),
+          ...(patchAliases?.length ? { aliases: [...new Set(patchAliases)] } : {}),
+          ...(patchSearchNames?.length ? { search_names: [...new Set(patchSearchNames)] } : {}),
           sources: ['overlay'],
           models,
         });
         continue;
       }
 
+      const mergedConnections = patchRest.connections !== undefined
+        ? normalizeConnections(id, { ...current, ...patchRest }).sort((left, right) => Number(left.base_url === null) - Number(right.base_url === null))
+        : current.connections;
+      const mergedAliases = patchAliases?.length || current.aliases?.length
+        ? [...new Set([...(current.aliases ?? []), ...(patchAliases ?? [])])]
+        : undefined;
+      const mergedSearchNames = patchSearchNames?.length || current.search_names?.length
+        ? [...new Set([...(current.search_names ?? []), ...(patchSearchNames ?? [])])]
+        : undefined;
+
       const nextProviderBase: CatalogFeedProvider = {
         ...current,
         ...patchRest,
         id,
         name: patch.name ?? current.name,
+        ...(mergedConnections !== undefined ? { connections: mergedConnections } : {}),
+        ...(mergedAliases !== undefined ? { aliases: mergedAliases } : {}),
+        ...(mergedSearchNames !== undefined ? { search_names: mergedSearchNames } : {}),
         sources: [...new Set([...(current.sources ?? [current.source ?? 'models-dev']), 'overlay' as const])],
         models: {},
       };
@@ -471,33 +360,6 @@ export function compileCatalogFeed(primaryInput: unknown, overlaysInput: Catalog
 
       nextProviderBase.models = models;
       merged.set(id, nextProviderBase);
-    }
-  }
-
-  if (arcaInput !== undefined) {
-    const snapshot = legacySnapshotSchema.parse(arcaInput);
-    if (snapshot.owner !== undefined) throw new Error('Use public Arca templates for catalog builds.');
-    for (const [arcaId, arca] of Object.entries(legacyToFeed(snapshot))) {
-      const alias = arcaAliases.get(arcaId);
-      const id = !merged.has(arcaId) && alias && (merged.has(alias) || disabled.has(alias)) ? alias : arcaId;
-      if (disabled.has(arcaId) || disabled.has(id)) continue;
-      const current = merged.get(id);
-      const connections = current ? normalizeConnections(id, current) : [];
-      for (const route of normalizeConnections(arcaId, arca)) {
-        if (!connections.some(entry => sameConnection(entry, route))) {
-          connections.push({ ...route, catalog_pricing: false });
-        }
-      }
-      connections.sort((left, right) => Number(left.base_url === null) - Number(right.base_url === null));
-      merged.set(id, {
-        ...listingDetails(arca),
-        ...(current ?? arca),
-        id,
-        connections,
-        sources: [...new Set([...(current ? current.sources ?? [current.source ?? 'models-dev'] : []), 'arca' as const])],
-        aliases: [...new Set([...(current?.aliases ?? []), ...(id === arcaId ? [] : [arcaId])])],
-        search_names: [...new Set([...(current?.search_names ?? []), arca.name])],
-      });
     }
   }
 

@@ -1,7 +1,7 @@
 import { createHash } from 'node:crypto';
-import { readFile, rename, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, rename, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
-import { join, resolve } from 'node:path';
+import { dirname, join, resolve } from 'node:path';
 import { parseArgs } from 'node:util';
 import { compilePublicCatalog } from '../src/public-catalog.ts';
 
@@ -26,8 +26,9 @@ const [primary, overrides, arca] = await Promise.all([
 const catalog = compilePublicCatalog(primary, overrides, arca);
 const json = JSON.stringify(catalog, null, 2) + '\n';
 const sha = createHash('sha256').update(json).digest('hex');
-const destination = output ? resolve(output) : join(root, 'model-providers.json');
+const destination = output ? resolve(output) : join(root, 'data', 'model-providers.json');
 const checksum = destination + '.sha256';
+await mkdir(dirname(destination), { recursive: true });
 await writeFile(destination + '.tmp', json);
 await writeFile(checksum + '.tmp', sha + '\n');
 await rename(destination + '.tmp', destination);

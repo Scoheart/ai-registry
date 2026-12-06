@@ -38239,6 +38239,30 @@
           ]
         }
       },
+      "Qwen/Qwen4-35B-A3B-TEE": {
+        "id": "Qwen/Qwen4-35B-A3B-TEE",
+        "name": "Qwen4 35B A3B TEE",
+        "limit": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "cost": {
+          "input": 0.04,
+          "output": 0.25,
+          "cache_read": 0.003
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "Qwen/Qwen4-Max": {
         "id": "Qwen/Qwen4-Max",
         "name": "Qwen4 Max",
@@ -38428,17 +38452,17 @@
           ]
         }
       },
-      "deepseek-ai/DeepSeek-V4.1-Flash-1017-TEE": {
-        "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017-TEE",
-        "name": "DeepSeek V4.1 Flash 1017 TEE",
+      "google/gemma-4-26B-A4B-it-TEE": {
+        "id": "google/gemma-4-26B-A4B-it-TEE",
+        "name": "Gemma 4 26B A4B IT TEE",
         "limit": {
-          "context": 1048576,
-          "output": 393216
+          "context": 262144,
+          "output": 65536
         },
         "cost": {
-          "input": 0.25,
-          "output": 1.07,
-          "cache_read": 0.025
+          "input": 0.04,
+          "output": 0.15,
+          "cache_read": 0.004
         },
         "tool_call": true,
         "reasoning": true,
@@ -38562,6 +38586,30 @@
           "input": 0.039,
           "output": 1.25,
           "cache_read": 0.0039
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "thinkingmachines/Inkling-2-Mini-TEE": {
+        "id": "thinkingmachines/Inkling-2-Mini-TEE",
+        "name": "Inkling 2 Mini TEE",
+        "limit": {
+          "context": 262144,
+          "output": 65536
+        },
+        "cost": {
+          "input": 0.035,
+          "output": 0.14,
+          "cache_read": 0.0035
         },
         "tool_call": true,
         "reasoning": true,
@@ -52226,6 +52274,30 @@
         "modalities": {
           "input": [
             "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen4-35b-a3b": {
+        "id": "qwen4-35b-a3b",
+        "name": "Qwen4 35B-A3B",
+        "limit": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "cost": {
+          "input": 0.061,
+          "output": 0.368,
+          "cache_read": 0.003
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
           ],
           "output": [
             "text"
@@ -66635,9 +66707,9 @@
           "output": 524288
         },
         "cost": {
-          "input": 0.075,
-          "output": 0.3,
-          "cache_read": 0.0075
+          "input": 0.15,
+          "output": 0.6,
+          "cache_read": 0.015
         },
         "tool_call": true,
         "reasoning": true,
@@ -66879,9 +66951,9 @@
           "output": 262144
         },
         "cost": {
-          "input": 2,
-          "output": 6,
-          "cache_read": 0.2
+          "input": 0.7,
+          "output": 2.1,
+          "cache_read": 0.07
         },
         "tool_call": true,
         "reasoning": false,
@@ -86863,13 +86935,13 @@
         "id": "Qwen/Qwen3-Coder-480B-A35B-Instruct",
         "name": "Qwen3-Coder 480B-A35B Instruct",
         "limit": {
-          "context": 262144,
+          "context": 256000,
           "output": 65536
         },
         "cost": {
-          "input": 0.3,
-          "output": 1,
-          "cache_read": 0.1
+          "input": 0.35,
+          "output": 1.5,
+          "cache_read": 0.04
         },
         "tool_call": true,
         "reasoning": false,
@@ -87123,9 +87195,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.085,
-          "output": 0.125,
-          "cache_read": 0.0765
+          "input": 0.083,
+          "output": 0.122,
+          "cache_read": 0.075
         },
         "tool_call": true,
         "reasoning": true,
@@ -87170,9 +87242,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.107,
-          "output": 0.805,
-          "cache_read": 0.097
+          "input": 0.113,
+          "output": 0.85,
+          "cache_read": 0.102
         },
         "tool_call": true,
         "reasoning": true,
@@ -87405,7 +87477,7 @@
         "cost": {
           "input": 0.14,
           "output": 0.28,
-          "cache_read": 0.0028
+          "cache_read": 0.003
         },
         "tool_call": true,
         "reasoning": true,
@@ -88822,8 +88894,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.0069,
-          "output": 2.61
+          "input": 0.5625,
+          "output": 1.8,
+          "cache_read": 0.105
         },
         "tool_call": true,
         "reasoning": true,
@@ -101858,9 +101931,9 @@
           "output": 235929
         },
         "cost": {
-          "input": 0.044,
-          "output": 0.158,
-          "cache_read": 0.022
+          "input": 0.047,
+          "output": 0.17,
+          "cache_read": 0.024
         },
         "tool_call": true,
         "reasoning": true,
@@ -103042,9 +103115,9 @@
           "output": 524288
         },
         "cost": {
-          "input": 0.15,
-          "output": 0.6,
-          "cache_read": 0.015
+          "input": 0.135,
+          "output": 0.54,
+          "cache_read": 0.0135
         },
         "tool_call": true,
         "reasoning": true,
@@ -107319,9 +107392,9 @@
           "output": 40960
         },
         "cost": {
-          "input": 0.04,
-          "output": 0.059,
-          "cache_read": 0.036
+          "input": 0.039,
+          "output": 0.057,
+          "cache_read": 0.035
         },
         "status": "deprecated",
         "tool_call": true,
@@ -156106,6 +156179,30 @@
           ]
         }
       },
+      "orca/orcacyber-ergo-1.0": {
+        "id": "orca/orcacyber-ergo-1.0",
+        "name": "OrcaCyber Ergo 1.0",
+        "limit": {
+          "context": 1048064,
+          "input": 1048064,
+          "output": 131072
+        },
+        "cost": {
+          "input": 1.5,
+          "output": 4.5,
+          "cache_read": 0.054
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "orca/orcacyber-flash-1.0": {
         "id": "orca/orcacyber-flash-1.0",
         "name": "OrcaCyber DeepSeek V4.1 Flash",
@@ -159290,9 +159387,9 @@
           "output": 64000
         },
         "cost": {
-          "input": 0.7506,
-          "output": 2.2509,
-          "cache_read": 0.0378
+          "input": 0.834,
+          "output": 2.501,
+          "cache_read": 0.042
         },
         "tool_call": true,
         "reasoning": true,
@@ -186462,9 +186559,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.116,
-          "output": 0.867,
-          "cache_read": 0.104
+          "input": 0.113,
+          "output": 0.85,
+          "cache_read": 0.102
         },
         "tool_call": true,
         "reasoning": true,
@@ -188480,9 +188577,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.15,
-          "output": 0.5,
-          "cache_read": 0.03
+          "input": 0.225,
+          "output": 0.75,
+          "cache_read": 0.045
         },
         "tool_call": true,
         "reasoning": true,

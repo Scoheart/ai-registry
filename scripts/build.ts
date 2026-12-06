@@ -1,9 +1,10 @@
 import { createHash } from 'node:crypto';
-import { access, mkdir, readFile, rename, writeFile } from 'node:fs/promises';
+import { access, mkdir, readdir, readFile, unlink, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
-import { dirname, join, resolve } from 'node:path';
+import { join, resolve } from 'node:path';
 import { parseArgs } from 'node:util';
 import { compilePublicCatalog } from '../src/public-catalog.ts';
+import { writeMcpSnapshots, writeSnapshot } from './snapshots.ts';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const iconsDir = join(root, 'icons');
@@ -39,15 +40,25 @@ if (missingIcons.length > 0) {
 }
 
 const json = JSON.stringify(catalog, null, 2) + '\n';
-const sha = createHash('sha256').update(json).digest('hex');
-const destination = output ? resolve(output) : join(root, 'data', 'model-providers.json');
-const checksum = destination + '.sha256';
-await mkdir(dirname(destination), { recursive: true });
-await writeFile(destination + '.tmp', json);
-await writeFile(checksum + '.tmp', sha + '\n');
-await rename(destination + '.tmp', destination);
-await rename(checksum + '.tmp', checksum);
-
 const providers = Object.values(catalog);
+const modelDist = join(root, 'dist', 'models');
+const destination = output ? resolve(output) : join(modelDist, 'model-providers.json');
+if (!output) {
+  await writeMcpSnapshots(root);
+  const publishedIcons = join(modelDist, 'icons');
+  const icons = new Set(providers.flatMap(provider => provider.icon ? [provider.icon] : []));
+  await mkdir(publishedIcons, { recursive: true });
+  const manifest = await Promise.all([...icons].sort().map(async icon => {
+    const bytes = await readFile(join(iconsDir, icon));
+    await writeFile(join(publishedIcons, icon), bytes);
+    return `${createHash('sha256').update(bytes).digest('hex')}  ${icon}\n`;
+  }));
+  await writeFile(join(modelDist, 'icons.sha256'), manifest.join(''));
+  const files = await readdir(publishedIcons, { withFileTypes: true });
+  await Promise.all(files.filter(file => file.isFile() && !icons.has(file.name))
+    .map(file => unlink(join(publishedIcons, file.name))));
+  await writeSnapshot(join(root, 'data', 'model-providers.json'), json);
+}
+const sha = await writeSnapshot(destination, json);
 const models = providers.reduce((count, provider) => count + Object.keys(provider.models).length, 0);
 console.log(`Built ${providers.length} providers and ${models} models. SHA-256 ${sha}`);

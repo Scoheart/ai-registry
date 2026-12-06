@@ -17,7 +17,7 @@ function publicUrl(value: unknown): string | null {
   return url.origin + url.pathname.replace(/\/+$/, '');
 }
 
-function publicPageUrl(value: unknown): string | null {
+export function publicPageUrl(value: unknown): string | null {
   if (typeof value !== 'string' || value.length > 2048 || /[\s\x00-\x1f\\]/u.test(value)) return null;
   const url = URL.parse(value);
   if (!url || url.protocol !== 'https:' || url.username || url.password || url.hash) return null;

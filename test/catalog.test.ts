@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
-import { existsSync, readFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { test } from 'node:test';
@@ -119,16 +120,26 @@ test('publishes models_url, api_key_url, doc, and icon metadata', () => {
   assert.throws(() => compilePublicCatalog(withDocs, { openrouter: { icon: '../evil.png' } }));
 });
 
-test('overlay-providers.json and data/model-providers.json use the same provider map format and valid icons', () => {
-  for (const rel of ['overlay-providers.json', join('data', 'model-providers.json')]) {
+test('dist and the legacy model catalog have identical bytes and publish all referenced icons', () => {
+  for (const rel of ['overlay-providers.json', 'dist/models/model-providers.json']) {
     const parsed = JSON.parse(readFileSync(join(repoRoot, rel), 'utf8')) as unknown;
     assert.equal(typeof parsed === 'object' && parsed !== null && !Array.isArray(parsed), true, rel);
     assert.equal(Object.hasOwn(parsed as object, 'version'), false, rel);
     assert.equal(Object.hasOwn(parsed as object, 'providers'), false, rel);
   }
-  const snapshot = JSON.parse(readFileSync(join(repoRoot, 'data', 'model-providers.json'), 'utf8')) as Record<string, { icon?: string }>;
-  const missing = Object.entries(snapshot)
-    .filter(([, provider]) => provider.icon && !existsSync(join(repoRoot, 'icons', provider.icon)))
-    .map(([id, provider]) => `${id}:${provider.icon}`);
-  assert.deepEqual(missing, []);
+  const published = join(repoRoot, 'dist', 'models');
+  const snapshotBytes = readFileSync(join(published, 'model-providers.json'));
+  assert.deepEqual(snapshotBytes, readFileSync(join(repoRoot, 'data', 'model-providers.json')));
+  const sha = createHash('sha256').update(snapshotBytes).digest('hex') + '\n';
+  assert.equal(readFileSync(join(published, 'model-providers.json.sha256'), 'utf8'), sha);
+  assert.equal(readFileSync(join(repoRoot, 'data', 'model-providers.json.sha256'), 'utf8'), sha);
+  const snapshot = JSON.parse(snapshotBytes.toString('utf8')) as Record<string, { icon?: string }>;
+  const icons = [...new Set(Object.values(snapshot).flatMap(provider => provider.icon ? [provider.icon] : []))].sort();
+  assert.deepEqual(readdirSync(join(published, 'icons')).sort(), icons);
+  const manifest = icons.map(icon => {
+    const iconBytes = readFileSync(join(published, 'icons', icon));
+    assert.deepEqual(iconBytes, readFileSync(join(repoRoot, 'icons', icon)), icon);
+    return `${createHash('sha256').update(iconBytes).digest('hex')}  ${icon}\n`;
+  }).join('');
+  assert.equal(readFileSync(join(published, 'icons.sha256'), 'utf8'), manifest);
 });

@@ -68550,9 +68550,9 @@
           "output": 524288
         },
         "cost": {
-          "input": 0.15,
-          "output": 0.6,
-          "cache_read": 0.015
+          "input": 0.075,
+          "output": 0.3,
+          "cache_read": 0.0075
         },
         "tool_call": true,
         "reasoning": true,
@@ -89802,9 +89802,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.113,
-          "output": 0.85,
-          "cache_read": 0.102
+          "input": 0.1,
+          "output": 0.89,
+          "cache_read": 0.035
         },
         "tool_call": true,
         "reasoning": true,
@@ -90220,9 +90220,9 @@
           "output": 384000
         },
         "cost": {
-          "input": 0.07,
-          "output": 0.14,
-          "cache_read": 0.014
+          "input": 0.06,
+          "output": 0.18,
+          "cache_read": 0.015
         },
         "tool_call": true,
         "reasoning": true,
@@ -90313,9 +90313,9 @@
           "output": 384000
         },
         "cost": {
-          "input": 0.08,
-          "output": 0.33,
-          "cache_read": 0.002
+          "input": 0.0503,
+          "output": 0.48,
+          "cache_read": 0.018
         },
         "tool_call": true,
         "reasoning": true,
@@ -103399,12 +103399,12 @@
         "id": "deepseek/deepseek-chat",
         "name": "DeepSeek Chat",
         "limit": {
-          "context": 163840,
-          "output": 16384
+          "context": 128000,
+          "output": 16000
         },
         "cost": {
-          "input": 0.32,
-          "output": 0.89
+          "input": 0.2574,
+          "output": 1.0287
         },
         "tool_call": true,
         "reasoning": false,
@@ -104856,9 +104856,9 @@
           "output": 235929
         },
         "cost": {
-          "input": 0.041,
-          "output": 0.147,
-          "cache_read": 0.02
+          "input": 0.04,
+          "output": 0.15,
+          "cache_read": 0.004
         },
         "tool_call": true,
         "reasoning": true,
@@ -106040,9 +106040,9 @@
           "output": 524288
         },
         "cost": {
-          "input": 0.135,
-          "output": 0.54,
-          "cache_read": 0.0135
+          "input": 0.15,
+          "output": 0.6,
+          "cache_read": 0.015
         },
         "tool_call": true,
         "reasoning": true,
@@ -110317,9 +110317,9 @@
           "output": 40960
         },
         "cost": {
-          "input": 0.035,
-          "output": 0.051,
-          "cache_read": 0.031
+          "input": 0.039,
+          "output": 0.057,
+          "cache_read": 0.035
         },
         "status": "deprecated",
         "tool_call": true,
@@ -155584,7 +155584,8 @@
         "modalities": {
           "input": [
             "text",
-            "image"
+            "image",
+            "pdf"
           ],
           "output": [
             "text"
@@ -163482,30 +163483,6 @@
           "input": [
             "text",
             "image"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "tencent/hy4-preview": {
-        "id": "tencent/hy4-preview",
-        "name": "Tencent Hy4 Preview",
-        "limit": {
-          "context": 1048576,
-          "input": 1048576,
-          "output": 64000
-        },
-        "cost": {
-          "input": 0.834,
-          "output": 2.501,
-          "cache_read": 0.042
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text"
           ],
           "output": [
             "text"
@@ -174033,8 +174010,8 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.0546,
-          "output": 0.2392
+          "input": 0.0845,
+          "output": 0.312
         },
         "tool_call": true,
         "reasoning": true,
@@ -185880,11 +185857,11 @@
         "name": "DeepSeek Chat",
         "limit": {
           "context": 163840,
-          "output": 16384
+          "output": 16000
         },
         "cost": {
-          "input": 0.32,
-          "output": 0.89
+          "input": 0.2574,
+          "output": 1.0287
         },
         "tool_call": true,
         "reasoning": false,
@@ -191647,9 +191624,9 @@
           "output": 40960
         },
         "cost": {
-          "input": 0.085,
-          "output": 0.125,
-          "cache_read": 0.0765
+          "input": 0.083,
+          "output": 0.122,
+          "cache_read": 0.075
         },
         "status": "deprecated",
         "tool_call": true,
@@ -191771,9 +191748,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.12,
-          "output": 0.9,
-          "cache_read": 0.108
+          "input": 0.117,
+          "output": 0.875,
+          "cache_read": 0.105
         },
         "tool_call": true,
         "reasoning": true,

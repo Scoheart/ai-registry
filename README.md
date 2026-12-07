@@ -16,7 +16,7 @@ Fetch these files from `https://raw.githubusercontent.com/Scoheart/ai-registry/m
 | --- | --- |
 | [Models.dev](https://models.dev/api.json?type=all) | Base catalog of providers and upstream model IDs |
 | [`overlay-providers.json`](./overlay-providers.json) | Provider additions, protocol connections, model metadata and exclusions applied to Models.dev |
-| [`icons/`](./data/models/icons) | Source icon files referenced by the provider overlay |
+| [`icons/`](./icons) | Source icon files referenced by the provider overlay |
 | [`data/mcps/servers.json`](./data/mcps/servers.json) | Shared MCP Registry records and compatibility metadata |
 | [`dist/`](./dist) | Generated catalogs, icons, and checksums |
 

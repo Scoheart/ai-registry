@@ -39291,30 +39291,6 @@
           ]
         }
       },
-      "OpenUncensored/Inkling-2-Mini-Uncensored-TEE": {
-        "id": "OpenUncensored/Inkling-2-Mini-Uncensored-TEE",
-        "name": "Inkling 2 Mini Uncensored TEE",
-        "limit": {
-          "context": 262144,
-          "output": 65536
-        },
-        "cost": {
-          "input": 0.1,
-          "output": 0.4,
-          "cache_read": 0.01
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
       "Qwen/Qwen3.5-27B-TEE": {
         "id": "Qwen/Qwen3.5-27B-TEE",
         "name": "Qwen3.5 27B TEE",
@@ -39323,9 +39299,9 @@
           "output": 262144
         },
         "cost": {
-          "input": 0.2,
-          "output": 1.75,
-          "cache_read": 0.02
+          "input": 0.18,
+          "output": 1.5,
+          "cache_read": 0.018
         },
         "tool_call": true,
         "reasoning": true,
@@ -39851,9 +39827,9 @@
           "output": 65535
         },
         "cost": {
-          "input": 0.9,
-          "output": 2.9,
-          "cache_read": 0.09
+          "input": 0.85,
+          "output": 2.75,
+          "cache_read": 0.085
         },
         "tool_call": true,
         "reasoning": true,
@@ -39920,9 +39896,9 @@
           "output": 65535
         },
         "cost": {
-          "input": 1.05,
-          "output": 3.35,
-          "cache_read": 0.105
+          "input": 0.3,
+          "output": 1,
+          "cache_read": 0.03
         },
         "tool_call": true,
         "reasoning": true,
@@ -89495,13 +89471,13 @@
         "id": "Qwen/Qwen3-Coder-480B-A35B-Instruct",
         "name": "Qwen3-Coder 480B-A35B Instruct",
         "limit": {
-          "context": 262144,
+          "context": 256000,
           "output": 65536
         },
         "cost": {
-          "input": 0.3,
-          "output": 1,
-          "cache_read": 0.1
+          "input": 0.35,
+          "output": 1.5,
+          "cache_read": 0.04
         },
         "tool_call": true,
         "reasoning": false,
@@ -89755,9 +89731,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.083,
-          "output": 0.122,
-          "cache_read": 0.075
+          "input": 0.085,
+          "output": 0.125,
+          "cache_read": 0.0765
         },
         "tool_call": true,
         "reasoning": true,
@@ -90037,7 +90013,7 @@
         "cost": {
           "input": 0.14,
           "output": 0.28,
-          "cache_read": 0.003
+          "cache_read": 0.0028
         },
         "tool_call": true,
         "reasoning": true,
@@ -90337,9 +90313,9 @@
           "output": 384000
         },
         "cost": {
-          "input": 0.051,
-          "output": 0.25,
-          "cache_read": 0.0021
+          "input": 0.045,
+          "output": 0.27,
+          "cache_read": 0.0025
         },
         "tool_call": true,
         "reasoning": true,
@@ -91106,7 +91082,7 @@
         "cost": {
           "input": 0.03,
           "output": 0.15,
-          "cache_read": 0.03
+          "cache_read": 0.015
         },
         "tool_call": true,
         "reasoning": true,
@@ -103399,12 +103375,12 @@
         "id": "deepseek/deepseek-chat",
         "name": "DeepSeek Chat",
         "limit": {
-          "context": 128000,
-          "output": 16000
+          "context": 163840,
+          "output": 16384
         },
         "cost": {
-          "input": 0.2574,
-          "output": 1.0287
+          "input": 0.32,
+          "output": 0.89
         },
         "tool_call": true,
         "reasoning": false,
@@ -103699,9 +103675,9 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.1307,
+          "input": 0.3,
           "output": 4.4,
-          "cache_read": 0.13
+          "cache_read": 0.3
         },
         "tool_call": true,
         "reasoning": true,
@@ -104806,7 +104782,7 @@
         "name": "Gemma 3 27B IT",
         "limit": {
           "context": 131072,
-          "output": 117964
+          "output": 16384
         },
         "cost": {
           "input": 0.064,
@@ -110243,8 +110219,9 @@
           "output": 81920
         },
         "cost": {
-          "input": 0.195,
-          "output": 1.56
+          "input": 0.18,
+          "output": 1.5,
+          "cache_read": 0.018
         },
         "tool_call": true,
         "reasoning": true,
@@ -110317,9 +110294,9 @@
           "output": 40960
         },
         "cost": {
-          "input": 0.039,
-          "output": 0.057,
-          "cache_read": 0.035
+          "input": 0.0425,
+          "output": 0.0625,
+          "cache_read": 0.03825
         },
         "status": "deprecated",
         "tool_call": true,
@@ -110670,9 +110647,9 @@
           "output": 235929
         },
         "cost": {
-          "input": 0.039,
-          "output": 1.25,
-          "cache_read": 0.0039
+          "input": 0.035,
+          "output": 1.5,
+          "cache_read": 0.0175
         },
         "tool_call": true,
         "reasoning": true,
@@ -111485,10 +111462,10 @@
           "output": 4194304
         },
         "cost": {
-          "input": 0.1,
-          "output": 0.5,
+          "input": 0,
+          "output": 0,
           "reasoning": 0,
-          "cache_read": 0.01
+          "cache_read": 0
         },
         "tool_call": true,
         "reasoning": true,
@@ -112750,7 +112727,7 @@
         "name": "GLM-5.3-Flash",
         "limit": {
           "context": 1048576,
-          "output": 943718
+          "output": 131072
         },
         "cost": {
           "input": 0.15,
@@ -113078,9 +113055,9 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.1307,
+          "input": 0.3,
           "output": 4.4,
-          "cache_read": 0.13
+          "cache_read": 0.3
         },
         "tool_call": true,
         "reasoning": true,
@@ -122195,12 +122172,13 @@
         "id": "qwen4-35b-a3b",
         "name": "Qwen4 35B A3B",
         "limit": {
-          "context": 991808,
+          "context": 1048576,
           "output": 262144
         },
         "cost": {
-          "input": 0.06,
-          "output": 0.36
+          "input": 0.05,
+          "output": 0.3,
+          "cache_read": 0.005
         },
         "tool_call": true,
         "reasoning": true,
@@ -126909,6 +126887,29 @@
             "text",
             "image",
             "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "consensusprotocol/qwen4-35b-a3b": {
+        "id": "consensusprotocol/qwen4-35b-a3b",
+        "name": "Qwen4 35B A3B (consensusprotocol)",
+        "limit": {
+          "context": 1048576,
+          "output": 131072
+        },
+        "cost": {
+          "input": 0.05,
+          "output": 0.3,
+          "cache_read": 0.005
+        },
+        "tool_call": true,
+        "reasoning": false,
+        "modalities": {
+          "input": [
+            "text"
           ],
           "output": [
             "text"
@@ -161573,9 +161574,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.2,
-          "output": 1.75,
-          "cache_read": 0.02
+          "input": 0.18,
+          "output": 1.5,
+          "cache_read": 0.018
         },
         "tool_call": true,
         "reasoning": true,
@@ -161599,9 +161600,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.2,
-          "output": 1.75,
-          "cache_read": 0.02
+          "input": 0.18,
+          "output": 1.5,
+          "cache_read": 0.018
         },
         "tool_call": true,
         "reasoning": true,
@@ -162244,9 +162245,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.0234,
-          "output": 0.75,
-          "cache_read": 0.00234
+          "input": 0.15,
+          "output": 0.7,
+          "cache_read": 0.04
         },
         "tool_call": true,
         "reasoning": true,
@@ -162594,9 +162595,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.0234,
-          "output": 0.75,
-          "cache_read": 0.00234
+          "input": 0.15,
+          "output": 0.7,
+          "cache_read": 0.04
         },
         "tool_call": true,
         "reasoning": true,
@@ -173938,9 +173939,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.027378,
-          "output": 0.8775,
-          "cache_read": 0.002738
+          "input": 0.1755,
+          "output": 0.819,
+          "cache_read": 0.0468
         },
         "tool_call": true,
         "reasoning": true,
@@ -185857,11 +185858,11 @@
         "name": "DeepSeek Chat",
         "limit": {
           "context": 163840,
-          "output": 16000
+          "output": 16384
         },
         "cost": {
-          "input": 0.2574,
-          "output": 1.0287
+          "input": 0.32,
+          "output": 0.89
         },
         "tool_call": true,
         "reasoning": false,
@@ -186110,9 +186111,9 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.1307,
+          "input": 0.3,
           "output": 4.4,
-          "cache_read": 0.13
+          "cache_read": 0.3
         },
         "tool_call": true,
         "reasoning": true,
@@ -187041,12 +187042,11 @@
         "name": "Gemma 3 27B IT",
         "limit": {
           "context": 131072,
-          "output": 131072
+          "output": 16384
         },
         "cost": {
           "input": 0.08,
-          "output": 0.45,
-          "cache_read": 0.04
+          "output": 0.16
         },
         "tool_call": true,
         "reasoning": false,
@@ -193766,8 +193766,8 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.15,
-          "output": 0.5,
+          "input": 0.0356,
+          "output": 0.0815,
           "cache_read": 0.03
         },
         "tool_call": true,
@@ -194091,9 +194091,9 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.1307,
+          "input": 0.3,
           "output": 4.4,
-          "cache_read": 0.13
+          "cache_read": 0.3
         },
         "tool_call": true,
         "reasoning": true,
@@ -219512,8 +219512,8 @@
         "id": "GLM-5.3",
         "name": "GLM-5.3",
         "limit": {
-          "context": 131072,
-          "output": 131072
+          "context": 1048576,
+          "output": 1048576
         },
         "cost": {
           "input": 2.8,
@@ -254704,9 +254704,8 @@
           "output": 4194304
         },
         "cost": {
-          "input": 0.1,
-          "output": 0.5,
-          "cache_read": 0.01
+          "input": 0,
+          "output": 0
         },
         "tool_call": true,
         "reasoning": true,

@@ -15,12 +15,9 @@ export async function writeSnapshot(destination: string, json: string) {
 }
 
 export async function writeMcpSnapshots(root: string) {
-  const input = JSON.parse(await readFile(join(root, 'mcps', 'servers.json'), 'utf8'));
-  const { presets, registry } = compileMcpCatalog(input);
+  const input = JSON.parse(await readFile(join(root, 'data', 'mcps', 'servers.json'), 'utf8'));
+  const registry = compileMcpCatalog(input);
   const destination = join(root, 'dist', 'mcps');
-  await Promise.all([
-    writeSnapshot(join(destination, 'mcp-presets.json'), JSON.stringify(presets, null, 2) + '\n'),
-    writeSnapshot(join(destination, 'registry.json'), JSON.stringify(registry, null, 2) + '\n'),
-  ]);
-  console.log(`Built ${presets.length} MCP presets and ${registry.length} Arca templates.`);
+  await writeSnapshot(join(destination, 'servers.json'), JSON.stringify(registry, null, 2) + '\n');
+  console.log(`Published ${registry.metadata.count} MCP Registry records.`);
 }

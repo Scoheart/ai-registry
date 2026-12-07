@@ -1,23 +1,23 @@
 # Model Providers
 
-AI Gateway, Arca, and Free consume the public catalogs published by this repository. The model catalog follows Models.dev. Provider IDs are top-level keys, and each provider's `models` object uses the exact upstream API model IDs as keys.
+Maintain MCP entries in `data/mcps/` and provider overrides in `overlay-providers.json`. AI Gateway, Arca, and Free consume the public files in `dist/`. The model catalog follows Models.dev. Provider IDs are top-level keys, and each provider's `models` object uses the exact upstream API model IDs as keys.
 
 | Public artifacts | Consumers |
 | --- | --- |
 | [`dist/models/model-providers.json`](./dist/models/model-providers.json) and [SHA-256](./dist/models/model-providers.json.sha256) | AI Gateway, Arca, Free |
 | [`dist/models/icons/`](./dist/models/icons) and [icon manifest](./dist/models/icons.sha256) | AI Gateway, Arca |
-| [`dist/mcps/mcp-presets.json`](./dist/mcps/mcp-presets.json) and [SHA-256](./dist/mcps/mcp-presets.json.sha256) | AI Gateway |
-| [`dist/mcps/registry.json`](./dist/mcps/registry.json) and [SHA-256](./dist/mcps/registry.json.sha256) | Arca |
+| [`dist/mcps/servers.json`](./dist/mcps/servers.json) and [SHA-256](./dist/mcps/servers.json.sha256) | AI Gateway, Arca, and other consumers of the MCP Registry data format |
 
-Fetch these files from `https://raw.githubusercontent.com/Scoheart/model-providers/main/` followed by the path in the table. To pin a release, use the same full Git commit SHA in the JSON, checksum, and icon URLs. The checksum covers the exact JSON bytes. Each line of the icon manifest contains the lowercase SHA-256, two spaces, and the icon filename from the provider's `icon` field. The original `data/` snapshot and root `icons/` paths remain available for existing installations.
+Fetch these files from `https://raw.githubusercontent.com/Scoheart/model-providers/main/` followed by the path in the table. To pin a release, use the same full Git commit SHA in the JSON, checksum, and icon URLs. The checksum covers the exact JSON bytes. Each line of the icon manifest contains the lowercase SHA-256, two spaces, and the icon filename from the provider's `icon` field. The build also generates compatibility copies at `data/model-providers.json` and `data/model-providers.json.sha256`. Root `icons/` is the icon source and continues to serve existing installations.
 
 ## Where the data comes from
 
 | Source | Role |
 | --- | --- |
 | [Models.dev](https://models.dev/api.json?type=all) | Base catalog of providers and upstream model IDs |
-| [`overlay-providers.json`](./overlay-providers.json) | Unified provider overlay on top of Models.dev — additions, multi-protocol connections, icons, corrections, and exclusions (same `Record<providerId, Provider>` Map format) |
-| [`mcps/servers.json`](./mcps/servers.json) | Shared MCP directory and optional Arca configuration templates |
+| [`overlay-providers.json`](./overlay-providers.json) | Provider additions, protocol connections, model metadata and exclusions applied to Models.dev |
+| [`icons/`](./data/models/icons) | Source icon files referenced by the provider overlay |
+| [`data/mcps/servers.json`](./data/mcps/servers.json) | Shared MCP Registry records and compatibility metadata |
 | [`dist/`](./dist) | Generated catalogs, icons, and checksums |
 
 ## Add or update a record
@@ -43,7 +43,14 @@ The snapshot can include public API routes, model-list and documentation URLs, m
 
 ## Update an MCP server
 
-Edit [`mcps/servers.json`](https://github.com/Scoheart/model-providers/edit/main/mcps/servers.json) and preserve the stable `id` for an existing entry. A directory record can include its public endpoint, transport, authentication type, and documentation URL. Add an `arca` object when there is a public configuration template for Arca. The generated Gateway directory includes the public metadata. The generated Arca registry includes the templates and their descriptions and tags. Keep real credentials, configured installations, account-specific endpoints, OAuth tokens, and call records in each consuming application. Use credential placeholders in public templates.
+Edit [`data/mcps/servers.json`](https://github.com/Scoheart/model-providers/edit/main/data/mcps/servers.json). Each item in `servers` has a standard `server` descriptor. The build validates it against the [pinned MCP server.json Schema](./src/mcp-server.schema.json) and adds the total to `metadata.count`. The resulting static file has the same JSON shape as a complete `GET /v0.1/servers` response. [Generic Registry API Specification](https://github.com/modelcontextprotocol/registry/blob/main/docs/reference/api/generic-registry-api.md)
+
+- Use `server.name` as the stable namespaced identifier and keep one version of each name in the snapshot. Preserve the publisher's name and version where known. Names starting with `com.scoheart/` identify our curated records, whose `server.version` tracks the descriptor revision. Use the package's actual version in `packages[].version` when known.
+- Use `remotes` for endpoints, transport, variables and header requirements. Use `packages` for installation details such as npm, PyPI and OCI identifiers, arguments and environment requirements.
+- Use the optional `_meta["com.scoheart/catalog"]` extension for existing Gateway IDs, directory classifications, long descriptions and Arca compatibility details. A Gateway `remote` index selects a fixed endpoint. Arca can select a standard `remote` or `package` by index. Preserve existing IDs and installation behavior. Add a fallback recipe only when standard fields cannot preserve it.
+- Keep credential values, private endpoints and user settings in the consuming apps. Declare required inputs using placeholders.
+
+The old `mcp-presets.json` and `registry.json` files are retained as frozen snapshots for already released clients.
 
 ## Build and publish
 
@@ -55,7 +62,7 @@ npm run build
 npm test
 ```
 
-The build fetches Models.dev and regenerates both directories in `dist/` and the legacy model snapshot. Use `npm run build:mcps` for MCP updates alone. Use `--source` to build from a local copy of the upstream JSON and `--output` to write the model snapshot and checksum to a separate destination.
+The build fetches Models.dev, reads the model overlay and MCP source, and updates the shared model and MCP artifacts in `dist/` and the legacy model copies. Use `npm run build:mcps` to build just the shared MCP Registry snapshot and checksum. Use `--source` to build from a local copy of the upstream JSON and `--output` to write the model snapshot and checksum to a separate destination.
 
 ```sh
 npm run build -- --source /path/to/models-dev.json --output /tmp/model-providers.json
@@ -63,4 +70,4 @@ npm run build -- --source /path/to/models-dev.json --output /tmp/model-providers
 
 The [refresh workflow](./.github/workflows/refresh.yml) runs on relevant pushes to `main`, daily, and when dispatched manually on `main`. It rebuilds the files, runs the tests, and commits updated artifacts.
 
-The compiler is adapted from the AI Gateway catalog compiler. See [Models.dev's MIT license](https://github.com/anomalyco/models.dev/blob/dev/LICENSE) and [the included license](./LICENSE).
+The compiler is adapted from the AI Gateway catalog compiler. See [Models.dev's MIT license](https://github.com/anomalyco/models.dev/blob/dev/LICENSE), [the included license](./LICENSE) and [the pinned MCP Registry schema's license](./src/mcp-server.schema.LICENSE).

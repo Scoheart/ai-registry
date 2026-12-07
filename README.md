@@ -1,4 +1,4 @@
-# Model Providers
+# AI Registry
 
 Maintain MCP entries in `data/mcps/` and provider overrides in `overlay-providers.json`. AI Gateway, Arca, and Free consume the public files in `dist/`. The model catalog follows Models.dev. Provider IDs are top-level keys, and each provider's `models` object uses the exact upstream API model IDs as keys.
 
@@ -8,7 +8,7 @@ Maintain MCP entries in `data/mcps/` and provider overrides in `overlay-provider
 | [`dist/models/icons/`](./dist/models/icons) and [icon manifest](./dist/models/icons.sha256) | AI Gateway, Arca |
 | [`dist/mcps/servers.json`](./dist/mcps/servers.json) and [SHA-256](./dist/mcps/servers.json.sha256) | AI Gateway, Arca, and other consumers of the MCP Registry data format |
 
-Fetch these files from `https://raw.githubusercontent.com/Scoheart/model-providers/main/` followed by the path in the table. To pin a release, use the same full Git commit SHA in the JSON, checksum, and icon URLs. The checksum covers the exact JSON bytes. Each line of the icon manifest contains the lowercase SHA-256, two spaces, and the icon filename from the provider's `icon` field. The build also generates compatibility copies at `data/model-providers.json` and `data/model-providers.json.sha256`. Root `icons/` is the icon source and continues to serve existing installations.
+Fetch these files from `https://raw.githubusercontent.com/Scoheart/ai-registry/main/` followed by the path in the table. To pin a release, use the same full Git commit SHA in the JSON, checksum, and icon URLs. The checksum covers the exact JSON bytes. Each line of the icon manifest contains the lowercase SHA-256, two spaces, and the icon filename from the provider's `icon` field. The build also generates compatibility copies at `data/model-providers.json` and `data/model-providers.json.sha256`. Root `icons/` is the icon source and continues to serve existing installations.
 
 ## Where the data comes from
 
@@ -43,7 +43,7 @@ The snapshot can include public API routes, model-list and documentation URLs, m
 
 ## Update an MCP server
 
-Edit [`data/mcps/servers.json`](https://github.com/Scoheart/model-providers/edit/main/data/mcps/servers.json). Each item in `servers` has a standard `server` descriptor. The build validates it against the [pinned MCP server.json Schema](./src/mcp-server.schema.json) and adds the total to `metadata.count`. The resulting static file has the same JSON shape as a complete `GET /v0.1/servers` response. [Generic Registry API Specification](https://github.com/modelcontextprotocol/registry/blob/main/docs/reference/api/generic-registry-api.md)
+Edit [`data/mcps/servers.json`](https://github.com/Scoheart/ai-registry/edit/main/data/mcps/servers.json). Each item in `servers` has a standard `server` descriptor. The build validates it against the [pinned MCP server.json Schema](./src/mcp-server.schema.json) and adds the total to `metadata.count`. The resulting static file has the same JSON shape as a complete `GET /v0.1/servers` response. [Generic Registry API Specification](https://github.com/modelcontextprotocol/registry/blob/main/docs/reference/api/generic-registry-api.md)
 
 - Use `server.name` as the stable namespaced identifier and keep one version of each name in the snapshot. Preserve the publisher's name and version where known. Names starting with `com.scoheart/` identify our curated records, whose `server.version` tracks the descriptor revision. Use the package's actual version in `packages[].version` when known.
 - Use `remotes` for endpoints, transport, variables and header requirements. Use `packages` for installation details such as npm, PyPI and OCI identifiers, arguments and environment requirements.

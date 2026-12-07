@@ -1,4 +1,4 @@
-# AGENTS.md — Model Providers
+# AGENTS.md — AI Registry
 
 This independent repository publishes shared model and MCP catalogs for AI Gateway, Arca, and Free. See [README.md](./README.md) for consumer URLs, editing examples, and setup.
 

@@ -68526,9 +68526,9 @@
           "output": 524288
         },
         "cost": {
-          "input": 0.075,
-          "output": 0.3,
-          "cache_read": 0.0075
+          "input": 0.15,
+          "output": 0.6,
+          "cache_read": 0.015
         },
         "tool_call": true,
         "reasoning": true,
@@ -89471,13 +89471,13 @@
         "id": "Qwen/Qwen3-Coder-480B-A35B-Instruct",
         "name": "Qwen3-Coder 480B-A35B Instruct",
         "limit": {
-          "context": 256000,
+          "context": 262144,
           "output": 65536
         },
         "cost": {
-          "input": 0.35,
-          "output": 1.5,
-          "cache_read": 0.04
+          "input": 0.3,
+          "output": 1,
+          "cache_read": 0.1
         },
         "tool_call": true,
         "reasoning": false,
@@ -90013,7 +90013,7 @@
         "cost": {
           "input": 0.14,
           "output": 0.28,
-          "cache_read": 0.0028
+          "cache_read": 0.003
         },
         "tool_call": true,
         "reasoning": true,
@@ -90313,9 +90313,9 @@
           "output": 384000
         },
         "cost": {
-          "input": 0.045,
-          "output": 0.27,
-          "cache_read": 0.0025
+          "input": 0.051,
+          "output": 0.25,
+          "cache_read": 0.0021
         },
         "tool_call": true,
         "reasoning": true,
@@ -90941,9 +90941,9 @@
           "output": 1048576
         },
         "cost": {
-          "input": 1.34,
-          "output": 6.7,
-          "cache_read": 0.134
+          "input": 0.253,
+          "output": 8.1,
+          "cache_read": 0.18
         },
         "tool_call": true,
         "reasoning": true,
@@ -103068,16 +103068,17 @@
           ]
         }
       },
-      "baidu/ernie-5.5-flash-preview:free": {
-        "id": "baidu/ernie-5.5-flash-preview:free",
-        "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
+      "baidu/ernie-5.5-flash-preview": {
+        "id": "baidu/ernie-5.5-flash-preview",
+        "name": "Baidu: ERNIE-5.5-Flash-Preview",
         "limit": {
           "context": 1024000,
           "output": 921600
         },
         "cost": {
-          "input": 0,
-          "output": 0
+          "input": 0.28,
+          "output": 1.13,
+          "cache_read": 0.028
         },
         "tool_call": true,
         "reasoning": true,
@@ -106016,9 +106017,9 @@
           "output": 524288
         },
         "cost": {
-          "input": 0.15,
-          "output": 0.6,
-          "cache_read": 0.015
+          "input": 0.135,
+          "output": 0.54,
+          "cache_read": 0.0135
         },
         "tool_call": true,
         "reasoning": true,
@@ -111691,7 +111692,7 @@
         "limit": {
           "context": 1048576,
           "input": 983040,
-          "output": 64000
+          "output": 262144
         },
         "cost": {
           "input": 0.834,
@@ -153548,7 +153549,7 @@
         "cost": {
           "input": 0.28,
           "output": 0.42,
-          "cache_read": 0.14
+          "cache_read": 0.28
         },
         "tool_call": true,
         "reasoning": false,
@@ -153572,7 +153573,7 @@
         "cost": {
           "input": 0.28,
           "output": 0.42,
-          "cache_read": 0.14
+          "cache_read": 0.28
         },
         "tool_call": false,
         "reasoning": true,
@@ -156953,9 +156954,9 @@
           "output": 16384
         },
         "cost": {
-          "input": 0.05,
-          "output": 0.23,
-          "cache_read": 0.025
+          "input": 0.1,
+          "output": 0.32,
+          "cache_read": 0.1
         },
         "tool_call": true,
         "reasoning": false,
@@ -163137,6 +163138,29 @@
         },
         "tool_call": true,
         "reasoning": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "scaledown/toolcall": {
+        "id": "scaledown/toolcall",
+        "name": "ScaleDown Toolcall",
+        "limit": {
+          "context": 1000000,
+          "input": 1000000,
+          "output": 1000000
+        },
+        "cost": {
+          "input": 0.05,
+          "output": 0
+        },
+        "tool_call": true,
+        "reasoning": false,
         "modalities": {
           "input": [
             "text"
@@ -173795,8 +173819,8 @@
           "output": 128000
         },
         "cost": {
-          "input": 0.0585,
-          "output": 0.2691
+          "input": 0.117,
+          "output": 0.3744
         },
         "tool_call": true,
         "reasoning": false,
@@ -179775,6 +179799,30 @@
           ]
         }
       },
+      "deepseek-v4.1-flash-ultra-fast": {
+        "id": "deepseek-v4.1-flash-ultra-fast",
+        "name": "DeepSeek V4.1 Flash Ultra Fast",
+        "limit": {
+          "context": 1000000,
+          "output": 384000
+        },
+        "cost": {
+          "input": 1.2,
+          "output": 4.8,
+          "cache_read": 0.024
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "exo-free": {
         "id": "exo-free",
         "name": "Exo Free",
@@ -183376,6 +183424,7 @@
           "output": 0.58,
           "cache_read": 0.035
         },
+        "status": "deprecated",
         "tool_call": true,
         "reasoning": true,
         "modalities": {
@@ -183450,6 +183499,7 @@
           "output": 2.501,
           "cache_read": 0.042
         },
+        "status": "deprecated",
         "tool_call": true,
         "reasoning": true,
         "modalities": {
@@ -185358,16 +185408,17 @@
           ]
         }
       },
-      "baidu/ernie-5.5-flash-preview:free": {
-        "id": "baidu/ernie-5.5-flash-preview:free",
-        "name": "ERNIE-5.5-Flash-Preview (free)",
+      "baidu/ernie-5.5-flash-preview": {
+        "id": "baidu/ernie-5.5-flash-preview",
+        "name": "ERNIE-5.5-Flash-Preview",
         "limit": {
           "context": 1024000,
           "output": 921600
         },
         "cost": {
-          "input": 0,
-          "output": 0
+          "input": 0.28,
+          "output": 1.13,
+          "cache_read": 0.028
         },
         "tool_call": true,
         "reasoning": true,
@@ -187091,9 +187142,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.0675,
-          "output": 0.225,
-          "cache_read": 0.0375
+          "input": 0.09,
+          "output": 0.3,
+          "cache_read": 0.05
         },
         "tool_call": true,
         "reasoning": true,
@@ -191748,9 +191799,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.117,
-          "output": 0.875,
-          "cache_read": 0.105
+          "input": 0.12,
+          "output": 0.9,
+          "cache_read": 0.108
         },
         "tool_call": true,
         "reasoning": true,
@@ -192807,7 +192858,7 @@
         "limit": {
           "context": 1048576,
           "input": 983040,
-          "output": 64000
+          "output": 262144
         },
         "cost": {
           "input": 0.834,

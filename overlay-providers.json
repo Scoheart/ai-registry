@@ -13992,5 +13992,25 @@
         "name": "Gemini Embedding 2"
       }
     }
+  },
+  "ark-cloud": {
+    "name": "ARK Cloud",
+    "api": "https://api.ark-labs.cloud/api/v1",
+    "doc": "https://www.ark-labs.cloud/developers/docs/chat/",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.ark-labs.cloud/api/v1",
+        "auth_required": true
+      }
+    ],
+    "models": {
+      "arklabsai/Qwen3.5-122B-A10B": {
+        "name": "Qwen3.5-122B-A10B"
+      },
+      "arklabsai/Qwen3.6-35B-A3B": {
+        "name": "Qwen3.6-35B-A3B"
+      }
+    }
   }
 }

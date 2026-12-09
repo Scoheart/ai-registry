@@ -36310,6 +36310,31 @@
     ],
     "models": {}
   },
+  "beavernet": {
+    "id": "beavernet",
+    "name": "BeaverNet",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://net.beaverai.org/v1",
+    "models_url": "https://net.beaverai.org/v1/models",
+    "api_key_url": "https://net.beaverai.org/docs/consumers/quickstart",
+    "doc": "https://net.beaverai.org/docs/consumers/quickstart",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://net.beaverai.org/v1",
+        "auth_required": false
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "Cgg507/cydonia-24b": {
+        "id": "Cgg507/cydonia-24b",
+        "name": "Cydonia 24B"
+      }
+    }
+  },
   "bee": {
     "id": "bee",
     "name": "Bee by HEOSSI",

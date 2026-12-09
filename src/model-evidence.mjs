@@ -63,7 +63,7 @@ async function readPublicEvidence(url, signal) {
 
 function providerHost(url) {
   // Treat the usual API and documentation subdomains as one provider. Avoid treating a whole public suffix as a provider.
-  return url.hostname.replace(/^(?:(?:www|api|docs|inference|developer|developers|platform)\.(?=[^.]+\.[^.]+))+/, '');
+  return url.hostname.replace(/^(?:(?:www|api|docs|inference|llm|developer|developers|platform)\.(?=[^.]+\.[^.]+))+/, '');
 }
 
 function exactModelList(body, models) {

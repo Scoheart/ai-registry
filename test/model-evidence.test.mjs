@@ -19,6 +19,14 @@ test('accepts authenticated model providers based on an official inference examp
   assert.deepEqual(await verify(submission(), { [docs]: document }), [docs]);
 });
 
+test('accepts official docs for an authenticated inference service on the llm subdomain', async () => {
+  const llm = 'https://llm.example.com/v1';
+  const connections = [{ protocol: 'openai-compatible', base_url: llm, auth_required: true }];
+  assert.deepEqual(await verify(submission([docs], { api: llm, connections }), {
+    [docs]: document.replace(base, llm),
+  }), [docs]);
+});
+
 test('keeps public model-list verification, and preserves case-sensitive IDs', async () => {
   const list = (id) => JSON.stringify({ object: 'list', data: [{ id, object: 'model' }] });
   assert.deepEqual(await verify(submission(), { [listing]: list(model) }), [listing, docs]);

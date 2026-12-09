@@ -5719,8 +5719,27 @@
   "jina": {
     "id": "jina",
     "name": "Jina AI",
-    "api": "https://api.jina.ai/v1/embeddings",
-    "homepage": "https://jina.ai/embeddings/"
+    "api": "https://api.jina.ai/v1",
+    "homepage": "https://jina.ai/embeddings/",
+    "models_url": "https://api.jina.ai/v1/models",
+    "doc": "https://docs.jina.ai/api.md",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.jina.ai/v1",
+        "auth_required": true
+      }
+    ],
+    "models": {
+      "jina-embeddings-v3": {
+        "name": "Jina Embeddings v3",
+        "type": "embedding"
+      },
+      "jina-embeddings-v5-omni-small": {
+        "name": "Jina Embeddings v5 Omni Small",
+        "type": "embedding"
+      }
+    }
   },
   "joingonka": {
     "_existing_only": true,

@@ -6417,7 +6417,24 @@
     "id": "llmbase",
     "name": "llmbase.ai",
     "api": "https://api.llmbase.ai/v1",
-    "homepage": "https://llmbase.ai"
+    "homepage": "https://llmbase.ai",
+    "models_url": "https://api.llmbase.ai/v1/models",
+    "doc": "https://llmbase.ai/docs/quickstart/",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.llmbase.ai/v1",
+        "auth_required": true
+      }
+    ],
+    "models": {
+      "openai/gpt-oss-120b": {
+        "name": "GPT OSS 120B"
+      },
+      "minimax/minimax-m3.1-flash": {
+        "name": "MiniMax M3.1 Flash"
+      }
+    }
   },
   "llmgateway": {
     "_existing_only": true,

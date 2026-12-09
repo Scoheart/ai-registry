@@ -74,6 +74,10 @@ function checkUrl(value: unknown, keys: string[], kind: 'api' | 'route' | 'page'
     issues.push(`URL contains credentials at ${locator}.`);
     return;
   }
+  if (kind !== 'page' && /(?:openapi|swagger|schema)\.(?:json|ya?ml)\/?$/i.test(url.pathname)) {
+    issues.push(`Endpoint at ${locator} points to a documentation file.`);
+    return;
+  }
   if (url.hash || (kind !== 'page' && url.search)) {
     issues.push(`Unexpected URL query or fragment at ${locator}.`);
     return;

@@ -46,3 +46,14 @@ test('credential-bearing URLs and private connection hosts fail without exposing
     return true;
   });
 });
+
+test('documentation and OpenAPI schemas cannot masquerade as model endpoints', () => {
+  const source = 'https://example.com/openapi.json';
+  const bad = { example: { ...good.example, api: source, models_url: source, doc: source } };
+  assert.throws(() => lintModelOverlay(JSON.stringify(bad)), (error: Error) => {
+    assert.match(error.message, /api.*documentation/i);
+    assert.match(error.message, /models_url.*documentation/i);
+    return true;
+  });
+  assert.doesNotThrow(() => lintModelOverlay(JSON.stringify({ example: { ...good.example, doc: source } })));
+});

@@ -14133,5 +14133,33 @@
       }
     },
     "models_url": "https://api.dos.ai/v1/models"
+  },
+  "inferspeed": {
+    "name": "InferSpeed",
+    "api": "https://api.inferspeed.ai/v1",
+    "doc": "https://inferspeed.ai/developers.md",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.inferspeed.ai/v1",
+        "auth_required": true
+      }
+    ],
+    "models": {
+      "glm-5.3": {
+        "name": "GLM 5.3",
+        "reasoning": true
+      },
+      "glm-5.3-flash": {
+        "name": "GLM 5.3 Flash"
+      },
+      "kimi-k3": {
+        "name": "Kimi K3",
+        "reasoning": true
+      },
+      "MiniMax-M3": {
+        "name": "MiniMax M3"
+      }
+    }
   }
 }

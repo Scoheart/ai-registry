@@ -29287,6 +29287,35 @@
       }
     }
   },
+  "ark-cloud": {
+    "id": "ark-cloud",
+    "name": "ARK Cloud",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://api.ark-labs.cloud/api/v1",
+    "models_url": "https://api.ark-labs.cloud/api/v1/models",
+    "api_key_url": "https://www.ark-labs.cloud/developers/docs/chat/",
+    "doc": "https://www.ark-labs.cloud/developers/docs/chat/",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.ark-labs.cloud/api/v1",
+        "auth_required": true
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "arklabsai/Qwen3.5-122B-A10B": {
+        "id": "arklabsai/Qwen3.5-122B-A10B",
+        "name": "Qwen3.5-122B-A10B"
+      },
+      "arklabsai/Qwen3.6-35B-A3B": {
+        "id": "arklabsai/Qwen3.6-35B-A3B",
+        "name": "Qwen3.6-35B-A3B"
+      }
+    }
+  },
   "arouter": {
     "id": "arouter",
     "name": "ARouter",
@@ -63762,6 +63791,32 @@
       "overlay"
     ],
     "models": {}
+  },
+  "dos-ai": {
+    "id": "dos-ai",
+    "name": "DOS AI",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://api.dos.ai/v1",
+    "models_url": "https://api.dos.ai/v1/models",
+    "api_key_url": "https://dos.ai/models/dos",
+    "doc": "https://dos.ai/models/dos",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.dos.ai/v1",
+        "auth_required": true
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "dos": {
+        "id": "dos",
+        "name": "DOS",
+        "tool_call": true
+      }
+    }
   },
   "dothoosh": {
     "id": "dothoosh",

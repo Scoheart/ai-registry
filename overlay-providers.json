@@ -14161,5 +14161,26 @@
         "name": "MiniMax M3"
       }
     }
+  },
+  "podstack": {
+    "name": "Podstack",
+    "api": "https://podstack.ai/api/v1",
+    "models_url": "https://podstack.ai/api/v1/models",
+    "doc": "https://docs.podstack.ai/docs/inference/",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://podstack.ai/api/v1",
+        "auth_required": true
+      }
+    ],
+    "models": {
+      "podstack/flux-3": {
+        "name": "FLUX 3"
+      },
+      "podstack/kimi-k3": {
+        "name": "Kimi K3"
+      }
+    }
   }
 }

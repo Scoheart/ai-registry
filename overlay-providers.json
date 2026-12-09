@@ -4146,7 +4146,40 @@
     ],
     "api_key_url": "https://freeinference.org/signup",
     "doc": "https://doc.freeinference.org/quickstart",
-    "models": {}
+    "models": {
+      "glm-5.3-flash": {
+        "name": "GLM-5.3 Flash",
+        "limit": {
+          "context": 1000000,
+          "output": 131072
+        },
+        "tool_call": true
+      },
+      "qwen3.6-35b": {
+        "name": "Qwen3.6 35B (high speed)",
+        "limit": {
+          "context": 262144,
+          "output": 8192
+        },
+        "tool_call": true
+      },
+      "deepseek-v4-flash": {
+        "name": "DeepSeek V4 Flash (high speed)",
+        "limit": {
+          "context": 1000000,
+          "output": 393216
+        },
+        "tool_call": true
+      },
+      "bge-m3": {
+        "name": "BGE-M3",
+        "limit": {
+          "context": 8192
+        },
+        "type": "embedding"
+      }
+    },
+    "models_url": "https://freeinference.org/v1/models"
   },
   "freepik": {
     "id": "freepik",

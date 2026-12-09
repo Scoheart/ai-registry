@@ -41,7 +41,9 @@ Edit `overlay-providers.json` using the canonical provider ID. Use the documente
 
 The snapshot can include public API routes, model-list and documentation URLs, model capabilities, limits, and prices. Local endpoint templates use a null base URL in the published directory. Store API keys, private endpoints, and account settings in the consuming application. Arca bundles a checksum-verified projection for desktop, CLI, web, and iOS. Keep offer and eligibility details specific to Free in the Free repository.
 
-Run `npm run lint` before committing model catalog changes. It validates all overlay entries, reports duplicate keys and invalid fields, and checks referenced source icons. The model build runs the same input checks. Keep official API and model evidence in the commit description. For an automated submission, pass a JSON document with `provider_id`, official `sources`, and a provider `patch` to `npm run catalog:submit` on stdin from a clean worktree. The command validates and commits only the overlay, retaining unrelated providers and model fields.
+Run `npm run lint` before committing model catalog changes. It validates all overlay entries, reports duplicate keys and invalid fields, and checks referenced source icons. The model build runs the same input checks. Keep official API and model evidence in the commit description. `npm run catalog:submit` accepts a JSON document with `provider_id`, official `sources`, and a provider `patch` on stdin from a clean worktree. It validates and commits only the overlay, retaining unrelated providers and model fields.
+
+Automation invokes `npm run catalog:submit -- --verify-evidence`. It checks exact model IDs against the provider's public model list, or confirms the inference endpoint and model IDs against the provider's official documentation. Both authenticated and anonymous model APIs are eligible. Free offers and account-specific eligibility belong in the Free repository.
 
 ## Update an MCP server
 

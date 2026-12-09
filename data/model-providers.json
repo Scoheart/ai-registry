@@ -27278,6 +27278,31 @@
       }
     }
   },
+  "animica": {
+    "id": "animica",
+    "name": "Animica Free AI API",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://animica.dev/openapi.json",
+    "models_url": "https://animica.dev/openapi.json",
+    "api_key_url": "https://animica.dev/openapi.json",
+    "doc": "https://animica.dev/openapi.json",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://animica.dev/v1",
+        "auth_required": false
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "animica": {
+        "id": "animica",
+        "name": "Animica model"
+      }
+    }
+  },
   "anonrouter": {
     "id": "anonrouter",
     "name": "AnonRouter",
@@ -39910,6 +39935,30 @@
             "text",
             "image",
             "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "coder3101/gemma-4-31B-it-heretic-TEE": {
+        "id": "coder3101/gemma-4-31B-it-heretic-TEE",
+        "name": "Gemma 4 31B IT Heretic TEE",
+        "limit": {
+          "context": 131072,
+          "output": 65536
+        },
+        "cost": {
+          "input": 0.4,
+          "output": 1.2,
+          "cache_read": 0.2
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
           ],
           "output": [
             "text"
@@ -76900,6 +76949,29 @@
           "input": 0.7,
           "output": 2.2,
           "cache_read": 0.13
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "accounts/fireworks/routers/glm-5p3-flex-spot": {
+        "id": "accounts/fireworks/routers/glm-5p3-flex-spot",
+        "name": "GLM 5.3 Flex Spot",
+        "limit": {
+          "context": 1048573,
+          "output": 262144
+        },
+        "cost": {
+          "input": 0.35,
+          "output": 1.1,
+          "cache_read": 0.065
         },
         "tool_call": true,
         "reasoning": true,
@@ -223959,6 +224031,54 @@
           ]
         }
       },
+      "ergo-1.0": {
+        "id": "ergo-1.0",
+        "name": "Ergo 1.0",
+        "limit": {
+          "context": 1048576,
+          "output": 131072
+        },
+        "cost": {
+          "input": 0.927,
+          "output": 2.781,
+          "cache_read": 0.02781
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-3-pro-image": {
+        "id": "gemini-3-pro-image",
+        "name": "Nano Banana Pro",
+        "limit": {
+          "context": 65536,
+          "output": 32768
+        },
+        "cost": {
+          "input": 1.648,
+          "output": 9.888
+        },
+        "type": "image",
+        "tool_call": false,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text",
+            "image"
+          ]
+        }
+      },
       "gemini-3.1-flash-image": {
         "id": "gemini-3.1-flash-image",
         "name": "Nano Banana 2",
@@ -224209,6 +224329,89 @@
           ]
         }
       },
+      "gemini-4-hydrogen": {
+        "id": "gemini-4-hydrogen",
+        "name": "Gemini 4 Hydrogen",
+        "limit": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "cost": {
+          "input": 1.236,
+          "output": 6.18,
+          "cache_read": 0.0618,
+          "input_audio": 1.236
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-4-neon": {
+        "id": "gemini-4-neon",
+        "name": "Gemini 4 Neon",
+        "limit": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "cost": {
+          "input": 2.472,
+          "output": 12.36,
+          "cache_read": 0.1236,
+          "input_audio": 2.472
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-nano-banana-2.1": {
+        "id": "gemini-nano-banana-2.1",
+        "name": "Nano Banana 2.1",
+        "limit": {
+          "context": 131072,
+          "output": 32768
+        },
+        "cost": {
+          "input": 1.236,
+          "output": 6.18
+        },
+        "type": "image",
+        "tool_call": false,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "pdf"
+          ],
+          "output": [
+            "text",
+            "image"
+          ]
+        }
+      },
       "gemma-4-31b-turbo-tee": {
         "id": "gemma-4-31b-turbo-tee",
         "name": "Gemma 4 31B Turbo TEE",
@@ -224328,6 +224531,32 @@
       "glm-5.3-flash": {
         "id": "glm-5.3-flash",
         "name": "GLM-5.3-Flash",
+        "limit": {
+          "context": 1000000,
+          "output": 131072
+        },
+        "cost": {
+          "input": 0.146775,
+          "output": 0.48925,
+          "cache_read": 0.029355
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.3-flash-tee": {
+        "id": "glm-5.3-flash-tee",
+        "name": "GLM-5.3-Flash TEE",
         "limit": {
           "context": 1000000,
           "output": 131072
@@ -224694,6 +224923,60 @@
           ]
         }
       },
+      "gpt-6.2-astra": {
+        "id": "gpt-6.2-astra",
+        "name": "GPT-6.2 Astra",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "cost": {
+          "input": 7.9928,
+          "output": 39.964,
+          "cache_read": 0.39964,
+          "cache_write": 9.991
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.2-sol": {
+        "id": "gpt-6.2-sol",
+        "name": "GPT-6.2 Sol",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "cost": {
+          "input": 1.9982,
+          "output": 9.991,
+          "cache_read": 0.09991,
+          "cache_write": 2.49775
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "gpt-oss-20b": {
         "id": "gpt-oss-20b",
         "name": "GPT OSS 20B",
@@ -224907,6 +225190,30 @@
             "text",
             "image",
             "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3.8-27b-tee": {
+        "id": "qwen3.8-27b-tee",
+        "name": "Qwen3.8 27B TEE",
+        "limit": {
+          "context": 262144,
+          "output": 65536
+        },
+        "cost": {
+          "input": 0.19469472,
+          "output": 1.4602104,
+          "cache_read": 0.019469472
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
           ],
           "output": [
             "text"

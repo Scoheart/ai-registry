@@ -77774,7 +77774,43 @@
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "bge-m3": {
+        "id": "bge-m3",
+        "name": "BGE-M3",
+        "limit": {
+          "context": 8192
+        },
+        "type": "embedding"
+      },
+      "deepseek-v4-flash": {
+        "id": "deepseek-v4-flash",
+        "name": "DeepSeek V4 Flash (high speed)",
+        "limit": {
+          "context": 1000000,
+          "output": 393216
+        },
+        "tool_call": true
+      },
+      "glm-5.3-flash": {
+        "id": "glm-5.3-flash",
+        "name": "GLM-5.3 Flash",
+        "limit": {
+          "context": 1000000,
+          "output": 131072
+        },
+        "tool_call": true
+      },
+      "qwen3.6-35b": {
+        "id": "qwen3.6-35b",
+        "name": "Qwen3.6 35B (high speed)",
+        "limit": {
+          "context": 262144,
+          "output": 8192
+        },
+        "tool_call": true
+      }
+    }
   },
   "freemodel": {
     "id": "freemodel",

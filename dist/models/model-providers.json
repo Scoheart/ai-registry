@@ -5692,8 +5692,8 @@
         "id": "doubao-seed-2.0-lite",
         "name": "Seed 2.0 Lite",
         "limit": {
-          "context": 256000,
-          "input": 224000,
+          "context": 262144,
+          "input": 229376,
           "output": 131072
         },
         "cost": {
@@ -8369,8 +8369,8 @@
         "id": "doubao-seed-2-0-lite-260428",
         "name": "Doubao Seed 2.0 Lite 260428",
         "limit": {
-          "context": 256000,
-          "input": 224000,
+          "context": 262144,
+          "input": 229376,
           "output": 128000
         },
         "cost": {
@@ -8398,8 +8398,8 @@
         "id": "doubao-seed-2-0-mini-260428",
         "name": "Doubao Seed 2.0 Mini 260428",
         "limit": {
-          "context": 256000,
-          "input": 224000,
+          "context": 262144,
+          "input": 229376,
           "output": 128000
         },
         "cost": {
@@ -8427,9 +8427,9 @@
         "id": "doubao-seed-2-0-pro",
         "name": "Doubao Seed 2.0 Pro",
         "limit": {
-          "context": 256000,
-          "input": 224000,
-          "output": 128000
+          "context": 262144,
+          "input": 229376,
+          "output": 131072
         },
         "cost": {
           "input": 0.4958,
@@ -11914,7 +11914,7 @@
         "name": "Seed-2.0-Mini",
         "limit": {
           "context": 262144,
-          "input": 224000,
+          "input": 229376,
           "output": 131072
         },
         "cost": {
@@ -12326,9 +12326,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 1.5,
-          "output": 7.5,
-          "cache_read": 0.15
+          "input": 0.75,
+          "output": 3.75,
+          "cache_read": 0.075
         },
         "tool_call": true,
         "reasoning": true,
@@ -12996,30 +12996,6 @@
         "modalities": {
           "input": [
             "text"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "mistralai/mistral-saba": {
-        "id": "mistralai/mistral-saba",
-        "name": "Saba",
-        "limit": {
-          "context": 32768,
-          "output": 26214
-        },
-        "cost": {
-          "input": 0.2116,
-          "output": 0.6348,
-          "cache_read": 0.02116
-        },
-        "tool_call": true,
-        "reasoning": false,
-        "modalities": {
-          "input": [
-            "text",
-            "pdf"
           ],
           "output": [
             "text"
@@ -13846,10 +13822,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 4,
-          "output": 20,
-          "cache_read": 0.4,
-          "cache_write": 5
+          "input": 5,
+          "output": 30,
+          "cache_read": 0.5,
+          "cache_write": 6.25
         },
         "tool_call": true,
         "reasoning": true,
@@ -38527,8 +38503,8 @@
         "id": "dola-seed-2-1-turbo-260628",
         "name": "Seed 2.1 Turbo",
         "limit": {
-          "context": 256000,
-          "output": 256000
+          "context": 262144,
+          "output": 262144
         },
         "cost": {
           "input": 0.5,
@@ -38626,8 +38602,8 @@
         "id": "seed-2-0-lite-260428",
         "name": "Seed 2.0 Lite",
         "limit": {
-          "context": 256000,
-          "input": 224000,
+          "context": 262144,
+          "input": 229376,
           "output": 131072
         },
         "cost": {
@@ -38653,8 +38629,8 @@
         "id": "seed-2-0-mini-260428",
         "name": "Seed 2.0 Mini",
         "limit": {
-          "context": 256000,
-          "input": 224000,
+          "context": 262144,
+          "input": 229376,
           "output": 131072
         },
         "cost": {
@@ -38680,9 +38656,9 @@
         "id": "seed-2-0-pro-260328",
         "name": "Seed 2.0 Pro",
         "limit": {
-          "context": 256000,
-          "input": 224000,
-          "output": 128000
+          "context": 262144,
+          "input": 229376,
+          "output": 131072
         },
         "cost": {
           "input": 0.5,
@@ -39709,7 +39685,7 @@
         "cost": {
           "input": 0.85,
           "output": 2.65,
-          "cache_read": 0.030005
+          "cache_read": 0.028475
         },
         "tool_call": true,
         "reasoning": true,
@@ -39778,9 +39754,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.25,
+          "input": 0.249,
           "output": 2.43,
-          "cache_read": 0.025
+          "cache_read": 0.09462
         },
         "tool_call": true,
         "reasoning": true,
@@ -39827,7 +39803,7 @@
         "cost": {
           "input": 0.034,
           "output": 1.25,
-          "cache_read": 0.0034
+          "cache_read": 0.01632
         },
         "tool_call": true,
         "reasoning": true,
@@ -39909,30 +39885,6 @@
             "text",
             "image",
             "video"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "coder3101/gemma-4-31B-it-heretic-TEE": {
-        "id": "coder3101/gemma-4-31B-it-heretic-TEE",
-        "name": "Gemma 4 31B IT Heretic TEE",
-        "limit": {
-          "context": 131072,
-          "output": 65536
-        },
-        "cost": {
-          "input": 0.12,
-          "output": 0.37,
-          "cache_read": 0.012
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image"
           ],
           "output": [
             "text"
@@ -40087,9 +40039,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.045,
-          "output": 0.165,
-          "cache_read": 0.0045
+          "input": 0.0433,
+          "output": 0.159,
+          "cache_read": 0.011691
         },
         "tool_call": true,
         "reasoning": true,
@@ -40113,7 +40065,7 @@
         "cost": {
           "input": 0.12,
           "output": 0.37,
-          "cache_read": 0.012
+          "cache_read": 0.0708
         },
         "tool_call": true,
         "reasoning": true,
@@ -40234,9 +40186,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.025,
-          "output": 0.1,
-          "cache_read": 0.0025
+          "input": 0.0241,
+          "output": 0.0965,
+          "cache_read": 0.006989
         },
         "tool_call": true,
         "reasoning": true,
@@ -40258,9 +40210,9 @@
           "output": 65535
         },
         "cost": {
-          "input": 0.85,
-          "output": 2.75,
-          "cache_read": 0.085
+          "input": 0.94,
+          "output": 2.95,
+          "cache_read": 0.141
         },
         "tool_call": true,
         "reasoning": true,
@@ -42384,6 +42336,33 @@
           "input": 0.1,
           "output": 0.5,
           "cache_read": 0.004
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "pdf",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "meta/muse-ember-1.1": {
+        "id": "meta/muse-ember-1.1",
+        "name": "Muse Ember 1.1",
+        "limit": {
+          "context": 1048576,
+          "output": 524288
+        },
+        "cost": {
+          "input": 0.07,
+          "output": 0.35,
+          "cache_read": 0.002
         },
         "tool_call": true,
         "reasoning": true,
@@ -49387,6 +49366,55 @@
           ]
         }
       },
+      "inkling-2-mini": {
+        "id": "inkling-2-mini",
+        "name": "Inkling 2 Mini",
+        "limit": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "cost": {
+          "input": 0.075,
+          "output": 0.3,
+          "cache_read": 0.015
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "inkling-2-small": {
+        "id": "inkling-2-small",
+        "name": "Inkling 2 Small",
+        "limit": {
+          "context": 1048576,
+          "output": 131072
+        },
+        "cost": {
+          "input": 0.3,
+          "output": 1,
+          "cache_read": 0.1
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "jev-1.13.0": {
         "id": "jev-1.13.0",
         "name": "Jev 1.13",
@@ -49985,6 +50013,30 @@
           "input": 0.1,
           "output": 0.5,
           "cache_read": 0.004
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "muse-ember-1.1": {
+        "id": "muse-ember-1.1",
+        "name": "Muse Ember 1.1",
+        "limit": {
+          "context": 1048576,
+          "output": 524288
+        },
+        "cost": {
+          "input": 0,
+          "output": 0
         },
         "tool_call": true,
         "reasoning": true,
@@ -59302,8 +59354,8 @@
         "name": "Seed 2.0 Pro",
         "limit": {
           "context": 256000,
-          "input": 224000,
-          "output": 128000
+          "input": 229376,
+          "output": 131072
         },
         "cost": {
           "input": 0.5,
@@ -60960,9 +61012,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.834,
-          "output": 2.501,
-          "cache_read": 0.042
+          "input": 0.7089,
+          "output": 2.12585,
+          "cache_read": 0.0357
         },
         "tool_call": true,
         "reasoning": true,
@@ -60985,9 +61037,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.07,
-          "output": 0.281,
-          "cache_read": 0.003
+          "input": 0.0595,
+          "output": 0.23885,
+          "cache_read": 0.00255
         },
         "tool_call": true,
         "reasoning": true,
@@ -65784,9 +65836,9 @@
           "output": 384000
         },
         "cost": {
-          "input": 0.66,
-          "output": 1.98,
-          "cache_read": 0.022
+          "input": 0.636,
+          "output": 1.908,
+          "cache_read": 0.064
         },
         "tool_call": true,
         "reasoning": true,
@@ -68455,9 +68507,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.834,
-          "output": 2.501,
-          "cache_read": 0.042
+          "input": 0.7089,
+          "output": 2.12585,
+          "cache_read": 0.0357
         },
         "tool_call": true,
         "reasoning": true,
@@ -68669,8 +68721,8 @@
           "output": 262144
         },
         "cost": {
-          "input": 0.6519,
-          "output": 3.259498
+          "input": 0.65076,
+          "output": 3.2538
         },
         "tool_call": true,
         "reasoning": true,
@@ -68792,9 +68844,10 @@
           "output": 1048576
         },
         "cost": {
-          "input": 1.9,
-          "output": 9.5,
-          "cache_read": 0.19
+          "input": 1.837,
+          "output": 9.611,
+          "cache_read": 0.184,
+          "cache_write": 1.837
         },
         "tool_call": true,
         "reasoning": true,
@@ -69307,8 +69360,8 @@
           "output": 100000
         },
         "cost": {
-          "input": 0.32595,
-          "output": 0.4346
+          "input": 0.32538,
+          "output": 0.43384
         },
         "tool_call": true,
         "reasoning": false,
@@ -70371,8 +70424,8 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.162975,
-          "output": 0.8692
+          "input": 0.16269,
+          "output": 0.86768
         },
         "tool_call": true,
         "reasoning": false,
@@ -70535,7 +70588,8 @@
         "cost": {
           "input": 0.113,
           "output": 0.382,
-          "cache_read": 0.0141
+          "cache_read": 0.014,
+          "cache_write": 0.177
         },
         "tool_call": true,
         "reasoning": true,
@@ -71124,9 +71178,9 @@
           "output": 384000
         },
         "cost": {
-          "input": 0.66,
-          "output": 1.98,
-          "cache_read": 0.022
+          "input": 0.636,
+          "output": 1.908,
+          "cache_read": 0.064
         },
         "tool_call": true,
         "reasoning": true,
@@ -71620,8 +71674,8 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.435,
-          "output": 1.3,
+          "input": 0.44,
+          "output": 1.32,
           "cache_read": 0.044
         },
         "tool_call": true,
@@ -71643,8 +71697,8 @@
           "output": 393216
         },
         "cost": {
-          "input": 1.7,
-          "output": 3.4,
+          "input": 1.74,
+          "output": 3.48,
           "cache_read": 0.165
         },
         "tool_call": true,
@@ -71713,9 +71767,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 5.25,
-          "output": 31.5,
-          "cache_read": 0.55
+          "input": 5,
+          "output": 30,
+          "cache_read": 0.5
         },
         "tool_call": true,
         "reasoning": true,
@@ -71999,16 +72053,14 @@
         "cost": {
           "input": 1.4,
           "output": 4.4,
-          "cache_read": 0.26
+          "cache_read": 0.3
         },
         "tool_call": true,
         "reasoning": true,
         "modalities": {
           "input": [
             "text",
-            "image",
-            "video",
-            "pdf"
+            "image"
           ],
           "output": [
             "text"
@@ -72023,9 +72075,9 @@
           "output": 16000
         },
         "cost": {
-          "input": 0.93,
-          "output": 3.9,
-          "cache_read": 0.18
+          "input": 0.95,
+          "output": 4,
+          "cache_read": 0.19
         },
         "tool_call": true,
         "reasoning": true,
@@ -72107,8 +72159,7 @@
         "modalities": {
           "input": [
             "text",
-            "image",
-            "video"
+            "image"
           ],
           "output": [
             "text"
@@ -72300,9 +72351,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.15,
-          "output": 0.6,
-          "cache_read": 0.15
+          "input": 0.188,
+          "output": 0.75,
+          "cache_read": 0.188
         },
         "tool_call": true,
         "reasoning": false,
@@ -72310,6 +72361,32 @@
           "input": [
             "text",
             "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "muse-ember-1-1": {
+        "id": "muse-ember-1-1",
+        "name": "Muse Ember 1.1",
+        "limit": {
+          "context": 1048576,
+          "output": 524288
+        },
+        "cost": {
+          "input": 0.09,
+          "output": 0.44,
+          "cache_read": 0.003
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
           ],
           "output": [
             "text"
@@ -73054,7 +73131,6 @@
         "name": "Seed 2.0 Lite",
         "limit": {
           "context": 229096,
-          "input": 224000,
           "output": 128000
         },
         "cost": {
@@ -73081,7 +73157,6 @@
         "name": "Seed 2.0 Mini",
         "limit": {
           "context": 229156,
-          "input": 224000,
           "output": 128000
         },
         "cost": {
@@ -73108,7 +73183,6 @@
         "name": "Seed 2.0 Pro",
         "limit": {
           "context": 229096,
-          "input": 224000,
           "output": 128000
         },
         "cost": {
@@ -76607,9 +76681,9 @@
           "output": 384000
         },
         "cost": {
-          "input": 0.15,
-          "output": 0.6,
-          "cache_read": 0.003
+          "input": 0.075,
+          "output": 0.3,
+          "cache_read": 0.0015
         },
         "tool_call": true,
         "reasoning": true,
@@ -76821,9 +76895,9 @@
           "output": 262144
         },
         "cost": {
-          "input": 0.7,
-          "output": 2.2,
-          "cache_read": 0.13
+          "input": 0.35,
+          "output": 1.1,
+          "cache_read": 0.065
         },
         "tool_call": true,
         "reasoning": true,
@@ -90908,29 +90982,6 @@
           ]
         }
       },
-      "Undi95/ReMM-SLERP-L2-13B": {
-        "id": "Undi95/ReMM-SLERP-L2-13B",
-        "name": "ReMM SLERP 13B",
-        "limit": {
-          "context": 6144,
-          "output": 5529
-        },
-        "cost": {
-          "input": 0.3,
-          "output": 0.5,
-          "cache_read": 0.2
-        },
-        "tool_call": false,
-        "reasoning": false,
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
       "XiaomiMiMo/MiMo-V2.6-Flash-MOPD": {
         "id": "XiaomiMiMo/MiMo-V2.6-Flash-MOPD",
         "name": "MiMo-V2.6-Flash-MOPD",
@@ -90964,7 +91015,7 @@
         "cost": {
           "input": 0.14,
           "output": 0.27,
-          "cache_read": 0.0027
+          "cache_read": 0.003
         },
         "tool_call": true,
         "reasoning": true,
@@ -90996,29 +91047,6 @@
           "input": [
             "text",
             "image"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "anthracite-org/magnum-v4-72b": {
-        "id": "anthracite-org/magnum-v4-72b",
-        "name": "Magnum v4 72B",
-        "limit": {
-          "context": 32768,
-          "output": 4096
-        },
-        "cost": {
-          "input": 2.5,
-          "output": 5,
-          "cache_read": 2.5
-        },
-        "tool_call": false,
-        "reasoning": false,
-        "modalities": {
-          "input": [
-            "text"
           ],
           "output": [
             "text"
@@ -91263,7 +91291,7 @@
           "output": 384000
         },
         "cost": {
-          "input": 0.0503,
+          "input": 0.05,
           "output": 0.48,
           "cache_read": 0.018
         },
@@ -91425,9 +91453,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.07,
-          "output": 0.24,
-          "cache_read": 0.046
+          "input": 0.06164,
+          "output": 0.2668,
+          "cache_read": 0.03588
         },
         "tool_call": true,
         "reasoning": true,
@@ -92077,9 +92105,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.018,
-          "output": 0.09,
-          "cache_read": 0.009
+          "input": 0.03,
+          "output": 0.13,
+          "cache_read": 0.03
         },
         "tool_call": true,
         "reasoning": true,
@@ -92146,9 +92174,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.834,
-          "output": 2.501,
-          "cache_read": 0.042
+          "input": 0.7089,
+          "output": 2.12585,
+          "cache_read": 0.0357
         },
         "tool_call": true,
         "reasoning": true,
@@ -92171,8 +92199,8 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.07,
-          "output": 0.281,
+          "input": 0.05,
+          "output": 0.2,
           "cache_read": 0.003
         },
         "tool_call": true,
@@ -92191,8 +92219,8 @@
         "id": "thinkingmachines/Inkling",
         "name": "Inkling",
         "limit": {
-          "context": 1048576,
-          "output": 1048576
+          "context": 524288,
+          "output": 524288
         },
         "cost": {
           "input": 1,
@@ -95238,7 +95266,7 @@
           "output": 1048576
         },
         "cost": {
-          "input": 0.2,
+          "input": 0.18,
           "output": 0.8,
           "cache_read": 0.006,
           "cache_write": 0
@@ -95263,8 +95291,8 @@
           "output": 262144
         },
         "cost": {
-          "input": 1.026,
-          "output": 4.56,
+          "input": 1.083,
+          "output": 4.8,
           "cache_read": 0.16,
           "cache_write": 0
         },
@@ -95314,8 +95342,8 @@
         },
         "cost": {
           "input": 1,
-          "output": 2.82,
-          "cache_read": 0.0953,
+          "output": 2.6,
+          "cache_read": 0.0903,
           "cache_write": 0
         },
         "tool_call": true,
@@ -102759,6 +102787,31 @@
           ]
         }
       },
+      "muse-ember-1-1": {
+        "id": "muse-ember-1-1",
+        "name": "Muse Ember 1.1",
+        "limit": {
+          "context": 1048576,
+          "output": 524288
+        },
+        "cost": {
+          "input": 0.0429,
+          "output": 0.1571,
+          "cache_read": 0.0014
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "image",
+            "pdf",
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "muse-spark-1-2": {
         "id": "muse-spark-1-2",
         "name": "Muse Spark 1.2",
@@ -103098,6 +103151,28 @@
           ]
         }
       },
+      "solar-mini-4-5:free": {
+        "id": "solar-mini-4-5:free",
+        "name": "Solar Mini 4.5",
+        "limit": {
+          "context": 524288,
+          "output": 131072
+        },
+        "cost": {
+          "input": 0,
+          "output": 0
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "step-3-7-flash": {
         "id": "step-3-7-flash",
         "name": "Step 3.7 Flash",
@@ -103345,7 +103420,7 @@
         "cost": {
           "input": 0.85,
           "output": 2.65,
-          "cache_read": 0.042857
+          "cache_read": 0.028475
         },
         "tool_call": true,
         "reasoning": true,
@@ -103368,7 +103443,7 @@
         "cost": {
           "input": 0.85,
           "output": 2.65,
-          "cache_read": 0.030005
+          "cache_read": 0.028475
         },
         "tool_call": true,
         "reasoning": true,
@@ -104200,7 +104275,7 @@
         "name": "ByteDance Seed: Seed 2.1 Turbo",
         "limit": {
           "context": 262144,
-          "output": 256000
+          "output": 262144
         },
         "cost": {
           "input": 0.5,
@@ -104225,7 +104300,7 @@
         "name": "Seed 2.0 Lite",
         "limit": {
           "context": 262144,
-          "input": 224000,
+          "input": 229376,
           "output": 131072
         },
         "cost": {
@@ -104250,7 +104325,7 @@
         "name": "Seed 2.0 Mini",
         "limit": {
           "context": 262144,
-          "input": 224000,
+          "input": 229376,
           "output": 131072
         },
         "cost": {
@@ -104734,8 +104809,8 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.89,
-          "output": 1.5069,
+          "input": 0.8688,
+          "output": 1.5217,
           "cache_read": 0.2
         },
         "tool_call": true,
@@ -104757,9 +104832,9 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.3,
+          "input": 0.2007,
           "output": 4.4,
-          "cache_read": 0.3
+          "cache_read": 0.2
         },
         "tool_call": true,
         "reasoning": true,
@@ -104777,12 +104852,12 @@
         "name": "DeepSeek V4.1 Flash",
         "limit": {
           "context": 1048576,
-          "output": 384000
+          "output": 393216
         },
         "cost": {
-          "input": 0.0503,
+          "input": 0.12,
           "output": 0.48,
-          "cache_read": 0.018
+          "cache_read": 0.0024
         },
         "tool_call": true,
         "reasoning": true,
@@ -105732,6 +105807,33 @@
           ]
         }
       },
+      "google/gemini-nano-banana-3": {
+        "id": "google/gemini-nano-banana-3",
+        "name": "Google: Nano Banana 3",
+        "limit": {
+          "context": 131072,
+          "output": 65536
+        },
+        "cost": {
+          "input": 1.5,
+          "output": 7.5,
+          "cache_read": 0.15
+        },
+        "type": "image",
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "image",
+            "text",
+            "pdf"
+          ],
+          "output": [
+            "text",
+            "image"
+          ]
+        }
+      },
       "google/gemini-omni-1.1-flash": {
         "id": "google/gemini-omni-1.1-flash",
         "name": "Google: Gemini Omni 1.1 Flash",
@@ -105914,9 +106016,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.04455,
-          "output": 0.16335,
-          "cache_read": 0.0125
+          "input": 0.0433,
+          "output": 0.159,
+          "cache_read": 0.011691
         },
         "tool_call": true,
         "reasoning": true,
@@ -105939,9 +106041,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.045,
-          "output": 0.165,
-          "cache_read": 0.0045
+          "input": 0.0433,
+          "output": 0.159,
+          "cache_read": 0.011691
         },
         "tool_call": true,
         "reasoning": true,
@@ -105966,7 +106068,7 @@
         "cost": {
           "input": 0.12,
           "output": 0.37,
-          "cache_read": 0.012
+          "cache_read": 0.0708
         },
         "tool_call": true,
         "reasoning": true,
@@ -106015,7 +106117,7 @@
         "cost": {
           "input": 0.12,
           "output": 0.37,
-          "cache_read": 0.012
+          "cache_read": 0.0708
         },
         "tool_call": true,
         "reasoning": true,
@@ -106847,6 +106949,58 @@
           "input": 0.1,
           "output": 0.5,
           "cache_read": 0.004
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "pdf",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "meta/muse-ember-1.1": {
+        "id": "meta/muse-ember-1.1",
+        "name": "Meta: Muse Ember 1.1",
+        "limit": {
+          "context": 1048576,
+          "output": 1048576
+        },
+        "cost": {
+          "input": 0,
+          "output": 0,
+          "reasoning": 0,
+          "cache_read": 0
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "meta/muse-ember-1.1:free": {
+        "id": "meta/muse-ember-1.1:free",
+        "name": "Meta: Muse Ember 1.1 (free)",
+        "limit": {
+          "context": 1048576,
+          "output": 524288
+        },
+        "cost": {
+          "input": 0,
+          "output": 0
         },
         "tool_call": true,
         "reasoning": true,
@@ -107890,8 +108044,8 @@
         "id": "moonshotai/kimi-k3.1-pro",
         "name": "MoonshotAI: Kimi K3.1 Pro",
         "limit": {
-          "context": 1048576,
-          "output": 1048576
+          "context": 770000,
+          "output": 770000
         },
         "cost": {
           "input": 4,
@@ -111098,7 +111252,7 @@
         "id": "qwen/qwen3-235b-a22b-2507",
         "name": "Qwen: Qwen3 235B A22B Instruct 2507",
         "limit": {
-          "context": 131072,
+          "context": 262144,
           "output": 16384
         },
         "cost": {
@@ -111416,6 +111570,31 @@
           ]
         }
       },
+      "qwen/qwen3.5-27b:tee": {
+        "id": "qwen/qwen3.5-27b:tee",
+        "name": "Qwen: Qwen3.5-27B (TEE)",
+        "limit": {
+          "context": 262144,
+          "output": 65536
+        },
+        "cost": {
+          "input": 0.18,
+          "output": 1.5,
+          "cache_read": 0.018
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "qwen/qwen3.5-35b-a3b": {
         "id": "qwen/qwen3.5-35b-a3b",
         "name": "Qwen3.5 35B-A3B",
@@ -111474,9 +111653,9 @@
           "output": 40960
         },
         "cost": {
-          "input": 0.041,
-          "output": 0.061,
-          "cache_read": 0.037
+          "input": 0.0425,
+          "output": 0.0625,
+          "cache_read": 0.03825
         },
         "status": "deprecated",
         "tool_call": true,
@@ -111627,9 +111806,34 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.25,
+          "input": 0.249,
           "output": 2.43,
-          "cache_read": 0.025
+          "cache_read": 0.09462
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen/qwen3.6-27b:tee": {
+        "id": "qwen/qwen3.6-27b:tee",
+        "name": "Qwen: Qwen3.6 27B (TEE)",
+        "limit": {
+          "context": 262144,
+          "output": 65536
+        },
+        "cost": {
+          "input": 0.249,
+          "output": 2.43,
+          "cache_read": 0.09462
         },
         "tool_call": true,
         "reasoning": true,
@@ -111829,7 +112033,32 @@
         "cost": {
           "input": 0.034,
           "output": 1.25,
-          "cache_read": 0.0034
+          "cache_read": 0.01632
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen/qwen3.8-27b:tee": {
+        "id": "qwen/qwen3.8-27b:tee",
+        "name": "Qwen: Qwen3.8 27B (TEE)",
+        "limit": {
+          "context": 262144,
+          "output": 65536
+        },
+        "cost": {
+          "input": 0.034,
+          "output": 1.25,
+          "cache_read": 0.01632
         },
         "tool_call": true,
         "reasoning": true,
@@ -111982,9 +112211,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.03,
-          "output": 0.18,
-          "cache_read": 0.0015
+          "input": 0.024,
+          "output": 0.144,
+          "cache_read": 0.0012
         },
         "tool_call": true,
         "reasoning": true,
@@ -112556,32 +112785,6 @@
           ]
         }
       },
-      "stealth/tinsel-alpha": {
-        "id": "stealth/tinsel-alpha",
-        "name": "Tinsel Alpha",
-        "limit": {
-          "context": 1048576,
-          "output": 943718
-        },
-        "cost": {
-          "input": 0,
-          "output": 0
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "video",
-            "pdf",
-            "audio"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
       "stepfun/step-3.7-flash": {
         "id": "stepfun/step-3.7-flash",
         "name": "Step 3.7 Flash",
@@ -112894,13 +113097,14 @@
         "id": "tencent/hy4-preview",
         "name": "Hy4 preview",
         "limit": {
-          "context": 1048576,
+          "context": 1024000,
           "input": 983040,
-          "output": 262144
+          "output": 64000
         },
         "cost": {
           "input": 0.834,
           "output": 2.501,
+          "reasoning": 0,
           "cache_read": 0.042
         },
         "tool_call": true,
@@ -113015,9 +113219,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.02475,
-          "output": 0.099,
-          "cache_read": 0.01176
+          "input": 0.0241,
+          "output": 0.0965,
+          "cache_read": 0.006989
         },
         "tool_call": true,
         "reasoning": true,
@@ -113039,9 +113243,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.025,
-          "output": 0.1,
-          "cache_read": 0.0025
+          "input": 0.0241,
+          "output": 0.0965,
+          "cache_read": 0.006989
         },
         "tool_call": true,
         "reasoning": true,
@@ -113842,9 +114046,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 1.4,
-          "output": 4.4,
-          "cache_read": 0.26
+          "input": 0.9394,
+          "output": 2.9524,
+          "cache_read": 0.17446
         },
         "tool_call": true,
         "reasoning": true,
@@ -113865,9 +114069,9 @@
           "output": 65535
         },
         "cost": {
-          "input": 0.85,
-          "output": 2.75,
-          "cache_read": 0.085
+          "input": 0.94,
+          "output": 2.95,
+          "cache_read": 0.141
         },
         "tool_call": true,
         "reasoning": true,
@@ -114307,9 +114511,9 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.3,
+          "input": 0.2007,
           "output": 4.4,
-          "cache_read": 0.3
+          "cache_read": 0.2
         },
         "tool_call": true,
         "reasoning": true,
@@ -119118,9 +119322,9 @@
           "output": 384000
         },
         "cost": {
-          "input": 0.135,
-          "output": 0.54,
-          "cache_read": 0.007
+          "input": 0.1,
+          "output": 0.3,
+          "cache_read": 0.01
         },
         "tool_call": true,
         "reasoning": true,
@@ -120267,6 +120471,29 @@
             "image",
             "video",
             "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.3-flash-cybersecurity": {
+        "id": "glm-5.3-flash-cybersecurity",
+        "name": "GLM 5.3 Flash Cybersecurity (HeimdaLLM)",
+        "limit": {
+          "context": 1048576,
+          "output": 1048576
+        },
+        "cost": {
+          "input": 0.1,
+          "output": 0.3,
+          "cache_read": 0.01
+        },
+        "tool_call": true,
+        "reasoning": false,
+        "modalities": {
+          "input": [
+            "text"
           ],
           "output": [
             "text"
@@ -121674,7 +121901,7 @@
         "id": "hy4-preview",
         "name": "Hy4 preview",
         "limit": {
-          "context": 1048576,
+          "context": 1000000,
           "input": 983040,
           "output": 65536
         },
@@ -121959,6 +122186,30 @@
         "modalities": {
           "input": [
             "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "kimi-k3.1-pro-cyber": {
+        "id": "kimi-k3.1-pro-cyber",
+        "name": "Kimi K3.1 Pro Cyber",
+        "limit": {
+          "context": 1048576,
+          "output": 1048576
+        },
+        "cost": {
+          "input": 2,
+          "output": 10,
+          "cache_read": 0.2
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
           ],
           "output": [
             "text"
@@ -122518,12 +122769,12 @@
         "id": "mistral-large-latest",
         "name": "Mistral Large (latest)",
         "limit": {
-          "context": 128000,
+          "context": 1000000,
           "output": 128000
         },
         "cost": {
-          "input": 4,
-          "output": 12
+          "input": 0.7,
+          "output": 2.1
         },
         "tool_call": true,
         "reasoning": false,
@@ -122960,7 +123211,7 @@
         "id": "qwen-plus",
         "name": "Qwen Plus",
         "limit": {
-          "context": 131072,
+          "context": 1000000,
           "output": 32768
         },
         "cost": {
@@ -124314,7 +124565,7 @@
         "id": "alibaba/qwen-plus",
         "name": "Qwen Plus (Alibaba Cloud)",
         "limit": {
-          "context": 131072,
+          "context": 1000000,
           "output": 32000
         },
         "cost": {
@@ -128195,6 +128446,29 @@
           ]
         }
       },
+      "consensusprotocol/deepseek-v4.1-flash": {
+        "id": "consensusprotocol/deepseek-v4.1-flash",
+        "name": "DeepSeek V4.1 Flash (consensusprotocol)",
+        "limit": {
+          "context": 1048576,
+          "output": 393216
+        },
+        "cost": {
+          "input": 0.1,
+          "output": 0.3,
+          "cache_read": 0.01
+        },
+        "tool_call": true,
+        "reasoning": false,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "consensusprotocol/deepseek-v4.1-flash-uncensored": {
         "id": "consensusprotocol/deepseek-v4.1-flash-uncensored",
         "name": "DeepSeek V4.1 Flash 1017 Uncensored (HeimdaLLM) (consensusprotocol)",
@@ -128262,6 +128536,29 @@
             "image",
             "video",
             "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "consensusprotocol/glm-5.3-flash-cybersecurity": {
+        "id": "consensusprotocol/glm-5.3-flash-cybersecurity",
+        "name": "GLM 5.3 Flash Cybersecurity (HeimdaLLM) (consensusprotocol)",
+        "limit": {
+          "context": 1048576,
+          "output": 1048576
+        },
+        "cost": {
+          "input": 0.1,
+          "output": 0.3,
+          "cache_read": 0.01
+        },
+        "tool_call": true,
+        "reasoning": false,
+        "modalities": {
+          "input": [
+            "text"
           ],
           "output": [
             "text"
@@ -128640,30 +128937,6 @@
           "input": [
             "text",
             "image"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "deepinfra/hy4-preview": {
-        "id": "deepinfra/hy4-preview",
-        "name": "Hy4 Preview (DeepInfra)",
-        "limit": {
-          "context": 1048576,
-          "input": 983040,
-          "output": 131072
-        },
-        "cost": {
-          "input": 0.834,
-          "output": 2.501,
-          "cache_read": 0.042
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text"
           ],
           "output": [
             "text"
@@ -129651,6 +129924,31 @@
           "input": 0.1455,
           "output": 0.582,
           "cache_read": 0.01455
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "flexai/qwen4-35b-a3b": {
+        "id": "flexai/qwen4-35b-a3b",
+        "name": "Qwen4 35B A3B (flexai)",
+        "limit": {
+          "context": 1048576,
+          "output": 131072
+        },
+        "cost": {
+          "input": 0.0582,
+          "output": 0.3492,
+          "cache_read": 0.00291
         },
         "tool_call": true,
         "reasoning": true,
@@ -130729,6 +131027,30 @@
           ]
         }
       },
+      "inference.net/kimi-k3.1-pro-cyber": {
+        "id": "inference.net/kimi-k3.1-pro-cyber",
+        "name": "Kimi K3.1 Pro Cyber (Inference.net)",
+        "limit": {
+          "context": 1048576,
+          "output": 1048576
+        },
+        "cost": {
+          "input": 2,
+          "output": 10,
+          "cache_read": 0.2
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "inference.net/minimax-m3.1-flash": {
         "id": "inference.net/minimax-m3.1-flash",
         "name": "MiniMax M3.1 Flash (Inference.net)",
@@ -131124,13 +131446,13 @@
         "id": "minimax/minimax-m3",
         "name": "MiniMax M3 (MiniMax)",
         "limit": {
-          "context": 512000,
+          "context": 1000000,
           "output": 131072
         },
         "cost": {
-          "input": 0.6,
-          "output": 2.4,
-          "cache_read": 0.12
+          "input": 0.3,
+          "output": 1.2,
+          "cache_read": 0.06
         },
         "tool_call": true,
         "reasoning": true,
@@ -131391,7 +131713,7 @@
           "input": 0.5,
           "output": 1.5
         },
-        "tool_call": false,
+        "tool_call": true,
         "reasoning": false,
         "modalities": {
           "input": [
@@ -131431,18 +131753,19 @@
         "id": "mistral/mistral-large-latest",
         "name": "Mistral Large Latest (Mistral AI)",
         "limit": {
-          "context": 128000,
+          "context": 1000000,
           "output": 128000
         },
         "cost": {
-          "input": 4,
-          "output": 12
+          "input": 0.7,
+          "output": 2.1
         },
-        "tool_call": false,
-        "reasoning": false,
+        "tool_call": true,
+        "reasoning": true,
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
@@ -133547,7 +133870,7 @@
         "cost": {
           "input": 1,
           "output": 3,
-          "cache_read": 0.1
+          "cache_read": 0.03
         },
         "tool_call": true,
         "reasoning": true,
@@ -135299,29 +135622,6 @@
           ]
         }
       },
-      "together-ai/deepseek-v4-pro": {
-        "id": "together-ai/deepseek-v4-pro",
-        "name": "DeepSeek V4 Pro (Together AI)",
-        "limit": {
-          "context": 1048576,
-          "output": 163840
-        },
-        "cost": {
-          "input": 1.32,
-          "output": 3.96,
-          "cache_read": 0.13
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
       "together-ai/deepseek-v4.1-flash": {
         "id": "together-ai/deepseek-v4.1-flash",
         "name": "DeepSeek V4.1 Flash (Together AI)",
@@ -135459,28 +135759,6 @@
             "image",
             "video",
             "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "together-ai/gpt-oss-120b": {
-        "id": "together-ai/gpt-oss-120b",
-        "name": "GPT OSS 120B (Together AI)",
-        "limit": {
-          "context": 131072,
-          "output": 32768
-        },
-        "cost": {
-          "input": 0.15,
-          "output": 0.6
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text"
           ],
           "output": [
             "text"
@@ -140597,6 +140875,132 @@
       "overlay"
     ],
     "models": {
+      "amazon/ergo-1.0": {
+        "id": "amazon/ergo-1.0",
+        "name": "Amazon Ergo-1.0",
+        "limit": {
+          "context": 1000000,
+          "output": 131072
+        },
+        "cost": {
+          "input": 1.1,
+          "output": 3.3,
+          "cache_read": 0.033,
+          "cache_write": 1.375
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "amazon/nova-2-lite": {
+        "id": "amazon/nova-2-lite",
+        "name": "Amazon Nova 2 Lite",
+        "limit": {
+          "context": 1000000,
+          "output": 64000
+        },
+        "cost": {
+          "input": 0.3,
+          "output": 2.5,
+          "cache_read": 0.03,
+          "cache_write": 0.375
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "amazon/nova-lite": {
+        "id": "amazon/nova-lite",
+        "name": "Amazon Nova Lite",
+        "limit": {
+          "context": 300000,
+          "output": 10000
+        },
+        "cost": {
+          "input": 0.06,
+          "output": 0.24,
+          "cache_read": 0.006,
+          "cache_write": 0.075
+        },
+        "tool_call": true,
+        "reasoning": false,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "amazon/nova-micro": {
+        "id": "amazon/nova-micro",
+        "name": "Amazon Nova Micro",
+        "limit": {
+          "context": 128000,
+          "output": 10000
+        },
+        "cost": {
+          "input": 0.035,
+          "output": 0.14,
+          "cache_read": 0.0035,
+          "cache_write": 0.04375
+        },
+        "tool_call": true,
+        "reasoning": false,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "amazon/nova-pro": {
+        "id": "amazon/nova-pro",
+        "name": "Amazon Nova Pro",
+        "limit": {
+          "context": 300000,
+          "output": 10000
+        },
+        "cost": {
+          "input": 0.8,
+          "output": 3.2,
+          "cache_read": 0.08,
+          "cache_write": 1
+        },
+        "tool_call": true,
+        "reasoning": false,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "anthropic/claude-fable-5": {
         "id": "anthropic/claude-fable-5",
         "name": "Claude Fable 5",
@@ -141063,7 +141467,6 @@
         "name": "Seed 2.0 Lite",
         "limit": {
           "context": 256000,
-          "input": 224000,
           "output": 128000
         },
         "cost": {
@@ -141087,7 +141490,6 @@
         "name": "Seed 2.0 Mini",
         "limit": {
           "context": 256000,
-          "input": 224000,
           "output": 128000
         },
         "cost": {
@@ -141111,7 +141513,6 @@
         "name": "Seed 2.0 Pro",
         "limit": {
           "context": 256000,
-          "input": 224000,
           "output": 128000
         },
         "cost": {
@@ -145929,6 +146330,33 @@
           "input": 0.1,
           "output": 0.5,
           "cache_read": 0.004
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "pdf",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "muse-ember-1.1": {
+        "id": "muse-ember-1.1",
+        "name": "Muse Ember 1.1",
+        "limit": {
+          "context": 1048576,
+          "output": 524288
+        },
+        "cost": {
+          "input": 0.07,
+          "output": 0.35,
+          "cache_read": 0.002
         },
         "tool_call": true,
         "reasoning": true,
@@ -152511,31 +152939,6 @@
           ]
         }
       },
-      "TEE/gemma4-31b-heretic": {
-        "id": "TEE/gemma4-31b-heretic",
-        "name": "Gemma 4 31B Heretic TEE",
-        "limit": {
-          "context": 131072,
-          "input": 131072,
-          "output": 65536
-        },
-        "cost": {
-          "input": 0.12,
-          "output": 0.37,
-          "cache_read": 0.012
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
       "TEE/gemma4-31b:thinking": {
         "id": "TEE/gemma4-31b:thinking",
         "name": "Gemma 4 31B Thinking TEE",
@@ -156153,7 +156556,7 @@
           "cache_read": 0.06
         },
         "tool_call": true,
-        "reasoning": false,
+        "reasoning": true,
         "modalities": {
           "input": [
             "text",
@@ -156987,7 +157390,6 @@
           "input": [
             "text",
             "image",
-            "video",
             "pdf"
           ],
           "output": [
@@ -157248,31 +157650,6 @@
         "modalities": {
           "input": [
             "text"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "heabsy/qwen4-35b-a3b-unc-fast": {
-        "id": "heabsy/qwen4-35b-a3b-unc-fast",
-        "name": "Qwen4 35B A3B Uncensored Fast by Heabsy",
-        "limit": {
-          "context": 1048576,
-          "input": 1048576,
-          "output": 131072
-        },
-        "cost": {
-          "input": 0.181,
-          "output": 1.0952,
-          "cache_read": 0.0181
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image"
           ],
           "output": [
             "text"
@@ -157747,9 +158124,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.085,
-          "output": 0.25,
-          "cache_read": 0.017
+          "input": 0.33,
+          "output": 0.99,
+          "cache_read": 0.066
         },
         "tool_call": true,
         "reasoning": true,
@@ -158168,6 +158545,31 @@
         "modalities": {
           "input": [
             "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "lyber/ling-3.2-flash-abliterated": {
+        "id": "lyber/ling-3.2-flash-abliterated",
+        "name": "Ling 3.2 Flash Uncensored (Lyber)",
+        "limit": {
+          "context": 1048576,
+          "input": 1048576,
+          "output": 262144
+        },
+        "cost": {
+          "input": 0.232,
+          "output": 0.792,
+          "cache_read": 0.0232
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
           ],
           "output": [
             "text"
@@ -159602,7 +160004,7 @@
         "cost": {
           "input": 0.557,
           "output": 2.832,
-          "cache_read": 0.0912
+          "cache_read": 0.16
         },
         "tool_call": true,
         "reasoning": false,
@@ -159627,7 +160029,7 @@
         "cost": {
           "input": 0.6265,
           "output": 3.2187,
-          "cache_read": 0.1053
+          "cache_read": 0.16
         },
         "tool_call": true,
         "reasoning": true,
@@ -162034,6 +162436,31 @@
           ]
         }
       },
+      "orca/orcacyber-qwen4-35b-a3b": {
+        "id": "orca/orcacyber-qwen4-35b-a3b",
+        "name": "OrcaCyber Qwen4 35B A3B",
+        "limit": {
+          "context": 1048064,
+          "input": 1048064,
+          "output": 65536
+        },
+        "cost": {
+          "input": 0.18,
+          "output": 1.08,
+          "cache_read": 0.009
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "orca/orcacyber-step-5-preview": {
         "id": "orca/orcacyber-step-5-preview",
         "name": "OrcaCyber Step 5 Preview",
@@ -164202,8 +164629,8 @@
         "id": "qwen/qwen4-35b-a3b",
         "name": "Qwen4 35B A3B",
         "limit": {
-          "context": 262144,
-          "input": 262144,
+          "context": 1048576,
+          "input": 1048576,
           "output": 32768
         },
         "cost": {
@@ -175291,10 +175718,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 2.6,
-          "output": 13,
-          "cache_read": 0.13,
-          "cache_write": 3.25
+          "input": 2.34,
+          "output": 11.7,
+          "cache_read": 0.117,
+          "cache_write": 2.925
         },
         "tool_call": true,
         "reasoning": true,
@@ -175605,8 +176032,8 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.0845,
-          "output": 0.312
+          "input": 0.07605,
+          "output": 0.3055
         },
         "tool_call": true,
         "reasoning": true,
@@ -178037,9 +178464,9 @@
         "id": "volcengine/doubao-seed-2.0-pro",
         "name": "Seed 2.0 Pro",
         "limit": {
-          "context": 256000,
-          "input": 224000,
-          "output": 128000
+          "context": 262144,
+          "input": 229376,
+          "output": 131072
         },
         "cost": {
           "input": 0.67,
@@ -178090,8 +178517,8 @@
         "id": "volcengine/doubao-seed-2.1-turbo",
         "name": "Seed 2.1 Turbo",
         "limit": {
-          "context": 256000,
-          "output": 256000
+          "context": 262144,
+          "output": 262144
         },
         "cost": {
           "input": 0.3536,
@@ -183876,6 +184303,32 @@
           ]
         }
       },
+      "muse-ember-1.1-free": {
+        "id": "muse-ember-1.1-free",
+        "name": "Muse Ember 1.1 Free",
+        "limit": {
+          "context": 1048576,
+          "output": 270000
+        },
+        "cost": {
+          "input": 0,
+          "output": 0,
+          "cache_read": 0
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "muse-spark-1.2": {
         "id": "muse-spark-1.2",
         "name": "Muse Spark 1.2",
@@ -184303,6 +184756,33 @@
           "input": [
             "text",
             "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3.8-omni-flash": {
+        "id": "qwen3.8-omni-flash",
+        "name": "Qwen3.8 Omni Flash",
+        "limit": {
+          "context": 1000000,
+          "output": 131072
+        },
+        "cost": {
+          "input": 0.113,
+          "output": 0.382,
+          "cache_read": 0.014,
+          "cache_write": 0.113
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio",
+            "video"
           ],
           "output": [
             "text"
@@ -185535,6 +186015,32 @@
           ]
         }
       },
+      "muse-ember-1.1-free": {
+        "id": "muse-ember-1.1-free",
+        "name": "Muse Ember 1.1 Free",
+        "limit": {
+          "context": 1048576,
+          "output": 270000
+        },
+        "cost": {
+          "input": 0,
+          "output": 0,
+          "cache_read": 0
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "muse-spark-1.2-contributor": {
         "id": "muse-spark-1.2-contributor",
         "name": "Muse Spark 1.2 Contributor",
@@ -186483,7 +186989,7 @@
         "cost": {
           "input": 0.765,
           "output": 2.385,
-          "cache_read": 0.027005
+          "cache_read": 0.025628
         },
         "tool_call": true,
         "reasoning": true,
@@ -187199,7 +187705,7 @@
         "name": "Seed 2.1 Turbo",
         "limit": {
           "context": 262144,
-          "output": 256000
+          "output": 262144
         },
         "cost": {
           "input": 0.5,
@@ -187223,7 +187729,7 @@
         "name": "Seed 2.0 Lite",
         "limit": {
           "context": 262144,
-          "input": 224000,
+          "input": 229376,
           "output": 131072
         },
         "cost": {
@@ -187248,7 +187754,7 @@
         "name": "Seed 2.0 Mini",
         "limit": {
           "context": 262144,
-          "input": 224000,
+          "input": 229376,
           "output": 131072
         },
         "cost": {
@@ -187324,7 +187830,7 @@
           "output": 0
         },
         "cost": {
-          "input": 0.192,
+          "input": 0.24,
           "output": 0
         },
         "type": "decision",
@@ -187759,8 +188265,8 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.89,
-          "output": 1.5069,
+          "input": 0.8688,
+          "output": 1.5217,
           "cache_read": 0.2
         },
         "tool_call": true,
@@ -187782,9 +188288,9 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.3,
+          "input": 0.1805,
           "output": 4.4,
-          "cache_read": 0.3
+          "cache_read": 0.18
         },
         "tool_call": true,
         "reasoning": true,
@@ -187802,12 +188308,12 @@
         "name": "DeepSeek V4.1 Flash",
         "limit": {
           "context": 1048576,
-          "output": 384000
+          "output": 393216
         },
         "cost": {
-          "input": 0.0503,
+          "input": 0.12,
           "output": 0.48,
-          "cache_read": 0.018
+          "cache_read": 0.0024
         },
         "tool_call": true,
         "reasoning": true,
@@ -188611,6 +189117,31 @@
           ]
         }
       },
+      "google/gemini-nano-banana-3": {
+        "id": "google/gemini-nano-banana-3",
+        "name": "Nano Banana 3",
+        "limit": {
+          "context": 131072,
+          "output": 65536
+        },
+        "cost": {
+          "input": 1.5,
+          "output": 7.5
+        },
+        "type": "image",
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "text",
+            "image"
+          ]
+        }
+      },
       "google/gemini-omni-1.1-flash": {
         "id": "google/gemini-omni-1.1-flash",
         "name": "Gemini Omni 1.1 Flash",
@@ -188762,9 +189293,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.04455,
-          "output": 0.16335,
-          "cache_read": 0.0125
+          "input": 0.09,
+          "output": 0.27,
+          "cache_read": 0.045
         },
         "tool_call": true,
         "reasoning": true,
@@ -188811,9 +189342,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.045,
-          "output": 0.165,
-          "cache_read": 0.0045
+          "input": 0.0433,
+          "output": 0.159,
+          "cache_read": 0.011691
         },
         "tool_call": true,
         "reasoning": true,
@@ -188886,7 +189417,7 @@
         "cost": {
           "input": 0.096,
           "output": 0.296,
-          "cache_read": 0.0096
+          "cache_read": 0.05664
         },
         "tool_call": true,
         "reasoning": true,
@@ -189620,6 +190151,32 @@
           "output": 0.5,
           "cache_read": 0.004,
           "cache_write": 0.125
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "pdf",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "meta/muse-ember-1.1:free": {
+        "id": "meta/muse-ember-1.1:free",
+        "name": "Muse Ember 1.1 (free)",
+        "limit": {
+          "context": 1048576,
+          "output": 524288
+        },
+        "cost": {
+          "input": 0,
+          "output": 0
         },
         "tool_call": true,
         "reasoning": true,
@@ -190469,7 +191026,7 @@
         "name": "Kimi K3.1 Pro",
         "limit": {
           "context": 1048576,
-          "output": 1048576
+          "output": 770000
         },
         "cost": {
           "input": 0.253,
@@ -190643,6 +191200,7 @@
           "output": 0
         },
         "type": "decision",
+        "status": "deprecated",
         "tool_call": false,
         "reasoning": false,
         "modalities": {
@@ -190666,6 +191224,7 @@
           "output": 0
         },
         "type": "decision",
+        "status": "deprecated",
         "tool_call": false,
         "reasoning": false,
         "modalities": {
@@ -190778,9 +191337,9 @@
           "output": 128000
         },
         "cost": {
-          "input": 0.25,
-          "output": 2,
-          "cache_read": 0.1
+          "input": 0.6,
+          "output": 2.4,
+          "cache_read": 0.12
         },
         "tool_call": true,
         "reasoning": true,
@@ -193000,9 +193559,8 @@
           "output": 16384
         },
         "cost": {
-          "input": 0.14,
-          "output": 0.8,
-          "cache_read": 0.05
+          "input": 0.09,
+          "output": 0.55
         },
         "tool_call": true,
         "reasoning": false,
@@ -193113,8 +193671,8 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.07,
-          "output": 0.28
+          "input": 0.15,
+          "output": 0.6
         },
         "tool_call": true,
         "reasoning": false,
@@ -193316,6 +193874,31 @@
           ]
         }
       },
+      "qwen/qwen3.5-27b:tee": {
+        "id": "qwen/qwen3.5-27b:tee",
+        "name": "Qwen3.5-27B (TEE)",
+        "limit": {
+          "context": 262144,
+          "output": 65536
+        },
+        "cost": {
+          "input": 0.18,
+          "output": 1.5,
+          "cache_read": 0.018
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "qwen/qwen3.5-35b-a3b": {
         "id": "qwen/qwen3.5-35b-a3b",
         "name": "Qwen3.5 35B-A3B",
@@ -193473,9 +194056,34 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.25,
+          "input": 0.249,
           "output": 2.43,
-          "cache_read": 0.025
+          "cache_read": 0.09462
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen/qwen3.6-27b:tee": {
+        "id": "qwen/qwen3.6-27b:tee",
+        "name": "Qwen3.6 27B (TEE)",
+        "limit": {
+          "context": 262144,
+          "output": 65536
+        },
+        "cost": {
+          "input": 0.249,
+          "output": 2.43,
+          "cache_read": 0.09462
         },
         "tool_call": true,
         "reasoning": true,
@@ -193498,9 +194106,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.12,
-          "output": 0.9,
-          "cache_read": 0.108
+          "input": 0.116,
+          "output": 0.867,
+          "cache_read": 0.104
         },
         "tool_call": true,
         "reasoning": true,
@@ -193689,6 +194297,31 @@
           ]
         }
       },
+      "qwen/qwen3.8-27b:tee": {
+        "id": "qwen/qwen3.8-27b:tee",
+        "name": "Qwen3.8 27B (TEE)",
+        "limit": {
+          "context": 262144,
+          "output": 65536
+        },
+        "cost": {
+          "input": 0.034,
+          "output": 1.25,
+          "cache_read": 0.01632
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "qwen/qwen3.8-flash": {
         "id": "qwen/qwen3.8-flash",
         "name": "Qwen3.8 Flash",
@@ -193799,9 +194432,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.06,
-          "output": 0.36,
-          "cache_read": 0.003
+          "input": 0.024,
+          "output": 0.144,
+          "cache_read": 0.0012
         },
         "tool_call": true,
         "reasoning": true,
@@ -194359,33 +194992,6 @@
           ]
         }
       },
-      "stealth/tinsel-alpha": {
-        "id": "stealth/tinsel-alpha",
-        "name": "Tinsel Alpha",
-        "limit": {
-          "context": 1048576,
-          "output": 943718
-        },
-        "cost": {
-          "input": 0,
-          "output": 0
-        },
-        "status": "deprecated",
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "video",
-            "pdf",
-            "audio"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
       "stepfun/step-3.7-flash": {
         "id": "stepfun/step-3.7-flash",
         "name": "Step 3.7 Flash",
@@ -194578,31 +195184,6 @@
           ]
         }
       },
-      "tencent/hy4-preview": {
-        "id": "tencent/hy4-preview",
-        "name": "Hy4 preview",
-        "limit": {
-          "context": 1048576,
-          "input": 983040,
-          "output": 262144
-        },
-        "cost": {
-          "input": 0.834,
-          "output": 2.501,
-          "cache_read": 0.042
-        },
-        "status": "deprecated",
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
       "thedrummer/cydonia-24b-v4.1": {
         "id": "thedrummer/cydonia-24b-v4.1",
         "name": "Cydonia 24B V4.1",
@@ -194704,9 +195285,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.02475,
-          "output": 0.099,
-          "cache_read": 0.01176
+          "input": 0.06,
+          "output": 0.24,
+          "cache_read": 0.012
         },
         "tool_call": true,
         "reasoning": true,
@@ -194728,9 +195309,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.025,
-          "output": 0.1,
-          "cache_read": 0.0025
+          "input": 0.0241,
+          "output": 0.0965,
+          "cache_read": 0.006989
         },
         "tool_call": true,
         "reasoning": true,
@@ -195499,9 +196080,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 1.4,
-          "output": 4.4,
-          "cache_read": 0.26
+          "input": 0.9394,
+          "output": 2.9524,
+          "cache_read": 0.17446
         },
         "tool_call": true,
         "reasoning": true,
@@ -195522,9 +196103,9 @@
           "output": 65535
         },
         "cost": {
-          "input": 0.85,
-          "output": 2.75,
-          "cache_read": 0.085
+          "input": 0.94,
+          "output": 2.95,
+          "cache_read": 0.141
         },
         "tool_call": true,
         "reasoning": true,
@@ -195591,9 +196172,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.0399,
-          "output": 0.0784,
-          "cache_read": 0.03
+          "input": 0.042,
+          "output": 0.184,
+          "cache_read": 0.041
         },
         "tool_call": true,
         "reasoning": true,
@@ -195916,9 +196497,9 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.3,
+          "input": 0.1805,
           "output": 4.4,
-          "cache_read": 0.3
+          "cache_read": 0.18
         },
         "tool_call": true,
         "reasoning": true,
@@ -210072,28 +210653,6 @@
           ]
         }
       },
-      "mistralai/mistral-nemo": {
-        "id": "mistralai/mistral-nemo",
-        "name": "Mistral Nemo",
-        "limit": {
-          "context": 131072,
-          "output": 16384
-        },
-        "cost": {
-          "input": 0.165,
-          "output": 0.17
-        },
-        "tool_call": true,
-        "reasoning": false,
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
       "mistralai/mistral-small-2603": {
         "id": "mistralai/mistral-small-2603",
         "name": "Mistral Small 4",
@@ -210111,28 +210670,6 @@
           "input": [
             "text",
             "image"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "mistralai/mixtral-8x22b-instruct": {
-        "id": "mistralai/mixtral-8x22b-instruct",
-        "name": "Mixtral 8x22B Instruct",
-        "limit": {
-          "context": 65536,
-          "output": 52428
-        },
-        "cost": {
-          "input": 2.2,
-          "output": 6.6
-        },
-        "tool_call": true,
-        "reasoning": false,
-        "modalities": {
-          "input": [
-            "text"
           ],
           "output": [
             "text"
@@ -212184,8 +212721,8 @@
         "id": "doubao-seed-2.0-lite",
         "name": "Doubao Seed 2.0 Lite",
         "limit": {
-          "context": 256000,
-          "input": 224000,
+          "context": 262144,
+          "input": 229376,
           "output": 131072
         },
         "cost": {
@@ -212211,8 +212748,8 @@
         "id": "doubao-seed-2.0-mini",
         "name": "Doubao Seed 2.0 Mini",
         "limit": {
-          "context": 256000,
-          "input": 224000,
+          "context": 262144,
+          "input": 229376,
           "output": 131072
         },
         "cost": {
@@ -212238,9 +212775,9 @@
         "id": "doubao-seed-2.0-pro",
         "name": "Doubao Seed 2.0 Pro",
         "limit": {
-          "context": 256000,
-          "input": 224000,
-          "output": 128000
+          "context": 262144,
+          "input": 229376,
+          "output": 131072
         },
         "cost": {
           "input": 0.46376812,
@@ -219468,8 +220005,7 @@
         "name": "Seed 2.0 Pro",
         "limit": {
           "context": 256000,
-          "input": 224000,
-          "output": 128000
+          "output": 131072
         },
         "cost": {
           "input": 0.5,
@@ -222977,10 +223513,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 9.785,
-          "output": 48.925,
-          "cache_read": 0.9785,
-          "cache_write": 12.23125
+          "input": 8.24,
+          "output": 41.2,
+          "cache_read": 0.824,
+          "cache_write": 10.3
         },
         "tool_call": true,
         "reasoning": true,
@@ -223003,10 +223539,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 9.785,
-          "output": 48.925,
-          "cache_read": 0.244625,
-          "cache_write": 12.23125
+          "input": 8.24,
+          "output": 41.2,
+          "cache_read": 0.206,
+          "cache_write": 10.3
         },
         "tool_call": true,
         "reasoning": true,
@@ -223029,10 +223565,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 7.828,
-          "output": 39.14,
-          "cache_read": 0.1957,
-          "cache_write": 9.785
+          "input": 6.592,
+          "output": 32.96,
+          "cache_read": 0.1648,
+          "cache_write": 8.24
         },
         "tool_call": true,
         "reasoning": true,
@@ -223055,10 +223591,10 @@
           "output": 64000
         },
         "cost": {
-          "input": 0.9785,
-          "output": 4.8925,
-          "cache_read": 0.09785,
-          "cache_write": 1.223125
+          "input": 0.824,
+          "output": 4.12,
+          "cache_read": 0.0824,
+          "cache_write": 1.03
         },
         "tool_call": true,
         "reasoning": true,
@@ -223081,10 +223617,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 0.09785,
-          "output": 0.48925,
-          "cache_read": 0.009785,
-          "cache_write": 0.1223125
+          "input": 0.0824,
+          "output": 0.412,
+          "cache_read": 0.00824,
+          "cache_write": 0.103
         },
         "tool_call": true,
         "reasoning": true,
@@ -223107,10 +223643,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 4.8925,
-          "output": 24.4625,
-          "cache_read": 0.48925,
-          "cache_write": 6.115625
+          "input": 4.12,
+          "output": 20.6,
+          "cache_read": 0.412,
+          "cache_write": 5.15
         },
         "tool_call": true,
         "reasoning": true,
@@ -223133,10 +223669,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 4.8925,
-          "output": 24.4625,
-          "cache_read": 0.48925,
-          "cache_write": 6.115625
+          "input": 4.12,
+          "output": 20.6,
+          "cache_read": 0.412,
+          "cache_write": 5.15
         },
         "tool_call": true,
         "reasoning": true,
@@ -223159,10 +223695,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 4.8925,
-          "output": 24.4625,
-          "cache_read": 0.48925,
-          "cache_write": 6.115625
+          "input": 4.12,
+          "output": 20.6,
+          "cache_read": 0.412,
+          "cache_write": 5.15
         },
         "tool_call": true,
         "reasoning": true,
@@ -223185,10 +223721,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 3.914,
-          "output": 19.57,
-          "cache_read": 0.1957,
-          "cache_write": 4.8925
+          "input": 3.296,
+          "output": 16.48,
+          "cache_read": 0.1648,
+          "cache_write": 4.12
         },
         "tool_call": true,
         "reasoning": true,
@@ -223211,10 +223747,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 2.9355,
-          "output": 14.6775,
-          "cache_read": 0.29355,
-          "cache_write": 3.669375
+          "input": 2.472,
+          "output": 12.36,
+          "cache_read": 0.2472,
+          "cache_write": 3.09
         },
         "tool_call": true,
         "reasoning": true,
@@ -223237,10 +223773,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 1.957,
-          "output": 9.785,
-          "cache_read": 0.1957,
-          "cache_write": 2.44625
+          "input": 1.648,
+          "output": 8.24,
+          "cache_read": 0.1648,
+          "cache_write": 2.06
         },
         "tool_call": true,
         "reasoning": true,
@@ -223263,10 +223799,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 1.957,
-          "output": 9.785,
-          "cache_read": 0.09785,
-          "cache_write": 2.44625
+          "input": 1.648,
+          "output": 8.24,
+          "cache_read": 0.0824,
+          "cache_write": 2.06
         },
         "tool_call": true,
         "reasoning": true,
@@ -223772,9 +224308,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.15,
-          "output": 0.5,
-          "cache_read": 0.03
+          "input": 0.146775,
+          "output": 0.48925,
+          "cache_read": 0.029355
         },
         "tool_call": true,
         "reasoning": true,
@@ -223799,9 +224335,9 @@
           "output": 128000
         },
         "cost": {
-          "input": 2.186175,
-          "output": 13.11705,
-          "cache_read": 0.2186175
+          "input": 2.49775,
+          "output": 14.9865,
+          "cache_read": 0.249775
         },
         "tool_call": true,
         "reasoning": true,
@@ -223825,9 +224361,9 @@
           "output": 128000
         },
         "cost": {
-          "input": 0.38625,
-          "output": 2.3175,
-          "cache_read": 0.038625
+          "input": 0.749325,
+          "output": 4.49595,
+          "cache_read": 0.0749325
         },
         "tool_call": true,
         "reasoning": true,
@@ -223850,9 +224386,9 @@
           "output": 128000
         },
         "cost": {
-          "input": 0.103,
-          "output": 0.64375,
-          "cache_read": 0.0103
+          "input": 0.19982,
+          "output": 1.248875,
+          "cache_read": 0.019982
         },
         "tool_call": true,
         "reasoning": true,
@@ -223875,9 +224411,9 @@
           "output": 128000
         },
         "cost": {
-          "input": 4.37235,
-          "output": 26.2341,
-          "cache_read": 0.437235
+          "input": 4.9955,
+          "output": 29.973,
+          "cache_read": 0.49955
         },
         "tool_call": true,
         "reasoning": true,
@@ -223901,8 +224437,8 @@
           "output": 128000
         },
         "cost": {
-          "input": 26.2341,
-          "output": 157.4046
+          "input": 29.973,
+          "output": 179.838
         },
         "tool_call": true,
         "reasoning": true,
@@ -223926,10 +224462,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 0.1133,
-          "output": 0.6798,
-          "cache_read": 0.01133,
-          "cache_write": 0.141625
+          "input": 0.19982,
+          "output": 1.19892,
+          "cache_read": 0.019982,
+          "cache_write": 0.249775
         },
         "tool_call": true,
         "reasoning": true,
@@ -223953,10 +224489,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 3.502,
-          "output": 17.51,
-          "cache_read": 0.3502,
-          "cache_write": 4.3775
+          "input": 4.9955,
+          "output": 29.973,
+          "cache_read": 0.49955,
+          "cache_write": 6.244375
         },
         "tool_call": true,
         "reasoning": true,
@@ -223980,10 +224516,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 1.751,
-          "output": 10.506,
-          "cache_read": 0.1751,
-          "cache_write": 2.18875
+          "input": 1.9982,
+          "output": 11.9892,
+          "cache_read": 0.19982,
+          "cache_write": 2.49775
         },
         "tool_call": true,
         "reasoning": true,
@@ -224007,10 +224543,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 8.755,
-          "output": 43.775,
-          "cache_read": 0.8755,
-          "cache_write": 10.94375
+          "input": 9.991,
+          "output": 49.955,
+          "cache_read": 0.9991,
+          "cache_write": 12.48875
         },
         "tool_call": true,
         "reasoning": true,
@@ -224034,10 +224570,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 0.08652,
-          "output": 0.4326,
-          "cache_read": 0.008652,
-          "cache_write": 0.10815
+          "input": 0.09991,
+          "output": 0.49955,
+          "cache_read": 0.009991,
+          "cache_write": 0.1248875
         },
         "tool_call": true,
         "reasoning": true,
@@ -224061,10 +224597,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 1.751,
-          "output": 8.755,
-          "cache_read": 0.1751,
-          "cache_write": 2.18875
+          "input": 1.9982,
+          "output": 9.991,
+          "cache_read": 0.19982,
+          "cache_write": 2.49775
         },
         "tool_call": true,
         "reasoning": true,
@@ -224088,10 +224624,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 1.751,
-          "output": 8.755,
-          "cache_read": 0.08755,
-          "cache_write": 2.18875
+          "input": 1.9982,
+          "output": 9.991,
+          "cache_read": 0.09991,
+          "cache_write": 2.49775
         },
         "tool_call": true,
         "reasoning": true,
@@ -224115,10 +224651,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 0.8755,
-          "output": 4.3775,
-          "cache_read": 0.043775,
-          "cache_write": 1.094375
+          "input": 0.9991,
+          "output": 4.9955,
+          "cache_read": 0.049955,
+          "cache_write": 1.248875
         },
         "tool_call": true,
         "reasoning": true,
@@ -224264,9 +224800,9 @@
           "output": 100000
         },
         "cost": {
-          "input": 1.74894,
-          "output": 6.99576,
-          "cache_read": 0.437235
+          "input": 1.9982,
+          "output": 7.9928,
+          "cache_read": 0.49955
         },
         "tool_call": true,
         "reasoning": true,
@@ -224289,9 +224825,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.2993592,
-          "output": 1.995728,
-          "cache_read": 0.02993592
+          "input": 0.29355,
+          "output": 1.957,
+          "cache_read": 0.029355
         },
         "tool_call": true,
         "reasoning": true,
@@ -238012,6 +238548,52 @@
           ]
         }
       },
+      "Qwen/Qwen4-35B-A3B": {
+        "id": "Qwen/Qwen4-35B-A3B",
+        "name": "Qwen4 35B-A3B",
+        "limit": {
+          "context": 65536,
+          "output": 65536
+        },
+        "cost": {
+          "input": 0.12,
+          "output": 0.96,
+          "cache_read": 0.012
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "Qwen/Qwen4-35B-A3B:peft:262144": {
+        "id": "Qwen/Qwen4-35B-A3B:peft:262144",
+        "name": "Qwen4 35B-A3B",
+        "limit": {
+          "context": 262144,
+          "output": 262144
+        },
+        "cost": {
+          "input": 0.12,
+          "output": 0.96,
+          "cache_read": 0.012
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "deepseek-ai/DeepSeek-V4.1-Flash-1017:peft:262144": {
         "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017:peft:262144",
         "name": "DeepSeek V4.1 Flash 1017",
@@ -249641,7 +250223,7 @@
         "name": "Titan Text Embeddings V2",
         "limit": {
           "context": 8192,
-          "output": 0
+          "output": 1024
         },
         "type": "embedding",
         "tool_call": false,
@@ -250530,7 +251112,7 @@
         "name": "Seed 2.1 Turbo",
         "limit": {
           "context": 262144,
-          "output": 256000
+          "output": 262144
         },
         "cost": {
           "input": 0.5,
@@ -252174,6 +252756,32 @@
           ]
         }
       },
+      "google/gemini-nano-banana-3": {
+        "id": "google/gemini-nano-banana-3",
+        "name": "Gemini Nano Banana 3",
+        "limit": {
+          "context": 131072,
+          "output": 65536
+        },
+        "cost": {
+          "input": 1.5,
+          "output": 7.5,
+          "cache_read": 0.15
+        },
+        "type": "image",
+        "tool_call": false,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text",
+            "image"
+          ]
+        }
+      },
       "google/gemini-omni-1.2-flash": {
         "id": "google/gemini-omni-1.2-flash",
         "name": "Gemini Omni 1.2 Flash",
@@ -253101,6 +253709,30 @@
           "input": 0.1,
           "output": 0.5,
           "cache_read": 0.004
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "meta/muse-ember-1.1": {
+        "id": "meta/muse-ember-1.1",
+        "name": "Muse Ember 1.1",
+        "limit": {
+          "context": 1048576,
+          "output": 524288
+        },
+        "cost": {
+          "input": 0,
+          "output": 0
         },
         "tool_call": true,
         "reasoning": true,
@@ -257775,30 +258407,6 @@
           ]
         }
       },
-      "stealth/tinsel-alpha": {
-        "id": "stealth/tinsel-alpha",
-        "name": "Tinsel Alpha",
-        "limit": {
-          "context": 1048576,
-          "output": 1048576
-        },
-        "cost": {
-          "input": 0,
-          "output": 0
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
       "stepfun/step-3.7-flash": {
         "id": "stepfun/step-3.7-flash",
         "name": "Step 3.7 Flash",
@@ -260449,8 +261057,9 @@
         "id": "deepseek-v4-flash-ga-260731",
         "name": "DeepSeek V4 Flash 0731",
         "limit": {
-          "context": 1000000,
-          "output": 384000
+          "context": 1048576,
+          "input": 1048576,
+          "output": 393216
         },
         "cost": {
           "input": 0.4453,
@@ -260472,8 +261081,9 @@
         "id": "deepseek-v4-pro-ga-260813",
         "name": "DeepSeek V4 Pro 0813",
         "limit": {
-          "context": 1000000,
-          "output": 384000
+          "context": 1048576,
+          "input": 1048576,
+          "output": 393216
         },
         "cost": {
           "input": 1.3359,
@@ -260495,8 +261105,8 @@
         "id": "doubao-seed-2-0-lite-260428",
         "name": "Seed 2.0 Lite",
         "limit": {
-          "context": 256000,
-          "input": 224000,
+          "context": 262144,
+          "input": 229376,
           "output": 131072
         },
         "cost": {
@@ -260524,8 +261134,8 @@
         "id": "doubao-seed-2-0-mini-260428",
         "name": "Seed 2.0 Mini",
         "limit": {
-          "context": 256000,
-          "input": 224000,
+          "context": 262144,
+          "input": 229376,
           "output": 131072
         },
         "cost": {
@@ -260553,9 +261163,9 @@
         "id": "doubao-seed-2-0-pro-260215",
         "name": "Seed 2.0 Pro",
         "limit": {
-          "context": 256000,
-          "input": 224000,
-          "output": 128000
+          "context": 262144,
+          "input": 229376,
+          "output": 131072
         },
         "cost": {
           "input": 0.47499,
@@ -260664,8 +261274,8 @@
         "id": "doubao-seed-2-1-turbo-260628",
         "name": "Seed 2.1 Turbo",
         "limit": {
-          "context": 256000,
-          "output": 256000
+          "context": 262144,
+          "output": 262144
         },
         "cost": {
           "input": 0.4453,
@@ -260767,7 +261377,8 @@
         "id": "glm-5-2-260617",
         "name": "GLM-5.2",
         "limit": {
-          "context": 1000000,
+          "context": 1048576,
+          "input": 1048576,
           "output": 131072
         },
         "cost": {
@@ -260790,7 +261401,8 @@
         "id": "glm-5-3-flash-260828",
         "name": "GLM-5.3-Flash",
         "limit": {
-          "context": 1000000,
+          "context": 1048576,
+          "input": 1048576,
           "output": 131072
         },
         "cost": {
@@ -260816,7 +261428,8 @@
         "id": "glm-5-4-261123",
         "name": "GLM-5.4",
         "limit": {
-          "context": 1000000,
+          "context": 1048576,
+          "input": 1048576,
           "output": 131072
         },
         "cost": {
@@ -260997,8 +261610,8 @@
         "id": "doubao-seed-2.0-mini",
         "name": "Seed 2.0 Mini",
         "limit": {
-          "context": 256000,
-          "input": 224000,
+          "context": 262144,
+          "input": 229376,
           "output": 131072
         },
         "cost": {
@@ -263514,7 +264127,7 @@
   },
   "xai": {
     "id": "xai",
-    "name": "xAI",
+    "name": "SpaceXSI",
     "npm": "@ai-sdk/xai",
     "models_url": "https://api.x.ai/v1/models",
     "api_key_url": "https://console.x.ai/",
@@ -264022,6 +264635,32 @@
             "text"
           ]
         }
+      },
+      "mimo-v2.6-pro-ultraspeed": {
+        "id": "mimo-v2.6-pro-ultraspeed",
+        "name": "MiMo-V2.6-Pro-UltraSpeed",
+        "limit": {
+          "context": 1048576,
+          "output": 131072
+        },
+        "cost": {
+          "input": 0,
+          "output": 0,
+          "cache_read": 0
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       }
     }
   },
@@ -264206,6 +264845,32 @@
       "mimo-v2.6-pro": {
         "id": "mimo-v2.6-pro",
         "name": "MiMo-V2.6-Pro",
+        "limit": {
+          "context": 1048576,
+          "output": 131072
+        },
+        "cost": {
+          "input": 0,
+          "output": 0,
+          "cache_read": 0
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "mimo-v2.6-pro-ultraspeed": {
+        "id": "mimo-v2.6-pro-ultraspeed",
+        "name": "MiMo-V2.6-Pro-UltraSpeed",
         "limit": {
           "context": 1048576,
           "output": 131072
@@ -266813,8 +267478,8 @@
         "id": "bytedance/doubao-seed-2.0-lite",
         "name": "Doubao-Seed-2.0-lite",
         "limit": {
-          "context": 256000,
-          "input": 224000,
+          "context": 262144,
+          "input": 229376,
           "output": 131072
         },
         "cost": {
@@ -266840,8 +267505,8 @@
         "id": "bytedance/doubao-seed-2.0-mini",
         "name": "Doubao-Seed-2.0-mini",
         "limit": {
-          "context": 256000,
-          "input": 224000,
+          "context": 262144,
+          "input": 229376,
           "output": 131072
         },
         "cost": {
@@ -266867,8 +267532,8 @@
         "id": "bytedance/doubao-seed-2.0-pro",
         "name": "Doubao-Seed-2.0-pro",
         "limit": {
-          "context": 256000,
-          "input": 224000,
+          "context": 262144,
+          "input": 229376,
           "output": 32000
         },
         "cost": {
@@ -268232,8 +268897,8 @@
         "id": "volcengine/doubao-seed-2.0-lite",
         "name": "Doubao-Seed-2.0-lite",
         "limit": {
-          "context": 256000,
-          "input": 224000,
+          "context": 262144,
+          "input": 229376,
           "output": 64000
         },
         "cost": {
@@ -268261,8 +268926,8 @@
         "id": "volcengine/doubao-seed-2.0-mini",
         "name": "Doubao-Seed-2.0-mini",
         "limit": {
-          "context": 256000,
-          "input": 224000,
+          "context": 262144,
+          "input": 229376,
           "output": 64000
         },
         "cost": {
@@ -268290,8 +268955,8 @@
         "id": "volcengine/doubao-seed-2.0-pro",
         "name": "Doubao-Seed-2.0-pro",
         "limit": {
-          "context": 256000,
-          "input": 224000,
+          "context": 262144,
+          "input": 229376,
           "output": 64000
         },
         "cost": {

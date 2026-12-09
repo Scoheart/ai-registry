@@ -5288,8 +5288,21 @@
   "inference-sh": {
     "id": "inference-sh",
     "name": "inference.sh",
-    "api": "https://api.inference.sh",
-    "homepage": "https://inference.sh/pricing"
+    "api": "https://api.inference.sh/models/openai",
+    "homepage": "https://inference.sh/pricing",
+    "doc": "https://inference.sh/docs/api/rest/openai",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.inference.sh/models/openai",
+        "auth_required": true
+      }
+    ],
+    "models": {
+      "anthropic/claude-sonnet-5-5": {
+        "name": "Claude Sonnet 5.5"
+      }
+    }
   },
   "inferenceapis": {
     "_existing_only": true,

@@ -97297,6 +97297,45 @@
       }
     }
   },
+  "inferspeed": {
+    "id": "inferspeed",
+    "name": "InferSpeed",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://api.inferspeed.ai/v1",
+    "models_url": "https://api.inferspeed.ai/v1/models",
+    "api_key_url": "https://inferspeed.ai/developers.md",
+    "doc": "https://inferspeed.ai/developers.md",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.inferspeed.ai/v1",
+        "auth_required": true
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "MiniMax-M3": {
+        "id": "MiniMax-M3",
+        "name": "MiniMax M3"
+      },
+      "glm-5.3": {
+        "id": "glm-5.3",
+        "name": "GLM 5.3",
+        "reasoning": true
+      },
+      "glm-5.3-flash": {
+        "id": "glm-5.3-flash",
+        "name": "GLM 5.3 Flash"
+      },
+      "kimi-k3": {
+        "id": "kimi-k3",
+        "name": "Kimi K3",
+        "reasoning": true
+      }
+    }
+  },
   "inferx": {
     "id": "inferx",
     "name": "InferX",
@@ -206435,6 +206474,35 @@
       "gpt-5.5": {
         "id": "gpt-5.5",
         "name": "gpt-5.5"
+      }
+    }
+  },
+  "podstack": {
+    "id": "podstack",
+    "name": "Podstack",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://podstack.ai/api/v1",
+    "models_url": "https://podstack.ai/api/v1/models",
+    "api_key_url": "https://docs.podstack.ai/docs/inference/",
+    "doc": "https://docs.podstack.ai/docs/inference/",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://podstack.ai/api/v1",
+        "auth_required": true
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "podstack/flux-3": {
+        "id": "podstack/flux-3",
+        "name": "FLUX 3"
+      },
+      "podstack/kimi-k3": {
+        "id": "podstack/kimi-k3",
+        "name": "Kimi K3"
       }
     }
   },

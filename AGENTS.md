@@ -11,6 +11,7 @@ This independent repository publishes shared model and MCP catalogs for AI Gatew
 
 ## Verify changes
 
+- Run `npm run lint` on every provider or model change before committing. Use the documented upstream model ID as the map key and keep verification links in the commit body.
 - Use Node.js 24.11.0 or newer and install with `npm ci --ignore-scripts`. Run `npm test` before handing off changes that affect catalog output.
 - To verify output without replacing the checked-in snapshot, run `npm run build -- --output /tmp/model-providers.json`. Add `--source <file>` to use a local Models.dev input for an offline build.
 - Review generated output for public data only. Use credential-free fixtures and keep API keys, access tokens, and secret-bearing URL parameters outside the catalog and logs.

@@ -1,0 +1,45 @@
+import { z } from 'zod';
+import { parseOverlayInput, type CatalogOverlayMap } from './compile.ts';
+import { lintModelOverlay } from './model-lint.ts';
+import { publicPageUrl } from './public-catalog.ts';
+
+const submission = z.strictObject({
+  provider_id: z.string().regex(/^[a-z0-9][a-z0-9._-]*$/).max(100),
+  sources: z.array(z.string().max(2048)).min(1).max(8),
+  patch: z.record(z.string(), z.unknown()),
+});
+
+export function prepareModelSubmission(original: string, input: unknown) {
+  const parsed = submission.safeParse(input);
+  if (!parsed.success) throw new Error('Expected a provider ID, public source URLs and one provider patch.');
+  const { provider_id: id, sources, patch } = parsed.data;
+  for (const source of sources) {
+    const url = URL.parse(source);
+    if (!url || url.search || !publicPageUrl(source.split('#')[0])) {
+      throw new Error('Source links must be public HTTPS official documentation URLs without query data.');
+    }
+  }
+  // Apply only to the named provider. Validate its exact fields along with the complete overlay before writing.
+  const updates = parseOverlayInput({ [id]: patch })[id];
+  if (updates._disabled || Object.values(updates.models ?? {}).some(model => model._disabled)) {
+    throw new Error('Provider submissions add or update records. Handle exclusions as reviewed catalog edits.');
+  }
+  lintModelOverlay(original);
+  const existing = JSON.parse(original) as CatalogOverlayMap;
+  const prior = existing[id];
+  const models = { ...prior?.models };
+  for (const [modelId, update] of Object.entries(updates.models ?? {})) {
+    const model = models[modelId];
+    models[modelId] = { ...model, ...update };
+    for (const field of ['limit', 'cost'] as const) {
+      const value = update[field];
+      if (value) models[modelId][field] = { ...model?.[field], ...value };
+    }
+  }
+  const merged = { ...existing, [id]: {
+    ...prior, ...updates, ...(prior?.models || updates.models ? { models } : {}),
+  } };
+  const overlay = JSON.stringify(merged, null, 2) + '\n';
+  lintModelOverlay(overlay);
+  return { id, overlay, sources: [...new Set(sources)] };
+}

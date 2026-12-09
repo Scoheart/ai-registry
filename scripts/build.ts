@@ -3,6 +3,7 @@ import { access, mkdir, readdir, readFile, unlink, writeFile } from 'node:fs/pro
 import { fileURLToPath } from 'node:url';
 import { join, resolve } from 'node:path';
 import { parseArgs } from 'node:util';
+import { lintModelOverlay } from '../src/model-lint.ts';
 import { compilePublicCatalog } from '../src/public-catalog.ts';
 import { writeMcpSnapshots, writeSnapshot } from './snapshots.ts';
 
@@ -22,7 +23,7 @@ async function readPrimary() {
 
 const [primary, overlayProviders] = await Promise.all([
   readPrimary(),
-  readFile(join(root, 'overlay-providers.json'), 'utf8').then(JSON.parse),
+  readFile(join(root, 'overlay-providers.json'), 'utf8').then(lintModelOverlay),
 ]);
 const catalog = compilePublicCatalog(primary, overlayProviders);
 

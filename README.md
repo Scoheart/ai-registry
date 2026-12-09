@@ -41,6 +41,8 @@ Edit `overlay-providers.json` using the canonical provider ID. Use the documente
 
 The snapshot can include public API routes, model-list and documentation URLs, model capabilities, limits, and prices. Local endpoint templates use a null base URL in the published directory. Store API keys, private endpoints, and account settings in the consuming application. Arca bundles a checksum-verified projection for desktop, CLI, web, and iOS. Keep offer and eligibility details specific to Free in the Free repository.
 
+Run `npm run lint` before committing model catalog changes. It validates all overlay entries, reports duplicate keys and invalid fields, and checks referenced source icons. The model build runs the same input checks. Keep official API and model evidence in the commit description. For an automated submission, pass a JSON document with `provider_id`, official `sources`, and a provider `patch` to `npm run catalog:submit` on stdin from a clean worktree. The command validates and commits only the overlay, retaining unrelated providers and model fields.
+
 ## Update an MCP server
 
 Edit [`data/mcps/servers.json`](https://github.com/Scoheart/ai-registry/edit/main/data/mcps/servers.json). Each item in `servers` has a standard `server` descriptor. The build validates it against the [pinned MCP server.json Schema](./src/mcp-server.schema.json) and adds the total to `metadata.count`. The resulting static file has the same JSON shape as a complete `GET /v0.1/servers` response. [Generic Registry API Specification](https://github.com/modelcontextprotocol/registry/blob/main/docs/reference/api/generic-registry-api.md)
@@ -58,6 +60,7 @@ Use Node.js 24.11.0 or newer.
 
 ```sh
 npm ci --ignore-scripts
+npm run lint
 npm run build
 npm test
 ```

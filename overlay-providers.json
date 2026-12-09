@@ -14182,5 +14182,23 @@
         "name": "Kimi K3"
       }
     }
+  },
+  "grafilab": {
+    "name": "Grafilab",
+    "api": "https://llm.grafilab.ai/v1",
+    "models_url": "https://llm.grafilab.ai/v1/models",
+    "doc": "https://docs.grafilab.ai/models/quickstart/",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://llm.grafilab.ai/v1",
+        "auth_required": true
+      }
+    ],
+    "models": {
+      "grafilab/qwen3.6-flash": {
+        "name": "Qwen3.6 Flash"
+      }
+    }
   }
 }

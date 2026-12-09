@@ -14210,5 +14210,22 @@
         "name": "Qwen3.6 Flash"
       }
     }
+  },
+  "modelmax": {
+    "name": "ModelMax",
+    "api": "https://api.modelmax.io/v1",
+    "doc": "https://www.modelmax.io/docs/api-reference/chat-completions",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.modelmax.io/v1",
+        "auth_required": true
+      }
+    ],
+    "models": {
+      "gemini-3-flash-preview": {
+        "name": "gemini-3-flash-preview"
+      }
+    }
   }
 }

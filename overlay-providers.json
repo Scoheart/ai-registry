@@ -14012,5 +14012,23 @@
         "name": "Qwen3.6-35B-A3B"
       }
     }
+  },
+  "dos-ai": {
+    "name": "DOS AI",
+    "api": "https://api.dos.ai/v1",
+    "doc": "https://dos.ai/models/dos",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.dos.ai/v1",
+        "auth_required": true
+      }
+    ],
+    "models": {
+      "dos": {
+        "name": "DOS",
+        "tool_call": true
+      }
+    }
   }
 }

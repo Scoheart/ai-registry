@@ -13922,5 +13922,24 @@
         "name": "zyphra/ZAYA1-8B"
       }
     }
+  },
+  "beavernet": {
+    "id": "beavernet",
+    "name": "BeaverNet",
+    "api": "https://net.beaverai.org/v1",
+    "models_url": "https://net.beaverai.org/v1/models",
+    "doc": "https://net.beaverai.org/docs/consumers/quickstart",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://net.beaverai.org/v1",
+        "auth_required": false
+      }
+    ],
+    "models": {
+      "Cgg507/cydonia-24b": {
+        "name": "Cydonia 24B"
+      }
+    }
   }
 }

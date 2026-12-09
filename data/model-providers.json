@@ -150032,6 +150032,31 @@
       }
     }
   },
+  "modelmax": {
+    "id": "modelmax",
+    "name": "ModelMax",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://api.modelmax.io/v1",
+    "models_url": "https://api.modelmax.io/v1/models",
+    "api_key_url": "https://www.modelmax.io/docs/api-reference/chat-completions",
+    "doc": "https://www.modelmax.io/docs/api-reference/chat-completions",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.modelmax.io/v1",
+        "auth_required": true
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "gemini-3-flash-preview": {
+        "id": "gemini-3-flash-preview",
+        "name": "gemini-3-flash-preview"
+      }
+    }
+  },
   "modelrush-ai": {
     "id": "modelrush-ai",
     "name": "modelrush.ai",

@@ -85160,6 +85160,31 @@
       }
     }
   },
+  "grafilab": {
+    "id": "grafilab",
+    "name": "Grafilab",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://llm.grafilab.ai/v1",
+    "models_url": "https://llm.grafilab.ai/v1/models",
+    "api_key_url": "https://docs.grafilab.ai/models/quickstart/",
+    "doc": "https://docs.grafilab.ai/models/quickstart/",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://llm.grafilab.ai/v1",
+        "auth_required": true
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "grafilab/qwen3.6-flash": {
+        "id": "grafilab/qwen3.6-flash",
+        "name": "Qwen3.6 Flash"
+      }
+    }
+  },
   "graphn": {
     "id": "graphn",
     "name": "GraphN",
@@ -182389,6 +182414,30 @@
         "limit": {
           "context": 262144,
           "output": 65536
+        },
+        "cost": {
+          "input": 0,
+          "output": 0,
+          "cache_read": 0
+        },
+        "status": "deprecated",
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "flint-v1.1-free": {
+        "id": "flint-v1.1-free",
+        "name": "Flint 1.1 Free",
+        "limit": {
+          "context": 262144,
+          "output": 262144
         },
         "cost": {
           "input": 0,

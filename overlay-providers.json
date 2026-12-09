@@ -13338,8 +13338,18 @@
     "models": {
       "deepseek-v4.1-flash-1017": {
         "name": "deepseek-v4.1-flash-1017"
+      },
+      "deepseek-v4.1-flash-1017:free": {
+        "name": "DeepSeek V4.1 Flash 1017 (free)",
+        "tool_call": true,
+        "reasoning": true
+      },
+      "qwen3.8-flash-next:free": {
+        "name": "Qwen 3.8 Flash Next (free)"
       }
-    }
+    },
+    "api": "https://api.vultrinference.com/v1",
+    "models_url": "https://api.vultrinference.com/v1/models"
   },
   "wafer.ai": {
     "_existing_only": true,

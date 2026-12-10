@@ -96940,6 +96940,39 @@
       }
     }
   },
+  "inference.net": {
+    "id": "inference.net",
+    "name": "Inference.net",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://api.inference.net/v1",
+    "models_url": "https://api.inference.net/v1/models",
+    "api_key_url": "https://docs.inference.net/api/api-quickstart",
+    "doc": "https://docs.inference.net/api/api-quickstart",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.inference.net/v1",
+        "auth_required": true
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "deepseek-v4.1-flash-1017": {
+        "id": "deepseek-v4.1-flash-1017",
+        "name": "deepseek-v4.1-flash-1017"
+      },
+      "glm-5.3": {
+        "id": "glm-5.3",
+        "name": "glm-5.3"
+      },
+      "moonshotai/kimi-k3.1-pro": {
+        "id": "moonshotai/kimi-k3.1-pro",
+        "name": "moonshotai/kimi-k3.1-pro"
+      }
+    }
+  },
   "inferenceapis": {
     "id": "inferenceapis",
     "name": "Inference APIs",

@@ -14339,5 +14339,29 @@
         "name": "DeepSeek V3.2"
       }
     }
+  },
+  "critique": {
+    "name": "Critique",
+    "api": "https://critique.sh/api/v1",
+    "models_url": "https://critique.sh/api/v1/models",
+    "doc": "https://www.critique.sh/inference-api",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://critique.sh/api/v1",
+        "auth_required": true
+      }
+    ],
+    "models": {
+      "deepseek/deepseek-v4-flash-0731": {
+        "name": "DeepSeek V4 Flash 0731"
+      },
+      "poolside/laguna-s-2.1": {
+        "name": "Laguna S 2.1"
+      },
+      "qwen/qwen3.8-flash": {
+        "name": "Qwen3.8 Flash"
+      }
+    }
   }
 }

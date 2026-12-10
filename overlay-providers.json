@@ -14263,5 +14263,23 @@
         "name": "GPT-OSS 120B"
       }
     }
+  },
+  "op-inference": {
+    "name": "OP Inference",
+    "api": "https://api.opinference.com/v1",
+    "models_url": "https://api.opinference.com/v1/models",
+    "doc": "https://docs.opinference.com/docs/quickstart",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.opinference.com/v1",
+        "auth_required": true
+      }
+    ],
+    "models": {
+      "openai/gpt-oss-120b": {
+        "name": "GPT-OSS 120B"
+      }
+    }
   }
 }

@@ -2245,7 +2245,25 @@
     "id": "broadnet",
     "name": "broadnet.ai",
     "api": "https://inference.broadnet.ai/v1",
-    "homepage": "https://broadnet.ai"
+    "homepage": "https://broadnet.ai",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://inference.broadnet.ai/v1",
+        "auth_required": true
+      }
+    ],
+    "models": {
+      "broadnet/gemma-4-26b-a4b": {
+        "name": "Gemma 4 VL 26B"
+      },
+      "broadnet/glm-5.3": {
+        "name": "GLM 5.3"
+      },
+      "broadnet/qwen3.8-27b": {
+        "name": "Qwen3.8 27B"
+      }
+    }
   },
   "bumo": {
     "_existing_only": true,

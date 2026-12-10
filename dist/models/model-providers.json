@@ -103074,6 +103074,32 @@
           ]
         }
       },
+      "mimo-v2-6-flash": {
+        "id": "mimo-v2-6-flash",
+        "name": "MiMo-V2.6-Flash",
+        "limit": {
+          "context": 1048576,
+          "output": 131072
+        },
+        "cost": {
+          "input": 0.1714,
+          "output": 0.3429,
+          "cache_read": 0.004
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "minimax-m2-7": {
         "id": "minimax-m2-7",
         "name": "MiniMax-M2.7",
@@ -103230,6 +103256,30 @@
           "input": 0.0429,
           "output": 0.1571,
           "cache_read": 0.0014
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "image",
+            "pdf",
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "muse-ember-1-1:free": {
+        "id": "muse-ember-1-1:free",
+        "name": "Muse Ember 1.1",
+        "limit": {
+          "context": 1048576,
+          "output": 524288
+        },
+        "cost": {
+          "input": 0,
+          "output": 0
         },
         "tool_call": true,
         "reasoning": true,
@@ -215034,7 +215084,22 @@
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "ReOpenly/Qwen3-Embedding-0.6B": {
+        "id": "ReOpenly/Qwen3-Embedding-0.6B",
+        "name": "Qwen3 Embedding 0.6B",
+        "type": "embedding"
+      },
+      "ReOpenly/Qwen3-Embedding-4B": {
+        "id": "ReOpenly/Qwen3-Embedding-4B",
+        "name": "Qwen3 Embedding 4B",
+        "type": "embedding"
+      },
+      "ReOpenly/Qwen3.5-9B": {
+        "id": "ReOpenly/Qwen3.5-9B",
+        "name": "Qwen3.5 9B"
+      }
+    }
   },
   "replicate": {
     "id": "replicate",

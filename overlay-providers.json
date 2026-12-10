@@ -14542,5 +14542,22 @@
         "name": "Qwen3.8 Flash"
       }
     }
+  },
+  "vikasit-ai": {
+    "name": "Vikasit AI",
+    "api": "https://api.vikasit.ai/v1",
+    "doc": "https://vikasit.ai/inference",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.vikasit.ai/v1",
+        "auth_required": true
+      }
+    ],
+    "models": {
+      "vikasit-nova": {
+        "name": "Vikasit Nova"
+      }
+    }
   }
 }

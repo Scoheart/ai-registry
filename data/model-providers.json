@@ -77490,6 +77490,31 @@
     ],
     "models": {}
   },
+  "flexai": {
+    "id": "flexai",
+    "name": "FlexAI",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://api.flex.ai/v1",
+    "models_url": "https://api.flex.ai/v1/models",
+    "api_key_url": "https://docs.flex.ai/inference-api/overview",
+    "doc": "https://docs.flex.ai/inference-api/overview",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.flex.ai/v1",
+        "auth_required": true
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "Llama-3.3-70B-Instruct-FP8": {
+        "id": "Llama-3.3-70B-Instruct-FP8",
+        "name": "Llama 3.3 70B Instruct FP8"
+      }
+    }
+  },
   "flock": {
     "id": "flock",
     "name": "FLock API Platform",

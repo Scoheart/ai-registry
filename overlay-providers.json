@@ -14515,5 +14515,23 @@
         "name": "Solar Mini 4.5 (Preview)"
       }
     }
+  },
+  "gpu.ai": {
+    "name": "GPU.ai",
+    "api": "https://api.gpu.ai/v1",
+    "models_url": "https://api.gpu.ai/v1/models",
+    "doc": "https://install.gpu.ai/docs/api/inference",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.gpu.ai/v1",
+        "auth_required": true
+      }
+    ],
+    "models": {
+      "gpuai/qwen3.8-flash": {
+        "name": "Qwen3.8 Flash"
+      }
+    }
   }
 }

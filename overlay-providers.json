@@ -4794,7 +4794,15 @@
   },
   "hetzner": {
     "_existing_only": true,
-    "icon": "hetzner-experiments.png"
+    "icon": "hetzner-experiments.png",
+    "name": "Hetzner",
+    "api": "https://inference.hetzner.com/v1",
+    "models": {
+      "BAAI/bge-m3": {
+        "name": "BGE M3",
+        "type": "embedding"
+      }
+    }
   },
   "hetzner-experiments": {
     "id": "hetzner-experiments",

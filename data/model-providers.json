@@ -54572,6 +54572,39 @@
     ],
     "models": {}
   },
+  "critique": {
+    "id": "critique",
+    "name": "Critique",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://critique.sh/api/v1",
+    "models_url": "https://critique.sh/api/v1/models",
+    "api_key_url": "https://www.critique.sh/inference-api",
+    "doc": "https://www.critique.sh/inference-api",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://critique.sh/api/v1",
+        "auth_required": true
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "deepseek/deepseek-v4-flash-0731": {
+        "id": "deepseek/deepseek-v4-flash-0731",
+        "name": "DeepSeek V4 Flash 0731"
+      },
+      "poolside/laguna-s-2.1": {
+        "id": "poolside/laguna-s-2.1",
+        "name": "Laguna S 2.1"
+      },
+      "qwen/qwen3.8-flash": {
+        "id": "qwen/qwen3.8-flash",
+        "name": "Qwen3.8 Flash"
+      }
+    }
+  },
   "crossmodel": {
     "id": "crossmodel",
     "name": "CrossModel",

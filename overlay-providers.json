@@ -14660,5 +14660,29 @@
         "name": "Vikasit Nova"
       }
     }
+  },
+  "inference.net": {
+    "name": "Inference.net",
+    "api": "https://api.inference.net/v1",
+    "models_url": "https://api.inference.net/v1/models",
+    "doc": "https://docs.inference.net/api/api-quickstart",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.inference.net/v1",
+        "auth_required": true
+      }
+    ],
+    "models": {
+      "deepseek-v4.1-flash-1017": {
+        "name": "deepseek-v4.1-flash-1017"
+      },
+      "glm-5.3": {
+        "name": "glm-5.3"
+      },
+      "moonshotai/kimi-k3.1-pro": {
+        "name": "moonshotai/kimi-k3.1-pro"
+      }
+    }
   }
 }

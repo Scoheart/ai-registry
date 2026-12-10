@@ -199370,6 +199370,33 @@
     ],
     "models": {}
   },
+  "orca-router": {
+    "id": "orca-router",
+    "name": "OrcaRouter",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://api.orcarouter.ai/v1",
+    "models_url": "https://api.orcarouter.ai/v1/models",
+    "api_key_url": "https://docs.orcarouter.ai/compatibility/openai-sdk",
+    "doc": "https://docs.orcarouter.ai/compatibility/openai-sdk",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.orcarouter.ai/v1",
+        "auth_required": true
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "deepseek/deepseek-v4.1-flash-free": {
+        "id": "deepseek/deepseek-v4.1-flash-free",
+        "name": "DeepSeek V4.1 Flash (Free)",
+        "tool_call": true,
+        "reasoning": true
+      }
+    }
+  },
   "orcarouter": {
     "id": "orcarouter",
     "name": "OrcaRouter",

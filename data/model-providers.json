@@ -89094,6 +89094,11 @@
           ]
         }
       },
+      "BAAI/bge-m3": {
+        "id": "BAAI/bge-m3",
+        "name": "BGE M3",
+        "type": "embedding"
+      },
       "zai-org/GLM-5.3": {
         "id": "zai-org/GLM-5.3",
         "name": "GLM-5.3",
@@ -170211,6 +170216,35 @@
             "text"
           ]
         }
+      }
+    }
+  },
+  "nebula-block": {
+    "id": "nebula-block",
+    "name": "Nebula Block",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://inference.nebulablock.com/v1",
+    "models_url": "https://inference.nebulablock.com/v1/models",
+    "api_key_url": "https://docs.nebulablock.com/products/serverless-inference/text-generation",
+    "doc": "https://docs.nebulablock.com/products/serverless-inference/text-generation",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://inference.nebulablock.com/v1",
+        "auth_required": true
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "deepseek-ai/DeepSeek-V3.2": {
+        "id": "deepseek-ai/DeepSeek-V3.2",
+        "name": "DeepSeek V3.2"
+      },
+      "meta-llama/Llama-3.3-70B-Instruct": {
+        "id": "meta-llama/Llama-3.3-70B-Instruct",
+        "name": "Llama 3.3 70B Instruct"
       }
     }
   },

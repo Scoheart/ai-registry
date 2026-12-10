@@ -5552,7 +5552,16 @@
     "api_key_url": "https://cloud.infini-ai.com/iam/secret/key",
     "doc": "https://docs.infini-ai.com/gen-studio/api/get-started/",
     "icon": "infini-ai.ico",
-    "models": {}
+    "models": {
+      "bge-m3": {
+        "name": "BGE M3",
+        "type": "embedding"
+      },
+      "bge-reranker-v2-m3": {
+        "name": "BGE Reranker v2 M3",
+        "type": "rerank"
+      }
+    }
   },
   "infomaniak": {
     "_existing_only": true,

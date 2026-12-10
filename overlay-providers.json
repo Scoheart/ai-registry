@@ -6678,7 +6678,16 @@
   "llmtr": {
     "_existing_only": true,
     "api_key_url": "https://llmtr.com/dashboard/api-keys",
-    "icon": "llmtr.png"
+    "icon": "llmtr.png",
+    "api": "https://llmtr.com/v1",
+    "models": {
+      "moonshot/kimi-k3.1-pro": {
+        "name": "Kimi K3.1 Pro"
+      },
+      "moonshot/kimi-k3.1-pro-free": {
+        "name": "Kimi K3.1 Pro (Free)"
+      }
+    }
   },
   "lmstudio": {
     "_existing_only": true,

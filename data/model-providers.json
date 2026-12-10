@@ -96479,26 +96479,13 @@
     "api": "https://api.inferbase.ai/v1",
     "models_url": "https://api.inferbase.ai/v1/models",
     "api_key_url": "https://inferbase.ai/register",
-    "doc": "https://inferbase.ai/docs/api",
+    "doc": "https://raw.githubusercontent.com/nejib1/Free-LLM/main/skills/free-llm-apis/SKILL.md",
     "icon": "inferbase.png",
     "connections": [
       {
         "protocol": "openai-compatible",
         "base_url": "https://api.inferbase.ai/v1",
-        "auth_required": true,
-        "catalog_pricing": false
-      },
-      {
-        "protocol": "openai-responses",
-        "base_url": "https://api.inferbase.ai/v1",
-        "auth_required": true,
-        "catalog_pricing": false
-      },
-      {
-        "protocol": "anthropic",
-        "base_url": "https://api.inferbase.ai/v1",
-        "auth_required": true,
-        "catalog_pricing": false
+        "auth_required": true
       }
     ],
     "sources": [
@@ -96518,13 +96505,25 @@
         "id": "deepseek-v4-1-flash-1017",
         "name": "DeepSeek V4.1 Flash 1017"
       },
+      "deepseek-v4-flash": {
+        "id": "deepseek-v4-flash",
+        "name": "deepseek-v4-flash"
+      },
+      "google-gemma-4-31b-it": {
+        "id": "google-gemma-4-31b-it",
+        "name": "google-gemma-4-31b-it"
+      },
       "moonshot-kimi-k3-1-pro": {
         "id": "moonshot-kimi-k3-1-pro",
         "name": "Kimi K3.1 Pro"
       },
       "openai-gpt-oss-120b": {
         "id": "openai-gpt-oss-120b",
-        "name": "GPT OSS 120B"
+        "name": "openai-gpt-oss-120b"
+      },
+      "qwen3-6-27b": {
+        "id": "qwen3-6-27b",
+        "name": "qwen3-6-27b"
       },
       "zai-glm-5-3-flash": {
         "id": "zai-glm-5-3-flash",

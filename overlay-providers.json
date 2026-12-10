@@ -14464,5 +14464,29 @@
         "name": "DeepSeek V4 Flash"
       }
     }
+  },
+  "anoman-ai": {
+    "name": "Anoman AI",
+    "api": "https://api.anoman.io/v1",
+    "models_url": "https://api.anoman.io/v1/models",
+    "doc": "https://www.anoman.io/docs/endpoints/chat-completions",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.anoman.io/v1",
+        "auth_required": true
+      }
+    ],
+    "models": {
+      "gpt-4o-mini": {
+        "name": "GPT-4o Mini"
+      },
+      "claude-sonnet-4-6": {
+        "name": "Claude Sonnet 4.6"
+      },
+      "solar-mini-4-5": {
+        "name": "Solar Mini 4.5 (Preview)"
+      }
+    }
   }
 }

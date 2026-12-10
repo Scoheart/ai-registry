@@ -13307,7 +13307,29 @@
     "id": "voyage",
     "name": "Voyage AI / MongoDB",
     "homepage": "https://docs.voyageai.com/",
-    "doc": "https://docs.voyageai.com/"
+    "doc": "https://docs.voyageai.com/docs/embeddings",
+    "api": "https://api.voyageai.com/v1",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.voyageai.com/v1",
+        "auth_required": true
+      }
+    ],
+    "models": {
+      "voyage-4": {
+        "name": "Voyage 4",
+        "type": "embedding"
+      },
+      "voyage-4-large": {
+        "name": "Voyage 4 Large",
+        "type": "embedding"
+      },
+      "voyage-4-lite": {
+        "name": "Voyage 4 Lite",
+        "type": "embedding"
+      }
+    }
   },
   "voyslity": {
     "id": "voyslity",

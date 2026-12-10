@@ -260774,6 +260774,31 @@
     ],
     "models": {}
   },
+  "vikasit-ai": {
+    "id": "vikasit-ai",
+    "name": "Vikasit AI",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://api.vikasit.ai/v1",
+    "models_url": "https://api.vikasit.ai/v1/models",
+    "api_key_url": "https://vikasit.ai/inference",
+    "doc": "https://vikasit.ai/inference",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.vikasit.ai/v1",
+        "auth_required": true
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "vikasit-nova": {
+        "id": "vikasit-nova",
+        "name": "Vikasit Nova"
+      }
+    }
+  },
   "vikey": {
     "id": "vikey",
     "name": "Vikey",

@@ -2780,6 +2780,25 @@
     "icon": "codecraft.png",
     "models": {}
   },
+  "coderouter": {
+    "id": "coderouter",
+    "name": "CodeRouter",
+    "api": "https://www.coderouter.io/api/v1",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://www.coderouter.io/api/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "doc": "https://www.coderouter.io/docs/integrations",
+    "models": {
+      "auto": {
+        "name": "Auto"
+      }
+    }
+  },
   "coefont": {
     "id": "coefont",
     "name": "CoeFont",
@@ -3874,6 +3893,20 @@
       }
     }
   },
+  "fabryka-ai": {
+    "id": "fabryka-ai",
+    "name": "Fabryka AI",
+    "api": "https://fabryka.ai/v1",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://fabryka.ai/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "doc": "https://fabryka.ai/docs"
+  },
   "fal": {
     "id": "fal",
     "name": "fal.ai",
@@ -4674,11 +4707,49 @@
     "homepage": "https://api.hal-x.ai/docs/thx-01",
     "doc": "https://api.hal-x.ai/docs/thx-01"
   },
+  "hamro-ai": {
+    "id": "hamro-ai",
+    "name": "Hamro AI",
+    "api": "https://ai.hamro.site/v1",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://ai.hamro.site/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "doc": "https://ai.hamro.site/docs",
+    "models": {
+      "auto": {
+        "name": "Auto"
+      }
+    }
+  },
   "hamsa": {
     "id": "hamsa",
     "name": "Hamsa",
     "api": "https://api.tryhamsa.com/v1/jobs/transcribe",
     "homepage": "https://tryhamsa.com/"
+  },
+  "hanzo": {
+    "id": "hanzo",
+    "name": "Hanzo AI",
+    "api": "https://api.hanzo.ai/v1",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.hanzo.ai/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "doc": "https://docs.hanzo.ai/docs/agents/",
+    "models": {
+      "free": {
+        "name": "Hanzo Free"
+      }
+    }
   },
   "haoai": {
     "id": "haoai",
@@ -6504,6 +6575,25 @@
     "name": "Listnr",
     "api": "https://api.listnr.com/v1/tts",
     "homepage": "https://listnr.ai/"
+  },
+  "litepod": {
+    "id": "litepod",
+    "name": "Litepod",
+    "api": "https://api.litepod.io/v1",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.litepod.io/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "doc": "https://litepod.io/docs",
+    "models": {
+      "nvidia/nemotron-lightning-3.5-30b-a3b": {
+        "name": "NVIDIA Nemotron Lightning 3.5 30B A3B"
+      }
+    }
   },
   "literouter": {
     "id": "literouter",
@@ -8800,6 +8890,25 @@
     "name": "OMICX",
     "api": "https://api.omicx.one/stt",
     "homepage": "https://omicx.one/"
+  },
+  "oneaiapikey": {
+    "id": "oneaiapikey",
+    "name": "One AI API Key",
+    "api": "https://api.oneaiapikey.com/v1",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.oneaiapikey.com/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "doc": "https://oneaiapikey.com/docs",
+    "models": {
+      "gpt-6-luna:free": {
+        "name": "GPT-6 Luna Free"
+      }
+    }
   },
   "oneport": {
     "id": "oneport",

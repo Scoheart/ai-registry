@@ -97886,7 +97886,18 @@
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "bge-m3": {
+        "id": "bge-m3",
+        "name": "BGE M3",
+        "type": "embedding"
+      },
+      "bge-reranker-v2-m3": {
+        "id": "bge-reranker-v2-m3",
+        "name": "BGE Reranker v2 M3",
+        "type": "rerank"
+      }
+    }
   },
   "infomaniak": {
     "id": "infomaniak",

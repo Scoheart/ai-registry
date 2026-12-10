@@ -36,7 +36,7 @@ async function readPublicEvidence(url, signal) {
     const request = get(url, {
       agent: false,
       signal: AbortSignal.any([signal ?? new AbortController().signal, AbortSignal.timeout(9000)]),
-      headers: { Accept: 'text/markdown, text/html, application/json', 'User-Agent': 'AIRegistryEvidence/1.0' },
+      headers: { Accept: 'text/html, application/json, */*;q=0.1', 'User-Agent': 'AIRegistryEvidence/1.0' },
       lookup(_host, options, callback) {
         if (options.all) callback(null, [address]);
         else callback(null, address.address, 4);

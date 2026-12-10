@@ -14684,5 +14684,25 @@
         "name": "moonshotai/kimi-k3.1-pro"
       }
     }
+  },
+  "orca-router": {
+    "name": "OrcaRouter",
+    "api": "https://api.orcarouter.ai/v1",
+    "models_url": "https://api.orcarouter.ai/v1/models",
+    "doc": "https://docs.orcarouter.ai/compatibility/openai-sdk",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.orcarouter.ai/v1",
+        "auth_required": true
+      }
+    ],
+    "models": {
+      "deepseek/deepseek-v4.1-flash-free": {
+        "name": "DeepSeek V4.1 Flash (Free)",
+        "tool_call": true,
+        "reasoning": true
+      }
+    }
   }
 }

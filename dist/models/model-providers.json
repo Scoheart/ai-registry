@@ -173032,6 +173032,31 @@
       }
     }
   },
+  "nodus-compute": {
+    "id": "nodus-compute",
+    "name": "Nodus Compute",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://platform-inference.nodus-compute.ai/v1",
+    "models_url": "https://platform-inference.nodus-compute.ai/v1/models",
+    "api_key_url": "https://www.nodus-compute.ai/docs/guides/inference/",
+    "doc": "https://www.nodus-compute.ai/docs/guides/inference/",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://platform-inference.nodus-compute.ai/v1",
+        "auth_required": true
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "nodus/gpt-oss-120b": {
+        "id": "nodus/gpt-oss-120b",
+        "name": "GPT-OSS 120B"
+      }
+    }
+  },
   "nokeep": {
     "id": "nokeep",
     "name": "nokeep",

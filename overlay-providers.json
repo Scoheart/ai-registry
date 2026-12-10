@@ -5407,7 +5407,7 @@
     "search_names": [
       "Inference.net"
     ],
-    "name": "Inference",
+    "name": "Inference.net",
     "api": "https://api.inference.net/v1",
     "models_url": "https://api.inference.net/v1/models",
     "connections": [
@@ -5419,21 +5419,22 @@
     ],
     "models": {
       "deepseek-v4.1-flash-1017": {
-        "name": "DeepSeek V4.1 Flash",
+        "name": "deepseek-v4.1-flash-1017",
         "tool_call": true
       },
       "glm-5.3": {
         "name": "glm-5.3"
       },
       "moonshotai/kimi-k3.1-pro": {
-        "name": "Kimi K3.1 Pro",
+        "name": "moonshotai/kimi-k3.1-pro",
         "tool_call": true
       },
       "glm-5.3-flash": {
         "name": "GLM 5.3 Flash",
         "tool_call": true
       }
-    }
+    },
+    "doc": "https://inference.net/docs/api/api-quickstart"
   },
   "inference-coop": {
     "_existing_only": true,

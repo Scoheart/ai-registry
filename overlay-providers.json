@@ -14419,5 +14419,29 @@
         "name": "Orion Pro 26.2"
       }
     }
+  },
+  "infercom": {
+    "name": "Infercom",
+    "api": "https://api.infercom.ai/v1",
+    "models_url": "https://api.infercom.ai/v1/models",
+    "doc": "https://docs.infercom.ai/api-reference/operations/createchatcompletion",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.infercom.ai/v1",
+        "auth_required": true
+      }
+    ],
+    "models": {
+      "gpt-oss-120b": {
+        "name": "GPT-OSS 120B"
+      },
+      "gemma-4-31B-it": {
+        "name": "Gemma 4 31B IT"
+      },
+      "MiniMax-M3.1-Flash": {
+        "name": "MiniMax M3.1 Flash"
+      }
+    }
   }
 }

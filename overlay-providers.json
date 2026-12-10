@@ -14227,5 +14227,23 @@
         "name": "gemini-3-flash-preview"
       }
     }
+  },
+  "flexai": {
+    "name": "FlexAI",
+    "api": "https://api.flex.ai/v1",
+    "models_url": "https://api.flex.ai/v1/models",
+    "doc": "https://docs.flex.ai/inference-api/overview",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.flex.ai/v1",
+        "auth_required": true
+      }
+    ],
+    "models": {
+      "Llama-3.3-70B-Instruct-FP8": {
+        "name": "Llama 3.3 70B Instruct FP8"
+      }
+    }
   }
 }

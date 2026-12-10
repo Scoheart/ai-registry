@@ -262447,12 +262447,38 @@
   "voyage": {
     "id": "voyage",
     "name": "Voyage AI / MongoDB",
-    "api_key_url": "https://docs.voyageai.com/",
-    "doc": "https://docs.voyageai.com/",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://api.voyageai.com/v1",
+    "models_url": "https://api.voyageai.com/v1/models",
+    "api_key_url": "https://docs.voyageai.com/docs/embeddings",
+    "doc": "https://docs.voyageai.com/docs/embeddings",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.voyageai.com/v1",
+        "auth_required": true
+      }
+    ],
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "voyage-4": {
+        "id": "voyage-4",
+        "name": "Voyage 4",
+        "type": "embedding"
+      },
+      "voyage-4-large": {
+        "id": "voyage-4-large",
+        "name": "Voyage 4 Large",
+        "type": "embedding"
+      },
+      "voyage-4-lite": {
+        "id": "voyage-4-lite",
+        "name": "Voyage 4 Lite",
+        "type": "embedding"
+      }
+    }
   },
   "voyslity": {
     "id": "voyslity",

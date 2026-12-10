@@ -2675,20 +2675,7 @@
       {
         "protocol": "openai-compatible",
         "base_url": "https://coarena.ai/api/v1",
-        "auth_required": true,
-        "catalog_pricing": false
-      },
-      {
-        "protocol": "openai-responses",
-        "base_url": "https://coarena.ai/api/v1",
-        "auth_required": true,
-        "catalog_pricing": false
-      },
-      {
-        "protocol": "anthropic",
-        "base_url": "https://coarena.ai/api/v1",
-        "auth_required": true,
-        "catalog_pricing": false
+        "auth_required": true
       }
     ],
     "api_key_url": "https://coarena.ai/account/api/keys",
@@ -2696,13 +2683,13 @@
     "icon": "coarena.png",
     "models": {
       "claude-fable-5": {
-        "name": "claude-fable-5"
+        "name": "Claude Fable 5"
       },
       "claude-fable-5-1": {
-        "name": "claude-fable-5-1"
+        "name": "Claude Fable 5.1"
       },
       "claude-fable-5-2": {
-        "name": "claude-fable-5-2"
+        "name": "Claude Fable 5.2"
       },
       "claude-haiku-5-5": {
         "name": "claude-haiku-5-5"
@@ -2761,7 +2748,8 @@
       "qwen3-8-2-4t-a95b": {
         "name": "qwen3-8-2-4t-a95b"
       }
-    }
+    },
+    "models_url": "https://coarena.ai/api/v1/models"
   },
   "codecraft": {
     "id": "codecraft",

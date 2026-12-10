@@ -10345,7 +10345,20 @@
     "id": "reopenly",
     "name": "ReOpenly",
     "api": "https://reopenly.com/api/openai/v1",
-    "homepage": "https://reopenly.com/"
+    "homepage": "https://reopenly.com/",
+    "models": {
+      "ReOpenly/Qwen3.5-9B": {
+        "name": "Qwen3.5 9B"
+      },
+      "ReOpenly/Qwen3-Embedding-0.6B": {
+        "name": "Qwen3 Embedding 0.6B",
+        "type": "embedding"
+      },
+      "ReOpenly/Qwen3-Embedding-4B": {
+        "name": "Qwen3 Embedding 4B",
+        "type": "embedding"
+      }
+    }
   },
   "replicate": {
     "id": "replicate",

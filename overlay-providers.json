@@ -7203,10 +7203,10 @@
     ],
     "models": {
       "meganova-ai/manta-mini-1.0": {
-        "name": "meganova-ai/manta-mini-1.0"
+        "name": "Manta Mini 1.0"
       },
       "meganova-ai/manta-flash-1.0": {
-        "name": "meganova-ai/manta-flash-1.0"
+        "name": "Manta Flash 1.0"
       },
       "Sao10K/L3-8B-Stheno-v3.2": {
         "name": "Sao10K/L3-8B-Stheno-v3.2"
@@ -7223,7 +7223,18 @@
       "FallenMerick/MN-Violet-Lotus-12B": {
         "name": "FallenMerick/MN-Violet-Lotus-12B"
       }
-    }
+    },
+    "name": "Mega Nova",
+    "api": "https://api.meganova.ai/v1",
+    "models_url": "https://api.meganova.ai/v1/models",
+    "doc": "https://docs.meganova.ai/inference-models/text-generation",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.meganova.ai/v1",
+        "auth_required": true
+      }
+    ]
   },
   "meituhub": {
     "id": "meituhub",

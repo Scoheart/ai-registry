@@ -77933,25 +77933,12 @@
     "api": "https://freeinference.org/v1",
     "models_url": "https://freeinference.org/v1/models",
     "api_key_url": "https://freeinference.org/signup",
-    "doc": "https://doc.freeinference.org/quickstart",
+    "doc": "https://doc.freeinference.org/account",
     "connections": [
       {
         "protocol": "openai-compatible",
         "base_url": "https://freeinference.org/v1",
-        "auth_required": true,
-        "catalog_pricing": false
-      },
-      {
-        "protocol": "openai-responses",
-        "base_url": "https://freeinference.org/v1",
-        "auth_required": true,
-        "catalog_pricing": false
-      },
-      {
-        "protocol": "anthropic",
-        "base_url": "https://freeinference.org/anthropic/v1",
-        "auth_required": true,
-        "catalog_pricing": false
+        "auth_required": true
       }
     ],
     "sources": [
@@ -77968,7 +77955,7 @@
       },
       "deepseek-v4-flash": {
         "id": "deepseek-v4-flash",
-        "name": "DeepSeek V4 Flash (high speed)",
+        "name": "DeepSeek V4 Flash",
         "limit": {
           "context": 1000000,
           "output": 393216
@@ -77986,7 +77973,7 @@
       },
       "qwen3.6-35b": {
         "id": "qwen3.6-35b",
-        "name": "Qwen3.6 35B (high speed)",
+        "name": "Qwen3.6 35B",
         "limit": {
           "context": 262144,
           "output": 8192

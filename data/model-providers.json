@@ -77933,12 +77933,25 @@
     "api": "https://freeinference.org/v1",
     "models_url": "https://freeinference.org/v1/models",
     "api_key_url": "https://freeinference.org/signup",
-    "doc": "https://doc.freeinference.org/account",
+    "doc": "https://doc.freeinference.org/quickstart",
     "connections": [
       {
         "protocol": "openai-compatible",
         "base_url": "https://freeinference.org/v1",
-        "auth_required": true
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "openai-responses",
+        "base_url": "https://freeinference.org/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "anthropic",
+        "base_url": "https://freeinference.org/anthropic/v1",
+        "auth_required": true,
+        "catalog_pricing": false
       }
     ],
     "sources": [
@@ -77955,7 +77968,7 @@
       },
       "deepseek-v4-flash": {
         "id": "deepseek-v4-flash",
-        "name": "DeepSeek V4 Flash",
+        "name": "DeepSeek V4 Flash (high speed)",
         "limit": {
           "context": 1000000,
           "output": 393216
@@ -77973,7 +77986,7 @@
       },
       "qwen3.6-35b": {
         "id": "qwen3.6-35b",
-        "name": "Qwen3.6 35B",
+        "name": "Qwen3.6 35B (high speed)",
         "limit": {
           "context": 262144,
           "output": 8192
@@ -96466,13 +96479,26 @@
     "api": "https://api.inferbase.ai/v1",
     "models_url": "https://api.inferbase.ai/v1/models",
     "api_key_url": "https://inferbase.ai/register",
-    "doc": "https://raw.githubusercontent.com/nejib1/Free-LLM/main/skills/free-llm-apis/SKILL.md",
+    "doc": "https://inferbase.ai/docs/api",
     "icon": "inferbase.png",
     "connections": [
       {
         "protocol": "openai-compatible",
         "base_url": "https://api.inferbase.ai/v1",
-        "auth_required": true
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "openai-responses",
+        "base_url": "https://api.inferbase.ai/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "anthropic",
+        "base_url": "https://api.inferbase.ai/v1",
+        "auth_required": true,
+        "catalog_pricing": false
       }
     ],
     "sources": [
@@ -96506,7 +96532,7 @@
       },
       "openai-gpt-oss-120b": {
         "id": "openai-gpt-oss-120b",
-        "name": "openai-gpt-oss-120b"
+        "name": "GPT OSS 120B"
       },
       "qwen3-6-27b": {
         "id": "qwen3-6-27b",

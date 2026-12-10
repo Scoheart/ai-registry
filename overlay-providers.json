@@ -14245,5 +14245,23 @@
         "name": "Llama 3.3 70B Instruct FP8"
       }
     }
+  },
+  "nodus-compute": {
+    "name": "Nodus Compute",
+    "api": "https://platform-inference.nodus-compute.ai/v1",
+    "models_url": "https://platform-inference.nodus-compute.ai/v1/models",
+    "doc": "https://www.nodus-compute.ai/docs/guides/inference/",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://platform-inference.nodus-compute.ai/v1",
+        "auth_required": true
+      }
+    ],
+    "models": {
+      "nodus/gpt-oss-120b": {
+        "name": "GPT-OSS 120B"
+      }
+    }
   }
 }

@@ -44567,6 +44567,32 @@
     ],
     "models": {}
   },
+  "coderouter": {
+    "id": "coderouter",
+    "name": "CodeRouter",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://www.coderouter.io/api/v1",
+    "models_url": "https://www.coderouter.io/api/v1/models",
+    "api_key_url": "https://www.coderouter.io/docs/integrations",
+    "doc": "https://www.coderouter.io/docs/integrations",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://www.coderouter.io/api/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "auto": {
+        "id": "auto",
+        "name": "Auto"
+      }
+    }
+  },
   "coefont": {
     "id": "coefont",
     "name": "CoeFont",
@@ -74828,6 +74854,27 @@
       }
     }
   },
+  "fabryka-ai": {
+    "id": "fabryka-ai",
+    "name": "Fabryka AI",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://fabryka.ai/v1",
+    "models_url": "https://fabryka.ai/v1/models",
+    "api_key_url": "https://fabryka.ai/docs",
+    "doc": "https://fabryka.ai/docs",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://fabryka.ai/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {}
+  },
   "fal": {
     "id": "fal",
     "name": "fal.ai",
@@ -86921,6 +86968,32 @@
     ],
     "models": {}
   },
+  "hamro-ai": {
+    "id": "hamro-ai",
+    "name": "Hamro AI",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://ai.hamro.site/v1",
+    "models_url": "https://ai.hamro.site/v1/models",
+    "api_key_url": "https://ai.hamro.site/docs",
+    "doc": "https://ai.hamro.site/docs",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://ai.hamro.site/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "auto": {
+        "id": "auto",
+        "name": "Auto"
+      }
+    }
+  },
   "hamsa": {
     "id": "hamsa",
     "name": "Hamsa",
@@ -86930,6 +87003,32 @@
       "overlay"
     ],
     "models": {}
+  },
+  "hanzo": {
+    "id": "hanzo",
+    "name": "Hanzo AI",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://api.hanzo.ai/v1",
+    "models_url": "https://api.hanzo.ai/v1/models",
+    "api_key_url": "https://docs.hanzo.ai/docs/agents/",
+    "doc": "https://docs.hanzo.ai/docs/agents/",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.hanzo.ai/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "free": {
+        "id": "free",
+        "name": "Hanzo Free"
+      }
+    }
   },
   "haoai": {
     "id": "haoai",
@@ -119002,6 +119101,32 @@
       "overlay"
     ],
     "models": {}
+  },
+  "litepod": {
+    "id": "litepod",
+    "name": "Litepod",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://api.litepod.io/v1",
+    "models_url": "https://api.litepod.io/v1/models",
+    "api_key_url": "https://litepod.io/docs",
+    "doc": "https://litepod.io/docs",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.litepod.io/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "nvidia/nemotron-lightning-3.5-30b-a3b": {
+        "id": "nvidia/nemotron-lightning-3.5-30b-a3b",
+        "name": "NVIDIA Nemotron Lightning 3.5 30B A3B"
+      }
+    }
   },
   "literouter": {
     "id": "literouter",
@@ -180415,6 +180540,32 @@
       "overlay"
     ],
     "models": {}
+  },
+  "oneaiapikey": {
+    "id": "oneaiapikey",
+    "name": "One AI API Key",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://api.oneaiapikey.com/v1",
+    "models_url": "https://api.oneaiapikey.com/v1/models",
+    "api_key_url": "https://oneaiapikey.com/docs",
+    "doc": "https://oneaiapikey.com/docs",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.oneaiapikey.com/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "gpt-6-luna:free": {
+        "id": "gpt-6-luna:free",
+        "name": "GPT-6 Luna Free"
+      }
+    }
   },
   "oneport": {
     "id": "oneport",

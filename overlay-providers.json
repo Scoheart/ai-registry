@@ -14307,5 +14307,26 @@
         "name": "GPT-OSS 120B"
       }
     }
+  },
+  "nebula-block": {
+    "name": "Nebula Block",
+    "api": "https://inference.nebulablock.com/v1",
+    "models_url": "https://inference.nebulablock.com/v1/models",
+    "doc": "https://docs.nebulablock.com/products/serverless-inference/text-generation",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://inference.nebulablock.com/v1",
+        "auth_required": true
+      }
+    ],
+    "models": {
+      "meta-llama/Llama-3.3-70B-Instruct": {
+        "name": "Llama 3.3 70B Instruct"
+      },
+      "deepseek-ai/DeepSeek-V3.2": {
+        "name": "DeepSeek V3.2"
+      }
+    }
   }
 }

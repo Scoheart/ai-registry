@@ -14704,23 +14704,5 @@
         "reasoning": true
       }
     }
-  },
-  "inference.net": {
-    "name": "Inference.net",
-    "api": "https://api.inference.net/v1",
-    "models_url": "https://api.inference.net/v1/models",
-    "doc": "https://inference.net/docs/api/quickstart",
-    "connections": [
-      {
-        "protocol": "openai-compatible",
-        "base_url": "https://api.inference.net/v1",
-        "auth_required": true
-      }
-    ],
-    "models": {
-      "deepseek-v4.1-flash-1017": {
-        "name": "DeepSeek V4.1 Flash 1017"
-      }
-    }
   }
 }

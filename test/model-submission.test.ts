@@ -43,3 +43,17 @@ test('model submissions preserve registered routes and provider documentation', 
   assert.equal(updated.doc, prior.example.doc);
   assert.equal(updated.models['example/change'].limit.output, 2000);
 });
+
+test('submitting an established provider alias updates its canonical entry', () => {
+  const prior = JSON.parse(original);
+  prior.example.aliases = ['example.com'];
+  const result = prepareModelSubmission(JSON.stringify(prior), {
+    ...draft,
+    provider_id: 'example.com',
+    patch: { name: 'Example', models: { 'example/new': { name: 'New' } } },
+  });
+  const updated = JSON.parse(result.overlay);
+  assert.equal(result.id, 'example');
+  assert.equal(updated.example.models['example/new'].name, 'New');
+  assert.equal(updated['example.com'], undefined);
+});

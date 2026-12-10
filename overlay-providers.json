@@ -14704,5 +14704,26 @@
         "reasoning": true
       }
     }
+  },
+  "salpx": {
+    "name": "SalpX",
+    "api": "https://www.salpx.com/v1",
+    "models_url": "https://www.salpx.com/v1/models",
+    "doc": "https://www.salpx.com/api-docs/en/",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://www.salpx.com/v1",
+        "auth_required": true
+      }
+    ],
+    "models": {
+      "gpt-5.6-sol": {
+        "name": "GPT-5.6 Sol"
+      },
+      "gpt-5.6-luna": {
+        "name": "GPT-5.6 Luna"
+      }
+    }
   }
 }

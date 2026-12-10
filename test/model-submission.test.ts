@@ -28,3 +28,18 @@ test('provider submission rejects missing public sources and invalid model chang
   assert.throws(() => prepareModelSubmission(original, { ...draft, sources: ['https://10.0.0.1/models'] }), /source/i);
   assert.throws(() => prepareModelSubmission(original, { ...draft, patch: { models: { typo: { id: 'different' } } } }), /id must match/i);
 });
+
+test('model submissions preserve registered routes and provider documentation', () => {
+  const openai = { protocol: 'openai-compatible', base_url: 'https://example.com/v1', auth_required: true };
+  const anthropic = { protocol: 'anthropic', base_url: 'https://example.com/anthropic/v1', auth_required: true };
+  const responses = { protocol: 'openai-responses', base_url: 'https://example.com/v1', auth_required: true };
+  const prior = JSON.parse(original);
+  prior.example.connections = [{ ...openai, catalog_pricing: false }, anthropic];
+  const updated = JSON.parse(prepareModelSubmission(JSON.stringify(prior), {
+    ...draft,
+    patch: { ...draft.patch, doc: 'https://example.net/third-party-guide', connections: [openai, responses] },
+  }).overlay).example;
+  assert.deepEqual(updated.connections, [...prior.example.connections, responses]);
+  assert.equal(updated.doc, prior.example.doc);
+  assert.equal(updated.models['example/change'].limit.output, 2000);
+});

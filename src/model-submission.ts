@@ -36,8 +36,20 @@ export function prepareModelSubmission(original: string, input: unknown) {
       if (value) models[modelId][field] = { ...model?.[field], ...value };
     }
   }
+  // Discovery submissions can add connections. Keep the registered route settings and docs.
+  const connections = [...(prior?.connections ?? [])];
+  for (const route of updates.connections ?? []) {
+    const base = route.base_url?.replace(/\/+$/, '');
+    if (!connections.some(existing => existing.protocol === route.protocol &&
+        existing.base_url?.replace(/\/+$/, '') === base)) {
+      connections.push(route);
+    }
+  }
   const merged = { ...existing, [id]: {
-    ...prior, ...updates, ...(prior?.models || updates.models ? { models } : {}),
+    ...prior, ...updates,
+    ...(prior?.doc ? { doc: prior.doc } : {}),
+    ...(prior?.connections || updates.connections ? { connections } : {}),
+    ...(prior?.models || updates.models ? { models } : {}),
   } };
   const overlay = JSON.stringify(merged, null, 2) + '\n';
   lintModelOverlay(overlay);

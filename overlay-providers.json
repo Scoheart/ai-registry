@@ -11524,7 +11524,20 @@
   "siliconflow": {
     "_existing_only": true,
     "api_key_url": "https://cloud.siliconflow.com/",
-    "icon": "siliconflow.png"
+    "icon": "siliconflow.png",
+    "api": "https://api.siliconflow.com/v1",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.siliconflow.com/v1",
+        "auth_required": true
+      }
+    ],
+    "models": {
+      "deepseek-ai/deepseek-vl2": {
+        "name": "DeepSeek VL2"
+      }
+    }
   },
   "siliconflow-cn": {
     "_existing_only": true,

@@ -37827,12 +37827,33 @@
   "broadnet": {
     "id": "broadnet",
     "name": "broadnet.ai",
+    "npm": "@ai-sdk/openai-compatible",
     "api": "https://inference.broadnet.ai/v1",
     "models_url": "https://inference.broadnet.ai/v1/models",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://inference.broadnet.ai/v1",
+        "auth_required": true
+      }
+    ],
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "broadnet/gemma-4-26b-a4b": {
+        "id": "broadnet/gemma-4-26b-a4b",
+        "name": "Gemma 4 VL 26B"
+      },
+      "broadnet/glm-5.3": {
+        "id": "broadnet/glm-5.3",
+        "name": "GLM 5.3"
+      },
+      "broadnet/qwen3.8-27b": {
+        "id": "broadnet/qwen3.8-27b",
+        "name": "Qwen3.8 27B"
+      }
+    }
   },
   "bumo": {
     "id": "bumo",
@@ -85258,6 +85279,31 @@
       "gpt-4o": {
         "id": "gpt-4o",
         "name": "gpt-4o"
+      }
+    }
+  },
+  "gpu.ai": {
+    "id": "gpu.ai",
+    "name": "GPU.ai",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://api.gpu.ai/v1",
+    "models_url": "https://api.gpu.ai/v1/models",
+    "api_key_url": "https://install.gpu.ai/docs/api/inference",
+    "doc": "https://install.gpu.ai/docs/api/inference",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.gpu.ai/v1",
+        "auth_required": true
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "gpuai/qwen3.8-flash": {
+        "id": "gpuai/qwen3.8-flash",
+        "name": "Qwen3.8 Flash"
       }
     }
   },
@@ -137750,6 +137796,14 @@
             "text"
           ]
         }
+      },
+      "moonshot/kimi-k3.1-pro": {
+        "id": "moonshot/kimi-k3.1-pro",
+        "name": "Kimi K3.1 Pro"
+      },
+      "moonshot/kimi-k3.1-pro-free": {
+        "id": "moonshot/kimi-k3.1-pro-free",
+        "name": "Kimi K3.1 Pro (Free)"
       },
       "muse-glimmer-30b-tr": {
         "id": "muse-glimmer-30b-tr",

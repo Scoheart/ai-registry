@@ -4896,14 +4896,32 @@
   "hetzner": {
     "_existing_only": true,
     "icon": "hetzner-experiments.png",
-    "name": "Hetzner",
+    "name": "Hetzner AI Inference API",
     "api": "https://inference.hetzner.com/v1",
     "models": {
       "BAAI/bge-m3": {
         "name": "BGE M3",
         "type": "embedding"
+      },
+      "zai-org/GLM-5.3-Flash": {
+        "name": "GLM 5.3 Flash",
+        "tool_call": true,
+        "reasoning": true
+      },
+      "Aleph-Alpha/Kolibri-1": {
+        "name": "Kolibri 1",
+        "reasoning": true
       }
-    }
+    },
+    "models_url": "https://inference.hetzner.com/v1/models",
+    "doc": "https://docs.hetzner.com/ai/inference-api/api-usage/text-generation/",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://inference.hetzner.com/v1",
+        "auth_required": true
+      }
+    ]
   },
   "hetzner-experiments": {
     "id": "hetzner-experiments",

@@ -14856,5 +14856,22 @@
         "name": "Claude Haiku 5.5"
       }
     }
+  },
+  "clssai": {
+    "name": "CLSSAI",
+    "api": "https://api.clssai.com/v1",
+    "doc": "https://clssai.com/docs/models",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.clssai.com/v1",
+        "auth_required": true
+      }
+    ],
+    "models": {
+      "baidu/ernie-5.5-flash-preview:free": {
+        "name": "ERNIE 5.5 Flash Preview (free)"
+      }
+    }
   }
 }

@@ -12454,6 +12454,11 @@
         "base_url": "https://api.telnyx.com/v2/ai/openai",
         "auth_required": true,
         "catalog_pricing": false
+      },
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.telnyx.com/v2/ai",
+        "auth_required": true
       }
     ],
     "doc": "https://developers.telnyx.com/docs/inference/getting-started",
@@ -12467,8 +12472,12 @@
       },
       "moonshotai/Kimi-K3": {
         "name": "moonshotai/Kimi-K3"
+      },
+      "Qwen/Qwen3-Embedding-8B": {
+        "name": "Qwen3 Embedding 8B"
       }
-    }
+    },
+    "models_url": "https://api.telnyx.com/v2/ai/models"
   },
   "tencent-coding-plan": {
     "_existing_only": true,

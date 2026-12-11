@@ -13594,14 +13594,25 @@
       "deepseek-v4.1-flash-1017:free": {
         "name": "DeepSeek V4.1 Flash 1017 (free)",
         "tool_call": true,
-        "reasoning": true
+        "reasoning": true,
+        "limit": {
+          "context": 1048576
+        }
       },
       "qwen3.8-flash-next:free": {
         "name": "Qwen 3.8 Flash Next (free)"
       }
     },
     "api": "https://api.vultrinference.com/v1",
-    "models_url": "https://api.vultrinference.com/v1/models"
+    "models_url": "https://api.vultrinference.com/docs/models",
+    "name": "Vultr Serverless Inference",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.vultrinference.com/v1",
+        "auth_required": true
+      }
+    ]
   },
   "wafer.ai": {
     "_existing_only": true,

@@ -168929,10 +168929,25 @@
   "nari-labs": {
     "id": "nari-labs",
     "name": "Nari Labs",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://api.narilabs.com/v1",
+    "models_url": "https://api.narilabs.com/v1/models",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.narilabs.com/v1",
+        "auth_required": true
+      }
+    ],
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "qwen3-tts": {
+        "id": "qwen3-tts",
+        "name": "Nari Qwen3-TTS"
+      }
+    }
   },
   "navana": {
     "id": "navana",

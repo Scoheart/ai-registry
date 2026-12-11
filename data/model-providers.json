@@ -119052,6 +119052,57 @@
     ],
     "models": {}
   },
+  "lessstrict": {
+    "id": "lessstrict",
+    "name": "LessStrict",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://lessstrict.com/v1",
+    "models_url": "https://lessstrict.com/v1/models",
+    "api_key_url": "https://lessstrict.com/docs",
+    "doc": "https://lessstrict.com/docs",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://lessstrict.com/v1",
+        "auth_required": true
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "deepseek-v4-1-flash-1017": {
+        "id": "deepseek-v4-1-flash-1017",
+        "name": "DeepSeek V4.1 Flash 1017",
+        "limit": {
+          "context": 1000000,
+          "output": 393000
+        },
+        "tool_call": true,
+        "reasoning": true
+      },
+      "deepseek-v4-1-lessstrict": {
+        "id": "deepseek-v4-1-lessstrict",
+        "name": "Deepseek v4.1 Lessstrict",
+        "limit": {
+          "context": 1000000,
+          "output": 393000
+        },
+        "tool_call": true,
+        "reasoning": true
+      },
+      "kimi-k3-1-pro-lessstrict": {
+        "id": "kimi-k3-1-pro-lessstrict",
+        "name": "Kimi K3.1 Pro Lessstrict",
+        "limit": {
+          "context": 1048576,
+          "output": 128000
+        },
+        "tool_call": true,
+        "reasoning": true
+      }
+    }
+  },
   "lexiafrik": {
     "id": "lexiafrik",
     "name": "LexiAfrik",
@@ -221461,12 +221512,500 @@
       }
     ],
     "sources": [
+      "models-dev",
       "overlay"
     ],
     "models": {
+      "claude-fable-5.1": {
+        "id": "claude-fable-5.1",
+        "name": "Claude Fable 5.1",
+        "limit": {
+          "context": 1000000,
+          "output": 128000
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-fable-5.2": {
+        "id": "claude-fable-5.2",
+        "name": "Claude Fable 5.2",
+        "limit": {
+          "context": 1000000,
+          "output": 128000
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-haiku-5.5": {
+        "id": "claude-haiku-5.5",
+        "name": "Claude Haiku 5.5",
+        "limit": {
+          "context": 1000000,
+          "output": 128000
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-opus-5": {
+        "id": "claude-opus-5",
+        "name": "Claude Opus 5",
+        "limit": {
+          "context": 1000000,
+          "output": 128000
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-opus-5.5": {
+        "id": "claude-opus-5.5",
+        "name": "Claude Opus 5.5",
+        "limit": {
+          "context": 1000000,
+          "output": 128000
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-sonnet-5": {
+        "id": "claude-sonnet-5",
+        "name": "Claude Sonnet 5",
+        "limit": {
+          "context": 1000000,
+          "output": 128000
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-sonnet-5.5": {
+        "id": "claude-sonnet-5.5",
+        "name": "Claude Sonnet 5.5",
+        "limit": {
+          "context": 1000000,
+          "output": 128000
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4-pro": {
+        "id": "deepseek-v4-pro",
+        "name": "DeepSeek V4 Pro",
+        "limit": {
+          "context": 1000000,
+          "output": 384000
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4.1-flash": {
+        "id": "deepseek-v4.1-flash",
+        "name": "DeepSeek V4.1 Flash",
+        "limit": {
+          "context": 1000000,
+          "output": 384000
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-3.1-pro-preview": {
+        "id": "gemini-3.1-pro-preview",
+        "name": "Gemini 3.1 Pro Preview",
+        "limit": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-3.5-flash-lite": {
+        "id": "gemini-3.5-flash-lite",
+        "name": "Gemini 3.5 Flash Lite",
+        "limit": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-3.8-flash": {
+        "id": "gemini-3.8-flash",
+        "name": "Gemini 3.8 Flash",
+        "limit": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.2": {
+        "id": "glm-5.2",
+        "name": "GLM-5.2",
+        "limit": {
+          "context": 1000000,
+          "output": 131072
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.3": {
+        "id": "glm-5.3",
+        "name": "GLM-5.3",
+        "limit": {
+          "context": 1000000,
+          "output": 131072
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.3-flash": {
+        "id": "glm-5.3-flash",
+        "name": "GLM-5.3-Flash",
+        "limit": {
+          "context": 1000000,
+          "output": 131072
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "google_gemini_ai/gemini-4-carbon:free": {
         "id": "google_gemini_ai/gemini-4-carbon:free",
         "name": "google_gemini_ai/gemini-4-carbon:free"
+      },
+      "gpt-6-astra": {
+        "id": "gpt-6-astra",
+        "name": "GPT-6 Astra",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6-luna": {
+        "id": "gpt-6-luna",
+        "name": "GPT-6 Luna",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6-sol": {
+        "id": "gpt-6-sol",
+        "name": "GPT-6 Sol",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.1-sol": {
+        "id": "gpt-6.1-sol",
+        "name": "GPT-6.1 Sol",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.1-terra": {
+        "id": "gpt-6.1-terra",
+        "name": "GPT-6.1 Terra",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.2-astra": {
+        "id": "gpt-6.2-astra",
+        "name": "GPT-6.2 Astra",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.2-sol": {
+        "id": "gpt-6.2-sol",
+        "name": "GPT-6.2 Sol",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "kimi-k3": {
+        "id": "kimi-k3",
+        "name": "Kimi K3",
+        "limit": {
+          "context": 1048576,
+          "output": 1048576
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "kimi-k3.1-pro": {
+        "id": "kimi-k3.1-pro",
+        "name": "Kimi K3.1 Pro",
+        "limit": {
+          "context": 1048576,
+          "output": 1048576
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       },
       "meta/muse-ember:free": {
         "id": "meta/muse-ember:free",
@@ -262491,6 +263030,33 @@
             "text",
             "image",
             "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "muse-ember-1.1": {
+        "id": "muse-ember-1.1",
+        "name": "Muse Ember 1.1",
+        "limit": {
+          "context": 1048576,
+          "output": 524288
+        },
+        "cost": {
+          "input": 0.077,
+          "output": 0.385,
+          "cache_read": 0.0022
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "pdf",
+            "audio"
           ],
           "output": [
             "text"

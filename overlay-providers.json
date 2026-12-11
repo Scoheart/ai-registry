@@ -2801,11 +2801,32 @@
         "base_url": "https://api.cohere.ai/compatibility/v1",
         "auth_required": true,
         "catalog_pricing": false
+      },
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.cohere.com/v2",
+        "auth_required": true
       }
     ],
     "api_key_url": "https://dashboard.cohere.com/api-keys",
     "doc": "https://docs.cohere.com/docs/models",
-    "icon": "cohere.png"
+    "icon": "cohere.png",
+    "name": "Cohere",
+    "api": "https://api.cohere.com/v2",
+    "models": {
+      "embed-v5.0-pro": {
+        "name": "embed-v5.0-pro"
+      },
+      "embed-v5.0-fast": {
+        "name": "embed-v5.0-fast"
+      },
+      "rerank-v5.0-pro": {
+        "name": "rerank-v5.0-pro"
+      },
+      "rerank-v5.0-fast": {
+        "name": "rerank-v5.0-fast"
+      }
+    }
   },
   "cometapi": {
     "id": "cometapi",

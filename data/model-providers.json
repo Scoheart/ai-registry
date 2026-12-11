@@ -44435,6 +44435,31 @@
       }
     }
   },
+  "clssai": {
+    "id": "clssai",
+    "name": "CLSSAI",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://api.clssai.com/v1",
+    "models_url": "https://api.clssai.com/v1/models",
+    "api_key_url": "https://clssai.com/docs/models",
+    "doc": "https://clssai.com/docs/models",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.clssai.com/v1",
+        "auth_required": true
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "baidu/ernie-5.5-flash-preview:free": {
+        "id": "baidu/ernie-5.5-flash-preview:free",
+        "name": "ERNIE 5.5 Flash Preview (free)"
+      }
+    }
+  },
   "coarena": {
     "id": "coarena",
     "name": "Coarena",

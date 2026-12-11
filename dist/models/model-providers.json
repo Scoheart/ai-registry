@@ -168853,6 +168853,31 @@
       }
     }
   },
+  "nbility": {
+    "id": "nbility",
+    "name": "Nbility",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://api.nbility.ai/v1",
+    "models_url": "https://api.nbility.ai/v1/models",
+    "api_key_url": "https://nbility.ai/docs/warp",
+    "doc": "https://nbility.ai/docs/warp",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.nbility.ai/v1",
+        "auth_required": true
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
+        "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+        "name": "NVIDIA Nemotron 3 Nano Omni 30B A3B Reasoning (free)"
+      }
+    }
+  },
   "nbk": {
     "id": "nbk",
     "name": "NBK",

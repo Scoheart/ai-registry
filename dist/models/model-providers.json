@@ -48928,32 +48928,6 @@
           ]
         }
       },
-      "gpt-5": {
-        "id": "gpt-5",
-        "name": "GPT-5",
-        "limit": {
-          "context": 400000,
-          "input": 272000,
-          "output": 128000
-        },
-        "cost": {
-          "input": 1.25,
-          "output": 10,
-          "cache_read": 0.125
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
       "gpt-5-mini": {
         "id": "gpt-5-mini",
         "name": "GPT-5 Mini",
@@ -50658,31 +50632,6 @@
         },
         "tool_call": true,
         "reasoning": false,
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "o3": {
-        "id": "o3",
-        "name": "o3",
-        "limit": {
-          "context": 200000,
-          "output": 100000
-        },
-        "cost": {
-          "input": 2,
-          "output": 8,
-          "cache_read": 0.5
-        },
-        "tool_call": true,
-        "reasoning": true,
         "modalities": {
           "input": [
             "text",
@@ -91279,9 +91228,9 @@
           "output": 524288
         },
         "cost": {
-          "input": 0.12,
-          "output": 0.48,
-          "cache_read": 0.012
+          "input": 0.1,
+          "output": 0.4,
+          "cache_read": 0.01
         },
         "tool_call": true,
         "reasoning": true,
@@ -92273,9 +92222,9 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.72515,
-          "output": 1.5228,
-          "cache_read": 0.21
+          "input": 0.57305,
+          "output": 1.5369,
+          "cache_read": 0.22
         },
         "tool_call": true,
         "reasoning": true,
@@ -92457,8 +92406,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.05,
-          "output": 0.1
+          "input": 0.04,
+          "output": 0.05,
+          "cache_read": 0.02
         },
         "tool_call": false,
         "reasoning": false,
@@ -92480,9 +92430,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.06164,
-          "output": 0.2668,
-          "cache_read": 0.03588
+          "input": 0.0765,
+          "output": 0.2295,
+          "cache_read": 0.03825
         },
         "tool_call": true,
         "reasoning": true,
@@ -93736,6 +93686,29 @@
           ]
         }
       },
+      "ergo-1.0": {
+        "id": "ergo-1.0",
+        "name": "Ergo 1.0",
+        "limit": {
+          "context": 1048576,
+          "output": 131072
+        },
+        "cost": {
+          "input": 1.1,
+          "output": 3.25,
+          "cache_read": 0.035
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "gemma-4-26b-a4b-it": {
         "id": "gemma-4-26b-a4b-it",
         "name": "Gemma 4 26B A4B IT",
@@ -93793,6 +93766,30 @@
           "input": 0.16332,
           "output": 0.5444,
           "cache_read": 0.031575
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.3-flash-economy": {
+        "id": "glm-5.3-flash-economy",
+        "name": "GLM 5.3 Flash (Economy)",
+        "limit": {
+          "context": 1048576,
+          "output": 131072
+        },
+        "cost": {
+          "input": 0.065,
+          "output": 0.21,
+          "cache_read": 0.0125
         },
         "tool_call": true,
         "reasoning": true,
@@ -93888,6 +93885,30 @@
           "input": 2.2,
           "output": 11,
           "cache_read": 0.22
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "kimi-k3.1-pro-economy": {
+        "id": "kimi-k3.1-pro-economy",
+        "name": "Kimi K3.1 Pro (Economy)",
+        "limit": {
+          "context": 1048576,
+          "output": 131072
+        },
+        "cost": {
+          "input": 1.5,
+          "output": 7.5,
+          "cache_read": 0.15
         },
         "tool_call": true,
         "reasoning": true,
@@ -96369,9 +96390,9 @@
           "output": 1048576
         },
         "cost": {
-          "input": 0.15,
-          "output": 0.5,
-          "cache_read": 0.045,
+          "input": 0.12,
+          "output": 0.4,
+          "cache_read": 0.03,
           "cache_write": 0
         },
         "tool_call": true,
@@ -105829,9 +105850,9 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.72515,
-          "output": 1.5228,
-          "cache_read": 0.21
+          "input": 0.55277,
+          "output": 1.558,
+          "cache_read": 0.22
         },
         "tool_call": true,
         "reasoning": true,
@@ -107036,9 +107057,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.0433,
-          "output": 0.159,
-          "cache_read": 0.011691
+          "input": 0.032878,
+          "output": 0.120553,
+          "cache_read": 0.009225
         },
         "tool_call": true,
         "reasoning": true,
@@ -108613,8 +108634,7 @@
         },
         "cost": {
           "input": 0.5,
-          "output": 1.5,
-          "cache_read": 0.05
+          "output": 1.5
         },
         "tool_call": true,
         "reasoning": false,
@@ -112430,7 +112450,7 @@
         "name": "Qwen3-Next 80B-A3B Instruct",
         "limit": {
           "context": 262144,
-          "output": 32768
+          "output": 16384
         },
         "cost": {
           "input": 0.09,
@@ -113812,9 +113832,9 @@
         "id": "stepfun/step-5",
         "name": "StepFun: Step 5",
         "limit": {
-          "context": 1048576,
+          "context": 1000000,
           "input": 1000000,
-          "output": 65536
+          "output": 64000
         },
         "cost": {
           "input": 1,
@@ -113935,72 +113955,6 @@
         "limit": {
           "context": 8192,
           "output": 4096
-        },
-        "cost": {
-          "input": 0.074,
-          "output": 0.295
-        },
-        "tool_call": false,
-        "reasoning": false,
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "tencent/hy-mt2-lite": {
-        "id": "tencent/hy-mt2-lite",
-        "name": "Tencent: Tencent Hy-MT2-Lite",
-        "limit": {
-          "context": 8000,
-          "output": 4000
-        },
-        "cost": {
-          "input": 0.044,
-          "output": 0.177
-        },
-        "tool_call": false,
-        "reasoning": false,
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "tencent/hy-mt2-plus": {
-        "id": "tencent/hy-mt2-plus",
-        "name": "Tencent: Tencent Hy-MT2-Plus",
-        "limit": {
-          "context": 8000,
-          "output": 4000
-        },
-        "cost": {
-          "input": 0.074,
-          "output": 0.295
-        },
-        "tool_call": false,
-        "reasoning": false,
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "tencent/hy-mt2-pro": {
-        "id": "tencent/hy-mt2-pro",
-        "name": "Tencent: Tencent Hy-MT2-Pro",
-        "limit": {
-          "context": 8000,
-          "output": 4000
         },
         "cost": {
           "input": 0.074,
@@ -114706,8 +114660,8 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.1,
-          "output": 0.2772,
+          "input": 0.14,
+          "output": 0.28,
           "cache_read": 0.0028
         },
         "tool_call": true,
@@ -120559,9 +120513,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.9,
-          "output": 2.7,
-          "cache_read": 0.027,
+          "input": 0.8245,
+          "output": 2.5705,
+          "cache_read": 0.0291,
           "cache_write": 1.25
         },
         "tool_call": true,
@@ -124500,8 +124454,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.1,
-          "output": 0.15
+          "input": 0.097,
+          "output": 0.1455,
+          "cache_read": 0.01455
         },
         "tool_call": true,
         "reasoning": true,
@@ -130812,6 +130767,29 @@
           ]
         }
       },
+      "flexai/ergo-1.0": {
+        "id": "flexai/ergo-1.0",
+        "name": "Ergo 1.0 (flexai)",
+        "limit": {
+          "context": 1048576,
+          "output": 131072
+        },
+        "cost": {
+          "input": 0.8245,
+          "output": 2.5705,
+          "cache_read": 0.0291
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "flexai/gemma-4-26b-a4b-it": {
         "id": "flexai/gemma-4-26b-a4b-it",
         "name": "Gemma 4 26B A4B IT (flexai)",
@@ -130944,6 +130922,31 @@
         "cost": {
           "input": 0.13095,
           "output": 0.5238,
+          "cache_read": 0.01455
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "flexai/qwen3.5-9b": {
+        "id": "flexai/qwen3.5-9b",
+        "name": "Qwen3.5 9B (flexai)",
+        "limit": {
+          "context": 262144,
+          "output": 32768
+        },
+        "cost": {
+          "input": 0.097,
+          "output": 0.1455,
           "cache_read": 0.01455
         },
         "tool_call": true,
@@ -153681,30 +153684,6 @@
           ]
         }
       },
-      "TEE/deepseek-v3.2": {
-        "id": "TEE/deepseek-v3.2",
-        "name": "DeepSeek V3.2 TEE",
-        "limit": {
-          "context": 128000,
-          "input": 128000,
-          "output": 65536
-        },
-        "cost": {
-          "input": 1,
-          "output": 1,
-          "cache_read": 0.1
-        },
-        "tool_call": true,
-        "reasoning": false,
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
       "TEE/deepseek-v4.1-flash": {
         "id": "TEE/deepseek-v4.1-flash",
         "name": "DeepSeek V4.1 Flash TEE",
@@ -153901,54 +153880,6 @@
           ]
         }
       },
-      "TEE/glm-5.1": {
-        "id": "TEE/glm-5.1",
-        "name": "GLM 5.1 TEE",
-        "limit": {
-          "context": 202752,
-          "input": 202752,
-          "output": 65535
-        },
-        "cost": {
-          "input": 0.9,
-          "output": 2.9,
-          "cache_read": 0.09
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "TEE/glm-5.1-thinking": {
-        "id": "TEE/glm-5.1-thinking",
-        "name": "GLM 5.1 Thinking TEE",
-        "limit": {
-          "context": 202752,
-          "input": 202752,
-          "output": 65535
-        },
-        "cost": {
-          "input": 0.9,
-          "output": 2.9,
-          "cache_read": 0.09
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
       "TEE/glm-5.2": {
         "id": "TEE/glm-5.2",
         "name": "GLM 5.2 TEE",
@@ -154109,31 +154040,6 @@
         },
         "tool_call": true,
         "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "TEE/kimi-k2.6": {
-        "id": "TEE/kimi-k2.6",
-        "name": "Kimi K2.6 TEE",
-        "limit": {
-          "context": 262144,
-          "input": 262144,
-          "output": 65536
-        },
-        "cost": {
-          "input": 0.39,
-          "output": 1.8,
-          "cache_read": 0.039
-        },
-        "tool_call": true,
-        "reasoning": false,
         "modalities": {
           "input": [
             "text",
@@ -158573,9 +158479,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.07,
-          "output": 0.24,
-          "cache_read": 0.046
+          "input": 0.0765,
+          "output": 0.2295,
+          "cache_read": 0.03825
         },
         "tool_call": true,
         "reasoning": true,
@@ -169797,56 +169703,6 @@
           ]
         }
       },
-      "openai/gpt-5": {
-        "id": "openai/gpt-5",
-        "name": "GPT-5",
-        "limit": {
-          "context": 400000,
-          "input": 272000,
-          "output": 128000
-        },
-        "cost": {
-          "input": 1.25,
-          "output": 10,
-          "cache_read": 0.125
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "openai/gpt-5-mini": {
-        "id": "openai/gpt-5-mini",
-        "name": "GPT-5 Mini",
-        "limit": {
-          "context": 400000,
-          "input": 272000,
-          "output": 128000
-        },
-        "cost": {
-          "input": 0.25,
-          "output": 2,
-          "cache_read": 0.025
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
       "openai/gpt-5-nano": {
         "id": "openai/gpt-5-nano",
         "name": "GPT-5 Nano",
@@ -170243,31 +170099,6 @@
           "input": [
             "text",
             "image"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "openai/o3": {
-        "id": "openai/o3",
-        "name": "o3",
-        "limit": {
-          "context": 200000,
-          "output": 100000
-        },
-        "cost": {
-          "input": 2,
-          "output": 8,
-          "cache_read": 0.5
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "pdf"
           ],
           "output": [
             "text"
@@ -176921,10 +176752,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 2.34,
-          "output": 11.7,
-          "cache_read": 0.117,
-          "cache_write": 2.925
+          "input": 2.6,
+          "output": 13,
+          "cache_read": 0.13,
+          "cache_write": 3.25
         },
         "tool_call": true,
         "reasoning": true,
@@ -189544,9 +189375,9 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.72515,
-          "output": 1.5228,
-          "cache_read": 0.21
+          "input": 0.54263,
+          "output": 1.558,
+          "cache_read": 0.22
         },
         "tool_call": true,
         "reasoning": true,
@@ -190571,9 +190402,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.09,
-          "output": 0.27,
-          "cache_read": 0.045
+          "input": 0.032878,
+          "output": 0.120553,
+          "cache_read": 0.009225
         },
         "tool_call": true,
         "reasoning": true,
@@ -194992,12 +194823,11 @@
         "name": "Qwen3-Next 80B-A3B Instruct",
         "limit": {
           "context": 262144,
-          "output": 32768
+          "output": 16384
         },
         "cost": {
-          "input": 0.1,
-          "output": 1.1,
-          "cache_read": 0.07
+          "input": 0.09,
+          "output": 1.1
         },
         "tool_call": true,
         "reasoning": false,
@@ -195212,9 +195042,9 @@
           "output": 40960
         },
         "cost": {
-          "input": 0.085,
-          "output": 0.125,
-          "cache_read": 0.0765
+          "input": 0.083,
+          "output": 0.122,
+          "cache_read": 0.075
         },
         "status": "deprecated",
         "tool_call": true,
@@ -196279,7 +196109,7 @@
         "limit": {
           "context": 1048576,
           "input": 1000000,
-          "output": 65536
+          "output": 64000
         },
         "cost": {
           "input": 1,
@@ -196398,9 +196228,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.834,
-          "output": 2.501,
-          "cache_read": 0.042
+          "input": 0.417,
+          "output": 1.2505,
+          "cache_read": 0.021
         },
         "tool_call": true,
         "reasoning": true,
@@ -198022,7 +197852,7 @@
         },
         "cost": {
           "input": 0.2403,
-          "output": 8.1523,
+          "output": 24.46,
           "cache_read": 0.2
         },
         "tool_call": true,
@@ -224900,10 +224730,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 8.755,
-          "output": 43.775,
-          "cache_read": 0.8755,
-          "cache_write": 10.94375
+          "input": 8.24,
+          "output": 41.2,
+          "cache_read": 0.824,
+          "cache_write": 10.3
         },
         "tool_call": true,
         "reasoning": true,
@@ -224952,10 +224782,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 7.004,
-          "output": 35.02,
-          "cache_read": 0.1751,
-          "cache_write": 8.755
+          "input": 6.592,
+          "output": 32.96,
+          "cache_read": 0.1648,
+          "cache_write": 8.24
         },
         "tool_call": true,
         "reasoning": true,
@@ -225030,10 +224860,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 4.3775,
-          "output": 21.8875,
-          "cache_read": 0.43775,
-          "cache_write": 5.471875
+          "input": 4.12,
+          "output": 20.6,
+          "cache_read": 0.412,
+          "cache_write": 5.15
         },
         "tool_call": true,
         "reasoning": true,
@@ -225056,10 +224886,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 4.3775,
-          "output": 21.8875,
-          "cache_read": 0.43775,
-          "cache_write": 5.471875
+          "input": 4.12,
+          "output": 20.6,
+          "cache_read": 0.412,
+          "cache_write": 5.15
         },
         "tool_call": true,
         "reasoning": true,
@@ -225082,10 +224912,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 4.3775,
-          "output": 21.8875,
-          "cache_read": 0.43775,
-          "cache_write": 5.471875
+          "input": 4.12,
+          "output": 20.6,
+          "cache_read": 0.412,
+          "cache_write": 5.15
         },
         "tool_call": true,
         "reasoning": true,
@@ -225108,10 +224938,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 3.502,
-          "output": 17.51,
-          "cache_read": 0.1751,
-          "cache_write": 4.3775
+          "input": 3.296,
+          "output": 16.48,
+          "cache_read": 0.1648,
+          "cache_write": 4.12
         },
         "tool_call": true,
         "reasoning": true,
@@ -225186,10 +225016,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 1.751,
-          "output": 8.755,
-          "cache_read": 0.08755,
-          "cache_write": 2.18875
+          "input": 1.648,
+          "output": 8.24,
+          "cache_read": 0.0824,
+          "cache_write": 2.06
         },
         "tool_call": true,
         "reasoning": true,
@@ -225305,9 +225135,9 @@
           "output": 384000
         },
         "cost": {
-          "input": 0.1986561,
-          "output": 0.7946244,
-          "cache_read": 0.003973122
+          "input": 0.2163,
+          "output": 0.8652,
+          "cache_read": 0.004326
         },
         "tool_call": true,
         "reasoning": true,
@@ -225571,10 +225401,10 @@
           "output": 65536
         },
         "cost": {
-          "input": 1.648,
-          "output": 8.24,
-          "cache_read": 0.0824,
-          "input_audio": 1.648
+          "input": 3.296,
+          "output": 16.48,
+          "cache_read": 0.1648,
+          "input_audio": 3.296
         },
         "tool_call": true,
         "reasoning": true,
@@ -225599,10 +225429,10 @@
           "output": 65536
         },
         "cost": {
-          "input": 1.648,
-          "output": 8.24,
-          "cache_read": 0.0824,
-          "input_audio": 1.648
+          "input": 3.296,
+          "output": 16.48,
+          "cache_read": 0.1648,
+          "input_audio": 3.296
         },
         "tool_call": true,
         "reasoning": true,
@@ -263647,10 +263477,10 @@
   },
   "vultr": {
     "id": "vultr",
-    "name": "Vultr",
+    "name": "Vultr Serverless Inference",
     "npm": "@ai-sdk/openai-compatible",
     "api": "https://api.vultrinference.com/v1",
-    "models_url": "https://api.vultrinference.com/v1/models",
+    "models_url": "https://api.vultrinference.com/docs/models",
     "api_key_url": "https://api.vultrinference.com/",
     "doc": "https://api.vultrinference.com/",
     "icon": "vultr.png",
@@ -263696,6 +263526,9 @@
       "deepseek-v4.1-flash-1017:free": {
         "id": "deepseek-v4.1-flash-1017:free",
         "name": "DeepSeek V4.1 Flash 1017 (free)",
+        "limit": {
+          "context": 1048576
+        },
         "tool_call": true,
         "reasoning": true
       },
@@ -263893,7 +263726,12 @@
       },
       "qwen3.8-flash-next:free": {
         "id": "qwen3.8-flash-next:free",
-        "name": "Qwen 3.8 Flash Next (free)"
+        "name": "Qwen 3.8 Flash Next (free)",
+        "limit": {
+          "context": 262144
+        },
+        "tool_call": true,
+        "reasoning": true
       }
     }
   },

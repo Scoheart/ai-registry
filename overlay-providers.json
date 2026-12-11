@@ -13600,7 +13600,12 @@
         }
       },
       "qwen3.8-flash-next:free": {
-        "name": "Qwen 3.8 Flash Next (free)"
+        "name": "Qwen 3.8 Flash Next (free)",
+        "limit": {
+          "context": 262144
+        },
+        "tool_call": true,
+        "reasoning": true
       }
     },
     "api": "https://api.vultrinference.com/v1",

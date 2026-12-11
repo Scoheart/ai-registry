@@ -2901,9 +2901,19 @@
     "icon": "confidential-ai.png",
     "models": {
       "deepseek-ai/DeepSeek-V4.1-Flash-1017": {
-        "name": "deepseek-ai/DeepSeek-V4.1-Flash-1017"
+        "name": "DeepSeek V4.1 Flash"
       }
-    }
+    },
+    "name": "Confidential AI",
+    "api": "https://api.confidential.ai/v1",
+    "models_url": "https://api.confidential.ai/v1/models",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.confidential.ai/v1",
+        "auth_required": true
+      }
+    ]
   },
   "constellation-gate": {
     "id": "constellation-gate",

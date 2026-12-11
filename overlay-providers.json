@@ -14919,5 +14919,47 @@
         "name": "NVIDIA Nemotron 3 Nano Omni 30B A3B Reasoning (free)"
       }
     }
+  },
+  "lessstrict": {
+    "name": "LessStrict",
+    "api": "https://lessstrict.com/v1",
+    "models_url": "https://lessstrict.com/v1/models",
+    "doc": "https://lessstrict.com/docs",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://lessstrict.com/v1",
+        "auth_required": true
+      }
+    ],
+    "models": {
+      "deepseek-v4-1-lessstrict": {
+        "name": "Deepseek v4.1 Lessstrict",
+        "limit": {
+          "context": 1000000,
+          "output": 393000
+        },
+        "tool_call": true,
+        "reasoning": true
+      },
+      "kimi-k3-1-pro-lessstrict": {
+        "name": "Kimi K3.1 Pro Lessstrict",
+        "limit": {
+          "context": 1048576,
+          "output": 128000
+        },
+        "tool_call": true,
+        "reasoning": true
+      },
+      "deepseek-v4-1-flash-1017": {
+        "name": "DeepSeek V4.1 Flash 1017",
+        "limit": {
+          "context": 1000000,
+          "output": 393000
+        },
+        "tool_call": true,
+        "reasoning": true
+      }
+    }
   }
 }

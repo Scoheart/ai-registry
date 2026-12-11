@@ -237321,7 +237321,7 @@
     "name": "Telnyx Inference",
     "npm": "@ai-sdk/openai-compatible",
     "api": "https://api.telnyx.com/v2/ai/openai",
-    "models_url": "https://api.telnyx.com/v2/ai/openai/models",
+    "models_url": "https://api.telnyx.com/v2/ai/models",
     "api_key_url": "https://developers.telnyx.com/docs/inference/getting-started",
     "doc": "https://developers.telnyx.com/docs/inference/getting-started",
     "icon": "telnyx.png",
@@ -237331,12 +237331,21 @@
         "base_url": "https://api.telnyx.com/v2/ai/openai",
         "auth_required": true,
         "catalog_pricing": false
+      },
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.telnyx.com/v2/ai",
+        "auth_required": true
       }
     ],
     "sources": [
       "overlay"
     ],
     "models": {
+      "Qwen/Qwen3-Embedding-8B": {
+        "id": "Qwen/Qwen3-Embedding-8B",
+        "name": "Qwen3 Embedding 8B"
+      },
       "moonshotai/Kimi-K3": {
         "id": "moonshotai/Kimi-K3",
         "name": "moonshotai/Kimi-K3"

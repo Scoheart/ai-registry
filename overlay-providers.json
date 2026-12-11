@@ -14873,5 +14873,22 @@
         "name": "ERNIE 5.5 Flash Preview (free)"
       }
     }
+  },
+  "nbility": {
+    "name": "Nbility",
+    "api": "https://api.nbility.ai/v1",
+    "doc": "https://nbility.ai/docs/warp",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.nbility.ai/v1",
+        "auth_required": true
+      }
+    ],
+    "models": {
+      "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
+        "name": "NVIDIA Nemotron 3 Nano Omni 30B A3B Reasoning (free)"
+      }
+    }
   }
 }

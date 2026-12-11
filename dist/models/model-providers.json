@@ -36934,10 +36934,10 @@
   },
   "blockrun": {
     "id": "blockrun",
-    "name": "BlockRun Free",
+    "name": "BlockRun",
     "npm": "@ai-sdk/openai-compatible",
     "api": "https://blockrun.ai/api/v1",
-    "models_url": "https://blockrun.ai/api/v1/models",
+    "models_url": "https://blockrun.ai/docs/api-reference/models",
     "api_key_url": "https://blockrun.ai/free",
     "doc": "https://blockrun.ai/docs/api-reference/chat-completions",
     "icon": "blockrun.png",
@@ -36953,7 +36953,44 @@
       "overlay"
     ],
     "free": true,
-    "models": {}
+    "models": {
+      "nvidia/minimax-m3.1-flash": {
+        "id": "nvidia/minimax-m3.1-flash",
+        "name": "MiniMax M3.1 Flash"
+      },
+      "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
+        "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+        "name": "Nemotron 3 Nano Omni 30B A3B Reasoning"
+      },
+      "nvidia/nemotron-3-super-120b": {
+        "id": "nvidia/nemotron-3-super-120b",
+        "name": "Nemotron 3.5 Super 120B"
+      },
+      "nvidia/nemotron-3-ultra-550b": {
+        "id": "nvidia/nemotron-3-ultra-550b",
+        "name": "Nemotron 3 Ultra 550B"
+      },
+      "nvidia/nemotron-3.5-bolt": {
+        "id": "nvidia/nemotron-3.5-bolt",
+        "name": "Nemotron 3.5 Bolt"
+      },
+      "nvidia/nemotron-3.5-lightning": {
+        "id": "nvidia/nemotron-3.5-lightning",
+        "name": "Nemotron 3.5 Lightning"
+      },
+      "poolside/laguna-xs-2.1": {
+        "id": "poolside/laguna-xs-2.1",
+        "name": "Poolside Laguna XS 2.1"
+      },
+      "stepfun/step-5-preview": {
+        "id": "stepfun/step-5-preview",
+        "name": "StepFun Step 5 Preview"
+      },
+      "thinkingmachines/inkling-2-small": {
+        "id": "thinkingmachines/inkling-2-small",
+        "name": "Thinking Machines Inkling 2 Small"
+      }
+    }
   },
   "blueclaw": {
     "id": "blueclaw",

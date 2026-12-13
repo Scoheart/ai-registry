@@ -153144,6 +153144,31 @@
     ],
     "models": {}
   },
+  "nabh-cloud": {
+    "id": "nabh-cloud",
+    "name": "nabh.cloud",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://api.nabh.cloud/v1",
+    "models_url": "https://api.nabh.cloud/v1/models",
+    "api_key_url": "https://app.nabh.cloud/api-keys",
+    "doc": "https://nabh.cloud/docs/",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.nabh.cloud/v1",
+        "auth_required": true
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "gpt-oss-20b": {
+        "id": "gpt-oss-20b",
+        "name": "GPT-OSS 20B"
+      }
+    }
+  },
   "nace": {
     "id": "nace",
     "name": "Nace",

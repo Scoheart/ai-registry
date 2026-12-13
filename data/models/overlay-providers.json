@@ -18020,5 +18020,64 @@
         }
       }
     }
+  },
+  "freeaiapi": {
+    "id": "freeaiapi",
+    "name": "freeaiapi.ai",
+    "api": "https://api.freeaiapi.ai/v1",
+    "api_key_url": "https://console.freeaiapi.ai/sign-up",
+    "doc": "https://freeaiapi.ai/docs",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.freeaiapi.ai/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "models": {
+      "claude-opus-5-5": {
+        "name": "Claude Opus 5.5",
+        "cost": {
+          "input": 2.8,
+          "output": 14
+        }
+      },
+      "gpt-6.1-sol": {
+        "name": "GPT-6.1 Sol",
+        "cost": {
+          "input": 1.4,
+          "output": 7
+        }
+      },
+      "gemini-4-argon": {
+        "name": "Gemini 4 Argon",
+        "cost": {
+          "input": 1.4,
+          "output": 7
+        }
+      },
+      "claude-sonnet-5-5": {
+        "name": "Claude Sonnet 5.5",
+        "cost": {
+          "input": 1.4,
+          "output": 7
+        }
+      },
+      "deepseek-v4-pro": {
+        "name": "DeepSeek V4 Pro",
+        "cost": {
+          "input": 0.924,
+          "output": 2.77
+        }
+      },
+      "gemini-3.8-flash": {
+        "name": "Gemini 3.8 Flash",
+        "cost": {
+          "input": 0.525,
+          "output": 2.63
+        }
+      }
+    }
   }
 }

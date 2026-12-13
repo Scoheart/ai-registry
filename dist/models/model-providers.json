@@ -22966,9 +22966,57 @@
       "overlay"
     ],
     "models": {
+      "aura-2-en": {
+        "id": "aura-2-en",
+        "name": "Aura-2 English"
+      },
+      "bge-m3": {
+        "id": "bge-m3",
+        "name": "BGE-M3"
+      },
+      "bge-reranker-base": {
+        "id": "bge-reranker-base",
+        "name": "BGE Reranker Base"
+      },
+      "deepseek-v4.1-flash": {
+        "id": "deepseek-v4.1-flash",
+        "name": "DeepSeek V4.1 Flash"
+      },
+      "flux-2-klein-9b": {
+        "id": "flux-2-klein-9b",
+        "name": "FLUX.2 Klein 9B"
+      },
+      "gemma-4-26b": {
+        "id": "gemma-4-26b",
+        "name": "Gemma 4 26B"
+      },
+      "glm-4.7-flash": {
+        "id": "glm-4.7-flash",
+        "name": "GLM-4.7 Flash"
+      },
       "glm-5.3": {
         "id": "glm-5.3",
         "name": "glm-5.3"
+      },
+      "gpt-oss-120b": {
+        "id": "gpt-oss-120b",
+        "name": "GPT OSS 120B"
+      },
+      "gpt-oss-20b": {
+        "id": "gpt-oss-20b",
+        "name": "GPT OSS 20B"
+      },
+      "qwen3-embedding-0.6b": {
+        "id": "qwen3-embedding-0.6b",
+        "name": "Qwen3 Embedding 0.6B"
+      },
+      "qwen3.8-27b": {
+        "id": "qwen3.8-27b",
+        "name": "Qwen 3.8 27B"
+      },
+      "whisper-large-v3-turbo": {
+        "id": "whisper-large-v3-turbo",
+        "name": "Whisper Large v3 Turbo"
       }
     }
   },
@@ -216569,6 +216617,49 @@
               "input": 4,
               "output": 15,
               "cache_read": 0.2,
+              "tier": {
+                "type": "context",
+                "size": 272000
+              }
+            }
+          ]
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/gpt-6.3-astra": {
+        "id": "openai/gpt-6.3-astra",
+        "name": "GPT-6.3 Astra",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "cost": {
+          "input": 8,
+          "output": 40,
+          "cache_read": 0.4,
+          "cache_write": 10,
+          "context_over_200k": {
+            "input": 16,
+            "output": 60,
+            "cache_read": 0.8
+          },
+          "tiers": [
+            {
+              "input": 16,
+              "output": 60,
+              "cache_read": 0.8,
               "tier": {
                 "type": "context",
                 "size": 272000

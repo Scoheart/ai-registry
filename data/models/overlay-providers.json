@@ -17605,5 +17605,46 @@
         "type": "embedding"
       }
     }
+  },
+  "vaaya": {
+    "id": "vaaya",
+    "name": "Vaaya",
+    "api": "https://vaaya.ai/api/llm/v1",
+    "api_key_url": "https://vaaya.ai/free-llm-api/key",
+    "doc": "https://vaaya.ai/docs/reference/llm",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://vaaya.ai/api/llm/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "models": {
+      "vaaya/free": {
+        "name": "Vaaya Free"
+      },
+      "openai/gpt-oss-120b:free": {
+        "name": "GPT-OSS 120B"
+      },
+      "deepseek/deepseek-v4-flash:free": {
+        "name": "DeepSeek V4 Flash"
+      },
+      "google/gemma-4-26b-a4b-it:free": {
+        "name": "Gemma 4 26B"
+      },
+      "openai/gpt-oss-20b:free": {
+        "name": "GPT-OSS 20B"
+      },
+      "vaaya/cheap": {
+        "name": "Vaaya Cheap"
+      },
+      "vaaya/mid": {
+        "name": "Vaaya Mid"
+      },
+      "vaaya/best": {
+        "name": "Vaaya Best"
+      }
+    }
   }
 }

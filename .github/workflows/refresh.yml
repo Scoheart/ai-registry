@@ -1,6 +1,8 @@
 name: Refresh shared catalogs
 
 on:
+  pull_request:
+    branches: [main]
   push:
     branches: [main]
     paths:
@@ -16,13 +18,30 @@ on:
   workflow_dispatch:
 
 concurrency:
-  group: ai-registry-main
+  group: ai-registry-${{ github.ref }}
   cancel-in-progress: false
 
 permissions:
   contents: read
 
 jobs:
+  validate:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - run: npm run lint
+      - run: npm run build
+      - run: npm test
+
   refresh:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
@@ -33,13 +52,24 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: main
+          fetch-depth: 2
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: '24'
           cache: npm
       - run: npm ci --ignore-scripts
       - run: npm run lint
-      - run: npm run build
+      - name: Build shared catalogs
+        env:
+          PREVIOUS: ${{ github.event.before }}
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = push ] && [ "$(git rev-parse HEAD)" = "$GITHUB_SHA" ] &&
+             [ "$(git rev-parse HEAD^)" = "$PREVIOUS" ] &&
+             git diff --quiet HEAD^ HEAD -- . ':(exclude)data/mcps/**'; then
+            npm run build:mcps
+          else
+            npm run build
+          fi
       - run: npm test
       - name: Commit a renewed snapshot
         run: |

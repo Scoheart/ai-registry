@@ -103,7 +103,7 @@ export async function verifyModelEvidence({ sources, patch }, { read = readPubli
         !url || /(?:openapi|swagger|schema)\.(?:json|ya?ml)\/?$/i.test(url.pathname))) return null;
   const baseAddress = (url) => url.href.replace(/\/+$/, '');
   if (api && !routes.some(route => baseAddress(route.url) === baseAddress(api))) return null;
-  if (explicitList && (!routes.some(({ url }) => url.origin === explicitList.origin) ||
+  if (explicitList && (/\/(?:docs?|documentation)\//i.test(explicitList.pathname) || !routes.some(({ url }) => url.origin === explicitList.origin) ||
       !/\/models\/?$/.test(explicitList.pathname))) return null;
 
   const verified = await Promise.all(routes.map(async ({ protocol, url }) => {

@@ -1,6 +1,7 @@
 import { isIP } from 'node:net';
 import { parseTree, type Node } from 'jsonc-parser';
-import { parseOverlayInput, type CatalogOverlayMap } from './compile.ts';
+import { parseOverlayInput, secretPattern, type CatalogOverlayMap } from './compile.ts';
+import { hasCredentialQuery, isDocumentationUrl, publicCost } from './public-catalog.ts';
 
 const providerFields = new Set([
   'id', 'name', 'npm', 'api', 'doc', 'homepage', 'api_key_url', 'models_url', 'icon', 'connections',
@@ -14,8 +15,6 @@ const routeFields = new Set(['protocol', 'base_url', 'auth_required', 'catalog_p
 const limitFields = new Set(['context', 'input', 'output']);
 const pageFields = ['doc', 'homepage', 'api_key_url'] as const;
 const reserved = new Set(['__proto__', 'constructor', 'prototype']);
-const secret = /\b(?:sk-|gsk_|opsa_|ops_|ghp_|github_pat_)[A-Za-z0-9_-]{20,}/i;
-const secretParameter = /^(?:api[-_]?key|key|token|(?:access|refresh)[-_]?token|client[-_]?secret|secret|password|authorization|signature|sig|x-amz-[\w-]+)$/i;
 const localHost = /(^|\.)(localhost|local|lan|internal|home|invalid|test|onion|ts\.net)\.?$/i;
 
 function sourcePath(keys: string[]): string {
@@ -66,15 +65,11 @@ function checkUrl(value: unknown, keys: string[], kind: 'api' | 'route' | 'page'
     issues.push(`An HTTP(S) URL is required at ${locator}.`);
     return;
   }
-  // These official console links use apiKey=1 to select the API Keys panel.
-  const alibabaNavigation = kind === 'page' && ['bailian.console.aliyun.com', 'bailian.console.alibabacloud.com'].includes(url.hostname);
-  const credentialQuery = [...url.searchParams].some(([key, value]) =>
-    secretParameter.test(key) && !(alibabaNavigation && key === 'apiKey' && value === '1'));
-  if (url.username || url.password || credentialQuery) {
+  if (url.username || url.password || hasCredentialQuery(url, kind === 'page')) {
     issues.push(`URL contains credentials at ${locator}.`);
     return;
   }
-  if (kind !== 'page' && /(?:openapi|swagger|schema)\.(?:json|ya?ml)\/?$/i.test(url.pathname)) {
+  if (kind !== 'page' && isDocumentationUrl(url)) {
     issues.push(`Endpoint at ${locator} points to a documentation file.`);
     return;
   }
@@ -122,7 +117,13 @@ function checkModels(provider: CatalogOverlayMap[string], id: string, issues: st
         issues.push(`Token limit cannot exceed context at ${sourcePath([...keys, 'limit', key])}.`);
       }
     }
+    try {
+      publicCost(model.cost);
+    } catch {
+      issues.push(`Invalid context pricing at ${modelPath}["cost"].`);
+    }
     for (const [key, price] of Object.entries(model.cost ?? {})) {
+      if (key === 'tiers' || key === 'context_over_200k') continue;
       if (typeof price !== 'number' || !Number.isFinite(price) || price < 0) {
         issues.push(`Expected a finite nonnegative price at ${sourcePath([...keys, 'cost', key])}.`);
       }
@@ -131,7 +132,7 @@ function checkModels(provider: CatalogOverlayMap[string], id: string, issues: st
 }
 
 export function lintModelOverlay(text: string): CatalogOverlayMap {
-  if (secret.test(text)) throw new Error('Model overlay appears to contain a raw API key or service token.');
+  if (secretPattern.test(text)) throw new Error('Model overlay appears to contain a raw API key or service token.');
   let input: unknown;
   try {
     input = JSON.parse(text);
@@ -143,8 +144,15 @@ export function lintModelOverlay(text: string): CatalogOverlayMap {
   if (syntax) syntaxIssues(syntax, [], issues);
   if (issues.length) throw new Error(issues.join('\n'));
   const overlay = parseOverlayInput(input);
+  const aliases = new Set<string>();
   for (const [id, provider] of Object.entries(overlay)) {
     checkFields(provider, providerFields, [id], issues);
+    for (const alias of provider.aliases ?? []) {
+      if (!alias.trim() || alias !== alias.trim() || aliases.has(alias) || Object.hasOwn(overlay, alias)) {
+        issues.push('Invalid or conflicting provider alias at ' + sourcePath([id, 'aliases']) + '.');
+      }
+      aliases.add(alias);
+    }
     if (!/^[a-z0-9][a-z0-9._-]*$/.test(id)) issues.push(`Invalid provider key at ${sourcePath([id])}.`);
     if (provider.id !== undefined && provider.id !== id) issues.push(`Provider id must match its key at ${sourcePath([id, 'id'])}.`);
     checkName(provider.name, !provider._existing_only && !provider._disabled, [id], issues);

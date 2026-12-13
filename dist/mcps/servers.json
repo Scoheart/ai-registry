@@ -9384,14 +9384,19 @@
         "name": "com.scoheart/exa",
         "description": "Official Exa MCP server for advanced web search and AI research",
         "title": "Exa Advanced Search",
-        "version": "1.0.0",
-        "websiteUrl": "https://exa.ai/docs/reference/exa-mcp"
+        "version": "1.0.1",
+        "websiteUrl": "https://exa.ai/docs/reference/exa-mcp",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://mcp.exa.ai/mcp?tools=web_search_advanced_exa"
+          }
+        ]
       },
       "_meta": {
         "com.scoheart/catalog": {
           "gateway": {
-            "transport": "streamable-http",
-            "auth": "unknown"
+            "auth": "none"
           }
         }
       }

@@ -57,3 +57,12 @@ test('documentation and OpenAPI schemas cannot masquerade as model endpoints', (
   });
   assert.doesNotThrow(() => lintModelOverlay(JSON.stringify({ example: { ...good.example, doc: source } })));
 });
+
+test('fails on misspelled connection options, ambiguous aliases and HTML documentation paths', () => {
+  assert.throws(() => lintModelOverlay(JSON.stringify({ sample: { name: 'Sample',
+    connections: [{ ...good.example.connections[0], auth_requred: false }] } })));
+  assert.throws(() => lintModelOverlay(JSON.stringify({ ...good, second: { name: 'Second', aliases: ['example'] } })), /alias/);
+  for (const path of ['/docs/models', '/docs/api-reference/models']) {
+    assert.throws(() => lintModelOverlay(JSON.stringify({ sample: { name: 'Sample', models_url: 'https://example.com' + path } })), /documentation/);
+  }
+});

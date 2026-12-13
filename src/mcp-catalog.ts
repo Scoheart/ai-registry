@@ -1,4 +1,4 @@
-import Ajv from 'ajv';
+import { Ajv } from 'ajv';
 import { z } from 'zod';
 import serverSchema from './mcp-server.schema.json' with { type: 'json' };
 import { publicPageUrl } from './public-catalog.ts';
@@ -64,7 +64,8 @@ function validateEndpoint(url: string, variables?: Record<string, Input>) {
     if (!variables || !Object.hasOwn(variables, name)) throw new Error('URL variables must be declared.');
   }
   const expanded = url.replace(/\{[a-zA-Z_][a-zA-Z0-9_]*\}/gu, 'mcp-template.example.com');
-  if (/[{}]/u.test(expanded) || !publicPageUrl(expanded)) {
+  // Validate the endpoint separately from declared credential placeholders below.
+  if (expanded.length > 2048 || /[{}#\s\x00-\x1f\\]/u.test(expanded) || !publicPageUrl(expanded.split('?')[0])) {
     throw new Error('Expected a public HTTPS MCP endpoint.');
   }
   const query = url.includes('?') ? url.slice(url.indexOf('?') + 1) : '';
@@ -94,10 +95,10 @@ export function compileMcpCatalog(input: unknown) {
   const { servers } = registryList.parse(input);
   const names = new Set<string>();
   for (const { server, _meta } of servers) {
-    if (!validateServer(server)) {
-      throw new Error(`Invalid MCP server.json for ${server.name ?? '(unnamed)'}: ${ajv.errorsText(validateServer.errors)}`);
-    }
     const name = server.name as string;
+    if (!validateServer(server)) {
+      throw new Error(`Invalid MCP server.json for ${name ?? '(unnamed)'}: ${ajv.errorsText(validateServer.errors)}`);
+    }
     if (names.has(name)) throw new Error(`Duplicate MCP server: ${name}`);
     names.add(name);
 

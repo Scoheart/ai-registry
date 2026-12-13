@@ -3,7 +3,7 @@ import { z } from 'zod';
 const protocol = z.enum(['openai-compatible', 'openai-responses', 'anthropic', 'gemini', 'gemini-interactions', 'bedrock-converse']);
 type Protocol = z.infer<typeof protocol>;
 
-const secretPattern = /\b(?:sk-[A-Za-z0-9_-]{20,}|ops_[A-Za-z0-9_-]{20,})\b/;
+export const secretPattern = /\b(?:sk-|gsk_|opsa_|ops_|ghp_|github_pat_)[A-Za-z0-9_-]{20,}/i;
 const iconFilePattern = /^[a-z0-9][a-z0-9._-]{0,119}\.(?:png|svg|webp|ico)$/i;
 
 // The data compiler needs only URL normalization, without gateway runtime or credentials.
@@ -131,7 +131,7 @@ const overlayProviderPatchSchema = z.looseObject({
   api_key_url: z.string().nullish(),
   doc: z.string().nullish(),
   icon: z.string().regex(iconFilePattern).nullish(),
-  connections: z.array(feedConnectionSchema).optional(),
+  connections: z.array(feedConnectionSchema.strict()).optional(),
   aliases: z.array(z.string()).optional(),
   search_names: z.array(z.string()).optional(),
   models: z.record(z.string(), overlayModelPatchSchema).optional(),
@@ -317,6 +317,11 @@ export function compileCatalogFeed(primaryInput: unknown, overlaysInput: Catalog
       };
       const endpointChanged = endpointOriginChanged(id, current, nextProviderBase);
 
+      if (endpointChanged) {
+        if (!Object.hasOwn(patch, 'free')) delete nextProviderBase.free;
+        if (!Object.hasOwn(patch, 'free_until')) delete nextProviderBase.free_until;
+        if (!Object.hasOwn(patch, 'models_url')) delete nextProviderBase.models_url;
+      }
       const models: Record<string, CatalogFeedModel> = {};
       for (const [modelId, existing] of Object.entries(current.models)) {
         if (endpointChanged) {

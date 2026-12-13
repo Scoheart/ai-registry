@@ -57,3 +57,14 @@ test('submitting an established provider alias updates its canonical entry', () 
   assert.equal(updated.example.models['example/new'].name, 'New');
   assert.equal(updated['example.com'], undefined);
 });
+
+test('submissions respect previous identities, explicit protocols and reviewed exclusions', () => {
+  const patch = { name: 'New', api: 'https://example.com/v1', models: { a: { name: 'A' } } };
+  assert.throws(() => prepareModelSubmission(original, { ...draft, provider_id: 'new', patch }), /explicit protocol/);
+  const current = JSON.stringify({ sample: { name: 'Sample', aliases: ['old'], models: { x: { _disabled: true } } } });
+  const update = prepareModelSubmission(current, { ...draft, provider_id: 'old', patch: { id: 'old', models: patch.models } });
+  assert.equal(JSON.parse(update.overlay).sample.id, 'sample');
+  assert.throws(() => prepareModelSubmission(current, { ...draft, provider_id: 'old', patch: {
+    models: { x: { name: 'X', _disabled: false } },
+  } }), /exclusion/);
+});

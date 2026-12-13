@@ -3,7 +3,7 @@ import { access, mkdir, readdir, readFile, unlink, writeFile } from 'node:fs/pro
 import { join, resolve } from 'node:path';
 import { parseArgs } from 'node:util';
 import { lintModelOverlay } from '../src/model-lint.ts';
-import { compilePublicCatalog } from '../src/public-catalog.ts';
+import { checkSnapshot, compilePublicCatalog } from '../src/public-catalog.ts';
 import { writeMcpSnapshots, writeSnapshot } from './snapshots.ts';
 import { iconsDir, overlayPath, root } from './paths.ts';
 
@@ -41,7 +41,13 @@ if (missingIcons.length > 0) {
 const json = JSON.stringify(catalog, null, 2) + '\n';
 const providers = Object.values(catalog);
 const modelDist = join(root, 'dist', 'models');
-const destination = output ? resolve(output) : join(modelDist, 'model-providers.json');
+const snapshot = join(modelDist, 'model-providers.json');
+const destination = output ? resolve(output) : snapshot;
+if (destination === snapshot) {
+  // Validate before writing any part of dist, including the MCP catalog and icons.
+  const previous = JSON.parse(await readFile(snapshot, 'utf8'));
+  console.log('Compared with previous snapshot:', checkSnapshot(previous, catalog, overlayProviders));
+}
 if (!output) {
   await writeMcpSnapshots(root);
   const publishedIcons = join(modelDist, 'icons');

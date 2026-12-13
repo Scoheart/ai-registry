@@ -75,3 +75,11 @@ npm run build -- --source /path/to/models-dev.json --output /tmp/model-providers
 The [refresh workflow](./.github/workflows/refresh.yml) runs on relevant pushes to `main`, daily, and when dispatched manually on `main`. It rebuilds the files, runs the tests, and commits only the generated files under `dist/`.
 
 The compiler is adapted from the AI Gateway catalog compiler. See [Models.dev's MIT license](https://github.com/anomalyco/models.dev/blob/dev/LICENSE), [the included license](./LICENSE) and [the pinned MCP Registry schema's license](./src/mcp-server.schema.LICENSE).
+
+## Refresh checks
+
+The publishing build compares the candidate model catalog with the checked-in snapshot before writing any artifacts. Use `--output` with a separate destination to inspect a candidate. Explicit `_disabled` entries and migrations through `aliases` are respected. Publication stops on a missing critical provider, a provider losing all its models or at least half of ten or more, a 10% overall model or base price loss, lost context tiers, or an unreviewed default route change. Review the upstream response and correct the inputs before retrying.
+
+For model submissions, provide explicit `connections` or a supported SDK with the API URL. A documentation page belongs in `doc`. Only set `models_url` for an actual model list on the primary origin. An inferred list address is a candidate, not proof of availability. Missing capabilities remain unknown. Context pricing uses `cost.tiers` when present, with `context_over_200k` retained for older consumers.
+
+Pull requests run read-only validation. Single-commit MCP data updates on main can rebuild the MCP snapshot independently. A retry against a changed main branch rebuilds both catalogs.

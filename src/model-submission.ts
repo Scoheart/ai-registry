@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { parseOverlayInput, type CatalogOverlayMap } from './compile.ts';
+import { normalizeConnections, parseOverlayInput, type CatalogOverlayMap } from './compile.ts';
 import { lintModelOverlay } from './model-lint.ts';
 import { publicPageUrl } from './public-catalog.ts';
 
@@ -25,11 +25,20 @@ export function prepareModelSubmission(original: string, input: unknown) {
     .filter(key => existing[key].aliases?.includes(requestedId));
   if (aliases.length > 1) throw new Error(`Provider alias "${requestedId}" matches multiple providers.`);
   const id = aliases[0] ?? requestedId;
-  const updates = parseOverlayInput({ [id]: patch })[id];
+  const normalized = id !== requestedId && patch.id === requestedId ? { ...patch, id } : patch;
+  const updates = parseOverlayInput({ [id]: normalized })[id];
   if (updates._disabled || Object.values(updates.models ?? {}).some(model => model._disabled)) {
     throw new Error('Provider submissions add or update records. Handle exclusions as reviewed catalog edits.');
   }
   const prior = existing[id];
+  if (prior?._disabled || Object.keys(updates.models ?? {}).some(key => prior?.models?.[key]?._disabled)) {
+    throw new Error('Discovery cannot override a reviewed exclusion.');
+  }
+  const candidate = { ...prior, ...updates };
+  if (!candidate._existing_only && candidate.api && Object.keys(updates.models ?? {}).length &&
+      !normalizeConnections(id, candidate).length) {
+    throw new Error('Provide an explicit protocol connection for a new model endpoint.');
+  }
   const models = { ...prior?.models };
   for (const [modelId, update] of Object.entries(updates.models ?? {})) {
     const model = models[modelId];

@@ -4,7 +4,7 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { test } from 'node:test';
-import { compilePublicCatalog } from '../src/public-catalog.ts';
+import { checkSnapshot, compilePublicCatalog } from '../src/public-catalog.ts';
 
 const repoRoot = fileURLToPath(new URL('../', import.meta.url));
 
@@ -17,7 +17,7 @@ const primary = {
   vercel: { name: 'Vercel AI Gateway', models: {} },
 };
 
-const overlayProviders = {
+const overlayProviders: import('../src/compile.ts').CatalogOverlayMap = {
   openrouter: {
     _existing_only: true,
     models: { 'openrouter/free': { free: true } },
@@ -104,7 +104,7 @@ test('tenant placeholders never become callable default endpoints', () => {
 
 test('publishes models_url, api_key_url, doc, and icon metadata', () => {
   const withDocs = {
-    openrouter: { ...primary.openrouter, doc: 'https://openrouter.ai/docs/models' },
+    openrouter: { ...primary.openrouter, npm: '@openrouter/ai-sdk-provider', doc: 'https://openrouter.ai/docs/models' },
   };
   const feed = compilePublicCatalog(withDocs, {
     openrouter: {
@@ -152,4 +152,67 @@ test('publishes a checked model snapshot and every referenced source icon', () =
     return `${createHash('sha256').update(iconBytes).digest('hex')}  ${icon}\n`;
   }).join('');
   assert.equal(readFileSync(join(published, 'icons.sha256'), 'utf8'), manifest);
+});
+
+test('missing upstream providers cannot be masked by a healthy overlay or unrelated additions', () => {
+  const previous = compilePublicCatalog(primary, overlayProviders);
+  const next = compilePublicCatalog({ other: primary.openrouter }, overlayProviders);
+  assert.throws(() => checkSnapshot(previous, next, overlayProviders), /openrouter disappeared/);
+  assert.doesNotThrow(() => checkSnapshot(previous, next, { openrouter: { _disabled: true } }));
+  assert.doesNotThrow(() => checkSnapshot(previous, previous, overlayProviders));
+});
+
+test('the guard checks per-provider losses, route changes and alias collisions', () => {
+  const many = Object.fromEntries(Array.from({ length: 20 }, (_, i) => [String(i), { name: String(i) }]));
+  const previous = compilePublicCatalog({ sample: { name: 'Sample', models: many, npm: '@ai-sdk/openai', api: 'https://a.example.com' } }, {});
+  const next = structuredClone(previous);
+  next.sample.connections![0].base_url = 'https://b.example.com';
+  assert.throws(() => checkSnapshot(previous, next, {}), /default route/);
+  next.sample.connections = previous.sample.connections;
+  next.sample.aliases = ['other'];
+  next.other = { name: 'Other', models: many };
+  assert.throws(() => checkSnapshot(previous, next, {}), /alias/);
+  delete next.sample.aliases;
+  for (let i = 0; i < 10; i++) delete next.sample.models[String(i)];
+  assert.throws(() => checkSnapshot(previous, next, {}), /lost 10/);
+});
+
+test('preserves context pricing, validates tiers and detects loss of nested pricing', () => {
+  const tier = { input: 3, output: 6, cache_read: 0, tier: { type: 'context', size: 272000 } };
+  const compile = (tiers: unknown[]) => compilePublicCatalog({ p: { name: 'P', models: { m: {
+    name: 'M', cost: { input: 1, output: 2, tiers, context_over_200k: { input: 3, output: 6 } },
+    limit: { context: 100, output: 500, input: 0 },
+  } } } }, {});
+  const published = compile([{ ...tier, private_id: 42 }]);
+  const model = published.p.models.m;
+  assert.deepEqual(model.cost?.tiers, [tier]);
+  assert.deepEqual(model.cost?.context_over_200k, { input: 3, output: 6 });
+  assert.deepEqual(model.limit, { context: 100 });
+  assert.throws(() => compile([tier, tier]), /duplicate/);
+  assert.throws(() => compile([{ ...tier, input: -1 }]), /rates/);
+  assert.throws(() => checkSnapshot(published, compile([]), {}), /context tiers/);
+});
+
+test('upstream pages and inferred URLs do not expose credentials, docs or unsupported endpoints', () => {
+  const result = compilePublicCatalog({ sample: {
+    name: 'Sample', api: 'https://example.com/v1', doc: 'https://example.com/docs?access_token=placeholder',
+    api_key_url: 'https://example.com/keys?%74oken=fixture', models: { m: { name: 'M' } },
+  } }, {});
+  assert.equal(result.sample.doc, undefined);
+  assert.equal(result.sample.api_key_url, undefined);
+  assert.equal(result.sample.models_url, undefined);
+  assert.equal(compilePublicCatalog(primary, { openrouter: {
+    models_url: 'https://openrouter.ai/docs/api-reference/models',
+  } }).openrouter.models_url, undefined);
+});
+
+test('changing origin drops inherited provider terms and stale list URLs', () => {
+  const feed = compilePublicCatalog({ x: { name: 'X', free: true, free_until: '2027-01-01',
+    api: 'https://a.example.com', npm: '@ai-sdk/openai', models_url: 'https://a.example.com/v1/models',
+    models: { m: { name: 'M', free: true, cost: { input: 1, output: 2 } } } } },
+  { x: { api: 'https://b.example.com/v1' } });
+  assert.equal(feed.x.free, undefined);
+  assert.equal(feed.x.free_until, undefined);
+  assert.equal(feed.x.models_url, 'https://b.example.com/v1/models');
+  assert.equal(feed.x.models.m.cost, undefined);
 });

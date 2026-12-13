@@ -13416,7 +13416,24 @@
     "api_key_url": "https://dash.tinfoil.sh/",
     "doc": "https://tinfoil.sh/coding-agents",
     "icon": "tinfoil.png",
-    "models": {}
+    "models": {
+      "whisper-large-v3-turbo": {
+        "name": "Whisper Large V3 Turbo"
+      },
+      "voxtral-small-24b": {
+        "name": "Voxtral Small 24B"
+      },
+      "voxtral-mini-4b-realtime": {
+        "name": "Voxtral Mini Realtime"
+      },
+      "voxtral-tts": {
+        "name": "Voxtral TTS"
+      },
+      "qwen3-tts": {
+        "name": "Qwen3 TTS"
+      }
+    },
+    "api": "https://api.tinfoil.sh/v1"
   },
   "toapis": {
     "_existing_only": true,

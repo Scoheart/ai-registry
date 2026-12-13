@@ -15158,5 +15158,24 @@
         "reasoning": true
       }
     }
+  },
+  "nabh-cloud": {
+    "name": "nabh.cloud",
+    "api": "https://api.nabh.cloud/v1",
+    "api_key_url": "https://app.nabh.cloud/api-keys",
+    "doc": "https://nabh.cloud/docs/",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.nabh.cloud/v1",
+        "auth_required": true
+      }
+    ],
+    "models": {
+      "gpt-oss-20b": {
+        "name": "GPT-OSS 20B"
+      }
+    },
+    "homepage": "https://nabh.cloud/"
   }
 }

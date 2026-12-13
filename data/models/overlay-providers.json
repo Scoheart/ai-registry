@@ -17568,5 +17568,40 @@
         "type": "embedding"
       }
     }
+  },
+  "xcoffee": {
+    "id": "xcoffee",
+    "name": "XCoffee",
+    "api": "https://api.xcoff.ee/v1",
+    "api_key_url": "https://api.xcoff.ee/sign-in",
+    "doc": "https://api.xcoff.ee/guide",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.xcoff.ee/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "models": {
+      "xcoffee-coding": {
+        "name": "XCoffee Coding",
+        "limit": {
+          "output": 128000
+        }
+      },
+      "xcoffee-fast": {
+        "name": "XCoffee Fast",
+        "limit": {
+          "output": 32000
+        }
+      },
+      "xcoffee": {
+        "name": "XCoffee",
+        "limit": {
+          "output": 64000
+        }
+      }
+    }
   }
 }

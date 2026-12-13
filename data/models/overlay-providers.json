@@ -17568,5 +17568,49 @@
         "type": "embedding"
       }
     }
+  },
+  "klaatai": {
+    "id": "klaatai",
+    "name": "KlaatAI",
+    "api": "https://api.klaatai.com/v1",
+    "api_key_url": "https://klaatai.com",
+    "doc": "https://klaatai.com/docs",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.klaatai.com/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "models": {
+      "klaatu": {
+        "name": "Klaatu (auto-route)"
+      },
+      "klaatu-auto": {
+        "name": "Klaatu Auto"
+      },
+      "klaatu-nano": {
+        "name": "Klaatu Nano"
+      },
+      "klaatu-fast": {
+        "name": "Klaatu Fast"
+      },
+      "klaatu-code": {
+        "name": "Klaatu Core"
+      },
+      "klaatu-reason": {
+        "name": "Klaatu Reason"
+      },
+      "klaatu-heavy": {
+        "name": "Klaatu Ultra"
+      },
+      "klaatu-titan": {
+        "name": "Klaatu Titan"
+      },
+      "klaatu-quality": {
+        "name": "Klaatu Quality"
+      }
+    }
   }
 }

@@ -17839,5 +17839,37 @@
         }
       }
     }
+  },
+  "dreamprompting": {
+    "id": "dreamprompting",
+    "name": "DreamPrompting",
+    "api": "https://dreamprompting.com/api/v1",
+    "api_key_url": "https://dreamprompting.com/account",
+    "doc": "https://dreamprompting.com/api-docs",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://dreamprompting.com/api/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "models": {
+      "auto": {
+        "name": "Auto (gateway routing)"
+      },
+      "groq/openai/gpt-oss-120b": {
+        "name": "GPT-OSS 120B (via Groq)"
+      },
+      "groq/openai/gpt-oss-20b": {
+        "name": "GPT-OSS 20B (via Groq)"
+      },
+      "groq/qwen/qwen3.6-27b": {
+        "name": "Qwen3.6 27B (via Groq)"
+      },
+      "google/gemini-3.1-flash-lite": {
+        "name": "Gemini 3.1 Flash Lite (via Google)"
+      }
+    }
   }
 }

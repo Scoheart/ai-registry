@@ -1081,8 +1081,45 @@
     "models": {
       "glm-5.3": {
         "name": "glm-5.3"
+      },
+      "deepseek-v4.1-flash": {
+        "name": "DeepSeek V4.1 Flash"
+      },
+      "qwen3.8-27b": {
+        "name": "Qwen 3.8 27B"
+      },
+      "gemma-4-26b": {
+        "name": "Gemma 4 26B"
+      },
+      "glm-4.7-flash": {
+        "name": "GLM-4.7 Flash"
+      },
+      "gpt-oss-120b": {
+        "name": "GPT OSS 120B"
+      },
+      "gpt-oss-20b": {
+        "name": "GPT OSS 20B"
+      },
+      "qwen3-embedding-0.6b": {
+        "name": "Qwen3 Embedding 0.6B"
+      },
+      "bge-m3": {
+        "name": "BGE-M3"
+      },
+      "bge-reranker-base": {
+        "name": "BGE Reranker Base"
+      },
+      "flux-2-klein-9b": {
+        "name": "FLUX.2 Klein 9B"
+      },
+      "whisper-large-v3-turbo": {
+        "name": "Whisper Large v3 Turbo"
+      },
+      "aura-2-en": {
+        "name": "Aura-2 English"
       }
-    }
+    },
+    "models_url": "https://inference.altare.global/v1/models"
   },
   "amazon-bedrock": {
     "_existing_only": true,
@@ -17566,6 +17603,155 @@
       "amazon--titan-embed-text": {
         "_existing_only": true,
         "type": "embedding"
+      }
+    }
+  },
+  "wiro": {
+    "id": "wiro",
+    "name": "Wiro",
+    "api": "https://llm.wiro.ai/v1",
+    "api_key_url": "https://wiro.ai",
+    "doc": "https://wiro.ai/docs/completions-api",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://llm.wiro.ai/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "models": {
+      "openai/gpt-5-6-sol": {
+        "name": "(Wiro) GPT 5.6 Sol by OpenAI (Vision)",
+        "limit": {
+          "context": 1050000,
+          "output": 65536
+        },
+        "cost": {
+          "input": 4,
+          "output": 20
+        }
+      },
+      "claude/sonnet-5": {
+        "name": "(Wiro) Claude Sonnet 5 for Coding and PDF Q&A",
+        "limit": {
+          "context": 1000000,
+          "output": 128000
+        },
+        "cost": {
+          "input": 2,
+          "output": 10
+        }
+      },
+      "claude/opus-5-5": {
+        "name": "(Wiro) Claude Opus 5.5 (1M-context) Text Model",
+        "limit": {
+          "context": 1000000,
+          "output": 128000
+        },
+        "cost": {
+          "input": 4,
+          "output": 20
+        }
+      },
+      "google/gemini-3-8-flash": {
+        "name": "(Wiro) Gemini 3.8 Flash (Google) Text Model",
+        "limit": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "cost": {
+          "input": 0.75,
+          "output": 3.75
+        }
+      },
+      "deepseek/v4-pro": {
+        "name": "(Wiro) DeepSeek V4 Pro (v4-pro) Text Model",
+        "limit": {
+          "context": 1048576,
+          "output": 384000
+        },
+        "cost": {
+          "input": 1.32,
+          "output": 3.96
+        }
+      },
+      "alibaba/qwen-4-max": {
+        "name": "(Wiro) Qwen 4 Max by Alibaba",
+        "limit": {
+          "context": 1000000,
+          "output": 262144
+        },
+        "cost": {
+          "input": 1.5,
+          "output": 4.5
+        }
+      },
+      "glm/5-4": {
+        "name": "(Wiro) GLM-5.4",
+        "limit": {
+          "context": 1048576,
+          "output": 131072
+        },
+        "cost": {
+          "input": 1.4,
+          "output": 4.4
+        }
+      },
+      "moonshot/kimi-k3-1-pro": {
+        "name": "(Wiro) Kimi K3.1 Pro by Moonshot (1M context)",
+        "limit": {
+          "context": 1048576,
+          "output": 1048576
+        },
+        "cost": {
+          "input": 2,
+          "output": 10
+        }
+      },
+      "xai/grok-4-5": {
+        "name": "(Wiro) Grok 4.5 Text + Vision Reasoning Model",
+        "limit": {
+          "context": 500000,
+          "output": 65536
+        },
+        "cost": {
+          "input": 2,
+          "output": 6
+        }
+      },
+      "deepseek/v4-1-flash": {
+        "name": "(Wiro) DeepSeek V4.1 Flash (Text + Vision)",
+        "limit": {
+          "context": 1000000,
+          "output": 384000
+        },
+        "cost": {
+          "input": 0.15,
+          "output": 0.6
+        }
+      },
+      "alibaba/qwen-4-35b-a3b": {
+        "name": "(Wiro) Qwen4 35B-A3B",
+        "limit": {
+          "context": 1000000,
+          "output": 262144
+        },
+        "cost": {
+          "input": 0.06,
+          "output": 0.36
+        }
+      },
+      "google/gemini-3-pro": {
+        "name": "(Wiro) Gemini 3 Pro - Google AI Model",
+        "limit": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "cost": {
+          "input": 2,
+          "output": 12
+        }
       }
     }
   }

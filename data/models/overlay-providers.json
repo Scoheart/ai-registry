@@ -17568,5 +17568,70 @@
         "type": "embedding"
       }
     }
+  },
+  "aethercomputee": {
+    "id": "aethercomputee",
+    "name": "AetherComputee",
+    "api": "https://api.aethercomputee.com/v1",
+    "doc": "https://www.aethercomputee.com/docs",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.aethercomputee.com/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "models": {
+      "glm-5.3-flash": {
+        "name": "GLM 5.3 Flash",
+        "limit": {
+          "context": 200000,
+          "output": 128000
+        }
+      },
+      "deepseek-v4.1-flash": {
+        "name": "DeepSeek V4.1 Flash",
+        "limit": {
+          "context": 200000,
+          "output": 128000
+        }
+      },
+      "mimo-2.6-flash": {
+        "name": "MiMo 2.6 Flash",
+        "limit": {
+          "context": 200000,
+          "output": 128000
+        }
+      },
+      "gpt-6-luna": {
+        "name": "GPT-6 Luna",
+        "limit": {
+          "context": 200000,
+          "output": 128000
+        }
+      },
+      "claude-fable-5.2": {
+        "name": "Claude Fable 5.2",
+        "limit": {
+          "context": 200000,
+          "output": 128000
+        }
+      },
+      "claude-opus-5.5": {
+        "name": "Claude Opus 5.5",
+        "limit": {
+          "context": 200000,
+          "output": 128000
+        }
+      },
+      "gpt-6.2-sol": {
+        "name": "GPT-6.2 Sol",
+        "limit": {
+          "context": 200000,
+          "output": 128000
+        }
+      }
+    }
   }
 }

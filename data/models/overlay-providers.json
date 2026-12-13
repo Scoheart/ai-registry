@@ -17568,5 +17568,154 @@
         "type": "embedding"
       }
     }
+  },
+  "embercloud": {
+    "id": "embercloud",
+    "name": "EmberCloud",
+    "api": "https://api.embercloud.ai/v1",
+    "api_key_url": "https://www.embercloud.ai/sign-in",
+    "doc": "https://www.embercloud.ai/docs/quickstart",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.embercloud.ai/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "models": {
+      "glm-5.3": {
+        "name": "GLM-5.3",
+        "limit": {
+          "context": 1310720,
+          "output": 65536
+        },
+        "cost": {
+          "input": 0.756,
+          "output": 2.376
+        }
+      },
+      "glm-5.3-flash": {
+        "name": "GLM-5.3 Flash",
+        "limit": {
+          "context": 1310720,
+          "output": 65536
+        },
+        "cost": {
+          "input": 0.135,
+          "output": 0.45
+        }
+      },
+      "glm-5.2": {
+        "name": "GLM-5.2",
+        "limit": {
+          "context": 203000,
+          "output": 65536
+        },
+        "cost": {
+          "input": 1.26,
+          "output": 3.96
+        }
+      },
+      "glm-5.1": {
+        "name": "GLM-5.1",
+        "limit": {
+          "context": 203000,
+          "output": 65536
+        },
+        "cost": {
+          "input": 0.931,
+          "output": 2.926
+        }
+      },
+      "glm-4.7": {
+        "name": "GLM-4.7",
+        "limit": {
+          "context": 200000,
+          "output": 65536
+        },
+        "cost": {
+          "input": 0.38,
+          "output": 1.6625
+        }
+      },
+      "glm-4.7-flash": {
+        "name": "GLM-4.7 Flash",
+        "limit": {
+          "context": 200000,
+          "output": 65536
+        },
+        "cost": {
+          "input": 0.057,
+          "output": 0.38
+        }
+      },
+      "kimi-k3": {
+        "name": "Kimi K3",
+        "limit": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "cost": {
+          "input": 2.7,
+          "output": 13.5
+        }
+      },
+      "kimi-k2.7-code": {
+        "name": "Kimi K2.7 Code",
+        "limit": {
+          "context": 262144,
+          "output": 65536
+        },
+        "cost": {
+          "input": 0.635,
+          "output": 2.97
+        }
+      },
+      "minimax-m3": {
+        "name": "MiniMax M3",
+        "limit": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "cost": {
+          "input": 0.27,
+          "output": 1.08
+        }
+      },
+      "deepseek-v4-pro": {
+        "name": "DeepSeek V4 Pro",
+        "limit": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "cost": {
+          "input": 0.851,
+          "output": 1.703
+        }
+      },
+      "deepseek-v4-flash": {
+        "name": "DeepSeek V4 Flash",
+        "limit": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "cost": {
+          "input": 0.0645,
+          "output": 0.129
+        }
+      },
+      "qwen3-coder-next": {
+        "name": "Qwen3 Coder Next",
+        "limit": {
+          "context": 262144,
+          "output": 65536
+        },
+        "cost": {
+          "input": 0.108,
+          "output": 0.675
+        }
+      }
+    }
   }
 }

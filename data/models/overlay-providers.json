@@ -17568,5 +17568,37 @@
         "type": "embedding"
       }
     }
+  },
+  "openllm": {
+    "id": "openllm",
+    "name": "OpenLLM",
+    "api": "https://www.openllm.sh/v1",
+    "api_key_url": "https://www.openllm.sh/sign-in",
+    "doc": "https://docs.openllm.sh/api",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://www.openllm.sh/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "models": {
+      "ultra": {
+        "name": "Ultra (fallback alias)"
+      },
+      "plus": {
+        "name": "Plus (fallback alias)"
+      },
+      "lite": {
+        "name": "Lite (fallback alias)"
+      },
+      "openllm/qwen/qwen3.7-plus": {
+        "name": "Qwen3.7 Plus (OpenLLM included)"
+      },
+      "openllm/deepseek/deepseek-v4.1-flash": {
+        "name": "DeepSeek V4.1 Flash (OpenLLM included)"
+      }
+    }
   }
 }

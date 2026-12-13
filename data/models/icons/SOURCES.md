@@ -643,3 +643,23 @@ These PNGs use first-party brand artwork. Regional and specialized templates reu
 ## TeleAI — 2026-11-29
 
 - `teleai.png` uses the 48×48 image from the [TeleAI console favicon](https://console.teleai.com.cn/favicon.ico), converted to PNG.
+
+## Adaption — 2026-12-05
+
+- `adaption.png` is the 32×32 PNG served as the [Adaption site favicon](https://adaptionlabs.ai/favicon.ico?favicon.33eut1q75uonu.ico) and linked from <https://adaptionlabs.ai/>. The same bytes are served at <https://docs.adaptionlabs.ai/favicon.ico>. The file is PNG data inside the favicon response (`image/vnd.microsoft.icon`, 32×32 RGBA) and is stored as PNG without redrawing the mark. The docs wordmark at `/_astro/logo-light.BX7q-c3z.svg` is not this icon.
+
+## Debian Inference Portal — 2026-12-02
+
+- `debian-inference-portal.png` is a 348×434 PNG rasterized from the inline Debian swirl in the navbar of <https://inference.debian.net>. The SVG is `viewBox="0 0 87.041 108.445"` with `fill="#A80030"`. That is the site's own brand mark. Unsigned `GET` of `/favicon.ico`, `/favicon.png`, `/favicon.svg`, and `/apple-touch-icon.png` on 2026-12-02 each returned HTTP 404, so there is no favicon to copy. The sponsor marks at `/static/inferact-wordmark-black.svg` and `/static/scaleway-logo.svg` are not this icon. The same viewBox and `#A80030` fill appear on the Debian open-use logo at <https://www.debian.org/logos/openlogo-nd.svg>. The PNG uses the portal path, not that multi-path file.
+
+## Hanzo AI — 2026-11-30
+
+- `hanzo.svg` is the `rel="icon"` SVG from <https://hanzo.ai/icon.svg>, linked by <https://hanzo.ai/> and the [press page](https://hanzo.ai/press).
+
+## Infercom — 2026-11-30
+
+- `infercom.png` is the 144×144 PNG from <https://infercom.ai/favicon.png>, the `rel="icon"` and `apple-touch-icon` linked by <https://infercom.ai/>. The same bytes are the docs shortcut icon at <https://docs.infercom.ai/Favicon_144x144.png>. Original bytes, retrieved 2026-11-30.
+
+## Neura Compute — 2026-12-01
+
+- `neura-compute.png` is the 311×330 PNG from <https://app.neuracomputes.com/favicon.png>, the `rel="icon"` linked by <https://app.neuracomputes.com/>. Original bytes, 143502 bytes, retrieved 2026-12-01. The wide marketing logo at <https://app.neuracomputes.com/marketing/neura-logo.png> is not this icon.

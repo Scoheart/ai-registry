@@ -1101,22 +1101,28 @@
         "name": "GPT OSS 20B"
       },
       "qwen3-embedding-0.6b": {
-        "name": "Qwen3 Embedding 0.6B"
+        "name": "Qwen3 Embedding 0.6B",
+        "type": "embedding"
       },
       "bge-m3": {
-        "name": "BGE-M3"
+        "name": "BGE-M3",
+        "type": "embedding"
       },
       "bge-reranker-base": {
-        "name": "BGE Reranker Base"
+        "name": "BGE Reranker Base",
+        "type": "reranking"
       },
       "flux-2-klein-9b": {
-        "name": "FLUX.2 Klein 9B"
+        "name": "FLUX.2 Klein 9B",
+        "type": "image"
       },
       "whisper-large-v3-turbo": {
-        "name": "Whisper Large v3 Turbo"
+        "name": "Whisper Large v3 Turbo",
+        "type": "transcription"
       },
       "aura-2-en": {
-        "name": "Aura-2 English"
+        "name": "Aura-2 English",
+        "type": "speech"
       }
     },
     "models_url": "https://inference.altare.global/v1/models"
@@ -5236,14 +5242,42 @@
         "base_url": "https://api.hanzo.ai/v1",
         "auth_required": true,
         "catalog_pricing": false
+      },
+      {
+        "protocol": "openai-responses",
+        "base_url": "https://api.hanzo.ai/v1",
+        "auth_required": true
       }
     ],
     "doc": "https://docs.hanzo.ai/docs/agents/",
     "models": {
       "free": {
         "name": "Hanzo Free"
+      },
+      "enso-auto": {
+        "name": "enso-auto"
+      },
+      "enso-flash": {
+        "name": "enso-flash"
+      },
+      "enso-pro": {
+        "name": "enso-pro"
+      },
+      "enso-max": {
+        "name": "enso-max"
+      },
+      "enso-ultra": {
+        "name": "enso-ultra"
+      },
+      "zen6": {
+        "name": "zen6"
+      },
+      "zen6-flash": {
+        "name": "zen6-flash"
       }
-    }
+    },
+    "icon": "hanzo.svg",
+    "api_key_url": "https://platform.hanzo.ai/api-keys"
   },
   "haoai": {
     "id": "haoai",
@@ -14950,8 +14984,12 @@
       },
       "TeleChat3-438B-A24B": {
         "name": "TeleChat3-438B-A24B"
+      },
+      "Xing4.0-29B-Intent": {
+        "name": "Xing4.0-29B-Intent"
       }
-    }
+    },
+    "api_key_url": "https://console.teleai.com.cn/model-service-web/system-management/api-key"
   },
   "telnyx": {
     "id": "telnyx",
@@ -17325,6 +17363,16 @@
         "protocol": "openai-compatible",
         "base_url": "https://api.infercom.ai/v1",
         "auth_required": true
+      },
+      {
+        "protocol": "anthropic",
+        "base_url": "https://api.infercom.ai/v1",
+        "auth_required": true
+      },
+      {
+        "protocol": "openai-responses",
+        "base_url": "https://api.infercom.ai/v1",
+        "auth_required": true
       }
     ],
     "models": {
@@ -17337,7 +17385,9 @@
       "MiniMax-M3.1-Flash": {
         "name": "MiniMax M3.1 Flash"
       }
-    }
+    },
+    "icon": "infercom.png",
+    "api_key_url": "https://cloud.infercom.ai/apis"
   },
   "continuumcode": {
     "name": "Continuum",
@@ -18859,6 +18909,171 @@
         "limit": {
           "output": 64000
         }
+      }
+    }
+  },
+  "adaption": {
+    "name": "Adaption",
+    "_existing_only": true,
+    "icon": "adaption.png",
+    "api_key_url": "https://adaptionlabs.ai/app/settings?tab=api_keys",
+    "doc": "https://docs.adaptionlabs.ai/",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.prod.adaptionlabs.ai/api/v1",
+        "auth_required": true
+      },
+      {
+        "protocol": "openai-responses",
+        "base_url": "https://api.prod.adaptionlabs.ai/api/v1",
+        "auth_required": true
+      }
+    ],
+    "models": {
+      "gemma-4-31b-it": {
+        "_existing_only": true,
+        "limit": {
+          "context": 256000
+        }
+      },
+      "glm-5.2": {
+        "_existing_only": true,
+        "limit": {
+          "context": 786432
+        }
+      },
+      "qwen3.5-397b": {
+        "_existing_only": true,
+        "limit": {
+          "context": 131072
+        }
+      },
+      "gemma-4-26b-a4b-it": {
+        "_existing_only": true,
+        "limit": {
+          "context": 256000
+        }
+      },
+      "qwen3.8-27b": {
+        "_existing_only": true,
+        "limit": {
+          "context": 262144
+        }
+      },
+      "deepseek-v4-flash": {
+        "_existing_only": true,
+        "limit": {
+          "context": 1048576
+        }
+      },
+      "glm-5.3-flash": {
+        "_existing_only": true,
+        "limit": {
+          "context": 1048576
+        }
+      },
+      "nemotron-SEA-LION-v4.8-120b-a12b": {
+        "name": "nemotron-SEA-LION-v4.8-120b-a12b",
+        "limit": {
+          "context": 262144
+        }
+      },
+      "qwen-SEA-LION-v5-397b-a17b-plus": {
+        "name": "qwen-SEA-LION-v5-397b-a17b-plus",
+        "limit": {
+          "context": 262144
+        }
+      }
+    }
+  },
+  "debian-inference-portal": {
+    "id": "debian-inference-portal",
+    "name": "Debian Inference Portal",
+    "api": "https://inference.debian.net/v1",
+    "icon": "debian-inference-portal.png",
+    "api_key_url": "https://inference.debian.net",
+    "doc": "https://inference.debian.net/doc",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://inference.debian.net/v1",
+        "auth_required": true
+      },
+      {
+        "protocol": "openai-responses",
+        "base_url": "https://inference.debian.net/v1",
+        "auth_required": true
+      }
+    ],
+    "models": {
+      "inferact/deepseek-v4.1-flash-1017": {
+        "name": "inferact/deepseek-v4.1-flash-1017"
+      },
+      "inferact/Kimi-K3.1": {
+        "name": "inferact/Kimi-K3.1"
+      },
+      "inferact/MiniMax-M3.1-Flash": {
+        "name": "inferact/MiniMax-M3.1-Flash"
+      },
+      "scaleway/deepseek-v4-flash-0731": {
+        "name": "scaleway/deepseek-v4-flash-0731"
+      },
+      "scaleway/deepseek-v4.1-flash": {
+        "name": "scaleway/deepseek-v4.1-flash"
+      },
+      "scaleway/glm-5.3": {
+        "name": "scaleway/glm-5.3"
+      },
+      "scaleway/qwen3.8-27b": {
+        "name": "scaleway/qwen3.8-27b"
+      }
+    }
+  },
+  "neura-compute": {
+    "id": "neura-compute",
+    "name": "Neura Compute",
+    "api": "https://app.neuracomputes.com/v1",
+    "icon": "neura-compute.png",
+    "api_key_url": "https://app.neuracomputes.com/console/api-keys",
+    "doc": "https://app.neuracomputes.com/docs",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://app.neuracomputes.com/v1",
+        "auth_required": true
+      }
+    ],
+    "models": {
+      "MiniMaxAI/MiniMax-M3": {
+        "name": "MiniMaxAI/MiniMax-M3"
+      },
+      "Qwen/Qwen3.6-Plus": {
+        "name": "Qwen/Qwen3.6-Plus"
+      },
+      "Qwen/Qwen3.8-2.4T-A95B": {
+        "name": "Qwen/Qwen3.8-2.4T-A95B"
+      },
+      "deepseek-ai/DeepSeek-V4-Pro-0813": {
+        "name": "deepseek-ai/DeepSeek-V4-Pro-0813"
+      },
+      "deepseek-ai/DeepSeek-V4.1-Flash": {
+        "name": "deepseek-ai/DeepSeek-V4.1-Flash"
+      },
+      "meta-models/Muse-Spark-Open-816B-A42B": {
+        "name": "meta-models/Muse-Spark-Open-816B-A42B"
+      },
+      "moonshotai/Kimi-K3": {
+        "name": "moonshotai/Kimi-K3"
+      },
+      "openai/gpt-oss-120b": {
+        "name": "openai/gpt-oss-120b"
+      },
+      "zai-org/GLM-5.3": {
+        "name": "zai-org/GLM-5.3"
+      },
+      "zai-org/GLM-5.3-Flash": {
+        "name": "zai-org/GLM-5.3-Flash"
       }
     }
   }

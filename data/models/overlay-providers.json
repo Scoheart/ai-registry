@@ -15686,5 +15686,28 @@
       }
     },
     "homepage": "https://myaitoken.io/"
+  },
+  "simplepod": {
+    "name": "SimplePod",
+    "api": "https://models.simplepod.ai/v1",
+    "models_url": "https://models.simplepod.ai/v1/models",
+    "doc": "https://simplepod.ai/zh/llm-api",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://models.simplepod.ai/v1",
+        "auth_required": true
+      }
+    ],
+    "models": {
+      "qwen4-35b-a3b": {
+        "name": "Qwen4 35B-A3B",
+        "limit": {
+          "context": 1000000
+        },
+        "tool_call": true,
+        "reasoning": false
+      }
+    }
   }
 }

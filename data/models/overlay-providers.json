@@ -15590,5 +15590,24 @@
       }
     },
     "homepage": "https://nabh.cloud/"
+  },
+  "myai-network": {
+    "name": "MyAi Network",
+    "api": "https://api.myaitoken.io/v1",
+    "api_key_url": "https://myaitoken.io/start",
+    "doc": "https://myaitoken.io/start",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.myaitoken.io/v1",
+        "auth_required": true
+      }
+    ],
+    "models": {
+      "qwen3:8b": {
+        "name": "Qwen3 8B"
+      }
+    },
+    "homepage": "https://myaitoken.io/"
   }
 }

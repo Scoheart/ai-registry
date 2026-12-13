@@ -232124,6 +232124,36 @@
       }
     }
   },
+  "simplepod": {
+    "id": "simplepod",
+    "name": "SimplePod",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://models.simplepod.ai/v1",
+    "models_url": "https://models.simplepod.ai/v1/models",
+    "api_key_url": "https://simplepod.ai/zh/llm-api",
+    "doc": "https://simplepod.ai/zh/llm-api",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://models.simplepod.ai/v1",
+        "auth_required": true
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "qwen4-35b-a3b": {
+        "id": "qwen4-35b-a3b",
+        "name": "Qwen4 35B-A3B",
+        "limit": {
+          "context": 1000000
+        },
+        "tool_call": true,
+        "reasoning": false
+      }
+    }
+  },
   "sk-telecom-ax-tts": {
     "id": "sk-telecom-ax-tts",
     "name": "SK Telecom A.X TTS",

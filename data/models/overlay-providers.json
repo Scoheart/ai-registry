@@ -17568,5 +17568,106 @@
         "type": "embedding"
       }
     }
+  },
+  "plugsky": {
+    "id": "plugsky",
+    "name": "Plugsky",
+    "api": "https://api.plugsky.com/v1",
+    "api_key_url": "https://plugsky.com/dashboard",
+    "doc": "https://plugsky.com/docs",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.plugsky.com/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "models": {
+      "plugsky-micro": {
+        "name": "Plugsky Micro",
+        "limit": {
+          "context": 262144,
+          "output": 8192
+        }
+      },
+      "plugsky-lite": {
+        "name": "Plugsky Lite",
+        "limit": {
+          "context": 262144,
+          "output": 8192
+        }
+      },
+      "plugsky-plus": {
+        "name": "Plugsky Plus",
+        "limit": {
+          "context": 262144,
+          "output": 8192
+        }
+      },
+      "plugsky-pro": {
+        "name": "Plugsky Pro",
+        "limit": {
+          "context": 262144,
+          "output": 16384
+        }
+      },
+      "plugsky-max": {
+        "name": "Plugsky Max",
+        "limit": {
+          "context": 262144,
+          "output": 16384
+        }
+      },
+      "plugsky-frontier": {
+        "name": "Plugsky Frontier",
+        "limit": {
+          "context": 262144,
+          "output": 8192
+        }
+      },
+      "plugsky-ultra": {
+        "name": "Plugsky Ultra",
+        "limit": {
+          "context": 262144,
+          "output": 16384
+        }
+      },
+      "plugsky-reasoning": {
+        "name": "Plugsky Reasoning",
+        "limit": {
+          "context": 262144,
+          "output": 16384
+        }
+      },
+      "plugsky-coder": {
+        "name": "Plugsky Coder",
+        "limit": {
+          "context": 262144,
+          "output": 16384
+        }
+      },
+      "plugsky-coder-ultra": {
+        "name": "Plugsky Coder Ultra",
+        "limit": {
+          "context": 262144,
+          "output": 16384
+        }
+      },
+      "plugsky-deepseek-pro": {
+        "name": "Plugsky DeepSeek Pro",
+        "limit": {
+          "context": 262144,
+          "output": 16384
+        }
+      },
+      "plugsky-kimi": {
+        "name": "Plugsky Kimi",
+        "limit": {
+          "context": 262144,
+          "output": 8192
+        }
+      }
+    }
   }
 }

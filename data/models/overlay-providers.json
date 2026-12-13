@@ -17568,5 +17568,134 @@
         "type": "embedding"
       }
     }
+  },
+  "vlm-run": {
+    "id": "vlm-run",
+    "name": "VLM Run",
+    "api": "https://gateway.vlm.run/openai",
+    "api_key_url": "https://app.vlm.run/dashboard/settings/api-keys",
+    "doc": "https://docs.vlm.run/gateway/introduction",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://gateway.vlm.run/openai",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "models": {
+      "vlm-run/ocr:auto": {
+        "name": "OCR Auto"
+      },
+      "qwen/qwen3.5-0.8b": {
+        "name": "Qwen3.5 0.8B",
+        "limit": {
+          "context": 81920,
+          "output": 4096
+        },
+        "cost": {
+          "input": 0.08,
+          "output": 0.15
+        }
+      },
+      "qwen/qwen3.8-27b": {
+        "name": "Qwen3.8 27B",
+        "limit": {
+          "context": 262144,
+          "output": 32000
+        },
+        "cost": {
+          "input": 0.35,
+          "output": 2.55
+        }
+      },
+      "qwen/qwen4-35b-a3b": {
+        "name": "Qwen4 35B A3B",
+        "limit": {
+          "context": 262144,
+          "output": 32000
+        },
+        "cost": {
+          "input": 0.15,
+          "output": 1.1
+        }
+      },
+      "zai-org/glm-ocr": {
+        "name": "GLM-OCR",
+        "limit": {
+          "context": 8192,
+          "output": 4096
+        },
+        "cost": {
+          "input": 0.1,
+          "output": 0.2
+        }
+      },
+      "paddlepaddle/paddleocr-vl-1.8": {
+        "name": "PaddleOCR-VL 1.8",
+        "limit": {
+          "context": 16384,
+          "output": 4096
+        },
+        "cost": {
+          "input": 0.15,
+          "output": 0.35
+        }
+      },
+      "google/gemini-3.8-flash": {
+        "name": "Gemini 3.8 Flash",
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 0.75,
+          "output": 3.75
+        }
+      },
+      "google/gemini-4-argon": {
+        "name": "Gemini 4 Argon",
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 2,
+          "output": 10
+        }
+      },
+      "moonshotai/kimi-k3": {
+        "name": "Kimi K3",
+        "limit": {
+          "context": 262144
+        },
+        "cost": {
+          "input": 3,
+          "output": 15
+        }
+      },
+      "minimax/minimax-m3": {
+        "name": "MiniMax M3",
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 0.3,
+          "output": 1.2
+        }
+      },
+      "qwen/qwen3-vl-embedding-2b": {
+        "name": "Qwen3-VL Embedding 2B",
+        "limit": {
+          "context": 8192,
+          "output": 4096
+        },
+        "cost": {
+          "input": 0.02,
+          "output": 0
+        }
+      },
+      "nvidia/parakeet-tdt-0.6b-v3": {
+        "name": "Parakeet TDT 0.6B v3"
+      }
+    }
   }
 }

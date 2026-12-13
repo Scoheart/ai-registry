@@ -153600,6 +153600,31 @@
     ],
     "models": {}
   },
+  "myai-network": {
+    "id": "myai-network",
+    "name": "MyAi Network",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://api.myaitoken.io/v1",
+    "models_url": "https://api.myaitoken.io/v1/models",
+    "api_key_url": "https://myaitoken.io/start",
+    "doc": "https://myaitoken.io/start",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.myaitoken.io/v1",
+        "auth_required": true
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "qwen3:8b": {
+        "id": "qwen3:8b",
+        "name": "Qwen3 8B"
+      }
+    }
+  },
   "naapi-cc": {
     "id": "naapi-cc",
     "name": "naapi.cc",

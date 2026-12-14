@@ -87294,7 +87294,48 @@
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "MiniMaxAI/MiniMax-M2.5": {
+        "id": "MiniMaxAI/MiniMax-M2.5",
+        "name": "MiniMaxAI/MiniMax-M2.5"
+      },
+      "Qwen/Qwen3-VL-8B-Instruct": {
+        "id": "Qwen/Qwen3-VL-8B-Instruct",
+        "name": "Qwen/Qwen3-VL-8B-Instruct"
+      },
+      "Qwen/Qwen3.6-27B": {
+        "id": "Qwen/Qwen3.6-27B",
+        "name": "Qwen/Qwen3.6-27B"
+      },
+      "Qwen/Qwen3.8-27B": {
+        "id": "Qwen/Qwen3.8-27B",
+        "name": "Qwen/Qwen3.8-27B"
+      },
+      "deepseek-ai/DeepSeek-V3.2": {
+        "id": "deepseek-ai/DeepSeek-V3.2",
+        "name": "deepseek-ai/DeepSeek-V3.2"
+      },
+      "google/gemma-4-26B-A4B-it": {
+        "id": "google/gemma-4-26B-A4B-it",
+        "name": "google/gemma-4-26B-A4B-it"
+      },
+      "moonshotai/Kimi-K3": {
+        "id": "moonshotai/Kimi-K3",
+        "name": "moonshotai/Kimi-K3"
+      },
+      "openai/gpt-oss-120b": {
+        "id": "openai/gpt-oss-120b",
+        "name": "openai/gpt-oss-120b"
+      },
+      "openai/gpt-oss-20b": {
+        "id": "openai/gpt-oss-20b",
+        "name": "openai/gpt-oss-20b"
+      },
+      "zai-org/GLM-5.3": {
+        "id": "zai-org/GLM-5.3",
+        "name": "zai-org/GLM-5.3"
+      }
+    }
   },
   "felo": {
     "id": "felo",
@@ -87302,8 +87343,8 @@
     "npm": "@ai-sdk/openai-compatible",
     "api": "https://openapi.felo.ai/api/v1",
     "models_url": "https://openapi.felo.ai/api/v1/models",
-    "api_key_url": "https://openapi.felo.ai/ja/llm-gateway",
-    "doc": "https://openapi.felo.ai/ja/llm-gateway",
+    "api_key_url": "https://openapi.felo.ai/llm-gateway",
+    "doc": "https://openapi.felo.ai/llm-gateway",
     "icon": "felo.png",
     "connections": [
       {
@@ -87320,7 +87361,7 @@
       },
       {
         "protocol": "anthropic",
-        "base_url": "https://openapi.felo.ai/api/v1",
+        "base_url": "https://openapi.felo.ai/api",
         "auth_required": true,
         "catalog_pricing": false
       }
@@ -87328,7 +87369,129 @@
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "decisions-fast:free": {
+        "id": "decisions-fast:free",
+        "name": "decisions-fast:free",
+        "limit": {
+          "context": 32768
+        },
+        "type": "decision"
+      },
+      "dots-3-note-preview:free": {
+        "id": "dots-3-note-preview:free",
+        "name": "dots-3-note-preview:free",
+        "limit": {
+          "context": 524288
+        }
+      },
+      "ernie-5.5-flash-preview:free": {
+        "id": "ernie-5.5-flash-preview:free",
+        "name": "ernie-5.5-flash-preview:free"
+      },
+      "flint-v1.0:free": {
+        "id": "flint-v1.0:free",
+        "name": "flint-v1.0:free",
+        "limit": {
+          "context": 262144
+        }
+      },
+      "flint-v1.1:free": {
+        "id": "flint-v1.1:free",
+        "name": "flint-v1.1:free",
+        "limit": {
+          "context": 262144
+        }
+      },
+      "gemma-4-26b-a4b-it:free": {
+        "id": "gemma-4-26b-a4b-it:free",
+        "name": "gemma-4-26b-a4b-it:free",
+        "limit": {
+          "context": 262144
+        }
+      },
+      "heygen-voice-1-turbo:free": {
+        "id": "heygen-voice-1-turbo:free",
+        "name": "heygen-voice-1-turbo:free",
+        "type": "speech"
+      },
+      "inkling-2-small:free": {
+        "id": "inkling-2-small:free",
+        "name": "inkling-2-small:free"
+      },
+      "lfm-3-1.7b:free": {
+        "id": "lfm-3-1.7b:free",
+        "name": "lfm-3-1.7b:free",
+        "limit": {
+          "context": 262144
+        }
+      },
+      "ling-3.2-flash:free": {
+        "id": "ling-3.2-flash:free",
+        "name": "ling-3.2-flash:free"
+      },
+      "lingdt-decision-fast-1.0:free": {
+        "id": "lingdt-decision-fast-1.0:free",
+        "name": "lingdt-decision-fast-1.0:free",
+        "limit": {
+          "context": 32768
+        },
+        "type": "decision"
+      },
+      "muse-ember-1.1:free": {
+        "id": "muse-ember-1.1:free",
+        "name": "muse-ember-1.1:free"
+      },
+      "nemotron-3-ultra-550b-a55b:free": {
+        "id": "nemotron-3-ultra-550b-a55b:free",
+        "name": "nemotron-3-ultra-550b-a55b:free"
+      },
+      "nemotron-3.5-lightning:free": {
+        "id": "nemotron-3.5-lightning:free",
+        "name": "nemotron-3.5-lightning:free"
+      },
+      "nemotron-3.5-super-vl:free": {
+        "id": "nemotron-3.5-super-vl:free",
+        "name": "nemotron-3.5-super-vl:free"
+      },
+      "pplx-decider-flash-v1.3:free": {
+        "id": "pplx-decider-flash-v1.3:free",
+        "name": "pplx-decider-flash-v1.3:free",
+        "limit": {
+          "context": 262144
+        },
+        "type": "decision"
+      },
+      "pplx-decider-v1.3:free": {
+        "id": "pplx-decider-v1.3:free",
+        "name": "pplx-decider-v1.3:free",
+        "limit": {
+          "context": 262144
+        },
+        "type": "decision"
+      },
+      "recraft-v4.1-flash-v2:free": {
+        "id": "recraft-v4.1-flash-v2:free",
+        "name": "recraft-v4.1-flash-v2:free",
+        "type": "image"
+      },
+      "s2.1-pro-free:free": {
+        "id": "s2.1-pro-free:free",
+        "name": "s2.1-pro-free:free",
+        "type": "speech"
+      },
+      "toolcall:free": {
+        "id": "toolcall:free",
+        "name": "toolcall:free"
+      },
+      "xing4.0-29b-a4b:free": {
+        "id": "xing4.0-29b-a4b:free",
+        "name": "xing4.0-29b-a4b:free",
+        "limit": {
+          "context": 262144
+        }
+      }
+    }
   },
   "fiftyx": {
     "id": "fiftyx",
@@ -87392,7 +87555,270 @@
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "9jalingo-tts-1": {
+        "id": "9jalingo-tts-1",
+        "name": "9jalingo-tts-1",
+        "type": "speech"
+      },
+      "deepseek-v4-flash-0731": {
+        "id": "deepseek-v4-flash-0731",
+        "name": "deepseek-v4-flash-0731",
+        "limit": {
+          "context": 1048576
+        }
+      },
+      "deepseek-v4-pro-pinned": {
+        "id": "deepseek-v4-pro-pinned",
+        "name": "deepseek-v4-pro-pinned",
+        "limit": {
+          "context": 1048576
+        }
+      },
+      "deepseek-v4.1-flash": {
+        "id": "deepseek-v4.1-flash",
+        "name": "deepseek-v4.1-flash",
+        "limit": {
+          "context": 1048576
+        }
+      },
+      "deepseek-v4.1-flash-1017": {
+        "id": "deepseek-v4.1-flash-1017",
+        "name": "deepseek-v4.1-flash-1017",
+        "limit": {
+          "context": 1048576
+        }
+      },
+      "deepseek-v4.1-flash-pinned": {
+        "id": "deepseek-v4.1-flash-pinned",
+        "name": "deepseek-v4.1-flash-pinned",
+        "limit": {
+          "context": 1048576
+        }
+      },
+      "dola-seed-2.1-turbo": {
+        "id": "dola-seed-2.1-turbo",
+        "name": "dola-seed-2.1-turbo",
+        "limit": {
+          "context": 262144
+        }
+      },
+      "fikra-auto": {
+        "id": "fikra-auto",
+        "name": "fikra-auto",
+        "limit": {
+          "context": 262144
+        }
+      },
+      "fikra-auto-pro": {
+        "id": "fikra-auto-pro",
+        "name": "fikra-auto-pro",
+        "limit": {
+          "context": 1048576
+        }
+      },
+      "fikra-code-35b": {
+        "id": "fikra-code-35b",
+        "name": "fikra-code-35b",
+        "limit": {
+          "context": 262144
+        }
+      },
+      "fikra-pro-120b": {
+        "id": "fikra-pro-120b",
+        "name": "fikra-pro-120b",
+        "limit": {
+          "context": 131072
+        }
+      },
+      "fikra-qwen-27b-abliterated": {
+        "id": "fikra-qwen-27b-abliterated",
+        "name": "fikra-qwen-27b-abliterated",
+        "limit": {
+          "context": 32768
+        }
+      },
+      "fikra-stt": {
+        "id": "fikra-stt",
+        "name": "fikra-stt",
+        "type": "transcription"
+      },
+      "fikra-tts": {
+        "id": "fikra-tts",
+        "name": "fikra-tts",
+        "type": "speech"
+      },
+      "gemini-4-hydrogen": {
+        "id": "gemini-4-hydrogen",
+        "name": "gemini-4-hydrogen",
+        "limit": {
+          "context": 1048576
+        }
+      },
+      "gemini-decision-1": {
+        "id": "gemini-decision-1",
+        "name": "gemini-decision-1",
+        "type": "decision"
+      },
+      "glm-5.2": {
+        "id": "glm-5.2",
+        "name": "glm-5.2",
+        "limit": {
+          "context": 262144
+        }
+      },
+      "glm-5.3": {
+        "id": "glm-5.3",
+        "name": "glm-5.3",
+        "limit": {
+          "context": 327680
+        }
+      },
+      "glm-5.3-flash": {
+        "id": "glm-5.3-flash",
+        "name": "glm-5.3-flash",
+        "limit": {
+          "context": 327680
+        }
+      },
+      "inkling-2-small": {
+        "id": "inkling-2-small",
+        "name": "inkling-2-small",
+        "limit": {
+          "context": 1048576
+        }
+      },
+      "inkling-small": {
+        "id": "inkling-small",
+        "name": "inkling-small",
+        "limit": {
+          "context": 524288
+        }
+      },
+      "kimi-k3": {
+        "id": "kimi-k3",
+        "name": "kimi-k3",
+        "limit": {
+          "context": 1113088
+        }
+      },
+      "mimo-v2.6-pro": {
+        "id": "mimo-v2.6-pro",
+        "name": "mimo-v2.6-pro",
+        "limit": {
+          "context": 1048576
+        }
+      },
+      "minimax-h3": {
+        "id": "minimax-h3",
+        "name": "minimax-h3",
+        "type": "video"
+      },
+      "nvidia-nemotron-3.5-super-vl": {
+        "id": "nvidia-nemotron-3.5-super-vl",
+        "name": "nvidia-nemotron-3.5-super-vl",
+        "limit": {
+          "context": 1048576
+        }
+      },
+      "qwen-embedding": {
+        "id": "qwen-embedding",
+        "name": "qwen-embedding",
+        "type": "embedding"
+      },
+      "qwen-plus": {
+        "id": "qwen-plus",
+        "name": "qwen-plus",
+        "limit": {
+          "context": 1048576
+        }
+      },
+      "qwen3.6-35b": {
+        "id": "qwen3.6-35b",
+        "name": "qwen3.6-35b",
+        "limit": {
+          "context": 1048576
+        }
+      },
+      "qwen3.8-27b": {
+        "id": "qwen3.8-27b",
+        "name": "qwen3.8-27b",
+        "limit": {
+          "context": 1001536
+        }
+      },
+      "qwen3.8-27b-free": {
+        "id": "qwen3.8-27b-free",
+        "name": "qwen3.8-27b-free"
+      },
+      "qwen3.8-max": {
+        "id": "qwen3.8-max",
+        "name": "qwen3.8-max",
+        "limit": {
+          "context": 1048576
+        }
+      },
+      "qwen4-max": {
+        "id": "qwen4-max",
+        "name": "qwen4-max",
+        "limit": {
+          "context": 1048576
+        }
+      },
+      "seed-2.0-code": {
+        "id": "seed-2.0-code",
+        "name": "seed-2.0-code",
+        "limit": {
+          "context": 262144
+        }
+      },
+      "seed-2.0-lite": {
+        "id": "seed-2.0-lite",
+        "name": "seed-2.0-lite",
+        "limit": {
+          "context": 262144
+        }
+      },
+      "seed-2.0-mini": {
+        "id": "seed-2.0-mini",
+        "name": "seed-2.0-mini",
+        "limit": {
+          "context": 262144
+        }
+      },
+      "seed-2.0-pro": {
+        "id": "seed-2.0-pro",
+        "name": "seed-2.0-pro",
+        "limit": {
+          "context": 262144
+        }
+      },
+      "seedream-4.0": {
+        "id": "seedream-4.0",
+        "name": "seedream-4.0",
+        "type": "image"
+      },
+      "seedream-4.5": {
+        "id": "seedream-4.5",
+        "name": "seedream-4.5",
+        "type": "image"
+      },
+      "seedream-5.0-flash": {
+        "id": "seedream-5.0-flash",
+        "name": "seedream-5.0-flash",
+        "type": "image"
+      },
+      "seedream-5.0-lite": {
+        "id": "seedream-5.0-lite",
+        "name": "seedream-5.0-lite",
+        "type": "image"
+      },
+      "seedream-5.0-pro": {
+        "id": "seedream-5.0-pro",
+        "name": "seedream-5.0-pro",
+        "type": "image"
+      }
+    }
   },
   "fireworks-ai": {
     "id": "fireworks-ai",
@@ -89195,12 +89621,101 @@
     "id": "flymy",
     "name": "FlyMy.AI",
     "api": "https://api.flymy.ai/api/v1",
-    "api_key_url": "https://docs.flymy.ai/api/models-endpoints",
-    "doc": "https://docs.flymy.ai/api/models-endpoints",
+    "api_key_url": "https://docs.flymy.ai/guides/use-llms",
+    "doc": "https://docs.flymy.ai/guides/use-llms",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "flymyai/deepseek-v4_1-flash": {
+        "id": "flymyai/deepseek-v4_1-flash",
+        "name": "flymyai/deepseek-v4_1-flash"
+      },
+      "flymyai/glm-5_3": {
+        "id": "flymyai/glm-5_3",
+        "name": "flymyai/glm-5_3"
+      },
+      "flymyai/google-gemini-25-flash": {
+        "id": "flymyai/google-gemini-25-flash",
+        "name": "flymyai/google-gemini-25-flash"
+      },
+      "flymyai/google-gemini-3-flash-preview": {
+        "id": "flymyai/google-gemini-3-flash-preview",
+        "name": "flymyai/google-gemini-3-flash-preview"
+      },
+      "flymyai/google-gemini-31-flash-lite-preview": {
+        "id": "flymyai/google-gemini-31-flash-lite-preview",
+        "name": "flymyai/google-gemini-31-flash-lite-preview"
+      },
+      "flymyai/google-gemini-31-pro-preview": {
+        "id": "flymyai/google-gemini-31-pro-preview",
+        "name": "flymyai/google-gemini-31-pro-preview"
+      },
+      "flymyai/grok-4_7": {
+        "id": "flymyai/grok-4_7",
+        "name": "flymyai/grok-4_7"
+      },
+      "flymyai/hy4": {
+        "id": "flymyai/hy4",
+        "name": "flymyai/hy4"
+      },
+      "flymyai/hy4-flash": {
+        "id": "flymyai/hy4-flash",
+        "name": "flymyai/hy4-flash"
+      },
+      "flymyai/inkling-2-mini": {
+        "id": "flymyai/inkling-2-mini",
+        "name": "flymyai/inkling-2-mini"
+      },
+      "flymyai/inkling-2-small": {
+        "id": "flymyai/inkling-2-small",
+        "name": "flymyai/inkling-2-small"
+      },
+      "flymyai/kimi-k3_1-pro": {
+        "id": "flymyai/kimi-k3_1-pro",
+        "name": "flymyai/kimi-k3_1-pro"
+      },
+      "flymyai/mimo-v2_6-flash": {
+        "id": "flymyai/mimo-v2_6-flash",
+        "name": "flymyai/mimo-v2_6-flash"
+      },
+      "flymyai/mimo-v2_6-pro": {
+        "id": "flymyai/mimo-v2_6-pro",
+        "name": "flymyai/mimo-v2_6-pro"
+      },
+      "flymyai/minimax-m3_1-flash": {
+        "id": "flymyai/minimax-m3_1-flash",
+        "name": "flymyai/minimax-m3_1-flash"
+      },
+      "flymyai/mistral-large-4": {
+        "id": "flymyai/mistral-large-4",
+        "name": "flymyai/mistral-large-4"
+      },
+      "flymyai/muse-ember": {
+        "id": "flymyai/muse-ember",
+        "name": "flymyai/muse-ember"
+      },
+      "flymyai/muse-spark-open": {
+        "id": "flymyai/muse-spark-open",
+        "name": "flymyai/muse-spark-open"
+      },
+      "flymyai/muse-wonder": {
+        "id": "flymyai/muse-wonder",
+        "name": "flymyai/muse-wonder"
+      },
+      "flymyai/nemotron-3_5-super-vl": {
+        "id": "flymyai/nemotron-3_5-super-vl",
+        "name": "flymyai/nemotron-3_5-super-vl"
+      },
+      "flymyai/qwen4-max": {
+        "id": "flymyai/qwen4-max",
+        "name": "flymyai/qwen4-max"
+      },
+      "flymyai/step-5-preview": {
+        "id": "flymyai/step-5-preview",
+        "name": "flymyai/step-5-preview"
+      }
+    }
   },
   "forefront": {
     "id": "forefront",

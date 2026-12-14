@@ -980,7 +980,25 @@
     "icon": "alibaba.png",
     "search_names": [
       "Alibaba Cloud"
-    ]
+    ],
+    "models": {
+      "qwen3.7-text-embedding": {
+        "name": "Qwen3.7 Text Embedding",
+        "type": "embedding"
+      },
+      "text-embedding-v4": {
+        "name": "Text Embedding v4",
+        "type": "embedding"
+      },
+      "tongyi-embedding-vision-plus": {
+        "name": "Tongyi Embedding Vision Plus",
+        "type": "embedding"
+      },
+      "qwen3-rerank": {
+        "name": "Qwen3 Rerank",
+        "type": "reranking"
+      }
+    }
   },
   "alibaba-cn": {
     "_existing_only": true,
@@ -3280,7 +3298,37 @@
       }
     ],
     "api_key_url": "https://dash.cloudflare.com/profile/api-tokens",
-    "icon": "cloudflare-workers-ai.ico"
+    "icon": "cloudflare-workers-ai.ico",
+    "models": {
+      "@cf/baai/bge-m3": {
+        "name": "BGE-M3",
+        "type": "embedding"
+      },
+      "@cf/baai/bge-large-en-v1.5": {
+        "name": "BGE Large EN v1.5",
+        "type": "embedding"
+      },
+      "@cf/baai/bge-small-en-v1.5": {
+        "name": "BGE Small EN v1.5",
+        "type": "embedding"
+      },
+      "@cf/qwen/qwen3-embedding-0.6b": {
+        "name": "Qwen3 Embedding 0.6B",
+        "type": "embedding"
+      },
+      "@cf/google/embeddinggemma-300m": {
+        "name": "EmbeddingGemma 300M",
+        "type": "embedding"
+      },
+      "@cf/google/embeddinggemma-2": {
+        "name": "EmbeddingGemma 2",
+        "type": "embedding"
+      },
+      "@cf/baai/bge-reranker-base": {
+        "name": "BGE Reranker Base",
+        "type": "reranking"
+      }
+    }
   },
   "cloudgpu": {
     "id": "cloudgpu",
@@ -11565,7 +11613,17 @@
     "name": "Nomic AI",
     "api": "https://api-atlas.nomic.ai/v1/embedding/text",
     "homepage": "https://docs.nomic.ai/",
-    "doc": "https://docs.nomic.ai/"
+    "doc": "https://docs.nomic.ai/atlas/embeddings-and-retrieval/generate-embeddings",
+    "models": {
+      "nomic-embed-text-v1.5": {
+        "name": "Nomic Embed Text v1.5",
+        "type": "embedding"
+      },
+      "nomic-embed-vision-v1.5": {
+        "name": "Nomic Embed Vision v1.5",
+        "type": "embedding"
+      }
+    }
   },
   "northern-inference": {
     "id": "northern-inference",
@@ -11776,7 +11834,33 @@
     "icon": "nvidia.png",
     "search_names": [
       "NVIDIA NIM"
-    ]
+    ],
+    "models": {
+      "nvidia/nemotron-3-embed-1b": {
+        "name": "Nemotron 3 Embed 1B",
+        "type": "embedding"
+      },
+      "nvidia/nemotron-3.5-embed-1b": {
+        "name": "Nemotron 3.5 Embed 1B",
+        "type": "embedding"
+      },
+      "nvidia/nemotron-3.5-embed-8b": {
+        "name": "Nemotron 3.5 Embed 8B",
+        "type": "embedding"
+      },
+      "nvidia/nemotron-3.5-rerank-8b": {
+        "name": "Nemotron 3.5 Rerank 8B",
+        "type": "reranking"
+      },
+      "nvidia/llama-nemotron-rerank-1b-v2": {
+        "name": "Llama Nemotron Rerank 1B v2",
+        "type": "reranking"
+      },
+      "nvidia/nv-rerankqa-mistral-4b-v3": {
+        "name": "NV RerankQA Mistral 4B v3",
+        "type": "reranking"
+      }
+    }
   },
   "nyckel": {
     "id": "nyckel",
@@ -12451,7 +12535,17 @@
       }
     ],
     "api_key_url": "https://openrouter.ai/workspaces/default/keys",
-    "icon": "openrouter.png"
+    "icon": "openrouter.png",
+    "models": {
+      "openai/text-embedding-3-small": {
+        "name": "Text Embedding 3 Small",
+        "type": "embedding"
+      },
+      "nvidia/nemotron-3-embed-1b:free": {
+        "name": "Nemotron 3 Embed 1B (free)",
+        "type": "embedding"
+      }
+    }
   },
   "opentyphoon": {
     "id": "opentyphoon",
@@ -15150,6 +15244,30 @@
       },
       "Qwen/Qwen3-Next-80B-A3B-Instruct": {
         "name": "Qwen/Qwen3-Next-80B-A3B-Instruct"
+      },
+      "Qwen/Qwen3-Embedding-8B": {
+        "name": "Qwen3 Embedding 8B",
+        "type": "embedding"
+      },
+      "Qwen/Qwen3-Embedding-4B": {
+        "name": "Qwen3 Embedding 4B",
+        "type": "embedding"
+      },
+      "Qwen/Qwen3-Embedding-0.6B": {
+        "name": "Qwen3 Embedding 0.6B",
+        "type": "embedding"
+      },
+      "Qwen/Qwen3-Reranker-8B": {
+        "name": "Qwen3 Reranker 8B",
+        "type": "reranking"
+      },
+      "Qwen/Qwen3-Reranker-4B": {
+        "name": "Qwen3 Reranker 4B",
+        "type": "reranking"
+      },
+      "Qwen/Qwen3-Reranker-0.6B": {
+        "name": "Qwen3 Reranker 0.6B",
+        "type": "reranking"
       }
     },
     "name": "SiliconFlow",

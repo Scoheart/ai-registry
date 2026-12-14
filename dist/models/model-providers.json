@@ -32495,6 +32495,68 @@
       }
     }
   },
+  "apishare": {
+    "id": "apishare",
+    "name": "APIShare",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://apishare.cc/v1",
+    "models_url": "https://apishare.cc/v1/models",
+    "api_key_url": "https://apishare.cc/docs",
+    "doc": "https://apishare.cc/docs",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://apishare.cc/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "Agnes/agnes-3.0-flash:free": {
+        "id": "Agnes/agnes-3.0-flash:free",
+        "name": "Agnes/agnes-3.0-flash:free"
+      },
+      "ApiShare/alibaba/qwen3.7-plus:free": {
+        "id": "ApiShare/alibaba/qwen3.7-plus:free",
+        "name": "ApiShare/alibaba/qwen3.7-plus:free"
+      },
+      "ApiShare/alibaba/qwen3.8-max:free": {
+        "id": "ApiShare/alibaba/qwen3.8-max:free",
+        "name": "ApiShare/alibaba/qwen3.8-max:free"
+      },
+      "ApiShare/alibaba/qwen4-max:free": {
+        "id": "ApiShare/alibaba/qwen4-max:free",
+        "name": "ApiShare/alibaba/qwen4-max:free"
+      },
+      "ApiShare/deepseek/deepseek-v4-pro:free": {
+        "id": "ApiShare/deepseek/deepseek-v4-pro:free",
+        "name": "ApiShare/deepseek/deepseek-v4-pro:free"
+      },
+      "ApiShare/deepseek/deepseek-v4.1-flash:free": {
+        "id": "ApiShare/deepseek/deepseek-v4.1-flash:free",
+        "name": "ApiShare/deepseek/deepseek-v4.1-flash:free"
+      },
+      "ApiShare/zhipu/glm-5.2:free": {
+        "id": "ApiShare/zhipu/glm-5.2:free",
+        "name": "ApiShare/zhipu/glm-5.2:free"
+      },
+      "JamesFoster/tencent/Hunyuan-MT-7B": {
+        "id": "JamesFoster/tencent/Hunyuan-MT-7B",
+        "name": "JamesFoster/tencent/Hunyuan-MT-7B"
+      },
+      "MeiLin/THUDM/GLM-4-9B-0414": {
+        "id": "MeiLin/THUDM/GLM-4-9B-0414",
+        "name": "MeiLin/THUDM/GLM-4-9B-0414"
+      },
+      "MeiLin/THUDM/GLM-Z1-9B-0414": {
+        "id": "MeiLin/THUDM/GLM-Z1-9B-0414",
+        "name": "MeiLin/THUDM/GLM-Z1-9B-0414"
+      }
+    }
+  },
   "apivai": {
     "id": "apivai",
     "name": "APIVai",
@@ -41228,6 +41290,103 @@
             "text"
           ]
         }
+      }
+    }
+  },
+  "bettertoken": {
+    "id": "bettertoken",
+    "name": "BetterToken",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://bettertoken.ai/v1",
+    "models_url": "https://bettertoken.ai/v1/models",
+    "api_key_url": "https://docs.bettertoken.ai/en/api-reference/video-wan",
+    "doc": "https://docs.bettertoken.ai/en/api-reference/video-wan",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://bettertoken.ai/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "doubao-seedance-2-0-260128": {
+        "id": "doubao-seedance-2-0-260128",
+        "name": "doubao-seedance-2-0-260128",
+        "type": "video"
+      },
+      "doubao-seedance-2-0-fast-260128": {
+        "id": "doubao-seedance-2-0-fast-260128",
+        "name": "doubao-seedance-2-0-fast-260128",
+        "type": "video"
+      },
+      "doubao-seedance-2-0-mini-260615": {
+        "id": "doubao-seedance-2-0-mini-260615",
+        "name": "doubao-seedance-2-0-mini-260615",
+        "type": "video"
+      },
+      "doubao-seedance-2-5-260628": {
+        "id": "doubao-seedance-2-5-260628",
+        "name": "doubao-seedance-2-5-260628",
+        "type": "video"
+      },
+      "happywan": {
+        "id": "happywan",
+        "name": "happywan",
+        "type": "video"
+      },
+      "kling-3.0-turbo": {
+        "id": "kling-3.0-turbo",
+        "name": "kling-3.0-turbo",
+        "type": "video"
+      },
+      "kling-v3": {
+        "id": "kling-v3",
+        "name": "kling-v3",
+        "type": "video"
+      },
+      "kling-v3-omni": {
+        "id": "kling-v3-omni",
+        "name": "kling-v3-omni",
+        "type": "video"
+      },
+      "kling-video-v4": {
+        "id": "kling-video-v4",
+        "name": "kling-video-v4",
+        "type": "video"
+      },
+      "wan2.7-i2v": {
+        "id": "wan2.7-i2v",
+        "name": "wan2.7-i2v",
+        "type": "video"
+      },
+      "wan2.7-r2v": {
+        "id": "wan2.7-r2v",
+        "name": "wan2.7-r2v",
+        "type": "video"
+      },
+      "wan2.7-t2v": {
+        "id": "wan2.7-t2v",
+        "name": "wan2.7-t2v",
+        "type": "video"
+      },
+      "wan2.7-videoedit": {
+        "id": "wan2.7-videoedit",
+        "name": "wan2.7-videoedit",
+        "type": "video"
+      },
+      "wan3.0-video": {
+        "id": "wan3.0-video",
+        "name": "wan3.0-video",
+        "type": "video"
+      },
+      "wan3.0-video-prime": {
+        "id": "wan3.0-video-prime",
+        "name": "wan3.0-video-prime",
+        "type": "video"
       }
     }
   },
@@ -69275,6 +69434,44 @@
       }
     }
   },
+  "dgrid": {
+    "id": "dgrid",
+    "name": "DGrid AI",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://api.dgrid.ai/v1",
+    "models_url": "https://api.dgrid.ai/v1/models",
+    "api_key_url": "https://docs.dgrid.ai/ai-gateway/free-models-router",
+    "doc": "https://docs.dgrid.ai/ai-gateway/free-models-router",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.dgrid.ai/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "dgridai/free": {
+        "id": "dgridai/free",
+        "name": "dgridai/free"
+      },
+      "meta-llama/llama-3.3-70b-instruct:free": {
+        "id": "meta-llama/llama-3.3-70b-instruct:free",
+        "name": "meta-llama/llama-3.3-70b-instruct:free"
+      },
+      "openai/gpt-oss-120b:free": {
+        "id": "openai/gpt-oss-120b:free",
+        "name": "openai/gpt-oss-120b:free"
+      },
+      "openai/gpt-oss-20b:free": {
+        "id": "openai/gpt-oss-20b:free",
+        "name": "openai/gpt-oss-20b:free"
+      }
+    }
+  },
   "dicompute": {
     "id": "dicompute",
     "name": "DiCompute",
@@ -96320,6 +96517,44 @@
       "overlay"
     ],
     "models": {}
+  },
+  "gotoai": {
+    "id": "gotoai",
+    "name": "GotoAI API",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://embed.api.gotoai.com/v1",
+    "models_url": "https://embed.api.gotoai.com/v1/models",
+    "api_key_url": "https://gotoai.com/en/ai-products-en/gotoai-api-en/",
+    "doc": "https://gotoai.com/en/ai-products-en/gotoai-api-en/",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://embed.api.gotoai.com/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "harrier-oss-v1-0.6b@32k": {
+        "id": "harrier-oss-v1-0.6b@32k",
+        "name": "Harrier OSS v1 0.6B @32k",
+        "limit": {
+          "context": 32768
+        },
+        "type": "embedding"
+      },
+      "ruri-v3-310m@8k": {
+        "id": "ruri-v3-310m@8k",
+        "name": "Ruri v3 310M @8k",
+        "limit": {
+          "context": 8192
+        },
+        "type": "embedding"
+      }
+    }
   },
   "gowajee": {
     "id": "gowajee",
@@ -199897,7 +200132,7 @@
       },
       "deepseek-v4.1-flash": {
         "id": "deepseek-v4.1-flash",
-        "name": "DeepSeek V4.1 Flash 1214",
+        "name": "DeepSeek V4.1 Flash",
         "limit": {
           "context": 1000000,
           "output": 384000
@@ -265740,6 +265975,32 @@
       "deepseek-chat": {
         "id": "deepseek-chat",
         "name": "DeepSeek Chat"
+      }
+    }
+  },
+  "tokeness": {
+    "id": "tokeness",
+    "name": "Tokeness",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://n.tokeness.dev/v1",
+    "models_url": "https://n.tokeness.dev/v1/models",
+    "api_key_url": "https://docs.tokeness.ai/integrations/openai-compatible",
+    "doc": "https://docs.tokeness.ai/integrations/openai-compatible",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://n.tokeness.dev/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "tokeness/free": {
+        "id": "tokeness/free",
+        "name": "tokeness/free"
       }
     }
   },

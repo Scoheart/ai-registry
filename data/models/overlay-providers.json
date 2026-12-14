@@ -21294,5 +21294,130 @@
         "type": "image"
       }
     }
+  },
+  "acedatacloud": {
+    "id": "acedatacloud",
+    "name": "AceDataCloud",
+    "api": "https://api.acedata.cloud/v1",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.acedata.cloud/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "openai-responses",
+        "base_url": "https://api.acedata.cloud/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "anthropic",
+        "base_url": "https://api.acedata.cloud",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "doc": "https://docs.acedata.cloud/en/integrations/open-webui",
+    "homepage": "https://platform.acedata.cloud/",
+    "models": {
+      "gpt-6.1-terra": {
+        "name": "GPT-6.1 Terra"
+      },
+      "claude-opus-5-5": {
+        "name": "Claude Opus 5.5"
+      },
+      "claude-fable-5-2": {
+        "name": "Claude Fable 5.2"
+      },
+      "gemini-4-argon": {
+        "name": "Gemini 4 Argon"
+      },
+      "kimi-k3.1-pro": {
+        "name": "Kimi K3.1 Pro"
+      },
+      "text-embedding-3-small": {
+        "name": "Text Embedding 3 Small",
+        "type": "embedding"
+      },
+      "text-embedding-3-large": {
+        "name": "Text Embedding 3 Large",
+        "type": "embedding"
+      }
+    }
+  },
+  "yw123": {
+    "id": "yw123",
+    "name": "云悟AI中转站",
+    "api": "https://www.yw123.cc/v1",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://www.yw123.cc/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "doc": "https://docs.yw123.cc/tutorials/relay-intro-5459030",
+    "homepage": "https://www.yw123.cc/",
+    "models": {
+      "claude-sonnet-5-5": {
+        "name": "Claude Sonnet 5.5"
+      },
+      "gpt-5.4": {
+        "name": "GPT-5.4"
+      },
+      "gemini-3.1-flash-lite": {
+        "name": "Gemini 3.1 Flash-Lite"
+      },
+      "deepseek-v4-pro": {
+        "name": "DeepSeek V4 Pro"
+      },
+      "qwen3.5-plus": {
+        "name": "Qwen3.5 Plus"
+      }
+    }
+  },
+  "yesapi": {
+    "id": "yesapi",
+    "name": "YesAPI",
+    "api": "https://yesapi.online/v1",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://yesapi.online/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "anthropic",
+        "base_url": "https://yesapi.online",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "doc": "https://doc.yesapi.online/en",
+    "homepage": "https://yesapi.online/",
+    "models": {
+      "gpt-5.4": {
+        "name": "GPT-5.4"
+      },
+      "gpt-5.5": {
+        "name": "GPT-5.5"
+      },
+      "claude-opus-4-8": {
+        "name": "Claude Opus 4.8"
+      },
+      "claude-sonnet-4-6": {
+        "name": "Claude Sonnet 4.6"
+      },
+      "claude-haiku-4-5": {
+        "name": "Claude Haiku 4.5"
+      },
+      "claude-fable-5": {
+        "name": "Claude Fable 5"
+      }
+    }
   }
 }

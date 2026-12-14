@@ -32157,6 +32157,30 @@
       }
     }
   },
+  "apibox": {
+    "id": "apibox",
+    "name": "API.box",
+    "api": "https://apibox.erweima.ai/api/v1",
+    "api_key_url": "https://docs.api.box/suno-api/generate-music",
+    "doc": "https://docs.api.box/suno-api/generate-music",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "V6": {
+        "id": "V6",
+        "name": "Suno V6"
+      },
+      "V6_MINI": {
+        "id": "V6_MINI",
+        "name": "Suno V6 Mini"
+      },
+      "V6_WILD": {
+        "id": "V6_WILD",
+        "name": "Suno V6 Wild"
+      }
+    }
+  },
   "apiframe": {
     "id": "apiframe",
     "name": "Apiframe",
@@ -97588,6 +97612,23 @@
             "text"
           ]
         }
+      }
+    }
+  },
+  "hafiz": {
+    "id": "hafiz",
+    "name": "Hafiz API",
+    "api": "https://api.hafiz-ai.com/v1",
+    "api_key_url": "https://hafiz-ai.com/api",
+    "doc": "https://hafiz-ai.com/api",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "mms-1b-quran-everyayah-5reciters-v1": {
+        "id": "mms-1b-quran-everyayah-5reciters-v1",
+        "name": "MMS-1B Quran EveryAyah 5 Reciters v1",
+        "type": "transcription"
       }
     }
   },
@@ -235215,6 +235256,33 @@
     ],
     "models": {}
   },
+  "replicavox": {
+    "id": "replicavox",
+    "name": "Replicavox",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://api.replicavox.com/v1",
+    "models_url": "https://api.replicavox.com/v1/models",
+    "api_key_url": "https://www.replicavox.com/docs",
+    "doc": "https://www.replicavox.com/docs",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.replicavox.com/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "replicavox-signature-v1": {
+        "id": "replicavox-signature-v1",
+        "name": "Replicavox Signature 1",
+        "type": "speech"
+      }
+    }
+  },
   "requesty": {
     "id": "requesty",
     "name": "Requesty",
@@ -253950,6 +254018,28 @@
             "text"
           ]
         }
+      }
+    }
+  },
+  "speakvora": {
+    "id": "speakvora",
+    "name": "Speakvora",
+    "api": "https://speakvora.com/api/v1",
+    "api_key_url": "https://speakvora.com/speech-to-text-api-no-credit-card",
+    "doc": "https://speakvora.com/speech-to-text-api-no-credit-card",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "large-v3-turbo": {
+        "id": "large-v3-turbo",
+        "name": "Whisper Large v3 Turbo",
+        "type": "transcription"
+      },
+      "small.en": {
+        "id": "small.en",
+        "name": "Whisper Small English",
+        "type": "transcription"
       }
     }
   },
@@ -288442,6 +288532,23 @@
       "openai/gpt-4o-mini": {
         "id": "openai/gpt-4o-mini",
         "name": "openai/gpt-4o-mini"
+      }
+    }
+  },
+  "vuilabs": {
+    "id": "vuilabs",
+    "name": "VUI Labs",
+    "api": "https://api.vuilabs.ai",
+    "api_key_url": "https://doc.vuilabs.ai/",
+    "doc": "https://doc.vuilabs.ai/",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "luna-tts-1.5": {
+        "id": "luna-tts-1.5",
+        "name": "Luna-TTS 1.5",
+        "type": "speech"
       }
     }
   },

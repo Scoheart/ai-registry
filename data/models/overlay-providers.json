@@ -3542,7 +3542,21 @@
     "name": "Contextual AI",
     "api": "https://api.contextual.ai/v1",
     "homepage": "https://docs.contextual.ai/",
-    "doc": "https://docs.contextual.ai/"
+    "doc": "https://docs.contextual.ai/api-reference/rerank/rerank",
+    "models": {
+      "ctxl-rerank-v2-instruct-multilingual": {
+        "name": "Contextual Rerank v2 Instruct Multilingual",
+        "type": "reranking"
+      },
+      "ctxl-rerank-v2-instruct-multilingual-mini": {
+        "name": "Contextual Rerank v2 Instruct Multilingual Mini",
+        "type": "reranking"
+      },
+      "ctxl-rerank-v1-instruct": {
+        "name": "Contextual Rerank v1 Instruct",
+        "type": "reranking"
+      }
+    }
   },
   "coralbricks": {
     "_existing_only": true,
@@ -8510,6 +8524,18 @@
       "jina-embeddings-v5-omni-small": {
         "name": "Jina Embeddings v5 Omni Small",
         "type": "embedding"
+      },
+      "jina-embeddings-v5-text-small": {
+        "name": "Jina Embeddings v5 Text Small",
+        "type": "embedding"
+      },
+      "jina-embeddings-v5-text-nano": {
+        "name": "Jina Embeddings v5 Text Nano",
+        "type": "embedding"
+      },
+      "jina-reranker-v3.5": {
+        "name": "Jina Reranker v3.5",
+        "type": "reranking"
       }
     }
   },
@@ -10420,6 +10446,18 @@
     "models": {
       "toast-1": {
         "name": "toast-1"
+      },
+      "mixedbread-ai/mxbai-embed-large-v1": {
+        "name": "mxbai Embed Large v1",
+        "type": "embedding"
+      },
+      "mixedbread-ai/mxbai-rerank-v4": {
+        "name": "mxbai Rerank v4",
+        "type": "reranking"
+      },
+      "mixedbread-ai/mxbai-rerank-large-v2": {
+        "name": "mxbai Rerank Large v2",
+        "type": "reranking"
       }
     }
   },
@@ -12796,8 +12834,27 @@
   "pineconeinference": {
     "id": "pineconeinference",
     "name": "Pinecone Inference",
+    "api": "https://api.pinecone.io",
     "homepage": "https://docs.pinecone.io/guides/index-data/indexing-overview",
-    "doc": "https://docs.pinecone.io/guides/index-data/indexing-overview"
+    "doc": "https://docs.pinecone.io/models/overview",
+    "models": {
+      "llama-text-embed-v2": {
+        "name": "Llama Text Embed v2",
+        "type": "embedding"
+      },
+      "multilingual-e5-large": {
+        "name": "Multilingual E5 Large",
+        "type": "embedding"
+      },
+      "pinecone-sparse-english-v0": {
+        "name": "Pinecone Sparse English v0",
+        "type": "embedding"
+      },
+      "bge-reranker-v2-m3": {
+        "name": "BGE Reranker v2 M3",
+        "type": "reranking"
+      }
+    }
   },
   "pinstripes": {
     "id": "pinstripes",
@@ -17284,6 +17341,34 @@
       "voyage-4-lite": {
         "name": "Voyage 4 Lite",
         "type": "embedding"
+      },
+      "voyage-code-4": {
+        "name": "Voyage Code 4",
+        "type": "embedding"
+      },
+      "voyage-context-4": {
+        "name": "Voyage Context 4",
+        "type": "embedding"
+      },
+      "voyage-finance-2": {
+        "name": "Voyage Finance 2",
+        "type": "embedding"
+      },
+      "voyage-law-2": {
+        "name": "Voyage Law 2",
+        "type": "embedding"
+      },
+      "voyage-multimodal-3.5": {
+        "name": "Voyage Multimodal 3.5",
+        "type": "embedding"
+      },
+      "rerank-3": {
+        "name": "Rerank 3",
+        "type": "reranking"
+      },
+      "rerank-3-lite": {
+        "name": "Rerank 3 Lite",
+        "type": "reranking"
       }
     }
   },

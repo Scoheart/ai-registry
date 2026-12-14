@@ -32423,6 +32423,33 @@
     ],
     "models": {}
   },
+  "apipod": {
+    "id": "apipod",
+    "name": "APIPod",
+    "api": "https://api.apipod.ai/v1",
+    "api_key_url": "https://www.apipod.ai/models/seedream-5.5",
+    "doc": "https://www.apipod.ai/models/seedream-5.5",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "qwen-image-2.1-pro": {
+        "id": "qwen-image-2.1-pro",
+        "name": "Qwen Image 2.1 Pro",
+        "type": "image"
+      },
+      "qwen-image-3.0": {
+        "id": "qwen-image-3.0",
+        "name": "Qwen Image 3.0",
+        "type": "image"
+      },
+      "seedream-5.5": {
+        "id": "seedream-5.5",
+        "name": "Seedream 5.5",
+        "type": "image"
+      }
+    }
+  },
   "apivai": {
     "id": "apivai",
     "name": "APIVai",
@@ -41187,12 +41214,19 @@
   "black-forest-labs": {
     "id": "black-forest-labs",
     "name": "Black Forest Labs",
+    "api": "https://api.bfl.ai/v1",
     "api_key_url": "https://docs.bfl.ai/",
     "doc": "https://docs.bfl.ai/",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "flux-3.1-image": {
+        "id": "flux-3.1-image",
+        "name": "FLUX 3.1 Image",
+        "type": "image"
+      }
+    }
   },
   "blackboxai": {
     "id": "blackboxai",
@@ -43603,12 +43637,29 @@
   "canva": {
     "id": "canva",
     "name": "Canva (Leonardo AI / Kaleido)",
-    "api_key_url": "https://docs.leonardo.ai/",
-    "doc": "https://docs.leonardo.ai/",
+    "api": "https://cloud.leonardo.ai/api/rest/v1",
+    "api_key_url": "https://docs.leonardo.ai/docs/getting-started",
+    "doc": "https://docs.leonardo.ai/docs/getting-started",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "05ce0082-2d80-4a2d-8653-4d1c85e2418e": {
+        "id": "05ce0082-2d80-4a2d-8653-4d1c85e2418e",
+        "name": "Lucid Realism",
+        "type": "image"
+      },
+      "7b592283-e8a7-4c5a-9ba6-d18c31f258b9": {
+        "id": "7b592283-e8a7-4c5a-9ba6-d18c31f258b9",
+        "name": "Lucid Origin",
+        "type": "image"
+      },
+      "de7d3faf-762f-48e0-b3b7-9d0ac3a3fcf3": {
+        "id": "de7d3faf-762f-48e0-b3b7-9d0ac3a3fcf3",
+        "name": "Phoenix 1.0",
+        "type": "image"
+      }
+    }
   },
   "cartesia": {
     "id": "cartesia",
@@ -45328,6 +45379,33 @@
             "text"
           ]
         }
+      }
+    }
+  },
+  "civitai": {
+    "id": "civitai",
+    "name": "Civitai",
+    "api": "https://orchestration.civitai.com",
+    "api_key_url": "https://developer.civitai.com/orchestration/recipes/google",
+    "doc": "https://developer.civitai.com/orchestration/recipes/google",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "gpt-image-2": {
+        "id": "gpt-image-2",
+        "name": "GPT Image 2",
+        "type": "image"
+      },
+      "imagen4": {
+        "id": "imagen4",
+        "name": "Imagen 4",
+        "type": "image"
+      },
+      "nano-banana-2": {
+        "id": "nano-banana-2",
+        "name": "Nano Banana 2",
+        "type": "image"
       }
     }
   },
@@ -68747,7 +68825,7 @@
     "models": {
       "deepseek-flash": {
         "id": "deepseek-flash",
-        "name": "DeepSeek V4.1 Flash 1017",
+        "name": "DeepSeek V4.1 Flash 1214",
         "limit": {
           "context": 1048576,
           "output": 393216
@@ -87532,6 +87610,38 @@
       "qwen3.8-27b": {
         "id": "qwen3.8-27b",
         "name": "qwen3.8-27b"
+      }
+    }
+  },
+  "flux1-ai": {
+    "id": "flux1-ai",
+    "name": "Flux1 AI",
+    "api": "https://flux1.ai/api/v1",
+    "api_key_url": "https://flux1.ai/api/docs",
+    "doc": "https://flux1.ai/api/docs",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "flux-2-flex": {
+        "id": "flux-2-flex",
+        "name": "Flux 2 Flex",
+        "type": "image"
+      },
+      "gpt-image-2-6": {
+        "id": "gpt-image-2-6",
+        "name": "GPT Image 2.6",
+        "type": "image"
+      },
+      "nano-banana-3": {
+        "id": "nano-banana-3",
+        "name": "Nano Banana 3",
+        "type": "image"
+      },
+      "seedream-5-5": {
+        "id": "seedream-5-5",
+        "name": "Seedream 5.5",
+        "type": "image"
       }
     }
   },

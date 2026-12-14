@@ -20443,5 +20443,85 @@
         "name": "Muse Video"
       }
     }
+  },
+  "creativly": {
+    "id": "creativly",
+    "name": "Creativly",
+    "api": "https://api-v2.creativly.ai/v1",
+    "doc": "https://www.creativly.ai/developers",
+    "homepage": "https://www.creativly.ai/",
+    "models": {
+      "nano-banana-2.1": {
+        "name": "Nano Banana 2.1"
+      },
+      "gemini-omni-1.1-flash-preview": {
+        "name": "Gemini Omni 1.1 Flash Preview"
+      }
+    }
+  },
+  "nagoya-router": {
+    "id": "nagoya-router",
+    "name": "Nagoya Router",
+    "api": "https://router.nagoyadigital.com/v1",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://router.nagoyadigital.com/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "anthropic",
+        "base_url": "https://router.nagoyadigital.com",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "doc": "https://router.nagoyadigital.com/docs",
+    "homepage": "https://router.nagoyadigital.com/"
+  },
+  "silico-grove": {
+    "id": "silico-grove",
+    "name": "Silico Grove",
+    "api": "https://ai.silicogrove.com/v1",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://ai.silicogrove.com/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "doc": "https://docs.silicogrove.com/api/",
+    "homepage": "https://ai.silicogrove.com/",
+    "models": {
+      "gpt-5.4-mini": {
+        "name": "GPT-5.4 Mini"
+      },
+      "gpt-image-2": {
+        "name": "GPT Image 2"
+      },
+      "grok-video-1.5": {
+        "name": "Grok Video 1.5"
+      }
+    }
+  },
+  "sjinn": {
+    "id": "sjinn",
+    "name": "SJinn",
+    "api": "https://sjinn.ai/api/un-api",
+    "doc": "https://sjinn.ai/docs/api/tool",
+    "homepage": "https://sjinn.ai/",
+    "models": {
+      "seedance25-video-api": {
+        "name": "Seedance 2.5 Video"
+      },
+      "nano-banana-image-2-api": {
+        "name": "Nano Banana 2 Image"
+      },
+      "gpt-image-2-api": {
+        "name": "GPT Image 2"
+      }
+    }
   }
 }

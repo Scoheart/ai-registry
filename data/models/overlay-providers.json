@@ -20325,5 +20325,56 @@
     "api": "https://api.texttospeechai.com/v1",
     "doc": "https://texttospeechai.com/api/docs/",
     "homepage": "https://texttospeechai.com/"
+  },
+  "apiframe": {
+    "id": "apiframe",
+    "name": "Apiframe",
+    "api": "https://api.apiframe.ai",
+    "doc": "https://docs.apiframe.ai/api-endpoints",
+    "homepage": "https://apiframe.ai/"
+  },
+  "eggapi": {
+    "id": "eggapi",
+    "name": "EggAPI",
+    "api": "https://api.eggapi.ai/v1",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.eggapi.ai/openai/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "doc": "https://eggapi.ai/docs/openai-compatible",
+    "homepage": "https://eggapi.ai/",
+    "models": {
+      "nano-banana-2": {
+        "name": "Nano Banana 2"
+      },
+      "nano-banana-pro": {
+        "name": "Nano Banana Pro"
+      },
+      "seedance-2.0": {
+        "name": "Seedance 2.0"
+      },
+      "seedance-2.5": {
+        "name": "Seedance 2.5"
+      }
+    }
+  },
+  "muapi": {
+    "id": "muapi",
+    "name": "Muapi",
+    "api": "https://api.muapi.ai/api/v1",
+    "doc": "https://muapi.ai/docs/video-generation",
+    "homepage": "https://muapi.ai/",
+    "models": {
+      "flux-schnell-image": {
+        "name": "Flux Schnell Image"
+      },
+      "seedance-2.5-text-to-video": {
+        "name": "Seedance 2.5 Text to Video"
+      }
+    }
   }
 }

@@ -4839,8 +4839,35 @@
   "fal": {
     "id": "fal",
     "name": "fal.ai",
-    "homepage": "https://docs.fal.ai/",
-    "doc": "https://docs.fal.ai/"
+    "api": "https://queue.fal.run",
+    "homepage": "https://fal.ai/",
+    "doc": "https://fal.ai/docs/documentation/model-apis/models",
+    "models": {
+      "fal-ai/flux/schnell": {
+        "name": "FLUX.1 [schnell]",
+        "type": "image"
+      },
+      "fal-ai/nano-banana-pro": {
+        "name": "Nano Banana Pro",
+        "type": "image"
+      },
+      "google/nano-banana-2.1": {
+        "name": "Nano Banana 2.1",
+        "type": "image"
+      },
+      "openai/gpt-image-2": {
+        "name": "GPT Image 2",
+        "type": "image"
+      },
+      "minimax/h3-max/text-to-video": {
+        "name": "MiniMax H3 Max Text to Video",
+        "type": "video"
+      },
+      "fal-ai/kling-video/v3/pro/image-to-video": {
+        "name": "Kling Video v3 Image to Video [Pro]",
+        "type": "video"
+      }
+    }
   },
   "fanar": {
     "id": "fanar",
@@ -6234,8 +6261,35 @@
   "ideogram": {
     "id": "ideogram",
     "name": "Ideogram",
-    "api": "https://api.ideogram.ai/v1/ideogram-v3/generate",
-    "homepage": "https://developer.ideogram.ai/"
+    "api": "https://api.ideogram.ai",
+    "homepage": "https://developer.ideogram.ai/",
+    "doc": "https://developer.ideogram.ai/ideogram-api/models",
+    "models": {
+      "ideogram-4-6": {
+        "name": "Ideogram 4.6",
+        "type": "image"
+      },
+      "ideogram-4-5": {
+        "name": "Ideogram 4.5",
+        "type": "image"
+      },
+      "ideogram-4": {
+        "name": "Ideogram 4.0",
+        "type": "image"
+      },
+      "ideogram-3": {
+        "name": "Ideogram 3.0",
+        "type": "image"
+      },
+      "ideogram-3-character": {
+        "name": "Ideogram 3.0 Character",
+        "type": "image"
+      },
+      "ideogram-vector-1": {
+        "name": "Ideogram Vector 1",
+        "type": "image"
+      }
+    }
   },
   "iflytek-spark-classic": {
     "id": "iflytek-spark-classic",
@@ -9755,7 +9809,17 @@
     "name": "Luma AI",
     "api": "https://api.lumalabs.ai/dream-machine/v1/generations",
     "homepage": "https://docs.lumalabs.ai/",
-    "doc": "https://docs.lumalabs.ai/"
+    "doc": "https://docs.lumalabs.ai/docs/python-video-generation",
+    "models": {
+      "ray-2": {
+        "name": "Ray 2",
+        "type": "video"
+      },
+      "ray-flash-2": {
+        "name": "Ray 2 Flash",
+        "type": "video"
+      }
+    }
   },
   "luxand": {
     "id": "luxand",
@@ -13950,9 +14014,35 @@
   "recraft": {
     "id": "recraft",
     "name": "Recraft",
-    "api": "https://external.api.recraft.ai/v1/images/generations",
+    "api": "https://external.api.recraft.ai/v1",
     "homepage": "https://www.recraft.ai/docs",
-    "doc": "https://www.recraft.ai/docs"
+    "doc": "https://www.recraft.ai/docs/api-reference/agents",
+    "models": {
+      "recraftv4_1": {
+        "name": "Recraft V4.1",
+        "type": "image"
+      },
+      "recraftv4_1_flash_v2": {
+        "name": "Recraft V4.1 Flash V2",
+        "type": "image"
+      },
+      "recraftv4_1_pro": {
+        "name": "Recraft V4.1 Pro",
+        "type": "image"
+      },
+      "recraftv4_1_vector": {
+        "name": "Recraft V4.1 Vector",
+        "type": "image"
+      },
+      "recraftv3": {
+        "name": "Recraft V3",
+        "type": "image"
+      },
+      "recraftv3_vector": {
+        "name": "Recraft V3 Vector",
+        "type": "image"
+      }
+    }
   },
   "reducto": {
     "id": "reducto",
@@ -14066,8 +14156,22 @@
     "id": "replicate",
     "name": "Replicate",
     "api": "https://api.replicate.com",
-    "doc": "https://replicate.com/docs/get-started/python",
-    "homepage": "https://replicate.com/"
+    "doc": "https://replicate.com/docs/reference/http",
+    "homepage": "https://replicate.com/",
+    "models": {
+      "black-forest-labs/flux-schnell": {
+        "name": "FLUX.1 [schnell]",
+        "type": "image"
+      },
+      "black-forest-labs/flux-dev": {
+        "name": "FLUX.1 [dev]",
+        "type": "image"
+      },
+      "black-forest-labs/flux-1.1-pro": {
+        "name": "FLUX 1.1 Pro",
+        "type": "image"
+      }
+    }
   },
   "requesty": {
     "_existing_only": true,
@@ -14518,7 +14622,25 @@
     "name": "Runway",
     "api": "https://api.dev.runwayml.com",
     "homepage": "https://docs.dev.runwayml.com/",
-    "doc": "https://docs.dev.runwayml.com/"
+    "doc": "https://docs.dev.runwayml.com/_llms-txt/core-api.txt",
+    "models": {
+      "gen4.5": {
+        "name": "Gen-4.5",
+        "type": "video"
+      },
+      "gen4_turbo": {
+        "name": "Gen-4 Turbo",
+        "type": "video"
+      },
+      "gen4_image": {
+        "name": "Gen-4 Image",
+        "type": "image"
+      },
+      "gen4_image_turbo": {
+        "name": "Gen-4 Image Turbo",
+        "type": "image"
+      }
+    }
   },
   "rws": {
     "id": "rws",
@@ -15595,8 +15717,23 @@
   "stability": {
     "id": "stability",
     "name": "Stability AI",
-    "homepage": "https://platform.stability.ai/docs/api-reference",
-    "doc": "https://platform.stability.ai/docs/api-reference"
+    "api": "https://api.stability.ai",
+    "homepage": "https://platform.stability.ai/",
+    "doc": "https://docs.Stability.ai/release-notes",
+    "models": {
+      "sd3.5-large": {
+        "name": "Stable Diffusion 3.5 Large",
+        "type": "image"
+      },
+      "sd3.5-large-turbo": {
+        "name": "Stable Diffusion 3.5 Large Turbo",
+        "type": "image"
+      },
+      "sd3.5-medium": {
+        "name": "Stable Diffusion 3.5 Medium",
+        "type": "image"
+      }
+    }
   },
   "stackit": {
     "_existing_only": true,

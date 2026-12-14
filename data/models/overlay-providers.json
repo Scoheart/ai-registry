@@ -4349,6 +4349,27 @@
       }
     }
   },
+  "ecohash": {
+    "id": "ecohash",
+    "name": "EcoHash",
+    "api": "https://api.coding.ecohash.com/v1",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.coding.ecohash.com/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "anthropic",
+        "base_url": "https://api.coding.ecohash.com/anthropic",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "doc": "https://ecohash.com/solutions/coding",
+    "homepage": "https://ecohash.com/"
+  },
   "edenai": {
     "_existing_only": true,
     "connections": [
@@ -6031,6 +6052,41 @@
       },
       "qwen3.8-27b": {
         "name": "qwen3.8-27b"
+      }
+    }
+  },
+  "hyperfusion": {
+    "id": "hyperfusion",
+    "name": "Hyperfusion",
+    "api": "https://api.hyperfusion.io/v1",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.hyperfusion.io/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "anthropic",
+        "base_url": "https://api.hyperfusion.io",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "doc": "https://docs.hyperfusion.io/",
+    "homepage": "https://hyperfusion.io/",
+    "models": {
+      "openai/gpt-oss-120b": {
+        "name": "GPT-OSS 120B"
+      },
+      "openai/gpt-oss-20b": {
+        "name": "GPT-OSS 20B"
+      },
+      "qwen/qwen3-32b": {
+        "name": "Qwen3 32B"
+      },
+      "google/gemma-3-27b-it": {
+        "name": "Gemma 3 27B IT"
       }
     }
   },
@@ -16602,6 +16658,32 @@
     "aliases": [
       "unbiased-pareto"
     ]
+  },
+  "uncensoredlabs": {
+    "id": "uncensoredlabs",
+    "name": "UncensoredLabs",
+    "api": "https://uncensoredlabs.dev/v1",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://uncensoredlabs.dev/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "doc": "https://uncensoredlabs.dev/docs/quickstart",
+    "homepage": "https://uncensoredlabs.dev/",
+    "models": {
+      "qwen4-35b-a3b-abliterated": {
+        "name": "Qwen4 35B A3B Abliterated"
+      },
+      "glm-5.3-abliterated": {
+        "name": "GLM-5.3 Abliterated"
+      },
+      "deepseek-v4.1-flash-abliterated-fast": {
+        "name": "DeepSeek V4.1 Flash Abliterated Fast"
+      }
+    }
   },
   "uncensuredai": {
     "_existing_only": true,

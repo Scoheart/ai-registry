@@ -4140,7 +4140,67 @@
     "icon": "deepinfra.png",
     "search_names": [
       "DeepInfra"
-    ]
+    ],
+    "api": "https://api.deepinfra.com/v1/openai",
+    "doc": "https://deepinfra.com/models/embeddings",
+    "models": {
+      "BAAI/bge-base-en-v1.5": {
+        "name": "BGE Base EN v1.5",
+        "type": "embedding"
+      },
+      "BAAI/bge-large-en-v1.5": {
+        "name": "BGE Large EN v1.5",
+        "type": "embedding"
+      },
+      "BAAI/bge-m3": {
+        "name": "BGE-M3",
+        "type": "embedding"
+      },
+      "BAAI/bge-en-icl": {
+        "name": "BGE EN ICL",
+        "type": "embedding"
+      },
+      "Qwen/Qwen3-Embedding-0.6B": {
+        "name": "Qwen3 Embedding 0.6B",
+        "type": "embedding"
+      },
+      "Qwen/Qwen3-Embedding-4B": {
+        "name": "Qwen3 Embedding 4B",
+        "type": "embedding"
+      },
+      "Qwen/Qwen3-Embedding-8B": {
+        "name": "Qwen3 Embedding 8B",
+        "type": "embedding"
+      },
+      "google/embeddinggemma-2": {
+        "name": "EmbeddingGemma 2",
+        "type": "embedding"
+      },
+      "intfloat/e5-base-v2": {
+        "name": "E5 Base v2",
+        "type": "embedding"
+      },
+      "intfloat/e5-large-v2": {
+        "name": "E5 Large v2",
+        "type": "embedding"
+      },
+      "intfloat/multilingual-e5-large": {
+        "name": "Multilingual E5 Large",
+        "type": "embedding"
+      },
+      "nvidia/Nemotron-3-Embed-8B": {
+        "name": "Nemotron 3 Embed 8B",
+        "type": "embedding"
+      },
+      "nvidia/Nemotron-3.5-Embed-8B-BF16": {
+        "name": "Nemotron 3.5 Embed 8B",
+        "type": "embedding"
+      },
+      "sentence-transformers/all-MiniLM-L6-v2": {
+        "name": "all-MiniLM-L6-v2",
+        "type": "embedding"
+      }
+    }
   },
   "deepl": {
     "id": "deepl",
@@ -5010,6 +5070,62 @@
     "models": {
       "accounts/fireworks/models/muse-glimmer-30b": {
         "name": "Muse Glimmer 30B"
+      },
+      "fireworks/qwen3-embedding-8b": {
+        "name": "Qwen3 Embedding 8B",
+        "type": "embedding"
+      },
+      "fireworks/qwen3-embedding-4b": {
+        "name": "Qwen3 Embedding 4B",
+        "type": "embedding"
+      },
+      "fireworks/qwen3-embedding-0p6b": {
+        "name": "Qwen3 Embedding 0.6B",
+        "type": "embedding"
+      },
+      "BAAI/bge-small-en-v1.5": {
+        "name": "BGE Small EN v1.5",
+        "type": "embedding"
+      },
+      "BAAI/bge-base-en-v1.5": {
+        "name": "BGE Base EN v1.5",
+        "type": "embedding"
+      },
+      "nomic-ai/nomic-embed-text-v1.5": {
+        "name": "Nomic Embed Text v1.5",
+        "type": "embedding"
+      },
+      "nomic-ai/nomic-embed-text-v1": {
+        "name": "Nomic Embed Text v1",
+        "type": "embedding"
+      },
+      "thenlper/gte-base": {
+        "name": "GTE Base",
+        "type": "embedding"
+      },
+      "thenlper/gte-large": {
+        "name": "GTE Large",
+        "type": "embedding"
+      },
+      "WhereIsAI/UAE-Large-V1": {
+        "name": "UAE Large V1",
+        "type": "embedding"
+      },
+      "mixedbread-ai/mxbai-embed-large-v1": {
+        "name": "mxbai Embed Large v1",
+        "type": "embedding"
+      },
+      "fireworks/qwen3-reranker-8b": {
+        "name": "Qwen3 Reranker 8B",
+        "type": "reranking"
+      },
+      "fireworks/qwen3-reranker-4b": {
+        "name": "Qwen3 Reranker 4B",
+        "type": "reranking"
+      },
+      "fireworks/qwen3-reranker-0p6b": {
+        "name": "Qwen3 Reranker 0.6B",
+        "type": "reranking"
       }
     }
   },
@@ -15139,7 +15255,42 @@
     "id": "segmind",
     "name": "Segmind",
     "api": "https://api.segmind.com/v1",
-    "homepage": "https://www.segmind.com/pricing"
+    "homepage": "https://www.segmind.com/pricing",
+    "doc": "https://docs.segmind.com/docs/serverless-api/model-catalog",
+    "models": {
+      "flux-schnell": {
+        "name": "FLUX.1 Schnell",
+        "type": "image"
+      },
+      "flux-pro": {
+        "name": "FLUX.1 Pro",
+        "type": "image"
+      },
+      "flux-1.1-pro": {
+        "name": "FLUX 1.1 Pro",
+        "type": "image"
+      },
+      "flux-1.1-pro-ultra": {
+        "name": "FLUX 1.1 Pro Ultra",
+        "type": "image"
+      },
+      "flux-2-pro": {
+        "name": "FLUX.2 Pro",
+        "type": "image"
+      },
+      "flux-2-flex": {
+        "name": "FLUX.2 Flex",
+        "type": "image"
+      },
+      "flux-2-max": {
+        "name": "FLUX.2 Max",
+        "type": "image"
+      },
+      "flux-2-klein-9b": {
+        "name": "FLUX.2 Klein 9B",
+        "type": "image"
+      }
+    }
   },
   "sekaigateway": {
     "id": "sekaigateway",
@@ -17777,9 +17928,31 @@
   "wavespeed": {
     "id": "wavespeed",
     "name": "WaveSpeedAI",
-    "api": "https://api.wavespeed.ai/api/v3/wavespeed-ai/wan-2.2/t2v-720p",
+    "api": "https://api.wavespeed.ai/api/v3",
     "homepage": "https://wavespeed.ai/docs",
-    "doc": "https://wavespeed.ai/docs"
+    "doc": "https://wavespeed.ai/docs",
+    "models": {
+      "alibaba/wan-2.7/text-to-image": {
+        "name": "WAN 2.7 Text to Image",
+        "type": "image"
+      },
+      "wavespeed-ai/flux-2-klein-9b/text-to-image": {
+        "name": "FLUX 2 Klein 9B Text to Image",
+        "type": "image"
+      },
+      "alibaba/wan-3.0/text-to-video": {
+        "name": "WAN 3.0 Text to Video",
+        "type": "video"
+      },
+      "bytedance/seedance-2.5/image-to-video": {
+        "name": "Seedance 2.5 Image to Video",
+        "type": "video"
+      },
+      "wavespeed-ai/wan-2.2/image-to-image": {
+        "name": "WAN 2.2 Image to Image",
+        "type": "image"
+      }
+    }
   },
   "wayscloud": {
     "id": "wayscloud",

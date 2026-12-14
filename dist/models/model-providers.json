@@ -57756,12 +57756,28 @@
     "id": "contextual",
     "name": "Contextual AI",
     "api": "https://api.contextual.ai/v1",
-    "api_key_url": "https://docs.contextual.ai/",
-    "doc": "https://docs.contextual.ai/",
+    "api_key_url": "https://docs.contextual.ai/api-reference/rerank/rerank",
+    "doc": "https://docs.contextual.ai/api-reference/rerank/rerank",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "ctxl-rerank-v1-instruct": {
+        "id": "ctxl-rerank-v1-instruct",
+        "name": "Contextual Rerank v1 Instruct",
+        "type": "reranking"
+      },
+      "ctxl-rerank-v2-instruct-multilingual": {
+        "id": "ctxl-rerank-v2-instruct-multilingual",
+        "name": "Contextual Rerank v2 Instruct Multilingual",
+        "type": "reranking"
+      },
+      "ctxl-rerank-v2-instruct-multilingual-mini": {
+        "id": "ctxl-rerank-v2-instruct-multilingual-mini",
+        "name": "Contextual Rerank v2 Instruct Multilingual Mini",
+        "type": "reranking"
+      }
+    }
   },
   "continuumcode": {
     "id": "continuumcode",
@@ -58484,8 +58500,8 @@
           "output": 384000
         },
         "cost": {
-          "input": 0.102,
-          "output": 0.613,
+          "input": 0.203,
+          "output": 0.609,
           "cache_read": 0.006
         },
         "tool_call": true,
@@ -59663,13 +59679,13 @@
         "id": "kimi-k2.6",
         "name": "Kimi K2.6",
         "limit": {
-          "context": 256000,
+          "context": 262144,
           "output": 256000
         },
         "cost": {
-          "input": 0.475,
-          "output": 2.97,
-          "cache_read": 0.1
+          "input": 1.018,
+          "output": 4.288,
+          "cache_read": 0.164
         },
         "tool_call": true,
         "reasoning": true,
@@ -59688,13 +59704,13 @@
         "id": "kimi-k2.7-code",
         "name": "Kimi K2.7 Code",
         "limit": {
-          "context": 256000,
+          "context": 262144,
           "output": 256000
         },
         "cost": {
-          "input": 0.656,
-          "output": 3.3,
-          "cache_read": 0.18
+          "input": 0.643,
+          "output": 3.574,
+          "cache_read": 0.153
         },
         "tool_call": true,
         "reasoning": true,
@@ -62519,6 +62535,50 @@
               "output": 15,
               "cache_read": 0.2,
               "cache_write": 5,
+              "tier": {
+                "type": "context",
+                "size": 272000
+              }
+            }
+          ]
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/gpt-6.3-astra": {
+        "id": "openai/gpt-6.3-astra",
+        "name": "GPT-6.3 Astra",
+        "limit": {
+          "context": 1050000,
+          "input": 922000,
+          "output": 128000
+        },
+        "cost": {
+          "input": 8,
+          "output": 40,
+          "cache_read": 0.4,
+          "cache_write": 10,
+          "context_over_200k": {
+            "input": 16,
+            "output": 60,
+            "cache_read": 0.8,
+            "cache_write": 20
+          },
+          "tiers": [
+            {
+              "input": 16,
+              "output": 60,
+              "cache_read": 0.8,
+              "cache_write": 20,
               "tier": {
                 "type": "context",
                 "size": 272000
@@ -68474,9 +68534,9 @@
           "output": 262144
         },
         "cost": {
-          "input": 0.285,
-          "output": 0.95,
-          "cache_read": 0.0285
+          "input": 0.24,
+          "output": 0.8,
+          "cache_read": 0.024
         },
         "tool_call": true,
         "reasoning": true,
@@ -101041,8 +101101,8 @@
         },
         "cost": {
           "input": 0.8,
-          "output": 2.4,
-          "cache_read": 0.02504
+          "output": 2.5,
+          "cache_read": 0.03
         },
         "tool_call": true,
         "reasoning": true,
@@ -101363,8 +101423,8 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.12,
-          "output": 0.24
+          "input": 0.18,
+          "output": 0.36
         },
         "tool_call": true,
         "reasoning": true,
@@ -102008,9 +102068,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.14,
+          "input": 0.25,
           "output": 0.28,
-          "cache_read": 0.0028
+          "cache_read": 0.04
         },
         "tool_call": true,
         "reasoning": true,
@@ -102240,8 +102300,8 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.888188,
-          "output": 1.5069,
+          "input": 0.82317,
+          "output": 1.5534,
           "cache_read": 0.2
         },
         "tool_call": true,
@@ -102448,9 +102508,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.0675,
-          "output": 0.2025,
-          "cache_read": 0.03375
+          "input": 0.06164,
+          "output": 0.2668,
+          "cache_read": 0.03588
         },
         "tool_call": true,
         "reasoning": true,
@@ -102914,9 +102974,9 @@
           "output": 1048576
         },
         "cost": {
-          "input": 0.45,
-          "output": 3.5,
-          "cache_read": 0.3
+          "input": 1.5,
+          "output": 7.5,
+          "cache_read": 0.15
         },
         "tool_call": true,
         "reasoning": true,
@@ -106620,7 +106680,7 @@
         },
         "cost": {
           "input": 0.9975,
-          "output": 4.2,
+          "output": 3.5,
           "cache_read": 0.16,
           "cache_write": 0
         },
@@ -106670,8 +106730,8 @@
         },
         "cost": {
           "input": 0.8,
-          "output": 2.535,
-          "cache_read": 0.0926,
+          "output": 2.6,
+          "cache_read": 0.0974,
           "cache_write": 0
         },
         "tool_call": true,
@@ -106695,7 +106755,7 @@
         "cost": {
           "input": 0.12,
           "output": 0.5,
-          "cache_read": 0.035,
+          "cache_read": 0.03,
           "cache_write": 0
         },
         "tool_call": true,
@@ -113552,6 +113612,21 @@
         "id": "jina-embeddings-v5-omni-small",
         "name": "Jina Embeddings v5 Omni Small",
         "type": "embedding"
+      },
+      "jina-embeddings-v5-text-nano": {
+        "id": "jina-embeddings-v5-text-nano",
+        "name": "Jina Embeddings v5 Text Nano",
+        "type": "embedding"
+      },
+      "jina-embeddings-v5-text-small": {
+        "id": "jina-embeddings-v5-text-small",
+        "name": "Jina Embeddings v5 Text Small",
+        "type": "embedding"
+      },
+      "jina-reranker-v3.5": {
+        "id": "jina-reranker-v3.5",
+        "name": "Jina Reranker v3.5",
+        "type": "reranking"
       }
     }
   },
@@ -115101,11 +115176,10 @@
         "reasoning": true,
         "modalities": {
           "input": [
-            "text",
             "image",
-            "video",
-            "audio",
-            "pdf"
+            "pdf",
+            "text",
+            "video"
           ],
           "output": [
             "text"
@@ -118252,8 +118326,8 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.888188,
-          "output": 1.5069,
+          "input": 0.81303,
+          "output": 1.5534,
           "cache_read": 0.2
         },
         "tool_call": true,
@@ -126533,6 +126607,31 @@
           ]
         }
       },
+      "upstage/solar-mini-4-5-free": {
+        "id": "upstage/solar-mini-4-5-free",
+        "name": "Upstage: Solar Mini 4.5 (free)",
+        "limit": {
+          "context": 524288,
+          "output": 131072
+        },
+        "cost": {
+          "input": 0,
+          "output": 0,
+          "reasoning": 0,
+          "cache_read": 0,
+          "cache_write": 0
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "upstage/solar-pro-4-contributor": {
         "id": "upstage/solar-pro-4-contributor",
         "name": "Upstage: Solar Pro 4 Contributor",
@@ -127480,6 +127579,28 @@
           ]
         }
       },
+      "z-ai/glm-5.3:free": {
+        "id": "z-ai/glm-5.3:free",
+        "name": "Z.ai: GLM 5.3 (free)",
+        "limit": {
+          "context": 1048576,
+          "output": 131072
+        },
+        "cost": {
+          "input": 0,
+          "output": 0
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "z-ai/glm-5.4": {
         "id": "z-ai/glm-5.4",
         "name": "Z.ai: GLM 5.4",
@@ -128150,6 +128271,29 @@
             "text",
             "image",
             "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "~z-ai/glm-latest:free": {
+        "id": "~z-ai/glm-latest:free",
+        "name": "Z.ai: GLM Latest (free)",
+        "limit": {
+          "context": 1048576,
+          "output": 943718
+        },
+        "cost": {
+          "input": 1.4,
+          "output": 4.4,
+          "cache_read": 0.26
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text"
           ],
           "output": [
             "text"
@@ -163727,6 +163871,21 @@
       "overlay"
     ],
     "models": {
+      "mixedbread-ai/mxbai-embed-large-v1": {
+        "id": "mixedbread-ai/mxbai-embed-large-v1",
+        "name": "mxbai Embed Large v1",
+        "type": "embedding"
+      },
+      "mixedbread-ai/mxbai-rerank-large-v2": {
+        "id": "mixedbread-ai/mxbai-rerank-large-v2",
+        "name": "mxbai Rerank Large v2",
+        "type": "reranking"
+      },
+      "mixedbread-ai/mxbai-rerank-v4": {
+        "id": "mixedbread-ai/mxbai-rerank-v4",
+        "name": "mxbai Rerank v4",
+        "type": "reranking"
+      },
       "toast-1": {
         "id": "toast-1",
         "name": "toast-1"
@@ -173210,9 +173369,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.0675,
-          "output": 0.2025,
-          "cache_read": 0.03375
+          "input": 0.07,
+          "output": 0.24,
+          "cache_read": 0.046
         },
         "tool_call": true,
         "reasoning": true,
@@ -174857,31 +175016,6 @@
           ]
         }
       },
-      "minimax/minimax-01": {
-        "id": "minimax/minimax-01",
-        "name": "MiniMax 01",
-        "limit": {
-          "context": 1000192,
-          "input": 1000192,
-          "output": 16384
-        },
-        "cost": {
-          "input": 0.1394,
-          "output": 1.122,
-          "cache_read": 0.0697
-        },
-        "tool_call": false,
-        "reasoning": false,
-        "modalities": {
-          "input": [
-            "text",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
       "minimax/minimax-latest": {
         "id": "minimax/minimax-latest",
         "name": "MiniMax Latest",
@@ -175075,6 +175209,31 @@
             "text",
             "image",
             "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "minimax/minimax-m4-highspeed": {
+        "id": "minimax/minimax-m4-highspeed",
+        "name": "MiniMax M4 Highspeed",
+        "limit": {
+          "context": 1000000,
+          "input": 1000000,
+          "output": 262144
+        },
+        "cost": {
+          "input": 1.6,
+          "output": 6.2,
+          "cache_read": 0.1
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
           ],
           "output": [
             "text"
@@ -175625,9 +175784,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.662,
-          "output": 2.786,
-          "cache_read": 0.133
+          "input": 0.8,
+          "output": 3.7,
+          "cache_read": 0.16
         },
         "tool_call": true,
         "reasoning": true,
@@ -175650,9 +175809,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.662,
-          "output": 2.786,
-          "cache_read": 0.133
+          "input": 0.8,
+          "output": 3.7,
+          "cache_read": 0.16
         },
         "tool_call": true,
         "reasoning": true,
@@ -178000,81 +178159,6 @@
         "modalities": {
           "input": [
             "text"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "ornith-ai/ornith-1.5-122b": {
-        "id": "ornith-ai/ornith-1.5-122b",
-        "name": "Ornith 1.5 122B",
-        "limit": {
-          "context": 262144,
-          "input": 262144,
-          "output": 32768
-        },
-        "cost": {
-          "input": 0.26,
-          "output": 2.08,
-          "cache_read": 0.07
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "ornith-ai/ornith-1.5-35b-a3b": {
-        "id": "ornith-ai/ornith-1.5-35b-a3b",
-        "name": "Ornith 1.5 35B",
-        "limit": {
-          "context": 262144,
-          "input": 262144,
-          "output": 32768
-        },
-        "cost": {
-          "input": 0.1,
-          "output": 0.4,
-          "cache_read": 0.05
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "ornith-ai/ornith-1.5-35b-a3b:thinking": {
-        "id": "ornith-ai/ornith-1.5-35b-a3b:thinking",
-        "name": "Ornith 1.5 35B Thinking",
-        "limit": {
-          "context": 262144,
-          "input": 262144,
-          "output": 32768
-        },
-        "cost": {
-          "input": 0.1,
-          "output": 0.4,
-          "cache_read": 0.05
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image"
           ],
           "output": [
             "text"
@@ -181510,58 +181594,6 @@
           "input": 2,
           "output": 6,
           "cache_read": 0.5
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "xiaomi/mimo-v2.5": {
-        "id": "xiaomi/mimo-v2.5",
-        "name": "MiMo V2.5",
-        "limit": {
-          "context": 1048576,
-          "input": 1048576,
-          "output": 131072
-        },
-        "cost": {
-          "input": 0.422,
-          "output": 2.11,
-          "cache_read": 0.0844,
-          "cache_write": 0
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "xiaomi/mimo-v2.5:thinking": {
-        "id": "xiaomi/mimo-v2.5:thinking",
-        "name": "MiMo V2.5 Thinking",
-        "limit": {
-          "context": 1048576,
-          "input": 1048576,
-          "output": 131072
-        },
-        "cost": {
-          "input": 0.422,
-          "output": 2.11,
-          "cache_read": 0.0844,
-          "cache_write": 0
         },
         "tool_call": true,
         "reasoning": true,
@@ -191764,10 +191796,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 0.117,
-          "output": 0.585,
-          "cache_read": 0.0117,
-          "cache_write": 0.14625
+          "input": 0.13,
+          "output": 0.65,
+          "cache_read": 0.013,
+          "cache_write": 0.1625
         },
         "tool_call": true,
         "reasoning": true,
@@ -191794,10 +191826,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 2.6,
-          "output": 13,
-          "cache_read": 0.13,
-          "cache_write": 3.25
+          "input": 2.34,
+          "output": 11.7,
+          "cache_read": 0.117,
+          "cache_write": 2.925
         },
         "tool_call": true,
         "reasoning": true,
@@ -205854,8 +205886,8 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.888188,
-          "output": 1.5069,
+          "input": 0.81303,
+          "output": 1.5534,
           "cache_read": 0.2
         },
         "tool_call": true,
@@ -205951,6 +205983,30 @@
           "input": 0.3,
           "output": 1.2,
           "cache_read": 0.006
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek/deepseek-v4.1-flash-1214": {
+        "id": "deepseek/deepseek-v4.1-flash-1214",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "limit": {
+          "context": 1048576,
+          "output": 393216
+        },
+        "cost": {
+          "input": 0.15,
+          "output": 0.6,
+          "cache_read": 0.003
         },
         "tool_call": true,
         "reasoning": true,
@@ -208632,7 +208688,7 @@
           "output": 770000
         },
         "cost": {
-          "input": 0.23,
+          "input": 0.21,
           "output": 8.1,
           "cache_read": 0.18
         },
@@ -211928,9 +211984,9 @@
           "output": 40960
         },
         "cost": {
-          "input": 0.085,
-          "output": 0.125,
-          "cache_read": 0.0765
+          "input": 0.082,
+          "output": 0.12,
+          "cache_read": 0.073
         },
         "status": "deprecated",
         "tool_call": true,
@@ -212286,22 +212342,22 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.2208,
-          "output": 0.8808,
-          "cache_read": 0.0448,
-          "cache_write": 0.2752,
+          "input": 0.32,
+          "output": 1.28,
+          "cache_read": 0.064,
+          "cache_write": 0.4,
           "context_over_200k": {
-            "input": 0.6608,
-            "output": 2.6408,
-            "cache_read": 0.1328,
-            "cache_write": 0.8256
+            "input": 0.96,
+            "output": 3.84,
+            "cache_read": 0.192,
+            "cache_write": 1.2
           },
           "tiers": [
             {
-              "input": 0.6608,
-              "output": 2.6408,
-              "cache_read": 0.1328,
-              "cache_write": 0.8256,
+              "input": 0.96,
+              "output": 3.84,
+              "cache_read": 0.192,
+              "cache_write": 1.2,
               "tier": {
                 "type": "context",
                 "size": 256000
@@ -214449,6 +214505,28 @@
           ]
         }
       },
+      "z-ai/glm-5.3:free": {
+        "id": "z-ai/glm-5.3:free",
+        "name": "GLM 5.3 (free)",
+        "limit": {
+          "context": 1048576,
+          "output": 131072
+        },
+        "cost": {
+          "input": 0,
+          "output": 0
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "z-ai/glm-5.4": {
         "id": "z-ai/glm-5.4",
         "name": "GLM-5.4",
@@ -214671,9 +214749,9 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.55,
-          "output": 2,
-          "cache_read": 0.3
+          "input": 0.54912,
+          "output": 1.64736,
+          "cache_read": 0.017472
         },
         "tool_call": true,
         "reasoning": true,
@@ -214954,7 +215032,7 @@
           "output": 693000
         },
         "cost": {
-          "input": 0.23,
+          "input": 0.21,
           "output": 8.1,
           "cache_read": 0.18
         },
@@ -224943,12 +225021,34 @@
   "pineconeinference": {
     "id": "pineconeinference",
     "name": "Pinecone Inference",
-    "api_key_url": "https://docs.pinecone.io/guides/index-data/indexing-overview",
-    "doc": "https://docs.pinecone.io/guides/index-data/indexing-overview",
+    "api": "https://api.pinecone.io",
+    "api_key_url": "https://docs.pinecone.io/models/overview",
+    "doc": "https://docs.pinecone.io/models/overview",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "bge-reranker-v2-m3": {
+        "id": "bge-reranker-v2-m3",
+        "name": "BGE Reranker v2 M3",
+        "type": "reranking"
+      },
+      "llama-text-embed-v2": {
+        "id": "llama-text-embed-v2",
+        "name": "Llama Text Embed v2",
+        "type": "embedding"
+      },
+      "multilingual-e5-large": {
+        "id": "multilingual-e5-large",
+        "name": "Multilingual E5 Large",
+        "type": "embedding"
+      },
+      "pinecone-sparse-english-v0": {
+        "id": "pinecone-sparse-english-v0",
+        "name": "Pinecone Sparse English v0",
+        "type": "embedding"
+      }
+    }
   },
   "pinstripes": {
     "id": "pinstripes",
@@ -246478,9 +246578,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.149865,
-          "output": 0.49955,
-          "cache_read": 0.029973
+          "input": 0.15,
+          "output": 0.5,
+          "cache_read": 0.03
         },
         "tool_call": true,
         "reasoning": true,
@@ -246504,9 +246604,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.146775,
-          "output": 0.48925,
-          "cache_read": 0.029355
+          "input": 0.15,
+          "output": 0.5,
+          "cache_read": 0.03
         },
         "tool_call": true,
         "reasoning": true,
@@ -287921,6 +288021,16 @@
       "overlay"
     ],
     "models": {
+      "rerank-3": {
+        "id": "rerank-3",
+        "name": "Rerank 3",
+        "type": "reranking"
+      },
+      "rerank-3-lite": {
+        "id": "rerank-3-lite",
+        "name": "Rerank 3 Lite",
+        "type": "reranking"
+      },
       "voyage-4": {
         "id": "voyage-4",
         "name": "Voyage 4",
@@ -287934,6 +288044,31 @@
       "voyage-4-lite": {
         "id": "voyage-4-lite",
         "name": "Voyage 4 Lite",
+        "type": "embedding"
+      },
+      "voyage-code-4": {
+        "id": "voyage-code-4",
+        "name": "Voyage Code 4",
+        "type": "embedding"
+      },
+      "voyage-context-4": {
+        "id": "voyage-context-4",
+        "name": "Voyage Context 4",
+        "type": "embedding"
+      },
+      "voyage-finance-2": {
+        "id": "voyage-finance-2",
+        "name": "Voyage Finance 2",
+        "type": "embedding"
+      },
+      "voyage-law-2": {
+        "id": "voyage-law-2",
+        "name": "Voyage Law 2",
+        "type": "embedding"
+      },
+      "voyage-multimodal-3.5": {
+        "id": "voyage-multimodal-3.5",
+        "name": "Voyage Multimodal 3.5",
         "type": "embedding"
       }
     }

@@ -9140,6 +9140,28 @@
           ]
         }
       },
+      "command-a-03-2025": {
+        "id": "command-a-03-2025",
+        "name": "Command A",
+        "limit": {
+          "context": 256000,
+          "output": 8000
+        },
+        "cost": {
+          "input": 2.5,
+          "output": 10
+        },
+        "tool_call": true,
+        "reasoning": false,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "deepseek-v4-flash-0731": {
         "id": "deepseek-v4-flash-0731",
         "name": "DeepSeek V4 Flash 0731",
@@ -33211,12 +33233,24 @@
   "assemblyai": {
     "id": "assemblyai",
     "name": "AssemblyAI",
+    "api": "https://api.assemblyai.com/v2",
     "api_key_url": "https://www.assemblyai.com/docs",
     "doc": "https://www.assemblyai.com/docs",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "universal-2": {
+        "id": "universal-2",
+        "name": "Universal-2",
+        "type": "transcription"
+      },
+      "universal-3-pro": {
+        "id": "universal-3-pro",
+        "name": "Universal-3 Pro",
+        "type": "transcription"
+      }
+    }
   },
   "astria": {
     "id": "astria",
@@ -43963,12 +43997,34 @@
   "cartesia": {
     "id": "cartesia",
     "name": "Cartesia",
-    "api_key_url": "https://docs.cartesia.ai/get-started/overview",
-    "doc": "https://docs.cartesia.ai/get-started/overview",
+    "api": "https://api.cartesia.ai",
+    "api_key_url": "https://docs.cartesia.ai/build-with-cartesia/tts-models/latest",
+    "doc": "https://docs.cartesia.ai/build-with-cartesia/tts-models/latest",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "sonic-3": {
+        "id": "sonic-3",
+        "name": "Sonic 3",
+        "type": "speech"
+      },
+      "sonic-3.5": {
+        "id": "sonic-3.5",
+        "name": "Sonic 3.5",
+        "type": "speech"
+      },
+      "sonic-3.6": {
+        "id": "sonic-3.6",
+        "name": "Sonic 3.6",
+        "type": "speech"
+      },
+      "sonic-latest": {
+        "id": "sonic-latest",
+        "name": "Sonic Latest",
+        "type": "speech"
+      }
+    }
   },
   "ccsio": {
     "id": "ccsio",
@@ -58855,29 +58911,6 @@
           ]
         }
       },
-      "deepseek-v3.2": {
-        "id": "deepseek-v3.2",
-        "name": "DeepSeek V3.2",
-        "limit": {
-          "context": 163840,
-          "output": 65536
-        },
-        "cost": {
-          "input": 0.5,
-          "output": 1.499,
-          "cache_read": 0.15
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
       "deepseek-v4-flash-0731": {
         "id": "deepseek-v4-flash-0731",
         "name": "DeepSeek V4 Flash 0731",
@@ -59434,9 +59467,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 1.3,
-          "output": 4.2,
-          "cache_read": 0.25
+          "input": 1.483,
+          "output": 4.448,
+          "cache_read": 0.375
         },
         "tool_call": true,
         "reasoning": true,
@@ -60163,7 +60196,7 @@
         },
         "cost": {
           "input": 1.018,
-          "output": 4.288,
+          "output": 3.574,
           "cache_read": 0.164
         },
         "tool_call": true,
@@ -67223,13 +67256,39 @@
   "deepgram": {
     "id": "deepgram",
     "name": "Deepgram",
-    "api": "https://api.deepgram.com/v1/listen",
-    "api_key_url": "https://developers.deepgram.com/docs/models-languages-overview",
-    "doc": "https://developers.deepgram.com/docs/models-languages-overview",
+    "api": "https://api.deepgram.com",
+    "api_key_url": "https://developers.deepgram.com/docs/model",
+    "doc": "https://developers.deepgram.com/docs/model",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "flux-general-en": {
+        "id": "flux-general-en",
+        "name": "Flux General English",
+        "type": "transcription"
+      },
+      "flux-general-multi": {
+        "id": "flux-general-multi",
+        "name": "Flux General Multilingual",
+        "type": "transcription"
+      },
+      "nova-3": {
+        "id": "nova-3",
+        "name": "Nova-3",
+        "type": "transcription"
+      },
+      "nova-3-medical": {
+        "id": "nova-3-medical",
+        "name": "Nova-3 Medical",
+        "type": "transcription"
+      },
+      "nova-3-pharma": {
+        "id": "nova-3-pharma",
+        "name": "Nova-3 Pharma",
+        "type": "transcription"
+      }
+    }
   },
   "deepinfra": {
     "id": "deepinfra",
@@ -77929,9 +77988,9 @@
           "output": 262144
         },
         "cost": {
-          "input": 0.285,
-          "output": 0.95,
-          "cache_read": 0.0285
+          "input": 0.24,
+          "output": 0.8,
+          "cache_read": 0.024
         },
         "tool_call": true,
         "reasoning": true,
@@ -78586,9 +78645,9 @@
           "output": 524288
         },
         "cost": {
-          "input": 0.135,
-          "output": 0.54,
-          "cache_read": 0.015
+          "input": 0.075,
+          "output": 0.3,
+          "cache_read": 0.0075
         },
         "tool_call": true,
         "reasoning": true,
@@ -78623,6 +78682,29 @@
             "text",
             "image",
             "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "minimax-m4-highspeed": {
+        "id": "minimax-m4-highspeed",
+        "name": "MiniMax-M4-Highspeed",
+        "limit": {
+          "context": 1000000,
+          "output": 262144
+        },
+        "cost": {
+          "input": 1.6,
+          "output": 6.2,
+          "cache_read": 0.1
+        },
+        "tool_call": false,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text"
           ],
           "output": [
             "text"
@@ -79310,9 +79392,9 @@
           "output": 10000
         },
         "cost": {
-          "input": 0.06,
-          "output": 0.24,
-          "cache_read": 0.015
+          "input": 0.069,
+          "output": 0.276,
+          "cache_read": 0.01725
         },
         "tool_call": true,
         "reasoning": false,
@@ -79336,9 +79418,9 @@
           "output": 10000
         },
         "cost": {
-          "input": 0.035,
-          "output": 0.14,
-          "cache_read": 0.00875
+          "input": 0.04,
+          "output": 0.16,
+          "cache_read": 0.01
         },
         "tool_call": true,
         "reasoning": false,
@@ -79359,9 +79441,9 @@
           "output": 10000
         },
         "cost": {
-          "input": 0.8,
-          "output": 3.2,
-          "cache_read": 0.2
+          "input": 0.92,
+          "output": 3.68,
+          "cache_read": 0.23
         },
         "tool_call": true,
         "reasoning": false,
@@ -80256,8 +80338,8 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.1,
-          "output": 0.3
+          "input": 0.12,
+          "output": 0.35
         },
         "tool_call": true,
         "reasoning": false,
@@ -81049,13 +81131,54 @@
   "elevenlabs": {
     "id": "elevenlabs",
     "name": "ElevenLabs",
-    "api": "https://api.elevenlabs.io/v1/text-to-speech",
-    "api_key_url": "https://elevenlabs.io/docs/overview",
-    "doc": "https://elevenlabs.io/docs/overview",
+    "api": "https://api.elevenlabs.io/v1",
+    "api_key_url": "https://elevenlabs.docs.buildwithfern.com/docs/overview/models",
+    "doc": "https://elevenlabs.docs.buildwithfern.com/docs/overview/models",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "eleven_flash_v2_5": {
+        "id": "eleven_flash_v2_5",
+        "name": "Eleven Flash v2.5",
+        "type": "speech"
+      },
+      "eleven_multilingual_v2": {
+        "id": "eleven_multilingual_v2",
+        "name": "Eleven Multilingual v2",
+        "type": "speech"
+      },
+      "eleven_v3": {
+        "id": "eleven_v3",
+        "name": "Eleven v3",
+        "type": "speech"
+      },
+      "eleven_v3_conversational": {
+        "id": "eleven_v3_conversational",
+        "name": "Eleven v3 Conversational",
+        "type": "speech"
+      },
+      "eleven_v4": {
+        "id": "eleven_v4",
+        "name": "Eleven v4",
+        "type": "speech"
+      },
+      "eleven_v4_turbo": {
+        "id": "eleven_v4_turbo",
+        "name": "Eleven v4 Turbo",
+        "type": "speech"
+      },
+      "scribe_v3": {
+        "id": "scribe_v3",
+        "name": "Scribe v3",
+        "type": "transcription"
+      },
+      "scribe_v3_live": {
+        "id": "scribe_v3_live",
+        "name": "Scribe v3 Live",
+        "type": "transcription"
+      }
+    }
   },
   "elhuyar": {
     "id": "elhuyar",
@@ -101985,9 +102108,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.8,
-          "output": 2.5,
-          "cache_read": 0.03
+          "input": 0.75,
+          "output": 2.3,
+          "cache_read": 0.027
         },
         "tool_call": true,
         "reasoning": true,
@@ -102308,8 +102431,8 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.18,
-          "output": 0.36
+          "input": 0.12,
+          "output": 0.24
         },
         "tool_call": true,
         "reasoning": true,
@@ -102953,9 +103076,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.25,
+          "input": 0.14,
           "output": 0.28,
-          "cache_read": 0.04
+          "cache_read": 0.0028
         },
         "tool_call": true,
         "reasoning": true,
@@ -103185,9 +103308,9 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.82317,
-          "output": 1.5534,
-          "cache_read": 0.2
+          "input": 0.762212,
+          "output": 1.5625,
+          "cache_read": 0.29
         },
         "tool_call": true,
         "reasoning": true,
@@ -103417,9 +103540,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.06164,
-          "output": 0.2668,
-          "cache_read": 0.03588
+          "input": 0.06,
+          "output": 0.26,
+          "cache_read": 0.03
         },
         "tool_call": true,
         "reasoning": true,
@@ -103883,9 +104006,9 @@
           "output": 1048576
         },
         "cost": {
-          "input": 1.5,
-          "output": 7.5,
-          "cache_read": 0.15
+          "input": 0.45,
+          "output": 3.5,
+          "cache_read": 0.3
         },
         "tool_call": true,
         "reasoning": true,
@@ -103999,8 +104122,8 @@
           "output": 262144
         },
         "cost": {
-          "input": 0.02,
-          "output": 0.09,
+          "input": 0.025,
+          "output": 0.1,
           "cache_read": 0.005
         },
         "tool_call": true,
@@ -107596,7 +107719,7 @@
           "output": 1048576
         },
         "cost": {
-          "input": 0.18,
+          "input": 0.175,
           "output": 0.8,
           "cache_read": 0.006,
           "cache_write": 0
@@ -107672,7 +107795,7 @@
         },
         "cost": {
           "input": 0.8,
-          "output": 2.6,
+          "output": 2.665,
           "cache_read": 0.0974,
           "cache_write": 0
         },
@@ -107695,7 +107818,7 @@
           "output": 1048576
         },
         "cost": {
-          "input": 0.12,
+          "input": 0.13,
           "output": 0.5,
           "cache_read": 0.03,
           "cache_write": 0
@@ -119360,9 +119483,9 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.81303,
-          "output": 1.5534,
-          "cache_read": 0.2
+          "input": 0.762212,
+          "output": 1.5625,
+          "cache_read": 0.29
         },
         "tool_call": true,
         "reasoning": true,
@@ -119427,7 +119550,7 @@
         "name": "DeepSeek V4.1 Flash 1017",
         "limit": {
           "context": 1048576,
-          "output": 393216
+          "output": 384000
         },
         "cost": {
           "input": 0.3,
@@ -119507,6 +119630,30 @@
           "input": 0.3,
           "output": 1.2,
           "cache_read": 0.006
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek/deepseek-v4.1-flash-1214": {
+        "id": "deepseek/deepseek-v4.1-flash-1214",
+        "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (new)",
+        "limit": {
+          "context": 1048576,
+          "output": 393216
+        },
+        "cost": {
+          "input": 0.15,
+          "output": 0.6,
+          "cache_read": 0.003
         },
         "tool_call": true,
         "reasoning": true,
@@ -121855,9 +122002,9 @@
           "output": 524288
         },
         "cost": {
-          "input": 0.09,
-          "output": 0.45,
-          "cache_read": 0.0075
+          "input": 0.15,
+          "output": 0.6,
+          "cache_read": 0.015
         },
         "tool_call": true,
         "reasoning": true,
@@ -122810,8 +122957,8 @@
         },
         "cost": {
           "input": 0.02,
-          "output": 0.09,
-          "cache_read": 0.005
+          "output": 0.096,
+          "cache_read": 0.01
         },
         "tool_call": true,
         "reasoning": true,
@@ -126380,7 +126527,7 @@
         "id": "qwen/qwen3.8-27b",
         "name": "Qwen3.8 27B",
         "limit": {
-          "context": 1000000,
+          "context": 262144,
           "output": 131072
         },
         "cost": {
@@ -128794,7 +128941,7 @@
         "name": "DeepSeek: DeepSeek Flash Latest",
         "limit": {
           "context": 1048576,
-          "output": 384000
+          "output": 393216
         },
         "cost": {
           "input": 0.3,
@@ -128865,7 +129012,7 @@
         "name": "DeepSeek: DeepSeek V4 Flash Latest",
         "limit": {
           "context": 1048576,
-          "output": 943718
+          "output": 384000
         },
         "cost": {
           "input": 0.06,
@@ -128975,7 +129122,7 @@
         "name": "Google: Gemini Neon Latest",
         "limit": {
           "context": 1048576,
-          "output": 65536
+          "output": 943718
         },
         "cost": {
           "input": 3,
@@ -134390,6 +134537,30 @@
           "input": 1.2,
           "output": 4.8,
           "cache_read": 0.024
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4.1-flash-1214": {
+        "id": "deepseek-v4.1-flash-1214",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "limit": {
+          "context": 1050000,
+          "output": 384000
+        },
+        "cost": {
+          "input": 0.15,
+          "output": 0.6,
+          "cache_read": 0.003
         },
         "tool_call": true,
         "reasoning": true,
@@ -144045,9 +144216,9 @@
           "output": 262144
         },
         "cost": {
-          "input": 0.1425,
-          "output": 0.57,
-          "cache_read": 0.00285
+          "input": 0.076,
+          "output": 0.285,
+          "cache_read": 0.001425
         },
         "tool_call": true,
         "reasoning": true,
@@ -144069,9 +144240,9 @@
           "output": 262144
         },
         "cost": {
-          "input": 0.1425,
-          "output": 0.57,
-          "cache_read": 0.00285
+          "input": 0.076,
+          "output": 0.285,
+          "cache_read": 0.001425
         },
         "tool_call": true,
         "reasoning": true,
@@ -144759,6 +144930,30 @@
       "deepseek/deepseek-v4.1-flash-1017": {
         "id": "deepseek/deepseek-v4.1-flash-1017",
         "name": "DeepSeek V4.1 Flash 1017 (DeepSeek)",
+        "limit": {
+          "context": 1050000,
+          "output": 393216
+        },
+        "cost": {
+          "input": 0.15,
+          "output": 0.6,
+          "cache_read": 0.003
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek/deepseek-v4.1-flash-1214": {
+        "id": "deepseek/deepseek-v4.1-flash-1214",
+        "name": "DeepSeek V4.1 Flash 1214 (DeepSeek)",
         "limit": {
           "context": 1050000,
           "output": 393216
@@ -159227,8 +159422,7 @@
         "modalities": {
           "input": [
             "text",
-            "image",
-            "video"
+            "image"
           ],
           "output": [
             "text"
@@ -193123,10 +193317,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 0.13,
-          "output": 0.65,
-          "cache_read": 0.013,
-          "cache_write": 0.1625
+          "input": 0.117,
+          "output": 0.585,
+          "cache_read": 0.0117,
+          "cache_write": 0.14625
         },
         "tool_call": true,
         "reasoning": true,
@@ -193395,9 +193589,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.234,
-          "output": 1.638,
-          "cache_read": 0.0234
+          "input": 0.1755,
+          "output": 0.819,
+          "cache_read": 0.0468
         },
         "tool_call": true,
         "reasoning": true,
@@ -207161,9 +207355,9 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.81303,
-          "output": 1.5534,
-          "cache_read": 0.2
+          "input": 0.762212,
+          "output": 1.5625,
+          "cache_read": 0.29
         },
         "tool_call": true,
         "reasoning": true,
@@ -207228,12 +207422,12 @@
         "name": "DeepSeek V4.1 Flash 1017",
         "limit": {
           "context": 1048576,
-          "output": 393216
+          "output": 384000
         },
         "cost": {
-          "input": 0.15,
-          "output": 0.6,
-          "cache_read": 0.003
+          "input": 0.026,
+          "output": 0.26,
+          "cache_read": 0.0013
         },
         "tool_call": true,
         "reasoning": true,
@@ -209938,9 +210132,9 @@
           "output": 1048576
         },
         "cost": {
-          "input": 1.5,
-          "output": 7.5,
-          "cache_read": 0.15
+          "input": 0.192,
+          "output": 15.9,
+          "cache_read": 0.182
         },
         "tool_call": true,
         "reasoning": true,
@@ -210318,9 +210512,9 @@
           "output": 262144
         },
         "cost": {
-          "input": 0.02,
-          "output": 0.09,
-          "cache_read": 0.005
+          "input": 0.03,
+          "output": 0.15,
+          "cache_read": 0.006
         },
         "tool_call": true,
         "reasoning": true,
@@ -213269,9 +213463,9 @@
           "output": 40960
         },
         "cost": {
-          "input": 0.082,
-          "output": 0.12,
-          "cache_read": 0.073
+          "input": 0.079,
+          "output": 0.116,
+          "cache_read": 0.071
         },
         "status": "deprecated",
         "tool_call": true,
@@ -213693,9 +213887,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.45,
-          "output": 3,
-          "cache_read": 0.1
+          "input": 0.035,
+          "output": 1.5,
+          "cache_read": 0.0175
         },
         "tool_call": true,
         "reasoning": true,
@@ -215675,9 +215869,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.074,
-          "output": 0.24,
-          "cache_read": 0.02
+          "input": 0.042,
+          "output": 0.184,
+          "cache_read": 0.041
         },
         "tool_call": true,
         "reasoning": true,
@@ -215983,12 +216177,12 @@
         "name": "DeepSeek Flash Latest",
         "limit": {
           "context": 1048576,
-          "output": 384000
+          "output": 393216
         },
         "cost": {
-          "input": 0.026,
-          "output": 0.26,
-          "cache_read": 0.0013
+          "input": 0.15,
+          "output": 0.6,
+          "cache_read": 0.003
         },
         "tool_call": true,
         "reasoning": true,
@@ -216034,9 +216228,9 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.54912,
-          "output": 1.64736,
-          "cache_read": 0.017472
+          "input": 0.55,
+          "output": 2,
+          "cache_read": 0.3
         },
         "tool_call": true,
         "reasoning": true,
@@ -216054,12 +216248,12 @@
         "name": "DeepSeek V4 Flash Latest",
         "limit": {
           "context": 1048576,
-          "output": 943718
+          "output": 384000
         },
         "cost": {
-          "input": 0.0458,
-          "output": 0.27,
-          "cache_read": 0.035
+          "input": 0.06,
+          "output": 0.18,
+          "cache_read": 0.015
         },
         "tool_call": true,
         "reasoning": true,
@@ -216167,7 +216361,7 @@
         "name": "Gemini Neon Latest",
         "limit": {
           "context": 1048576,
-          "output": 65536
+          "output": 943718
         },
         "cost": {
           "input": 3,
@@ -216600,19 +216794,16 @@
           "input": 2,
           "output": 6,
           "cache_read": 0.5,
-          "cache_write": 0,
           "context_over_200k": {
             "input": 4,
             "output": 12,
-            "cache_read": 1,
-            "cache_write": 0
+            "cache_read": 1
           },
           "tiers": [
             {
               "input": 4,
               "output": 12,
               "cache_read": 1,
-              "cache_write": 0,
               "tier": {
                 "type": "context",
                 "size": 200000
@@ -216638,12 +216829,12 @@
         "name": "GLM Flash Latest",
         "limit": {
           "context": 1048576,
-          "output": 131072
+          "output": 943718
         },
         "cost": {
-          "input": 0.0356,
-          "output": 0.0815,
-          "cache_read": 0.03
+          "input": 0.042,
+          "output": 0.184,
+          "cache_read": 0.041
         },
         "tool_call": true,
         "reasoning": true,
@@ -216691,9 +216882,9 @@
           "output": 943718
         },
         "cost": {
-          "input": 1.2,
-          "output": 4,
-          "cache_read": 0.22
+          "input": 1.4,
+          "output": 4.4,
+          "cache_read": 0.26
         },
         "tool_call": true,
         "reasoning": true,
@@ -248015,9 +248206,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.15,
-          "output": 0.5,
-          "cache_read": 0.03
+          "input": 0.149865,
+          "output": 0.49955,
+          "cache_read": 0.029973
         },
         "tool_call": true,
         "reasoning": true,
@@ -248041,9 +248232,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.15,
-          "output": 0.5,
-          "cache_read": 0.03
+          "input": 0.146775,
+          "output": 0.48925,
+          "cache_read": 0.029355
         },
         "tool_call": true,
         "reasoning": true,
@@ -248783,9 +248974,9 @@
           "output": 1048576
         },
         "cost": {
-          "input": 2.781,
-          "output": 13.905,
-          "cache_read": 0.2781
+          "input": 2.7501,
+          "output": 13.7505,
+          "cache_read": 0.27501
         },
         "tool_call": true,
         "reasoning": true,
@@ -253599,11 +253790,39 @@
   "smallest": {
     "id": "smallest",
     "name": "Smallest AI",
-    "api": "https://api.smallest.ai/waves/v1/tts",
+    "api": "https://api.smallest.ai/waves/v1",
+    "api_key_url": "https://docs.smallest.ai/models/getting-started",
+    "doc": "https://docs.smallest.ai/models/getting-started",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "hydra": {
+        "id": "hydra",
+        "name": "Hydra",
+        "type": "speech"
+      },
+      "lightning_v3.1_pro": {
+        "id": "lightning_v3.1_pro",
+        "name": "Lightning v3.1 Pro",
+        "type": "speech"
+      },
+      "lightning_v3.1_pro_10_26": {
+        "id": "lightning_v3.1_pro_10_26",
+        "name": "Lightning v3.1 Pro 10-26 Preview",
+        "type": "speech"
+      },
+      "pulse": {
+        "id": "pulse",
+        "name": "Pulse",
+        "type": "transcription"
+      },
+      "pulse-pro": {
+        "id": "pulse-pro",
+        "name": "Pulse Pro",
+        "type": "transcription"
+      }
+    }
   },
   "smartoken": {
     "id": "smartoken",
@@ -254489,12 +254708,24 @@
   "soniox": {
     "id": "soniox",
     "name": "Soniox",
-    "api_key_url": "https://soniox.com/docs/stt",
-    "doc": "https://soniox.com/docs/stt",
+    "api": "https://api.soniox.com/v1",
+    "api_key_url": "https://docs.soniox.com/stt/models",
+    "doc": "https://docs.soniox.com/stt/models",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "stt-async-v6": {
+        "id": "stt-async-v6",
+        "name": "Soniox STT Async v6",
+        "type": "transcription"
+      },
+      "stt-rt-v6": {
+        "id": "stt-rt-v6",
+        "name": "Soniox STT Real-Time v6",
+        "type": "transcription"
+      }
+    }
   },
   "sonix": {
     "id": "sonix",
@@ -274238,6 +274469,30 @@
           ]
         }
       },
+      "obliteratus-kimi-k3-1-pro": {
+        "id": "obliteratus-kimi-k3-1-pro",
+        "name": "Obliteratus Kimi K3.1 Pro",
+        "limit": {
+          "context": 1000000,
+          "output": 131072
+        },
+        "cost": {
+          "input": 2,
+          "output": 10,
+          "cache_read": 0.2
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "olafangensan-glm-4.7-flash-heretic": {
         "id": "olafangensan-glm-4.7-flash-heretic",
         "name": "GLM 4.7 Flash Heretic",
@@ -278736,6 +278991,30 @@
           ]
         }
       },
+      "deepseek/deepseek-v4.1-flash-1214": {
+        "id": "deepseek/deepseek-v4.1-flash-1214",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "limit": {
+          "context": 1048576,
+          "output": 384000
+        },
+        "cost": {
+          "input": 0.1,
+          "output": 0.4,
+          "cache_read": 0.002
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "deepseek/deepseek-v4.1-flash-fast": {
         "id": "deepseek/deepseek-v4.1-flash-fast",
         "name": "DeepSeek V4.1 Flash Fast",
@@ -280724,6 +281003,7 @@
           "output": 0.2,
           "cache_read": 0.002
         },
+        "status": "deprecated",
         "tool_call": true,
         "reasoning": true,
         "modalities": {
@@ -280774,6 +281054,7 @@
           "output": 0.2,
           "cache_read": 0.002
         },
+        "status": "deprecated",
         "tool_call": true,
         "reasoning": true,
         "modalities": {
@@ -281196,8 +281477,7 @@
         "modalities": {
           "input": [
             "text",
-            "image",
-            "video"
+            "image"
           ],
           "output": [
             "text"

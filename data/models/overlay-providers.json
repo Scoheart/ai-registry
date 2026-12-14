@@ -2150,14 +2150,47 @@
     "id": "audexum",
     "name": "Audexum",
     "api": "https://audexum.com/api",
-    "doc": "https://audexum.com/indonesian-text-to-speech",
-    "homepage": "https://audexum.com/indonesian-text-to-speech"
+    "doc": "https://audexum.com/docs",
+    "homepage": "https://audexum.com/indonesian-text-to-speech",
+    "models": {
+      "v1": {
+        "name": "Audexum Piano",
+        "type": "speech"
+      },
+      "v2": {
+        "name": "Audexum Mezzo",
+        "type": "speech"
+      },
+      "v3": {
+        "name": "Audexum Forte",
+        "type": "speech"
+      },
+      "whisper-1": {
+        "name": "Audexum Transcribe",
+        "type": "transcription"
+      }
+    }
   },
   "audiopod": {
     "id": "audiopod",
     "name": "AudioPod",
-    "api": "https://api.audiopod.ai/api/v1/voice/voices/VOICE_UUID/generate",
-    "homepage": "https://audiopod.ai/"
+    "api": "https://api.audiopod.ai/api/v1",
+    "homepage": "https://audiopod.ai/",
+    "doc": "https://docs.audiopod.ai/api-reference/openai-compatibility",
+    "models": {
+      "audiosonic": {
+        "name": "AudioSonic",
+        "type": "speech"
+      },
+      "gemini-tts": {
+        "name": "Gemini TTS",
+        "type": "speech"
+      },
+      "openai-tts": {
+        "name": "OpenAI TTS",
+        "type": "speech"
+      }
+    }
   },
   "audiostack": {
     "id": "audiostack",
@@ -2168,7 +2201,19 @@
   "audo": {
     "id": "audo",
     "name": "Audo AI",
-    "homepage": "https://audo.ai/"
+    "homepage": "https://audo.ai/",
+    "api": "https://audo.ai/api",
+    "doc": "https://audo.ai/docs/noise-removal-api",
+    "models": {
+      "remove_noise": {
+        "name": "Audo Remove Noise",
+        "type": "speech"
+      },
+      "enhance_voice": {
+        "name": "Audo Enhance Voice",
+        "type": "speech"
+      }
+    }
   },
   "augure": {
     "_existing_only": true,
@@ -2197,8 +2242,41 @@
   "avalai": {
     "id": "avalai",
     "name": "AvalAI",
-    "api": "https://api.avalai.ir/v1/audio/speech",
-    "homepage": "https://avalai.ir/"
+    "api": "https://api.avalai.ir/v1",
+    "homepage": "https://avalai.ir/",
+    "doc": "https://docs.avalai.ir/en/",
+    "models": {
+      "gpt-6.3-astra": {
+        "name": "GPT-6.3 Astra"
+      },
+      "gpt-6.1-terra": {
+        "name": "GPT-6.1 Terra"
+      },
+      "glm-5.4": {
+        "name": "GLM-5.4"
+      },
+      "gemini-4-neon": {
+        "name": "Gemini 4 Neon"
+      },
+      "minimax-m4": {
+        "name": "MiniMax M4"
+      },
+      "qwen4-35b-a3b": {
+        "name": "Qwen4 35B A3B"
+      },
+      "cohere-rerank-v5-pro": {
+        "name": "Cohere Rerank v5 Pro",
+        "type": "reranking"
+      },
+      "cohere-embed-v5-pro": {
+        "name": "Cohere Embed v5 Pro",
+        "type": "embedding"
+      },
+      "gpt-transcribe": {
+        "name": "GPT Transcribe",
+        "type": "transcription"
+      }
+    }
   },
   "avian": {
     "id": "avian",

@@ -52922,6 +52922,72 @@
       }
     }
   },
+  "commentllm": {
+    "id": "commentllm",
+    "name": "CommentLLM",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://api.commentllm.com/v1",
+    "models_url": "https://api.commentllm.com/v1/models",
+    "api_key_url": "https://commentllm.com/docs",
+    "doc": "https://commentllm.com/docs",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.commentllm.com/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "openai-responses",
+        "base_url": "https://api.commentllm.com/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "anthropic",
+        "base_url": "https://api.commentllm.com",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "comment-deepseek-v4.1-flash": {
+        "id": "comment-deepseek-v4.1-flash",
+        "name": "DeepSeek V4.1 Flash Abliterated"
+      },
+      "comment-deepseek-v4.1-flash-fast": {
+        "id": "comment-deepseek-v4.1-flash-fast",
+        "name": "DeepSeek V4.1 Flash Abliterated Fast"
+      },
+      "comment-glm-5.3": {
+        "id": "comment-glm-5.3",
+        "name": "GLM 5.3 Abliterated"
+      },
+      "comment-glm-5.3-flash": {
+        "id": "comment-glm-5.3-flash",
+        "name": "GLM 5.3 Flash Abliterated"
+      },
+      "comment-hy4": {
+        "id": "comment-hy4",
+        "name": "Hy4 Abliterated"
+      },
+      "comment-kimi-k3.1-pro": {
+        "id": "comment-kimi-k3.1-pro",
+        "name": "Kimi K3.1 Pro Abliterated"
+      },
+      "comment-qwen3.8-27b": {
+        "id": "comment-qwen3.8-27b",
+        "name": "Qwen3.8 27B Abliterated"
+      },
+      "comment-qwen4-35b": {
+        "id": "comment-qwen4-35b",
+        "name": "Qwen4 35B Abliterated"
+      }
+    }
+  },
   "concentrate": {
     "id": "concentrate",
     "name": "Concentrate",
@@ -87613,6 +87679,32 @@
       }
     }
   },
+  "flowbarai": {
+    "id": "flowbarai",
+    "name": "FlowBarAI",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://api.flowbarai.com/v1",
+    "models_url": "https://api.flowbarai.com/v1/models",
+    "api_key_url": "https://flowbarai.com/blog/free-llm-api.html",
+    "doc": "https://flowbarai.com/blog/free-llm-api.html",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.flowbarai.com/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "flowbar-free": {
+        "id": "flowbar-free",
+        "name": "FlowBar Free"
+      }
+    }
+  },
   "flux1-ai": {
     "id": "flux1-ai",
     "name": "Flux1 AI",
@@ -110293,6 +110385,50 @@
         "id": "kimi-k3",
         "name": "Kimi K3",
         "reasoning": true
+      }
+    }
+  },
+  "inferway": {
+    "id": "inferway",
+    "name": "Inferway",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://api.inferway.ai/v1",
+    "models_url": "https://api.inferway.ai/v1/models",
+    "api_key_url": "https://inferway.ai/docs",
+    "doc": "https://inferway.ai/docs",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.inferway.ai/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "openai-responses",
+        "base_url": "https://api.inferway.ai/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "inferway/qwen3.8-27b-uncensored": {
+        "id": "inferway/qwen3.8-27b-uncensored",
+        "name": "Qwen3.8 27B Uncensored"
+      },
+      "qwen/qwen4-35b-a3b-uncensored": {
+        "id": "qwen/qwen4-35b-a3b-uncensored",
+        "name": "Qwen4 35B A3B Uncensored"
+      },
+      "xiaomi/mimo-v2.6-flash": {
+        "id": "xiaomi/mimo-v2.6-flash",
+        "name": "MiMo V2.6 Flash"
+      },
+      "z-ai/glm-5.3-flash": {
+        "id": "z-ai/glm-5.3-flash",
+        "name": "GLM 5.3 Flash"
       }
     }
   },
@@ -154751,6 +154887,56 @@
       "overlay"
     ],
     "models": {}
+  },
+  "malibu": {
+    "id": "malibu",
+    "name": "Malibu",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://api.malibu.tech/v1",
+    "models_url": "https://api.malibu.tech/v1/models",
+    "api_key_url": "https://malibu.tech/docs/getting-started/api-key",
+    "doc": "https://malibu.tech/docs/getting-started/api-key",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.malibu.tech/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "openai-responses",
+        "base_url": "https://api.malibu.tech/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "anthropic",
+        "base_url": "https://api.malibu.tech",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "claude-fable-5.2": {
+        "id": "claude-fable-5.2",
+        "name": "Claude Fable 5.2"
+      },
+      "claude-opus-5.5": {
+        "id": "claude-opus-5.5",
+        "name": "Claude Opus 5.5"
+      },
+      "claude-sonnet-5.5": {
+        "id": "claude-sonnet-5.5",
+        "name": "Claude Sonnet 5.5"
+      },
+      "glm-5.3-flash-uncensored": {
+        "id": "glm-5.3-flash-uncensored",
+        "name": "GLM 5.3 Flash Uncensored"
+      }
+    }
   },
   "mallard": {
     "id": "mallard",
@@ -269380,6 +269566,46 @@
       "overlay"
     ],
     "models": {}
+  },
+  "unlid": {
+    "id": "unlid",
+    "name": "Unlid",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://api.unlid.ai/v1",
+    "models_url": "https://api.unlid.ai/v1/models",
+    "api_key_url": "https://unlid.ai/docs",
+    "doc": "https://unlid.ai/docs",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.unlid.ai/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "openai-responses",
+        "base_url": "https://api.unlid.ai/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "deepseek-v4.1-flash-abliterated:free": {
+        "id": "deepseek-v4.1-flash-abliterated:free",
+        "name": "DeepSeek V4.1 Flash Abliterated (Free)"
+      },
+      "glm-5.3-flash-uncensored": {
+        "id": "glm-5.3-flash-uncensored",
+        "name": "GLM 5.3 Flash Uncensored"
+      },
+      "qwen4-35b-abliterated": {
+        "id": "qwen4-35b-abliterated",
+        "name": "Qwen4 35B Abliterated"
+      }
+    }
   },
   "unorouter": {
     "id": "unorouter",

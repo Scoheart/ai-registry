@@ -8257,6 +8257,36 @@
       }
     }
   },
+  "isaacus": {
+    "id": "isaacus",
+    "name": "Isaacus",
+    "api": "https://api.isaacus.com/v1",
+    "doc": "https://isaacus.com/docs/api-reference/making-requests",
+    "homepage": "https://isaacus.com",
+    "models": {
+      "kanon-2.5-embedder": {
+        "name": "Kanon 2.5 Embedder",
+        "type": "embedding"
+      },
+      "kanon-2-embedder": {
+        "name": "Kanon 2 Embedder",
+        "type": "embedding"
+      },
+      "kanon-2-reranker": {
+        "name": "Kanon 2 Reranker",
+        "type": "reranking"
+      },
+      "kanon-2-enricher": {
+        "name": "Kanon 2 Enricher"
+      },
+      "kanon-answer-extractor": {
+        "name": "Kanon Answer Extractor"
+      },
+      "kanon-universal-classifier": {
+        "name": "Kanon Universal Classifier"
+      }
+    }
+  },
   "isoquant": {
     "_existing_only": true,
     "doc": "https://isoquant.ai/docs",
@@ -16175,6 +16205,26 @@
     "doc": "https://www.token360.ai/en-US/docs/api-reference/overview",
     "icon": "token360.png",
     "models": {}
+  },
+  "token8341": {
+    "id": "token8341",
+    "name": "8341TokenFactory",
+    "api": "https://api.token8341.com/v1",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.token8341.com/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "doc": "https://www.token8341.com/en",
+    "homepage": "https://www.token8341.com/en",
+    "models": {
+      "deepseek-chat": {
+        "name": "DeepSeek Chat"
+      }
+    }
   },
   "tokeneurope": {
     "id": "tokeneurope",

@@ -3015,9 +3015,23 @@
   "bria": {
     "id": "bria",
     "name": "Bria",
-    "api": "https://engine.prod.bria-api.com/v2/image/edit/remove_background",
+    "api": "https://engine.prod.bria-api.com/v2",
     "homepage": "https://docs.bria.ai/",
-    "doc": "https://docs.bria.ai/"
+    "doc": "https://docs.bria.ai/whats-new/fibo-2",
+    "models": {
+      "fibo2": {
+        "name": "Fibo 2",
+        "type": "image"
+      },
+      "RMBG3": {
+        "name": "RMBG 3.0",
+        "type": "image"
+      },
+      "RMBG2": {
+        "name": "RMBG 2.0",
+        "type": "image"
+      }
+    }
   },
   "brioi": {
     "id": "brioi",
@@ -4189,8 +4203,39 @@
   "decart": {
     "id": "decart",
     "name": "Decart",
-    "homepage": "https://docs.decart.ai/",
-    "doc": "https://docs.decart.ai/"
+    "homepage": "https://docs.platform.decart.ai/",
+    "doc": "https://docs.platform.decart.ai/changelog",
+    "api": "https://api.decart.ai",
+    "models": {
+      "lucy-2.6": {
+        "name": "Lucy 2.6",
+        "type": "video"
+      },
+      "lucy-2.5": {
+        "name": "Lucy 2.5",
+        "type": "video"
+      },
+      "lucy-2.1": {
+        "name": "Lucy 2.1",
+        "type": "video"
+      },
+      "lucy-vton-3.6": {
+        "name": "Lucy VTON 3.6",
+        "type": "video"
+      },
+      "lucy-vton-3.5": {
+        "name": "Lucy VTON 3.5",
+        "type": "video"
+      },
+      "lucy-restyle-2": {
+        "name": "Lucy Restyle 2",
+        "type": "video"
+      },
+      "oasis-3-preview": {
+        "name": "Oasis 3 Preview",
+        "type": "video"
+      }
+    }
   },
   "decuff": {
     "id": "decuff",
@@ -5620,8 +5665,34 @@
     "id": "freepik",
     "name": "Freepik",
     "api": "https://api.magnific.com",
-    "homepage": "https://docs.freepik.com/",
-    "doc": "https://docs.freepik.com/"
+    "homepage": "https://docs.magnific.com/",
+    "doc": "https://docs.magnific.com/api-reference/text-to-image/magnific-one/generate",
+    "models": {
+      "realism": {
+        "name": "Mystic Realism",
+        "type": "image"
+      },
+      "fluid": {
+        "name": "Mystic Fluid",
+        "type": "image"
+      },
+      "zen": {
+        "name": "Mystic Zen",
+        "type": "image"
+      },
+      "flexible": {
+        "name": "Mystic Flexible",
+        "type": "image"
+      },
+      "super_real": {
+        "name": "Mystic Super Real",
+        "type": "image"
+      },
+      "editorial_portraits": {
+        "name": "Mystic Editorial Portraits",
+        "type": "image"
+      }
+    }
   },
   "freetheai": {
     "id": "freetheai",
@@ -5915,8 +5986,19 @@
   "goapi-ai": {
     "id": "goapi-ai",
     "name": "GoAPI",
-    "doc": "https://goapi.ai/docs/flux-api",
-    "homepage": "https://goapi.ai/"
+    "doc": "https://goapi.ai/docs/flux-api/text-to-image",
+    "homepage": "https://goapi.ai/",
+    "api": "https://api.goapi.ai/api/v1/task",
+    "models": {
+      "Qubico/flux1-dev": {
+        "name": "FLUX.1 [dev]",
+        "type": "image"
+      },
+      "Qubico/flux1-schnell": {
+        "name": "FLUX.1 [schnell]",
+        "type": "image"
+      }
+    }
   },
   "gonka-broker": {
     "id": "gonka-broker",
@@ -6516,9 +6598,15 @@
   "higgsfield": {
     "id": "higgsfield",
     "name": "Higgsfield AI",
-    "api": "https://api.higgsfield.ai/higgsfield-ai/soul/v2/standard",
+    "api": "https://api.higgsfield.ai",
     "homepage": "https://docs.higgsfield.ai/",
-    "doc": "https://docs.higgsfield.ai/"
+    "doc": "https://open.higgsfield.ai/models/higgsfield-ai/soul/v2/standard/api-reference",
+    "models": {
+      "higgsfield-ai/soul/v2/standard": {
+        "name": "Soul 2",
+        "type": "image"
+      }
+    }
   },
   "hive": {
     "id": "hive",

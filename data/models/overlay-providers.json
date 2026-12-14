@@ -333,6 +333,26 @@
     "icon": "agnes-ai.png",
     "models": {}
   },
+  "ai-cc": {
+    "id": "ai-cc",
+    "name": "AI.cc",
+    "api": "https://api.ai.cc/v1",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.ai.cc/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "doc": "https://www.ai.cc/gpt-oss-20b/",
+    "homepage": "https://www.ai.cc/gpt-oss-20b/",
+    "models": {
+      "openai/gpt-oss-20b": {
+        "name": "openai/gpt-oss-20b"
+      }
+    }
+  },
   "ai-horde": {
     "id": "ai-horde",
     "name": "AI Horde",
@@ -461,6 +481,44 @@
         "limit": {
           "context": 262144
         }
+      }
+    }
+  },
+  "ai-hub-my": {
+    "id": "ai-hub-my",
+    "name": "AI Hub Malaysia",
+    "api": "https://ai-hub.my/v1",
+    "connections": [
+      {
+        "auth_required": true,
+        "base_url": "https://ai-hub.my/v1",
+        "catalog_pricing": false,
+        "protocol": "openai-compatible"
+      },
+      {
+        "auth_required": true,
+        "base_url": "https://ai-hub.my/v1",
+        "catalog_pricing": false,
+        "protocol": "openai-responses"
+      },
+      {
+        "auth_required": true,
+        "base_url": "https://ai-hub.my",
+        "catalog_pricing": false,
+        "protocol": "anthropic"
+      }
+    ],
+    "doc": "https://ai-hub.my/docs/",
+    "homepage": "https://ai-hub.my/",
+    "models": {
+      "cx/gpt-6.1-terra": {
+        "name": "cx/gpt-6.1-terra"
+      },
+      "deepseek-v4-pro": {
+        "name": "deepseek-v4-pro"
+      },
+      "deepseek-v4.1-flash": {
+        "name": "deepseek-v4.1-flash"
       }
     }
   },
@@ -1200,6 +1258,27 @@
       "AMD Token Lab"
     ]
   },
+  "anam": {
+    "id": "anam",
+    "name": "Anam",
+    "api": "https://api.anam.ai/v1",
+    "doc": "https://anam.ai/docs/api-reference/personas/update-persona",
+    "homepage": "https://anam.ai/pricing",
+    "models": {
+      "cara-3": {
+        "name": "Cara-3"
+      },
+      "cara-4": {
+        "name": "Cara-4"
+      },
+      "cara-4.1-express": {
+        "name": "Cara-4.1 Express"
+      },
+      "cara-4-latest": {
+        "name": "Cara-4 Latest"
+      }
+    }
+  },
   "anonrouter": {
     "_existing_only": true,
     "icon": "anonrouter.png",
@@ -1529,6 +1608,41 @@
       }
     }
   },
+  "apimodels": {
+    "id": "apimodels",
+    "name": "APIMODELS",
+    "api": "https://api.apimodels.app/v1",
+    "connections": [
+      {
+        "auth_required": true,
+        "base_url": "https://api.apimodels.app/v1",
+        "catalog_pricing": false,
+        "protocol": "openai-compatible"
+      },
+      {
+        "auth_required": true,
+        "base_url": "https://api.apimodels.app/v1",
+        "catalog_pricing": false,
+        "protocol": "openai-responses"
+      },
+      {
+        "auth_required": true,
+        "base_url": "https://api.apimodels.app/v1",
+        "catalog_pricing": false,
+        "protocol": "anthropic"
+      }
+    ],
+    "doc": "https://apimodels.app/es/pricing",
+    "homepage": "https://apimodels.app/",
+    "models": {
+      "gemini-3.1-flash-image": {
+        "name": "gemini-3.1-flash-image"
+      },
+      "gpt-6.2-sol": {
+        "name": "GPT-6.2 Sol"
+      }
+    }
+  },
   "apinex": {
     "id": "apinex",
     "name": "APInex",
@@ -1834,6 +1948,13 @@
     "doc": "https://api.atria-asi.ai/docs",
     "icon": "atria.png",
     "models": {}
+  },
+  "audexum": {
+    "id": "audexum",
+    "name": "Audexum",
+    "api": "https://audexum.com/api",
+    "doc": "https://audexum.com/indonesian-text-to-speech",
+    "homepage": "https://audexum.com/indonesian-text-to-speech"
   },
   "audiopod": {
     "id": "audiopod",
@@ -2355,6 +2476,47 @@
       }
     }
   },
+  "bbx-qairu": {
+    "id": "bbx-qairu",
+    "name": "BBX QAIRU OS (ALEM)",
+    "api": "https://api.bbx.kz/os/v1/alem",
+    "connections": [
+      {
+        "auth_required": true,
+        "base_url": "https://api.bbx.kz/os/v1/alem",
+        "catalog_pricing": false,
+        "protocol": "openai-compatible"
+      },
+      {
+        "auth_required": true,
+        "base_url": "https://api.bbx.kz/os/v1/alem",
+        "catalog_pricing": false,
+        "protocol": "anthropic"
+      }
+    ],
+    "doc": "https://developers.bbx.kz/en/guides/alem",
+    "homepage": "https://developers.bbx.kz/en/guides/models",
+    "models": {
+      "astanahub/alemllm": {
+        "name": "AlemLLM"
+      },
+      "deepseek-ai/DeepSeek-V4.1-Flash": {
+        "name": "DeepSeek V4.1 Flash"
+      },
+      "Qwen/Qwen3.8-27B": {
+        "name": "Qwen3.8 27B"
+      },
+      "BAAI/bge-m3": {
+        "name": "BGE-M3"
+      },
+      "BAAI/bge-reranker-v2-m3": {
+        "name": "BGE Reranker v2 M3"
+      },
+      "openai/whisper-large-v3": {
+        "name": "Whisper Large v3"
+      }
+    }
+  },
   "beatapi": {
     "id": "beatapi",
     "name": "BeatAPI",
@@ -2608,6 +2770,32 @@
     "name": "Boltz",
     "api": "https://api.boltz.bio",
     "homepage": "https://boltz.com/boltzmol-boltzprot-api"
+  },
+  "boostrail": {
+    "id": "boostrail",
+    "name": "BoostRail",
+    "api": "https://api.boostrail.com/v1",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.boostrail.com/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "anthropic",
+        "base_url": "https://api.boostrail.com",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "doc": "https://www.boostrail.com/models/hy4-preview/",
+    "homepage": "https://www.boostrail.com/models/hy4-preview/",
+    "models": {
+      "hy4-preview": {
+        "name": "hy4-preview"
+      }
+    }
   },
   "botnoi": {
     "id": "botnoi",
@@ -3407,7 +3595,34 @@
   "core42-ai-cloud": {
     "id": "core42-ai-cloud",
     "name": "Core42 AI Cloud / Compass",
-    "homepage": "https://www.core42.ai/products/ai-cloud"
+    "api": "https://api.core42.ai/v1",
+    "connections": [
+      {
+        "auth_required": true,
+        "base_url": "https://api.core42.ai/v1",
+        "catalog_pricing": false,
+        "protocol": "openai-compatible"
+      }
+    ],
+    "doc": "https://www.core42.ai/compass/documentation/chat-completion",
+    "homepage": "https://www.core42.ai/products/ai-cloud",
+    "models": {
+      "Seraj": {
+        "name": "Seraj"
+      },
+      "gpt-6-sol": {
+        "name": "gpt-6-sol"
+      },
+      "qwen-3.8-27b": {
+        "name": "qwen-3.8-27b"
+      },
+      "k2-think-core42": {
+        "name": "k2-think-core42"
+      },
+      "glm-5.3-signature-cloud": {
+        "name": "glm-5.3-signature-cloud"
+      }
+    }
   },
   "coreshub-model-online-server": {
     "id": "coreshub-model-online-server",
@@ -3422,6 +3637,13 @@
     "api": "https://ai.{REGION}.corti.app/v1",
     "homepage": "https://docs.corti.ai/",
     "doc": "https://docs.corti.ai/"
+  },
+  "cresily": {
+    "id": "cresily",
+    "name": "Cresily",
+    "api": "https://cresily.cn/v1",
+    "doc": "https://cresily.cn/docs/api/integration/compatible",
+    "homepage": "https://cresily.cn/docs/api/user-guide"
   },
   "crossmodel": {
     "_existing_only": true,
@@ -3778,12 +4000,26 @@
       }
     }
   },
+  "deep-image-ai": {
+    "id": "deep-image-ai",
+    "name": "Deep-Image.ai",
+    "api": "https://deep-image.ai/rest_api",
+    "doc": "https://deep-image.ai/about-api",
+    "homepage": "https://deep-image.ai/about-api"
+  },
   "deepai": {
     "id": "deepai",
     "name": "DeepAI",
     "api": "https://api.deepai.org/api/text2img",
     "homepage": "https://deepai.org/docs",
     "doc": "https://deepai.org/docs"
+  },
+  "deepbrain-ai": {
+    "id": "deepbrain-ai",
+    "name": "DeepBrain AI",
+    "api": "https://ai-streamer.deepbrain.io/api/v2",
+    "doc": "https://app.aistudios.com/api/v4/docs/reference/interactive/overview",
+    "homepage": "https://www.aistudios.com/answers/ai-studios-free-plan-and-credits"
   },
   "deepdub": {
     "id": "deepdub",
@@ -4188,6 +4424,28 @@
       }
     }
   },
+  "electronhub": {
+    "id": "electronhub",
+    "name": "Electron Hub",
+    "api": "https://api.electronhub.ai/v1",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.electronhub.ai/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "openai-responses",
+        "base_url": "https://api.electronhub.ai/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "doc": "https://docs.electronhub.ai/guides/openai-sdks",
+    "homepage": "https://electronhub.ai",
+    "models": {}
+  },
   "elevenlabs": {
     "id": "elevenlabs",
     "name": "ElevenLabs",
@@ -4200,6 +4458,38 @@
     "name": "Elhuyar / Orai / Aditu",
     "api": "https://api.aditu.eus",
     "homepage": "https://www.elhuyar.eus/"
+  },
+  "embiro": {
+    "id": "embiro",
+    "name": "Embiro Labs",
+    "api": "https://api.embiro.ai/v1",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.embiro.ai/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "doc": "https://www.embirolabs.com/developers/service-guide",
+    "homepage": "https://www.embirolabs.com/developers/service-guide",
+    "models": {
+      "gemma-4-e4b": {
+        "name": "gemma-4-e4b"
+      },
+      "kokoro-82m": {
+        "name": "kokoro-82m"
+      },
+      "qwen3-embedding-0.6b": {
+        "name": "qwen3-embedding-0.6b"
+      },
+      "qwen3-reranker-0.6b": {
+        "name": "qwen3-reranker-0.6b"
+      },
+      "whisper-large-v3": {
+        "name": "whisper-large-v3"
+      }
+    }
   },
   "empero": {
     "id": "empero",
@@ -4408,6 +4698,44 @@
     "name": "fal.ai",
     "homepage": "https://docs.fal.ai/",
     "doc": "https://docs.fal.ai/"
+  },
+  "fanar": {
+    "id": "fanar",
+    "name": "Fanar (QCRI)",
+    "api": "https://api.fanar.qa/v1",
+    "connections": [
+      {
+        "auth_required": true,
+        "base_url": "https://api.fanar.qa/v1",
+        "catalog_pricing": false,
+        "protocol": "openai-compatible"
+      }
+    ],
+    "doc": "https://api.fanar.qa/openapi.json",
+    "homepage": "https://fanar.qa/",
+    "models": {
+      "Fanar": {
+        "name": "Fanar"
+      },
+      "Fanar-C-2-27B": {
+        "name": "Fanar-C-2-27B"
+      },
+      "Fanar-Sadiq-2": {
+        "name": "Fanar-Sadiq-2"
+      },
+      "Fanar-Oryx-IVU-2": {
+        "name": "Fanar-Oryx-IVU-2"
+      },
+      "Fanar-Oryx-IG-2": {
+        "name": "Fanar-Oryx-IG-2"
+      },
+      "Fanar-3.0-Aura-Speak": {
+        "name": "Fanar-3.0-Aura-Speak"
+      },
+      "Fanar-3.0-Aura-Transcribe": {
+        "name": "Fanar-3.0-Aura-Transcribe"
+      }
+    }
   },
   "fastrouter": {
     "_existing_only": true,
@@ -4851,6 +5179,13 @@
     "icon": "gapgpt.png",
     "models": {}
   },
+  "gapi": {
+    "id": "gapi",
+    "name": "Gapi",
+    "api": "https://console.gapi.uz",
+    "doc": "https://console.gapi.uz/docs/en/api.html",
+    "homepage": "https://gapi.uz/en"
+  },
   "gebai": {
     "id": "gebai",
     "name": "gebai.ca",
@@ -4871,6 +5206,29 @@
     "id": "generated-photos-api",
     "name": "Generated Photos API",
     "homepage": "https://generated.photos/api"
+  },
+  "genmagic": {
+    "id": "genmagic",
+    "name": "GenMagic",
+    "api": "https://genmagic.co/api/v1",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://genmagic.co/api/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "doc": "https://genmagic.co/developers",
+    "homepage": "https://genmagic.co/developers",
+    "models": {
+      "anthropic/claude-sonnet-5": {
+        "name": "anthropic/claude-sonnet-5"
+      },
+      "google/veo-3.1-lite": {
+        "name": "google/veo-3.1-lite"
+      }
+    }
   },
   "getimg": {
     "id": "getimg",
@@ -5184,6 +5542,26 @@
   "greenpt": {
     "_existing_only": true,
     "icon": "greenpt.png"
+  },
+  "grexlabs": {
+    "id": "grexlabs",
+    "name": "GrexLabs",
+    "api": "https://www.grexlabs.in/api/v1",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://www.grexlabs.in/api/v1",
+        "auth_required": false,
+        "catalog_pricing": false
+      }
+    ],
+    "doc": "https://www.grexlabs.in/india-api-provider",
+    "homepage": "https://www.grexlabs.in/india-api-provider",
+    "models": {
+      "auto:free": {
+        "name": "auto:free"
+      }
+    }
   },
   "groq": {
     "_existing_only": true,
@@ -8008,6 +8386,29 @@
     "_existing_only": true,
     "doc": "https://jzstoken.com/"
   },
+  "kado": {
+    "id": "kado",
+    "name": "Kado",
+    "api": "https://api.kado.so/v1",
+    "connections": [
+      {
+        "auth_required": true,
+        "base_url": "https://api.kado.so/v1",
+        "catalog_pricing": false,
+        "protocol": "openai-compatible"
+      }
+    ],
+    "doc": "https://kado.so/docs/products/llm",
+    "homepage": "https://kado.so/docs",
+    "models": {
+      "kado": {
+        "name": "Kado (DeepSeek-V4.1-Flash-1017)"
+      },
+      "kado-overflow": {
+        "name": "Kado Overflow (DeepSeek-V4-Flash)"
+      }
+    }
+  },
   "kantro": {
     "id": "kantro",
     "name": "Kantro",
@@ -8178,6 +8579,27 @@
     "_existing_only": true,
     "doc": "https://ai.klavo.ru/docs",
     "icon": "klavo.png"
+  },
+  "kling": {
+    "id": "kling",
+    "name": "Kling AI",
+    "api": "https://api-singapore.klingai.com",
+    "doc": "https://kling.ai/document-api/guides/get-started/overview",
+    "homepage": "https://kling.ai/dev/pricing",
+    "models": {
+      "kling-v2-6": {
+        "name": "Kling V2.6"
+      },
+      "kling-v3": {
+        "name": "Kling V3"
+      },
+      "kling-v3-omni": {
+        "name": "Kling V3 Omni"
+      },
+      "kling-video-o1": {
+        "name": "Kling Video O1"
+      }
+    }
   },
   "klokintegration": {
     "_existing_only": true,
@@ -8501,6 +8923,21 @@
     "icon": "larprouter.png",
     "models": {}
   },
+  "larvoice": {
+    "id": "larvoice",
+    "name": "LarVoice",
+    "api": "https://api.larvoice.com/v1",
+    "doc": "https://larvoice.com/en/vietnamese-text-to-speech",
+    "homepage": "https://larvoice.com/en/vietnamese-text-to-speech",
+    "models": {
+      "v3": {
+        "name": "LarVoice v3"
+      },
+      "v3-pro": {
+        "name": "LarVoice v3 Pro"
+      }
+    }
+  },
   "lazybird": {
     "id": "lazybird",
     "name": "Lazybird",
@@ -8525,6 +8962,39 @@
     "name": "Lesan",
     "api": "https://asr.lesan.ai/v1/transcriptions",
     "homepage": "https://lesan.ai/"
+  },
+  "letzai": {
+    "id": "letzai",
+    "name": "LetzAI",
+    "api": "https://api.letz.ai",
+    "doc": "https://letz.ai/docs/api",
+    "homepage": "https://letz.ai/docs/api",
+    "models": {
+      "flux2": {
+        "name": "Flux 2"
+      },
+      "gemini-3-pro-image": {
+        "name": "Nano Banana Pro (Gemini 3 Pro Image)"
+      },
+      "nbf-inferencesh": {
+        "name": "Nano Banana 2"
+      },
+      "gpt-image-2": {
+        "name": "GPT Image 2"
+      },
+      "gpt-image-2-6": {
+        "name": "GPT Image 2.6"
+      },
+      "seedream-5-5": {
+        "name": "Seedream 5.5"
+      },
+      "seedream-5-0-pro": {
+        "name": "Seedream 5.0 Pro"
+      },
+      "seedream-4-5-251128": {
+        "name": "Seedream 4.5"
+      }
+    }
   },
   "lexiafrik": {
     "id": "lexiafrik",
@@ -8848,6 +9318,59 @@
       }
     }
   },
+  "llmwithcrypto": {
+    "id": "llmwithcrypto",
+    "name": "LLMwithCrypto",
+    "api": "https://llmwithcrypto.com/api/v1",
+    "connections": [
+      {
+        "auth_required": true,
+        "base_url": "https://llmwithcrypto.com/api/v1",
+        "catalog_pricing": false,
+        "protocol": "openai-compatible"
+      }
+    ],
+    "doc": "https://llmwithcrypto.com/es/models/",
+    "homepage": "https://llmwithcrypto.com/",
+    "models": {
+      "deepseek-r1": {
+        "name": "DeepSeek R1"
+      },
+      "deepseek-v4-pro": {
+        "name": "DeepSeek V4 Pro"
+      },
+      "deepseek-v4.1-flash": {
+        "name": "DeepSeek V4.1 Flash"
+      },
+      "gemma-4-31b": {
+        "name": "Gemma 4 31B"
+      },
+      "glm-4.7": {
+        "name": "GLM-4.7"
+      },
+      "gpt-oss-120b": {
+        "name": "gpt-oss-120b"
+      },
+      "gpt-oss-20b": {
+        "name": "gpt-oss-20b"
+      },
+      "llama-3.3-70b-instruct": {
+        "name": "Llama 3.3 70B Instruct"
+      },
+      "mistral-large-3": {
+        "name": "Mistral Large 3"
+      },
+      "mistral-small-4": {
+        "name": "Mistral Small 4"
+      },
+      "qwen3-235b-a22b-instruct-2507": {
+        "name": "Qwen3 235B A22B Instruct"
+      },
+      "qwen3.5-397b-a17b": {
+        "name": "Qwen3.5 397B A17B"
+      }
+    }
+  },
   "lmstudio": {
     "_existing_only": true,
     "connections": [
@@ -9093,6 +9616,29 @@
     "models": {
       "mytholite": {
         "name": "mytholite"
+      }
+    }
+  },
+  "mandapi": {
+    "id": "mandapi",
+    "name": "MandAPI",
+    "api": "https://api.mandapi.com/v1",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.mandapi.com/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "doc": "https://docs.mandapi.com/en/articles/gpt-image-six-models-price-brazil/",
+    "homepage": "https://mandapi.com",
+    "models": {
+      "gpt-image-2": {
+        "name": "gpt-image-2"
+      },
+      "mandapi-image": {
+        "name": "mandapi-image"
       }
     }
   },
@@ -9846,6 +10392,39 @@
     "models": {
       "gpt-5.6-sol": {
         "name": "gpt-5.6-sol"
+      }
+    }
+  },
+  "modelbest": {
+    "id": "modelbest",
+    "name": "ModelBest",
+    "api": "https://api.modelbest.ai/v1",
+    "doc": "https://platform.modelbest.ai/console/docs/models",
+    "homepage": "https://platform.modelbest.ai/console/docs/platform",
+    "models": {
+      "MiniCPM-OCR-1.0": {
+        "name": "MiniCPM-OCR 1.0"
+      },
+      "MiniCPM-OCR-Jev": {
+        "name": "MiniCPM-OCR Jev"
+      },
+      "MiniCPM-V-4.7-1B": {
+        "name": "MiniCPM-V 4.7 1B"
+      },
+      "MiniCPM-V-4.7-35B-A3B": {
+        "name": "MiniCPM-V 4.7 35B-A3B"
+      },
+      "MiniCPM-o-4.5-Realtime": {
+        "name": "MiniCPM-o 4.5 Realtime"
+      },
+      "MiniCPM5-1B": {
+        "name": "MiniCPM5 1B"
+      },
+      "MiniCPM5-2B": {
+        "name": "MiniCPM5 2B"
+      },
+      "VoxCPM2": {
+        "name": "VoxCPM2"
       }
     }
   },
@@ -10887,6 +11466,35 @@
     "api_key_url": "https://novita.ai/settings/key-management",
     "doc": "https://novita.ai/docs/guides/introduction",
     "icon": "novita-ai.png"
+  },
+  "nox": {
+    "id": "nox",
+    "name": "Nox",
+    "api": "https://platform.getnox.ai/api/v1",
+    "connections": [
+      {
+        "auth_required": true,
+        "base_url": "https://platform.getnox.ai/api/v1",
+        "catalog_pricing": false,
+        "protocol": "openai-compatible"
+      }
+    ],
+    "doc": "https://platform.getnox.ai/docs",
+    "homepage": "https://platform.getnox.ai/docs",
+    "models": {
+      "vela-4": {
+        "name": "Vela 4"
+      },
+      "whaley-4": {
+        "name": "Whaley 4"
+      },
+      "atlas-4": {
+        "name": "Atlas 4"
+      },
+      "orion-2.6-med": {
+        "name": "Orion 2.6 Med"
+      }
+    }
   },
   "nscale": {
     "id": "nscale",
@@ -12165,6 +12773,32 @@
     "doc": "https://creator.poe.com/docs/external-applications/openai-compatible-api",
     "icon": "poe.png"
   },
+  "poixe": {
+    "id": "poixe",
+    "name": "Poixe AI",
+    "api": "https://api.poixe.com/v1",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.poixe.com/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "openai-responses",
+        "base_url": "https://api.poixe.com/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "doc": "https://docs.poixe.com/en/api-reference/introduction/base-url",
+    "homepage": "https://poixe.com/pricing",
+    "models": {
+      "gpt-5.2-codex": {
+        "name": "gpt-5.2-codex"
+      }
+    }
+  },
   "pojiaai": {
     "id": "pojiaai",
     "name": "Pojia AI",
@@ -12205,8 +12839,34 @@
   "pollinations": {
     "id": "pollinations",
     "name": "Pollinations",
-    "api": "https://gen.pollinations.ai",
-    "homepage": "https://github.com/pollinations/pollinations"
+    "api": "https://gen.pollinations.ai/v1",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://gen.pollinations.ai/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "openai-responses",
+        "base_url": "https://gen.pollinations.ai/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "anthropic",
+        "base_url": "https://gen.pollinations.ai/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "doc": "https://gen.pollinations.ai/docs/tag/models",
+    "homepage": "https://github.com/pollinations/pollinations",
+    "models": {
+      "openai/gpt-5.4-nano": {
+        "name": "openai/gpt-5.4-nano"
+      }
+    }
   },
   "polza": {
     "id": "polza",
@@ -13122,6 +13782,32 @@
       }
     }
   },
+  "resayil": {
+    "id": "resayil",
+    "name": "LLM Resayil",
+    "api": "https://llmapi.resayil.io/v1",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://llmapi.resayil.io/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "anthropic",
+        "base_url": "https://llmapi.resayil.io/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "doc": "https://llm.resayil.io/articles/guide-qwen3-5-9b",
+    "homepage": "https://llm.resayil.io/articles/guide-qwen3-5-9b",
+    "models": {
+      "qwen-3.5-9b": {
+        "name": "qwen-3.5-9b"
+      }
+    }
+  },
   "resemble": {
     "id": "resemble",
     "name": "Resemble AI",
@@ -13445,6 +14131,21 @@
     "name": "Rozetta / MetaReal",
     "api": "https://translate.rozetta-api.io/api/v1",
     "homepage": "https://www.rozetta.jp/"
+  },
+  "rtzr": {
+    "id": "rtzr",
+    "name": "RTZR (Return Zero)",
+    "api": "https://openapi.vito.ai",
+    "doc": "https://developers.rtzr.ai/docs/en/stt-file/model/",
+    "homepage": "https://www.rtzr.ai/en/pricing",
+    "models": {
+      "sommers": {
+        "name": "Sommers"
+      },
+      "whisper": {
+        "name": "RTZR Whisper"
+      }
+    }
   },
   "rucherio": {
     "id": "rucherio",
@@ -14047,6 +14748,21 @@
       }
     }
   },
+  "selectel-token-factory": {
+    "id": "selectel-token-factory",
+    "name": "Selectel Token Factory",
+    "api": "https://api.tf.selcloud.ru/v1",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.tf.selcloud.ru/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "doc": "https://docs.selectel.ru/en/token-factory/quickstart/",
+    "homepage": "https://selectel.ru/"
+  },
   "selvas": {
     "id": "selvas",
     "name": "SELVAS AI / SELVAS Voice",
@@ -14080,6 +14796,26 @@
     "search_names": [
       "SenseNova Token Plan (商汤日日新)"
     ]
+  },
+  "sentiogate": {
+    "id": "sentiogate",
+    "name": "SentioGate",
+    "api": "https://api.sentiogate.dev/v1",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.sentiogate.dev/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "doc": "https://sentiogate.app/",
+    "homepage": "https://sentiogate.app/",
+    "models": {
+      "auto": {
+        "name": "auto"
+      }
+    }
   },
   "serenityedge": {
     "id": "serenityedge",
@@ -14213,6 +14949,18 @@
     "name": "SILMA AI",
     "homepage": "https://silma.ai/"
   },
+  "simli": {
+    "id": "simli",
+    "name": "Simli",
+    "api": "https://api.simli.ai",
+    "doc": "https://docs.simli.com/overview",
+    "homepage": "https://www.simli.com/",
+    "models": {
+      "fasttalk": {
+        "name": "FastTalk"
+      }
+    }
+  },
   "simplellm": {
     "id": "simplellm",
     "name": "SimpleLLM",
@@ -14234,6 +14982,32 @@
       },
       "free-Llama-3.1-8B-Instruct": {
         "name": "free-Llama-3.1-8B-Instruct"
+      }
+    }
+  },
+  "sitehost": {
+    "id": "sitehost",
+    "name": "SiteHost AI Platform",
+    "api": "https://ai.sitehost.nz/v1",
+    "connections": [
+      {
+        "auth_required": true,
+        "base_url": "https://ai.sitehost.nz/v1",
+        "catalog_pricing": false,
+        "protocol": "openai-compatible"
+      }
+    ],
+    "doc": "https://kb.sitehost.nz/ai-platform/the-api",
+    "homepage": "https://sitehost.nz/services/ai-platform",
+    "models": {
+      "Qwen/Qwen3.8-27B": {
+        "name": "Qwen/Qwen3.8-27B"
+      },
+      "Qwen/Qwen3-VL-Embedding-8B": {
+        "name": "Qwen/Qwen3-VL-Embedding-8B"
+      },
+      "Qwen/Qwen3-VL-Reranker-8B": {
+        "name": "Qwen/Qwen3-VL-Reranker-8B"
       }
     }
   },
@@ -14296,6 +15070,13 @@
     "name": "Somya AI",
     "api": "https://api.somya.ai/v1",
     "homepage": "https://somya.ai/"
+  },
+  "sonex-labs": {
+    "id": "sonex-labs",
+    "name": "Sonex Labs",
+    "api": "https://api.sonexlabs.com/v1",
+    "doc": "https://www.sonexlabs.com/developers/text-to-speech",
+    "homepage": "https://www.sonexlabs.com/developers/text-to-speech"
   },
   "soniox": {
     "id": "soniox",
@@ -15792,6 +16573,35 @@
     "api": "https://api.unifically.com/v1",
     "homepage": "https://unifically.com"
   },
+  "unifyllm": {
+    "id": "unifyllm",
+    "name": "UnifyLLM",
+    "api": "https://api.unifyllm.top/v1",
+    "connections": [
+      {
+        "auth_required": true,
+        "base_url": "https://api.unifyllm.top/v1",
+        "catalog_pricing": false,
+        "protocol": "openai-compatible"
+      },
+      {
+        "auth_required": true,
+        "base_url": "https://api.unifyllm.top/v1",
+        "catalog_pricing": false,
+        "protocol": "openai-responses"
+      }
+    ],
+    "doc": "https://www.unifyllm.com/docs/api-reference/",
+    "homepage": "https://www.unifyllm.com/",
+    "models": {
+      "gpt-6-astra": {
+        "name": "gpt-6-astra"
+      },
+      "gpt-6.2-sol": {
+        "name": "GPT-6.2 Sol"
+      }
+    }
+  },
   "unisound": {
     "id": "unisound",
     "name": "Unisound MaaS (云知声)",
@@ -16169,6 +16979,41 @@
     "api": "https://api.voicerss.org",
     "homepage": "https://www.voicerss.org/api/",
     "doc": "https://www.voicerss.org/api/"
+  },
+  "voidai": {
+    "id": "voidai",
+    "name": "VoidAI",
+    "api": "https://api.voidai.app/v1",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.voidai.app/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "openai-responses",
+        "base_url": "https://api.voidai.app/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "anthropic",
+        "base_url": "https://api.voidai.app/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "doc": "https://docs.voidai.app/",
+    "homepage": "https://voidai.app/models",
+    "models": {
+      "claude-haiku-4-5-20251001": {
+        "name": "claude-haiku-4-5-20251001"
+      },
+      "deepseek-v4-flash": {
+        "name": "deepseek-v4-flash"
+      }
+    }
   },
   "voiser": {
     "id": "voiser",
@@ -16701,6 +17546,41 @@
     "models": {
       "muse-spark-1.3-contributor": {
         "name": "muse-spark-1.3-contributor"
+      }
+    }
+  },
+  "yandex-ai-studio": {
+    "id": "yandex-ai-studio",
+    "name": "Yandex AI Studio",
+    "api": "https://ai.api.cloud.yandex.net/v1",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://ai.api.cloud.yandex.net/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "openai-responses",
+        "base_url": "https://ai.api.cloud.yandex.net/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "doc": "https://aistudio.yandex.ru/en/docs/ai-studio/concepts/generation/models",
+    "homepage": "https://aistudio.yandex.ru/",
+    "models": {
+      "aliceai-llm": {
+        "name": "Alice AI LLM"
+      },
+      "aliceai-llm-flash": {
+        "name": "Alice AI LLM Flash"
+      },
+      "yandexgpt-5-pro": {
+        "name": "YandexGPT Pro 5"
+      },
+      "yandexgpt-5.1": {
+        "name": "YandexGPT Pro 5.1"
       }
     }
   },

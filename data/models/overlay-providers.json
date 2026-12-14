@@ -20111,5 +20111,98 @@
         "name": "Gemini Embedding 2"
       }
     }
+  },
+  "bf16": {
+    "id": "bf16",
+    "name": "bf16.ai",
+    "api": "https://api.bf16.ai/v1",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.bf16.ai/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "openai-responses",
+        "base_url": "https://api.bf16.ai/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "anthropic",
+        "base_url": "https://api.bf16.ai",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "doc": "https://bf16.ai/docs/clients/cline",
+    "homepage": "https://bf16.ai",
+    "models": {
+      "deepseek/deepseek-v4.1-flash-uncensored": {
+        "name": "DeepSeek V4.1 Flash Uncensored"
+      },
+      "deepseek/deepseek-v4.1-flash-uncensored-fast": {
+        "name": "DeepSeek V4.1 Flash Uncensored Fast"
+      },
+      "zai-org/glm-5.3-flash-uncensored": {
+        "name": "GLM-5.3 Flash Uncensored"
+      },
+      "zai-org/glm-5.3-uncensored": {
+        "name": "GLM-5.3 Uncensored"
+      },
+      "moonshotai/kimi-k3.1-pro-uncensored": {
+        "name": "Kimi K3.1 Pro Uncensored"
+      },
+      "qwen/qwen4-35b-a3b-uncensored": {
+        "name": "Qwen4 35B-A3B Uncensored"
+      }
+    }
+  },
+  "garageai": {
+    "id": "garageai",
+    "name": "GarageAI",
+    "api": "https://api.garageai.eu/v1",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.garageai.eu/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "doc": "https://www.garageai.eu/api",
+    "homepage": "https://www.garageai.eu/",
+    "models": {
+      "garageai/auto": {
+        "name": "GarageAI Auto"
+      }
+    }
+  },
+  "inpherio": {
+    "id": "inpherio",
+    "name": "Inpherio",
+    "api": "https://inpherio.co.uk/v1",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://inpherio.co.uk/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "anthropic",
+        "base_url": "https://inpherio.co.uk",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "doc": "https://www.inpherio.co.uk/api-reference",
+    "homepage": "https://inpherio.co.uk/",
+    "models": {
+      "qwen3.5:2b": {
+        "name": "Qwen3.5 2B"
+      }
+    }
   }
 }

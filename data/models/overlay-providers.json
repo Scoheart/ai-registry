@@ -20286,5 +20286,44 @@
         "name": "Qwen3.5 2B"
       }
     }
+  },
+  "ngram": {
+    "id": "ngram",
+    "name": "ngram",
+    "api": "https://www.ngram.com/api/v1",
+    "doc": "https://help.ngram.com/articles/9620128-get-started-with-the-ngram-api",
+    "homepage": "https://www.ngram.com",
+    "models": {
+      "ngram-flash": {
+        "name": "ngram Flash"
+      }
+    }
+  },
+  "potok": {
+    "id": "potok",
+    "name": "Potok",
+    "api": "https://api.potok.now/app-api/v1",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.potok.now/app-api/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "doc": "https://ru.potok.now/en/api/openai-whisper-drop-in-replacement",
+    "homepage": "https://ru.potok.now",
+    "models": {
+      "whisper-1": {
+        "name": "Whisper 1"
+      }
+    }
+  },
+  "texttospeechai": {
+    "id": "texttospeechai",
+    "name": "TextToSpeechAI",
+    "api": "https://api.texttospeechai.com/v1",
+    "doc": "https://texttospeechai.com/api/docs/",
+    "homepage": "https://texttospeechai.com/"
   }
 }

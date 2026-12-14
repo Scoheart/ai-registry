@@ -5212,7 +5212,25 @@
     "name": "Fish Audio",
     "api": "https://api.fish.audio",
     "homepage": "https://docs.fish.audio/",
-    "doc": "https://docs.fish.audio/"
+    "doc": "https://docs.fish.audio/",
+    "models": {
+      "s3-pro": {
+        "name": "S3 Pro",
+        "type": "speech"
+      },
+      "s3-pro-free": {
+        "name": "S3 Pro Free",
+        "type": "speech"
+      },
+      "transcribe-2-pro": {
+        "name": "Transcribe 2 Pro",
+        "type": "transcription"
+      },
+      "transcribe-stream-2": {
+        "name": "Transcribe Stream 2",
+        "type": "transcription"
+      }
+    }
   },
   "fleece-ai": {
     "id": "fleece-ai",
@@ -5650,8 +5668,19 @@
   "gladia": {
     "id": "gladia",
     "name": "Gladia",
+    "api": "https://api.gladia.io",
     "homepage": "https://docs.gladia.io/",
-    "doc": "https://docs.gladia.io/"
+    "doc": "https://docs.gladia.io/chapters/introduction/models",
+    "models": {
+      "solaria-3": {
+        "name": "Solaria-3",
+        "type": "transcription"
+      },
+      "solaria-1": {
+        "name": "Solaria-1",
+        "type": "transcription"
+      }
+    }
   },
   "gmicloud": {
     "_existing_only": true,
@@ -5921,6 +5950,27 @@
     "models": {
       "gpub-plus": {
         "name": "gpub-plus"
+      }
+    }
+  },
+  "gradium": {
+    "id": "gradium",
+    "name": "Gradium",
+    "api": "https://api.gradium.ai/api",
+    "doc": "https://docs.gradium.ai/guides/text-to-speech",
+    "homepage": "https://gradium.ai/",
+    "models": {
+      "default": {
+        "name": "Gradium TTS Default",
+        "type": "speech"
+      },
+      "stt-translate": {
+        "name": "Gradium STT Translate",
+        "type": "transcription"
+      },
+      "s2s-translate": {
+        "name": "Gradium Speech-to-Speech Translate",
+        "type": "speech"
       }
     }
   },
@@ -11187,6 +11237,24 @@
     "homepage": "https://murf.ai/api/docs/introduction/quickstart",
     "doc": "https://murf.ai/api/docs/introduction/quickstart"
   },
+  "muzeec": {
+    "id": "muzeec",
+    "name": "Muzeec",
+    "api": "https://muzeec.ai/api/v1",
+    "doc": "https://docs.muzeec.ai/api-reference/create-task",
+    "homepage": "https://muzeec.ai/",
+    "models": {
+      "suno": {
+        "name": "Suno V6"
+      },
+      "udio": {
+        "name": "Udio v1.5"
+      },
+      "ace": {
+        "name": "ACE Music v1/v1.1"
+      }
+    }
+  },
   "naapi-cc": {
     "id": "naapi-cc",
     "name": "naapi.cc",
@@ -14582,7 +14650,17 @@
     "name": "Rime",
     "api": "https://coda.api.rime.ai/",
     "homepage": "https://docs.rime.ai/",
-    "doc": "https://docs.rime.ai/"
+    "doc": "https://docs.rime.ai/docs/models",
+    "models": {
+      "coda": {
+        "name": "Coda",
+        "type": "speech"
+      },
+      "mistv3": {
+        "name": "Mist v3",
+        "type": "speech"
+      }
+    }
   },
   "river": {
     "id": "river",

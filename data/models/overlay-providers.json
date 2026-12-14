@@ -4502,9 +4502,38 @@
         "catalog_pricing": false
       }
     ],
-    "doc": "https://docs.deapi.ai/introduction",
+    "doc": "https://docs.deapi.ai/openai-compatibility",
     "icon": "deapi.png",
-    "models": {}
+        "models": {
+      "Bge_M3_FP16": { "name": "Bge_M3_FP16", "type": "embedding" },
+      "Chatterbox": { "name": "Chatterbox", "type": "speech" },
+      "Flux1schnell": { "name": "Flux1schnell", "type": "image" },
+      "Flux_2_Klein_4B_BF16": { "name": "Flux_2_Klein_4B_BF16", "type": "image" },
+      "Kokoro": { "name": "Kokoro", "type": "speech" },
+      "Ltx2_3_22B_Dist_INT8": { "name": "Ltx2_3_22B_Dist_INT8", "type": "video" },
+      "Ltx2_5_22B_Dist_INT8": { "name": "Ltx2_5_22B_Dist_INT8", "type": "video" },
+      "Ltxv_13B_0_9_8_Distilled_FP8": { "name": "Ltxv_13B_0_9_8_Distilled_FP8", "type": "video" },
+      "MiniMaxH3_33B_Turbo_INT8": { "name": "MiniMaxH3_33B_Turbo_INT8", "type": "video" },
+      "Qwen3_TTS_12Hz_1_7B_CustomVoice": { "name": "Qwen3_TTS_12Hz_1_7B_CustomVoice", "type": "speech" },
+      "QwenImageEdit_Plus_NF4": { "name": "QwenImageEdit_Plus_NF4", "type": "image" },
+      "WhisperLargeV3Ct2": { "name": "WhisperLargeV3Ct2", "type": "transcription" },
+      "ZAnimeDistill_8Step_INT8": { "name": "ZAnimeDistill_8Step_INT8", "type": "image" },
+      "ZImageTurbo_INT8": { "name": "ZImageTurbo_INT8", "type": "image" },
+      "deepseek-v4.1-flash": { "name": "deepseek-v4.1-flash", "limit": {"context": 1000000} },
+      "deepseek-v4.1-flash:economy": { "name": "deepseek-v4.1-flash:economy", "limit": {"context": 1048576} },
+      "gemini-3.8-flash": { "name": "gemini-3.8-flash", "limit": {"context": 1048576} },
+      "glm-5.3": { "name": "glm-5.3", "limit": {"context": 1000000} },
+      "glm-5.3-flash": { "name": "glm-5.3-flash", "limit": {"context": 1048576} },
+      "gpt-6-luna": { "name": "gpt-6-luna", "limit": {"context": 1050000} },
+      "hy3": { "name": "hy3", "limit": {"context": 262144} },
+      "kimi-k3": { "name": "kimi-k3", "limit": {"context": 1000000} },
+      "qwen3.8-flash": { "name": "qwen3.8-flash", "limit": {"context": 1000000} },
+      "qwen3.8-max": { "name": "qwen3.8-max", "limit": {"context": 1000000} },
+      "seed-2.0-lite": { "name": "seed-2.0-lite", "limit": {"context": 262144} },
+      "seed-2.0-mini": { "name": "seed-2.0-mini", "limit": {"context": 262144} },
+      "seed-2.0-pro": { "name": "seed-2.0-pro", "limit": {"context": 262144} },
+      "seed-2.1-turbo": { "name": "seed-2.1-turbo", "limit": {"context": 262144} }
+    }
   },
   "decart": {
     "id": "decart",
@@ -4607,9 +4636,19 @@
   "deepai": {
     "id": "deepai",
     "name": "DeepAI",
-    "api": "https://api.deepai.org/api/text2img",
+    "api": "https://api.deepai.org/api",
     "homepage": "https://deepai.org/docs",
-    "doc": "https://deepai.org/docs"
+    "doc": "https://deep.ai/docs",
+    "models": {
+      "background-remover": { "name": "background-remover", "type": "image" },
+      "colorizer": { "name": "colorizer", "type": "image" },
+      "creative-upscale": { "name": "creative-upscale", "type": "image" },
+      "image-editor": { "name": "image-editor", "type": "image" },
+      "image-replace": { "name": "image-replace", "type": "image" },
+      "text2img": { "name": "text2img", "type": "image" },
+      "torch-srgan": { "name": "torch-srgan", "type": "image" },
+      "waifu2x": { "name": "waifu2x", "type": "image" }
+    }
   },
   "deepbrain-ai": {
     "id": "deepbrain-ai",
@@ -4623,7 +4662,10 @@
     "name": "Deepdub",
     "api": "https://restapi.deepdub.ai/api/v1",
     "homepage": "https://docs.deepdub.ai/",
-    "doc": "https://docs.deepdub.ai/"
+    "doc": "https://docs.deepdub.ai/quickstart",
+    "models": {
+      "dd-etts-4.0": { "name": "dd-etts-4.0", "type": "speech" }
+    }
   },
   "deepgram": {
     "id": "deepgram",
@@ -5015,9 +5057,18 @@
   "eachlabs": {
     "id": "eachlabs",
     "name": "Eachlabs",
-    "api": "https://api.eachlabs.ai/v1/prediction",
+    "api": "https://api.eachlabs.ai/v1",
     "homepage": "https://docs.eachlabs.ai/",
-    "doc": "https://docs.eachlabs.ai/"
+    "doc": "https://docs.eachlabs.ai/",
+    "models": {
+      "flux-2-pro": { "name": "flux-2-pro", "type": "image" },
+      "flux-2-pro-edit": { "name": "flux-2-pro-edit", "type": "image" },
+      "nano-banana-pro": { "name": "nano-banana-pro", "type": "image" },
+      "topaz-hyperion-3-bit-depth": { "name": "topaz-hyperion-3-bit-depth", "type": "video" },
+      "topaz-hyperion-3-hdr": { "name": "topaz-hyperion-3-hdr", "type": "video" },
+      "topaz-starlight-2-7": { "name": "topaz-starlight-2-7", "type": "video" },
+      "veed-fabric-2-0": { "name": "veed-fabric-2-0", "type": "video" }
+    }
   },
   "ebcloud": {
     "_existing_only": true,
@@ -5204,7 +5255,14 @@
     ],
     "doc": "https://docs.electronhub.ai/guides/openai-sdks",
     "homepage": "https://electronhub.ai",
-    "models": {}
+        "models": {
+      "deepseek-v4.1-flash:dev": { "name": "deepseek-v4.1-flash:dev" },
+      "glm-5.3-flash:dev": { "name": "glm-5.3-flash:dev" },
+      "glm-5.3:dev": { "name": "glm-5.3:dev" },
+      "mimo-v2.6-flash:dev": { "name": "mimo-v2.6-flash:dev" },
+      "minimax-m2.7:dev": { "name": "minimax-m2.7:dev" },
+      "qwen3.8-27b:dev": { "name": "qwen3.8-27b:dev" }
+    }
   },
   "elevenlabs": {
     "id": "elevenlabs",
@@ -5363,16 +5421,16 @@
   "eurouter": {
     "id": "eurouter",
     "name": "EURouter",
-    "api": "https://www.eurouter.ai/api/v1",
+    "api": "https://api.eurouter.ai/api/v1",
     "connections": [
       {
         "protocol": "openai-compatible",
-        "base_url": "https://www.eurouter.ai/api/v1",
+        "base_url": "https://api.eurouter.ai/api/v1",
         "auth_required": true,
         "catalog_pricing": false
       }
     ],
-    "doc": "https://eurouter.ai/",
+    "doc": "https://www.eurouter.ai/docs/concepts/credits",
     "icon": "eurouter.png",
     "models": {}
   },
@@ -5411,7 +5469,13 @@
     "id": "exoscale",
     "name": "Exoscale",
     "api": "https://inference.at-vie-2.exoscale-cloud.com/v1",
-    "homepage": "https://www.exoscale.com/"
+    "homepage": "https://www.exoscale.com/",
+    "doc": "https://www.exoscale.com/ai-cloud-infrastructure/inference/on-demand/",
+    "models": {
+      "Qwen3-Embedding-8B": { "name": "Qwen3-Embedding-8B", "type": "embedding", "limit": {"context": 32768} },
+      "Qwen3.8-27B": { "name": "Qwen3.8-27B", "limit": {"context": 262144} },
+      "Qwen4-35B-A3B": { "name": "Qwen4-35B-A3B" }
+    }
   },
   "experiential-labs": {
     "id": "experiential-labs",

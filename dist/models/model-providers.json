@@ -163012,6 +163012,30 @@
       "overlay"
     ],
     "models": {
+      "DeepSeek-Flash": {
+        "id": "DeepSeek-Flash",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "limit": {
+          "context": 1000000,
+          "output": 393216
+        },
+        "cost": {
+          "input": 0.15,
+          "output": 0.6,
+          "cache_read": 0.003
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "MiniMax-M2": {
         "id": "MiniMax-M2",
         "name": "MiniMax-M2",
@@ -163308,6 +163332,30 @@
       "overlay"
     ],
     "models": {
+      "DeepSeek-Flash": {
+        "id": "DeepSeek-Flash",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "limit": {
+          "context": 1000000,
+          "output": 393216
+        },
+        "cost": {
+          "input": 0.1498,
+          "output": 0.5993,
+          "cache_read": 0.003
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "MiniMax-M2": {
         "id": "MiniMax-M2",
         "name": "MiniMax-M2",
@@ -233263,6 +233311,47 @@
     ],
     "models": {}
   },
+  "qdrant-cloud-inference": {
+    "id": "qdrant-cloud-inference",
+    "name": "Qdrant Cloud Inference",
+    "api_key_url": "https://qdrant.tech/documentation/inference/cloud-inference/",
+    "doc": "https://qdrant.tech/documentation/inference/cloud-inference/",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "answerdotai/answerai-colbert-small-v1": {
+        "id": "answerdotai/answerai-colbert-small-v1",
+        "name": "AnswerAI ColBERT Small v1",
+        "type": "embedding"
+      },
+      "intfloat/multilingual-e5-small": {
+        "id": "intfloat/multilingual-e5-small",
+        "name": "Multilingual E5 Small",
+        "type": "embedding"
+      },
+      "mixedbread-ai/mxbai-embed-large-v1": {
+        "id": "mixedbread-ai/mxbai-embed-large-v1",
+        "name": "mxbai Embed Large v1",
+        "type": "embedding"
+      },
+      "prithivida/splade_pp_en_v1": {
+        "id": "prithivida/splade_pp_en_v1",
+        "name": "SPLADE PP EN v1",
+        "type": "embedding"
+      },
+      "qdrant/bm25": {
+        "id": "qdrant/bm25",
+        "name": "Qdrant BM25",
+        "type": "embedding"
+      },
+      "sentence-transformers/all-minilm-l6-v2": {
+        "id": "sentence-transformers/all-minilm-l6-v2",
+        "name": "All MiniLM L6 v2",
+        "type": "embedding"
+      }
+    }
+  },
   "qianwen-ai": {
     "id": "qianwen-ai",
     "name": "千问AI平台",
@@ -271376,6 +271465,26 @@
       "overlay"
     ],
     "models": {
+      "embedding-passage": {
+        "id": "embedding-passage",
+        "name": "Embedding Passage",
+        "type": "embedding"
+      },
+      "embedding-query": {
+        "id": "embedding-query",
+        "name": "Embedding Query",
+        "type": "embedding"
+      },
+      "solar-embedding-2-passage": {
+        "id": "solar-embedding-2-passage",
+        "name": "Solar Embedding 2 Passage",
+        "type": "embedding"
+      },
+      "solar-embedding-2-query": {
+        "id": "solar-embedding-2-query",
+        "name": "Solar Embedding 2 Query",
+        "type": "embedding"
+      },
       "solar-mini-4-5": {
         "id": "solar-mini-4-5",
         "name": "Solar Mini 4.5",
@@ -291482,10 +291591,28 @@
   "weaviate-cloud-embeddings": {
     "id": "weaviate-cloud-embeddings",
     "name": "Weaviate Cloud Embeddings",
+    "api_key_url": "https://docs.weaviate.io/cloud/embeddings",
+    "doc": "https://docs.weaviate.io/cloud/embeddings",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "ModernVBERT/colmodernvbert": {
+        "id": "ModernVBERT/colmodernvbert",
+        "name": "ColModernVBERT",
+        "type": "embedding"
+      },
+      "Snowflake/snowflake-arctic-embed-l-v2.0": {
+        "id": "Snowflake/snowflake-arctic-embed-l-v2.0",
+        "name": "Snowflake Arctic Embed L v2.0",
+        "type": "embedding"
+      },
+      "Snowflake/snowflake-arctic-embed-m-v1.5": {
+        "id": "Snowflake/snowflake-arctic-embed-m-v1.5",
+        "name": "Snowflake Arctic Embed M v1.5",
+        "type": "embedding"
+      }
+    }
   },
   "webwright": {
     "id": "webwright",
@@ -298505,6 +298632,11 @@
       "overlay"
     ],
     "models": {
+      "embedding-3": {
+        "id": "embedding-3",
+        "name": "Embedding-3",
+        "type": "embedding"
+      },
       "glm-4.5": {
         "id": "glm-4.5",
         "name": "GLM-4.5",
@@ -299065,6 +299197,11 @@
             "text"
           ]
         }
+      },
+      "rerank": {
+        "id": "rerank",
+        "name": "Rerank",
+        "type": "reranking"
       }
     }
   },

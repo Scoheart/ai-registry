@@ -2524,9 +2524,43 @@
       }
     ],
     "api_key_url": "https://ai.azure.com/",
-    "doc": "https://learn.microsoft.com/en-us/azure/foundry/openai/api-version-lifecycle?view=foundry-classic",
+    "doc": "https://learn.microsoft.com/en-us/azure/ai-foundry/openai/overview",
     "icon": "azure-openai.ico",
-    "models": {}
+    "models": {
+      "gpt-6.2-astra": {
+        "name": "GPT-6.2 Astra"
+      },
+      "gpt-6.2-sol": {
+        "name": "GPT-6.2 Sol"
+      },
+      "gpt-6.1-terra": {
+        "name": "GPT-6.1 Terra"
+      },
+      "gpt-6.1-sol": {
+        "name": "GPT-6.1 Sol"
+      },
+      "gpt-6-astra": {
+        "name": "GPT-6 Astra"
+      },
+      "gpt-6-luna": {
+        "name": "GPT-6 Luna"
+      },
+      "gpt-6-sol": {
+        "name": "GPT-6 Sol"
+      },
+      "text-embedding-3-large": {
+        "name": "Text Embedding 3 Large",
+        "type": "embedding"
+      },
+      "text-embedding-3-small": {
+        "name": "Text Embedding 3 Small",
+        "type": "embedding"
+      },
+      "text-embedding-ada-002": {
+        "name": "Text Embedding Ada 002",
+        "type": "embedding"
+      }
+    }
   },
   "babelstreet": {
     "id": "babelstreet",
@@ -2704,7 +2738,41 @@
     "name": "Batchrate",
     "api": "https://api.batchrate.ai/v1",
     "homepage": "https://batchrate.ai/docs",
-    "doc": "https://batchrate.ai/docs"
+    "doc": "https://batchrate.ai/docs",
+    "models": {
+      "qwen3.6-35b-a3b": {
+        "name": "Qwen3.6 35B A3B"
+      },
+      "qwen4-35b-a3b": {
+        "name": "Qwen4 35B A3B"
+      },
+      "qwen3-vl-30b-a3b": {
+        "name": "Qwen3 VL 30B A3B"
+      },
+      "qwen3.8-27b": {
+        "name": "Qwen3.8 27B"
+      },
+      "gpt-oss-120b": {
+        "name": "gpt-oss 120B"
+      },
+      "gpt-oss-20b": {
+        "name": "gpt-oss 20B"
+      },
+      "gemma-4-26b-a4b": {
+        "name": "Gemma 4 26B A4B"
+      },
+      "olmocr-2-7b-1025": {
+        "name": "olmOCR 2 7B"
+      },
+      "batchrate-decide": {
+        "name": "Batchrate Decide",
+        "type": "decision"
+      },
+      "whisper-large-v3-turbo": {
+        "name": "Whisper Large v3 Turbo",
+        "type": "transcription"
+      }
+    }
   },
   "bazaarlink": {
     "id": "bazaarlink",
@@ -2970,7 +3038,49 @@
     "api_key_url": "https://www.blazerail.com/dashboard/api-keys",
     "doc": "https://www.blazerail.com/docs",
     "icon": "blazerail.svg",
-    "models": {}
+    "models": {
+      "openai/gpt-6-astra": {
+        "name": "GPT-6 Astra"
+      },
+      "openai/gpt-6-astra:free": {
+        "name": "GPT-6 Astra (Free)"
+      },
+      "openai/gpt-5.6-terra": {
+        "name": "GPT-5.6 Terra"
+      },
+      "openai/gpt-5.6-terra:free": {
+        "name": "GPT-5.6 Terra (Free)"
+      },
+      "anthropic/claude-fable-5": {
+        "name": "Claude Fable 5"
+      },
+      "anthropic/claude-fable-5:free": {
+        "name": "Claude Fable 5 (Free)"
+      },
+      "deepseek/deepseek-v4.1-flash:free": {
+        "name": "DeepSeek V4.1 Flash (Free)"
+      },
+      "flux-3-t2i": {
+        "name": "FLUX 3 Text to Image",
+        "type": "image"
+      },
+      "flux-schnell-t2i": {
+        "name": "FLUX Schnell Text to Image",
+        "type": "image"
+      },
+      "gpt-image-2-t2i": {
+        "name": "GPT Image 2 Text to Image",
+        "type": "image"
+      },
+      "flux-3-t2v": {
+        "name": "FLUX 3 Text to Video",
+        "type": "video"
+      },
+      "grok-imagine-t2v": {
+        "name": "Grok Imagine Text to Video",
+        "type": "video"
+      }
+    }
   },
   "blockrun": {
     "id": "blockrun",
@@ -3079,13 +3189,32 @@
     "name": "Bodhan AI",
     "api": "https://api.bodhan.ai/v1",
     "doc": "https://console.bodhan.ai/api-docs/",
-    "homepage": "https://bodhan.ai/"
+    "homepage": "https://bodhan.ai/",
+    "models": {
+      "indic-transcribe": {
+        "name": "Indic Transcribe",
+        "type": "transcription"
+      },
+      "indic-speak": {
+        "name": "Indic Speak",
+        "type": "speech"
+      },
+      "indic-ocr": {
+        "name": "Indic-OCR"
+      }
+    }
   },
   "boltz": {
     "id": "boltz",
     "name": "Boltz",
     "api": "https://api.boltz.bio",
-    "homepage": "https://boltz.com/boltzmol-boltzprot-api"
+    "homepage": "https://boltz.com/boltzmol-boltzprot-api",
+    "doc": "https://api.boltz.bio/docs",
+    "models": {
+      "boltz-2.1": {
+        "name": "Boltz-2.1"
+      }
+    }
   },
   "boostrail": {
     "id": "boostrail",
@@ -3328,7 +3457,14 @@
     "id": "camb",
     "name": "CAMB.AI",
     "homepage": "https://docs.camb.ai/",
-    "doc": "https://docs.camb.ai/"
+    "doc": "https://docs.camb.ai/sdk-guides/python-sdk",
+    "models": {
+      "mars-8.1-flash-beta": { "name": "MARS 8.1 Flash Beta", "type": "speech" },
+      "mars-8.1-pro-beta": { "name": "MARS 8.1 Pro Beta", "type": "speech" },
+      "mars-flash": { "name": "MARS Flash", "type": "speech" },
+      "mars-pro": { "name": "MARS Pro", "type": "speech" },
+      "mars-instruct": { "name": "MARS Instruct", "type": "speech" }
+    }
   },
   "canva": {
     "id": "canva",
@@ -3504,7 +3640,15 @@
   "claid": {
     "id": "claid",
     "name": "Claid API",
-    "homepage": "https://claid.ai/api-pricing"
+    "api": "https://api.claid.ai/v1",
+    "homepage": "https://claid.ai/api-pricing",
+    "models": {
+      "smart_enhance": { "name": "Claid Smart Enhance", "type": "image" },
+      "smart_resize": { "name": "Claid Smart Resize", "type": "image" },
+      "photo": { "name": "Claid Photo", "type": "image" },
+      "faces": { "name": "Claid Faces", "type": "image" },
+      "digital_art": { "name": "Claid Digital Art", "type": "image" }
+    }
   },
   "clarifai": {
     "id": "clarifai",
@@ -3520,7 +3664,9 @@
     ],
     "doc": "https://docs.clarifai.com/compute/inference/",
     "icon": "clarifai.png",
-    "models": {}
+    "models": {
+      "general-image-recognition": { "name": "General Image Recognition", "type": "image" }
+    }
   },
   "clarion-uz": {
     "id": "clarion-uz",
@@ -4159,7 +4305,12 @@
   "cutout-pro": {
     "id": "cutout-pro",
     "name": "Cutout.pro API",
-    "homepage": "https://www.cutout.pro/image-pricing"
+    "api": "https://www.cutout.pro/api/v1",
+    "homepage": "https://www.cutout.pro/image-pricing",
+    "doc": "https://www.cutout.pro/api-document/image-to-video",
+    "models": {
+      "seedance_2_pro": { "name": "Seedance 2 Pro", "type": "video" }
+    }
   },
   "czi": {
     "id": "czi",

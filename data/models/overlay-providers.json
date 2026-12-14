@@ -1943,7 +1943,18 @@
     "id": "assemblyai",
     "name": "AssemblyAI",
     "homepage": "https://www.assemblyai.com/docs",
-    "doc": "https://www.assemblyai.com/docs"
+    "doc": "https://www.assemblyai.com/docs",
+    "api": "https://api.assemblyai.com/v2",
+    "models": {
+      "universal-3-pro": {
+        "name": "Universal-3 Pro",
+        "type": "transcription"
+      },
+      "universal-2": {
+        "name": "Universal-2",
+        "type": "transcription"
+      }
+    }
   },
   "astria": {
     "id": "astria",
@@ -3175,7 +3186,26 @@
     "id": "cartesia",
     "name": "Cartesia",
     "homepage": "https://docs.cartesia.ai/get-started/overview",
-    "doc": "https://docs.cartesia.ai/get-started/overview"
+    "doc": "https://docs.cartesia.ai/build-with-cartesia/tts-models/latest",
+    "api": "https://api.cartesia.ai",
+    "models": {
+      "sonic-3.6": {
+        "name": "Sonic 3.6",
+        "type": "speech"
+      },
+      "sonic-3.5": {
+        "name": "Sonic 3.5",
+        "type": "speech"
+      },
+      "sonic-3": {
+        "name": "Sonic 3",
+        "type": "speech"
+      },
+      "sonic-latest": {
+        "name": "Sonic Latest",
+        "type": "speech"
+      }
+    }
   },
   "ccsio": {
     "id": "ccsio",
@@ -4247,9 +4277,31 @@
   "deepgram": {
     "id": "deepgram",
     "name": "Deepgram",
-    "api": "https://api.deepgram.com/v1/listen",
+    "api": "https://api.deepgram.com",
     "homepage": "https://developers.deepgram.com/docs/models-languages-overview",
-    "doc": "https://developers.deepgram.com/docs/models-languages-overview"
+    "doc": "https://developers.deepgram.com/docs/model",
+    "models": {
+      "nova-3": {
+        "name": "Nova-3",
+        "type": "transcription"
+      },
+      "nova-3-medical": {
+        "name": "Nova-3 Medical",
+        "type": "transcription"
+      },
+      "nova-3-pharma": {
+        "name": "Nova-3 Pharma",
+        "type": "transcription"
+      },
+      "flux-general-en": {
+        "name": "Flux General English",
+        "type": "transcription"
+      },
+      "flux-general-multi": {
+        "name": "Flux General Multilingual",
+        "type": "transcription"
+      }
+    }
   },
   "deepinfra": {
     "_existing_only": true,
@@ -4806,9 +4858,43 @@
   "elevenlabs": {
     "id": "elevenlabs",
     "name": "ElevenLabs",
-    "api": "https://api.elevenlabs.io/v1/text-to-speech",
+    "api": "https://api.elevenlabs.io/v1",
     "homepage": "https://elevenlabs.io/docs/overview",
-    "doc": "https://elevenlabs.io/docs/overview"
+    "doc": "https://elevenlabs.docs.buildwithfern.com/docs/overview/models",
+    "models": {
+      "eleven_v4": {
+        "name": "Eleven v4",
+        "type": "speech"
+      },
+      "eleven_v4_turbo": {
+        "name": "Eleven v4 Turbo",
+        "type": "speech"
+      },
+      "eleven_v3": {
+        "name": "Eleven v3",
+        "type": "speech"
+      },
+      "eleven_v3_conversational": {
+        "name": "Eleven v3 Conversational",
+        "type": "speech"
+      },
+      "eleven_multilingual_v2": {
+        "name": "Eleven Multilingual v2",
+        "type": "speech"
+      },
+      "eleven_flash_v2_5": {
+        "name": "Eleven Flash v2.5",
+        "type": "speech"
+      },
+      "scribe_v3": {
+        "name": "Scribe v3",
+        "type": "transcription"
+      },
+      "scribe_v3_live": {
+        "name": "Scribe v3 Live",
+        "type": "transcription"
+      }
+    }
   },
   "elhuyar": {
     "id": "elhuyar",
@@ -16144,8 +16230,31 @@
   "smallest": {
     "id": "smallest",
     "name": "Smallest AI",
-    "api": "https://api.smallest.ai/waves/v1/tts",
-    "homepage": "https://waves-docs.smallest.ai/"
+    "api": "https://api.smallest.ai/waves/v1",
+    "homepage": "https://waves-docs.smallest.ai/",
+    "doc": "https://docs.smallest.ai/models/getting-started",
+    "models": {
+      "lightning_v3.1_pro": {
+        "name": "Lightning v3.1 Pro",
+        "type": "speech"
+      },
+      "lightning_v3.1_pro_10_26": {
+        "name": "Lightning v3.1 Pro 10-26 Preview",
+        "type": "speech"
+      },
+      "pulse": {
+        "name": "Pulse",
+        "type": "transcription"
+      },
+      "pulse-pro": {
+        "name": "Pulse Pro",
+        "type": "transcription"
+      },
+      "hydra": {
+        "name": "Hydra",
+        "type": "speech"
+      }
+    }
   },
   "smartoken": {
     "id": "smartoken",
@@ -16189,7 +16298,18 @@
     "id": "soniox",
     "name": "Soniox",
     "homepage": "https://soniox.com/docs/stt",
-    "doc": "https://soniox.com/docs/stt"
+    "doc": "https://docs.soniox.com/stt/models",
+    "api": "https://api.soniox.com/v1",
+    "models": {
+      "stt-rt-v6": {
+        "name": "Soniox STT Real-Time v6",
+        "type": "transcription"
+      },
+      "stt-async-v6": {
+        "name": "Soniox STT Async v6",
+        "type": "transcription"
+      }
+    }
   },
   "sonix": {
     "id": "sonix",
@@ -22283,67 +22403,67 @@
       }
     }
   },
-    "aimusicapi-org": {
-      "id": "aimusicapi-org",
-      "name": "AI Music API",
-      "api": "https://aimusicapi.org/api",
-      "doc": "https://aimusicapi.org/docs",
-      "homepage": "https://aimusicapi.org/",
-      "models": {
-        "chirp-v6": {
-          "name": "Chirp V6"
-        },
-        "chirp-v6-wild": {
-          "name": "Chirp V6 Wild"
-        },
-        "chirp-v6-mini": {
-          "name": "Chirp V6 Mini"
-        }
+  "aimusicapi-org": {
+    "id": "aimusicapi-org",
+    "name": "AI Music API",
+    "api": "https://aimusicapi.org/api",
+    "doc": "https://aimusicapi.org/docs",
+    "homepage": "https://aimusicapi.org/",
+    "models": {
+      "chirp-v6": {
+        "name": "Chirp V6"
+      },
+      "chirp-v6-wild": {
+        "name": "Chirp V6 Wild"
+      },
+      "chirp-v6-mini": {
+        "name": "Chirp V6 Mini"
       }
-    },
-    "mozart-ai": {
-      "id": "mozart-ai",
-      "name": "Mozart AI",
-      "api": "https://api.mozartai.com/v1",
-      "doc": "https://mozartai.com/developers/docs/reference",
-      "homepage": "https://mozartai.com/",
-      "models": {
-        "hans-2": {
-          "name": "Hans 2.0"
-        }
+    }
+  },
+  "mozart-ai": {
+    "id": "mozart-ai",
+    "name": "Mozart AI",
+    "api": "https://api.mozartai.com/v1",
+    "doc": "https://mozartai.com/developers/docs/reference",
+    "homepage": "https://mozartai.com/",
+    "models": {
+      "hans-2": {
+        "name": "Hans 2.0"
       }
-    },
-    "musicapi": {
-      "id": "musicapi",
-      "name": "MusicAPI",
-      "api": "https://api.musicapi.ai/api/v1",
-      "doc": "https://musicapi.ai/docs",
-      "homepage": "https://musicapi.ai/",
-      "models": {
-        "sonic-v6": {
-          "name": "Sonic V6"
-        },
-        "sonic-v6-wild": {
-          "name": "Sonic V6 Wild"
-        },
-        "sonic-v6-mini": {
-          "name": "Sonic V6 Mini"
-        }
+    }
+  },
+  "musicapi": {
+    "id": "musicapi",
+    "name": "MusicAPI",
+    "api": "https://api.musicapi.ai/api/v1",
+    "doc": "https://musicapi.ai/docs",
+    "homepage": "https://musicapi.ai/",
+    "models": {
+      "sonic-v6": {
+        "name": "Sonic V6"
+      },
+      "sonic-v6-wild": {
+        "name": "Sonic V6 Wild"
+      },
+      "sonic-v6-mini": {
+        "name": "Sonic V6 Mini"
       }
-    },
-    "unrealspeech": {
-      "id": "unrealspeech",
-      "name": "Unreal Speech",
-      "api": "https://api.v8.unrealspeech.com",
-      "doc": "https://docs.unrealspeech.com/reference/nodejs-sdk",
-      "homepage": "https://unrealspeech.com/",
-      "models": {
-        "kokoro": {
-          "name": "Kokoro",
-          "type": "speech"
-        }
+    }
+  },
+  "unrealspeech": {
+    "id": "unrealspeech",
+    "name": "Unreal Speech",
+    "api": "https://api.v8.unrealspeech.com",
+    "doc": "https://docs.unrealspeech.com/reference/nodejs-sdk",
+    "homepage": "https://unrealspeech.com/",
+    "models": {
+      "kokoro": {
+        "name": "Kokoro",
+        "type": "speech"
       }
-    },
+    }
+  },
   "aimusicapi-ai": {
     "id": "aimusicapi-ai",
     "name": "AIMusicAPI",

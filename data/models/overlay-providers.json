@@ -17699,7 +17699,25 @@
       }
     ],
     "api_key_url": "https://console.upstage.ai/",
-    "icon": "upstage.ico"
+    "icon": "upstage.ico",
+    "models": {
+      "solar-embedding-2-query": {
+        "name": "Solar Embedding 2 Query",
+        "type": "embedding"
+      },
+      "solar-embedding-2-passage": {
+        "name": "Solar Embedding 2 Passage",
+        "type": "embedding"
+      },
+      "embedding-query": {
+        "name": "Embedding Query",
+        "type": "embedding"
+      },
+      "embedding-passage": {
+        "name": "Embedding Passage",
+        "type": "embedding"
+      }
+    }
   },
   "uzbekvoice": {
     "id": "uzbekvoice",
@@ -18312,7 +18330,22 @@
   "weaviate-cloud-embeddings": {
     "id": "weaviate-cloud-embeddings",
     "name": "Weaviate Cloud Embeddings",
-    "homepage": "https://weaviate.io/product/embeddings"
+    "homepage": "https://weaviate.io/product/embeddings",
+    "doc": "https://docs.weaviate.io/cloud/embeddings",
+    "models": {
+      "Snowflake/snowflake-arctic-embed-m-v1.5": {
+        "name": "Snowflake Arctic Embed M v1.5",
+        "type": "embedding"
+      },
+      "Snowflake/snowflake-arctic-embed-l-v2.0": {
+        "name": "Snowflake Arctic Embed L v2.0",
+        "type": "embedding"
+      },
+      "ModernVBERT/colmodernvbert": {
+        "name": "ColModernVBERT",
+        "type": "embedding"
+      }
+    }
   },
   "webwright": {
     "id": "webwright",
@@ -18843,7 +18876,17 @@
     "icon": "zai.svg",
     "search_names": [
       "Zhipu AI (智谱)"
-    ]
+    ],
+    "models": {
+      "embedding-3": {
+        "name": "Embedding-3",
+        "type": "embedding"
+      },
+      "rerank": {
+        "name": "Rerank",
+        "type": "reranking"
+      }
+    }
   },
   "zhipuai-coding-plan": {
     "_existing_only": true,
@@ -22715,6 +22758,38 @@
       },
       "V6_MINI": {
         "name": "Suno V6 Mini"
+      }
+    }
+  },
+  "qdrant-cloud-inference": {
+    "id": "qdrant-cloud-inference",
+    "name": "Qdrant Cloud Inference",
+    "homepage": "https://qdrant.tech/documentation/embeddings/qdrant-cloud-inference/",
+    "doc": "https://qdrant.tech/documentation/inference/cloud-inference/",
+    "models": {
+      "intfloat/multilingual-e5-small": {
+        "name": "Multilingual E5 Small",
+        "type": "embedding"
+      },
+      "mixedbread-ai/mxbai-embed-large-v1": {
+        "name": "mxbai Embed Large v1",
+        "type": "embedding"
+      },
+      "sentence-transformers/all-minilm-l6-v2": {
+        "name": "All MiniLM L6 v2",
+        "type": "embedding"
+      },
+      "prithivida/splade_pp_en_v1": {
+        "name": "SPLADE PP EN v1",
+        "type": "embedding"
+      },
+      "qdrant/bm25": {
+        "name": "Qdrant BM25",
+        "type": "embedding"
+      },
+      "answerdotai/answerai-colbert-small-v1": {
+        "name": "AnswerAI ColBERT Small v1",
+        "type": "embedding"
       }
     }
   }

@@ -1938,6 +1938,50 @@
     "icon": "atlascloud-ai.png",
     "models": {}
   },
+  "atlara": {
+    "id": "atlara",
+    "name": "Atlara",
+    "api": "https://api.atlara.ai/v1",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.atlara.ai/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "openai-responses",
+        "base_url": "https://api.atlara.ai/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "anthropic",
+        "base_url": "https://api.atlara.ai",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "doc": "https://atlara.ai/developers",
+    "homepage": "https://atlara.ai/",
+    "models": {
+      "DeepSeek-V4.1-Flash": {
+        "name": "DeepSeek V4.1 Flash"
+      },
+      "GLM-5.3": {
+        "name": "GLM 5.3"
+      },
+      "deepseek/deepseek-v4-pro": {
+        "name": "DeepSeek V4 Pro"
+      },
+      "moonshotai/kimi-k3.1-pro": {
+        "name": "Kimi K3.1 Pro"
+      },
+      "NVIDIA-Nemotron-3-Ultra-550B-A55B": {
+        "name": "Nemotron 3 Ultra 550B A55B"
+      }
+    }
+  },
   "atria": {
     "id": "atria",
     "name": "Atria",
@@ -2538,19 +2582,53 @@
   "beatapi": {
     "id": "beatapi",
     "name": "BeatAPI",
-    "api": "https://api.beatapi.io/v1",
+    "api": "https://direct.beatapi.io/v1",
     "connections": [
       {
         "protocol": "openai-compatible",
-        "base_url": "https://api.beatapi.io/v1",
+        "base_url": "https://direct.beatapi.io/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "openai-responses",
+        "base_url": "https://direct.beatapi.io/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "anthropic",
+        "base_url": "https://direct.beatapi.io",
         "auth_required": true,
         "catalog_pricing": false
       }
     ],
     "api_key_url": "https://beatapi.io/dashboard/get-started",
-    "doc": "https://docs.beatapi.io/quick-guide",
+    "doc": "https://docs.beatapi.io/text-api",
     "icon": "beatapi.png",
-    "models": {}
+    "models": {
+      "deepseek-v4.1-flash-free": {
+        "name": "DeepSeek V4.1 Flash Free"
+      },
+      "glm-5.3-flash-free": {
+        "name": "GLM 5.3 Flash Free"
+      },
+      "hy4-flash-free": {
+        "name": "Hunyuan HY4 Flash Free"
+      },
+      "deepseek-v4.1-flash": {
+        "name": "DeepSeek V4.1 Flash"
+      },
+      "glm-5.3-flash": {
+        "name": "GLM 5.3 Flash"
+      },
+      "MiniMax-M3.1-Flash": {
+        "name": "MiniMax M3.1 Flash"
+      },
+      "deepseek-v4-pro-0813": {
+        "name": "DeepSeek V4 Pro 0813"
+      }
+    }
   },
   "beatoven": {
     "id": "beatoven",
@@ -14668,6 +14746,47 @@
       }
     }
   },
+  "routehook": {
+    "id": "routehook",
+    "name": "Routehook",
+    "api": "https://api.routehook.ai/v1",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.routehook.ai/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "anthropic",
+        "base_url": "https://api.routehook.ai/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "doc": "https://www.routehook.ai/docs/quickstart",
+    "homepage": "https://www.routehook.ai/",
+    "models": {
+      "openai/gpt-5.4-mini": {
+        "name": "GPT 5.4 Mini"
+      },
+      "anthropic/claude-haiku-5-5": {
+        "name": "Claude Haiku 5.5"
+      },
+      "xai/grok-video": {
+        "name": "Grok Video",
+        "type": "video"
+      },
+      "bytedance/seedance-2": {
+        "name": "Seedance 2",
+        "type": "video"
+      },
+      "google/veo-3.1-lite": {
+        "name": "Veo 3.1 Lite",
+        "type": "video"
+      }
+    }
+  },
   "routershift": {
     "id": "routershift",
     "name": "RouterShift",
@@ -14731,6 +14850,47 @@
       },
       "whisper": {
         "name": "RTZR Whisper"
+      }
+    }
+  },
+  "ruapi": {
+    "id": "ruapi",
+    "name": "RuAPI",
+    "api": "https://www.ruapi.ai/v1",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://www.ruapi.ai/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "anthropic",
+        "base_url": "https://www.ruapi.ai",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "doc": "https://www.ruapi.ai/?lng=en",
+    "homepage": "https://www.ruapi.ai/",
+    "models": {
+      "claude-opus-5-5": {
+        "name": "Claude Opus 5.5"
+      },
+      "claude-sonnet-5-5": {
+        "name": "Claude Sonnet 5.5"
+      },
+      "gpt-5.5": {
+        "name": "GPT 5.5"
+      },
+      "glm-5.3": {
+        "name": "GLM 5.3"
+      },
+      "glm-5.3-flash": {
+        "name": "GLM 5.3 Flash"
+      },
+      "kimi-k3.1-pro": {
+        "name": "Kimi K3.1 Pro"
       }
     }
   },
@@ -16126,6 +16286,44 @@
     "id": "stockimg-ai-api",
     "name": "Stockimg.ai API",
     "homepage": "https://stockimg.ai/api-docs/pricing"
+  },
+  "straitly": {
+    "id": "straitly",
+    "name": "Straitly",
+    "api": "https://api.straitly.ai/v1",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.straitly.ai/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "anthropic",
+        "base_url": "https://api.straitly.ai",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "doc": "https://straitly.ai/agents",
+    "homepage": "https://straitly.ai/",
+    "models": {
+      "deepseek/deepseek-v4-1-flash-1017": {
+        "name": "DeepSeek V4.1 Flash 1017"
+      },
+      "deepseek/deepseek-v4-pro-0813": {
+        "name": "DeepSeek V4 Pro 0813"
+      },
+      "claude-sonnet-5-5": {
+        "name": "Claude Sonnet 5.5"
+      },
+      "claude-opus-5-5": {
+        "name": "Claude Opus 5.5"
+      },
+      "claude-haiku-5-5": {
+        "name": "Claude Haiku 5.5"
+      }
+    }
   },
   "suanli-maas": {
     "id": "suanli-maas",

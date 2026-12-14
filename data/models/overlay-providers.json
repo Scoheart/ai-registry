@@ -21206,5 +21206,93 @@
         "type": "reranking"
       }
     }
+  },
+  "sikasio": {
+    "id": "sikasio",
+    "name": "Sikasio Image Gen API",
+    "api": "https://img-gen-api.sikasio.com",
+    "doc": "https://img-gen-api.sikasio.com/",
+    "homepage": "https://img-gen-api.sikasio.com/",
+    "models": {
+      "flash": {
+        "name": "Flash",
+        "type": "image"
+      },
+      "studio": {
+        "name": "Studio",
+        "type": "image"
+      },
+      "vivid": {
+        "name": "Vivid",
+        "type": "image"
+      }
+    }
+  },
+  "muart": {
+    "id": "muart",
+    "name": "Muart",
+    "api": "https://muart.ai/v1",
+    "doc": "https://muart.ai/docs/veo-3-1-fast/image-to-video",
+    "homepage": "https://muart.ai/",
+    "models": {
+      "gpt-image-2": {
+        "name": "GPT Image 2",
+        "type": "image"
+      },
+      "veo-3.1-fast": {
+        "name": "Veo 3.1 Fast",
+        "type": "video"
+      }
+    }
+  },
+  "wizzx": {
+    "id": "wizzx",
+    "name": "Wizzx",
+    "api": "https://api.wizzx.ai",
+    "doc": "https://docs.wizzx.ai/ai-tools/media-generation-agents",
+    "homepage": "https://wizzx.ai/",
+    "models": {
+      "nano-banana": {
+        "name": "Nano Banana",
+        "type": "image"
+      },
+      "nano-banana-pro": {
+        "name": "Nano Banana Pro",
+        "type": "image"
+      },
+      "flux-3-image": {
+        "name": "FLUX.3 Image",
+        "type": "image"
+      },
+      "seedance-2.5": {
+        "name": "Seedance 2.5",
+        "type": "video"
+      },
+      "kling-v4": {
+        "name": "Kling v4",
+        "type": "video"
+      },
+      "veo3": {
+        "name": "Veo 3.1",
+        "type": "video"
+      }
+    }
+  },
+  "kerox": {
+    "id": "kerox",
+    "name": "Kerox",
+    "api": "https://api.kerox.ai/v1",
+    "doc": "https://kerox.ai/blog/happywan-api-pricing",
+    "homepage": "https://kerox.ai/",
+    "models": {
+      "alibaba/happywan": {
+        "name": "HappyWan",
+        "type": "video"
+      },
+      "google/nano-banana-3": {
+        "name": "Nano Banana 3",
+        "type": "image"
+      }
+    }
   }
 }

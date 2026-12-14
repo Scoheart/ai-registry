@@ -110898,6 +110898,17 @@
       }
     }
   },
+  "instanttranscriber": {
+    "id": "instanttranscriber",
+    "name": "InstantTranscriber",
+    "api": "https://api.instanttranscriber.com/v1",
+    "api_key_url": "https://instanttranscriber.com/api",
+    "doc": "https://instanttranscriber.com/api",
+    "sources": [
+      "overlay"
+    ],
+    "models": {}
+  },
   "intern-ai": {
     "id": "intern-ai",
     "name": "Intern AI",
@@ -225280,6 +225291,28 @@
     ],
     "models": {}
   },
+  "pixelapi": {
+    "id": "pixelapi",
+    "name": "PixelAPI",
+    "api": "https://api.pixelapi.dev/v1",
+    "api_key_url": "https://pixelapi.dev/docs/",
+    "doc": "https://pixelapi.dev/docs/",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "chatterbox-multilingual": {
+        "id": "chatterbox-multilingual",
+        "name": "Chatterbox Multilingual",
+        "type": "speech"
+      },
+      "chatterbox-turbo": {
+        "id": "chatterbox-turbo",
+        "name": "Chatterbox Turbo",
+        "type": "speech"
+      }
+    }
+  },
   "pixelcut": {
     "id": "pixelcut",
     "name": "Pixelcut API",
@@ -243121,6 +243154,33 @@
       }
     }
   },
+  "saidwire": {
+    "id": "saidwire",
+    "name": "Saidwire",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://api.saidwire.com/v1",
+    "models_url": "https://api.saidwire.com/v1/models",
+    "api_key_url": "https://saidwire.com/docs/api",
+    "doc": "https://saidwire.com/docs/api",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.saidwire.com/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "saidwire-en": {
+        "id": "saidwire-en",
+        "name": "Wire-1",
+        "type": "transcription"
+      }
+    }
+  },
   "sailresearch": {
     "id": "sailresearch",
     "name": "Sail Research",
@@ -256928,6 +256988,43 @@
       "overlay"
     ],
     "models": {}
+  },
+  "stt-ai": {
+    "id": "stt-ai",
+    "name": "STT.ai",
+    "api": "https://api.stt.ai",
+    "api_key_url": "https://stt.ai/api/",
+    "doc": "https://stt.ai/api/",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "large-v3": {
+        "id": "large-v3",
+        "name": "Whisper Large v3",
+        "type": "transcription"
+      },
+      "large-v3-turbo": {
+        "id": "large-v3-turbo",
+        "name": "Whisper Large v3 Turbo",
+        "type": "transcription"
+      },
+      "medium": {
+        "id": "medium",
+        "name": "Whisper Medium",
+        "type": "transcription"
+      },
+      "small": {
+        "id": "small",
+        "name": "Whisper Small",
+        "type": "transcription"
+      },
+      "stt-ai-enhanced": {
+        "id": "stt-ai-enhanced",
+        "name": "STT.ai Enhanced",
+        "type": "transcription"
+      }
+    }
   },
   "suanli-maas": {
     "id": "suanli-maas",
@@ -292473,6 +292570,43 @@
       "deepseek-chat": {
         "id": "deepseek-chat",
         "name": "deepseek-chat"
+      }
+    }
+  },
+  "yourvoic": {
+    "id": "yourvoic",
+    "name": "YourVoic",
+    "api": "https://yourvoic.com/api/v1",
+    "api_key_url": "https://yourvoic.com/api/docs/text-to-speech/endpoints",
+    "doc": "https://yourvoic.com/api/docs/text-to-speech/endpoints",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "aura-lite": {
+        "id": "aura-lite",
+        "name": "Aura Lite",
+        "type": "speech"
+      },
+      "aura-max": {
+        "id": "aura-max",
+        "name": "Aura Max",
+        "type": "speech"
+      },
+      "aura-prime": {
+        "id": "aura-prime",
+        "name": "Aura Prime",
+        "type": "speech"
+      },
+      "rapid-flash": {
+        "id": "rapid-flash",
+        "name": "Rapid Flash",
+        "type": "speech"
+      },
+      "rapid-max": {
+        "id": "rapid-max",
+        "name": "Rapid Max",
+        "type": "speech"
       }
     }
   },

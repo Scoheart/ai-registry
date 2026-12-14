@@ -6836,6 +6836,32 @@
     ],
     "models": {}
   },
+  "ai-cc": {
+    "id": "ai-cc",
+    "name": "AI.cc",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://api.ai.cc/v1",
+    "models_url": "https://api.ai.cc/v1/models",
+    "api_key_url": "https://www.ai.cc/gpt-oss-20b/",
+    "doc": "https://www.ai.cc/gpt-oss-20b/",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.ai.cc/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "openai/gpt-oss-20b": {
+        "id": "openai/gpt-oss-20b",
+        "name": "openai/gpt-oss-20b"
+      }
+    }
+  },
   "ai-horde": {
     "id": "ai-horde",
     "name": "AI Horde",
@@ -6988,6 +7014,52 @@
         "limit": {
           "context": 8192
         }
+      }
+    }
+  },
+  "ai-hub-my": {
+    "id": "ai-hub-my",
+    "name": "AI Hub Malaysia",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://ai-hub.my/v1",
+    "models_url": "https://ai-hub.my/v1/models",
+    "api_key_url": "https://ai-hub.my/docs/",
+    "doc": "https://ai-hub.my/docs/",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://ai-hub.my/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "openai-responses",
+        "base_url": "https://ai-hub.my/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "anthropic",
+        "base_url": "https://ai-hub.my",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "cx/gpt-6.1-terra": {
+        "id": "cx/gpt-6.1-terra",
+        "name": "cx/gpt-6.1-terra"
+      },
+      "deepseek-v4-pro": {
+        "id": "deepseek-v4-pro",
+        "name": "deepseek-v4-pro"
+      },
+      "deepseek-v4.1-flash": {
+        "id": "deepseek-v4.1-flash",
+        "name": "deepseek-v4.1-flash"
       }
     }
   },
@@ -26803,6 +26875,7 @@
           "input": 0.2,
           "output": 0.2
         },
+        "status": "deprecated",
         "tool_call": true,
         "reasoning": false,
         "modalities": {
@@ -26826,6 +26899,7 @@
           "input": 0.1,
           "output": 0.1
         },
+        "status": "deprecated",
         "tool_call": true,
         "reasoning": false,
         "modalities": {
@@ -26849,6 +26923,7 @@
           "input": 0.15,
           "output": 0.15
         },
+        "status": "deprecated",
         "tool_call": true,
         "reasoning": false,
         "modalities": {
@@ -26989,6 +27064,7 @@
           "input": 0.6,
           "output": 3
         },
+        "status": "deprecated",
         "tool_call": true,
         "reasoning": true,
         "modalities": {
@@ -29592,6 +29668,7 @@
           "input": 1,
           "output": 3.2
         },
+        "status": "deprecated",
         "tool_call": true,
         "reasoning": true,
         "modalities": {
@@ -30388,6 +30465,34 @@
             "text"
           ]
         }
+      }
+    }
+  },
+  "anam": {
+    "id": "anam",
+    "name": "Anam",
+    "api": "https://api.anam.ai/v1",
+    "api_key_url": "https://anam.ai/docs/api-reference/personas/update-persona",
+    "doc": "https://anam.ai/docs/api-reference/personas/update-persona",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "cara-3": {
+        "id": "cara-3",
+        "name": "Cara-3"
+      },
+      "cara-4": {
+        "id": "cara-4",
+        "name": "Cara-4"
+      },
+      "cara-4-latest": {
+        "id": "cara-4-latest",
+        "name": "Cara-4 Latest"
+      },
+      "cara-4.1-express": {
+        "id": "cara-4.1-express",
+        "name": "Cara-4.1 Express"
       }
     }
   },
@@ -32050,6 +32155,48 @@
       }
     }
   },
+  "apimodels": {
+    "id": "apimodels",
+    "name": "APIMODELS",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://api.apimodels.app/v1",
+    "models_url": "https://api.apimodels.app/v1/models",
+    "api_key_url": "https://apimodels.app/es/pricing",
+    "doc": "https://apimodels.app/es/pricing",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.apimodels.app/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "openai-responses",
+        "base_url": "https://api.apimodels.app/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "anthropic",
+        "base_url": "https://api.apimodels.app/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "gemini-3.1-flash-image": {
+        "id": "gemini-3.1-flash-image",
+        "name": "gemini-3.1-flash-image"
+      },
+      "gpt-6.2-sol": {
+        "id": "gpt-6.2-sol",
+        "name": "GPT-6.2 Sol"
+      }
+    }
+  },
   "apinex": {
     "id": "apinex",
     "name": "APInex",
@@ -32890,6 +33037,17 @@
         "catalog_pricing": false
       }
     ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {}
+  },
+  "audexum": {
+    "id": "audexum",
+    "name": "Audexum",
+    "api": "https://audexum.com/api",
+    "api_key_url": "https://audexum.com/indonesian-text-to-speech",
+    "doc": "https://audexum.com/indonesian-text-to-speech",
     "sources": [
       "overlay"
     ],
@@ -40220,6 +40378,58 @@
       }
     }
   },
+  "bbx-qairu": {
+    "id": "bbx-qairu",
+    "name": "BBX QAIRU OS (ALEM)",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://api.bbx.kz/os/v1/alem",
+    "models_url": "https://api.bbx.kz/os/v1/alem/models",
+    "api_key_url": "https://developers.bbx.kz/en/guides/alem",
+    "doc": "https://developers.bbx.kz/en/guides/alem",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.bbx.kz/os/v1/alem",
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "anthropic",
+        "base_url": "https://api.bbx.kz/os/v1/alem",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "BAAI/bge-m3": {
+        "id": "BAAI/bge-m3",
+        "name": "BGE-M3"
+      },
+      "BAAI/bge-reranker-v2-m3": {
+        "id": "BAAI/bge-reranker-v2-m3",
+        "name": "BGE Reranker v2 M3"
+      },
+      "Qwen/Qwen3.8-27B": {
+        "id": "Qwen/Qwen3.8-27B",
+        "name": "Qwen3.8 27B"
+      },
+      "astanahub/alemllm": {
+        "id": "astanahub/alemllm",
+        "name": "AlemLLM"
+      },
+      "deepseek-ai/DeepSeek-V4.1-Flash": {
+        "id": "deepseek-ai/DeepSeek-V4.1-Flash",
+        "name": "DeepSeek V4.1 Flash"
+      },
+      "openai/whisper-large-v3": {
+        "id": "openai/whisper-large-v3",
+        "name": "Whisper Large v3"
+      }
+    }
+  },
   "beatapi": {
     "id": "beatapi",
     "name": "BeatAPI",
@@ -40896,6 +41106,38 @@
       "overlay"
     ],
     "models": {}
+  },
+  "boostrail": {
+    "id": "boostrail",
+    "name": "BoostRail",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://api.boostrail.com/v1",
+    "models_url": "https://api.boostrail.com/v1/models",
+    "api_key_url": "https://www.boostrail.com/models/hy4-preview/",
+    "doc": "https://www.boostrail.com/models/hy4-preview/",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.boostrail.com/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "anthropic",
+        "base_url": "https://api.boostrail.com",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "hy4-preview": {
+        "id": "hy4-preview",
+        "name": "hy4-preview"
+      }
+    }
   },
   "bothub": {
     "id": "bothub",
@@ -45525,6 +45767,31 @@
           ]
         }
       },
+      "kimi-k3.1-pro": {
+        "id": "kimi-k3.1-pro",
+        "name": "Kimi K3.1 Pro",
+        "limit": {
+          "context": 1048576,
+          "output": 1048576
+        },
+        "cost": {
+          "input": 2.4,
+          "output": 9.9,
+          "cache_read": 0.25
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "mistral-large-4": {
         "id": "mistral-large-4",
         "name": "Mistral Large 4",
@@ -48449,6 +48716,7 @@
           "input": 0.24,
           "output": 0
         },
+        "type": "decision",
         "tool_call": false,
         "reasoning": false,
         "modalities": {
@@ -57285,10 +57553,44 @@
   "core42-ai-cloud": {
     "id": "core42-ai-cloud",
     "name": "Core42 AI Cloud / Compass",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://api.core42.ai/v1",
+    "models_url": "https://api.core42.ai/v1/models",
+    "api_key_url": "https://www.core42.ai/compass/documentation/chat-completion",
+    "doc": "https://www.core42.ai/compass/documentation/chat-completion",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.core42.ai/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "Seraj": {
+        "id": "Seraj",
+        "name": "Seraj"
+      },
+      "glm-5.3-signature-cloud": {
+        "id": "glm-5.3-signature-cloud",
+        "name": "glm-5.3-signature-cloud"
+      },
+      "gpt-6-sol": {
+        "id": "gpt-6-sol",
+        "name": "gpt-6-sol"
+      },
+      "k2-think-core42": {
+        "id": "k2-think-core42",
+        "name": "k2-think-core42"
+      },
+      "qwen-3.8-27b": {
+        "id": "qwen-3.8-27b",
+        "name": "qwen-3.8-27b"
+      }
+    }
   },
   "coreshub-model-online-server": {
     "id": "coreshub-model-online-server",
@@ -60124,6 +60426,17 @@
     "api": null,
     "api_key_url": "https://docs.corti.ai/",
     "doc": "https://docs.corti.ai/",
+    "sources": [
+      "overlay"
+    ],
+    "models": {}
+  },
+  "cresily": {
+    "id": "cresily",
+    "name": "Cresily",
+    "api": "https://cresily.cn/v1",
+    "api_key_url": "https://cresily.cn/docs/api/integration/compatible",
+    "doc": "https://cresily.cn/docs/api/integration/compatible",
     "sources": [
       "overlay"
     ],
@@ -65866,12 +66179,34 @@
       }
     }
   },
+  "deep-image-ai": {
+    "id": "deep-image-ai",
+    "name": "Deep-Image.ai",
+    "api": "https://deep-image.ai/rest_api",
+    "api_key_url": "https://deep-image.ai/about-api",
+    "doc": "https://deep-image.ai/about-api",
+    "sources": [
+      "overlay"
+    ],
+    "models": {}
+  },
   "deepai": {
     "id": "deepai",
     "name": "DeepAI",
     "api": "https://api.deepai.org/api/text2img",
     "api_key_url": "https://deepai.org/docs",
     "doc": "https://deepai.org/docs",
+    "sources": [
+      "overlay"
+    ],
+    "models": {}
+  },
+  "deepbrain-ai": {
+    "id": "deepbrain-ai",
+    "name": "DeepBrain AI",
+    "api": "https://ai-streamer.deepbrain.io/api/v2",
+    "api_key_url": "https://app.aistudios.com/api/v4/docs/reference/interactive/overview",
+    "doc": "https://app.aistudios.com/api/v4/docs/reference/interactive/overview",
     "sources": [
       "overlay"
     ],
@@ -76980,9 +77315,9 @@
           "output": 524288
         },
         "cost": {
-          "input": 0.135,
-          "output": 0.54,
-          "cache_read": 0.015
+          "input": 0.075,
+          "output": 0.3,
+          "cache_read": 0.0075
         },
         "tool_call": true,
         "reasoning": true,
@@ -79348,6 +79683,33 @@
       }
     }
   },
+  "electronhub": {
+    "id": "electronhub",
+    "name": "Electron Hub",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://api.electronhub.ai/v1",
+    "models_url": "https://api.electronhub.ai/v1/models",
+    "api_key_url": "https://docs.electronhub.ai/guides/openai-sdks",
+    "doc": "https://docs.electronhub.ai/guides/openai-sdks",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.electronhub.ai/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "openai-responses",
+        "base_url": "https://api.electronhub.ai/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {}
+  },
   "elevenlabs": {
     "id": "elevenlabs",
     "name": "ElevenLabs",
@@ -79531,6 +79893,48 @@
           "input": 0.108,
           "output": 0.675
         }
+      }
+    }
+  },
+  "embiro": {
+    "id": "embiro",
+    "name": "Embiro Labs",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://api.embiro.ai/v1",
+    "models_url": "https://api.embiro.ai/v1/models",
+    "api_key_url": "https://www.embirolabs.com/developers/service-guide",
+    "doc": "https://www.embirolabs.com/developers/service-guide",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.embiro.ai/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "gemma-4-e4b": {
+        "id": "gemma-4-e4b",
+        "name": "gemma-4-e4b"
+      },
+      "kokoro-82m": {
+        "id": "kokoro-82m",
+        "name": "kokoro-82m"
+      },
+      "qwen3-embedding-0.6b": {
+        "id": "qwen3-embedding-0.6b",
+        "name": "qwen3-embedding-0.6b"
+      },
+      "qwen3-reranker-0.6b": {
+        "id": "qwen3-reranker-0.6b",
+        "name": "qwen3-reranker-0.6b"
+      },
+      "whisper-large-v3": {
+        "id": "whisper-large-v3",
+        "name": "whisper-large-v3"
       }
     }
   },
@@ -82727,6 +83131,56 @@
       "overlay"
     ],
     "models": {}
+  },
+  "fanar": {
+    "id": "fanar",
+    "name": "Fanar (QCRI)",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://api.fanar.qa/v1",
+    "models_url": "https://api.fanar.qa/v1/models",
+    "api_key_url": "https://api.fanar.qa/openapi.json",
+    "doc": "https://api.fanar.qa/openapi.json",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.fanar.qa/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "Fanar": {
+        "id": "Fanar",
+        "name": "Fanar"
+      },
+      "Fanar-3.0-Aura-Speak": {
+        "id": "Fanar-3.0-Aura-Speak",
+        "name": "Fanar-3.0-Aura-Speak"
+      },
+      "Fanar-3.0-Aura-Transcribe": {
+        "id": "Fanar-3.0-Aura-Transcribe",
+        "name": "Fanar-3.0-Aura-Transcribe"
+      },
+      "Fanar-C-2-27B": {
+        "id": "Fanar-C-2-27B",
+        "name": "Fanar-C-2-27B"
+      },
+      "Fanar-Oryx-IG-2": {
+        "id": "Fanar-Oryx-IG-2",
+        "name": "Fanar-Oryx-IG-2"
+      },
+      "Fanar-Oryx-IVU-2": {
+        "id": "Fanar-Oryx-IVU-2",
+        "name": "Fanar-Oryx-IVU-2"
+      },
+      "Fanar-Sadiq-2": {
+        "id": "Fanar-Sadiq-2",
+        "name": "Fanar-Sadiq-2"
+      }
+    }
   },
   "fastrouter": {
     "id": "fastrouter",
@@ -88277,6 +88731,17 @@
     ],
     "models": {}
   },
+  "gapi": {
+    "id": "gapi",
+    "name": "Gapi",
+    "api": "https://console.gapi.uz",
+    "api_key_url": "https://console.gapi.uz/docs/en/api.html",
+    "doc": "https://console.gapi.uz/docs/en/api.html",
+    "sources": [
+      "overlay"
+    ],
+    "models": {}
+  },
   "gebai": {
     "id": "gebai",
     "name": "gebai.ca",
@@ -88306,6 +88771,36 @@
       "overlay"
     ],
     "models": {}
+  },
+  "genmagic": {
+    "id": "genmagic",
+    "name": "GenMagic",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://genmagic.co/api/v1",
+    "models_url": "https://genmagic.co/api/v1/models",
+    "api_key_url": "https://genmagic.co/developers",
+    "doc": "https://genmagic.co/developers",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://genmagic.co/api/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "anthropic/claude-sonnet-5": {
+        "id": "anthropic/claude-sonnet-5",
+        "name": "anthropic/claude-sonnet-5"
+      },
+      "google/veo-3.1-lite": {
+        "id": "google/veo-3.1-lite",
+        "name": "google/veo-3.1-lite"
+      }
+    }
   },
   "getimg": {
     "id": "getimg",
@@ -95729,6 +96224,32 @@
       }
     }
   },
+  "grexlabs": {
+    "id": "grexlabs",
+    "name": "GrexLabs",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://www.grexlabs.in/api/v1",
+    "models_url": "https://www.grexlabs.in/api/v1/models",
+    "api_key_url": "https://www.grexlabs.in/india-api-provider",
+    "doc": "https://www.grexlabs.in/india-api-provider",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://www.grexlabs.in/api/v1",
+        "auth_required": false,
+        "catalog_pricing": false
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "auto:free": {
+        "id": "auto:free",
+        "name": "auto:free"
+      }
+    }
+  },
   "groq": {
     "id": "groq",
     "name": "Groq",
@@ -99774,9 +100295,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.76,
-          "output": 2.28,
-          "cache_read": 0.025004
+          "input": 0.8,
+          "output": 2.4,
+          "cache_read": 0.02504
         },
         "tool_call": true,
         "reasoning": true,
@@ -99982,9 +100503,9 @@
           "output": 524288
         },
         "cost": {
-          "input": 0.12,
-          "output": 0.53,
-          "cache_read": 0.03
+          "input": 0.09,
+          "output": 0.45,
+          "cache_read": 0.0075
         },
         "tool_call": true,
         "reasoning": true,
@@ -100742,9 +101263,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.25,
-          "output": 0.27,
-          "cache_read": 0.03
+          "input": 0.14,
+          "output": 0.28,
+          "cache_read": 0.0028
         },
         "tool_call": true,
         "reasoning": true,
@@ -101482,9 +102003,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.25,
-          "output": 1.1,
-          "cache_read": 0.03
+          "input": 0.13,
+          "output": 0.9,
+          "cache_read": 0.02
         },
         "tool_call": true,
         "reasoning": true,
@@ -101764,8 +102285,8 @@
           "output": 262144
         },
         "cost": {
-          "input": 0.025,
-          "output": 0.1,
+          "input": 0.02,
+          "output": 0.09,
           "cache_read": 0.005
         },
         "tool_call": true,
@@ -102207,7 +102728,7 @@
         },
         "cost": {
           "input": 0.0356,
-          "output": 0.0784,
+          "output": 0.0815,
           "cache_read": 0.03
         },
         "tool_call": true,
@@ -112735,6 +113256,36 @@
       }
     }
   },
+  "kado": {
+    "id": "kado",
+    "name": "Kado",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://api.kado.so/v1",
+    "models_url": "https://api.kado.so/v1/models",
+    "api_key_url": "https://kado.so/docs/products/llm",
+    "doc": "https://kado.so/docs/products/llm",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.kado.so/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "kado": {
+        "id": "kado",
+        "name": "Kado (DeepSeek-V4.1-Flash-1017)"
+      },
+      "kado-overflow": {
+        "id": "kado-overflow",
+        "name": "Kado Overflow (DeepSeek-V4-Flash)"
+      }
+    }
+  },
   "kantro": {
     "id": "kantro",
     "name": "Kantro",
@@ -118866,12 +119417,12 @@
         "name": "Muse Glimmer 30B",
         "limit": {
           "context": 131072,
-          "output": 16384
+          "output": 131072
         },
         "cost": {
-          "input": 0.25,
-          "output": 1.1,
-          "cache_read": 0.03
+          "input": 0.13,
+          "output": 0.9,
+          "cache_read": 0.02
         },
         "tool_call": true,
         "reasoning": true,
@@ -119194,9 +119745,9 @@
           "output": 524288
         },
         "cost": {
-          "input": 0.1,
-          "output": 0.4,
-          "cache_read": 0.04
+          "input": 0.15,
+          "output": 0.6,
+          "cache_read": 0.015
         },
         "tool_call": true,
         "reasoning": true,
@@ -120149,8 +120700,8 @@
         },
         "cost": {
           "input": 0.02,
-          "output": 0.096,
-          "cache_read": 0.01
+          "output": 0.09,
+          "cache_read": 0.005
         },
         "tool_call": true,
         "reasoning": true,
@@ -123316,8 +123867,8 @@
         "id": "qwen/qwen3.5-397b-a17b",
         "name": "Qwen3.5 397B-A17B",
         "limit": {
-          "context": 262144,
-          "output": 81920
+          "context": 256000,
+          "output": 64000
         },
         "cost": {
           "input": 0.36,
@@ -123495,7 +124046,7 @@
         "name": "Qwen3.6 27B",
         "limit": {
           "context": 262144,
-          "output": 65536
+          "output": 81920
         },
         "cost": {
           "input": 0.249,
@@ -123548,9 +124099,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.049,
-          "output": 0.37,
-          "cache_read": 0.044
+          "input": 0.05,
+          "output": 0.7,
+          "cache_read": 0.025
         },
         "tool_call": true,
         "reasoning": true,
@@ -123719,7 +124270,7 @@
         "id": "qwen/qwen3.8-27b",
         "name": "Qwen3.8 27B",
         "limit": {
-          "context": 262144,
+          "context": 1000000,
           "output": 131072
         },
         "cost": {
@@ -125557,9 +126108,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.4,
-          "output": 1.75,
-          "cache_read": 0.08
+          "input": 0.6,
+          "output": 2.2,
+          "cache_read": 0.11
         },
         "tool_call": true,
         "reasoning": true,
@@ -127930,6 +128481,34 @@
       }
     }
   },
+  "kling": {
+    "id": "kling",
+    "name": "Kling AI",
+    "api": "https://api-singapore.klingai.com",
+    "api_key_url": "https://kling.ai/document-api/guides/get-started/overview",
+    "doc": "https://kling.ai/document-api/guides/get-started/overview",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "kling-v2-6": {
+        "id": "kling-v2-6",
+        "name": "Kling V2.6"
+      },
+      "kling-v3": {
+        "id": "kling-v3",
+        "name": "Kling V3"
+      },
+      "kling-v3-omni": {
+        "id": "kling-v3-omni",
+        "name": "Kling V3 Omni"
+      },
+      "kling-video-o1": {
+        "id": "kling-video-o1",
+        "name": "Kling Video O1"
+      }
+    }
+  },
   "klokintegration": {
     "id": "klokintegration",
     "name": "klokintegration.se",
@@ -129927,6 +130506,26 @@
     ],
     "models": {}
   },
+  "larvoice": {
+    "id": "larvoice",
+    "name": "LarVoice",
+    "api": "https://api.larvoice.com/v1",
+    "api_key_url": "https://larvoice.com/en/vietnamese-text-to-speech",
+    "doc": "https://larvoice.com/en/vietnamese-text-to-speech",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "v3": {
+        "id": "v3",
+        "name": "LarVoice v3"
+      },
+      "v3-pro": {
+        "id": "v3-pro",
+        "name": "LarVoice v3 Pro"
+      }
+    }
+  },
   "lazybird": {
     "id": "lazybird",
     "name": "Lazybird",
@@ -130013,6 +130612,50 @@
         },
         "tool_call": true,
         "reasoning": true
+      }
+    }
+  },
+  "letzai": {
+    "id": "letzai",
+    "name": "LetzAI",
+    "api": "https://api.letz.ai",
+    "api_key_url": "https://letz.ai/docs/api",
+    "doc": "https://letz.ai/docs/api",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "flux2": {
+        "id": "flux2",
+        "name": "Flux 2"
+      },
+      "gemini-3-pro-image": {
+        "id": "gemini-3-pro-image",
+        "name": "Nano Banana Pro (Gemini 3 Pro Image)"
+      },
+      "gpt-image-2": {
+        "id": "gpt-image-2",
+        "name": "GPT Image 2"
+      },
+      "gpt-image-2-6": {
+        "id": "gpt-image-2-6",
+        "name": "GPT Image 2.6"
+      },
+      "nbf-inferencesh": {
+        "id": "nbf-inferencesh",
+        "name": "Nano Banana 2"
+      },
+      "seedream-4-5-251128": {
+        "id": "seedream-4-5-251128",
+        "name": "Seedream 4.5"
+      },
+      "seedream-5-0-pro": {
+        "id": "seedream-5-0-pro",
+        "name": "Seedream 5.0 Pro"
+      },
+      "seedream-5-5": {
+        "id": "seedream-5-5",
+        "name": "Seedream 5.5"
       }
     }
   },
@@ -150509,6 +151152,76 @@
       }
     }
   },
+  "llmwithcrypto": {
+    "id": "llmwithcrypto",
+    "name": "LLMwithCrypto",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://llmwithcrypto.com/api/v1",
+    "models_url": "https://llmwithcrypto.com/api/v1/models",
+    "api_key_url": "https://llmwithcrypto.com/es/models/",
+    "doc": "https://llmwithcrypto.com/es/models/",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://llmwithcrypto.com/api/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "deepseek-r1": {
+        "id": "deepseek-r1",
+        "name": "DeepSeek R1"
+      },
+      "deepseek-v4-pro": {
+        "id": "deepseek-v4-pro",
+        "name": "DeepSeek V4 Pro"
+      },
+      "deepseek-v4.1-flash": {
+        "id": "deepseek-v4.1-flash",
+        "name": "DeepSeek V4.1 Flash"
+      },
+      "gemma-4-31b": {
+        "id": "gemma-4-31b",
+        "name": "Gemma 4 31B"
+      },
+      "glm-4.7": {
+        "id": "glm-4.7",
+        "name": "GLM-4.7"
+      },
+      "gpt-oss-120b": {
+        "id": "gpt-oss-120b",
+        "name": "gpt-oss-120b"
+      },
+      "gpt-oss-20b": {
+        "id": "gpt-oss-20b",
+        "name": "gpt-oss-20b"
+      },
+      "llama-3.3-70b-instruct": {
+        "id": "llama-3.3-70b-instruct",
+        "name": "Llama 3.3 70B Instruct"
+      },
+      "mistral-large-3": {
+        "id": "mistral-large-3",
+        "name": "Mistral Large 3"
+      },
+      "mistral-small-4": {
+        "id": "mistral-small-4",
+        "name": "Mistral Small 4"
+      },
+      "qwen3-235b-a22b-instruct-2507": {
+        "id": "qwen3-235b-a22b-instruct-2507",
+        "name": "Qwen3 235B A22B Instruct"
+      },
+      "qwen3.5-397b-a17b": {
+        "id": "qwen3.5-397b-a17b",
+        "name": "Qwen3.5 397B A17B"
+      }
+    }
+  },
   "lmstudio": {
     "id": "lmstudio",
     "name": "LMStudio",
@@ -152776,6 +153489,36 @@
       "mytholite": {
         "id": "mytholite",
         "name": "mytholite"
+      }
+    }
+  },
+  "mandapi": {
+    "id": "mandapi",
+    "name": "MandAPI",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://api.mandapi.com/v1",
+    "models_url": "https://api.mandapi.com/v1/models",
+    "api_key_url": "https://docs.mandapi.com/en/articles/gpt-image-six-models-price-brazil/",
+    "doc": "https://docs.mandapi.com/en/articles/gpt-image-six-models-price-brazil/",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.mandapi.com/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "gpt-image-2": {
+        "id": "gpt-image-2",
+        "name": "gpt-image-2"
+      },
+      "mandapi-image": {
+        "id": "mandapi-image",
+        "name": "mandapi-image"
       }
     }
   },
@@ -162897,6 +163640,50 @@
       "gpt-5.6-sol": {
         "id": "gpt-5.6-sol",
         "name": "gpt-5.6-sol"
+      }
+    }
+  },
+  "modelbest": {
+    "id": "modelbest",
+    "name": "ModelBest",
+    "api": "https://api.modelbest.ai/v1",
+    "api_key_url": "https://platform.modelbest.ai/console/docs/models",
+    "doc": "https://platform.modelbest.ai/console/docs/models",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "MiniCPM-OCR-1.0": {
+        "id": "MiniCPM-OCR-1.0",
+        "name": "MiniCPM-OCR 1.0"
+      },
+      "MiniCPM-OCR-Jev": {
+        "id": "MiniCPM-OCR-Jev",
+        "name": "MiniCPM-OCR Jev"
+      },
+      "MiniCPM-V-4.7-1B": {
+        "id": "MiniCPM-V-4.7-1B",
+        "name": "MiniCPM-V 4.7 1B"
+      },
+      "MiniCPM-V-4.7-35B-A3B": {
+        "id": "MiniCPM-V-4.7-35B-A3B",
+        "name": "MiniCPM-V 4.7 35B-A3B"
+      },
+      "MiniCPM-o-4.5-Realtime": {
+        "id": "MiniCPM-o-4.5-Realtime",
+        "name": "MiniCPM-o 4.5 Realtime"
+      },
+      "MiniCPM5-1B": {
+        "id": "MiniCPM5-1B",
+        "name": "MiniCPM5 1B"
+      },
+      "MiniCPM5-2B": {
+        "id": "MiniCPM5-2B",
+        "name": "MiniCPM5 2B"
+      },
+      "VoxCPM2": {
+        "id": "VoxCPM2",
+        "name": "VoxCPM2"
       }
     }
   },
@@ -177468,9 +178255,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.15,
-          "output": 0.7,
-          "cache_read": 0.04
+          "input": 0.2,
+          "output": 1.4,
+          "cache_read": 0.02
         },
         "tool_call": true,
         "reasoning": true,
@@ -177818,9 +178605,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.15,
-          "output": 0.7,
-          "cache_read": 0.04
+          "input": 0.2,
+          "output": 1.4,
+          "cache_read": 0.02
         },
         "tool_call": true,
         "reasoning": true,
@@ -178644,30 +179431,6 @@
           "cache_read": 0.15
         },
         "tool_call": false,
-        "reasoning": false,
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "speakleash/bielik-11b-v3.0-instruct": {
-        "id": "speakleash/bielik-11b-v3.0-instruct",
-        "name": "Bielik 11B v3.0",
-        "limit": {
-          "context": 32768,
-          "input": 32768,
-          "output": 32768
-        },
-        "cost": {
-          "input": 0.48,
-          "output": 0.48,
-          "cache_read": 0.24
-        },
-        "tool_call": true,
         "reasoning": false,
         "modalities": {
           "input": [
@@ -188579,6 +189342,44 @@
       }
     }
   },
+  "nox": {
+    "id": "nox",
+    "name": "Nox",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://platform.getnox.ai/api/v1",
+    "models_url": "https://platform.getnox.ai/api/v1/models",
+    "api_key_url": "https://platform.getnox.ai/docs",
+    "doc": "https://platform.getnox.ai/docs",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://platform.getnox.ai/api/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "atlas-4": {
+        "id": "atlas-4",
+        "name": "Atlas 4"
+      },
+      "orion-2.6-med": {
+        "id": "orion-2.6-med",
+        "name": "Orion 2.6 Med"
+      },
+      "vela-4": {
+        "id": "vela-4",
+        "name": "Vela 4"
+      },
+      "whaley-4": {
+        "id": "whaley-4",
+        "name": "Whaley 4"
+      }
+    }
+  },
   "nscale": {
     "id": "nscale",
     "name": "Nscale",
@@ -188935,7 +189736,7 @@
         "id": "nvidia/ising-calibration-1.5-31b",
         "name": "Ising Calibration 1.5 31B",
         "limit": {
-          "context": 262144,
+          "context": 131072,
           "output": 32768
         },
         "cost": {
@@ -189072,7 +189873,7 @@
         "id": "nvidia/nemotron-3.5-content-safety",
         "name": "Nemotron 3.5 Content Safety",
         "limit": {
-          "context": 128000,
+          "context": 131072,
           "output": 8192
         },
         "cost": {
@@ -189658,10 +190459,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 0.13,
-          "output": 0.65,
-          "cache_read": 0.013,
-          "cache_write": 0.1625
+          "input": 0.117,
+          "output": 0.585,
+          "cache_read": 0.0117,
+          "cache_write": 0.14625
         },
         "tool_call": true,
         "reasoning": true,
@@ -189688,10 +190489,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 2.6,
-          "output": 13,
-          "cache_read": 0.13,
-          "cache_write": 3.25
+          "input": 2.34,
+          "output": 11.7,
+          "cache_read": 0.117,
+          "cache_write": 2.925
         },
         "tool_call": true,
         "reasoning": true,
@@ -189808,9 +190609,9 @@
           "output": 524288
         },
         "cost": {
-          "input": 0.1755,
-          "output": 0.702,
-          "cache_read": 0.052
+          "input": 0.170625,
+          "output": 0.6825,
+          "cache_read": 0.039
         },
         "tool_call": true,
         "reasoning": true,
@@ -189930,9 +190731,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.1755,
-          "output": 0.819,
-          "cache_read": 0.0468
+          "input": 0.234,
+          "output": 1.638,
+          "cache_read": 0.0234
         },
         "tool_call": true,
         "reasoning": true,
@@ -205697,12 +206498,12 @@
         "name": "Muse Glimmer 30B",
         "limit": {
           "context": 131072,
-          "output": 16384
+          "output": 131072
         },
         "cost": {
-          "input": 0.3,
-          "output": 1.2,
-          "cache_read": 0.04
+          "input": 0.13,
+          "output": 0.9,
+          "cache_read": 0.02
         },
         "tool_call": true,
         "reasoning": true,
@@ -206876,9 +207677,9 @@
           "output": 262144
         },
         "cost": {
-          "input": 0.05,
-          "output": 0.16,
-          "cache_read": 0.01
+          "input": 0.02,
+          "output": 0.09,
+          "cache_read": 0.005
         },
         "tool_call": true,
         "reasoning": true,
@@ -209794,12 +210595,12 @@
         "name": "Qwen3.5 397B-A17B",
         "limit": {
           "context": 262144,
-          "output": 81920
+          "output": 64000
         },
         "cost": {
-          "input": 0.45,
-          "output": 3,
-          "cache_read": 0.22
+          "input": 0.6,
+          "output": 3.6,
+          "cache_read": 0.12
         },
         "tool_call": true,
         "reasoning": true,
@@ -209948,12 +210749,11 @@
         "name": "Qwen3.6 27B",
         "limit": {
           "context": 262144,
-          "output": 65536
+          "output": 81920
         },
         "cost": {
-          "input": 0.249,
-          "output": 2.43,
-          "cache_read": 0.09462
+          "input": 0.32,
+          "output": 3.2
         },
         "tool_call": true,
         "reasoning": true,
@@ -210001,9 +210801,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.12,
-          "output": 0.9,
-          "cache_read": 0.108
+          "input": 0.117,
+          "output": 0.878,
+          "cache_read": 0.105
         },
         "tool_call": true,
         "reasoning": true,
@@ -210247,9 +211047,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.06,
-          "output": 1.96,
-          "cache_read": 0.059
+          "input": 0.45,
+          "output": 3,
+          "cache_read": 0.1
         },
         "tool_call": true,
         "reasoning": true,
@@ -210522,9 +211322,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.3,
+          "input": 0.25,
           "output": 1,
-          "cache_read": 0.04
+          "cache_read": 0.05
         },
         "tool_call": true,
         "reasoning": true,
@@ -211250,9 +212050,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.06,
-          "output": 0.24,
-          "cache_read": 0.012
+          "input": 0.075,
+          "output": 0.3,
+          "cache_read": 0.015
         },
         "tool_call": true,
         "reasoning": true,
@@ -212045,9 +212845,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.4,
-          "output": 1.75,
-          "cache_read": 0.08
+          "input": 0.6,
+          "output": 2.2,
+          "cache_read": 0.11
         },
         "status": "deprecated",
         "tool_call": true,
@@ -213190,7 +213990,7 @@
         },
         "cost": {
           "input": 0.0356,
-          "output": 0.0784,
+          "output": 0.0815,
           "cache_read": 0.03
         },
         "tool_call": true,
@@ -226641,6 +227441,38 @@
       }
     }
   },
+  "poixe": {
+    "id": "poixe",
+    "name": "Poixe AI",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://api.poixe.com/v1",
+    "models_url": "https://api.poixe.com/v1/models",
+    "api_key_url": "https://docs.poixe.com/en/api-reference/introduction/base-url",
+    "doc": "https://docs.poixe.com/en/api-reference/introduction/base-url",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.poixe.com/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "openai-responses",
+        "base_url": "https://api.poixe.com/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "gpt-5.2-codex": {
+        "id": "gpt-5.2-codex",
+        "name": "gpt-5.2-codex"
+      }
+    }
+  },
   "pojiaai": {
     "id": "pojiaai",
     "name": "Pojia AI",
@@ -226693,11 +227525,40 @@
   "pollinations": {
     "id": "pollinations",
     "name": "Pollinations",
-    "api": "https://gen.pollinations.ai",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://gen.pollinations.ai/v1",
+    "models_url": "https://gen.pollinations.ai/v1/models",
+    "api_key_url": "https://gen.pollinations.ai/docs/tag/models",
+    "doc": "https://gen.pollinations.ai/docs/tag/models",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://gen.pollinations.ai/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "openai-responses",
+        "base_url": "https://gen.pollinations.ai/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "anthropic",
+        "base_url": "https://gen.pollinations.ai/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "openai/gpt-5.4-nano": {
+        "id": "openai/gpt-5.4-nano",
+        "name": "openai/gpt-5.4-nano"
+      }
+    }
   },
   "polza": {
     "id": "polza",
@@ -238959,6 +239820,38 @@
       }
     }
   },
+  "resayil": {
+    "id": "resayil",
+    "name": "LLM Resayil",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://llmapi.resayil.io/v1",
+    "models_url": "https://llmapi.resayil.io/v1/models",
+    "api_key_url": "https://llm.resayil.io/articles/guide-qwen3-5-9b",
+    "doc": "https://llm.resayil.io/articles/guide-qwen3-5-9b",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://llmapi.resayil.io/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "anthropic",
+        "base_url": "https://llmapi.resayil.io/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "qwen-3.5-9b": {
+        "id": "qwen-3.5-9b",
+        "name": "qwen-3.5-9b"
+      }
+    }
+  },
   "resemble": {
     "id": "resemble",
     "name": "Resemble AI",
@@ -239950,6 +240843,26 @@
       "overlay"
     ],
     "models": {}
+  },
+  "rtzr": {
+    "id": "rtzr",
+    "name": "RTZR (Return Zero)",
+    "api": "https://openapi.vito.ai",
+    "api_key_url": "https://developers.rtzr.ai/docs/en/stt-file/model/",
+    "doc": "https://developers.rtzr.ai/docs/en/stt-file/model/",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "sommers": {
+        "id": "sommers",
+        "name": "Sommers"
+      },
+      "whisper": {
+        "id": "whisper",
+        "name": "RTZR Whisper"
+      }
+    }
   },
   "ruapi": {
     "id": "ruapi",
@@ -243668,9 +244581,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.9579,
-          "output": 2.8737,
-          "cache_read": 0.028737
+          "input": 0.958003,
+          "output": 2.874009,
+          "cache_read": 0.02874009
         },
         "tool_call": true,
         "reasoning": true,
@@ -244234,19 +245147,19 @@
           "output": 128000
         },
         "cost": {
-          "input": 2.49775,
-          "output": 14.9865,
-          "cache_read": 0.249775,
+          "input": 1.2875,
+          "output": 7.725,
+          "cache_read": 0.12875,
           "context_over_200k": {
-            "input": 4.9955,
-            "output": 22.47975,
-            "cache_read": 0.49955
+            "input": 2.575,
+            "output": 11.5875,
+            "cache_read": 0.2575
           },
           "tiers": [
             {
-              "input": 4.9955,
-              "output": 22.47975,
-              "cache_read": 0.49955,
+              "input": 2.575,
+              "output": 11.5875,
+              "cache_read": 0.2575,
               "tier": {
                 "type": "context",
                 "size": 272000
@@ -244276,9 +245189,9 @@
           "output": 128000
         },
         "cost": {
-          "input": 0.749325,
-          "output": 4.49595,
-          "cache_read": 0.0749325
+          "input": 0.38625,
+          "output": 2.3175,
+          "cache_read": 0.038625
         },
         "tool_call": true,
         "reasoning": true,
@@ -244301,9 +245214,9 @@
           "output": 128000
         },
         "cost": {
-          "input": 0.19982,
-          "output": 1.248875,
-          "cache_read": 0.019982
+          "input": 0.103,
+          "output": 0.64375,
+          "cache_read": 0.0103
         },
         "tool_call": true,
         "reasoning": true,
@@ -244326,19 +245239,19 @@
           "output": 128000
         },
         "cost": {
-          "input": 4.9955,
-          "output": 29.973,
-          "cache_read": 0.49955,
+          "input": 2.575,
+          "output": 15.45,
+          "cache_read": 0.2575,
           "context_over_200k": {
-            "input": 9.991,
-            "output": 44.9595,
-            "cache_read": 0.9991
+            "input": 5.15,
+            "output": 23.175,
+            "cache_read": 0.515
           },
           "tiers": [
             {
-              "input": 9.991,
-              "output": 44.9595,
-              "cache_read": 0.9991,
+              "input": 5.15,
+              "output": 23.175,
+              "cache_read": 0.515,
               "tier": {
                 "type": "context",
                 "size": 272000
@@ -244368,16 +245281,16 @@
           "output": 128000
         },
         "cost": {
-          "input": 29.973,
-          "output": 179.838,
+          "input": 25.956,
+          "output": 155.736,
           "context_over_200k": {
-            "input": 59.946,
-            "output": 269.757
+            "input": 51.912,
+            "output": 233.604
           },
           "tiers": [
             {
-              "input": 59.946,
-              "output": 269.757,
+              "input": 51.912,
+              "output": 233.604,
               "tier": {
                 "type": "context",
                 "size": 272000
@@ -244407,22 +245320,22 @@
           "output": 128000
         },
         "cost": {
-          "input": 0.19982,
-          "output": 1.19892,
-          "cache_read": 0.019982,
-          "cache_write": 0.249775,
+          "input": 0.103,
+          "output": 0.618,
+          "cache_read": 0.0103,
+          "cache_write": 0.12875,
           "context_over_200k": {
-            "input": 0.39964,
-            "output": 1.79838,
-            "cache_read": 0.039964,
-            "cache_write": 0.49955
+            "input": 0.206,
+            "output": 0.927,
+            "cache_read": 0.0206,
+            "cache_write": 0.2575
           },
           "tiers": [
             {
-              "input": 0.39964,
-              "output": 1.79838,
-              "cache_read": 0.039964,
-              "cache_write": 0.49955,
+              "input": 0.206,
+              "output": 0.927,
+              "cache_read": 0.0206,
+              "cache_write": 0.2575,
               "tier": {
                 "type": "context",
                 "size": 272000
@@ -244452,22 +245365,22 @@
           "output": 128000
         },
         "cost": {
-          "input": 4.9955,
-          "output": 29.973,
-          "cache_read": 0.49955,
-          "cache_write": 6.244375,
+          "input": 4.326,
+          "output": 25.956,
+          "cache_read": 0.4326,
+          "cache_write": 5.4075,
           "context_over_200k": {
-            "input": 9.991,
-            "output": 44.9595,
-            "cache_read": 0.9991,
-            "cache_write": 12.48875
+            "input": 8.652,
+            "output": 38.934,
+            "cache_read": 0.8652,
+            "cache_write": 10.815
           },
           "tiers": [
             {
-              "input": 9.991,
-              "output": 44.9595,
-              "cache_read": 0.9991,
-              "cache_write": 12.48875,
+              "input": 8.652,
+              "output": 38.934,
+              "cache_read": 0.8652,
+              "cache_write": 10.815,
               "tier": {
                 "type": "context",
                 "size": 272000
@@ -244497,22 +245410,22 @@
           "output": 128000
         },
         "cost": {
-          "input": 1.9982,
-          "output": 11.9892,
-          "cache_read": 0.19982,
-          "cache_write": 2.49775,
+          "input": 1.7304,
+          "output": 10.3824,
+          "cache_read": 0.17304,
+          "cache_write": 2.163,
           "context_over_200k": {
-            "input": 3.9964,
-            "output": 17.9838,
-            "cache_read": 0.39964,
-            "cache_write": 4.9955
+            "input": 3.4608,
+            "output": 15.5736,
+            "cache_read": 0.34608,
+            "cache_write": 4.326
           },
           "tiers": [
             {
-              "input": 3.9964,
-              "output": 17.9838,
-              "cache_read": 0.39964,
-              "cache_write": 4.9955,
+              "input": 3.4608,
+              "output": 15.5736,
+              "cache_read": 0.34608,
+              "cache_write": 4.326,
               "tier": {
                 "type": "context",
                 "size": 272000
@@ -244542,22 +245455,22 @@
           "output": 128000
         },
         "cost": {
-          "input": 9.991,
-          "output": 49.955,
-          "cache_read": 0.9991,
-          "cache_write": 12.48875,
+          "input": 8.652,
+          "output": 43.26,
+          "cache_read": 0.8652,
+          "cache_write": 10.815,
           "context_over_200k": {
-            "input": 19.982,
-            "output": 74.9325,
-            "cache_read": 1.9982,
-            "cache_write": 24.9775
+            "input": 17.304,
+            "output": 64.89,
+            "cache_read": 1.7304,
+            "cache_write": 21.63
           },
           "tiers": [
             {
-              "input": 19.982,
-              "output": 74.9325,
-              "cache_read": 1.9982,
-              "cache_write": 24.9775,
+              "input": 17.304,
+              "output": 64.89,
+              "cache_read": 1.7304,
+              "cache_write": 21.63,
               "tier": {
                 "type": "context",
                 "size": 272000
@@ -244587,22 +245500,22 @@
           "output": 128000
         },
         "cost": {
-          "input": 0.09991,
-          "output": 0.49955,
-          "cache_read": 0.009991,
-          "cache_write": 0.1248875,
+          "input": 0.08652,
+          "output": 0.4326,
+          "cache_read": 0.008652,
+          "cache_write": 0.10815,
           "context_over_200k": {
-            "input": 0.19982,
-            "output": 0.749325,
-            "cache_read": 0.019982,
-            "cache_write": 0.249775
+            "input": 0.17304,
+            "output": 0.6489,
+            "cache_read": 0.017304,
+            "cache_write": 0.2163
           },
           "tiers": [
             {
-              "input": 0.19982,
-              "output": 0.749325,
-              "cache_read": 0.019982,
-              "cache_write": 0.249775,
+              "input": 0.17304,
+              "output": 0.6489,
+              "cache_read": 0.017304,
+              "cache_write": 0.2163,
               "tier": {
                 "type": "context",
                 "size": 272000
@@ -244632,22 +245545,22 @@
           "output": 128000
         },
         "cost": {
-          "input": 1.9982,
-          "output": 9.991,
-          "cache_read": 0.19982,
-          "cache_write": 2.49775,
+          "input": 1.7304,
+          "output": 8.652,
+          "cache_read": 0.17304,
+          "cache_write": 2.163,
           "context_over_200k": {
-            "input": 3.9964,
-            "output": 14.9865,
-            "cache_read": 0.39964,
-            "cache_write": 4.9955
+            "input": 3.4608,
+            "output": 12.978,
+            "cache_read": 0.34608,
+            "cache_write": 4.326
           },
           "tiers": [
             {
-              "input": 3.9964,
-              "output": 14.9865,
-              "cache_read": 0.39964,
-              "cache_write": 4.9955,
+              "input": 3.4608,
+              "output": 12.978,
+              "cache_read": 0.34608,
+              "cache_write": 4.326,
               "tier": {
                 "type": "context",
                 "size": 272000
@@ -244677,22 +245590,22 @@
           "output": 128000
         },
         "cost": {
-          "input": 1.9982,
-          "output": 9.991,
-          "cache_read": 0.09991,
-          "cache_write": 2.49775,
+          "input": 1.7304,
+          "output": 8.652,
+          "cache_read": 0.08652,
+          "cache_write": 2.163,
           "context_over_200k": {
-            "input": 3.9964,
-            "output": 14.9865,
-            "cache_read": 0.19982,
-            "cache_write": 4.9955
+            "input": 3.4608,
+            "output": 12.978,
+            "cache_read": 0.17304,
+            "cache_write": 4.326
           },
           "tiers": [
             {
-              "input": 3.9964,
-              "output": 14.9865,
-              "cache_read": 0.19982,
-              "cache_write": 4.9955,
+              "input": 3.4608,
+              "output": 12.978,
+              "cache_read": 0.17304,
+              "cache_write": 4.326,
               "tier": {
                 "type": "context",
                 "size": 272000
@@ -244722,22 +245635,22 @@
           "output": 128000
         },
         "cost": {
-          "input": 0.9991,
-          "output": 4.9955,
-          "cache_read": 0.049955,
-          "cache_write": 1.248875,
+          "input": 0.515,
+          "output": 2.575,
+          "cache_read": 0.02575,
+          "cache_write": 0.64375,
           "context_over_200k": {
-            "input": 1.9982,
-            "output": 7.49325,
-            "cache_read": 0.09991,
-            "cache_write": 2.49775
+            "input": 1.03,
+            "output": 3.8625,
+            "cache_read": 0.0515,
+            "cache_write": 1.2875
           },
           "tiers": [
             {
-              "input": 1.9982,
-              "output": 7.49325,
-              "cache_read": 0.09991,
-              "cache_write": 2.49775,
+              "input": 1.03,
+              "output": 3.8625,
+              "cache_read": 0.0515,
+              "cache_write": 1.2875,
               "tier": {
                 "type": "context",
                 "size": 272000
@@ -244767,22 +245680,22 @@
           "output": 128000
         },
         "cost": {
-          "input": 7.9928,
-          "output": 39.964,
-          "cache_read": 0.39964,
-          "cache_write": 9.991,
+          "input": 4.12,
+          "output": 20.6,
+          "cache_read": 0.206,
+          "cache_write": 5.15,
           "context_over_200k": {
-            "input": 15.9856,
-            "output": 59.946,
-            "cache_read": 0.79928,
-            "cache_write": 19.982
+            "input": 8.24,
+            "output": 30.9,
+            "cache_read": 0.412,
+            "cache_write": 10.3
           },
           "tiers": [
             {
-              "input": 15.9856,
-              "output": 59.946,
-              "cache_read": 0.79928,
-              "cache_write": 19.982,
+              "input": 8.24,
+              "output": 30.9,
+              "cache_read": 0.412,
+              "cache_write": 10.3,
               "tier": {
                 "type": "context",
                 "size": 272000
@@ -244812,22 +245725,22 @@
           "output": 128000
         },
         "cost": {
-          "input": 1.9982,
-          "output": 9.991,
-          "cache_read": 0.09991,
-          "cache_write": 2.49775,
+          "input": 1.7304,
+          "output": 8.652,
+          "cache_read": 0.08652,
+          "cache_write": 2.163,
           "context_over_200k": {
-            "input": 3.9964,
-            "output": 14.9865,
-            "cache_read": 0.19982,
-            "cache_write": 4.9955
+            "input": 3.4608,
+            "output": 12.978,
+            "cache_read": 0.17304,
+            "cache_write": 4.326
           },
           "tiers": [
             {
-              "input": 3.9964,
-              "output": 14.9865,
-              "cache_read": 0.19982,
-              "cache_write": 4.9955,
+              "input": 3.4608,
+              "output": 12.978,
+              "cache_read": 0.17304,
+              "cache_write": 4.326,
               "tier": {
                 "type": "context",
                 "size": 272000
@@ -246245,6 +247158,30 @@
           ]
         }
       },
+      "GLM-5.4": {
+        "id": "GLM-5.4",
+        "name": "GLM-5.4",
+        "limit": {
+          "context": 1048576,
+          "output": 131072
+        },
+        "cost": {
+          "input": 1.4,
+          "output": 4.4,
+          "cache_read": 0.26
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "Kimi-K2.7-Code": {
         "id": "Kimi-K2.7-Code",
         "name": "Kimi K2.7 Code",
@@ -246487,6 +247424,27 @@
       }
     }
   },
+  "selectel-token-factory": {
+    "id": "selectel-token-factory",
+    "name": "Selectel Token Factory",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://api.tf.selcloud.ru/v1",
+    "models_url": "https://api.tf.selcloud.ru/v1/models",
+    "api_key_url": "https://docs.selectel.ru/en/token-factory/quickstart/",
+    "doc": "https://docs.selectel.ru/en/token-factory/quickstart/",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.tf.selcloud.ru/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {}
+  },
   "selvas": {
     "id": "selvas",
     "name": "SELVAS AI / SELVAS Voice",
@@ -246672,6 +247630,32 @@
             "text"
           ]
         }
+      }
+    }
+  },
+  "sentiogate": {
+    "id": "sentiogate",
+    "name": "SentioGate",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://api.sentiogate.dev/v1",
+    "models_url": "https://api.sentiogate.dev/v1/models",
+    "api_key_url": "https://sentiogate.app/",
+    "doc": "https://sentiogate.app/",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.sentiogate.dev/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "auto": {
+        "id": "auto",
+        "name": "auto"
       }
     }
   },
@@ -249161,6 +250145,22 @@
     ],
     "models": {}
   },
+  "simli": {
+    "id": "simli",
+    "name": "Simli",
+    "api": "https://api.simli.ai",
+    "api_key_url": "https://docs.simli.com/overview",
+    "doc": "https://docs.simli.com/overview",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "fasttalk": {
+        "id": "fasttalk",
+        "name": "FastTalk"
+      }
+    }
+  },
   "simplellm": {
     "id": "simplellm",
     "name": "SimpleLLM",
@@ -249219,6 +250219,40 @@
         },
         "tool_call": true,
         "reasoning": true
+      }
+    }
+  },
+  "sitehost": {
+    "id": "sitehost",
+    "name": "SiteHost AI Platform",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://ai.sitehost.nz/v1",
+    "models_url": "https://ai.sitehost.nz/v1/models",
+    "api_key_url": "https://kb.sitehost.nz/ai-platform/the-api",
+    "doc": "https://kb.sitehost.nz/ai-platform/the-api",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://ai.sitehost.nz/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "Qwen/Qwen3-VL-Embedding-8B": {
+        "id": "Qwen/Qwen3-VL-Embedding-8B",
+        "name": "Qwen/Qwen3-VL-Embedding-8B"
+      },
+      "Qwen/Qwen3-VL-Reranker-8B": {
+        "id": "Qwen/Qwen3-VL-Reranker-8B",
+        "name": "Qwen/Qwen3-VL-Reranker-8B"
+      },
+      "Qwen/Qwen3.8-27B": {
+        "id": "Qwen/Qwen3.8-27B",
+        "name": "Qwen/Qwen3.8-27B"
       }
     }
   },
@@ -250249,6 +251283,17 @@
     "id": "somya",
     "name": "Somya AI",
     "api": "https://api.somya.ai/v1",
+    "sources": [
+      "overlay"
+    ],
+    "models": {}
+  },
+  "sonex-labs": {
+    "id": "sonex-labs",
+    "name": "Sonex Labs",
+    "api": "https://api.sonexlabs.com/v1",
+    "api_key_url": "https://www.sonexlabs.com/developers/text-to-speech",
+    "doc": "https://www.sonexlabs.com/developers/text-to-speech",
     "sources": [
       "overlay"
     ],
@@ -255004,6 +256049,29 @@
       "overlay"
     ],
     "models": {
+      "hf:Amazon-FMR/Ergo": {
+        "id": "hf:Amazon-FMR/Ergo",
+        "name": "Amazon Ergo",
+        "limit": {
+          "context": 524288,
+          "output": 65536
+        },
+        "cost": {
+          "input": 1,
+          "output": 3,
+          "cache_read": 0.03
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "hf:Qwen/Qwen3.8-27B": {
         "id": "hf:Qwen/Qwen3.8-27B",
         "name": "Qwen3.8 27B",
@@ -266289,6 +267357,42 @@
       "overlay"
     ],
     "models": {}
+  },
+  "unifyllm": {
+    "id": "unifyllm",
+    "name": "UnifyLLM",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://api.unifyllm.top/v1",
+    "models_url": "https://api.unifyllm.top/v1/models",
+    "api_key_url": "https://www.unifyllm.com/docs/api-reference/",
+    "doc": "https://www.unifyllm.com/docs/api-reference/",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.unifyllm.top/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "openai-responses",
+        "base_url": "https://api.unifyllm.top/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "gpt-6-astra": {
+        "id": "gpt-6-astra",
+        "name": "gpt-6-astra"
+      },
+      "gpt-6.2-sol": {
+        "id": "gpt-6.2-sol",
+        "name": "GPT-6.2 Sol"
+      }
+    }
   },
   "unisound": {
     "id": "unisound",
@@ -283902,6 +285006,48 @@
     ],
     "models": {}
   },
+  "voidai": {
+    "id": "voidai",
+    "name": "VoidAI",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://api.voidai.app/v1",
+    "models_url": "https://api.voidai.app/v1/models",
+    "api_key_url": "https://docs.voidai.app/",
+    "doc": "https://docs.voidai.app/",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.voidai.app/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "openai-responses",
+        "base_url": "https://api.voidai.app/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "anthropic",
+        "base_url": "https://api.voidai.app/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "claude-haiku-4-5-20251001": {
+        "id": "claude-haiku-4-5-20251001",
+        "name": "claude-haiku-4-5-20251001"
+      },
+      "deepseek-v4-flash": {
+        "id": "deepseek-v4-flash",
+        "name": "deepseek-v4-flash"
+      }
+    }
+  },
   "voiser": {
     "id": "voiser",
     "name": "Voiser",
@@ -289284,6 +290430,50 @@
             "text"
           ]
         }
+      }
+    }
+  },
+  "yandex-ai-studio": {
+    "id": "yandex-ai-studio",
+    "name": "Yandex AI Studio",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://ai.api.cloud.yandex.net/v1",
+    "models_url": "https://ai.api.cloud.yandex.net/v1/models",
+    "api_key_url": "https://aistudio.yandex.ru/en/docs/ai-studio/concepts/generation/models",
+    "doc": "https://aistudio.yandex.ru/en/docs/ai-studio/concepts/generation/models",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://ai.api.cloud.yandex.net/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "openai-responses",
+        "base_url": "https://ai.api.cloud.yandex.net/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "aliceai-llm": {
+        "id": "aliceai-llm",
+        "name": "Alice AI LLM"
+      },
+      "aliceai-llm-flash": {
+        "id": "aliceai-llm-flash",
+        "name": "Alice AI LLM Flash"
+      },
+      "yandexgpt-5-pro": {
+        "id": "yandexgpt-5-pro",
+        "name": "YandexGPT Pro 5"
+      },
+      "yandexgpt-5.1": {
+        "id": "yandexgpt-5.1",
+        "name": "YandexGPT Pro 5.1"
       }
     }
   },

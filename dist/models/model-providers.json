@@ -132797,13 +132797,34 @@
   "lightricks": {
     "id": "lightricks",
     "name": "Lightricks",
-    "api": "https://api.ltx.io/v2/text-to-video",
-    "api_key_url": "https://docs.ltx.video/",
-    "doc": "https://docs.ltx.video/",
+    "api": "https://api.ltx.io/v2",
+    "api_key_url": "https://ltx.io/blog/embed-ai-video-generation",
+    "doc": "https://ltx.io/blog/embed-ai-video-generation",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "ltx-2-3-fast": {
+        "id": "ltx-2-3-fast",
+        "name": "LTX-2.3 Fast",
+        "type": "video"
+      },
+      "ltx-2-3-pro": {
+        "id": "ltx-2-3-pro",
+        "name": "LTX-2.3 Pro",
+        "type": "video"
+      },
+      "ltx-2-5-fast": {
+        "id": "ltx-2-5-fast",
+        "name": "LTX-2.5 Fast",
+        "type": "video"
+      },
+      "ltx-2-5-pro": {
+        "id": "ltx-2-5-pro",
+        "name": "LTX-2.5 Pro",
+        "type": "video"
+      }
+    }
   },
   "lilt": {
     "id": "lilt",
@@ -226398,12 +226419,38 @@
     "id": "pixazo",
     "name": "Pixazo",
     "api": "https://gateway.pixazo.ai",
-    "api_key_url": "https://www.pixazo.ai/models/stable-diffusion",
-    "doc": "https://www.pixazo.ai/models/stable-diffusion",
+    "api_key_url": "https://www.pixazo.ai/api/free",
+    "doc": "https://www.pixazo.ai/api/free",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "flux-3-1-video-text-to-video": {
+        "id": "flux-3-1-video-text-to-video",
+        "name": "FLUX 3.1 Video Text to Video",
+        "type": "video"
+      },
+      "gpt-image-2-6-flare": {
+        "id": "gpt-image-2-6-flare",
+        "name": "GPT Image 2.6 Flare",
+        "type": "image"
+      },
+      "kling-video-v4-flash": {
+        "id": "kling-video-v4-flash",
+        "name": "Kling 4.0 Flash",
+        "type": "video"
+      },
+      "recraft-v4-1-flash": {
+        "id": "recraft-v4-1-flash",
+        "name": "Recraft V4.1 Flash",
+        "type": "image"
+      },
+      "stable-diffusion-3-5-large-turbo": {
+        "id": "stable-diffusion-3-5-large-turbo",
+        "name": "Stable Diffusion 3.5 Large Turbo",
+        "type": "image"
+      }
+    }
   },
   "pixelapi": {
     "id": "pixelapi",
@@ -233199,13 +233246,44 @@
   "pruna": {
     "id": "pruna",
     "name": "Pruna AI",
-    "api": "https://api.pruna.ai/v1",
-    "api_key_url": "https://docs.pruna.ai/",
-    "doc": "https://docs.pruna.ai/",
+    "api": "https://api.pruna.ai/v1/predictions",
+    "api_key_url": "https://docs.pruna.ai/en/stable/docs_pruna_endpoints/performance_models/p-image.html",
+    "doc": "https://docs.pruna.ai/en/stable/docs_pruna_endpoints/performance_models/p-image.html",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "p-image": {
+        "id": "p-image",
+        "name": "P-Image",
+        "type": "image"
+      },
+      "p-image-edit": {
+        "id": "p-image-edit",
+        "name": "P-Image-Edit",
+        "type": "image"
+      },
+      "p-image-ideogram": {
+        "id": "p-image-ideogram",
+        "name": "P-Image-Ideogram",
+        "type": "image"
+      },
+      "p-image-lora": {
+        "id": "p-image-lora",
+        "name": "P-Image LoRA",
+        "type": "image"
+      },
+      "p-image-try-on": {
+        "id": "p-image-try-on",
+        "name": "P-Image-Try-On",
+        "type": "image"
+      },
+      "p-video": {
+        "id": "p-video",
+        "name": "P-Video",
+        "type": "video"
+      }
+    }
   },
   "publicai": {
     "id": "publicai",
@@ -244218,12 +244296,38 @@
     "id": "runware",
     "name": "Runware",
     "api": "https://api.runware.ai/v1",
-    "api_key_url": "https://runware.ai/docs/",
-    "doc": "https://runware.ai/docs/",
+    "api_key_url": "https://runware.ai/docs/learn/text-to-image",
+    "doc": "https://runware.ai/docs/learn/text-to-image",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "bfl:flux@3-image": {
+        "id": "bfl:flux@3-image",
+        "name": "FLUX 3 Image",
+        "type": "image"
+      },
+      "bfl:flux@3-image-klein": {
+        "id": "bfl:flux@3-image-klein",
+        "name": "FLUX 3 Image Klein",
+        "type": "image"
+      },
+      "bfl:flux@3-image-klein-base": {
+        "id": "bfl:flux@3-image-klein-base",
+        "name": "FLUX 3 Image Klein Base",
+        "type": "image"
+      },
+      "minimax:h3@max-turbo": {
+        "id": "minimax:h3@max-turbo",
+        "name": "MiniMax H3 Max Turbo",
+        "type": "video"
+      },
+      "runware:101@1": {
+        "id": "runware:101@1",
+        "name": "FLUX.1 [dev]",
+        "type": "image"
+      }
+    }
   },
   "runway": {
     "id": "runway",
@@ -250392,12 +250496,23 @@
     "id": "shengshu",
     "name": "ShengShu Technology / Vidu",
     "api": "https://api.vidu.com/ent/v2",
-    "api_key_url": "https://platform.vidu.com/docs",
-    "doc": "https://platform.vidu.com/docs",
+    "api_key_url": "https://platform.vidu.com/docs/pricing",
+    "doc": "https://platform.vidu.com/docs/pricing",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "viduq1": {
+        "id": "viduq1",
+        "name": "Vidu Q1",
+        "type": "video"
+      },
+      "viduq2": {
+        "id": "viduq2",
+        "name": "Vidu Q2",
+        "type": "video"
+      }
+    }
   },
   "shisa": {
     "id": "shisa",

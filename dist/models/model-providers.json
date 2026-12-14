@@ -95731,6 +95731,11 @@
           ]
         }
       },
+      "gemini-embedding-2": {
+        "id": "gemini-embedding-2",
+        "name": "Gemini Embedding 2",
+        "type": "embedding"
+      },
       "gemini-nano-banana-2.1": {
         "id": "gemini-nano-banana-2.1",
         "name": "Nano Banana 2.1",
@@ -95897,6 +95902,16 @@
             "text"
           ]
         }
+      },
+      "text-embedding-005": {
+        "id": "text-embedding-005",
+        "name": "Text Embedding 005",
+        "type": "embedding"
+      },
+      "text-multilingual-embedding-002": {
+        "id": "text-multilingual-embedding-002",
+        "name": "Text Multilingual Embedding 002",
+        "type": "embedding"
       },
       "xai/grok-4.20-non-reasoning": {
         "id": "xai/grok-4.20-non-reasoning",
@@ -154469,6 +154484,265 @@
           ]
         }
       },
+      "auto/google/gemini-2.5-flash-lite": {
+        "id": "auto/google/gemini-2.5-flash-lite",
+        "name": "Gemini 2.5 Flash-Lite",
+        "limit": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "cost": {
+          "input": 0.1,
+          "output": 0.4,
+          "cache_read": 0.01
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio",
+            "video",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "auto/google/gemini-3-flash-preview": {
+        "id": "auto/google/gemini-3-flash-preview",
+        "name": "Gemini 3 Flash Preview",
+        "limit": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "cost": {
+          "input": 0.5,
+          "output": 3,
+          "cache_read": 0.05
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "auto/google/gemini-3.1-pro-preview": {
+        "id": "auto/google/gemini-3.1-pro-preview",
+        "name": "Gemini 3.1 Pro Preview",
+        "limit": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "cost": {
+          "input": 2,
+          "output": 12,
+          "cache_read": 0.2,
+          "context_over_200k": {
+            "input": 4,
+            "output": 18,
+            "cache_read": 0.4
+          },
+          "tiers": [
+            {
+              "input": 4,
+              "output": 18,
+              "cache_read": 0.4,
+              "tier": {
+                "type": "context",
+                "size": 200000
+              }
+            }
+          ]
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "auto/google/gemini-3.5-flash-lite": {
+        "id": "auto/google/gemini-3.5-flash-lite",
+        "name": "Gemini 3.5 Flash Lite",
+        "limit": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "cost": {
+          "input": 0.3,
+          "output": 2.5,
+          "cache_read": 0.03
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "auto/google/gemini-3.6-flash": {
+        "id": "auto/google/gemini-3.6-flash",
+        "name": "Gemini 3.6 Flash",
+        "limit": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "cost": {
+          "input": 0.75,
+          "output": 3.75,
+          "cache_read": 0.075
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "auto/google/gemini-3.8-flash": {
+        "id": "auto/google/gemini-3.8-flash",
+        "name": "Gemini 3.8 Flash",
+        "limit": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "cost": {
+          "input": 0.75,
+          "output": 3.75,
+          "cache_read": 0.075
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "auto/google/gemini-4-carbon": {
+        "id": "auto/google/gemini-4-carbon",
+        "name": "Gemini 4 Carbon",
+        "limit": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "cost": {
+          "input": 4,
+          "output": 20,
+          "cache_read": 0.2
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "auto/google/gemini-4-hydrogen": {
+        "id": "auto/google/gemini-4-hydrogen",
+        "name": "Gemini 4 Hydrogen",
+        "limit": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "cost": {
+          "input": 1.5,
+          "output": 7.5,
+          "cache_read": 0.075
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "auto/google/gemini-4-neon": {
+        "id": "auto/google/gemini-4-neon",
+        "name": "Gemini 4 Neon",
+        "limit": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "cost": {
+          "input": 3,
+          "output": 15,
+          "cache_read": 0.15
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "auto/mistralai/codestral-2508": {
         "id": "auto/mistralai/codestral-2508",
         "name": "Codestral 25.08",
@@ -164721,6 +164995,11 @@
             "text"
           ]
         }
+      },
+      "codestral-embed": {
+        "id": "codestral-embed",
+        "name": "Codestral Embed",
+        "type": "embedding"
       },
       "codestral-latest": {
         "id": "codestral-latest",
@@ -190311,6 +190590,11 @@
           ]
         }
       },
+      "baai/bge-reranker-v2-m3": {
+        "id": "baai/bge-reranker-v2-m3",
+        "name": "BGE Reranker v2 M3",
+        "type": "reranking"
+      },
       "baichuan/baichuan-m2-32b": {
         "id": "baichuan/baichuan-m2-32b",
         "name": "Baichuan M2 32B",
@@ -191360,6 +191644,11 @@
             "text"
           ]
         }
+      },
+      "qwen/qwen3-reranker-8b": {
+        "id": "qwen/qwen3-reranker-8b",
+        "name": "Qwen3 Reranker 8B",
+        "type": "reranking"
       },
       "qwen/qwen3-vl-30b-a3b-instruct": {
         "id": "qwen/qwen3-vl-30b-a3b-instruct",
@@ -223221,6 +223510,21 @@
       "overlay"
     ],
     "models": {
+      "Qwen3-Embedding-8B": {
+        "id": "Qwen3-Embedding-8B",
+        "name": "Qwen3 Embedding 8B",
+        "type": "embedding"
+      },
+      "bge-m3": {
+        "id": "bge-m3",
+        "name": "BGE-M3",
+        "type": "embedding"
+      },
+      "bge-multilingual-gemma2": {
+        "id": "bge-multilingual-gemma2",
+        "name": "BGE Multilingual Gemma2",
+        "type": "embedding"
+      },
       "deepseek-v4.1-flash-1017": {
         "id": "deepseek-v4.1-flash-1017",
         "name": "DeepSeek-V4.1-Flash-1017",
@@ -230813,6 +231117,30 @@
           "input": 0.1044414,
           "output": 0.41660514,
           "cache_read": 0.04177656
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen4-35b-a3b": {
+        "id": "qwen4-35b-a3b",
+        "name": "Qwen4 35B-A3B",
+        "limit": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "cost": {
+          "input": 0.05686254,
+          "output": 0.34697754,
+          "cache_read": 0.00348138
         },
         "tool_call": true,
         "reasoning": true,
@@ -289091,6 +289419,16 @@
             "text"
           ]
         }
+      },
+      "doubao-embedding-vision": {
+        "id": "doubao-embedding-vision",
+        "name": "Doubao Embedding Vision",
+        "type": "embedding"
+      },
+      "doubao-embedding-vision-251215": {
+        "id": "doubao-embedding-vision-251215",
+        "name": "Doubao Embedding Vision 251215",
+        "type": "embedding"
       },
       "doubao-seed-2-0-lite-260428": {
         "id": "doubao-seed-2-0-lite-260428",

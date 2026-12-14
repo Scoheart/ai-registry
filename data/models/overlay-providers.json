@@ -21419,5 +21419,108 @@
         "name": "Claude Fable 5"
       }
     }
+  },
+  "stt-ai": {
+    "id": "stt-ai",
+    "name": "STT.ai",
+    "api": "https://api.stt.ai",
+    "doc": "https://stt.ai/api/",
+    "homepage": "https://stt.ai/",
+    "models": {
+      "large-v3-turbo": {
+        "name": "Whisper Large v3 Turbo",
+        "type": "transcription"
+      },
+      "medium": {
+        "name": "Whisper Medium",
+        "type": "transcription"
+      },
+      "small": {
+        "name": "Whisper Small",
+        "type": "transcription"
+      },
+      "stt-ai-enhanced": {
+        "name": "STT.ai Enhanced",
+        "type": "transcription"
+      },
+      "large-v3": {
+        "name": "Whisper Large v3",
+        "type": "transcription"
+      }
+    }
+  },
+  "saidwire": {
+    "id": "saidwire",
+    "name": "Saidwire",
+    "api": "https://api.saidwire.com/v1",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.saidwire.com/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "doc": "https://saidwire.com/docs/api",
+    "homepage": "https://saidwire.com/",
+    "models": {
+      "saidwire-en": {
+        "name": "Wire-1",
+        "type": "transcription"
+      }
+    }
+  },
+  "yourvoic": {
+    "id": "yourvoic",
+    "name": "YourVoic",
+    "api": "https://yourvoic.com/api/v1",
+    "doc": "https://yourvoic.com/api/docs/text-to-speech/endpoints",
+    "homepage": "https://yourvoic.com/",
+    "models": {
+      "aura-lite": {
+        "name": "Aura Lite",
+        "type": "speech"
+      },
+      "aura-prime": {
+        "name": "Aura Prime",
+        "type": "speech"
+      },
+      "aura-max": {
+        "name": "Aura Max",
+        "type": "speech"
+      },
+      "rapid-flash": {
+        "name": "Rapid Flash",
+        "type": "speech"
+      },
+      "rapid-max": {
+        "name": "Rapid Max",
+        "type": "speech"
+      }
+    }
+  },
+  "instanttranscriber": {
+    "id": "instanttranscriber",
+    "name": "InstantTranscriber",
+    "api": "https://api.instanttranscriber.com/v1",
+    "doc": "https://instanttranscriber.com/api",
+    "homepage": "https://instanttranscriber.com/"
+  },
+  "pixelapi": {
+    "id": "pixelapi",
+    "name": "PixelAPI",
+    "api": "https://api.pixelapi.dev/v1",
+    "doc": "https://pixelapi.dev/docs/",
+    "homepage": "https://pixelapi.dev/",
+    "models": {
+      "chatterbox-turbo": {
+        "name": "Chatterbox Turbo",
+        "type": "speech"
+      },
+      "chatterbox-multilingual": {
+        "name": "Chatterbox Multilingual",
+        "type": "speech"
+      }
+    }
   }
 }

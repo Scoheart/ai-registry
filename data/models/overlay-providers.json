@@ -21876,5 +21876,86 @@
         "name": "FlowBar Free"
       }
     }
+  },
+  "hafiz": {
+    "id": "hafiz",
+    "name": "Hafiz API",
+    "api": "https://api.hafiz-ai.com/v1",
+    "doc": "https://hafiz-ai.com/api",
+    "homepage": "https://hafiz-ai.com/",
+    "models": {
+      "mms-1b-quran-everyayah-5reciters-v1": {
+        "name": "MMS-1B Quran EveryAyah 5 Reciters v1",
+        "type": "transcription"
+      }
+    }
+  },
+  "speakvora": {
+    "id": "speakvora",
+    "name": "Speakvora",
+    "api": "https://speakvora.com/api/v1",
+    "doc": "https://speakvora.com/speech-to-text-api-no-credit-card",
+    "homepage": "https://speakvora.com/",
+    "models": {
+      "small.en": {
+        "name": "Whisper Small English",
+        "type": "transcription"
+      },
+      "large-v3-turbo": {
+        "name": "Whisper Large v3 Turbo",
+        "type": "transcription"
+      }
+    }
+  },
+  "replicavox": {
+    "id": "replicavox",
+    "name": "Replicavox",
+    "api": "https://api.replicavox.com/v1",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.replicavox.com/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "doc": "https://www.replicavox.com/docs",
+    "homepage": "https://www.replicavox.com/",
+    "models": {
+      "replicavox-signature-v1": {
+        "name": "Replicavox Signature 1",
+        "type": "speech"
+      }
+    }
+  },
+  "vuilabs": {
+    "id": "vuilabs",
+    "name": "VUI Labs",
+    "api": "https://api.vuilabs.ai",
+    "doc": "https://doc.vuilabs.ai/",
+    "models": {
+      "luna-tts-1.5": {
+        "name": "Luna-TTS 1.5",
+        "type": "speech"
+      }
+    }
+  },
+  "apibox": {
+    "id": "apibox",
+    "name": "API.box",
+    "api": "https://apibox.erweima.ai/api/v1",
+    "doc": "https://docs.api.box/suno-api/generate-music",
+    "homepage": "https://api.box/",
+    "models": {
+      "V6": {
+        "name": "Suno V6"
+      },
+      "V6_WILD": {
+        "name": "Suno V6 Wild"
+      },
+      "V6_MINI": {
+        "name": "Suno V6 Mini"
+      }
+    }
   }
 }

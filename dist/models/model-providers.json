@@ -110417,6 +110417,45 @@
       }
     }
   },
+  "isaacus": {
+    "id": "isaacus",
+    "name": "Isaacus",
+    "api": "https://api.isaacus.com/v1",
+    "api_key_url": "https://isaacus.com/docs/api-reference/making-requests",
+    "doc": "https://isaacus.com/docs/api-reference/making-requests",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "kanon-2-embedder": {
+        "id": "kanon-2-embedder",
+        "name": "Kanon 2 Embedder",
+        "type": "embedding"
+      },
+      "kanon-2-enricher": {
+        "id": "kanon-2-enricher",
+        "name": "Kanon 2 Enricher"
+      },
+      "kanon-2-reranker": {
+        "id": "kanon-2-reranker",
+        "name": "Kanon 2 Reranker",
+        "type": "reranking"
+      },
+      "kanon-2.5-embedder": {
+        "id": "kanon-2.5-embedder",
+        "name": "Kanon 2.5 Embedder",
+        "type": "embedding"
+      },
+      "kanon-answer-extractor": {
+        "id": "kanon-answer-extractor",
+        "name": "Kanon Answer Extractor"
+      },
+      "kanon-universal-classifier": {
+        "id": "kanon-universal-classifier",
+        "name": "Kanon Universal Classifier"
+      }
+    }
+  },
   "isoquant": {
     "id": "isoquant",
     "name": "Isoquant",
@@ -262625,6 +262664,32 @@
       "overlay"
     ],
     "models": {}
+  },
+  "token8341": {
+    "id": "token8341",
+    "name": "8341TokenFactory",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://api.token8341.com/v1",
+    "models_url": "https://api.token8341.com/v1/models",
+    "api_key_url": "https://www.token8341.com/en",
+    "doc": "https://www.token8341.com/en",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.token8341.com/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "deepseek-chat": {
+        "id": "deepseek-chat",
+        "name": "DeepSeek Chat"
+      }
+    }
   },
   "tokeneurope": {
     "id": "tokeneurope",

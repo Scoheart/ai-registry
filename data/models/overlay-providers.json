@@ -2611,8 +2611,15 @@
   "black-forest-labs": {
     "id": "black-forest-labs",
     "name": "Black Forest Labs",
+    "api": "https://api.bfl.ai/v1",
     "homepage": "https://docs.bfl.ai/",
-    "doc": "https://docs.bfl.ai/"
+    "doc": "https://docs.bfl.ai/",
+    "models": {
+      "flux-3.1-image": {
+        "name": "FLUX 3.1 Image",
+        "type": "image"
+      }
+    }
   },
   "blackboxai": {
     "id": "blackboxai",
@@ -3003,8 +3010,23 @@
   "canva": {
     "id": "canva",
     "name": "Canva (Leonardo AI / Kaleido)",
+    "api": "https://cloud.leonardo.ai/api/rest/v1",
     "homepage": "https://docs.leonardo.ai/",
-    "doc": "https://docs.leonardo.ai/"
+    "doc": "https://docs.leonardo.ai/docs/getting-started",
+    "models": {
+      "7b592283-e8a7-4c5a-9ba6-d18c31f258b9": {
+        "name": "Lucid Origin",
+        "type": "image"
+      },
+      "05ce0082-2d80-4a2d-8653-4d1c85e2418e": {
+        "name": "Lucid Realism",
+        "type": "image"
+      },
+      "de7d3faf-762f-48e0-b3b7-9d0ac3a3fcf3": {
+        "name": "Phoenix 1.0",
+        "type": "image"
+      }
+    }
   },
   "cartesia": {
     "id": "cartesia",
@@ -21605,6 +21627,73 @@
       "chatterbox-multilingual": {
         "name": "Chatterbox Multilingual",
         "type": "speech"
+      }
+    }
+  },
+  "flux1-ai": {
+    "id": "flux1-ai",
+    "name": "Flux1 AI",
+    "api": "https://flux1.ai/api/v1",
+    "doc": "https://flux1.ai/api/docs",
+    "homepage": "https://flux1.ai/",
+    "models": {
+      "nano-banana-3": {
+        "name": "Nano Banana 3",
+        "type": "image"
+      },
+      "gpt-image-2-6": {
+        "name": "GPT Image 2.6",
+        "type": "image"
+      },
+      "seedream-5-5": {
+        "name": "Seedream 5.5",
+        "type": "image"
+      },
+      "flux-2-flex": {
+        "name": "Flux 2 Flex",
+        "type": "image"
+      }
+    }
+  },
+  "civitai": {
+    "id": "civitai",
+    "name": "Civitai",
+    "api": "https://orchestration.civitai.com",
+    "doc": "https://developer.civitai.com/orchestration/recipes/google",
+    "homepage": "https://civitai.com/",
+    "models": {
+      "nano-banana-2": {
+        "name": "Nano Banana 2",
+        "type": "image"
+      },
+      "imagen4": {
+        "name": "Imagen 4",
+        "type": "image"
+      },
+      "gpt-image-2": {
+        "name": "GPT Image 2",
+        "type": "image"
+      }
+    }
+  },
+  "apipod": {
+    "id": "apipod",
+    "name": "APIPod",
+    "api": "https://api.apipod.ai/v1",
+    "doc": "https://www.apipod.ai/models/seedream-5.5",
+    "homepage": "https://www.apipod.ai/",
+    "models": {
+      "seedream-5.5": {
+        "name": "Seedream 5.5",
+        "type": "image"
+      },
+      "qwen-image-3.0": {
+        "name": "Qwen Image 3.0",
+        "type": "image"
+      },
+      "qwen-image-2.1-pro": {
+        "name": "Qwen Image 2.1 Pro",
+        "type": "image"
       }
     }
   }

@@ -5450,6 +5450,14 @@
         "_existing_only": true,
         "free": true,
         "free_conditions": "Standard inference within the Gemini Developer API free-tier quota."
+      },
+      "gemini-transcribe-1": {
+        "name": "Gemini Transcribe 1",
+        "type": "transcription"
+      },
+      "gemini-transcribe-live-1": {
+        "name": "Gemini Transcribe Live 1",
+        "type": "transcription"
       }
     }
   },
@@ -21085,5 +21093,80 @@
           "type": "speech"
         }
       }
+    },
+  "aimusicapi-ai": {
+    "id": "aimusicapi-ai",
+    "name": "AIMusicAPI",
+    "api": "https://api.aimusicapi.ai/api/v1",
+    "doc": "https://docs.aimusicapi.ai/",
+    "homepage": "https://aimusicapi.ai/",
+    "models": {
+      "chirp-v6": {
+        "name": "Chirp V6"
+      },
+      "chirp-v6-wild": {
+        "name": "Chirp V6 Wild"
+      },
+      "chirp-v6-mini": {
+        "name": "Chirp V6 Mini"
+      }
     }
+  },
+  "derabia": {
+    "id": "derabia",
+    "name": "Derabia",
+    "api": "https://api.derabia.com/ai",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.derabia.com/ai/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "doc": "https://api.derabia.com/products/embeddings",
+    "homepage": "https://api.derabia.com/",
+    "models": {
+      "bge-m3": {
+        "name": "BGE M3",
+        "type": "embedding"
+      },
+      "bge-reranker-v2-m3": {
+        "name": "BGE Reranker v2 M3",
+        "type": "reranking"
+      },
+      "qwen3.5-2b": {
+        "name": "Qwen3.5 2B"
+      }
+    }
+  },
+  "aixrouter": {
+    "id": "aixrouter",
+    "name": "AIXRouter",
+    "api": "https://api.aixrouter.com/openai/v1",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.aixrouter.com/openai/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "doc": "https://www.aixrouter.com/docs/embeddings-reranks",
+    "homepage": "https://www.aixrouter.com/",
+    "models": {
+      "text-embedding-v4": {
+        "name": "Text Embedding V4",
+        "type": "embedding"
+      },
+      "tongyi-embedding-vision-plus": {
+        "name": "Tongyi Embedding Vision Plus",
+        "type": "embedding"
+      },
+      "qwen3-rerank": {
+        "name": "Qwen3 Rerank",
+        "type": "reranking"
+      }
+    }
+  }
 }

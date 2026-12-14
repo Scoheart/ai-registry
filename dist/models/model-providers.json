@@ -42602,13 +42602,29 @@
   "bria": {
     "id": "bria",
     "name": "Bria",
-    "api": "https://engine.prod.bria-api.com/v2/image/edit/remove_background",
-    "api_key_url": "https://docs.bria.ai/",
-    "doc": "https://docs.bria.ai/",
+    "api": "https://engine.prod.bria-api.com/v2",
+    "api_key_url": "https://docs.bria.ai/whats-new/fibo-2",
+    "doc": "https://docs.bria.ai/whats-new/fibo-2",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "RMBG2": {
+        "id": "RMBG2",
+        "name": "RMBG 2.0",
+        "type": "image"
+      },
+      "RMBG3": {
+        "id": "RMBG3",
+        "name": "RMBG 3.0",
+        "type": "image"
+      },
+      "fibo2": {
+        "id": "fibo2",
+        "name": "Fibo 2",
+        "type": "image"
+      }
+    }
   },
   "bridge-wekoya": {
     "id": "bridge-wekoya",
@@ -67016,12 +67032,49 @@
   "decart": {
     "id": "decart",
     "name": "Decart",
-    "api_key_url": "https://docs.decart.ai/",
-    "doc": "https://docs.decart.ai/",
+    "api": "https://api.decart.ai",
+    "api_key_url": "https://docs.platform.decart.ai/changelog",
+    "doc": "https://docs.platform.decart.ai/changelog",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "lucy-2.1": {
+        "id": "lucy-2.1",
+        "name": "Lucy 2.1",
+        "type": "video"
+      },
+      "lucy-2.5": {
+        "id": "lucy-2.5",
+        "name": "Lucy 2.5",
+        "type": "video"
+      },
+      "lucy-2.6": {
+        "id": "lucy-2.6",
+        "name": "Lucy 2.6",
+        "type": "video"
+      },
+      "lucy-restyle-2": {
+        "id": "lucy-restyle-2",
+        "name": "Lucy Restyle 2",
+        "type": "video"
+      },
+      "lucy-vton-3.5": {
+        "id": "lucy-vton-3.5",
+        "name": "Lucy VTON 3.5",
+        "type": "video"
+      },
+      "lucy-vton-3.6": {
+        "id": "lucy-vton-3.6",
+        "name": "Lucy VTON 3.6",
+        "type": "video"
+      },
+      "oasis-3-preview": {
+        "id": "oasis-3-preview",
+        "name": "Oasis 3 Preview",
+        "type": "video"
+      }
+    }
   },
   "decisionmodels": {
     "id": "decisionmodels",
@@ -88913,12 +88966,43 @@
     "id": "freepik",
     "name": "Freepik",
     "api": "https://api.magnific.com",
-    "api_key_url": "https://docs.freepik.com/",
-    "doc": "https://docs.freepik.com/",
+    "api_key_url": "https://docs.magnific.com/api-reference/text-to-image/magnific-one/generate",
+    "doc": "https://docs.magnific.com/api-reference/text-to-image/magnific-one/generate",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "editorial_portraits": {
+        "id": "editorial_portraits",
+        "name": "Mystic Editorial Portraits",
+        "type": "image"
+      },
+      "flexible": {
+        "id": "flexible",
+        "name": "Mystic Flexible",
+        "type": "image"
+      },
+      "fluid": {
+        "id": "fluid",
+        "name": "Mystic Fluid",
+        "type": "image"
+      },
+      "realism": {
+        "id": "realism",
+        "name": "Mystic Realism",
+        "type": "image"
+      },
+      "super_real": {
+        "id": "super_real",
+        "name": "Mystic Super Real",
+        "type": "image"
+      },
+      "zen": {
+        "id": "zen",
+        "name": "Mystic Zen",
+        "type": "image"
+      }
+    }
   },
   "freetheai": {
     "id": "freetheai",
@@ -93447,12 +93531,24 @@
   "goapi-ai": {
     "id": "goapi-ai",
     "name": "GoAPI",
-    "api_key_url": "https://goapi.ai/docs/flux-api",
-    "doc": "https://goapi.ai/docs/flux-api",
+    "api": "https://api.goapi.ai/api/v1/task",
+    "api_key_url": "https://goapi.ai/docs/flux-api/text-to-image",
+    "doc": "https://goapi.ai/docs/flux-api/text-to-image",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "Qubico/flux1-dev": {
+        "id": "Qubico/flux1-dev",
+        "name": "FLUX.1 [dev]",
+        "type": "image"
+      },
+      "Qubico/flux1-schnell": {
+        "id": "Qubico/flux1-schnell",
+        "name": "FLUX.1 [schnell]",
+        "type": "image"
+      }
+    }
   },
   "gonka-broker": {
     "id": "gonka-broker",
@@ -100933,13 +101029,19 @@
   "higgsfield": {
     "id": "higgsfield",
     "name": "Higgsfield AI",
-    "api": "https://api.higgsfield.ai/higgsfield-ai/soul/v2/standard",
-    "api_key_url": "https://docs.higgsfield.ai/",
-    "doc": "https://docs.higgsfield.ai/",
+    "api": "https://api.higgsfield.ai",
+    "api_key_url": "https://open.higgsfield.ai/models/higgsfield-ai/soul/v2/standard/api-reference",
+    "doc": "https://open.higgsfield.ai/models/higgsfield-ai/soul/v2/standard/api-reference",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "higgsfield-ai/soul/v2/standard": {
+        "id": "higgsfield-ai/soul/v2/standard",
+        "name": "Soul 2",
+        "type": "image"
+      }
+    }
   },
   "hive": {
     "id": "hive",

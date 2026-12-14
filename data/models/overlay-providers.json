@@ -535,9 +535,34 @@
       }
     ],
     "api_key_url": "https://studio.ai21.com/",
-    "doc": "https://docs.ai21.com/reference/jamba-1-6-api-ref",
+    "doc": "https://docs.ai21.com/docs/jamba-foundation-models",
     "icon": "ai21.png",
-    "models": {}
+    "models": {
+      "jamba-large": {
+        "name": "Jamba Large",
+        "limit": {
+          "context": 262144
+        }
+      },
+      "jamba-large-1.7-2025-07": {
+        "name": "Jamba Large 1.7 (2025-07)",
+        "limit": {
+          "context": 262144
+        }
+      },
+      "jamba-mini": {
+        "name": "Jamba Mini",
+        "limit": {
+          "context": 262144
+        }
+      },
+      "jamba-mini-2-2026-01": {
+        "name": "Jamba2 Mini (2026-01)",
+        "limit": {
+          "context": 262144
+        }
+      }
+    }
   },
   "aiand": {
     "_existing_only": true,
@@ -929,7 +954,7 @@
       },
       {
         "protocol": "anthropic",
-        "base_url": "https://api.akashml.com/anthropic/v1",
+        "base_url": "https://api.akashml.com/anthropic",
         "auth_required": true,
         "catalog_pricing": false
       }
@@ -937,7 +962,20 @@
     "api_key_url": "https://playground.akashml.com/settings",
     "doc": "https://akashml.com/docs/getting-started/introduction",
     "icon": "akashml.png",
-    "models": {}
+    "models": {
+      "zai-org/GLM-5.3": {
+        "name": "GLM 5.3",
+        "limit": {
+          "context": 1048576
+        }
+      },
+      "Qwen/Qwen3.8-27B": {
+        "name": "Qwen 3.8 27B",
+        "limit": {
+          "context": 262144
+        }
+      }
+    }
   },
   "aki-io": {
     "_existing_only": true,
@@ -1384,7 +1422,14 @@
     "api_key_url": "https://anyrouter.dev/dashboard/keys",
     "doc": "https://docs.anyrouter.dev/getting-started/quickstart",
     "icon": "anyrouter.png",
-    "models": {}
+    "models": {
+      "anyrouter/free": {
+        "name": "AnyRouter Free"
+      },
+      "meta-llama/llama-3.3-70b:free": {
+        "name": "Llama 3.3 70B (Free)"
+      }
+    }
   },
   "api-route-com": {
     "id": "api-route-com",
@@ -1828,7 +1873,14 @@
     "id": "aqua",
     "name": "Aqua Voice",
     "api": "https://api.aquavoice.com/v1",
-    "homepage": "https://aquavoice.com/"
+    "homepage": "https://aquavoice.com/",
+    "doc": "https://aquavoice.com/docs/api",
+    "models": {
+      "avalon-2": {
+        "name": "Avalon 2",
+        "type": "transcription"
+      }
+    }
   },
   "arcee": {
     "_existing_only": true,
@@ -1994,7 +2046,32 @@
     ],
     "doc": "https://www.atlascloud.ai/docs/llm-protocols",
     "icon": "atlascloud-ai.png",
-    "models": {}
+    "models": {
+      "deepseek-ai/deepseek-v4-pro": {
+        "name": "DeepSeek V4 Pro",
+        "limit": {
+          "context": 1048576
+        }
+      },
+      "deepseek-ai/deepseek-v4-flash": {
+        "name": "DeepSeek V4 Flash",
+        "limit": {
+          "context": 1048576
+        }
+      },
+      "deepseek-ai/deepseek-v3.2": {
+        "name": "DeepSeek V3.2",
+        "limit": {
+          "context": 163840
+        }
+      },
+      "deepseek-ai/DeepSeek-V3.1": {
+        "name": "DeepSeek V3.1",
+        "limit": {
+          "context": 131072
+        }
+      }
+    }
   },
   "atlara": {
     "id": "atlara",

@@ -46,7 +46,9 @@ const destination = output ? resolve(output) : snapshot;
 if (destination === snapshot) {
   // Validate before writing any part of dist, including the MCP catalog and icons.
   const previous = JSON.parse(await readFile(snapshot, 'utf8'));
-  console.log('Compared with previous snapshot:', checkSnapshot(previous, catalog, overlayProviders));
+  const { warnings, ...comparison } = checkSnapshot(previous, catalog, overlayProviders);
+  console.log('Compared with previous snapshot:', comparison);
+  for (const warning of warnings) console.warn('Catalog change warning:', warning);
 }
 if (!output) {
   await writeMcpSnapshots(root);

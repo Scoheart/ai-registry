@@ -146,7 +146,10 @@ export function compilePublicCatalog(primary: unknown, overlay: unknown): Catalo
 
 // Compare identities, not just totals: unrelated additions can hide a missing provider.
 export function checkSnapshot(previous: CatalogFeed, next: CatalogFeed, overlay: ReturnType<typeof parseOverlayInput>) {
-  const issues: string[] = [];
+  if (!Object.values(next).some(provider => Object.keys(provider.models).length > 0)) {
+    throw new Error('Refusing to publish a model catalog with no models.');
+  }
+  const warnings: string[] = [];
   const aliases = new Map<string, string>();
   for (const [id, provider] of Object.entries(next)) {
     for (const alias of provider.aliases ?? []) {
@@ -170,15 +173,15 @@ export function checkSnapshot(previous: CatalogFeed, next: CatalogFeed, overlay:
     const missing = keys.filter(key => !after || !Object.hasOwn(after.models, key));
     removed += missing.length;
     total += keys.length;
-    if (!after && (critical.has(id) || keys.length >= 10)) issues.push(id + ' disappeared');
+    if (!after && (critical.has(id) || keys.length >= 10)) warnings.push(id + ' disappeared');
     else if (missing.length && (missing.length === keys.length || missing.length >= keys.length / 2 && keys.length >= 10)) {
-      issues.push(id + ' lost ' + missing.length + '/' + keys.length + ' models');
+      warnings.push(id + ' lost ' + missing.length + '/' + keys.length + ' models');
     }
     const primary = before.connections?.find(route => route.base_url);
     const replacement = after?.connections?.find(route => route.base_url);
     if (primary && after && !overlay[id]?.connections && !overlay[id]?.api &&
         (primary.base_url !== replacement?.base_url || primary.protocol !== replacement?.protocol)) {
-      issues.push(id + ' changed default route');
+      warnings.push(id + ' changed default route');
     }
     for (const key of keys) {
       const old = before.models[key].cost;
@@ -197,9 +200,8 @@ export function checkSnapshot(previous: CatalogFeed, next: CatalogFeed, overlay:
       if (Array.isArray(old.tiers) && old.tiers.length && !(Array.isArray(current.cost?.tiers) && current.cost.tiers.length)) lostTiers++;
     }
   }
-  if (total && removed >= total / 10) issues.push('at least 10% of models removed');
-  if (prices && lostPrices >= prices / 10) issues.push('at least 10% of prices removed');
-  if (lostTiers) issues.push(lostTiers + ' models lost context tiers');
-  if (issues.length) throw new Error('Catalog regression. Review upstream changes before publication: ' + issues.slice(0, 12).join(', '));
-  return { removed, lostPrices, changedPrices };
+  if (total && removed >= total / 10) warnings.push('at least 10% of models removed');
+  if (prices && lostPrices >= prices / 10) warnings.push('at least 10% of prices removed');
+  if (lostTiers) warnings.push(lostTiers + ' models lost context tiers');
+  return { removed, lostPrices, changedPrices, warnings };
 }

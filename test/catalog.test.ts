@@ -154,27 +154,45 @@ test('publishes a checked model snapshot and every referenced source icon', () =
   assert.equal(readFileSync(join(published, 'icons.sha256'), 'utf8'), manifest);
 });
 
-test('missing upstream providers cannot be masked by a healthy overlay or unrelated additions', () => {
-  const previous = compilePublicCatalog(primary, overlayProviders);
-  const next = compilePublicCatalog({ other: primary.openrouter }, overlayProviders);
-  assert.throws(() => checkSnapshot(previous, next, overlayProviders), /openrouter disappeared/);
-  assert.doesNotThrow(() => checkSnapshot(previous, next, { openrouter: { _disabled: true } }));
-  assert.doesNotThrow(() => checkSnapshot(previous, previous, overlayProviders));
+test('provider retirement warns but does not stop publication', () => {
+  const previous = compilePublicCatalog({
+    ...primary,
+    'hetzner-experiments': { name: 'Hetzner Experiments', models: { preview: { name: 'Preview' } } },
+  }, overlayProviders);
+  const next = compilePublicCatalog({ vercel: primary.vercel }, overlayProviders);
+  assert.deepEqual(checkSnapshot(previous, next, {}).warnings.sort(), [
+    'at least 10% of models removed',
+    'hetzner-experiments lost 1/1 models',
+    'openrouter disappeared',
+  ]);
+  assert.deepEqual(checkSnapshot(previous, next, {
+    openrouter: { _disabled: true }, 'hetzner-experiments': { _disabled: true },
+  }).warnings, []);
 });
 
-test('the guard checks per-provider losses, route changes and alias collisions', () => {
-  const many = Object.fromEntries(Array.from({ length: 20 }, (_, i) => [String(i), { name: String(i) }]));
+test('model loss, route changes and lost base prices warn without blocking publication', () => {
+  const many = Object.fromEntries(Array.from({ length: 20 }, (_, i) => [String(i), { name: String(i), cost: { input: 1, output: 2 } }]));
   const previous = compilePublicCatalog({ sample: { name: 'Sample', models: many, npm: '@ai-sdk/openai', api: 'https://a.example.com' } }, {});
   const next = structuredClone(previous);
   next.sample.connections![0].base_url = 'https://b.example.com';
-  assert.throws(() => checkSnapshot(previous, next, {}), /default route/);
-  next.sample.connections = previous.sample.connections;
-  next.sample.aliases = ['other'];
-  next.other = { name: 'Other', models: many };
-  assert.throws(() => checkSnapshot(previous, next, {}), /alias/);
-  delete next.sample.aliases;
   for (let i = 0; i < 10; i++) delete next.sample.models[String(i)];
-  assert.throws(() => checkSnapshot(previous, next, {}), /lost 10/);
+  delete next.sample.models['10'].cost;
+  delete next.sample.models['11'].cost;
+  assert.deepEqual(checkSnapshot(previous, next, {}).warnings, [
+    'sample lost 10/20 models',
+    'sample changed default route',
+    'at least 10% of models removed',
+    'at least 10% of prices removed',
+  ]);
+});
+
+test('empty model snapshots and conflicting aliases still block publication', () => {
+  const previous = compilePublicCatalog(primary, overlayProviders);
+  assert.throws(() => checkSnapshot(previous, {}, {}), /no models/i);
+  assert.throws(() => checkSnapshot(previous, { vercel: previous.vercel }, {}), /no models/i);
+  const next = structuredClone(previous);
+  next.openrouter.aliases = ['vercel'];
+  assert.throws(() => checkSnapshot(previous, next, {}), /Conflicting provider alias/);
 });
 
 test('preserves context pricing, validates tiers and detects loss of nested pricing', () => {
@@ -190,7 +208,7 @@ test('preserves context pricing, validates tiers and detects loss of nested pric
   assert.deepEqual(model.limit, { context: 100 });
   assert.throws(() => compile([tier, tier]), /duplicate/);
   assert.throws(() => compile([{ ...tier, input: -1 }]), /rates/);
-  assert.throws(() => checkSnapshot(published, compile([]), {}), /context tiers/);
+  assert.deepEqual(checkSnapshot(published, compile([]), {}).warnings, ['1 models lost context tiers']);
 });
 
 test('upstream pages and inferred URLs do not expose credentials, docs or unsupported endpoints', () => {

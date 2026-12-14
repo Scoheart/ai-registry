@@ -78,7 +78,7 @@ The compiler is adapted from the AI Gateway catalog compiler. See [Models.dev's 
 
 ## Refresh checks
 
-The publishing build compares the candidate model catalog with the checked-in snapshot before writing any artifacts. Use `--output` with a separate destination to inspect a candidate. Explicit `_disabled` entries and migrations through `aliases` are respected. Publication stops on a missing critical provider, a provider losing all its models or at least half of ten or more, a 10% overall model or base price loss, lost context tiers, or an unreviewed default route change. Review the upstream response and correct the inputs before retrying.
+The publishing build compares the candidate model catalog with the checked-in snapshot before writing any artifacts. Use `--output` with a separate destination to inspect a candidate. Explicit `_disabled` entries and migrations through `aliases` are respected. An empty model catalog or conflicting provider aliases block publication. Missing providers, unusually large model or base price losses, lost context tiers and default route changes are warnings, not release blockers. Input validation, credential protections, and referenced icon and MCP validation still apply.
 
 For model submissions, provide explicit `connections` or a supported SDK with the API URL. A documentation page belongs in `doc`. Only set `models_url` for an actual model list on the primary origin. An inferred list address is a candidate, not proof of availability. Missing capabilities remain unknown. Context pricing uses `cost.tiers` when present, with `context_over_200k` retained for older consumers.
 

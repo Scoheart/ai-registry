@@ -5519,9 +5519,31 @@
   "getimg": {
     "id": "getimg",
     "name": "getimg.ai",
-    "api": "https://api.getimg.ai/v2/images/generations",
+    "api": "https://api.getimg.ai/v2",
     "homepage": "https://docs.getimg.ai/",
-    "doc": "https://docs.getimg.ai/"
+    "doc": "https://docs.getimg.ai/guides/models",
+    "models": {
+      "gemini-nano-banana-3": {
+        "name": "Nano Banana 3",
+        "type": "image"
+      },
+      "gemini-nano-banana-2-1": {
+        "name": "Nano Banana 2.1",
+        "type": "image"
+      },
+      "gpt-image-2": {
+        "name": "GPT Image 2",
+        "type": "image"
+      },
+      "seedance-v2-5": {
+        "name": "Seedance 2.5",
+        "type": "video"
+      },
+      "wan-3-0": {
+        "name": "Wan 3.0",
+        "type": "video"
+      }
+    }
   },
   "getvibeapi": {
     "id": "getvibeapi",
@@ -9082,9 +9104,43 @@
   "krea": {
     "id": "krea",
     "name": "Krea",
-    "api": "https://api.krea.ai/generate/image/krea/krea-2/medium",
+    "api": "https://api.krea.ai",
     "homepage": "https://docs.krea.ai/",
-    "doc": "https://docs.krea.ai/"
+    "doc": "https://www.krea.ai/docs/developers/krea-2/overview",
+    "models": {
+      "image/krea/krea-3": {
+        "name": "Krea 3",
+        "type": "image"
+      },
+      "image/krea/krea-2/medium-turbo": {
+        "name": "Krea 2 Turbo",
+        "type": "image"
+      },
+      "image/krea/krea-2/medium": {
+        "name": "Krea 2 Medium",
+        "type": "image"
+      },
+      "image/krea/krea-2/large": {
+        "name": "Krea 2 Large",
+        "type": "image"
+      },
+      "image/google/nano-banana-3": {
+        "name": "Nano Banana 3",
+        "type": "image"
+      },
+      "image/bfl/flux-3.1-image": {
+        "name": "Flux 3.1 Image",
+        "type": "image"
+      },
+      "image/bfl/flux-3.1-image-fast": {
+        "name": "Flux 3.1 Image Fast",
+        "type": "image"
+      },
+      "image/openai/gpt-image-2.6-flare": {
+        "name": "GPT Image 2.6 Flare",
+        "type": "image"
+      }
+    }
   },
   "krea-api": {
     "id": "krea-api",

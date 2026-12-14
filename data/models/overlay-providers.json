@@ -20014,5 +20014,61 @@
         "name": "zai-org/GLM-5.3-Flash"
       }
     }
+  },
+  "asai": {
+    "id": "asai",
+    "name": "asAi",
+    "api": "https://serveras.click/v1",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://serveras.click/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "doc": "https://serverasai.com/openai-compatible-api-malaysia",
+    "homepage": "https://serverasai.com",
+    "models": {
+      "asai/gpt-6-sol": {
+        "name": "GPT-6 Sol"
+      },
+      "asai/claude-opus-5": {
+        "name": "Claude Opus 5"
+      },
+      "asai/deepseek-v4-pro": {
+        "name": "DeepSeek V4 Pro"
+      }
+    }
+  },
+  "datavault": {
+    "id": "datavault",
+    "name": "Data Vault Cloud",
+    "api": "https://api.datavault.com.pk/v1",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.datavault.com.pk/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "doc": "https://datavault.com.pk/inference-api/",
+    "homepage": "https://datavault.com.pk/inference-api/"
+  },
+  "excelscale": {
+    "id": "excelscale",
+    "name": "ExcelScale",
+    "api": "https://www.mytok.cc/v1",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://www.mytok.cc/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "doc": "https://www.mytok.cc/documentation",
+    "homepage": "https://excelscale.com/"
   }
 }

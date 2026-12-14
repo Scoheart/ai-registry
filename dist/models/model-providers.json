@@ -7285,7 +7285,7 @@
     "api": "https://api.ai21.com/studio/v1",
     "models_url": "https://api.ai21.com/studio/v1/models",
     "api_key_url": "https://studio.ai21.com/",
-    "doc": "https://docs.ai21.com/reference/jamba-1-6-api-ref",
+    "doc": "https://docs.ai21.com/docs/jamba-foundation-models",
     "icon": "ai21.png",
     "connections": [
       {
@@ -7298,7 +7298,36 @@
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "jamba-large": {
+        "id": "jamba-large",
+        "name": "Jamba Large",
+        "limit": {
+          "context": 262144
+        }
+      },
+      "jamba-large-1.7-2025-07": {
+        "id": "jamba-large-1.7-2025-07",
+        "name": "Jamba Large 1.7 (2025-07)",
+        "limit": {
+          "context": 262144
+        }
+      },
+      "jamba-mini": {
+        "id": "jamba-mini",
+        "name": "Jamba Mini",
+        "limit": {
+          "context": 262144
+        }
+      },
+      "jamba-mini-2-2026-01": {
+        "id": "jamba-mini-2-2026-01",
+        "name": "Jamba2 Mini (2026-01)",
+        "limit": {
+          "context": 262144
+        }
+      }
+    }
   },
   "aiand": {
     "id": "aiand",
@@ -17797,7 +17826,7 @@
       },
       {
         "protocol": "anthropic",
-        "base_url": "https://api.akashml.com/anthropic/v1",
+        "base_url": "https://api.akashml.com/anthropic",
         "auth_required": true,
         "catalog_pricing": false
       }
@@ -17805,7 +17834,22 @@
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "Qwen/Qwen3.8-27B": {
+        "id": "Qwen/Qwen3.8-27B",
+        "name": "Qwen 3.8 27B",
+        "limit": {
+          "context": 262144
+        }
+      },
+      "zai-org/GLM-5.3": {
+        "id": "zai-org/GLM-5.3",
+        "name": "GLM 5.3",
+        "limit": {
+          "context": 1048576
+        }
+      }
+    }
   },
   "aki-io": {
     "id": "aki-io",
@@ -31993,7 +32037,16 @@
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "anyrouter/free": {
+        "id": "anyrouter/free",
+        "name": "AnyRouter Free"
+      },
+      "meta-llama/llama-3.3-70b:free": {
+        "id": "meta-llama/llama-3.3-70b:free",
+        "name": "Llama 3.3 70B (Free)"
+      }
+    }
   },
   "api-route-com": {
     "id": "api-route-com",
@@ -32732,10 +32785,18 @@
     "id": "aqua",
     "name": "Aqua Voice",
     "api": "https://api.aquavoice.com/v1",
+    "api_key_url": "https://aquavoice.com/docs/api",
+    "doc": "https://aquavoice.com/docs/api",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "avalon-2": {
+        "id": "avalon-2",
+        "name": "Avalon 2",
+        "type": "transcription"
+      }
+    }
   },
   "arcee": {
     "id": "arcee",
@@ -33357,7 +33418,36 @@
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "deepseek-ai/DeepSeek-V3.1": {
+        "id": "deepseek-ai/DeepSeek-V3.1",
+        "name": "DeepSeek V3.1",
+        "limit": {
+          "context": 131072
+        }
+      },
+      "deepseek-ai/deepseek-v3.2": {
+        "id": "deepseek-ai/deepseek-v3.2",
+        "name": "DeepSeek V3.2",
+        "limit": {
+          "context": 163840
+        }
+      },
+      "deepseek-ai/deepseek-v4-flash": {
+        "id": "deepseek-ai/deepseek-v4-flash",
+        "name": "DeepSeek V4 Flash",
+        "limit": {
+          "context": 1048576
+        }
+      },
+      "deepseek-ai/deepseek-v4-pro": {
+        "id": "deepseek-ai/deepseek-v4-pro",
+        "name": "DeepSeek V4 Pro",
+        "limit": {
+          "context": 1048576
+        }
+      }
+    }
   },
   "atomic-chat": {
     "id": "atomic-chat",

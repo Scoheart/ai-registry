@@ -20780,5 +20780,131 @@
         "type": "embedding"
       }
     }
+  },
+  "cheaptokens": {
+    "id": "cheaptokens",
+    "name": "CheapTokens",
+    "api": "https://api.cheaptokens.dev/v1",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.cheaptokens.dev/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "anthropic",
+        "base_url": "https://api.cheaptokens.dev",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "doc": "https://cheaptokens.dev/en/help/",
+    "homepage": "https://cheaptokens.dev/",
+    "models": {
+      "zai-org/GLM-5.3-Flash": {
+        "name": "GLM 5.3 Flash"
+      },
+      "deepseek-ai/DeepSeek-V4-Flash-0731": {
+        "name": "DeepSeek V4 Flash 0731"
+      },
+      "MiniMaxAI/MiniMax-M2.7": {
+        "name": "MiniMax M2.7"
+      }
+    }
+  },
+  "anymodel": {
+    "id": "anymodel",
+    "name": "AnyModel",
+    "api": "https://anymodel.org/v1",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://anymodel.org/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "openai-responses",
+        "base_url": "https://anymodel.org/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "anthropic",
+        "base_url": "https://anymodel.org",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "doc": "https://anymodel.org/en/skills/anymodel/anymodel-api",
+    "homepage": "https://anymodel.org/en",
+    "models": {
+      "gpt-6.2-sol": {
+        "name": "GPT-6.2 Sol"
+      }
+    }
+  },
+  "sideren": {
+    "id": "sideren",
+    "name": "Sideren",
+    "api": "https://api.sideren.io/v1",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.sideren.io/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "openai-responses",
+        "base_url": "https://api.sideren.io/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "anthropic",
+        "base_url": "https://api.sideren.io",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "doc": "https://docs.sideren.io/setup",
+    "homepage": "https://www.sideren.io/",
+    "models": {
+      "auto": {
+        "name": "Auto"
+      },
+      "@sdn/glm-5.3": {
+        "name": "GLM 5.3"
+      },
+      "@sdn/glm-5.3-flash": {
+        "name": "GLM 5.3 Flash"
+      },
+      "@sdn/gpt-oss-120b": {
+        "name": "GPT-OSS 120B"
+      }
+    }
+  },
+  "eist": {
+    "id": "eist",
+    "name": "Éist",
+    "api": "https://speech.eist.app/v1",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://speech.eist.app/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "doc": "https://eist.app/text-to-speech-api",
+    "homepage": "https://eist.app/",
+    "models": {
+      "eist-1": {
+        "name": "Éist 1",
+        "type": "speech"
+      }
+    }
   }
 }

@@ -20376,5 +20376,72 @@
         "name": "Seedance 2.5 Text to Video"
       }
     }
+  },
+  "apixly": {
+    "id": "apixly",
+    "name": "apixly",
+    "api": "https://apixly.ai/v1",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://apixly.ai/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "doc": "https://apixly.ai/docs/native-formats",
+    "homepage": "https://apixly.ai/",
+    "models": {
+      "kling-v3-turbo": {
+        "name": "Kling V3 Turbo"
+      }
+    }
+  },
+  "flatkey": {
+    "id": "flatkey",
+    "name": "Flatkey",
+    "api": "https://router.flatkey.ai/v1",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://router.flatkey.ai/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "anthropic",
+        "base_url": "https://router.flatkey.ai",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "doc": "https://staging-website.flatkey.ai/docs",
+    "homepage": "https://flatkey.ai/"
+  },
+  "klong": {
+    "id": "klong",
+    "name": "Klong",
+    "api": "https://api.klong.lat/v1",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.klong.lat/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "doc": "https://docs.klong.lat/en/docs/video/overview",
+    "homepage": "https://docs.klong.lat/",
+    "models": {
+      "gpt-image-2": {
+        "name": "GPT Image 2"
+      },
+      "grok-imagine-video-1.5": {
+        "name": "Grok Imagine Video 1.5"
+      },
+      "muse-video": {
+        "name": "Muse Video"
+      }
+    }
   }
 }

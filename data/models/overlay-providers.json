@@ -11645,8 +11645,15 @@
   "menavoice": {
     "id": "menavoice",
     "name": "MenaVoice",
+    "api": "https://api.menavoice.ai/api",
     "homepage": "https://docs.menavoice.ai/features/speech-to-text",
-    "doc": "https://docs.menavoice.ai/features/speech-to-text"
+    "doc": "https://docs.menavoice.ai/features/text-to-speech",
+    "models": {
+      "v2": { "name": "MenaVoice 2", "type": "speech" },
+      "pro": { "name": "MenaVoice 1.5", "type": "speech" },
+      "flash": { "name": "MenaVoice 1v", "type": "speech" },
+      "clone": { "name": "MenaVoice Clone", "type": "speech" }
+    }
   },
   "meralion": {
     "id": "meralion",
@@ -11728,8 +11735,18 @@
   "meshy": {
     "id": "meshy",
     "name": "Meshy",
+    "api": "https://api.meshy.ai/openapi/v2",
     "homepage": "https://docs.meshy.ai/",
-    "doc": "https://docs.meshy.ai/"
+    "doc": "https://docs.meshy.ai/en/api/v2/text-to-3d",
+    "models": {
+      "meshy-7.5": { "name": "Meshy 7.5" },
+      "meshy-7.1": { "name": "Meshy 7.1" },
+      "meshy-6": { "name": "Meshy 6" },
+      "meshy-6-lite": { "name": "Meshy 6 Lite" },
+      "meshy-t2.5": { "name": "Meshy T2.5" },
+      "meshy-t2": { "name": "Meshy T2" },
+      "meshy-t3-preview": { "name": "Meshy T3 Preview" }
+    }
   },
   "meta": {
     "_existing_only": true,
@@ -12820,7 +12837,12 @@
     "name": "Neosapience / Typecast",
     "api": "https://api.typecast.ai/v1/text-to-speech",
     "homepage": "https://typecast.ai/docs",
-    "doc": "https://typecast.ai/docs"
+    "doc": "https://typecast.ai/docs/api-reference/text-to-speech/text-to-speech",
+    "models": {
+      "ssfm-v31": { "name": "SSFM 3.1", "type": "speech" },
+      "ssfm-v30": { "name": "SSFM 3.0", "type": "speech" },
+      "ssfm-v21": { "name": "SSFM 2.1", "type": "speech" }
+    }
   },
   "neosmith": {
     "_existing_only": true,
@@ -13154,7 +13176,11 @@
     "api_key_url": "https://portal.nousresearch.com/",
     "doc": "https://portal.nousresearch.com/api-docs",
     "icon": "nous-portal.png",
-    "models": {}
+    "models": {
+      "Hermes-4.3-36B": { "name": "Hermes 4.3 36B" },
+      "Hermes-4-70B": { "name": "Hermes 4 70B" },
+      "Hermes-4-405B": { "name": "Hermes 4 405B" }
+    }
   },
   "novai": {
     "id": "novai",

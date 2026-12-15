@@ -18575,7 +18575,18 @@
     "id": "tavus",
     "name": "Tavus",
     "homepage": "https://docs.tavus.io/",
-    "doc": "https://docs.tavus.io/"
+    "doc": "https://docs.tavus.io/sections/models",
+    "api": "https://tavusapi.com",
+    "models": {
+      "phoenix-4.5": {"name": "Tavus Phoenix 4.5", "type": "video"},
+      "phoenix-4": {"name": "Tavus Phoenix 4", "type": "video"},
+      "raven-1": {"name": "Tavus Raven 1", "modalities": {"input": ["video", "audio"], "output": ["text"]}},
+      "raven-2": {"name": "Tavus Raven 2", "modalities": {"input": ["video", "audio"], "output": ["text"]}},
+      "sparrow-2": {"name": "Tavus Sparrow 2", "type": "decision", "modalities": {"input": ["audio"], "output": ["text"]}},
+      "tavus-soniox": {"name": "Tavus Soniox STT", "type": "transcription"},
+      "tavus-whisper": {"name": "Tavus Whisper STT", "type": "transcription"},
+      "tavus-deepgram-medical": {"name": "Tavus Deepgram Medical STT", "type": "transcription"}
+    }
   },
   "tchavi": {
     "id": "tchavi",
@@ -18991,8 +19002,13 @@
   "three-daistudio": {
     "id": "three-daistudio",
     "name": "3D AI Studio",
-    "api": "https://api.3daistudio.com/v1/generate",
-    "homepage": "https://3daistudio.com/"
+    "api": "https://api.3daistudio.com",
+    "homepage": "https://3daistudio.com/",
+    "doc": "https://www.3daistudio.com/Platform/API/Documentation/images/edit",
+    "models": {
+      "oai-swift-v1": {"name": "3D AI Studio OAI Swift v1", "type": "image"},
+      "krea-3": {"name": "Krea 3", "type": "image"}
+    }
   },
   "tilde": {
     "id": "tilde",
@@ -19102,7 +19118,36 @@
     "api_key_url": "https://www.token360.ai/en-US",
     "doc": "https://www.token360.ai/en-US/docs/api-reference/overview",
     "icon": "token360.png",
-    "models": {}
+    "models": {
+      "muse-ember-1.1": {"name": "Muse Ember 1.1", "modalities": {"input": ["text", "image", "video", "audio"], "output": ["text"]}},
+      "muse-ember-1.0": {"name": "Muse Ember 1.0", "modalities": {"input": ["text", "image", "video", "audio"], "output": ["text"]}},
+      "deepseek-v4.1-flash-1214": {"name": "DeepSeek V4.1 Flash 1214", "modalities": {"input": ["text", "image"], "output": ["text"]}},
+      "gpt-6.3-astra": {"name": "GPT-6.3 Astra", "modalities": {"input": ["text", "image", "audio"], "output": ["text"]}},
+      "gpt-6.2-astra": {"name": "GPT-6.2 Astra", "modalities": {"input": ["text", "image"], "output": ["text"]}},
+      "gpt-6.2-sol": {"name": "GPT-6.2 Sol", "modalities": {"input": ["text", "image"], "output": ["text"]}},
+      "claude-fable-5-2": {"name": "Claude Fable 5.2"},
+      "glm-5.4": {"name": "GLM-5.4"},
+      "minimax-m4": {"name": "MiniMax M4", "modalities": {"input": ["text", "image", "video"], "output": ["text"]}},
+      "step-5": {"name": "Step 5", "modalities": {"input": ["text", "image", "video"], "output": ["text"]}},
+      "gemma-4-26b-a4b-it": {"name": "Gemma 4 26B A4B IT", "modalities": {"input": ["text", "image"], "output": ["text"]}},
+      "amazon-ergo-1.0": {"name": "Amazon Ergo 1.0"},
+      "qwen4-max": {"name": "Qwen4 Max", "modalities": {"input": ["text", "image", "video"], "output": ["text"]}},
+      "hy4-flash": {"name": "HY4 Flash", "modalities": {"input": ["text", "image"], "output": ["text"]}},
+      "gemini-4-neon": {"name": "Gemini 4 Neon", "modalities": {"input": ["text", "image", "video", "audio"], "output": ["text"]}},
+      "gemini-4-hydrogen": {"name": "Gemini 4 Hydrogen", "modalities": {"input": ["text", "image", "video", "audio"], "output": ["text"]}},
+      "gemini-4-carbon": {"name": "Gemini 4 Carbon", "modalities": {"input": ["text", "image", "video", "audio"], "output": ["text"]}},
+      "qwen3.8-27b": {"name": "Qwen3.8 27B", "modalities": {"input": ["text", "image", "video"], "output": ["text"]}},
+      "seedream-5.5": {"name": "Seedream 5.5", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}},
+      "gpt-image-2.6-flare": {"name": "GPT Image 2.6 Flare", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}},
+      "gpt-image-2.6-sunburst": {"name": "GPT Image 2.6 Sunburst", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}},
+      "happywan": {"name": "HappyWan", "type": "video", "modalities": {"input": ["text", "image", "video", "audio"], "output": ["video"]}},
+      "seedance-2.5-flash": {"name": "Dreamina Seedance 2.5 Flash", "type": "video", "modalities": {"input": ["text", "image", "video", "audio"], "output": ["video"]}},
+      "seedance-omnihuman-1.5": {"name": "Seedance-OmniHuman-1.5", "type": "video", "modalities": {"input": ["image", "audio", "text"], "output": ["video"]}},
+      "magi-2": {"name": "MAGI-2", "type": "video", "modalities": {"input": ["text", "image", "video", "audio"], "output": ["video", "audio"]}},
+      "kling-4.0": {"name": "Kling 4.0", "type": "video", "modalities": {"input": ["text", "image", "video"], "output": ["video"]}},
+      "qwen3-tts-flash": {"name": "Qwen3-TTS Flash", "type": "speech", "modalities": {"input": ["text"], "output": ["audio"]}},
+      "seed-audio-1.5": {"name": "Seed Audio 1.5", "type": "speech", "modalities": {"input": ["text", "audio", "image", "video"], "output": ["audio"]}}
+    }
   },
   "token8341": {
     "id": "token8341",
@@ -19158,7 +19203,9 @@
     ],
     "doc": "https://tokeneurope.ai/",
     "icon": "tokeneurope.png",
-    "models": {}
+    "models": {
+      "openai/gpt-oss-120b": {"name": "GPT-OSS 120B"}
+    }
   },
   "tokengo": {
     "_existing_only": true,
@@ -19338,7 +19385,31 @@
     "id": "truo",
     "name": "Truo AI",
     "api": "https://ai.truo.cloud/v1",
-    "homepage": "https://truo.ai/"
+    "homepage": "https://truo.ai/",
+    "doc": "https://truo.ai/modelos",
+    "models": {
+      "glm-5.2": {"name": "GLM-5.2"},
+      "minimax-m3": {"name": "MiniMax M3"},
+      "deepseek-v4-flash": {"name": "DeepSeek V4 Flash"},
+      "deepseek-v4-pro": {"name": "DeepSeek V4 Pro"},
+      "gpt-5.6-luna": {"name": "GPT-5.6 Luna"},
+      "gpt-6.2-sol": {"name": "GPT-6.2 Sol"},
+      "claude-sonnet-5-5": {"name": "Claude Sonnet 5.5"},
+      "claude-opus-5-5": {"name": "Claude Opus 5.5"},
+      "gemini-4-argon": {"name": "Gemini 4 Argon"},
+      "jina-embeddings-v5-omni-small": {"name": "Jina Embeddings v5 Omni Small", "type": "embedding"},
+      "jina-reranker-v2-base-multilingual": {"name": "Jina Reranker v2 Base Multilingual", "type": "reranking"},
+      "image-fast": {"name": "Truo image-fast", "type": "image"},
+      "image-standard": {"name": "Truo image-standard", "type": "image"},
+      "image-pro": {"name": "Truo image-pro", "type": "image"},
+      "image-hd": {"name": "Truo image-hd", "type": "image"},
+      "image-edit": {"name": "Truo image-edit", "type": "image"},
+      "image-bg-removal": {"name": "Truo image-bg-removal", "type": "image"},
+      "image-upscale": {"name": "Truo image-upscale", "type": "image"},
+      "voice-v1": {"name": "Truo voice-v1", "type": "speech"},
+      "voice-v3": {"name": "Truo voice-v3", "type": "speech"},
+      "video": {"name": "Truo video", "type": "video"}
+    }
   },
   "trustedrouter": {
     "_existing_only": true,
@@ -19392,7 +19463,12 @@
     "id": "turkdeep",
     "name": "turkdeep",
     "api": "https://api.turkdeep.com/v1",
-    "homepage": "https://turkdeep.com/"
+    "homepage": "https://turkdeep.com/",
+    "doc": "https://platform.turkdeep.com/docs/api",
+    "models": {
+      "qwen3.6-35b-a3b": {"name": "Qwen3.6 35B A3B"},
+      "bge-m3": {"name": "BGE-M3", "type": "embedding"}
+    }
   },
   "twigpine-opengateway": {
     "id": "twigpine-opengateway",
@@ -19507,7 +19583,13 @@
     "id": "ukti",
     "name": "Ukti AI",
     "api": "https://api.uktiai.com",
-    "homepage": "https://uktiai.com/"
+    "homepage": "https://uktiai.com/",
+    "doc": "https://uktiai.com/docs/",
+    "models": {
+      "prakrit:v1": {"name": "Ukti Prakrit v1", "type": "transcription"},
+      "prakrit:v1-realtime": {"name": "Ukti Prakrit v1 Realtime", "type": "transcription"},
+      "birbal:v1": {"name": "Ukti Birbal v1", "type": "speech"}
+    }
   },
   "umans-ai": {
     "_existing_only": true,
@@ -19560,7 +19642,12 @@
     "id": "uncloseai",
     "name": "UncloseAI",
     "api": "https://hermes.ai.unturf.com/v1",
-    "homepage": "https://uncloseai.com"
+    "homepage": "https://uncloseai.com",
+    "doc": "https://uncloseai.com/uncloseai-js.html",
+    "models": {
+      "turboderp/Qwen3.8-27B-exl3": {"name": "Qwen3.8 27B EXL3 (turboderp)"},
+      "tts-1-f5": {"name": "UncloseAI TTS-1 F5", "type": "speech"}
+    }
   },
   "unifically": {
     "id": "unifically",

@@ -12394,11 +12394,153 @@
         "catalog_pricing": false
       }
     ],
-    "doc": "https://naga.ac/",
+    "doc": "https://docs.naga.ac/concepts/pricing",
     "icon": "nagaac.png",
     "models": {
       "deepseek/deepseek-v4.1-flash-1017": {
         "name": "deepseek/deepseek-v4.1-flash-1017"
+      },
+      "meta/muse-ember-1.1:free": {
+        "name": "Muse Ember 1.1",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio",
+            "file"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1048576
+        }
+      },
+      "recursive/flint-v1.1:free": {
+        "name": "Flint 1.1",
+        "limit": {
+          "context": 262144
+        }
+      },
+      "scaledown/toolcall:free": {
+        "name": "Toolcall",
+        "limit": {
+          "context": 1000000
+        }
+      },
+      "fish-audio/s3-pro:free": {
+        "name": "S3 Pro",
+        "type": "speech"
+      },
+      "liquid/lfm-3-1.7b:free": {
+        "name": "LFM3-1.7B",
+        "limit": {
+          "context": 262144
+        }
+      },
+      "nvidia/nemotron-3.5-embed-1b:free": {
+        "name": "Nemotron 3.5 Embed 1B (free)",
+        "type": "embedding",
+        "limit": {
+          "context": 32768
+        }
+      },
+      "nvidia/nemotron-3.5-embed-8b:free": {
+        "name": "Nemotron 3.5 Embed 8B (free)",
+        "type": "embedding",
+        "limit": {
+          "context": 32768
+        }
+      },
+      "nvidia/nemotron-3.5-rerank-8b:free": {
+        "name": "Nemotron 3.5 Rerank 8B (free)",
+        "type": "reranking"
+      },
+      "nvidia/nemotron-3.5-super-vl:free": {
+        "name": "Nemotron 3.5 Super VL",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1000000
+        }
+      },
+      "google/gemini-3.8-flash-lite-tts:free": {
+        "name": "Gemini 3.8 Flash-Lite TTS (Free)",
+        "type": "speech"
+      },
+      "google/gemini-3.8-flash-tts:free": {
+        "name": "Gemini 3.8 Flash TTS (Free)",
+        "type": "speech"
+      },
+      "nvidia/nemotron-3.5-lightning:free": {
+        "name": "Nemotron 3.5 Lightning (free)",
+        "limit": {
+          "context": 1000000
+        }
+      },
+      "fish-audio/s2.1-pro-free:free": {
+        "name": "S2.1 Pro Free (free)",
+        "type": "speech"
+      },
+      "nvidia/nemotron-3-ultra-550b-a55b:free": {
+        "name": "Nemotron 3 Ultra (free)",
+        "limit": {
+          "context": 1000000
+        }
+      },
+      "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
+        "name": "Nemotron 3 Nano Omni",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 256000
+        }
+      },
+      "google/gemma-4-26b-a4b-it:free": {
+        "name": "Gemma 4 26B A4B",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 262144
+        }
+      },
+      "google/gemma-4-31b-it:free": {
+        "name": "Gemma 4 31B",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 262144
+        }
       }
     }
   },
@@ -12712,9 +12854,23 @@
         "auth_required": true
       }
     ],
+    "doc": "https://docs.narilabs.com/models-and-pricing",
     "models": {
       "qwen3-tts": {
-        "name": "Nari Qwen3-TTS"
+        "name": "Nari Qwen3-TTS",
+        "type": "speech"
+      },
+      "qwen3-tts-fast": {
+        "name": "Nari Qwen3-TTS Fast",
+        "type": "speech"
+      },
+      "qwen3-asr": {
+        "name": "Nari Qwen3-ASR",
+        "type": "transcription"
+      },
+      "qwen3-asr-fast": {
+        "name": "Nari Qwen3-ASR Fast",
+        "type": "transcription"
       }
     }
   },
@@ -20803,7 +20959,7 @@
   "nbility": {
     "name": "Nbility",
     "api": "https://api.nbility.ai/v1",
-    "doc": "https://nbility.ai/docs/warp",
+    "doc": "https://nbility.ai/free-api",
     "connections": [
       {
         "protocol": "openai-compatible",
@@ -20813,7 +20969,128 @@
     ],
     "models": {
       "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
-        "name": "NVIDIA Nemotron 3 Nano Omni 30B A3B Reasoning (free)"
+        "name": "NVIDIA Nemotron 3 Nano Omni 30B A3B Reasoning (free)",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 262144
+        }
+      },
+      "google/gemma-4-26b-a4b-it:free": {
+        "name": "Gemma 4 26B A4B IT (free)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 262144
+        }
+      },
+      "google/gemma-4-31b-it:free": {
+        "name": "Gemma 4 31B IT (free)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 262144
+        }
+      },
+      "nvidia/llama-nemotron-embed-vl-1b-v2:free": {
+        "name": "Llama Nemotron Embed VL 1B v2 (free)",
+        "type": "embedding"
+      },
+      "nvidia/llama-nemotron-rerank-vl-1b-v2:free": {
+        "name": "Llama Nemotron Rerank VL 1B v2 (free)",
+        "type": "reranking"
+      },
+      "nvidia/nemotron-3-embed-1b:free": {
+        "name": "Nemotron 3 Embed 1B (free)",
+        "type": "embedding",
+        "limit": {
+          "context": 32768
+        }
+      },
+      "nvidia/nemotron-3-super-120b-a12b:free": {
+        "name": "Nemotron 3 Super 120B A12B (free)",
+        "limit": {
+          "context": 1048576
+        }
+      },
+      "nvidia/nemotron-3-ultra-550b-a55b:free": {
+        "name": "Nemotron 3 Ultra 550B A55B (free)",
+        "limit": {
+          "context": 1048576
+        }
+      },
+      "nvidia/nemotron-3.5-content-safety:free": {
+        "name": "Nemotron 3.5 Content Safety (free)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "nvidia/nemotron-3.5-lightning:free": {
+        "name": "Nemotron 3.5 Lightning (free)",
+        "limit": {
+          "context": 1048576
+        }
+      },
+      "openai/gpt-oss-120b": {
+        "name": "GPT-OSS 120B",
+        "limit": {
+          "context": 131072
+        }
+      },
+      "openai/gpt-oss-20b": {
+        "name": "GPT-OSS 20B"
+      },
+      "qwen/qwen3.8-27b": {
+        "name": "Qwen3.8 27B",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 262144
+        }
+      },
+      "whisper-large-v3": {
+        "name": "Whisper Large V3",
+        "type": "transcription"
+      },
+      "whisper-large-v3-turbo": {
+        "name": "Whisper Large V3 Turbo",
+        "type": "transcription"
       }
     }
   },
@@ -20863,7 +21140,7 @@
     "name": "nabh.cloud",
     "api": "https://api.nabh.cloud/v1",
     "api_key_url": "https://app.nabh.cloud/api-keys",
-    "doc": "https://nabh.cloud/docs/",
+    "doc": "https://nabh.cloud/docs/models/",
     "connections": [
       {
         "protocol": "openai-compatible",
@@ -20873,7 +21150,145 @@
     ],
     "models": {
       "gpt-oss-20b": {
-        "name": "GPT-OSS 20B"
+        "name": "GPT-OSS 20B",
+        "limit": {
+          "context": 131072
+        }
+      },
+      "mistral-small-24b": {
+        "name": "Mistral Small 24B",
+        "limit": {
+          "context": 131072
+        }
+      },
+      "qwen3-6-27b": {
+        "name": "Qwen3.6 27B",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 262144
+        }
+      },
+      "llama-3-70b-instruct": {
+        "name": "Llama 3 70B Instruct",
+        "limit": {
+          "context": 131072
+        }
+      },
+      "medha": {
+        "name": "Medha",
+        "limit": {
+          "context": 262144
+        }
+      },
+      "gemma-4-26b-a4b": {
+        "name": "Gemma 4 26B A4B",
+        "limit": {
+          "context": 262144
+        }
+      },
+      "gpt-oss-120b": {
+        "name": "GPT-OSS 120B",
+        "limit": {
+          "context": 131072
+        }
+      },
+      "qwen2-5-vl-72b": {
+        "name": "Qwen2.5 VL 72B",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 32768
+        }
+      },
+      "qwen3-5-397b": {
+        "name": "Qwen3.5 397B",
+        "limit": {
+          "context": 262144
+        }
+      },
+      "glm-5-2": {
+        "name": "GLM-5.2",
+        "limit": {
+          "context": 1048576
+        }
+      },
+      "deepseek-v4-1-flash": {
+        "name": "DeepSeek V4.1 Flash",
+        "limit": {
+          "context": 1048576
+        }
+      },
+      "deepseek-v4-pro": {
+        "name": "DeepSeek V4 Pro",
+        "limit": {
+          "context": 1048576
+        }
+      },
+      "kimi-k2-7-code": {
+        "name": "Kimi K2.7 Code",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 262144
+        }
+      },
+      "kimi-k3": {
+        "name": "Kimi K3",
+        "limit": {
+          "context": 1048576
+        }
+      },
+      "minimax-m3": {
+        "name": "MiniMax M3",
+        "limit": {
+          "context": 524288
+        }
+      },
+      "bge-multilingual-gemma2": {
+        "name": "BGE Multilingual Gemma2",
+        "type": "embedding"
+      },
+      "qwen3-embedding-8b": {
+        "name": "Qwen3 Embedding 8B",
+        "type": "embedding"
+      },
+      "stable-diffusion-xl": {
+        "name": "Stable Diffusion XL",
+        "type": "image"
+      },
+      "whisper-large-v3": {
+        "name": "Whisper Large V3",
+        "type": "transcription"
+      },
+      "whisper-large-v3-turbo": {
+        "name": "Whisper Large V3 Turbo",
+        "type": "transcription"
+      },
+      "kokoro-tts": {
+        "name": "Kokoro TTS",
+        "type": "speech"
       }
     },
     "homepage": "https://nabh.cloud/"
@@ -22808,7 +23223,127 @@
       }
     ],
     "doc": "https://router.nagoyadigital.com/docs",
-    "homepage": "https://router.nagoyadigital.com/"
+    "homepage": "https://router.nagoyadigital.com/",
+    "models": {
+      "kai-baik": {
+        "name": "Kai Baik",
+        "limit": {
+          "context": 1048576
+        }
+      },
+      "claude-opus-5.5": {
+        "name": "Claude Opus 5.5",
+        "limit": {
+          "context": 1048576
+        }
+      },
+      "claude-sonnet-5.5": {
+        "name": "Claude Sonnet 5.5",
+        "limit": {
+          "context": 1048576
+        }
+      },
+      "glm-5.3": {
+        "name": "GLM-5.3",
+        "limit": {
+          "context": 1048576
+        }
+      },
+      "deepseek-v4.1-flash": {
+        "name": "DeepSeek V4.1 Flash",
+        "limit": {
+          "context": 1048576
+        }
+      },
+      "kimi-k3": {
+        "name": "Kimi K3",
+        "limit": {
+          "context": 262144
+        }
+      },
+      "gpt-6.1-sol": {
+        "name": "GPT-6.1 Sol"
+      },
+      "qwen3.8-max": {
+        "name": "Qwen3.8 Max",
+        "limit": {
+          "context": 1048576
+        }
+      },
+      "grok-4.7": {
+        "name": "Grok 4.7"
+      },
+      "minimax-m3": {
+        "name": "MiniMax M3",
+        "limit": {
+          "context": 1048576
+        }
+      },
+      "nano-banana-pro": {
+        "name": "Nano Banana Pro",
+        "type": "image"
+      },
+      "gpt-image-2.5-flare": {
+        "name": "GPT Image 2.5 Flare",
+        "type": "image"
+      },
+      "seedream-5.5": {
+        "name": "Seedream 5.5",
+        "type": "image"
+      },
+      "flux-3": {
+        "name": "FLUX.3",
+        "type": "image"
+      },
+      "qwen-image-3.0": {
+        "name": "Qwen Image 3.0",
+        "type": "image"
+      },
+      "veo-3.1-fast": {
+        "name": "Veo 3.1 Fast",
+        "type": "video"
+      },
+      "seedance-2.5": {
+        "name": "Seedance 2.5",
+        "type": "video"
+      },
+      "wan-3.0": {
+        "name": "Wan 3.0",
+        "type": "video"
+      },
+      "kling-4": {
+        "name": "Kling 4",
+        "type": "video"
+      },
+      "pixverse-v6-max": {
+        "name": "PixVerse V6 Max",
+        "type": "video"
+      },
+      "elevenlabs-v4": {
+        "name": "ElevenLabs v4",
+        "type": "speech"
+      },
+      "openai-tts": {
+        "name": "OpenAI TTS",
+        "type": "speech"
+      },
+      "text-embedding-3-small": {
+        "name": "Text Embedding 3 Small",
+        "type": "embedding"
+      },
+      "text-embedding-3-large": {
+        "name": "Text Embedding 3 Large",
+        "type": "embedding"
+      },
+      "bge-m3": {
+        "name": "BGE-M3",
+        "type": "embedding"
+      },
+      "bge-reranker-v2-m3": {
+        "name": "BGE Reranker v2 M3",
+        "type": "reranking"
+      }
+    }
   },
   "silico-grove": {
     "id": "silico-grove",

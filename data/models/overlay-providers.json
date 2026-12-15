@@ -18022,9 +18022,14 @@
   "speechify": {
     "id": "speechify",
     "name": "Speechify",
-    "api": "https://api.speechify.ai/v1/audio/speech",
+    "api": "https://api.speechify.ai/v1",
     "homepage": "https://docs.speechify.ai/",
-    "doc": "https://docs.speechify.ai/"
+    "doc": "https://speechify.ai/text-to-speech-api",
+    "models": {
+      "simba-3.5": { "name": "Speechify Simba 3.5", "type": "speech" },
+      "simba-3.2": { "name": "Speechify Simba 3.2", "type": "speech" },
+      "simba-3.0": { "name": "Speechify Simba 3.0", "type": "speech" }
+    }
   },
   "speechmatics": {
     "id": "speechmatics",
@@ -18424,7 +18429,13 @@
     "id": "sunbird",
     "name": "Sunbird AI",
     "api": "https://api.sunbird.ai",
-    "homepage": "https://sunbird.ai"
+    "homepage": "https://sunbird.ai",
+    "doc": "https://api.sunbird.ai/tutorial",
+    "models": {
+      "sunflower-9b": { "name": "Sunbird Sunflower 9B" },
+      "sunflower-14b": { "name": "Sunbird Sunflower 14B" },
+      "sunbird-orpheus-tts": { "name": "Sunbird Orpheus TTS", "type": "speech" }
+    }
   },
   "supertext": {
     "id": "supertext",
@@ -18506,7 +18517,13 @@
     "name": "Sync",
     "api": "https://api.sync.so/v2",
     "homepage": "https://docs.sync.so/",
-    "doc": "https://docs.sync.so/"
+    "doc": "https://sync.so/docs/models/sync-3",
+    "models": {
+      "sync-3": { "name": "Sync 3", "type": "video" },
+      "lipsync-2-pro": { "name": "Sync Lipsync 2 Pro", "type": "video" },
+      "lipsync-2": { "name": "Sync Lipsync 2", "type": "video" },
+      "react-1": { "name": "Sync React 1", "type": "video" }
+    }
   },
   "synthesia": {
     "id": "synthesia",
@@ -18912,7 +18929,21 @@
     "id": "textsynth",
     "name": "TextSynth",
     "api": "https://api.textsynth.com/v1",
-    "homepage": "https://textsynth.com/pricing.html"
+    "homepage": "https://textsynth.com/pricing.html",
+    "doc": "https://www.textsynth.com/documentation.html",
+    "models": {
+      "mistral_7B": { "name": "Mistral 7B", "limit": { "context": 8192 } },
+      "llama3_8B": { "name": "Llama 3 8B", "limit": { "context": 8192 } },
+      "llama3.1_8B_instruct": { "name": "Llama 3.1 8B Instruct", "limit": { "context": 8192 } },
+      "gemma3_27B_it": { "name": "Gemma 3 27B Instruct", "limit": { "context": 131072 } },
+      "llama3.3_70B_instruct": { "name": "Llama 3.3 70B Instruct", "limit": { "context": 8192 } },
+      "gptj_6B": { "name": "GPT-J 6B", "limit": { "context": 2048 } },
+      "madlad400_7B": { "name": "MADLAD400 7B" },
+      "stable_diffusion": { "name": "Stable Diffusion", "type": "image" },
+      "whisper_large_v3": { "name": "Whisper Large v3", "type": "transcription" },
+      "parler_tts_large": { "name": "Parler-TTS v1", "type": "speech" },
+      "bge_large_en_v1.5": { "name": "BGE Large EN v1.5", "type": "embedding" }
+    }
   },
   "thaiaivoice": {
     "id": "thaiaivoice",
@@ -19274,7 +19305,14 @@
     "name": "VAST / Tripo",
     "api": "https://openapi.tripo3d.ai/v3",
     "homepage": "https://platform.tripo3d.ai/docs/introduction",
-    "doc": "https://platform.tripo3d.ai/docs/introduction"
+    "doc": "https://developers.tripo3d.ai/en/docs/models-and-versions",
+    "models": {
+      "v3.5-20261108": { "name": "Tripo H3.5 (Preview)" },
+      "v3.1-20260211": { "name": "Tripo H3.1" },
+      "v3.0-20250812": { "name": "Tripo H3.0" },
+      "P2-20260801": { "name": "Tripo P2" },
+      "P1-20260311": { "name": "Tripo P1" }
+    }
   },
   "trooper": {
     "id": "trooper",

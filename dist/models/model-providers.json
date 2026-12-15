@@ -99940,10 +99940,18 @@
     "id": "hamsa",
     "name": "Hamsa",
     "api": "https://api.tryhamsa.com/v1/jobs/transcribe",
+    "api_key_url": "https://tryhamsa.com/products/media/api/",
+    "doc": "https://tryhamsa.com/products/media/api/",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "hamsa-stt-s4": {
+        "id": "hamsa-stt-s4",
+        "name": "Hamsa-STT-S4",
+        "type": "transcription"
+      }
+    }
   },
   "hanzo": {
     "id": "hanzo",
@@ -100072,12 +100080,48 @@
     "id": "hedra",
     "name": "Hedra",
     "api": "https://api.hedra.com/v3",
-    "api_key_url": "https://www.hedra.com/docs",
-    "doc": "https://www.hedra.com/docs",
+    "api_key_url": "https://www.hedra.com/docs/llms.txt",
+    "doc": "https://www.hedra.com/docs/llms.txt",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "dreamina-31": {
+        "id": "dreamina-31",
+        "name": "Dreamina 3.1",
+        "type": "image"
+      },
+      "elevenlabs-v3": {
+        "id": "elevenlabs-v3",
+        "name": "ElevenLabs V3",
+        "type": "speech"
+      },
+      "flux-3": {
+        "id": "flux-3",
+        "name": "FLUX.3",
+        "type": "video"
+      },
+      "flux2-pro": {
+        "id": "flux2-pro",
+        "name": "Flux.2 [pro]",
+        "type": "image"
+      },
+      "gpt-image-2": {
+        "id": "gpt-image-2",
+        "name": "GPT Image 2",
+        "type": "image"
+      },
+      "happy-horse": {
+        "id": "happy-horse",
+        "name": "Happy Horse",
+        "type": "video"
+      },
+      "vidu-q3": {
+        "id": "vidu-q3",
+        "name": "Vidu Q3",
+        "type": "video"
+      }
+    }
   },
   "helicone": {
     "id": "helicone",
@@ -102367,12 +102411,24 @@
   "heygen": {
     "id": "heygen",
     "name": "HeyGen",
-    "api_key_url": "https://docs.heygen.com/",
-    "doc": "https://docs.heygen.com/",
+    "api": "https://api.heygen.com",
+    "api_key_url": "https://developers.heygen.com/docs/for-ai-agents",
+    "doc": "https://developers.heygen.com/docs/for-ai-agents",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "heygen-avatar-6": {
+        "id": "heygen-avatar-6",
+        "name": "HeyGen Avatar 6",
+        "type": "video"
+      },
+      "heygen-video-1": {
+        "id": "heygen-video-1",
+        "name": "HeyGen Video 1",
+        "type": "video"
+      }
+    }
   },
   "hiapi": {
     "id": "hiapi",
@@ -102427,13 +102483,57 @@
   "hive": {
     "id": "hive",
     "name": "Hive",
-    "api": "https://api.thehive.ai/api/v3",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://api-cdn.thehive.ai/api/v3",
+    "models_url": "https://api-cdn.thehive.ai/api/v3/models",
     "api_key_url": "https://docs.thehive.ai/docs/chat-completions-openai-compatible-llms",
     "doc": "https://docs.thehive.ai/docs/chat-completions-openai-compatible-llms",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api-cdn.thehive.ai/api/v3",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "deepseek-ai/deepseek-v4.1-flash-1017": {
+        "id": "deepseek-ai/deepseek-v4.1-flash-1017",
+        "name": "DeepSeek 4.1 Flash 1017",
+        "limit": {
+          "context": 1000000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "zai-org/glm-5.3-flash": {
+        "id": "zai-org/glm-5.3-flash",
+        "name": "GLM 5.3 Flash",
+        "limit": {
+          "context": 1000000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   },
   "hopper": {
     "id": "hopper",

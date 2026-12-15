@@ -6261,7 +6261,25 @@
     ],
     "doc": "https://gapgpt.app/llms.txt",
     "icon": "gapgpt.png",
-    "models": {}
+    "models": {
+      "gapgpt-deepseek-v4.1-flash": { "name": "gapgpt-deepseek-v4.1-flash" },
+      "deepseek-v4.1-flash": { "name": "deepseek-v4.1-flash" },
+      "deepseek-v4-pro": { "name": "deepseek-v4-pro" },
+      "deepseek-reasoner": { "name": "deepseek-reasoner" },
+      "deepseek-r1": { "name": "deepseek-r1" },
+      "gpt-6-astra": { "name": "gpt-6-astra" },
+      "gpt-6.2-sol": { "name": "gpt-6.2-sol" },
+      "gpt-6.1-sol": { "name": "gpt-6.1-sol" },
+      "gpt-6.1-terra": { "name": "gpt-6.1-terra" },
+      "gpt-6-luna": { "name": "gpt-6-luna" },
+      "gpt-5.6-sol": { "name": "gpt-5.6-sol" },
+      "gpt-5.6-terra": { "name": "gpt-5.6-terra" },
+      "gpt-5.6-luna": { "name": "gpt-5.6-luna" },
+      "text-embedding-3-small": { "name": "text-embedding-3-small", "type": "embedding" },
+      "text-embedding-3-large": { "name": "text-embedding-3-large", "type": "embedding" },
+      "whisper-1": { "name": "whisper-1", "type": "transcription" },
+      "gpt-4o-mini-tts": { "name": "gpt-4o-mini-tts", "type": "speech" }
+    }
   },
   "gapi": {
     "id": "gapi",
@@ -6282,9 +6300,11 @@
         "catalog_pricing": false
       }
     ],
-    "doc": "https://gebai.ca/ar/developers",
+    "doc": "https://gebai.ca/developers",
     "icon": "gebai.png",
-    "models": {}
+    "models": {
+      "geb": { "name": "geb" }
+    }
   },
   "generated-photos-api": {
     "id": "generated-photos-api",
@@ -6408,6 +6428,32 @@
     "api_key_url": "https://console.gmicloud.ai/user-setting/api-keys",
     "doc": "https://docs.gmicloud.ai/inference-engine/api-reference/llm-api-reference",
     "icon": "gmi-cloud.png",
+    "models": {
+      "anthropic/claude-haiku-4.5": { "name": "anthropic/claude-haiku-4.5" },
+      "anthropic/claude-opus-4.7": { "name": "anthropic/claude-opus-4.7" },
+      "anthropic/claude-sonnet-4.6": { "name": "anthropic/claude-sonnet-4.6" },
+      "bytedance/seed-2.0-mini": { "name": "bytedance/seed-2.0-mini" },
+      "deepseek-ai/DeepSeek-V3.2": { "name": "deepseek-ai/DeepSeek-V3.2" },
+      "deepseek-ai/DeepSeek-V4-Flash": { "name": "deepseek-ai/DeepSeek-V4-Flash" },
+      "deepseek-ai/DeepSeek-V4-Pro": { "name": "deepseek-ai/DeepSeek-V4-Pro" },
+      "zai-org/GLM-5.1-FP8": { "name": "zai-org/GLM-5.1-FP8" },
+      "google/gemini-3-flash-preview": { "name": "google/gemini-3-flash-preview" },
+      "google/gemini-3.1-flash-lite-preview": { "name": "google/gemini-3.1-flash-lite-preview" },
+      "google/gemini-3.1-pro-preview": { "name": "google/gemini-3.1-pro-preview" },
+      "google/gemma-4-26b-a4b-it": { "name": "google/gemma-4-26b-a4b-it" },
+      "google/gemma-4-31b-it": { "name": "google/gemma-4-31b-it" },
+      "tencent/hy3-preview": { "name": "tencent/hy3-preview" },
+      "kwaipilot/kat-coder-pro-v2": { "name": "kwaipilot/kat-coder-pro-v2" },
+      "moonshotai/Kimi-K2.6": { "name": "moonshotai/Kimi-K2.6" },
+      "meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP8": { "name": "meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP8" },
+      "MiniMaxAI/MiniMax-M2.7": { "name": "MiniMaxAI/MiniMax-M2.7" },
+      "nvidia/nemotron-3-nano-omni": { "name": "nvidia/nemotron-3-nano-omni" },
+      "openai/gpt-5.5": { "name": "openai/gpt-5.5" },
+      "Qwen/Qwen3.6-Plus": { "name": "Qwen/Qwen3.6-Plus" },
+      "Qwen/Qwen3.7-Max": { "name": "Qwen/Qwen3.7-Max" },
+      "XiaomiMiMo/MiMo-V2.5-Pro": { "name": "XiaomiMiMo/MiMo-V2.5-Pro" },
+      "Qwen/Qwen3.5-397B-A17B": { "name": "Qwen/Qwen3.5-397B-A17B" }
+    },
     "aliases": [
       "gmi-cloud"
     ]
@@ -6523,7 +6569,11 @@
     "api_key_url": "https://gonkarouter.io/dashboard",
     "doc": "https://gonkarouter.io/docs",
     "icon": "gonkarouter.ico",
-    "models": {}
+    "models": {
+      "zai-org/GLM-5.3-Flash": { "name": "zai-org/GLM-5.3-Flash" },
+      "deepseek-ai/DeepSeek-V4-Flash-0731": { "name": "deepseek-ai/DeepSeek-V4-Flash-0731" },
+      "MiniMaxAI/MiniMax-M2.7": { "name": "MiniMaxAI/MiniMax-M2.7" }
+    }
   },
   "google": {
     "_existing_only": true,

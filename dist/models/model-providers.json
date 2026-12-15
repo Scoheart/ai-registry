@@ -278501,10 +278501,18 @@
     "id": "vakyam",
     "name": "Vakyam AI",
     "api": "https://api.vakyam.ai",
+    "api_key_url": "https://docs.vakyam.ai/concepts/voices-and-languages",
+    "doc": "https://docs.vakyam.ai/concepts/voices-and-languages",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "raaga-v1": {
+        "id": "raaga-v1",
+        "name": "Raaga v1",
+        "type": "speech"
+      }
+    }
   },
   "vambo": {
     "id": "vambo",
@@ -282636,10 +282644,23 @@
     "id": "verbatik",
     "name": "Verbatik",
     "api": "https://app.verbatik.com/api/v1",
+    "api_key_url": "https://docs.verbatik.com/docs/api/text-to-speech",
+    "doc": "https://docs.verbatik.com/docs/api/text-to-speech",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "fal-ai/minimax/speech-2.8-turbo": {
+        "id": "fal-ai/minimax/speech-2.8-turbo",
+        "name": "Speech Cloning (MiniMax Speech 2.8 Turbo)",
+        "type": "speech"
+      },
+      "verbatik/speech-lite": {
+        "id": "verbatik/speech-lite",
+        "name": "Speech Lite",
+        "type": "speech"
+      }
+    }
   },
   "vercel": {
     "id": "vercel",
@@ -293745,10 +293766,28 @@
     "id": "vgenv",
     "name": "vgenv",
     "api": "https://api.vgenv.com",
+    "api_key_url": "https://vgenv.com/developers/docs",
+    "doc": "https://vgenv.com/developers/docs",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "base": {
+        "id": "base",
+        "name": "Base",
+        "type": "video"
+      },
+      "cinematic": {
+        "id": "cinematic",
+        "name": "Cinematic",
+        "type": "video"
+      },
+      "origin": {
+        "id": "origin",
+        "name": "Origin",
+        "type": "video"
+      }
+    }
   },
   "viettel": {
     "id": "viettel",
@@ -295201,45 +295240,187 @@
   "vocametrix": {
     "id": "vocametrix",
     "name": "Vocametrix",
+    "api": "https://platform.vocametrix.com",
+    "api_key_url": "https://www.vocametrix.com/api-docs.txt",
+    "doc": "https://www.vocametrix.com/api-docs.txt",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "logatome-adultes-champion": {
+        "id": "logatome-adultes-champion",
+        "name": "Logatome Adultes Champion",
+        "type": "decision"
+      },
+      "logatome-enfants-champion": {
+        "id": "logatome-enfants-champion",
+        "name": "Logatome Enfants Champion",
+        "type": "decision"
+      }
+    }
   },
   "voiceai": {
     "id": "voiceai",
     "name": "Voice.ai",
     "api": "https://dev.voice.ai/api/v1",
+    "api_key_url": "https://voice.ai/docs/guides/voice-agents/configuration",
+    "doc": "https://voice.ai/docs/guides/voice-agents/configuration",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "voiceai-tts-lite-v1-2026-04-15": {
+        "id": "voiceai-tts-lite-v1-2026-04-15",
+        "name": "VoiceAI tts lite v1 2026 04 15",
+        "type": "speech"
+      },
+      "voiceai-tts-lite-v1-latest": {
+        "id": "voiceai-tts-lite-v1-latest",
+        "name": "VoiceAI tts lite v1 latest",
+        "type": "speech"
+      },
+      "voiceai-tts-multilingual-v1-2026-02-10": {
+        "id": "voiceai-tts-multilingual-v1-2026-02-10",
+        "name": "VoiceAI tts multilingual v1 2026 02 10",
+        "type": "speech"
+      },
+      "voiceai-tts-multilingual-v1-latest": {
+        "id": "voiceai-tts-multilingual-v1-latest",
+        "name": "VoiceAI tts multilingual v1 latest",
+        "type": "speech"
+      },
+      "voiceai-tts-v1-2026-02-10": {
+        "id": "voiceai-tts-v1-2026-02-10",
+        "name": "VoiceAI tts v1 2026 02 10",
+        "type": "speech"
+      },
+      "voiceai-tts-v1-latest": {
+        "id": "voiceai-tts-v1-latest",
+        "name": "VoiceAI tts v1 latest",
+        "type": "speech"
+      }
+    }
   },
   "voicegain": {
     "id": "voicegain",
     "name": "Voicegain",
     "api": "https://api.voicegain.ai/v1",
+    "api_key_url": "https://www.voicegain.ai/developers",
+    "doc": "https://www.voicegain.ai/developers",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "VoiceGain-omega": {
+        "id": "VoiceGain-omega",
+        "name": "Omega",
+        "type": "transcription"
+      },
+      "kappa": {
+        "id": "kappa",
+        "name": "Kappa",
+        "type": "transcription"
+      }
+    }
   },
   "voicelab-uz": {
     "id": "voicelab-uz",
     "name": "VoiceLab Uzbekistan",
     "api": "https://api.voicelab.uz",
+    "api_key_url": "https://docs.voicelab.uz/api/llm",
+    "doc": "https://docs.voicelab.uz/api/llm",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "aisha-gemma-4": {
+        "id": "aisha-gemma-4",
+        "name": "Gemma 4 (31B)",
+        "limit": {
+          "context": 262144
+        },
+        "type": "text",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "aisha-halo": {
+        "id": "aisha-halo",
+        "name": "Aisha Halo",
+        "limit": {
+          "context": 1048576
+        },
+        "type": "text",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "aisha-muon": {
+        "id": "aisha-muon",
+        "name": "Aisha Muon",
+        "limit": {
+          "context": 1000000
+        },
+        "type": "text"
+      },
+      "aisha-orbit": {
+        "id": "aisha-orbit",
+        "name": "Aisha Orbit",
+        "limit": {
+          "context": 1048576
+        },
+        "type": "text"
+      },
+      "lison": {
+        "id": "lison",
+        "name": "Lison v1",
+        "type": "speech"
+      },
+      "lison-v2": {
+        "id": "lison-v2",
+        "name": "Lison v2",
+        "type": "speech"
+      },
+      "lison-v2-live": {
+        "id": "lison-v2-live",
+        "name": "Lison v2 Live",
+        "type": "speech"
+      }
+    }
   },
   "voicemaker": {
     "id": "voicemaker",
     "name": "Voicemaker",
+    "api": "https://developer.voicemaker.in",
+    "api_key_url": "https://developer.voicemaker.in/apidocs/speech-to-text-api",
+    "doc": "https://developer.voicemaker.in/apidocs/speech-to-text-api",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "stt-flagship-realtime": {
+        "id": "stt-flagship-realtime",
+        "name": "Flagship Realtime",
+        "type": "transcription"
+      },
+      "stt-flagship-v1": {
+        "id": "stt-flagship-v1",
+        "name": "Flagship V1",
+        "type": "transcription"
+      }
+    }
   },
   "voicerss": {
     "id": "voicerss",
@@ -296436,10 +296617,53 @@
     "id": "voyslity",
     "name": "VoysLity",
     "api": "https://api.voyslity.com",
+    "api_key_url": "https://voyslity.com/api-entegrasyonu",
+    "doc": "https://voyslity.com/api-entegrasyonu",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "eleven_english_sts_v2": {
+        "id": "eleven_english_sts_v2",
+        "name": "Eleven English STS v2",
+        "type": "speech"
+      },
+      "eleven_flash_v2_5": {
+        "id": "eleven_flash_v2_5",
+        "name": "Eleven Flash v2.5",
+        "type": "speech"
+      },
+      "eleven_multilingual_sts_v2": {
+        "id": "eleven_multilingual_sts_v2",
+        "name": "Eleven Multilingual STS v2",
+        "type": "speech"
+      },
+      "eleven_multilingual_v2": {
+        "id": "eleven_multilingual_v2",
+        "name": "Eleven Multilingual v2",
+        "type": "speech"
+      },
+      "eleven_turbo_v2_5": {
+        "id": "eleven_turbo_v2_5",
+        "name": "Eleven Turbo v2.5",
+        "type": "speech"
+      },
+      "eleven_v3": {
+        "id": "eleven_v3",
+        "name": "Eleven v3",
+        "type": "speech"
+      },
+      "eleven_v4": {
+        "id": "eleven_v4",
+        "name": "Eleven v4",
+        "type": "speech"
+      },
+      "eleven_v4_turbo": {
+        "id": "eleven_v4_turbo",
+        "name": "Eleven v4 Turbo",
+        "type": "speech"
+      }
+    }
   },
   "vsegpt": {
     "id": "vsegpt",
@@ -298553,10 +298777,33 @@
     "id": "waven",
     "name": "Waven.ai",
     "api": "https://waven.ai/api/v1",
+    "api_key_url": "https://waven.ai/docs",
+    "doc": "https://waven.ai/docs",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "chatterbox": {
+        "id": "chatterbox",
+        "name": "Chatterbox",
+        "type": "speech"
+      },
+      "kokoro": {
+        "id": "kokoro",
+        "name": "Kokoro",
+        "type": "speech"
+      },
+      "parakeet": {
+        "id": "parakeet",
+        "name": "Parakeet",
+        "type": "transcription"
+      },
+      "voxtral": {
+        "id": "voxtral",
+        "name": "Voxtral (Cohere Transcribe 2)",
+        "type": "transcription"
+      }
+    }
   },
   "wavespeed": {
     "id": "wavespeed",
@@ -298656,10 +298903,34 @@
     "id": "webwright",
     "name": "WebWright",
     "api": "https://webwright.ai/v1",
+    "api_key_url": "https://webwright.ai/v1",
+    "doc": "https://webwright.ai/v1",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "whisper-large-v3-turbo": {
+        "id": "whisper-large-v3-turbo",
+        "name": "Whisper Large v3 Turbo",
+        "type": "transcription"
+      },
+      "wren-r1": {
+        "id": "wren-r1",
+        "name": "Wren R1",
+        "limit": {
+          "context": 200000
+        },
+        "type": "text"
+      },
+      "wren-r1-fast": {
+        "id": "wren-r1-fast",
+        "name": "Wren R1 Fast",
+        "limit": {
+          "context": 200000
+        },
+        "type": "text"
+      }
+    }
   },
   "wellsaid": {
     "id": "wellsaid",
@@ -298669,7 +298940,18 @@
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "caruso": {
+        "id": "caruso",
+        "name": "Caruso",
+        "type": "speech"
+      },
+      "legacy": {
+        "id": "legacy",
+        "name": "Legacy",
+        "type": "speech"
+      }
+    }
   },
   "whatstoken": {
     "id": "whatstoken",
@@ -298691,7 +298973,78 @@
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "doubao-seed-audio-1-5-261128": {
+        "id": "doubao-seed-audio-1-5-261128",
+        "name": "Seed Audio 1.5",
+        "type": "speech"
+      },
+      "doubao-seed-tts-3.0": {
+        "id": "doubao-seed-tts-3.0",
+        "name": "Seed TTS 3.0",
+        "type": "speech"
+      },
+      "doubao-seedance-2-0-260128": {
+        "id": "doubao-seedance-2-0-260128",
+        "name": "Seedance 2.0",
+        "type": "video"
+      },
+      "doubao-seedance-2-0-fast-260128": {
+        "id": "doubao-seedance-2-0-fast-260128",
+        "name": "Seedance 2.0 Fast",
+        "type": "video"
+      },
+      "doubao-seedance-2-0-mini-260615": {
+        "id": "doubao-seedance-2-0-mini-260615",
+        "name": "Seedance 2.0 Mini",
+        "type": "video"
+      },
+      "doubao-seedance-2-5-260628": {
+        "id": "doubao-seedance-2-5-260628",
+        "name": "Seedance 2.5",
+        "type": "video"
+      },
+      "doubao-seedream-5-0-260128": {
+        "id": "doubao-seedream-5-0-260128",
+        "name": "Seedream 5.0 Lite",
+        "type": "image"
+      },
+      "doubao-seedream-5-0-flash-260915": {
+        "id": "doubao-seedream-5-0-flash-260915",
+        "name": "Seedream 5.0 Flash",
+        "type": "image"
+      },
+      "doubao-seedream-5-0-pro-260628": {
+        "id": "doubao-seedream-5-0-pro-260628",
+        "name": "Seedream 5.0 Pro",
+        "type": "image"
+      },
+      "qwen-audio-3.1-tts-flash": {
+        "id": "qwen-audio-3.1-tts-flash",
+        "name": "Qwen Audio 3.1 TTS Flash",
+        "type": "speech"
+      },
+      "qwen-audio-3.1-tts-next": {
+        "id": "qwen-audio-3.1-tts-next",
+        "name": "Qwen Audio 3.1 TTS Next",
+        "type": "speech"
+      },
+      "qwen-audio-3.1-tts-plus": {
+        "id": "qwen-audio-3.1-tts-plus",
+        "name": "Qwen Audio 3.1 TTS Plus",
+        "type": "speech"
+      },
+      "seed-audio-1.0": {
+        "id": "seed-audio-1.0",
+        "name": "Seed Audio 1.0",
+        "type": "speech"
+      },
+      "seed-tts-2.0": {
+        "id": "seed-tts-2.0",
+        "name": "Seed TTS 2.0",
+        "type": "speech"
+      }
+    }
   },
   "wiozen": {
     "id": "wiozen",
@@ -298948,27 +299301,165 @@
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "anthropic/claude-fable-5-1": {
+        "id": "anthropic/claude-fable-5-1",
+        "name": "claude-fable-5-1",
+        "limit": {
+          "context": 1000000
+        },
+        "type": "text"
+      },
+      "anthropic/claude-fable-5-2": {
+        "id": "anthropic/claude-fable-5-2",
+        "name": "claude-fable-5-2",
+        "limit": {
+          "context": 1000000
+        },
+        "type": "text"
+      },
+      "anthropic/claude-haiku-5-5": {
+        "id": "anthropic/claude-haiku-5-5",
+        "name": "claude-haiku-5-5",
+        "limit": {
+          "context": 1000000
+        },
+        "type": "text"
+      },
+      "anthropic/claude-opus-4-6": {
+        "id": "anthropic/claude-opus-4-6",
+        "name": "claude-opus-4-6",
+        "limit": {
+          "context": 1000000
+        },
+        "type": "text"
+      },
+      "anthropic/claude-opus-4-7": {
+        "id": "anthropic/claude-opus-4-7",
+        "name": "claude-opus-4-7",
+        "limit": {
+          "context": 1000000
+        },
+        "type": "text"
+      },
+      "anthropic/claude-opus-4-8": {
+        "id": "anthropic/claude-opus-4-8",
+        "name": "claude-opus-4-8",
+        "limit": {
+          "context": 1000000
+        },
+        "type": "text"
+      },
+      "anthropic/claude-opus-5": {
+        "id": "anthropic/claude-opus-5",
+        "name": "claude-opus-5",
+        "limit": {
+          "context": 1000000
+        },
+        "type": "text"
+      },
+      "anthropic/claude-opus-5-5": {
+        "id": "anthropic/claude-opus-5-5",
+        "name": "claude-opus-5-5",
+        "limit": {
+          "context": 1000000
+        },
+        "type": "text"
+      },
+      "anthropic/claude-sonnet-5-5": {
+        "id": "anthropic/claude-sonnet-5-5",
+        "name": "claude-sonnet-5-5",
+        "limit": {
+          "context": 1000000
+        },
+        "type": "text"
+      },
+      "openai/gpt-6-luna": {
+        "id": "openai/gpt-6-luna",
+        "name": "gpt-6-luna",
+        "limit": {
+          "context": 1000000
+        },
+        "type": "text"
+      },
+      "openai/gpt-6.1-terra": {
+        "id": "openai/gpt-6.1-terra",
+        "name": "gpt-6.1-terra",
+        "limit": {
+          "context": 1000000
+        },
+        "type": "text"
+      },
+      "openai/gpt-6.2-astra": {
+        "id": "openai/gpt-6.2-astra",
+        "name": "gpt-6.2-astra",
+        "limit": {
+          "context": 1000000
+        },
+        "type": "text"
+      },
+      "openai/gpt-6.2-sol": {
+        "id": "openai/gpt-6.2-sol",
+        "name": "gpt-6.2-sol",
+        "limit": {
+          "context": 1000000
+        },
+        "type": "text"
+      },
+      "openai/text-embedding-3-small": {
+        "id": "openai/text-embedding-3-small",
+        "name": "text-embedding-3-small",
+        "type": "embedding"
+      }
+    }
   },
   "worldlabs": {
     "id": "worldlabs",
     "name": "World Labs",
     "api": "https://api.worldlabs.ai/marble/v1",
-    "api_key_url": "https://docs.worldlabs.ai/",
-    "doc": "https://docs.worldlabs.ai/",
+    "api_key_url": "https://docs.worldlabs.ai/api/models",
+    "doc": "https://docs.worldlabs.ai/api/models",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "marble-1.0": {
+        "id": "marble-1.0",
+        "name": "Marble 1.0"
+      },
+      "marble-1.0-draft": {
+        "id": "marble-1.0-draft",
+        "name": "Marble 1.0 Draft"
+      },
+      "marble-1.1": {
+        "id": "marble-1.1",
+        "name": "Marble 1.1"
+      },
+      "marble-1.1-plus": {
+        "id": "marble-1.1-plus",
+        "name": "Marble 1.1 Plus"
+      }
+    }
   },
   "writer": {
     "id": "writer",
     "name": "Writer",
     "api": "https://api.writer.com/v1/chat",
+    "api_key_url": "https://dev.writer.com/home/models",
+    "doc": "https://dev.writer.com/home/models",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "palmyra-x6": {
+        "id": "palmyra-x6",
+        "name": "Palmyra X6",
+        "limit": {
+          "context": 1000000
+        },
+        "type": "text"
+      }
+    }
   },
   "xai": {
     "id": "xai",

@@ -159885,12 +159885,34 @@
   "menavoice": {
     "id": "menavoice",
     "name": "MenaVoice",
-    "api_key_url": "https://docs.menavoice.ai/features/speech-to-text",
-    "doc": "https://docs.menavoice.ai/features/speech-to-text",
+    "api": "https://api.menavoice.ai/api",
+    "api_key_url": "https://docs.menavoice.ai/features/text-to-speech",
+    "doc": "https://docs.menavoice.ai/features/text-to-speech",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "clone": {
+        "id": "clone",
+        "name": "MenaVoice Clone",
+        "type": "speech"
+      },
+      "flash": {
+        "id": "flash",
+        "name": "MenaVoice 1v",
+        "type": "speech"
+      },
+      "pro": {
+        "id": "pro",
+        "name": "MenaVoice 1.5",
+        "type": "speech"
+      },
+      "v2": {
+        "id": "v2",
+        "name": "MenaVoice 2",
+        "type": "speech"
+      }
+    }
   },
   "meragpt": {
     "id": "meragpt",
@@ -165789,12 +165811,42 @@
   "meshy": {
     "id": "meshy",
     "name": "Meshy",
-    "api_key_url": "https://docs.meshy.ai/",
-    "doc": "https://docs.meshy.ai/",
+    "api": "https://api.meshy.ai/openapi/v2",
+    "api_key_url": "https://docs.meshy.ai/en/api/v2/text-to-3d",
+    "doc": "https://docs.meshy.ai/en/api/v2/text-to-3d",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "meshy-6": {
+        "id": "meshy-6",
+        "name": "Meshy 6"
+      },
+      "meshy-6-lite": {
+        "id": "meshy-6-lite",
+        "name": "Meshy 6 Lite"
+      },
+      "meshy-7.1": {
+        "id": "meshy-7.1",
+        "name": "Meshy 7.1"
+      },
+      "meshy-7.5": {
+        "id": "meshy-7.5",
+        "name": "Meshy 7.5"
+      },
+      "meshy-t2": {
+        "id": "meshy-t2",
+        "name": "Meshy T2"
+      },
+      "meshy-t2.5": {
+        "id": "meshy-t2.5",
+        "name": "Meshy T2.5"
+      },
+      "meshy-t3-preview": {
+        "id": "meshy-t3-preview",
+        "name": "Meshy T3 Preview"
+      }
+    }
   },
   "meta": {
     "id": "meta",
@@ -191503,12 +191555,28 @@
     "id": "neosapience",
     "name": "Neosapience / Typecast",
     "api": "https://api.typecast.ai/v1/text-to-speech",
-    "api_key_url": "https://typecast.ai/docs",
-    "doc": "https://typecast.ai/docs",
+    "api_key_url": "https://typecast.ai/docs/api-reference/text-to-speech/text-to-speech",
+    "doc": "https://typecast.ai/docs/api-reference/text-to-speech/text-to-speech",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "ssfm-v21": {
+        "id": "ssfm-v21",
+        "name": "SSFM 2.1",
+        "type": "speech"
+      },
+      "ssfm-v30": {
+        "id": "ssfm-v30",
+        "name": "SSFM 3.0",
+        "type": "speech"
+      },
+      "ssfm-v31": {
+        "id": "ssfm-v31",
+        "name": "SSFM 3.1",
+        "type": "speech"
+      }
+    }
   },
   "neosmith": {
     "id": "neosmith",
@@ -192888,7 +192956,20 @@
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "Hermes-4-405B": {
+        "id": "Hermes-4-405B",
+        "name": "Hermes 4 405B"
+      },
+      "Hermes-4-70B": {
+        "id": "Hermes-4-70B",
+        "name": "Hermes 4 70B"
+      },
+      "Hermes-4.3-36B": {
+        "id": "Hermes-4.3-36B",
+        "name": "Hermes 4.3 36B"
+      }
+    }
   },
   "nova": {
     "id": "nova",

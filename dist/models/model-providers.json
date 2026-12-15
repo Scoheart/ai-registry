@@ -134902,13 +134902,40 @@
   "lemonfox": {
     "id": "lemonfox",
     "name": "Lemonfox AI",
+    "npm": "@ai-sdk/openai-compatible",
     "api": "https://api.lemonfox.ai/v1",
+    "models_url": "https://api.lemonfox.ai/v1/models",
     "api_key_url": "https://www.lemonfox.ai/apis/chat",
     "doc": "https://www.lemonfox.ai/apis/chat",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.lemonfox.ai/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "deepseek-v4-flash": {
+        "id": "deepseek-v4-flash",
+        "name": "DeepSeek V4 Flash",
+        "limit": {
+          "context": 1000000
+        }
+      },
+      "mimo-v2.5-pro": {
+        "id": "mimo-v2.5-pro",
+        "name": "MiMo V2.5 Pro"
+      },
+      "whisper-large-v3": {
+        "id": "whisper-large-v3",
+        "name": "Whisper Large V3",
+        "type": "transcription"
+      }
+    }
   },
   "lesan": {
     "id": "lesan",
@@ -135391,7 +135418,139 @@
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "d1.2": {
+        "id": "d1.2",
+        "name": "d1.2",
+        "limit": {
+          "context": 65536
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "d1.2-ultra": {
+        "id": "d1.2-ultra",
+        "name": "d1.2 Ultra",
+        "limit": {
+          "context": 65536
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "d1.3": {
+        "id": "d1.3",
+        "name": "d1.3",
+        "limit": {
+          "context": 65536
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "d1.3-ultra": {
+        "id": "d1.3-ultra",
+        "name": "d1.3 Ultra",
+        "limit": {
+          "context": 65536
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "lfm2.5-24b-a2b": {
+        "id": "lfm2.5-24b-a2b",
+        "name": "LFM2.5 24B A2B",
+        "limit": {
+          "context": 131072
+        }
+      },
+      "lfm3-1.7b": {
+        "id": "lfm3-1.7b",
+        "name": "LFM3 1.7B",
+        "limit": {
+          "context": 262144
+        }
+      },
+      "lfm3-audio-2b": {
+        "id": "lfm3-audio-2b",
+        "name": "LFM3 Audio 2B",
+        "modalities": {
+          "input": [
+            "text",
+            "audio"
+          ],
+          "output": [
+            "text",
+            "speech"
+          ]
+        }
+      },
+      "lfm3-omni-2b": {
+        "id": "lfm3-omni-2b",
+        "name": "LFM3 Omni 2B",
+        "modalities": {
+          "input": [
+            "text",
+            "audio",
+            "image"
+          ],
+          "output": [
+            "text",
+            "speech"
+          ]
+        }
+      },
+      "lfm3-vl-2b": {
+        "id": "lfm3-vl-2b",
+        "name": "LFM3 VL 2B",
+        "limit": {
+          "context": 128000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   },
   "listenai": {
     "id": "listenai",
@@ -135660,7 +135819,97 @@
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "Inkling-Small": {
+        "id": "Inkling-Small",
+        "name": "Inkling Small",
+        "limit": {
+          "context": 512000
+        }
+      },
+      "Qwen3.8-Flash": {
+        "id": "Qwen3.8-Flash",
+        "name": "Qwen3.8 Flash",
+        "limit": {
+          "context": 976000
+        }
+      },
+      "Voxtral-Mini-3B-2507": {
+        "id": "Voxtral-Mini-3B-2507",
+        "name": "Voxtral Mini 3B 2507",
+        "type": "transcription"
+      },
+      "Voxtral-Small-24B-2507": {
+        "id": "Voxtral-Small-24B-2507",
+        "name": "Voxtral Small 24B 2507",
+        "type": "transcription"
+      },
+      "XiaomiMiMo/MiMo-V2.6-Flash": {
+        "id": "XiaomiMiMo/MiMo-V2.6-Flash",
+        "name": "MiMo V2.6 Flash",
+        "limit": {
+          "context": 1024000
+        }
+      },
+      "chroma-v.46-flash": {
+        "id": "chroma-v.46-flash",
+        "name": "Chroma v.46 Flash",
+        "type": "image"
+      },
+      "deepseek-v4.1-flash": {
+        "id": "deepseek-v4.1-flash",
+        "name": "DeepSeek V4.1 Flash",
+        "limit": {
+          "context": 1048576
+        }
+      },
+      "flux-2-pro": {
+        "id": "flux-2-pro",
+        "name": "FLUX.2 Pro",
+        "type": "image"
+      },
+      "gemma4:31b": {
+        "id": "gemma4:31b",
+        "name": "Gemma 4 31B"
+      },
+      "gpt-oss:20b": {
+        "id": "gpt-oss:20b",
+        "name": "GPT-OSS 20B"
+      },
+      "kling-v3-standard-image-to-video": {
+        "id": "kling-v3-standard-image-to-video",
+        "name": "Kling V3 Standard Image to Video",
+        "type": "video"
+      },
+      "minimax-h3-max-image-to-video": {
+        "id": "minimax-h3-max-image-to-video",
+        "name": "MiniMax H3 Max Image to Video",
+        "type": "video"
+      },
+      "minimax-m2.7": {
+        "id": "minimax-m2.7",
+        "name": "MiniMax M2.7"
+      },
+      "mistral-Nemo-Instruct-2407": {
+        "id": "mistral-Nemo-Instruct-2407",
+        "name": "Mistral Nemo Instruct 2407"
+      },
+      "whisper-large-v3": {
+        "id": "whisper-large-v3",
+        "name": "Whisper Large V3",
+        "type": "transcription"
+      },
+      "whisper-large-v3-turbo": {
+        "id": "whisper-large-v3-turbo",
+        "name": "Whisper Large V3 Turbo",
+        "type": "transcription"
+      },
+      "z-image-turbo": {
+        "id": "z-image-turbo",
+        "name": "Z-Image Turbo",
+        "type": "image"
+      }
+    }
   },
   "llmbase": {
     "id": "llmbase",

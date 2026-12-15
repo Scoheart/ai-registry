@@ -59469,6 +59469,30 @@
           ]
         }
       },
+      "deepseek-v4.1-flash-1214": {
+        "id": "deepseek-v4.1-flash-1214",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "limit": {
+          "context": 1048576,
+          "output": 64000
+        },
+        "cost": {
+          "input": 0.336,
+          "output": 1.348,
+          "cache_read": 0.067
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "devstral-2512": {
         "id": "devstral-2512",
         "name": "Devstral 2",
@@ -59483,6 +59507,29 @@
         },
         "tool_call": true,
         "reasoning": false,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "ergo": {
+        "id": "ergo",
+        "name": "Ergo 1.0",
+        "limit": {
+          "context": 1048576,
+          "output": 131072
+        },
+        "cost": {
+          "input": 1.02,
+          "output": 3.062,
+          "cache_read": 0.03
+        },
+        "tool_call": true,
+        "reasoning": true,
         "modalities": {
           "input": [
             "text"
@@ -87979,6 +88026,30 @@
           ]
         }
       },
+      "accounts/fireworks/models/deepseek-v4p1-flash-1214": {
+        "id": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "limit": {
+          "context": 1048576,
+          "output": 384000
+        },
+        "cost": {
+          "input": 0.15,
+          "output": 0.6,
+          "cache_read": 0.003
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "accounts/fireworks/models/ember-1": {
         "id": "accounts/fireworks/models/ember-1",
         "name": "Ember-1",
@@ -88541,6 +88612,54 @@
           "input": 0.225,
           "output": 0.9,
           "cache_read": 0.0045
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "accounts/fireworks/routers/deepseek-v4p1-flash-1214-ultrafast": {
+        "id": "accounts/fireworks/routers/deepseek-v4p1-flash-1214-ultrafast",
+        "name": "DeepSeek V4.1 Flash 1214 Ultra-fast",
+        "limit": {
+          "context": 1048576,
+          "output": 384000
+        },
+        "cost": {
+          "input": 0.375,
+          "output": 1.5,
+          "cache_read": 0.0075
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "accounts/fireworks/routers/deepseek-v4p1-flash-1214-us": {
+        "id": "accounts/fireworks/routers/deepseek-v4p1-flash-1214-us",
+        "name": "DeepSeek V4.1 Flash 1214 (US)",
+        "limit": {
+          "context": 1048576,
+          "output": 384000
+        },
+        "cost": {
+          "input": 0.1875,
+          "output": 0.75,
+          "cache_read": 0.00375
         },
         "tool_call": true,
         "reasoning": true,
@@ -200466,6 +200585,30 @@
           ]
         }
       },
+      "deepseek-v4.1-flash:1214": {
+        "id": "deepseek-v4.1-flash:1214",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "limit": {
+          "context": 1048576,
+          "output": 384000
+        },
+        "cost": {
+          "input": 0.15,
+          "output": 0.6,
+          "cache_read": 0.003
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "ergo": {
         "id": "ergo",
         "name": "Ergo 1.0",
@@ -227674,10 +227817,73 @@
     "id": "paxa",
     "name": "Paxa Labs",
     "api": "https://api.paxalabs.com/v1",
+    "api_key_url": "https://paxalabs.com/models",
+    "doc": "https://paxalabs.com/models",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "paxa-doc-extract-v1": {
+        "id": "paxa-doc-extract-v1",
+        "name": "Paxa Document Extraction",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "paxa-ocr-lite-v1": {
+        "id": "paxa-ocr-lite-v1",
+        "name": "Paxa OCR Lite",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "paxa-stt-lite-realtime-v1-preview": {
+        "id": "paxa-stt-lite-realtime-v1-preview",
+        "name": "Paxa STT Lite Realtime",
+        "type": "transcription"
+      },
+      "paxa-stt-lite-v1-preview": {
+        "id": "paxa-stt-lite-v1-preview",
+        "name": "Paxa STT Lite",
+        "type": "transcription"
+      },
+      "paxa-transcribe-v1": {
+        "id": "paxa-transcribe-v1",
+        "name": "Paxa Transcribe Purr",
+        "type": "transcription"
+      },
+      "paxa-transcribe-v1-streaming": {
+        "id": "paxa-transcribe-v1-streaming",
+        "name": "Paxa Transcribe Streaming Purr",
+        "type": "transcription"
+      },
+      "paxa-translation-lite-v1": {
+        "id": "paxa-translation-lite-v1",
+        "name": "Paxa Translate Lite"
+      },
+      "paxa-tts-flash-v1": {
+        "id": "paxa-tts-flash-v1",
+        "name": "Paxa TTS Flash",
+        "type": "speech"
+      },
+      "paxa-tts-flash-v2": {
+        "id": "paxa-tts-flash-v2",
+        "name": "Paxa TTS Flash v2 Pixie",
+        "type": "speech"
+      }
+    }
   },
   "pearl-research": {
     "id": "pearl-research",
@@ -230201,13 +230407,29 @@
   "phonetico": {
     "id": "phonetico",
     "name": "Phonetico",
-    "api": "https://api.phonetico.ai/v1/asr",
+    "api": "https://api.phonetico.ai/v1",
     "api_key_url": "https://developers.phonetico.ai/docs/api-reference",
     "doc": "https://developers.phonetico.ai/docs/api-reference",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "phonetico-speak-1": {
+        "id": "phonetico-speak-1",
+        "name": "Speak 1",
+        "type": "speech"
+      },
+      "phonetico-speak-2": {
+        "id": "phonetico-speak-2",
+        "name": "Speak 2",
+        "type": "speech"
+      },
+      "phonetico-transcribe-1": {
+        "id": "phonetico-transcribe-1",
+        "name": "Transcribe 1",
+        "type": "transcription"
+      }
+    }
   },
   "photoroom": {
     "id": "photoroom",
@@ -230222,11 +230444,72 @@
   "piapi-ai": {
     "id": "piapi-ai",
     "name": "piapi.ai",
-    "api": "https://api.piapi.ai",
+    "api": "https://api.piapi.ai/v1",
+    "api_key_url": "https://piapi.ai/docs/quickstart",
+    "doc": "https://piapi.ai/docs/quickstart",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "Qubico/flux1-dev": {
+        "id": "Qubico/flux1-dev",
+        "name": "Flux.1 Dev",
+        "type": "image"
+      },
+      "Qubico/flux1-schnell": {
+        "id": "Qubico/flux1-schnell",
+        "name": "Flux.1 Schnell",
+        "type": "image"
+      },
+      "claude-opus-4-6": {
+        "id": "claude-opus-4-6",
+        "name": "Claude Opus 4.6"
+      },
+      "claude-sonnet-4-6": {
+        "id": "claude-sonnet-4-6",
+        "name": "Claude Sonnet 4.6"
+      },
+      "gemini-2.5-flash-nothinking": {
+        "id": "gemini-2.5-flash-nothinking",
+        "name": "Gemini 2.5 Flash (No Thinking)"
+      },
+      "gpt-5.6-luna": {
+        "id": "gpt-5.6-luna",
+        "name": "GPT-5.6 Luna"
+      },
+      "gpt-5.6-sol": {
+        "id": "gpt-5.6-sol",
+        "name": "GPT-5.6 Sol"
+      },
+      "gpt-5.6-terra": {
+        "id": "gpt-5.6-terra",
+        "name": "GPT-5.6 Terra"
+      },
+      "gpt-6-astra": {
+        "id": "gpt-6-astra",
+        "name": "GPT-6 Astra"
+      },
+      "gpt-image-2.5": {
+        "id": "gpt-image-2.5",
+        "name": "GPT Image 2.5",
+        "type": "image"
+      },
+      "gpt-image-2.5-flare": {
+        "id": "gpt-image-2.5-flare",
+        "name": "GPT Image 2.5 Flare",
+        "type": "image"
+      },
+      "gpt-image-2.5-sunburst": {
+        "id": "gpt-image-2.5-sunburst",
+        "name": "GPT Image 2.5 Sunburst",
+        "type": "image"
+      },
+      "seedance": {
+        "id": "seedance",
+        "name": "Seedance",
+        "type": "video"
+      }
+    }
   },
   "picpurify": {
     "id": "picpurify",
@@ -230240,10 +230523,58 @@
     "id": "picsart",
     "name": "Picsart API Platform",
     "api": "https://api.picsart.com",
+    "api_key_url": "https://picsart.com/api-platform/docs/quickstart",
+    "doc": "https://picsart.com/api-platform/docs/quickstart",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "picsart-change-bg": {
+        "id": "picsart-change-bg",
+        "name": "Picsart Change Background",
+        "type": "image"
+      },
+      "picsart-enhance": {
+        "id": "picsart-enhance",
+        "name": "Picsart Enhance",
+        "type": "image"
+      },
+      "picsart-flow": {
+        "id": "picsart-flow",
+        "name": "Picsart Effects",
+        "type": "image"
+      },
+      "picsart-flow-video": {
+        "id": "picsart-flow-video",
+        "name": "Picsart Effects Video",
+        "type": "video"
+      },
+      "picsart-flux-2-klein": {
+        "id": "picsart-flux-2-klein",
+        "name": "Flux 2 Klein 4B",
+        "type": "image"
+      },
+      "picsart-qwen-image-edit": {
+        "id": "picsart-qwen-image-edit",
+        "name": "Picsart Image Edit",
+        "type": "image"
+      },
+      "picsart-qwen-makeup": {
+        "id": "picsart-qwen-makeup",
+        "name": "Picsart Makeup",
+        "type": "image"
+      },
+      "picsart-sana-sprint-v1": {
+        "id": "picsart-sana-sprint-v1",
+        "name": "Picsart SANA-Sprint",
+        "type": "image"
+      },
+      "picsart-sod-v8-2": {
+        "id": "picsart-sod-v8-2",
+        "name": "Picsart Remove Background",
+        "type": "image"
+      }
+    }
   },
   "pika-api-club": {
     "id": "pika-api-club",
@@ -230300,8 +230631,8 @@
     "npm": "@ai-sdk/openai-compatible",
     "api": "https://api.pinstripes.io/v1",
     "models_url": "https://api.pinstripes.io/v1/models",
-    "api_key_url": "https://pinstripes.io/docs/",
-    "doc": "https://pinstripes.io/docs/",
+    "api_key_url": "https://www.pinstripes.io/docs/chat/completions/",
+    "doc": "https://www.pinstripes.io/docs/chat/completions/",
     "icon": "pinstripes.png",
     "connections": [
       {
@@ -230314,7 +230645,46 @@
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "ps/docs": {
+        "id": "ps/docs",
+        "name": "Docs",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "ps/pro": {
+        "id": "ps/pro",
+        "name": "Pro"
+      },
+      "ps/see": {
+        "id": "ps/see",
+        "name": "See",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "ps/thinking": {
+        "id": "ps/thinking",
+        "name": "Thinking"
+      },
+      "ps/warp": {
+        "id": "ps/warp",
+        "name": "Warp"
+      }
+    }
   },
   "pioneer": {
     "id": "pioneer",
@@ -230699,13 +231069,54 @@
   "pixverse": {
     "id": "pixverse",
     "name": "AIsphere / PixVerse",
-    "api": "https://app-api.pixverse.ai/openapi/v2/video/text/generate",
-    "api_key_url": "https://docs.platform.pixverse.ai/",
-    "doc": "https://docs.platform.pixverse.ai/",
+    "api": "https://app-api.pixverse.ai/openapi/v2",
+    "api_key_url": "https://docs.platform.pixverse.ai/model-capability-map-2394982m0",
+    "doc": "https://docs.platform.pixverse.ai/model-capability-map-2394982m0",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "c1": {
+        "id": "c1",
+        "name": "PixVerse C1",
+        "type": "video"
+      },
+      "v5": {
+        "id": "v5",
+        "name": "PixVerse V5",
+        "type": "video"
+      },
+      "v5-fast": {
+        "id": "v5-fast",
+        "name": "PixVerse V5 Fast",
+        "type": "video"
+      },
+      "v5.5": {
+        "id": "v5.5",
+        "name": "PixVerse V5.5",
+        "type": "video"
+      },
+      "v5.6": {
+        "id": "v5.6",
+        "name": "PixVerse V5.6",
+        "type": "video"
+      },
+      "v6": {
+        "id": "v6",
+        "name": "PixVerse V6",
+        "type": "video"
+      },
+      "v6-max": {
+        "id": "v6-max",
+        "name": "PixVerse V6 Max",
+        "type": "video"
+      },
+      "v7": {
+        "id": "v7",
+        "name": "PixVerse V7",
+        "type": "video"
+      }
+    }
   },
   "plamo": {
     "id": "plamo",
@@ -235120,17 +235531,171 @@
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "anthropic/claude-fable-5.2": {
+        "id": "anthropic/claude-fable-5.2",
+        "name": "Claude Fable 5.2"
+      },
+      "google/gemini-4-argon": {
+        "id": "google/gemini-4-argon",
+        "name": "Gemini 4 Argon"
+      },
+      "openai/gpt-6.3-astra": {
+        "id": "openai/gpt-6.3-astra",
+        "name": "GPT-6.3 Astra"
+      },
+      "private/deepseek-v4-1-flash": {
+        "id": "private/deepseek-v4-1-flash",
+        "name": "DeepSeek V4.1 Flash (Private)"
+      },
+      "private/glm-5-3": {
+        "id": "private/glm-5-3",
+        "name": "GLM-5.3 (Private)"
+      },
+      "private/gpt-oss-120b": {
+        "id": "private/gpt-oss-120b",
+        "name": "gpt-oss-120b (Private)"
+      },
+      "private/kimi-k3-1-pro": {
+        "id": "private/kimi-k3-1-pro",
+        "name": "Kimi K3.1 Pro (Private)"
+      },
+      "x-ai/grok-4.7": {
+        "id": "x-ai/grok-4.7",
+        "name": "Grok 4.7"
+      }
+    }
   },
   "prem-api": {
     "id": "prem-api",
     "name": "Prem API",
+    "api": "https://gateway.prem.io/openai",
     "api_key_url": "https://docs.prem.io/models-and-pricing",
     "doc": "https://docs.prem.io/models-and-pricing",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "deepgram/general-nova-3": {
+        "id": "deepgram/general-nova-3",
+        "name": "Deepgram Nova-3",
+        "type": "transcription"
+      },
+      "deepseek-v4-flash": {
+        "id": "deepseek-v4-flash",
+        "name": "DeepSeek V4 Flash"
+      },
+      "deepseek-v4-pro": {
+        "id": "deepseek-v4-pro",
+        "name": "DeepSeek V4 Pro"
+      },
+      "deepseek-v4.1-flash": {
+        "id": "deepseek-v4.1-flash",
+        "name": "DeepSeek V4.1 Flash",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4.1-flash-1017": {
+        "id": "deepseek-v4.1-flash-1017",
+        "name": "DeepSeek V4.1 Flash 1017",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "dgemma": {
+        "id": "dgemma",
+        "name": "DGemma",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.2": {
+        "id": "glm-5.2",
+        "name": "GLM-5.2"
+      },
+      "glm-5.3-flash": {
+        "id": "glm-5.3-flash",
+        "name": "GLM-5.3 Flash",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "kimi-k3.1-pro": {
+        "id": "kimi-k3.1-pro",
+        "name": "Kimi K3.1 Pro",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen38-24t": {
+        "id": "qwen38-24t",
+        "name": "Qwen3.8 2.4T"
+      },
+      "qwen38-27b": {
+        "id": "qwen38-27b",
+        "name": "Qwen3.8 27B",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen38-flash-next": {
+        "id": "qwen38-flash-next",
+        "name": "Qwen3.8 Flash Next",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   },
   "primalabs": {
     "id": "primalabs",
@@ -237654,10 +238219,38 @@
     "id": "pyannote",
     "name": "pyannoteAI",
     "api": "https://api.pyannote.ai/v1",
+    "api_key_url": "https://docs.pyannote.ai/models",
+    "doc": "https://docs.pyannote.ai/models",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "community-1": {
+        "id": "community-1",
+        "name": "Community-1",
+        "type": "transcription"
+      },
+      "faster-whisper-large-v3-turbo": {
+        "id": "faster-whisper-large-v3-turbo",
+        "name": "Faster Whisper Large v3 Turbo",
+        "type": "transcription"
+      },
+      "parakeet-tdt-0.6b-v3": {
+        "id": "parakeet-tdt-0.6b-v3",
+        "name": "Parakeet TDT 0.6B v3",
+        "type": "transcription"
+      },
+      "precision-2": {
+        "id": "precision-2",
+        "name": "Precision-2",
+        "type": "transcription"
+      },
+      "precision-3": {
+        "id": "precision-3",
+        "name": "Precision-3",
+        "type": "transcription"
+      }
+    }
   },
   "qdrant-cloud-inference": {
     "id": "qdrant-cloud-inference",

@@ -13774,7 +13774,41 @@
     "id": "oogam",
     "name": "Oogam",
     "api": "https://platform.oogam.ai/v1",
-    "homepage": "https://oogam.ai/"
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://platform.oogam.ai/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "doc": "https://www.oogam.ai/docs/models",
+    "homepage": "https://oogam.ai/",
+    "models": {
+      "naad-tts-v2": {
+        "name": "Naad TTS v2",
+        "type": "speech"
+      },
+      "naad-stt-v2": {
+        "name": "Naad STT v2",
+        "type": "transcription"
+      },
+      "naad-sts-v2": {
+        "name": "Naad STS v2",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "sutra-conversation": {
+        "name": "Sutra Conversation"
+      }
+    }
   },
   "openadapter": {
     "id": "openadapter",
@@ -14234,11 +14268,36 @@
       }
     ],
     "api_key_url": "https://playground.opentyphoon.ai/api-key",
-    "doc": "https://docs.opentyphoon.ai/en/api-reference/",
+    "doc": "https://docs.opentyphoon.ai/en/models/",
     "icon": "opentyphoon.png",
     "models": {
       "typhoon-v2.5-30b-a3b-instruct": {
-        "name": "typhoon-v2.5-30b-a3b-instruct"
+        "name": "Typhoon 2.5 30B A3B Instruct",
+        "limit": {
+          "context": 131072
+        }
+      },
+      "typhoon-v2.1-12b-instruct": {
+        "name": "Typhoon 2.1 12B Instruct",
+        "limit": {
+          "context": 57344
+        }
+      },
+      "typhoon-ocr": {
+        "name": "Typhoon OCR",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "typhoon-asr-realtime": {
+        "name": "Typhoon ASR Realtime",
+        "type": "transcription"
       }
     }
   },
@@ -14259,15 +14318,31 @@
       },
       {
         "protocol": "anthropic",
-        "base_url": "https://api.optracloud.com/v1",
+        "base_url": "https://api.optracloud.com",
         "auth_required": true,
         "catalog_pricing": false
       }
     ],
     "api_key_url": "https://optracloud.com/portal/apikeys",
-    "doc": "https://optracloud.com/docs.html",
+    "doc": "https://www.optracloud.com/docs.html",
     "icon": "optracloud.svg",
-    "models": {}
+    "models": {
+      "optra-coder": {
+        "name": "Optra Coder (Hemmingway 1.5)",
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 262144
+        }
+      }
+    }
   },
   "orcarouter": {
     "_existing_only": true,
@@ -14376,7 +14451,26 @@
     "id": "ovozai",
     "name": "OvozAI",
     "api": "https://api.ovozai.uz/v1",
-    "homepage": "https://ovozai.uz/"
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.ovozai.uz/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "doc": "https://ovozai.uz/en/uzbek-speech-to-text-api",
+    "homepage": "https://ovozai.uz/",
+    "models": {
+      "ovozai-transcribe": {
+        "name": "OvozAI Transcribe",
+        "type": "transcription"
+      },
+      "ovozai-speech": {
+        "name": "OvozAI Speech",
+        "type": "speech"
+      }
+    }
   },
   "oxion-ai": {
     "id": "oxion-ai",
@@ -20936,6 +21030,36 @@
       },
       "claude-haiku-5-5": {
         "name": "Claude Haiku 5.5"
+      },
+      "gpt-6-sol": {
+        "name": "GPT-6 Sol"
+      },
+      "gpt-6.1-sol": {
+        "name": "GPT-6.1 Sol"
+      },
+      "gpt-6-astra": {
+        "name": "GPT-6 Astra"
+      },
+      "gpt-5.6-terra": {
+        "name": "GPT-5.6 Terra"
+      },
+      "claude-haiku-5-5-2": {
+        "name": "Claude Haiku 5.5 (2)"
+      },
+      "claude-sonnet-5-5": {
+        "name": "Claude Sonnet 5.5"
+      },
+      "deepseek-v4.1-flash-1017-fast": {
+        "name": "DeepSeek V4.1 Flash 1017 Fast"
+      },
+      "minimax-m3.1-flash": {
+        "name": "MiniMax M3.1 Flash"
+      },
+      "glm-5.3-flash-uncensored": {
+        "name": "GLM-5.3 Flash Uncensored"
+      },
+      "qwen4-35b-a3b-uncensored-fp8": {
+        "name": "Qwen4 35B A3B Uncensored FP8"
       }
     }
   },

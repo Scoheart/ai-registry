@@ -16128,7 +16128,22 @@
       "recraftv3_vector": {
         "name": "Recraft V3 Vector",
         "type": "image"
-      }
+      },
+      "recraftv4_1_pro_vector": { "name": "Recraft V4.1 Pro Vector", "type": "image" },
+      "recraftv4_1_utility": { "name": "Recraft V4.1 Utility", "type": "image" },
+      "recraftv4_1_utility_vector": { "name": "Recraft V4.1 Utility Vector", "type": "image" },
+      "recraftv4_1_utility_pro": { "name": "Recraft V4.1 Utility Pro", "type": "image" },
+      "recraftv4_1_utility_pro_vector": { "name": "Recraft V4.1 Utility Pro Vector", "type": "image" },
+      "recraftv4_styles": { "name": "Recraft V4 Styles", "type": "image" },
+      "recraftv4_styles_vector": { "name": "Recraft V4 Styles Vector", "type": "image" },
+      "recraftv4_styles_pro": { "name": "Recraft V4 Styles Pro", "type": "image" },
+      "recraftv4_styles_pro_vector": { "name": "Recraft V4 Styles Pro Vector", "type": "image" },
+      "recraftv4": { "name": "Recraft V4", "type": "image" },
+      "recraftv4_vector": { "name": "Recraft V4 Vector", "type": "image" },
+      "recraftv4_pro": { "name": "Recraft V4 Pro", "type": "image" },
+      "recraftv4_pro_vector": { "name": "Recraft V4 Pro Vector", "type": "image" },
+      "recraftv2": { "name": "Recraft V2", "type": "image" },
+      "recraftv2_vector": { "name": "Recraft V2 Vector", "type": "image" }
     }
   },
   "reducto": {
@@ -16201,9 +16216,17 @@
         "catalog_pricing": false
       }
     ],
-    "doc": "https://docs.reka.ai/quickstart",
+    "doc": "https://docs.reka.ai/chat/models",
     "icon": "reka.png",
-    "models": {}
+    "models": {
+      "deepseek4-flash": { "name": "DeepSeek V4 Flash", "limit": { "context": 262144 } },
+      "gemma4-26b": { "name": "Gemma 4 26B", "modalities": { "input": ["text", "image"], "output": ["text"] }, "limit": { "context": 262144 } },
+      "glm5.3": { "name": "GLM 5.3", "limit": { "context": 262144 } },
+      "glm5.3-flash": { "name": "GLM 5.3 Flash", "modalities": { "input": ["text", "image"], "output": ["text"] }, "limit": { "context": 262144 } },
+      "qwen3.8-27b": { "name": "Qwen3.8 27B", "modalities": { "input": ["text", "image", "video"], "output": ["text"] }, "limit": { "context": 262144 } },
+      "reka-edge-2603": { "name": "Reka Edge 2603", "modalities": { "input": ["text", "image", "video"], "output": ["text"] }, "limit": { "context": 16384 } },
+      "reka-flash-3": { "name": "Reka Flash 3", "limit": { "context": 65536 } }
+    }
   },
   "rekor": {
     "id": "rekor",
@@ -16840,7 +16863,11 @@
       "gen4_image_turbo": {
         "name": "Gen-4 Image Turbo",
         "type": "image"
-      }
+      },
+      "aleph2": { "name": "Aleph 2.0", "type": "video" },
+      "act_two": { "name": "Act-Two", "type": "video" },
+      "gwm1_avatars": { "name": "GWM-1 Avatars", "type": "video" },
+      "ruby": { "name": "Ruby", "type": "video" }
     }
   },
   "rws": {

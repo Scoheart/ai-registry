@@ -115485,11 +115485,68 @@
   "jantaris": {
     "id": "jantaris",
     "name": "Jantaris",
+    "npm": "@ai-sdk/openai-compatible",
     "api": "https://jantaris.com/v1",
+    "models_url": "https://jantaris.com/v1/models",
+    "api_key_url": "https://jantaris.com/docs/chat",
+    "doc": "https://jantaris.com/docs/chat",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://jantaris.com/v1",
+        "auth_required": true
+      }
+    ],
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "claude-fable-5.1": {
+        "id": "claude-fable-5.1",
+        "name": "Claude Fable 5.1"
+      },
+      "claude-opus-5.5": {
+        "id": "claude-opus-5.5",
+        "name": "Claude Opus 5.5"
+      },
+      "claude-sonnet-5": {
+        "id": "claude-sonnet-5",
+        "name": "Claude Sonnet 5"
+      },
+      "deepseek-v4-flash": {
+        "id": "deepseek-v4-flash",
+        "name": "DeepSeek V4 Flash"
+      },
+      "gemini-3.6-flash": {
+        "id": "gemini-3.6-flash",
+        "name": "Gemini 3.6 Flash"
+      },
+      "glm-5.2": {
+        "id": "glm-5.2",
+        "name": "GLM-5.2"
+      },
+      "gpt-6-astra": {
+        "id": "gpt-6-astra",
+        "name": "GPT-6 Astra"
+      },
+      "gpt-6-luna": {
+        "id": "gpt-6-luna",
+        "name": "GPT-6 Luna"
+      },
+      "gpt-6-sol": {
+        "id": "gpt-6-sol",
+        "name": "GPT-6 Sol"
+      },
+      "gpt-image-2.5": {
+        "id": "gpt-image-2.5",
+        "name": "GPT Image 2.5",
+        "type": "image"
+      },
+      "kimi-k3": {
+        "id": "kimi-k3",
+        "name": "Kimi K3"
+      }
+    }
   },
   "jarvislabs": {
     "id": "jarvislabs",
@@ -115526,6 +115583,25 @@
       "qwen-3.8-27b-fp8": {
         "id": "qwen-3.8-27b-fp8",
         "name": "Qwen 3.8 27B FP8"
+      },
+      "qwen-4-35b-a3b": {
+        "id": "qwen-4-35b-a3b",
+        "name": "Qwen 4 35B A3B",
+        "limit": {
+          "context": 1048576
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       }
     }
   },
@@ -132295,11 +132371,53 @@
   "kittenml": {
     "id": "kittenml",
     "name": "KittenML",
-    "api": "https://api.kittenml.com/v1/audio/speech",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://api.kittenml.com/v1",
+    "models_url": "https://api.kittenml.com/v1/models",
+    "api_key_url": "https://docs.kittenml.com/models",
+    "doc": "https://docs.kittenml.com/models",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.kittenml.com/v1",
+        "auth_required": true
+      }
+    ],
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "kitten-asr-pro-enhanced": {
+        "id": "kitten-asr-pro-enhanced",
+        "name": "Kitten ASR Pro Enhanced",
+        "type": "transcription"
+      },
+      "kitten-tts-2-latest": {
+        "id": "kitten-tts-2-latest",
+        "name": "Kitten TTS 2",
+        "type": "speech"
+      },
+      "kitten-tts-2-mini": {
+        "id": "kitten-tts-2-mini",
+        "name": "Kitten TTS 2 Mini",
+        "type": "speech"
+      },
+      "kitten-tts-2-nano": {
+        "id": "kitten-tts-2-nano",
+        "name": "Kitten TTS 2 Nano",
+        "type": "speech"
+      },
+      "kitten-tts-2-pico": {
+        "id": "kitten-tts-2-pico",
+        "name": "Kitten TTS 2 Pico",
+        "type": "speech"
+      },
+      "kitten-tts-mini-0.8": {
+        "id": "kitten-tts-mini-0.8",
+        "name": "KittenTTS 0.8 Mini",
+        "type": "speech"
+      }
+    }
   },
   "kkltechnology": {
     "id": "kkltechnology",

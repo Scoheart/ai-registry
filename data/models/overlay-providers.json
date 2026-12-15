@@ -11219,9 +11219,13 @@
         "catalog_pricing": false
       }
     ],
-    "doc": "https://macloudai.com/",
+    "doc": "https://macloudai.com/panduan/choose-ai-model?lang=en",
     "icon": "macloudai.png",
-    "models": {}
+    "models": {
+      "hk-5-5": { "name": "HK-5.5" },
+      "tt-6.1-terra": { "name": "TT-6.1 Terra" },
+      "gem-3.8-flash": { "name": "GEM 3.8 Flash" }
+    }
   },
   "magalu-cloud-ai-hub": {
     "id": "magalu-cloud-ai-hub",
@@ -11346,9 +11350,14 @@
       }
     ],
     "api_key_url": "https://inference.mangoboost.io/",
-    "doc": "https://inference.mangoboost.io/docs/concepts/openai-compatibility/",
+    "doc": "https://inference.mangoboost.io/docs/faq/",
     "icon": "mango-inference.png",
-    "models": {}
+    "models": {
+      "zai-org/GLM-5.3": { "name": "GLM-5.3", "limit": {"context": 1048576}, "modalities": {"input": ["text"], "output": ["text"]} },
+      "zai-org/GLM-5.3-Flash": { "name": "GLM-5.3-Flash", "limit": {"context": 1048576}, "modalities": {"input": ["text", "image"], "output": ["text"]} },
+      "deepseek-ai/DeepSeek-V4.1-Flash-1017": { "name": "DeepSeek V4.1 Flash", "limit": {"context": 1048576}, "modalities": {"input": ["text", "image"], "output": ["text"]} },
+      "moonshotai/Kimi-K3.1-Pro": { "name": "Kimi K3.1 Pro", "limit": {"context": 1048576}, "modalities": {"input": ["text", "image"], "output": ["text"]} }
+    }
   },
   "mansa": {
     "id": "mansa",
@@ -11450,9 +11459,20 @@
       }
     ],
     "api_key_url": "https://maximoai.co/platform/keys",
-    "doc": "https://maximoai.co/platform/docs",
+    "doc": "https://maximoai.co/about",
     "icon": "maximo-ai.png",
-    "models": {}
+    "models": {
+      "maximo-atlas-1.5-ultra-fast": { "name": "Atlas 1.5 Ultra Fast" },
+      "maximo-atlas-1.5-cyber-red-1030": { "name": "Atlas 1.5 Cyber Red 1030" },
+      "maximo-atlas-1.5-cyber-blue": { "name": "Atlas 1.5 Cyber Blue" },
+      "maximo-atlas-1.5-cyber-red": { "name": "Atlas 1.5 Cyber Red" },
+      "maximo-atlas-1.5": { "name": "Atlas 1.5" },
+      "maximo-pandora-3.9-nano-1201": { "name": "Pandora 3.9 Nano 1201" },
+      "maximo-pandora-3.9-pro": { "name": "Pandora 3.9 Pro" },
+      "maximo-pandora-3.9-nano": { "name": "Pandora 3.9 Nano" },
+      "maximo-pandora-3.9": { "name": "Pandora 3.9" },
+      "maximo-decisions-1": { "name": "Maximo Decisions 1", "type": "decision" }
+    }
   },
   "maya-research": {
     "id": "maya-research",
@@ -12310,8 +12330,12 @@
   "murf": {
     "id": "murf",
     "name": "Murf AI",
+    "api": "https://global.api.murf.ai/v1",
     "homepage": "https://murf.ai/api/docs/introduction/quickstart",
-    "doc": "https://murf.ai/api/docs/introduction/quickstart"
+    "doc": "https://murf.ai/api/docs/models/falcon-2-1",
+    "models": {
+      "falcon-2.1": { "name": "Falcon 2.1", "type": "speech" }
+    }
   },
   "muzeec": {
     "id": "muzeec",

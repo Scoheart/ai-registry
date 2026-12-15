@@ -7464,9 +7464,13 @@
       }
     ],
     "api_key_url": "https://platform.ifm.ai/api-keys",
-    "doc": "https://docs.ifm.ai/docs/quickstart.md",
+    "doc": "https://docs.ifm.ai/docs/model-catalog.md",
     "icon": "ifm.svg",
-    "models": {}
+    "models": {
+      "IFM/K2-Horizon-375B-A23B": { "name": "K2 Horizon 375B A23B", "limit": { "context": 524288 } },
+      "IFM/Jais-3-MoVA-36B-A4B": { "name": "Jais 3 MoVA 36B A4B", "limit": { "context": 524288 } },
+      "IFM/Jais-ASR": { "name": "Jais ASR", "type": "transcription" }
+    }
   },
   "ikhdev": {
     "id": "ikhdev",
@@ -7552,9 +7556,15 @@
       }
     ],
     "api_key_url": "https://console.indicstack.ai/signup",
-    "doc": "https://indicstack.ai/docs",
+    "doc": "https://www.indicstack.ai/docs",
     "icon": "indicstack.png",
-    "models": {}
+    "models": {
+      "qwen38-27b": { "name": "Qwen3.8 27B" },
+      "qwen-max": { "name": "Qwen Max" },
+      "gpt-oss-120b": { "name": "GPT OSS 120B" },
+      "gpt-oss-20b": { "name": "GPT OSS 20B" },
+      "llama-4-scout-17b-instruct": { "name": "Llama 4 Scout 17B Instruct" }
+    }
   },
   "indorouter": {
     "id": "indorouter",
@@ -9315,11 +9325,19 @@
         "base_url": "https://api.totalgpt.ai/v1",
         "auth_required": true,
         "catalog_pricing": false
+      },
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api-dev.totalgpt.ai/v1",
+        "auth_required": true,
+        "catalog_pricing": false
       }
     ],
     "doc": "https://ui.infermatic.ai/docs",
     "icon": "infermatic.png",
-    "models": {}
+    "models": {
+      "kimi-k3": { "name": "Kimi K3" }
+    }
   },
   "inferray": {
     "id": "inferray",
@@ -9476,9 +9494,13 @@
       }
     ],
     "api_key_url": "https://infron.ai/dashboard/apiKeys",
-    "doc": "https://infron.ai/docs",
+    "doc": "https://infron.ai/collections/free-models",
     "icon": "infron.png",
-    "models": {}
+    "models": {
+      "deepseek/deepseek-v4.1-flash-1017:free": { "name": "DeepSeek V4.1 Flash 1017 (Free)", "limit": { "context": 1048576 } },
+      "qwen/qwen4-35b-a3b-uncensored:free": { "name": "Qwen4 35B A3B Uncensored (Free)", "limit": { "context": 262144 } },
+      "qwen/qwen3.8-27b:free": { "name": "Qwen3.8 27B (Free)", "limit": { "context": 256000 } }
+    }
   },
   "innogpt": {
     "id": "innogpt",

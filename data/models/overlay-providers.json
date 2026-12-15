@@ -14814,8 +14814,27 @@
   },
   "phala": {
     "_existing_only": true,
-    "doc": "https://docs.phala.com/phala-cloud/confidential-ai/confidential-model/confidential-ai-api",
-    "icon": "phala.png"
+    "doc": "https://docs.phala.com/phala-cloud/confidential-ai/confidential-model/api-reference/overview",
+    "icon": "phala.png",
+    "models": {
+      "phala/qwen4-35b-a3b-uncensored": {"name": "Phala: Qwen4 35B A3B Uncensored", "modalities": {"input": ["text", "image", "video"], "output": ["text"]}, "limit": {"context": 1048576}},
+      "qwen/qwen4-35b-a3b": {"name": "Qwen: Qwen4 35B A3B", "modalities": {"input": ["text", "image", "video"], "output": ["text"]}, "limit": {"context": 1048576}},
+      "phala/glm-5.3-uncensored": {"name": "Phala: GLM 5.3 Uncensored", "limit": {"context": 1048576}},
+      "xiaomi/xiaomi-ocr-0": {"name": "Xiaomi: Xiaomi-OCR-0", "modalities": {"input": ["text", "image"], "output": ["text"]}, "limit": {"context": 8192}},
+      "z-ai/glm-ocr": {"name": "Z.ai: GLM-OCR", "modalities": {"input": ["text", "image"], "output": ["text"]}, "limit": {"context": 8192}},
+      "paddlepaddle/paddleocr-vl-1.6": {"name": "PaddlePaddle: PaddleOCR-VL 1.6", "modalities": {"input": ["text", "image"], "output": ["text"]}, "limit": {"context": 8192}},
+      "ath-maas/ovisocr3": {"name": "ATH-MaaS: OvisOCR3", "modalities": {"input": ["text", "image"], "output": ["text"]}, "limit": {"context": 8192}},
+      "phala/deepseek-v4.1-flash-1017-uncensored": {"name": "Phala: DeepSeek V4.1 Flash 1017 Uncensored", "modalities": {"input": ["text", "image"], "output": ["text"]}, "limit": {"context": 1048576}},
+      "qwen/qwen3-asr-0.6b": {"name": "Qwen: Qwen3 ASR 0.6B", "type": "transcription", "modalities": {"input": ["audio"], "output": ["transcription"]}},
+      "qwen/qwen3-asr-1.7b": {"name": "Qwen: Qwen3 ASR 1.7B", "type": "transcription", "modalities": {"input": ["audio"], "output": ["transcription"]}},
+      "mistralai/voxtral-small-24b-2507": {"name": "Mistral: Voxtral Small 24B", "type": "transcription", "modalities": {"input": ["audio"], "output": ["transcription"]}},
+      "openai/whisper-large-v3": {"name": "OpenAI: Whisper Large v3", "type": "transcription", "modalities": {"input": ["audio"], "output": ["transcription"]}},
+      "black-forest-labs/flux.2-klein-4b": {"name": "Black Forest Labs: FLUX.2 klein 4B", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}},
+      "moonshotai/kimi-k3.1-pro": {"name": "MoonshotAI: Kimi K3.1 Pro", "modalities": {"input": ["text", "image", "video"], "output": ["text"]}, "limit": {"context": 1048576}},
+      "jaredpalmer/kev-4b": {"name": "Jared Palmer: Kev 4B", "type": "decision", "limit": {"context": 8192}},
+      "phala/qwen3.8-27b-uncensored": {"name": "Phala: Qwen3.8 27B Uncensored", "modalities": {"input": ["text", "image", "video"], "output": ["text"]}, "limit": {"context": 1000000}},
+      "phala/gemma-4-26b-a4b-uncensored": {"name": "Phala: Gemma-4 26B-A4B Uncensored (Heretic)", "modalities": {"input": ["text", "image"], "output": ["text"]}, "limit": {"context": 262144}}
+    }
   },
   "phaseo": {
     "id": "phaseo",
@@ -15044,7 +15063,12 @@
     "id": "plask",
     "name": "Plask",
     "api": "https://pose-api.plask.ai",
-    "homepage": "https://plask.ai/"
+    "homepage": "https://plask.ai/",
+    "doc": "https://plask.ai/en-US/docs/8",
+    "models": {
+      "accurate": {"name": "Plask Accurate", "type": "video", "modalities": {"input": ["video"], "output": ["text"]}},
+      "realtime-preview": {"name": "Plask Realtime Preview", "type": "video", "modalities": {"input": ["image", "video"], "output": ["text"]}}
+    }
   },
   "playcom": {
     "id": "playcom",
@@ -15710,7 +15734,28 @@
   "prime": {
     "_existing_only": true,
     "doc": "https://docs.primeintellect.ai/inference/overview",
-    "icon": "prime.png"
+    "icon": "prime.png",
+    "models": {
+      "deepseek/deepseek-v4.1-flash-1214": {"name": "DeepSeek V4.1 Flash 1214", "modalities": {"input": ["text", "image"], "output": ["text"]}, "limit": {"context": 1048576}},
+      "cloudflare/clef": {"name": "Clef", "type": "decision", "modalities": {"input": ["text", "image"], "output": ["text"]}, "limit": {"context": 65536}},
+      "cloudflare/clef-flash": {"name": "Clef Flash", "type": "decision", "modalities": {"input": ["text", "image"], "output": ["text"]}, "limit": {"context": 24576}},
+      "typesafe-ai/jev": {"name": "Jev", "type": "decision", "limit": {"context": 32000}},
+      "reflection/beam-1.0-501b-a23b": {"name": "reflection/beam-1.0-501b-a23b"},
+      "poolside/laguna-s-2.1": {"name": "poolside/laguna-s-2.1"},
+      "poolside/laguna-xs-2.1": {"name": "poolside/laguna-xs-2.1"},
+      "thinkingmachines/inkling-2-mini": {"name": "Inkling 2 Mini", "modalities": {"input": ["text", "image"], "output": ["text"]}, "limit": {"context": 1048576}},
+      "moondream/parakeet-ultra": {"name": "Parakeet Ultra", "type": "transcription", "modalities": {"input": ["audio"], "output": ["transcription"]}},
+      "nvidia/nemotron-3.5-transcribe-30b-a4b": {"name": "Nemotron 3.5 Transcribe 30B A4B", "type": "transcription", "modalities": {"input": ["audio"], "output": ["transcription"]}},
+      "openai/whisper-large-v3-turbo": {"name": "Whisper Large v3 Turbo", "type": "transcription", "modalities": {"input": ["audio"], "output": ["transcription"]}},
+      "qwen/qwen3-asr-0.6b": {"name": "Qwen3-ASR 0.6B", "type": "transcription", "modalities": {"input": ["audio"], "output": ["transcription"]}},
+      "qwen/qwen3-asr-1.7b": {"name": "Qwen3-ASR 1.7B", "type": "transcription", "modalities": {"input": ["audio"], "output": ["transcription"]}},
+      "qwen/qwen3-embedding-4b": {"name": "Qwen3 Embedding 4B", "type": "embedding", "limit": {"context": 32768}},
+      "qwen/qwen3-embedding-8b": {"name": "Qwen3 Embedding 8B", "type": "embedding", "limit": {"context": 32768}},
+      "qwen/qwen3-reranker-0.6b": {"name": "Qwen3 Reranker 0.6B", "type": "reranking", "limit": {"context": 32768}},
+      "qwen/qwen3-reranker-8b": {"name": "Qwen3 Reranker 8B", "type": "reranking", "limit": {"context": 32768}},
+      "z-ai/glm-4.7-flash": {"name": "z-ai/glm-4.7-flash"},
+      "nvidia/nemotron-3.5-lightning": {"name": "nvidia/nemotron-3.5-lightning"}
+    }
   },
   "prompsit": {
     "id": "prompsit",
@@ -15926,7 +15971,25 @@
     "icon": "qiniu-ai.png",
     "search_names": [
       "Qiniu AI"
-    ]
+    ],
+    "models": {
+      "deepseek-v4.1-flash-1214": {"name": "DeepSeek V4.1 Flash 1214"},
+      "deepseek-v4-pro-0813": {"name": "DeepSeek V4 Pro 0813"},
+      "deepseek-v4-flash-20260731": {"name": "DeepSeek V4 Flash 20260731"},
+      "kimi-k3.1-pro": {"name": "Kimi K3.1 Pro"},
+      "kimi-k3.1-pro-highspeed": {"name": "Kimi K3.1 Pro Highspeed"},
+      "kimi-k3": {"name": "Kimi K3"},
+      "kimi-k2.7-code": {"name": "Kimi K2.7 Code"},
+      "glm-5.4": {"name": "GLM-5.4"},
+      "glm-5.3-flash": {"name": "GLM-5.3 Flash"},
+      "glm-5.3": {"name": "GLM-5.3"},
+      "glm-5.2": {"name": "GLM-5.2"},
+      "glm-5.1": {"name": "GLM-5.1"},
+      "minimax-m3.1-flash": {"name": "MiniMax M3.1 Flash"},
+      "minimax-m3": {"name": "MiniMax M3"},
+      "minimax-m2.7": {"name": "MiniMax M2.7"},
+      "minimax-m2.5-highspeed": {"name": "MiniMax M2.5 Highspeed"}
+    }
   },
   "qorebit": {
     "id": "qorebit",

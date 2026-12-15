@@ -19517,7 +19517,15 @@
     "name": "Uberduck",
     "api": "https://api.uberduck.ai/v1",
     "homepage": "https://docs.uberduck.ai/",
-    "doc": "https://docs.uberduck.ai/"
+    "doc": "https://docs.uberduck.ai/getting-started/endpoints/models",
+    "models": {
+      "polly_standard": { "name": "Amazon Polly Standard (via Uberduck)", "type": "speech" },
+      "polly_neural": { "name": "Amazon Polly Neural (via Uberduck)", "type": "speech" },
+      "google_standard": { "name": "Google Standard TTS (via Uberduck)", "type": "speech" },
+      "google_wavenet": { "name": "Google WaveNet TTS (via Uberduck)", "type": "speech" },
+      "google_neural2": { "name": "Google Neural2 TTS (via Uberduck)", "type": "speech" },
+      "azure_neural": { "name": "Azure Neural TTS (via Uberduck)", "type": "speech" }
+    }
   },
   "ucdirectuncensoredcom": {
     "id": "ucdirectuncensoredcom",
@@ -19636,7 +19644,11 @@
   "uncensuredai": {
     "_existing_only": true,
     "doc": "https://uncensuredai.com/en/api/reference",
-    "icon": "uncensuredai.png"
+    "icon": "uncensuredai.png",
+    "models": {
+      "kimi-k3.1-pro-abliterated": { "name": "Kimi K3.1 Pro Abliterated", "limit": { "context": 1048576, "output": 131072 } },
+      "qwen4-35b-a3b-abliterated": { "name": "Qwen4 35B A3B Abliterated", "limit": { "context": 1048576, "output": 131072 } }
+    }
   },
   "uncloseai": {
     "id": "uncloseai",
@@ -19715,9 +19727,40 @@
       }
     ],
     "api_key_url": "https://maas.unisound.com/",
-    "doc": "https://maas.unisound.com/docs/guide/quickstart",
+    "doc": "https://maas.unisound.com/docs/api/text/openai-compatible",
     "icon": "unisound.png",
-    "models": {}
+    "models": {
+      "u2-flash": { "name": "Unisound U2 Flash" },
+      "u2": { "name": "Unisound U2" },
+      "u2-med": { "name": "Unisound U2 Med" },
+      "u2-radimed": { "name": "Unisound U2 RadiMed" },
+      "deepseek-v4-flash-0731": { "name": "DeepSeek V4 Flash 0731" },
+      "deepseek-v4-pro": { "name": "DeepSeek V4 Pro" },
+      "deepseek-v4.1-flash": { "name": "DeepSeek V4.1 Flash" },
+      "doubao-seed-2.1-pro": { "name": "Doubao Seed 2.1 Pro" },
+      "doubao-seed-2.1-turbo": { "name": "Doubao Seed 2.1 Turbo" },
+      "hy4-preview": { "name": "Tencent Hy4 Preview" },
+      "hy3": { "name": "Tencent Hy3" },
+      "mimo-v2.6-pro": { "name": "Xiaomi MiMo V2.6 Pro" },
+      "mimo-v2.6-flash": { "name": "Xiaomi MiMo V2.6 Flash" },
+      "kimi-k2.5": { "name": "Kimi K2.5" },
+      "kimi-k2.6": { "name": "Kimi K2.6" },
+      "kimi-k3": { "name": "Kimi K3" },
+      "glm-5.3": { "name": "GLM-5.3" },
+      "glm-5.2": { "name": "GLM-5.2" },
+      "glm-5.1": { "name": "GLM-5.1" },
+      "glm-5": { "name": "GLM-5" },
+      "MiniMax-M3": { "name": "MiniMax M3" },
+      "MiniMax-M2.5": { "name": "MiniMax M2.5" },
+      "qwen3.8-flash": { "name": "Qwen3.8 Flash" },
+      "qwen3.7-plus": { "name": "Qwen3.7 Plus" },
+      "qwen3.7-max": { "name": "Qwen3.7 Max" },
+      "qwen3.8-max": { "name": "Qwen3.8 Max" },
+      "qwen3.6-plus": { "name": "Qwen3.6 Plus" },
+      "qwen3.6-flash": { "name": "Qwen3.6 Flash" },
+      "qwen3.6-35b-a3b": { "name": "Qwen3.6 35B-A3B" },
+      "u2-tts": { "name": "Unisound U2-TTS", "type": "speech" }
+    }
   },
   "unorouter": {
     "_existing_only": true,
@@ -19752,7 +19795,10 @@
   "unrestricted": {
     "_existing_only": true,
     "doc": "https://unrestricted.sh/reference",
-    "icon": "unrestricted.png"
+    "icon": "unrestricted.png",
+    "models": {
+      "qwen4-35b-a3b-uncensored": { "name": "Qwen4 35B-A3B Abliterated", "limit": { "context": 1048576, "output": 65536 } }
+    }
   },
   "upliftai": {
     "id": "upliftai",
@@ -19815,9 +19861,13 @@
   "vaakini": {
     "id": "vaakini",
     "name": "Vaakini",
-    "api": "https://api.vaakini.com",
-    "homepage": "https://docs.vaakini.com/",
-    "doc": "https://docs.vaakini.com/"
+    "api": "https://api.vaakini.com/v1",
+    "homepage": "https://vaakini.com/",
+    "doc": "https://docs.vaakini.com/speech-to-text",
+    "models": {
+      "vaakini-tts-1": { "name": "Vaakini TTS 1", "type": "speech" },
+      "vaakini-stt-1": { "name": "Vaakini STT 1", "type": "transcription" }
+    }
   },
   "vakyam": {
     "id": "vakyam",
@@ -19844,8 +19894,13 @@
     "id": "vatis",
     "name": "Vatis Tech",
     "api": "https://api.eu.vatis.tech/v1",
-    "homepage": "https://docs.vatis.tech/",
-    "doc": "https://docs.vatis.tech/"
+    "homepage": "https://vatis.tech/",
+    "doc": "https://platform.vatis.tech/docs",
+    "models": {
+      "vatis_ro_v9": { "name": "Vatis Romanian v9", "type": "transcription" },
+      "vatis_ro_v9_realtime": { "name": "Vatis Romanian v9 Realtime", "type": "transcription" },
+      "vatis_multi_v1": { "name": "Vatis Multilingual v1", "type": "transcription" }
+    }
   },
   "vbee": {
     "id": "vbee",
@@ -19890,7 +19945,13 @@
     "id": "veed",
     "name": "VEED API",
     "api": "https://api.veed.io/v1",
-    "homepage": "https://www.veed.io/api"
+    "homepage": "https://www.veed.io/api",
+    "doc": "https://api.veed.io/models",
+    "models": {
+      "fabric-1.0": { "name": "VEED Fabric 1.0", "type": "video" },
+      "fabric-2.0": { "name": "VEED Fabric 2.0", "type": "video" },
+      "fabric-h3": { "name": "VEED Fabric H3", "type": "video" }
+    }
   },
   "venice": {
     "_existing_only": true,
@@ -19971,7 +20032,10 @@
     "name": "Viggle",
     "api": "https://apis.viggle.ai/v1",
     "homepage": "https://docs.viggle.ai/",
-    "doc": "https://docs.viggle.ai/"
+    "doc": "https://docs.viggle.ai/v1/models",
+    "models": {
+      "viggle-image": { "name": "Viggle Image", "type": "image" }
+    }
   },
   "vikey": {
     "id": "vikey",

@@ -203904,7 +203904,7 @@
       },
       "deepseek-v4.1-flash": {
         "id": "deepseek-v4.1-flash",
-        "name": "DeepSeek V4.1 Flash",
+        "name": "DeepSeek V4.1 Flash 1214",
         "limit": {
           "context": 1000000,
           "output": 384000
@@ -203952,7 +203952,7 @@
       },
       "deepseek-v4.1-flash-free": {
         "id": "deepseek-v4.1-flash-free",
-        "name": "DeepSeek V4.1 Flash Free",
+        "name": "DeepSeek V4.1 Flash 1214 Free",
         "limit": {
           "context": 200000,
           "output": 32000
@@ -249484,6 +249484,21 @@
       "overlay"
     ],
     "models": {
+      "abliterated-model-large-v2": {
+        "id": "abliterated-model-large-v2",
+        "name": "abliterated-model-large-v2",
+        "limit": {
+          "context": 1000000
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "cogview-4": {
         "id": "cogview-4",
         "name": "cogview-4",
@@ -249495,6 +249510,22 @@
           ],
           "output": [
             "image"
+          ]
+        }
+      },
+      "deepseek-v4-flash-vision-exp": {
+        "id": "deepseek-v4-flash-vision-exp",
+        "name": "deepseek-v4-flash-vision-exp",
+        "limit": {
+          "context": 1048576
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
           ]
         }
       },
@@ -249518,6 +249549,22 @@
         "name": "deepseek-v4.1-flash-1017-fast",
         "limit": {
           "context": 1048576
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "diffusiongemma": {
+        "id": "diffusiongemma",
+        "name": "diffusiongemma",
+        "limit": {
+          "context": 262144
         },
         "modalities": {
           "input": [
@@ -249715,6 +249762,38 @@
           ]
         }
       },
+      "glm-5.3-flash-cybersecurity": {
+        "id": "glm-5.3-flash-cybersecurity",
+        "name": "glm-5.3-flash-cybersecurity",
+        "limit": {
+          "context": 1000000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.3-flash-uncensored": {
+        "id": "glm-5.3-flash-uncensored",
+        "name": "glm-5.3-flash-uncensored",
+        "limit": {
+          "context": 262144
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "glm-5.4": {
         "id": "glm-5.4",
         "name": "glm-5.4",
@@ -249822,6 +249901,22 @@
           ]
         }
       },
+      "kimi-k3.1-pro-cybersecurity": {
+        "id": "kimi-k3.1-pro-cybersecurity",
+        "name": "kimi-k3.1-pro-cybersecurity",
+        "limit": {
+          "context": 1048576
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "lucid-origin": {
         "id": "lucid-origin",
         "name": "lucid-origin",
@@ -249841,6 +249936,21 @@
         "name": "mercury-2",
         "limit": {
           "context": 128000
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "mercury-2.5-preview": {
+        "id": "mercury-2.5-preview",
+        "name": "mercury-2.5-preview",
+        "limit": {
+          "context": 260096
         },
         "modalities": {
           "input": [
@@ -249878,6 +249988,38 @@
             "image",
             "video",
             "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "mimo-v2.6-pro": {
+        "id": "mimo-v2.6-pro",
+        "name": "mimo-v2.6-pro",
+        "limit": {
+          "context": 1048576
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "mimo-v2.6-pro-ultraspeed": {
+        "id": "mimo-v2.6-pro-ultraspeed",
+        "name": "mimo-v2.6-pro-ultraspeed",
+        "limit": {
+          "context": 1048576
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
           ],
           "output": [
             "text"
@@ -250008,6 +250150,54 @@
         "name": "qwen3.5-122b-a10b",
         "limit": {
           "context": 260096
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3.8-27b": {
+        "id": "qwen3.8-27b",
+        "name": "qwen3.8-27b",
+        "limit": {
+          "context": 262144
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3.8-27b-cybersecurity": {
+        "id": "qwen3.8-27b-cybersecurity",
+        "name": "qwen3.8-27b-cybersecurity",
+        "limit": {
+          "context": 262144
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3.8-27b-uncensored": {
+        "id": "qwen3.8-27b-uncensored",
+        "name": "qwen3.8-27b-uncensored",
+        "limit": {
+          "context": 131072
         },
         "modalities": {
           "input": [

@@ -6865,7 +6865,11 @@
     "id": "hamsa",
     "name": "Hamsa",
     "api": "https://api.tryhamsa.com/v1/jobs/transcribe",
-    "homepage": "https://tryhamsa.com/"
+    "homepage": "https://tryhamsa.com/",
+    "doc": "https://tryhamsa.com/products/media/api/",
+    "models": {
+      "hamsa-stt-s4": { "name": "Hamsa-STT-S4", "type": "transcription" }
+    }
   },
   "hanzo": {
     "id": "hanzo",
@@ -6965,7 +6969,16 @@
     "name": "Hedra",
     "api": "https://api.hedra.com/v3",
     "homepage": "https://www.hedra.com/docs",
-    "doc": "https://www.hedra.com/docs"
+    "doc": "https://www.hedra.com/docs/llms.txt",
+    "models": {
+      "dreamina-31": { "name": "Dreamina 3.1", "type": "image" },
+      "flux2-pro": { "name": "Flux.2 [pro]", "type": "image" },
+      "gpt-image-2": { "name": "GPT Image 2", "type": "image" },
+      "flux-3": { "name": "FLUX.3", "type": "video" },
+      "happy-horse": { "name": "Happy Horse", "type": "video" },
+      "vidu-q3": { "name": "Vidu Q3", "type": "video" },
+      "elevenlabs-v3": { "name": "ElevenLabs V3", "type": "speech" }
+    }
   },
   "helicone": {
     "_existing_only": true,
@@ -7084,8 +7097,13 @@
   "heygen": {
     "id": "heygen",
     "name": "HeyGen",
-    "homepage": "https://docs.heygen.com/",
-    "doc": "https://docs.heygen.com/"
+    "api": "https://api.heygen.com",
+    "homepage": "https://www.heygen.com/",
+    "doc": "https://developers.heygen.com/docs/for-ai-agents",
+    "models": {
+      "heygen-avatar-6": { "name": "HeyGen Avatar 6", "type": "video" },
+      "heygen-video-1": { "name": "HeyGen Video 1", "type": "video" }
+    }
   },
   "hiapi": {
     "id": "hiapi",
@@ -7130,9 +7148,21 @@
   "hive": {
     "id": "hive",
     "name": "Hive",
-    "api": "https://api.thehive.ai/api/v3",
+    "api": "https://api-cdn.thehive.ai/api/v3",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api-cdn.thehive.ai/api/v3",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
     "doc": "https://docs.thehive.ai/docs/chat-completions-openai-compatible-llms",
-    "homepage": "https://thehive.ai/"
+    "homepage": "https://thehive.ai/",
+    "models": {
+      "deepseek-ai/deepseek-v4.1-flash-1017": { "name": "DeepSeek 4.1 Flash 1017", "limit": {"context": 1000000}, "modalities": {"input": ["text", "image"], "output": ["text"]} },
+      "zai-org/glm-5.3-flash": { "name": "GLM 5.3 Flash", "limit": {"context": 1000000}, "modalities": {"input": ["text", "image", "video"], "output": ["text"]} }
+    }
   },
   "hopper": {
     "_existing_only": true,

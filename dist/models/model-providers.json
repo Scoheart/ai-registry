@@ -103890,7 +103890,7 @@
         "cost": {
           "input": 0.75,
           "output": 2.3,
-          "cache_read": 0.027
+          "cache_read": 0.025
         },
         "tool_call": true,
         "reasoning": true,
@@ -104664,9 +104664,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.08,
-          "output": 0.117,
-          "cache_read": 0.072
+          "input": 0.085,
+          "output": 0.125,
+          "cache_read": 0.0765
         },
         "tool_call": true,
         "reasoning": true,
@@ -104923,9 +104923,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.14,
+          "input": 0.3,
           "output": 0.28,
-          "cache_read": 0.0028
+          "cache_read": 0.05
         },
         "tool_call": true,
         "reasoning": true,
@@ -105155,9 +105155,9 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.75038,
-          "output": 1.5625,
-          "cache_read": 0.29
+          "input": 0.625448,
+          "output": 1.5075,
+          "cache_read": 0.22
         },
         "tool_call": true,
         "reasoning": true,
@@ -105249,9 +105249,9 @@
           "output": 384000
         },
         "cost": {
-          "input": 0.1,
-          "output": 0.39,
-          "cache_read": 0.002
+          "input": 0.08,
+          "output": 0.1,
+          "cache_read": 0.006
         },
         "tool_call": true,
         "reasoning": true,
@@ -105853,9 +105853,9 @@
           "output": 1048576
         },
         "cost": {
-          "input": 1.5,
-          "output": 7.5,
-          "cache_read": 0.15
+          "input": 0.45,
+          "output": 3.5,
+          "cache_read": 0.3
         },
         "tool_call": true,
         "reasoning": true,
@@ -121455,9 +121455,9 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.728456,
-          "output": 1.5777,
-          "cache_read": 0.29
+          "input": 0.613616,
+          "output": 1.5075,
+          "cache_read": 0.22
         },
         "tool_call": true,
         "reasoning": true,
@@ -121623,9 +121623,9 @@
           "output": 384000
         },
         "cost": {
-          "input": 0.1,
-          "output": 0.4,
-          "cache_read": 0.002
+          "input": 0.08,
+          "output": 0.1,
+          "cache_read": 0.006
         },
         "tool_call": true,
         "reasoning": true,
@@ -123974,9 +123974,9 @@
           "output": 524288
         },
         "cost": {
-          "input": 0.15,
-          "output": 0.6,
-          "cache_read": 0.015
+          "input": 0.09,
+          "output": 0.45,
+          "cache_read": 0.0075
         },
         "tool_call": true,
         "reasoning": true,
@@ -146412,6 +146412,30 @@
           ]
         }
       },
+      "cloudflare/deepseek-v4.1-flash-1214": {
+        "id": "cloudflare/deepseek-v4.1-flash-1214",
+        "name": "DeepSeek V4.1 Flash 1214 (Cloudflare)",
+        "limit": {
+          "context": 1048576,
+          "output": 393216
+        },
+        "cost": {
+          "input": 0.3,
+          "output": 1.2,
+          "cache_read": 0.006
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "cloudflare/deepseek-v4.1-flash-latest": {
         "id": "cloudflare/deepseek-v4.1-flash-latest",
         "name": "deepseek-v4.1-flash-latest (Cloudflare)",
@@ -147390,57 +147414,9 @@
           ]
         }
       },
-      "deepseek/deepseek-v4.1-flash-1017": {
-        "id": "deepseek/deepseek-v4.1-flash-1017",
-        "name": "DeepSeek V4.1 Flash 1017 (DeepSeek)",
-        "limit": {
-          "context": 1050000,
-          "output": 393216
-        },
-        "cost": {
-          "input": 0.15,
-          "output": 0.6,
-          "cache_read": 0.003
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
       "deepseek/deepseek-v4.1-flash-1214": {
         "id": "deepseek/deepseek-v4.1-flash-1214",
         "name": "DeepSeek V4.1 Flash 1214 (DeepSeek)",
-        "limit": {
-          "context": 1050000,
-          "output": 393216
-        },
-        "cost": {
-          "input": 0.15,
-          "output": 0.6,
-          "cache_read": 0.003
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "deepseek/deepseek-v4.1-flash-latest": {
-        "id": "deepseek/deepseek-v4.1-flash-latest",
-        "name": "deepseek-v4.1-flash-latest (DeepSeek)",
         "limit": {
           "context": 1050000,
           "output": 393216
@@ -149152,6 +149128,30 @@
         "cost": {
           "input": 0.3,
           "output": 1,
+          "cache_read": 0.007
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "inference.net/deepseek-v4.1-flash-1214": {
+        "id": "inference.net/deepseek-v4.1-flash-1214",
+        "name": "DeepSeek V4.1 Flash 1214 (Inference.net)",
+        "limit": {
+          "context": 1040000,
+          "output": 943718
+        },
+        "cost": {
+          "input": 0.088,
+          "output": 0.698,
           "cache_read": 0.007
         },
         "tool_call": true,
@@ -173322,6 +173322,56 @@
           ]
         }
       },
+      "TEE/deepseek-v4.1-flash-1214": {
+        "id": "TEE/deepseek-v4.1-flash-1214",
+        "name": "DeepSeek V4.1 Flash 1214 TEE",
+        "limit": {
+          "context": 1048576,
+          "input": 1048576,
+          "output": 393216
+        },
+        "cost": {
+          "input": 0.35,
+          "output": 1.4,
+          "cache_read": 0.049
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "TEE/deepseek-v4.1-flash-1214:thinking": {
+        "id": "TEE/deepseek-v4.1-flash-1214:thinking",
+        "name": "DeepSeek V4.1 Flash 1214 TEE (Thinking)",
+        "limit": {
+          "context": 1048576,
+          "input": 1048576,
+          "output": 393216
+        },
+        "cost": {
+          "input": 0.35,
+          "output": 1.4,
+          "cache_read": 0.049
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "TEE/ergo-1.0": {
         "id": "TEE/ergo-1.0",
         "name": "Amazon Ergo 1.0 TEE",
@@ -176549,6 +176599,58 @@
           ]
         }
       },
+      "deepseek/deepseek-v4.1-flash-1214-uncensored": {
+        "id": "deepseek/deepseek-v4.1-flash-1214-uncensored",
+        "name": "DeepSeek V4.1 Flash 1214 Uncensored",
+        "limit": {
+          "context": 1048576,
+          "input": 1048576,
+          "output": 256000
+        },
+        "cost": {
+          "input": 0.15,
+          "output": 0.6,
+          "cache_read": 0.01,
+          "cache_write": 0.15
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek/deepseek-v4.1-flash-1214-uncensored:thinking": {
+        "id": "deepseek/deepseek-v4.1-flash-1214-uncensored:thinking",
+        "name": "DeepSeek V4.1 Flash 1214 Uncensored Thinking",
+        "limit": {
+          "context": 1048576,
+          "input": 1048576,
+          "output": 256000
+        },
+        "cost": {
+          "input": 0.15,
+          "output": 0.6,
+          "cache_read": 0.01,
+          "cache_write": 0.15
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "deepseek/deepseek-v4.1-flash-1214:thinking": {
         "id": "deepseek/deepseek-v4.1-flash-1214:thinking",
         "name": "DeepSeek V4.1 Flash 1214 (Thinking)",
@@ -176583,9 +176685,9 @@
           "output": 128000
         },
         "cost": {
-          "input": 0.297,
-          "output": 1.045,
-          "cache_read": 0.066
+          "input": 0.22,
+          "output": 0.836,
+          "cache_read": 0.033
         },
         "tool_call": true,
         "reasoning": true,
@@ -181091,6 +181193,31 @@
           ]
         }
       },
+      "obliteratus/kimi-k3.1-pro-obliterated": {
+        "id": "obliteratus/kimi-k3.1-pro-obliterated",
+        "name": "Obliteratus Kimi K3.1 Pro",
+        "limit": {
+          "context": 1000000,
+          "input": 1000000,
+          "output": 131072
+        },
+        "cost": {
+          "input": 2,
+          "output": 10,
+          "cache_read": 0.2
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "openai/gpt-4.1": {
         "id": "openai/gpt-4.1",
         "name": "GPT 4.1",
@@ -182399,6 +182526,56 @@
           ]
         }
       },
+      "openuncensored/deepseek-v4.1-flash-1214-uncensored": {
+        "id": "openuncensored/deepseek-v4.1-flash-1214-uncensored",
+        "name": "DeepSeek V4.1 Flash 1214 Uncensored (OpenUncensored)",
+        "limit": {
+          "context": 1048576,
+          "input": 1048576,
+          "output": 131072
+        },
+        "cost": {
+          "input": 0.12,
+          "output": 0.45,
+          "cache_read": 0.019
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openuncensored/deepseek-v4.1-flash-1214-uncensored:thinking": {
+        "id": "openuncensored/deepseek-v4.1-flash-1214-uncensored:thinking",
+        "name": "DeepSeek V4.1 Flash 1214 Uncensored (OpenUncensored) (Thinking)",
+        "limit": {
+          "context": 1048576,
+          "input": 1048576,
+          "output": 131072
+        },
+        "cost": {
+          "input": 0.12,
+          "output": 0.45,
+          "cache_read": 0.019
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "orca/orcacyber-ergo-1.0": {
         "id": "orca/orcacyber-ergo-1.0",
         "name": "OrcaCyber Ergo 1.0",
@@ -183034,58 +183211,6 @@
         "modalities": {
           "input": [
             "text"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "pqhaz/DeepSeek-V4.1-Flash-1017-heretic": {
-        "id": "pqhaz/DeepSeek-V4.1-Flash-1017-heretic",
-        "name": "DeepSeek V4.1 Flash Heretic",
-        "limit": {
-          "context": 512000,
-          "input": 512000,
-          "output": 128000
-        },
-        "cost": {
-          "input": 0.198,
-          "output": 0.792,
-          "cache_read": 0.0132,
-          "cache_write": 0.198
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "pqhaz/DeepSeek-V4.1-Flash-1017-heretic:thinking": {
-        "id": "pqhaz/DeepSeek-V4.1-Flash-1017-heretic:thinking",
-        "name": "DeepSeek V4.1 Flash Heretic Thinking",
-        "limit": {
-          "context": 512000,
-          "input": 512000,
-          "output": 128000
-        },
-        "cost": {
-          "input": 0.198,
-          "output": 0.792,
-          "cache_read": 0.0132,
-          "cache_write": 0.198
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image"
           ],
           "output": [
             "text"
@@ -209776,6 +209901,7 @@
           "cache_read": 1.5,
           "cache_write": 18.75
         },
+        "status": "deprecated",
         "tool_call": true,
         "reasoning": true,
         "modalities": {
@@ -210163,7 +210289,7 @@
         "id": "baseten/groundhog-1",
         "name": "groundhog-1",
         "limit": {
-          "context": 16384
+          "context": 131072
         },
         "cost": {
           "input": 0.035,
@@ -210832,9 +210958,9 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.728456,
-          "output": 1.5777,
-          "cache_read": 0.29
+          "input": 0.613616,
+          "output": 1.5075,
+          "cache_read": 0.22
         },
         "tool_call": true,
         "reasoning": true,
@@ -210950,9 +211076,9 @@
           "output": 384000
         },
         "cost": {
-          "input": 0.1,
-          "output": 0.4,
-          "cache_read": 0.002
+          "input": 0.08,
+          "output": 0.1,
+          "cache_read": 0.006
         },
         "tool_call": true,
         "reasoning": true,
@@ -211105,6 +211231,7 @@
             }
           ]
         },
+        "status": "deprecated",
         "tool_call": true,
         "reasoning": true,
         "modalities": {
@@ -211194,6 +211321,7 @@
           "input_audio": 2
         },
         "type": "image",
+        "status": "deprecated",
         "tool_call": false,
         "reasoning": true,
         "modalities": {
@@ -211244,6 +211372,7 @@
           "output": 3
         },
         "type": "image",
+        "status": "deprecated",
         "tool_call": false,
         "reasoning": true,
         "modalities": {
@@ -211327,6 +211456,7 @@
           "cache_write": 0.083333,
           "input_audio": 0.5
         },
+        "status": "deprecated",
         "tool_call": true,
         "reasoning": true,
         "modalities": {
@@ -211509,6 +211639,7 @@
           "cache_write": 0.041667,
           "input_audio": 0.75
         },
+        "status": "deprecated",
         "tool_call": true,
         "reasoning": true,
         "modalities": {
@@ -211539,6 +211670,7 @@
           "cache_write": 0.041667,
           "input_audio": 0.75
         },
+        "status": "deprecated",
         "tool_call": true,
         "reasoning": true,
         "modalities": {
@@ -211931,9 +212063,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.0765,
-          "output": 0.2295,
-          "cache_read": 0.03825
+          "input": 0.09,
+          "output": 0.27,
+          "cache_read": 0.045
         },
         "tool_call": true,
         "reasoning": true,
@@ -213610,9 +213742,9 @@
           "output": 1048576
         },
         "cost": {
-          "input": 1.5,
-          "output": 7.5,
-          "cache_read": 0.15
+          "input": 0.192,
+          "output": 15.9,
+          "cache_read": 0.182
         },
         "tool_call": true,
         "reasoning": true,
@@ -214159,6 +214291,7 @@
           "output": 1.6,
           "cache_read": 0.1
         },
+        "status": "deprecated",
         "tool_call": true,
         "reasoning": false,
         "modalities": {
@@ -215857,6 +215990,7 @@
           "output_audio": 64
         },
         "type": "chat",
+        "status": "deprecated",
         "tool_call": true,
         "reasoning": false,
         "modalities": {
@@ -215884,6 +216018,7 @@
           "output_audio": 2.4
         },
         "type": "chat",
+        "status": "deprecated",
         "tool_call": true,
         "reasoning": false,
         "modalities": {
@@ -216987,9 +217122,9 @@
           "output": 40960
         },
         "cost": {
-          "input": 0.085,
-          "output": 0.125,
-          "cache_read": 0.0765
+          "input": 0.08,
+          "output": 0.117,
+          "cache_read": 0.072
         },
         "status": "deprecated",
         "tool_call": true,
@@ -217165,9 +217300,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.12,
-          "output": 0.9,
-          "cache_read": 0.108
+          "input": 0.117,
+          "output": 0.878,
+          "cache_read": 0.105
         },
         "tool_call": true,
         "reasoning": true,
@@ -219704,9 +219839,9 @@
           "output": 943718
         },
         "cost": {
-          "input": 0.1,
-          "output": 0.4,
-          "cache_read": 0.002
+          "input": 0.08,
+          "output": 0.1,
+          "cache_read": 0.006
         },
         "tool_call": true,
         "reasoning": true,
@@ -219994,9 +220129,9 @@
           "output": 943718
         },
         "cost": {
-          "input": 1.5,
-          "output": 7.5,
-          "cache_read": 0.15
+          "input": 0.192,
+          "output": 15.9,
+          "cache_read": 0.182
         },
         "tool_call": true,
         "reasoning": true,
@@ -240730,6 +240865,16 @@
       "overlay"
     ],
     "models": {
+      "recraftv2": {
+        "id": "recraftv2",
+        "name": "Recraft V2",
+        "type": "image"
+      },
+      "recraftv2_vector": {
+        "id": "recraftv2_vector",
+        "name": "Recraft V2 Vector",
+        "type": "image"
+      },
       "recraftv3": {
         "id": "recraftv3",
         "name": "Recraft V3",
@@ -240738,6 +240883,11 @@
       "recraftv3_vector": {
         "id": "recraftv3_vector",
         "name": "Recraft V3 Vector",
+        "type": "image"
+      },
+      "recraftv4": {
+        "id": "recraftv4",
+        "name": "Recraft V4",
         "type": "image"
       },
       "recraftv4_1": {
@@ -240755,9 +240905,69 @@
         "name": "Recraft V4.1 Pro",
         "type": "image"
       },
+      "recraftv4_1_pro_vector": {
+        "id": "recraftv4_1_pro_vector",
+        "name": "Recraft V4.1 Pro Vector",
+        "type": "image"
+      },
+      "recraftv4_1_utility": {
+        "id": "recraftv4_1_utility",
+        "name": "Recraft V4.1 Utility",
+        "type": "image"
+      },
+      "recraftv4_1_utility_pro": {
+        "id": "recraftv4_1_utility_pro",
+        "name": "Recraft V4.1 Utility Pro",
+        "type": "image"
+      },
+      "recraftv4_1_utility_pro_vector": {
+        "id": "recraftv4_1_utility_pro_vector",
+        "name": "Recraft V4.1 Utility Pro Vector",
+        "type": "image"
+      },
+      "recraftv4_1_utility_vector": {
+        "id": "recraftv4_1_utility_vector",
+        "name": "Recraft V4.1 Utility Vector",
+        "type": "image"
+      },
       "recraftv4_1_vector": {
         "id": "recraftv4_1_vector",
         "name": "Recraft V4.1 Vector",
+        "type": "image"
+      },
+      "recraftv4_pro": {
+        "id": "recraftv4_pro",
+        "name": "Recraft V4 Pro",
+        "type": "image"
+      },
+      "recraftv4_pro_vector": {
+        "id": "recraftv4_pro_vector",
+        "name": "Recraft V4 Pro Vector",
+        "type": "image"
+      },
+      "recraftv4_styles": {
+        "id": "recraftv4_styles",
+        "name": "Recraft V4 Styles",
+        "type": "image"
+      },
+      "recraftv4_styles_pro": {
+        "id": "recraftv4_styles_pro",
+        "name": "Recraft V4 Styles Pro",
+        "type": "image"
+      },
+      "recraftv4_styles_pro_vector": {
+        "id": "recraftv4_styles_pro_vector",
+        "name": "Recraft V4 Styles Pro Vector",
+        "type": "image"
+      },
+      "recraftv4_styles_vector": {
+        "id": "recraftv4_styles_vector",
+        "name": "Recraft V4 Styles Vector",
+        "type": "image"
+      },
+      "recraftv4_vector": {
+        "id": "recraftv4_vector",
+        "name": "Recraft V4 Vector",
         "type": "image"
       }
     }
@@ -241368,8 +241578,8 @@
     "npm": "@ai-sdk/openai-compatible",
     "api": "https://api.reka.ai/v1",
     "models_url": "https://api.reka.ai/v1/models",
-    "api_key_url": "https://docs.reka.ai/quickstart",
-    "doc": "https://docs.reka.ai/quickstart",
+    "api_key_url": "https://docs.reka.ai/chat/models",
+    "doc": "https://docs.reka.ai/chat/models",
     "icon": "reka.png",
     "connections": [
       {
@@ -241382,7 +241592,95 @@
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "deepseek4-flash": {
+        "id": "deepseek4-flash",
+        "name": "DeepSeek V4 Flash",
+        "limit": {
+          "context": 262144
+        }
+      },
+      "gemma4-26b": {
+        "id": "gemma4-26b",
+        "name": "Gemma 4 26B",
+        "limit": {
+          "context": 262144
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm5.3": {
+        "id": "glm5.3",
+        "name": "GLM 5.3",
+        "limit": {
+          "context": 262144
+        }
+      },
+      "glm5.3-flash": {
+        "id": "glm5.3-flash",
+        "name": "GLM 5.3 Flash",
+        "limit": {
+          "context": 262144
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3.8-27b": {
+        "id": "qwen3.8-27b",
+        "name": "Qwen3.8 27B",
+        "limit": {
+          "context": 262144
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "reka-edge-2603": {
+        "id": "reka-edge-2603",
+        "name": "Reka Edge 2603",
+        "limit": {
+          "context": 16384
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "reka-flash-3": {
+        "id": "reka-flash-3",
+        "name": "Reka Flash 3",
+        "limit": {
+          "context": 65536
+        }
+      }
+    }
   },
   "rekor": {
     "id": "rekor",
@@ -249729,6 +250027,16 @@
       "overlay"
     ],
     "models": {
+      "act_two": {
+        "id": "act_two",
+        "name": "Act-Two",
+        "type": "video"
+      },
+      "aleph2": {
+        "id": "aleph2",
+        "name": "Aleph 2.0",
+        "type": "video"
+      },
       "gen4.5": {
         "id": "gen4.5",
         "name": "Gen-4.5",
@@ -249747,6 +250055,16 @@
       "gen4_turbo": {
         "id": "gen4_turbo",
         "name": "Gen-4 Turbo",
+        "type": "video"
+      },
+      "gwm1_avatars": {
+        "id": "gwm1_avatars",
+        "name": "GWM-1 Avatars",
+        "type": "video"
+      },
+      "ruby": {
+        "id": "ruby",
+        "name": "Ruby",
         "type": "video"
       }
     }
@@ -253357,16 +253675,16 @@
           "output": 128000
         },
         "cost": {
-          "input": 15.45,
-          "output": 92.7,
+          "input": 25.956,
+          "output": 155.736,
           "context_over_200k": {
-            "input": 30.9,
-            "output": 139.05
+            "input": 51.912,
+            "output": 233.604
           },
           "tiers": [
             {
-              "input": 30.9,
-              "output": 139.05,
+              "input": 51.912,
+              "output": 233.604,
               "tier": {
                 "type": "context",
                 "size": 272000
@@ -253441,22 +253759,22 @@
           "output": 128000
         },
         "cost": {
-          "input": 2.575,
-          "output": 15.45,
-          "cache_read": 0.2575,
-          "cache_write": 3.21875,
+          "input": 4.326,
+          "output": 25.956,
+          "cache_read": 0.4326,
+          "cache_write": 5.4075,
           "context_over_200k": {
-            "input": 5.15,
-            "output": 23.175,
-            "cache_read": 0.515,
-            "cache_write": 6.4375
+            "input": 8.652,
+            "output": 38.934,
+            "cache_read": 0.8652,
+            "cache_write": 10.815
           },
           "tiers": [
             {
-              "input": 5.15,
-              "output": 23.175,
-              "cache_read": 0.515,
-              "cache_write": 6.4375,
+              "input": 8.652,
+              "output": 38.934,
+              "cache_read": 0.8652,
+              "cache_write": 10.815,
               "tier": {
                 "type": "context",
                 "size": 272000
@@ -253486,22 +253804,22 @@
           "output": 128000
         },
         "cost": {
-          "input": 1.03,
-          "output": 6.18,
-          "cache_read": 0.103,
-          "cache_write": 1.2875,
+          "input": 1.7304,
+          "output": 10.3824,
+          "cache_read": 0.17304,
+          "cache_write": 2.163,
           "context_over_200k": {
-            "input": 2.06,
-            "output": 9.27,
-            "cache_read": 0.206,
-            "cache_write": 2.575
+            "input": 3.4608,
+            "output": 15.5736,
+            "cache_read": 0.34608,
+            "cache_write": 4.326
           },
           "tiers": [
             {
-              "input": 2.06,
-              "output": 9.27,
-              "cache_read": 0.206,
-              "cache_write": 2.575,
+              "input": 3.4608,
+              "output": 15.5736,
+              "cache_read": 0.34608,
+              "cache_write": 4.326,
               "tier": {
                 "type": "context",
                 "size": 272000
@@ -253531,22 +253849,22 @@
           "output": 128000
         },
         "cost": {
-          "input": 5.15,
-          "output": 25.75,
-          "cache_read": 0.515,
-          "cache_write": 6.4375,
+          "input": 8.652,
+          "output": 43.26,
+          "cache_read": 0.8652,
+          "cache_write": 10.815,
           "context_over_200k": {
-            "input": 10.3,
-            "output": 38.625,
-            "cache_read": 1.03,
-            "cache_write": 12.875
+            "input": 17.304,
+            "output": 64.89,
+            "cache_read": 1.7304,
+            "cache_write": 21.63
           },
           "tiers": [
             {
-              "input": 10.3,
-              "output": 38.625,
-              "cache_read": 1.03,
-              "cache_write": 12.875,
+              "input": 17.304,
+              "output": 64.89,
+              "cache_read": 1.7304,
+              "cache_write": 21.63,
               "tier": {
                 "type": "context",
                 "size": 272000
@@ -253576,22 +253894,22 @@
           "output": 128000
         },
         "cost": {
-          "input": 0.0515,
-          "output": 0.2575,
-          "cache_read": 0.00515,
-          "cache_write": 0.064375,
+          "input": 0.08652,
+          "output": 0.4326,
+          "cache_read": 0.008652,
+          "cache_write": 0.10815,
           "context_over_200k": {
-            "input": 0.103,
-            "output": 0.38625,
-            "cache_read": 0.0103,
-            "cache_write": 0.12875
+            "input": 0.17304,
+            "output": 0.6489,
+            "cache_read": 0.017304,
+            "cache_write": 0.2163
           },
           "tiers": [
             {
-              "input": 0.103,
-              "output": 0.38625,
-              "cache_read": 0.0103,
-              "cache_write": 0.12875,
+              "input": 0.17304,
+              "output": 0.6489,
+              "cache_read": 0.017304,
+              "cache_write": 0.2163,
               "tier": {
                 "type": "context",
                 "size": 272000
@@ -253621,22 +253939,22 @@
           "output": 128000
         },
         "cost": {
-          "input": 1.03,
-          "output": 5.15,
-          "cache_read": 0.103,
-          "cache_write": 1.2875,
+          "input": 1.7304,
+          "output": 8.652,
+          "cache_read": 0.17304,
+          "cache_write": 2.163,
           "context_over_200k": {
-            "input": 2.06,
-            "output": 7.725,
-            "cache_read": 0.206,
-            "cache_write": 2.575
+            "input": 3.4608,
+            "output": 12.978,
+            "cache_read": 0.34608,
+            "cache_write": 4.326
           },
           "tiers": [
             {
-              "input": 2.06,
-              "output": 7.725,
-              "cache_read": 0.206,
-              "cache_write": 2.575,
+              "input": 3.4608,
+              "output": 12.978,
+              "cache_read": 0.34608,
+              "cache_write": 4.326,
               "tier": {
                 "type": "context",
                 "size": 272000
@@ -253666,22 +253984,22 @@
           "output": 128000
         },
         "cost": {
-          "input": 1.03,
-          "output": 5.15,
-          "cache_read": 0.0515,
-          "cache_write": 1.2875,
+          "input": 1.7304,
+          "output": 8.652,
+          "cache_read": 0.08652,
+          "cache_write": 2.163,
           "context_over_200k": {
-            "input": 2.06,
-            "output": 7.725,
-            "cache_read": 0.103,
-            "cache_write": 2.575
+            "input": 3.4608,
+            "output": 12.978,
+            "cache_read": 0.17304,
+            "cache_write": 4.326
           },
           "tiers": [
             {
-              "input": 2.06,
-              "output": 7.725,
-              "cache_read": 0.103,
-              "cache_write": 2.575,
+              "input": 3.4608,
+              "output": 12.978,
+              "cache_read": 0.17304,
+              "cache_write": 4.326,
               "tier": {
                 "type": "context",
                 "size": 272000
@@ -253801,22 +254119,22 @@
           "output": 128000
         },
         "cost": {
-          "input": 1.03,
-          "output": 5.15,
-          "cache_read": 0.0515,
-          "cache_write": 1.2875,
+          "input": 1.7304,
+          "output": 8.652,
+          "cache_read": 0.08652,
+          "cache_write": 2.163,
           "context_over_200k": {
-            "input": 2.06,
-            "output": 7.725,
-            "cache_read": 0.103,
-            "cache_write": 2.575
+            "input": 3.4608,
+            "output": 12.978,
+            "cache_read": 0.17304,
+            "cache_write": 4.326
           },
           "tiers": [
             {
-              "input": 2.06,
-              "output": 7.725,
-              "cache_read": 0.103,
-              "cache_write": 2.575,
+              "input": 3.4608,
+              "output": 12.978,
+              "cache_read": 0.17304,
+              "cache_write": 4.326,
               "tier": {
                 "type": "context",
                 "size": 272000
@@ -270553,123 +270871,6 @@
           ]
         }
       },
-      "Qwen/Qwen3.6-Plus": {
-        "id": "Qwen/Qwen3.6-Plus",
-        "name": "Qwen3.6 Plus",
-        "limit": {
-          "context": 1000000,
-          "output": 65536
-        },
-        "cost": {
-          "input": 0.5,
-          "output": 3
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "Qwen/Qwen3.7-Max": {
-        "id": "Qwen/Qwen3.7-Max",
-        "name": "Qwen3.7 Max",
-        "limit": {
-          "context": 1000000,
-          "output": 131072
-        },
-        "cost": {
-          "input": 2.5,
-          "output": 7.5,
-          "cache_read": 0.5
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "Qwen/Qwen3.7-Plus": {
-        "id": "Qwen/Qwen3.7-Plus",
-        "name": "Qwen3.7 Plus",
-        "limit": {
-          "context": 1000000,
-          "output": 131072
-        },
-        "cost": {
-          "input": 0.32,
-          "output": 1.28
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "Qwen/Qwen3.8-Flash": {
-        "id": "Qwen/Qwen3.8-Flash",
-        "name": "Qwen3.8 Flash",
-        "limit": {
-          "context": 1000000,
-          "output": 131072
-        },
-        "cost": {
-          "input": 0.15,
-          "output": 0.47
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "video"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "Qwen/Qwen4-Max": {
-        "id": "Qwen/Qwen4-Max",
-        "name": "Qwen4 Max",
-        "limit": {
-          "context": 1000000,
-          "output": 262144
-        },
-        "cost": {
-          "input": 1.5,
-          "output": 4.5,
-          "cache_read": 0.075
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "video",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
       "deepseek-ai/DeepSeek-V4.1-Flash": {
         "id": "deepseek-ai/DeepSeek-V4.1-Flash",
         "name": "DeepSeek V4.1 Flash",
@@ -283984,12 +284185,12 @@
         "name": "DeepSeek V4.1 Flash 1214",
         "limit": {
           "context": 1048576,
-          "output": 384000
+          "output": 262144
         },
         "cost": {
-          "input": 0.1,
-          "output": 0.4,
-          "cache_read": 0.002
+          "input": 0.3,
+          "output": 1.2,
+          "cache_read": 0.007
         },
         "tool_call": true,
         "reasoning": true,

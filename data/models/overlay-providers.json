@@ -16700,7 +16700,38 @@
     "api_key_url": "https://routeway.ai/dashboard",
     "doc": "https://docs.routeway.ai/",
     "icon": "routeway.ico",
-    "models": {}
+    "models": {
+      "gemma-4-26b-a4b-it-chimerax:free": {
+        "name": "Gemma 4 26B A4B IT Chimerax (Free)",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 62000 }
+      },
+      "gemma-4-26b-a4b-it-darksoul:free": {
+        "name": "Gemma 4 26B A4B IT Darksoul (Free)",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 62000 }
+      },
+      "gemma-4-26b-a4b-it-luminous:free": {
+        "name": "Gemma 4 26B A4B IT Luminous (Free)",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 62000 }
+      },
+      "gemma-4-26b-a4b-it-moonlight:free": {
+        "name": "Gemma 4 26B A4B IT Moonlight (Free)",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 62000 }
+      },
+      "gemma-4-26b-a4b-it-musica:free": {
+        "name": "Gemma 4 26B A4B IT Musica (Free)",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 62000 }
+      },
+      "gemma-4-26b-a4b-it-meromero:free": {
+        "name": "Gemma 4 26B A4B IT MeroMero (Free)",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 62000 }
+      }
+    }
   },
   "rozetta": {
     "id": "rozetta",
@@ -17280,11 +17311,11 @@
   "scaledown": {
     "id": "scaledown",
     "name": "ScaleDown",
-    "api": "https://api.scaledown.xyz/v1",
+    "api": "https://api.scaledown.ai/v1",
     "connections": [
       {
         "protocol": "openai-compatible",
-        "base_url": "https://api.scaledown.xyz/v1",
+        "base_url": "https://api.scaledown.ai/v1",
         "auth_required": true,
         "catalog_pricing": false
       }
@@ -17292,7 +17323,29 @@
     "api_key_url": "https://scaledown.ai/",
     "doc": "https://docs.scaledown.ai/api-reference/openai-compatibility",
     "icon": "scaledown.png",
-    "models": {}
+    "models": {
+      "compress": {
+        "name": "ScaleDown Compress",
+        "limit": { "context": 1000000 }
+      },
+      "extract-1": {
+        "name": "ScaleDown Extract 1",
+        "limit": { "context": 1000000 }
+      },
+      "summarize-1": {
+        "name": "ScaleDown Summarize 1",
+        "limit": { "context": 1000000 }
+      },
+      "toolcall-1": {
+        "name": "ScaleDown Toolcall 1",
+        "limit": { "context": 1000000 }
+      },
+      "classify-1": {
+        "name": "ScaleDown Classify 1",
+        "type": "decision",
+        "limit": { "context": 1000000 }
+      }
+    }
   },
   "scaleway": {
     "_existing_only": true,
@@ -17845,6 +17898,10 @@
       "stt-async-v6": {
         "name": "Soniox STT Async v6",
         "type": "transcription"
+      },
+      "tts-rt-v2": {
+        "name": "Soniox TTS Real-Time v2",
+        "type": "speech"
       }
     }
   },
@@ -17973,7 +18030,30 @@
     "id": "speechmatics",
     "name": "Speechmatics",
     "homepage": "https://docs.speechmatics.com/",
-    "doc": "https://docs.speechmatics.com/"
+    "doc": "https://docs.speechmatics.com/speech-to-text/models",
+    "api": "https://eu1.asr.api.speechmatics.com",
+    "models": {
+      "enhanced": {
+        "name": "Speechmatics Enhanced",
+        "type": "transcription"
+      },
+      "standard": {
+        "name": "Speechmatics Standard",
+        "type": "transcription"
+      },
+      "melia-1": {
+        "name": "Speechmatics Melia 1",
+        "type": "transcription"
+      },
+      "oak-1": {
+        "name": "Speechmatics Oak 1",
+        "type": "transcription"
+      },
+      "linden-1": {
+        "name": "Speechmatics Linden 1",
+        "type": "transcription"
+      }
+    }
   },
   "spekaai": {
     "id": "spekaai",

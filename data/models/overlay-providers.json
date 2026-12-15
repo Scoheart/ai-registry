@@ -9728,7 +9728,51 @@
     "id": "jantaris",
     "name": "Jantaris",
     "api": "https://jantaris.com/v1",
-    "homepage": "https://jantaris.com/"
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://jantaris.com/v1",
+        "auth_required": true
+      }
+    ],
+    "doc": "https://jantaris.com/docs/chat",
+    "homepage": "https://jantaris.com/",
+    "models": {
+      "claude-opus-5.5": {
+        "name": "Claude Opus 5.5"
+      },
+      "claude-sonnet-5": {
+        "name": "Claude Sonnet 5"
+      },
+      "claude-fable-5.1": {
+        "name": "Claude Fable 5.1"
+      },
+      "gpt-6-sol": {
+        "name": "GPT-6 Sol"
+      },
+      "gpt-6-luna": {
+        "name": "GPT-6 Luna"
+      },
+      "gpt-6-astra": {
+        "name": "GPT-6 Astra"
+      },
+      "gemini-3.6-flash": {
+        "name": "Gemini 3.6 Flash"
+      },
+      "deepseek-v4-flash": {
+        "name": "DeepSeek V4 Flash"
+      },
+      "glm-5.2": {
+        "name": "GLM-5.2"
+      },
+      "kimi-k3": {
+        "name": "Kimi K3"
+      },
+      "gpt-image-2.5": {
+        "name": "GPT Image 2.5",
+        "type": "image"
+      }
+    }
   },
   "jevapipro": {
     "id": "jevapipro",
@@ -9989,8 +10033,42 @@
   "kittenml": {
     "id": "kittenml",
     "name": "KittenML",
-    "api": "https://api.kittenml.com/v1/audio/speech",
-    "homepage": "https://kittenml.com"
+    "api": "https://api.kittenml.com/v1",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.kittenml.com/v1",
+        "auth_required": true
+      }
+    ],
+    "doc": "https://docs.kittenml.com/models",
+    "homepage": "https://kittenml.com",
+    "models": {
+      "kitten-asr-pro-enhanced": {
+        "name": "Kitten ASR Pro Enhanced",
+        "type": "transcription"
+      },
+      "kitten-tts-2-latest": {
+        "name": "Kitten TTS 2",
+        "type": "speech"
+      },
+      "kitten-tts-2-mini": {
+        "name": "Kitten TTS 2 Mini",
+        "type": "speech"
+      },
+      "kitten-tts-2-nano": {
+        "name": "Kitten TTS 2 Nano",
+        "type": "speech"
+      },
+      "kitten-tts-2-pico": {
+        "name": "Kitten TTS 2 Pico",
+        "type": "speech"
+      },
+      "kitten-tts-mini-0.8": {
+        "name": "KittenTTS 0.8 Mini",
+        "type": "speech"
+      }
+    }
   },
   "klavo": {
     "_existing_only": true,
@@ -23113,6 +23191,24 @@
       },
       "gemma-4-31b-it": {
         "name": "Gemma 4 31B IT"
+      },
+      "qwen-4-35b-a3b": {
+        "name": "Qwen 4 35B A3B",
+        "limit": {
+          "context": 1048576
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       }
     }
   },

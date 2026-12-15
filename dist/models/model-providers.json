@@ -91727,7 +91727,80 @@
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "deepseek-r1": {
+        "id": "deepseek-r1",
+        "name": "deepseek-r1"
+      },
+      "deepseek-reasoner": {
+        "id": "deepseek-reasoner",
+        "name": "deepseek-reasoner"
+      },
+      "deepseek-v4-pro": {
+        "id": "deepseek-v4-pro",
+        "name": "deepseek-v4-pro"
+      },
+      "deepseek-v4.1-flash": {
+        "id": "deepseek-v4.1-flash",
+        "name": "deepseek-v4.1-flash"
+      },
+      "gapgpt-deepseek-v4.1-flash": {
+        "id": "gapgpt-deepseek-v4.1-flash",
+        "name": "gapgpt-deepseek-v4.1-flash"
+      },
+      "gpt-4o-mini-tts": {
+        "id": "gpt-4o-mini-tts",
+        "name": "gpt-4o-mini-tts",
+        "type": "speech"
+      },
+      "gpt-5.6-luna": {
+        "id": "gpt-5.6-luna",
+        "name": "gpt-5.6-luna"
+      },
+      "gpt-5.6-sol": {
+        "id": "gpt-5.6-sol",
+        "name": "gpt-5.6-sol"
+      },
+      "gpt-5.6-terra": {
+        "id": "gpt-5.6-terra",
+        "name": "gpt-5.6-terra"
+      },
+      "gpt-6-astra": {
+        "id": "gpt-6-astra",
+        "name": "gpt-6-astra"
+      },
+      "gpt-6-luna": {
+        "id": "gpt-6-luna",
+        "name": "gpt-6-luna"
+      },
+      "gpt-6.1-sol": {
+        "id": "gpt-6.1-sol",
+        "name": "gpt-6.1-sol"
+      },
+      "gpt-6.1-terra": {
+        "id": "gpt-6.1-terra",
+        "name": "gpt-6.1-terra"
+      },
+      "gpt-6.2-sol": {
+        "id": "gpt-6.2-sol",
+        "name": "gpt-6.2-sol"
+      },
+      "text-embedding-3-large": {
+        "id": "text-embedding-3-large",
+        "name": "text-embedding-3-large",
+        "type": "embedding"
+      },
+      "text-embedding-3-small": {
+        "id": "text-embedding-3-small",
+        "name": "text-embedding-3-small",
+        "type": "embedding"
+      },
+      "whisper-1": {
+        "id": "whisper-1",
+        "name": "whisper-1",
+        "type": "transcription"
+      }
+    }
   },
   "gapi": {
     "id": "gapi",
@@ -91772,8 +91845,8 @@
     "npm": "@ai-sdk/openai-compatible",
     "api": "https://api.gebai.ca/v2",
     "models_url": "https://api.gebai.ca/v2/models",
-    "api_key_url": "https://gebai.ca/ar/developers",
-    "doc": "https://gebai.ca/ar/developers",
+    "api_key_url": "https://gebai.ca/developers",
+    "doc": "https://gebai.ca/developers",
     "icon": "gebai.png",
     "connections": [
       {
@@ -91786,7 +91859,12 @@
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "geb": {
+        "id": "geb",
+        "name": "geb"
+      }
+    }
   },
   "generated-photos-api": {
     "id": "generated-photos-api",
@@ -94263,7 +94341,7 @@
     "models": {
       "MiniMaxAI/MiniMax-M2.7": {
         "id": "MiniMaxAI/MiniMax-M2.7",
-        "name": "MiniMax-M2.7",
+        "name": "MiniMaxAI/MiniMax-M2.7",
         "limit": {
           "context": 196608,
           "output": 131072
@@ -94325,9 +94403,17 @@
           ]
         }
       },
+      "Qwen/Qwen3.5-397B-A17B": {
+        "id": "Qwen/Qwen3.5-397B-A17B",
+        "name": "Qwen/Qwen3.5-397B-A17B"
+      },
+      "Qwen/Qwen3.6-Plus": {
+        "id": "Qwen/Qwen3.6-Plus",
+        "name": "Qwen/Qwen3.6-Plus"
+      },
       "Qwen/Qwen3.7-Max": {
         "id": "Qwen/Qwen3.7-Max",
-        "name": "Qwen3.7 Max",
+        "name": "Qwen/Qwen3.7-Max",
         "limit": {
           "context": 1000000,
           "output": 131072
@@ -94402,6 +94488,14 @@
           ]
         }
       },
+      "XiaomiMiMo/MiMo-V2.5-Pro": {
+        "id": "XiaomiMiMo/MiMo-V2.5-Pro",
+        "name": "XiaomiMiMo/MiMo-V2.5-Pro"
+      },
+      "anthropic/claude-haiku-4.5": {
+        "id": "anthropic/claude-haiku-4.5",
+        "name": "anthropic/claude-haiku-4.5"
+      },
       "anthropic/claude-opus-4.6": {
         "id": "anthropic/claude-opus-4.6",
         "name": "Claude Opus 4.6",
@@ -94428,7 +94522,7 @@
       },
       "anthropic/claude-opus-4.7": {
         "id": "anthropic/claude-opus-4.7",
-        "name": "Claude Opus 4.7",
+        "name": "anthropic/claude-opus-4.7",
         "limit": {
           "context": 409600,
           "output": 128000
@@ -94477,7 +94571,7 @@
       },
       "anthropic/claude-sonnet-4.6": {
         "id": "anthropic/claude-sonnet-4.6",
-        "name": "Claude Sonnet 4.6",
+        "name": "anthropic/claude-sonnet-4.6",
         "limit": {
           "context": 409600,
           "output": 128000
@@ -94499,9 +94593,17 @@
           ]
         }
       },
+      "bytedance/seed-2.0-mini": {
+        "id": "bytedance/seed-2.0-mini",
+        "name": "bytedance/seed-2.0-mini"
+      },
+      "deepseek-ai/DeepSeek-V3.2": {
+        "id": "deepseek-ai/DeepSeek-V3.2",
+        "name": "deepseek-ai/DeepSeek-V3.2"
+      },
       "deepseek-ai/DeepSeek-V4-Flash": {
         "id": "deepseek-ai/DeepSeek-V4-Flash",
-        "name": "DeepSeek V4 Flash",
+        "name": "deepseek-ai/DeepSeek-V4-Flash",
         "limit": {
           "context": 1048575,
           "output": 384000
@@ -94524,7 +94626,7 @@
       },
       "deepseek-ai/DeepSeek-V4-Pro": {
         "id": "deepseek-ai/DeepSeek-V4-Pro",
-        "name": "DeepSeek V4 Pro",
+        "name": "deepseek-ai/DeepSeek-V4-Pro",
         "limit": {
           "context": 1048576,
           "output": 384000
@@ -94545,9 +94647,37 @@
           ]
         }
       },
+      "google/gemini-3-flash-preview": {
+        "id": "google/gemini-3-flash-preview",
+        "name": "google/gemini-3-flash-preview"
+      },
+      "google/gemini-3.1-flash-lite-preview": {
+        "id": "google/gemini-3.1-flash-lite-preview",
+        "name": "google/gemini-3.1-flash-lite-preview"
+      },
+      "google/gemini-3.1-pro-preview": {
+        "id": "google/gemini-3.1-pro-preview",
+        "name": "google/gemini-3.1-pro-preview"
+      },
+      "google/gemma-4-26b-a4b-it": {
+        "id": "google/gemma-4-26b-a4b-it",
+        "name": "google/gemma-4-26b-a4b-it"
+      },
+      "google/gemma-4-31b-it": {
+        "id": "google/gemma-4-31b-it",
+        "name": "google/gemma-4-31b-it"
+      },
+      "kwaipilot/kat-coder-pro-v2": {
+        "id": "kwaipilot/kat-coder-pro-v2",
+        "name": "kwaipilot/kat-coder-pro-v2"
+      },
+      "meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP8": {
+        "id": "meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP8",
+        "name": "meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP8"
+      },
       "moonshotai/Kimi-K2.6": {
         "id": "moonshotai/Kimi-K2.6",
-        "name": "Kimi K2.6",
+        "name": "moonshotai/Kimi-K2.6",
         "limit": {
           "context": 65536,
           "output": 65536
@@ -94591,9 +94721,13 @@
           ]
         }
       },
+      "nvidia/nemotron-3-nano-omni": {
+        "id": "nvidia/nemotron-3-nano-omni",
+        "name": "nvidia/nemotron-3-nano-omni"
+      },
       "openai/gpt-5.5": {
         "id": "openai/gpt-5.5",
-        "name": "GPT-5.5",
+        "name": "openai/gpt-5.5",
         "limit": {
           "context": 1050000,
           "input": 922000,
@@ -94616,6 +94750,10 @@
             "text"
           ]
         }
+      },
+      "tencent/hy3-preview": {
+        "id": "tencent/hy3-preview",
+        "name": "tencent/hy3-preview"
       },
       "zai-org/GLM-5-FP8": {
         "id": "zai-org/GLM-5-FP8",
@@ -94642,7 +94780,7 @@
       },
       "zai-org/GLM-5.1-FP8": {
         "id": "zai-org/GLM-5.1-FP8",
-        "name": "GLM-5.1",
+        "name": "zai-org/GLM-5.1-FP8",
         "limit": {
           "context": 202752,
           "output": 131072
@@ -94847,7 +94985,20 @@
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "MiniMaxAI/MiniMax-M2.7": {
+        "id": "MiniMaxAI/MiniMax-M2.7",
+        "name": "MiniMaxAI/MiniMax-M2.7"
+      },
+      "deepseek-ai/DeepSeek-V4-Flash-0731": {
+        "id": "deepseek-ai/DeepSeek-V4-Flash-0731",
+        "name": "deepseek-ai/DeepSeek-V4-Flash-0731"
+      },
+      "zai-org/GLM-5.3-Flash": {
+        "id": "zai-org/GLM-5.3-Flash",
+        "name": "zai-org/GLM-5.3-Flash"
+      }
+    }
   },
   "google": {
     "id": "google",

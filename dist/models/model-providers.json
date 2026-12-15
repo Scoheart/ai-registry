@@ -82210,6 +82210,30 @@
           ]
         }
       },
+      "deepseek-v4-1-flash-1214": {
+        "id": "deepseek-v4-1-flash-1214",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "limit": {
+          "context": 1048576,
+          "output": 393216
+        },
+        "cost": {
+          "input": 0.1125,
+          "output": 0.45,
+          "cache_read": 0.00225
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "deepseek-v4-flash-0731": {
         "id": "deepseek-v4-flash-0731",
         "name": "DeepSeek V4 Flash 0731",
@@ -82956,6 +82980,30 @@
             "text",
             "image",
             "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "minimax-m4-highspeed": {
+        "id": "minimax-m4-highspeed",
+        "name": "MiniMax M4 Highspeed",
+        "limit": {
+          "context": 1048576,
+          "output": 262144
+        },
+        "cost": {
+          "input": 2,
+          "output": 7.75,
+          "cache_read": 0.125
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
           ],
           "output": [
             "text"
@@ -103745,6 +103793,72 @@
           ]
         }
       },
+      "CohereLabs/c4ai-command-a-03-2025": {
+        "id": "CohereLabs/c4ai-command-a-03-2025",
+        "name": "Command A",
+        "limit": {
+          "context": 256000,
+          "output": 8192
+        },
+        "cost": {
+          "input": 2.5,
+          "output": 10
+        },
+        "tool_call": true,
+        "reasoning": false,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "CohereLabs/c4ai-command-r-plus-08-2024": {
+        "id": "CohereLabs/c4ai-command-r-plus-08-2024",
+        "name": "Command R+",
+        "limit": {
+          "context": 128000,
+          "output": 4000
+        },
+        "cost": {
+          "input": 2.5,
+          "output": 10
+        },
+        "tool_call": true,
+        "reasoning": false,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "CohereLabs/c4ai-command-r7b-12-2024": {
+        "id": "CohereLabs/c4ai-command-r7b-12-2024",
+        "name": "Command R7B",
+        "limit": {
+          "context": 128000,
+          "output": 4000
+        },
+        "cost": {
+          "input": 0.0375,
+          "output": 0.15
+        },
+        "tool_call": true,
+        "reasoning": false,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "CohereLabs/command-a-plus-05-2026-bf16": {
         "id": "CohereLabs/command-a-plus-05-2026-bf16",
         "name": "Command A Plus",
@@ -104416,9 +104530,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.085,
-          "output": 0.125,
-          "cache_read": 0.0765
+          "input": 0.08,
+          "output": 0.117,
+          "cache_read": 0.072
         },
         "tool_call": true,
         "reasoning": true,
@@ -104559,8 +104673,9 @@
           "output": 262144
         },
         "cost": {
-          "input": 0.04,
-          "output": 0.3
+          "input": 0.048,
+          "output": 0.288,
+          "cache_read": 0.0024
         },
         "tool_call": true,
         "reasoning": true,
@@ -104906,7 +105021,7 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.762212,
+          "input": 0.75038,
           "output": 1.5625,
           "cache_read": 0.29
         },
@@ -105000,9 +105115,9 @@
           "output": 384000
         },
         "cost": {
-          "input": 0.018,
-          "output": 0.45,
-          "cache_read": 0.0135
+          "input": 0.1,
+          "output": 0.39,
+          "cache_read": 0.002
         },
         "tool_call": true,
         "reasoning": true,
@@ -105138,9 +105253,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.06,
-          "output": 0.26,
-          "cache_read": 0.03
+          "input": 0.0765,
+          "output": 0.2295,
+          "cache_read": 0.03825
         },
         "tool_call": true,
         "reasoning": true,
@@ -105604,9 +105719,9 @@
           "output": 1048576
         },
         "cost": {
-          "input": 0.45,
-          "output": 3.5,
-          "cache_read": 0.3
+          "input": 1.5,
+          "output": 7.5,
+          "cache_read": 0.15
         },
         "tool_call": true,
         "reasoning": true,
@@ -107135,7 +107250,7 @@
     "api": "https://api.ifm.ai/v1",
     "models_url": "https://api.ifm.ai/v1/models",
     "api_key_url": "https://platform.ifm.ai/api-keys",
-    "doc": "https://docs.ifm.ai/docs/quickstart.md",
+    "doc": "https://docs.ifm.ai/docs/model-catalog.md",
     "icon": "ifm.svg",
     "connections": [
       {
@@ -107154,7 +107269,27 @@
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "IFM/Jais-3-MoVA-36B-A4B": {
+        "id": "IFM/Jais-3-MoVA-36B-A4B",
+        "name": "Jais 3 MoVA 36B A4B",
+        "limit": {
+          "context": 524288
+        }
+      },
+      "IFM/Jais-ASR": {
+        "id": "IFM/Jais-ASR",
+        "name": "Jais ASR",
+        "type": "transcription"
+      },
+      "IFM/K2-Horizon-375B-A23B": {
+        "id": "IFM/K2-Horizon-375B-A23B",
+        "name": "K2 Horizon 375B A23B",
+        "limit": {
+          "context": 524288
+        }
+      }
+    }
   },
   "ikhdev": {
     "id": "ikhdev",
@@ -109563,7 +109698,7 @@
     "api": "https://api.indicstack.ai/v1",
     "models_url": "https://api.indicstack.ai/v1/models",
     "api_key_url": "https://console.indicstack.ai/signup",
-    "doc": "https://indicstack.ai/docs",
+    "doc": "https://www.indicstack.ai/docs",
     "icon": "indicstack.png",
     "connections": [
       {
@@ -109576,7 +109711,28 @@
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "gpt-oss-120b": {
+        "id": "gpt-oss-120b",
+        "name": "GPT OSS 120B"
+      },
+      "gpt-oss-20b": {
+        "id": "gpt-oss-20b",
+        "name": "GPT OSS 20B"
+      },
+      "llama-4-scout-17b-instruct": {
+        "id": "llama-4-scout-17b-instruct",
+        "name": "Llama 4 Scout 17B Instruct"
+      },
+      "qwen-max": {
+        "id": "qwen-max",
+        "name": "Qwen Max"
+      },
+      "qwen38-27b": {
+        "id": "qwen38-27b",
+        "name": "Qwen3.8 27B"
+      }
+    }
   },
   "indorouter": {
     "id": "indorouter",
@@ -112482,12 +112638,23 @@
         "base_url": "https://api.totalgpt.ai/v1",
         "auth_required": true,
         "catalog_pricing": false
+      },
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api-dev.totalgpt.ai/v1",
+        "auth_required": true,
+        "catalog_pricing": false
       }
     ],
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "kimi-k3": {
+        "id": "kimi-k3",
+        "name": "Kimi K3"
+      }
+    }
   },
   "inferray": {
     "id": "inferray",
@@ -113557,7 +113724,7 @@
     "api": "https://llm.onerouter.pro/v1",
     "models_url": "https://llm.onerouter.pro/v1/models",
     "api_key_url": "https://infron.ai/dashboard/apiKeys",
-    "doc": "https://infron.ai/docs",
+    "doc": "https://infron.ai/collections/free-models",
     "icon": "infron.png",
     "connections": [
       {
@@ -113582,7 +113749,29 @@
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "deepseek/deepseek-v4.1-flash-1017:free": {
+        "id": "deepseek/deepseek-v4.1-flash-1017:free",
+        "name": "DeepSeek V4.1 Flash 1017 (Free)",
+        "limit": {
+          "context": 1048576
+        }
+      },
+      "qwen/qwen3.8-27b:free": {
+        "id": "qwen/qwen3.8-27b:free",
+        "name": "Qwen3.8 27B (Free)",
+        "limit": {
+          "context": 256000
+        }
+      },
+      "qwen/qwen4-35b-a3b-uncensored:free": {
+        "id": "qwen/qwen4-35b-a3b-uncensored:free",
+        "name": "Qwen4 35B A3B Uncensored (Free)",
+        "limit": {
+          "context": 262144
+        }
+      }
+    }
   },
   "innogpt": {
     "id": "innogpt",
@@ -121081,8 +121270,8 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.762212,
-          "output": 1.5625,
+          "input": 0.728456,
+          "output": 1.5777,
           "cache_read": 0.29
         },
         "tool_call": true,
@@ -121246,12 +121435,12 @@
         "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (new)",
         "limit": {
           "context": 1048576,
-          "output": 393216
+          "output": 384000
         },
         "cost": {
-          "input": 0.15,
-          "output": 0.6,
-          "cache_read": 0.003
+          "input": 0.1,
+          "output": 0.4,
+          "cache_read": 0.002
         },
         "tool_call": true,
         "reasoning": true,
@@ -128967,10 +129156,10 @@
           "output": 4194304
         },
         "cost": {
-          "input": 0.1,
-          "output": 0.5,
+          "input": 0,
+          "output": 0,
           "reasoning": 0,
-          "cache_read": 0.01
+          "cache_read": 0
         },
         "tool_call": true,
         "reasoning": true,
@@ -130539,7 +130728,7 @@
         "name": "DeepSeek: DeepSeek Flash Latest",
         "limit": {
           "context": 1048576,
-          "output": 393216
+          "output": 943718
         },
         "cost": {
           "input": 0.3,
@@ -130986,7 +131175,7 @@
         "name": "Z.ai: GLM Flash Latest",
         "limit": {
           "context": 1048576,
-          "output": 131072
+          "output": 943718
         },
         "cost": {
           "input": 0.15,
@@ -136299,8 +136488,8 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.8245,
-          "output": 2.5705,
+          "input": 0.7566,
+          "output": 2.2698,
           "cache_read": 0.0291,
           "cache_write": 1.25
         },
@@ -139269,30 +139458,6 @@
           ]
         }
       },
-      "ling-3.0-flash-vl": {
-        "id": "ling-3.0-flash-vl",
-        "name": "Ling 3.0 Flash VL",
-        "limit": {
-          "context": 131072,
-          "output": 131072
-        },
-        "cost": {
-          "input": 0.06,
-          "output": 0.18,
-          "cache_read": 0.012
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
       "ling-3.1-flash": {
         "id": "ling-3.1-flash",
         "name": "Ling 3.1 Flash",
@@ -140853,7 +141018,7 @@
         "cost": {
           "input": 0.0388,
           "output": 0.291,
-          "cache_read": 0.00485
+          "cache_read": 0.003589
         },
         "tool_call": true,
         "reasoning": true,
@@ -146209,54 +146374,6 @@
           ]
         }
       },
-      "deepinfra/ling-3.0-flash": {
-        "id": "deepinfra/ling-3.0-flash",
-        "name": "InclusionAI Ling 3.0 Flash (DeepInfra)",
-        "limit": {
-          "context": 262144,
-          "output": 32768
-        },
-        "cost": {
-          "input": 0.06,
-          "output": 0.18,
-          "cache_read": 0.012
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "deepinfra/ling-3.0-flash-vl": {
-        "id": "deepinfra/ling-3.0-flash-vl",
-        "name": "Ling 3.0 Flash VL (DeepInfra)",
-        "limit": {
-          "context": 131072,
-          "output": 32768
-        },
-        "cost": {
-          "input": 0.06,
-          "output": 0.18,
-          "cache_read": 0.012
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "video"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
       "deepinfra/ling-3.2-flash": {
         "id": "deepinfra/ling-3.2-flash",
         "name": "Ling 3.2 Flash (DeepInfra)",
@@ -147138,8 +147255,8 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.8245,
-          "output": 2.5705,
+          "input": 0.7566,
+          "output": 2.2698,
           "cache_read": 0.0291
         },
         "tool_call": true,
@@ -147208,9 +147325,9 @@
           "output": 943717
         },
         "cost": {
-          "input": 0.097,
+          "input": 0.07275,
           "output": 0.2425,
-          "cache_read": 0.01455
+          "cache_read": 0.010864
         },
         "tool_call": true,
         "reasoning": true,
@@ -147335,7 +147452,7 @@
         "cost": {
           "input": 0.0388,
           "output": 0.291,
-          "cache_read": 0.00485
+          "cache_read": 0.003589
         },
         "tool_call": true,
         "reasoning": true,
@@ -202220,6 +202337,30 @@
           ]
         }
       },
+      "deepseek-v4.1-flash-fast": {
+        "id": "deepseek-v4.1-flash-fast",
+        "name": "DeepSeek V4.1 Flash Fast",
+        "limit": {
+          "context": 1000000,
+          "output": 384000
+        },
+        "cost": {
+          "input": 0.6,
+          "output": 2.4,
+          "cache_read": 0.012
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "deepseek-v4.1-flash-free": {
         "id": "deepseek-v4.1-flash-free",
         "name": "DeepSeek V4.1 Flash Free",
@@ -208771,7 +208912,7 @@
           "context": 65537
         },
         "cost": {
-          "input": 0.24,
+          "input": 0.192,
           "output": 0
         },
         "type": "decision",
@@ -209227,8 +209368,8 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.762212,
-          "output": 1.5625,
+          "input": 0.728456,
+          "output": 1.5777,
           "cache_read": 0.29
         },
         "tool_call": true,
@@ -209297,9 +209438,9 @@
           "output": 384000
         },
         "cost": {
-          "input": 0.026,
-          "output": 0.26,
-          "cache_read": 0.0013
+          "input": 0.036,
+          "output": 0.5,
+          "cache_read": 0.01
         },
         "tool_call": true,
         "reasoning": true,
@@ -209342,12 +209483,12 @@
         "name": "DeepSeek V4.1 Flash 1214",
         "limit": {
           "context": 1048576,
-          "output": 393216
+          "output": 384000
         },
         "cost": {
-          "input": 0.15,
-          "output": 0.6,
-          "cache_read": 0.003
+          "input": 0.1,
+          "output": 0.4,
+          "cache_read": 0.002
         },
         "tool_call": true,
         "reasoning": true,
@@ -209425,6 +209566,7 @@
           "input_audio": 1
         },
         "type": "image",
+        "status": "deprecated",
         "tool_call": false,
         "reasoning": false,
         "modalities": {
@@ -210325,9 +210467,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.09,
-          "output": 0.27,
-          "cache_read": 0.045
+          "input": 0.0765,
+          "output": 0.2295,
+          "cache_read": 0.03825
         },
         "tool_call": true,
         "reasoning": true,
@@ -212004,9 +212146,9 @@
           "output": 1048576
         },
         "cost": {
-          "input": 0.192,
-          "output": 15.9,
-          "cache_read": 0.182
+          "input": 1.5,
+          "output": 7.5,
+          "cache_read": 0.15
         },
         "tool_call": true,
         "reasoning": true,
@@ -212079,6 +212221,28 @@
           "input": 0.9,
           "output": 1.9
         },
+        "tool_call": false,
+        "reasoning": false,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "morph/prism": {
+        "id": "morph/prism",
+        "name": "Prism",
+        "limit": {
+          "context": 16384
+        },
+        "cost": {
+          "input": 0.042,
+          "output": 0
+        },
+        "type": "decision",
         "tool_call": false,
         "reasoning": false,
         "modalities": {
@@ -212175,6 +212339,30 @@
         },
         "type": "decision",
         "status": "deprecated",
+        "tool_call": false,
+        "reasoning": false,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "nace-ai/drex-max-v2": {
+        "id": "nace-ai/drex-max-v2",
+        "name": "Drex Max v2",
+        "limit": {
+          "context": 262144
+        },
+        "cost": {
+          "input": 0.06,
+          "output": 0,
+          "cache_read": 0.06
+        },
+        "type": "decision",
         "tool_call": false,
         "reasoning": false,
         "modalities": {
@@ -215335,9 +215523,9 @@
           "output": 40960
         },
         "cost": {
-          "input": 0.079,
-          "output": 0.116,
-          "cache_read": 0.071
+          "input": 0.085,
+          "output": 0.125,
+          "cache_read": 0.0765
         },
         "status": "deprecated",
         "tool_call": true,
@@ -216034,9 +216222,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.25,
+          "input": 0.3,
           "output": 1,
-          "cache_read": 0.05
+          "cache_read": 0.04
         },
         "tool_call": true,
         "reasoning": true,
@@ -218049,12 +218237,12 @@
         "name": "DeepSeek Flash Latest",
         "limit": {
           "context": 1048576,
-          "output": 393216
+          "output": 943718
         },
         "cost": {
-          "input": 0.15,
-          "output": 0.6,
-          "cache_read": 0.003
+          "input": 0.1,
+          "output": 0.4,
+          "cache_read": 0.002
         },
         "tool_call": true,
         "reasoning": true,
@@ -218342,9 +218530,9 @@
           "output": 943718
         },
         "cost": {
-          "input": 0.192,
-          "output": 15.9,
-          "cache_read": 0.182
+          "input": 1.5,
+          "output": 7.5,
+          "cache_read": 0.15
         },
         "tool_call": true,
         "reasoning": true,
@@ -250304,16 +250492,16 @@
           "output": 128000
         },
         "cost": {
-          "input": 25.956,
-          "output": 155.736,
+          "input": 15.45,
+          "output": 92.7,
           "context_over_200k": {
-            "input": 51.912,
-            "output": 233.604
+            "input": 30.9,
+            "output": 139.05
           },
           "tiers": [
             {
-              "input": 51.912,
-              "output": 233.604,
+              "input": 30.9,
+              "output": 139.05,
               "tier": {
                 "type": "context",
                 "size": 272000
@@ -250388,22 +250576,22 @@
           "output": 128000
         },
         "cost": {
-          "input": 4.326,
-          "output": 25.956,
-          "cache_read": 0.4326,
-          "cache_write": 5.4075,
+          "input": 2.575,
+          "output": 15.45,
+          "cache_read": 0.2575,
+          "cache_write": 3.21875,
           "context_over_200k": {
-            "input": 8.652,
-            "output": 38.934,
-            "cache_read": 0.8652,
-            "cache_write": 10.815
+            "input": 5.15,
+            "output": 23.175,
+            "cache_read": 0.515,
+            "cache_write": 6.4375
           },
           "tiers": [
             {
-              "input": 8.652,
-              "output": 38.934,
-              "cache_read": 0.8652,
-              "cache_write": 10.815,
+              "input": 5.15,
+              "output": 23.175,
+              "cache_read": 0.515,
+              "cache_write": 6.4375,
               "tier": {
                 "type": "context",
                 "size": 272000
@@ -250433,22 +250621,22 @@
           "output": 128000
         },
         "cost": {
-          "input": 1.7304,
-          "output": 10.3824,
-          "cache_read": 0.17304,
-          "cache_write": 2.163,
+          "input": 1.03,
+          "output": 6.18,
+          "cache_read": 0.103,
+          "cache_write": 1.2875,
           "context_over_200k": {
-            "input": 3.4608,
-            "output": 15.5736,
-            "cache_read": 0.34608,
-            "cache_write": 4.326
+            "input": 2.06,
+            "output": 9.27,
+            "cache_read": 0.206,
+            "cache_write": 2.575
           },
           "tiers": [
             {
-              "input": 3.4608,
-              "output": 15.5736,
-              "cache_read": 0.34608,
-              "cache_write": 4.326,
+              "input": 2.06,
+              "output": 9.27,
+              "cache_read": 0.206,
+              "cache_write": 2.575,
               "tier": {
                 "type": "context",
                 "size": 272000
@@ -250478,22 +250666,22 @@
           "output": 128000
         },
         "cost": {
-          "input": 8.652,
-          "output": 43.26,
-          "cache_read": 0.8652,
-          "cache_write": 10.815,
+          "input": 5.15,
+          "output": 25.75,
+          "cache_read": 0.515,
+          "cache_write": 6.4375,
           "context_over_200k": {
-            "input": 17.304,
-            "output": 64.89,
-            "cache_read": 1.7304,
-            "cache_write": 21.63
+            "input": 10.3,
+            "output": 38.625,
+            "cache_read": 1.03,
+            "cache_write": 12.875
           },
           "tiers": [
             {
-              "input": 17.304,
-              "output": 64.89,
-              "cache_read": 1.7304,
-              "cache_write": 21.63,
+              "input": 10.3,
+              "output": 38.625,
+              "cache_read": 1.03,
+              "cache_write": 12.875,
               "tier": {
                 "type": "context",
                 "size": 272000
@@ -250523,22 +250711,22 @@
           "output": 128000
         },
         "cost": {
-          "input": 0.08652,
-          "output": 0.4326,
-          "cache_read": 0.008652,
-          "cache_write": 0.10815,
+          "input": 0.0515,
+          "output": 0.2575,
+          "cache_read": 0.00515,
+          "cache_write": 0.064375,
           "context_over_200k": {
-            "input": 0.17304,
-            "output": 0.6489,
-            "cache_read": 0.017304,
-            "cache_write": 0.2163
+            "input": 0.103,
+            "output": 0.38625,
+            "cache_read": 0.0103,
+            "cache_write": 0.12875
           },
           "tiers": [
             {
-              "input": 0.17304,
-              "output": 0.6489,
-              "cache_read": 0.017304,
-              "cache_write": 0.2163,
+              "input": 0.103,
+              "output": 0.38625,
+              "cache_read": 0.0103,
+              "cache_write": 0.12875,
               "tier": {
                 "type": "context",
                 "size": 272000
@@ -250568,22 +250756,22 @@
           "output": 128000
         },
         "cost": {
-          "input": 1.7304,
-          "output": 8.652,
-          "cache_read": 0.17304,
-          "cache_write": 2.163,
+          "input": 1.03,
+          "output": 5.15,
+          "cache_read": 0.103,
+          "cache_write": 1.2875,
           "context_over_200k": {
-            "input": 3.4608,
-            "output": 12.978,
-            "cache_read": 0.34608,
-            "cache_write": 4.326
+            "input": 2.06,
+            "output": 7.725,
+            "cache_read": 0.206,
+            "cache_write": 2.575
           },
           "tiers": [
             {
-              "input": 3.4608,
-              "output": 12.978,
-              "cache_read": 0.34608,
-              "cache_write": 4.326,
+              "input": 2.06,
+              "output": 7.725,
+              "cache_read": 0.206,
+              "cache_write": 2.575,
               "tier": {
                 "type": "context",
                 "size": 272000
@@ -250613,22 +250801,22 @@
           "output": 128000
         },
         "cost": {
-          "input": 1.7304,
-          "output": 8.652,
-          "cache_read": 0.08652,
-          "cache_write": 2.163,
+          "input": 1.03,
+          "output": 5.15,
+          "cache_read": 0.0515,
+          "cache_write": 1.2875,
           "context_over_200k": {
-            "input": 3.4608,
-            "output": 12.978,
-            "cache_read": 0.17304,
-            "cache_write": 4.326
+            "input": 2.06,
+            "output": 7.725,
+            "cache_read": 0.103,
+            "cache_write": 2.575
           },
           "tiers": [
             {
-              "input": 3.4608,
-              "output": 12.978,
-              "cache_read": 0.17304,
-              "cache_write": 4.326,
+              "input": 2.06,
+              "output": 7.725,
+              "cache_read": 0.103,
+              "cache_write": 2.575,
               "tier": {
                 "type": "context",
                 "size": 272000
@@ -250748,22 +250936,22 @@
           "output": 128000
         },
         "cost": {
-          "input": 1.7304,
-          "output": 8.652,
-          "cache_read": 0.08652,
-          "cache_write": 2.163,
+          "input": 1.03,
+          "output": 5.15,
+          "cache_read": 0.0515,
+          "cache_write": 1.2875,
           "context_over_200k": {
-            "input": 3.4608,
-            "output": 12.978,
-            "cache_read": 0.17304,
-            "cache_write": 4.326
+            "input": 2.06,
+            "output": 7.725,
+            "cache_read": 0.103,
+            "cache_write": 2.575
           },
           "tiers": [
             {
-              "input": 3.4608,
-              "output": 12.978,
-              "cache_read": 0.17304,
-              "cache_write": 4.326,
+              "input": 2.06,
+              "output": 7.725,
+              "cache_read": 0.103,
+              "cache_write": 2.575,
               "tier": {
                 "type": "context",
                 "size": 272000
@@ -250885,9 +251073,9 @@
           "output": 1048576
         },
         "cost": {
-          "input": 2.7501,
-          "output": 13.7505,
-          "cache_read": 0.27501
+          "input": 2.781,
+          "output": 13.905,
+          "cache_read": 0.2781
         },
         "tool_call": true,
         "reasoning": true,
@@ -275165,6 +275353,30 @@
           ]
         }
       },
+      "deepseek-v4-1-flash-1214": {
+        "id": "deepseek-v4-1-flash-1214",
+        "name": "DeepSeek V4.1 Flash (1214)",
+        "limit": {
+          "context": 1000000,
+          "output": 262144
+        },
+        "cost": {
+          "input": 0.15,
+          "output": 0.6,
+          "cache_read": 0.0075
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "deepseek-v4-1-flash-uncensored": {
         "id": "deepseek-v4-1-flash-uncensored",
         "name": "DeepSeek V4.1 Flash Uncensored",
@@ -284014,6 +284226,30 @@
           "output": 0
         },
         "type": "decision",
+        "status": "deprecated",
+        "tool_call": false,
+        "reasoning": false,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "nace-ai/drex-max-v2": {
+        "id": "nace-ai/drex-max-v2",
+        "name": "Drex Max v2",
+        "limit": {
+          "context": 262144
+        },
+        "cost": {
+          "input": 0.04,
+          "output": 0
+        },
+        "type": "decision",
         "tool_call": false,
         "reasoning": false,
         "modalities": {
@@ -288023,9 +288259,8 @@
           "output": 4194304
         },
         "cost": {
-          "input": 0.1,
-          "output": 0.5,
-          "cache_read": 0.01
+          "input": 0,
+          "output": 0
         },
         "tool_call": true,
         "reasoning": true,
@@ -288034,6 +288269,29 @@
             "text",
             "image",
             "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "subquadratic/subq-snap-1.3": {
+        "id": "subquadratic/subq-snap-1.3",
+        "name": "SubQ Snap 1.3",
+        "limit": {
+          "context": 393216
+        },
+        "cost": {
+          "input": 0,
+          "output": 0
+        },
+        "type": "decision",
+        "tool_call": false,
+        "reasoning": false,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
           ],
           "output": [
             "text"
@@ -293039,6 +293297,7 @@
           "output": 1.5,
           "cache_read": 0.2
         },
+        "status": "deprecated",
         "tool_call": true,
         "reasoning": false,
         "modalities": {
@@ -293325,6 +293584,7 @@
           "output": 2.15,
           "cache_read": 0.1
         },
+        "status": "deprecated",
         "tool_call": true,
         "reasoning": true,
         "modalities": {

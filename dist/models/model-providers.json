@@ -249161,7 +249161,104 @@
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "gemma-4-26b-a4b-it-chimerax:free": {
+        "id": "gemma-4-26b-a4b-it-chimerax:free",
+        "name": "Gemma 4 26B A4B IT Chimerax (Free)",
+        "limit": {
+          "context": 62000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemma-4-26b-a4b-it-darksoul:free": {
+        "id": "gemma-4-26b-a4b-it-darksoul:free",
+        "name": "Gemma 4 26B A4B IT Darksoul (Free)",
+        "limit": {
+          "context": 62000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemma-4-26b-a4b-it-luminous:free": {
+        "id": "gemma-4-26b-a4b-it-luminous:free",
+        "name": "Gemma 4 26B A4B IT Luminous (Free)",
+        "limit": {
+          "context": 62000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemma-4-26b-a4b-it-meromero:free": {
+        "id": "gemma-4-26b-a4b-it-meromero:free",
+        "name": "Gemma 4 26B A4B IT MeroMero (Free)",
+        "limit": {
+          "context": 62000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemma-4-26b-a4b-it-moonlight:free": {
+        "id": "gemma-4-26b-a4b-it-moonlight:free",
+        "name": "Gemma 4 26B A4B IT Moonlight (Free)",
+        "limit": {
+          "context": 62000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemma-4-26b-a4b-it-musica:free": {
+        "id": "gemma-4-26b-a4b-it-musica:free",
+        "name": "Gemma 4 26B A4B IT Musica (Free)",
+        "limit": {
+          "context": 62000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   },
   "routing-run": {
     "id": "routing-run",
@@ -254459,15 +254556,15 @@
     "id": "scaledown",
     "name": "ScaleDown",
     "npm": "@ai-sdk/openai-compatible",
-    "api": "https://api.scaledown.xyz/v1",
-    "models_url": "https://api.scaledown.xyz/v1/models",
+    "api": "https://api.scaledown.ai/v1",
+    "models_url": "https://api.scaledown.ai/v1/models",
     "api_key_url": "https://scaledown.ai/",
     "doc": "https://docs.scaledown.ai/api-reference/openai-compatibility",
     "icon": "scaledown.png",
     "connections": [
       {
         "protocol": "openai-compatible",
-        "base_url": "https://api.scaledown.xyz/v1",
+        "base_url": "https://api.scaledown.ai/v1",
         "auth_required": true,
         "catalog_pricing": false
       }
@@ -254475,7 +254572,44 @@
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "classify-1": {
+        "id": "classify-1",
+        "name": "ScaleDown Classify 1",
+        "limit": {
+          "context": 1000000
+        },
+        "type": "decision"
+      },
+      "compress": {
+        "id": "compress",
+        "name": "ScaleDown Compress",
+        "limit": {
+          "context": 1000000
+        }
+      },
+      "extract-1": {
+        "id": "extract-1",
+        "name": "ScaleDown Extract 1",
+        "limit": {
+          "context": 1000000
+        }
+      },
+      "summarize-1": {
+        "id": "summarize-1",
+        "name": "ScaleDown Summarize 1",
+        "limit": {
+          "context": 1000000
+        }
+      },
+      "toolcall-1": {
+        "id": "toolcall-1",
+        "name": "ScaleDown Toolcall 1",
+        "limit": {
+          "context": 1000000
+        }
+      }
+    }
   },
   "scaleway": {
     "id": "scaleway",
@@ -260006,6 +260140,11 @@
         "id": "stt-rt-v6",
         "name": "Soniox STT Real-Time v6",
         "type": "transcription"
+      },
+      "tts-rt-v2": {
+        "id": "tts-rt-v2",
+        "name": "Soniox TTS Real-Time v2",
+        "type": "speech"
       }
     }
   },
@@ -260757,12 +260896,39 @@
   "speechmatics": {
     "id": "speechmatics",
     "name": "Speechmatics",
-    "api_key_url": "https://docs.speechmatics.com/",
-    "doc": "https://docs.speechmatics.com/",
+    "api": "https://eu1.asr.api.speechmatics.com",
+    "api_key_url": "https://docs.speechmatics.com/speech-to-text/models",
+    "doc": "https://docs.speechmatics.com/speech-to-text/models",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "enhanced": {
+        "id": "enhanced",
+        "name": "Speechmatics Enhanced",
+        "type": "transcription"
+      },
+      "linden-1": {
+        "id": "linden-1",
+        "name": "Speechmatics Linden 1",
+        "type": "transcription"
+      },
+      "melia-1": {
+        "id": "melia-1",
+        "name": "Speechmatics Melia 1",
+        "type": "transcription"
+      },
+      "oak-1": {
+        "id": "oak-1",
+        "name": "Speechmatics Oak 1",
+        "type": "transcription"
+      },
+      "standard": {
+        "id": "standard",
+        "name": "Speechmatics Standard",
+        "type": "transcription"
+      }
+    }
   },
   "spekaai": {
     "id": "spekaai",

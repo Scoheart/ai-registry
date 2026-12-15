@@ -10484,7 +10484,20 @@
     "name": "Lemonfox AI",
     "api": "https://api.lemonfox.ai/v1",
     "doc": "https://www.lemonfox.ai/apis/chat",
-    "homepage": "https://www.lemonfox.ai/"
+    "homepage": "https://www.lemonfox.ai/",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.lemonfox.ai/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "models": {
+      "deepseek-v4-flash": {"name": "DeepSeek V4 Flash", "limit": {"context": 1000000}},
+      "mimo-v2.5-pro": {"name": "MiMo V2.5 Pro"},
+      "whisper-large-v3": {"name": "Whisper Large V3", "type": "transcription"}
+    }
   },
   "lesan": {
     "id": "lesan",
@@ -10647,7 +10660,17 @@
     "api_key_url": "https://console.liquid.ai/",
     "doc": "https://docs.liquid.ai/api/quickstart",
     "icon": "liquid-ai.png",
-    "models": {}
+    "models": {
+      "lfm3-1.7b": {"name": "LFM3 1.7B", "limit": {"context": 262144}},
+      "lfm3-vl-2b": {"name": "LFM3 VL 2B", "modalities": {"input": ["text", "image"], "output": ["text"]}, "limit": {"context": 128000}},
+      "lfm3-audio-2b": {"name": "LFM3 Audio 2B", "modalities": {"input": ["text", "audio"], "output": ["text", "speech"]}},
+      "lfm3-omni-2b": {"name": "LFM3 Omni 2B", "modalities": {"input": ["text", "audio", "image"], "output": ["text", "speech"]}},
+      "lfm2.5-24b-a2b": {"name": "LFM2.5 24B A2B", "limit": {"context": 131072}},
+      "d1.3-ultra": {"name": "d1.3 Ultra", "type": "decision", "modalities": {"input": ["text", "image", "audio"], "output": ["text"]}, "limit": {"context": 65536}},
+      "d1.3": {"name": "d1.3", "type": "decision", "modalities": {"input": ["text", "image", "audio"], "output": ["text"]}, "limit": {"context": 65536}},
+      "d1.2-ultra": {"name": "d1.2 Ultra", "type": "decision", "modalities": {"input": ["text", "image", "audio"], "output": ["text"]}, "limit": {"context": 65536}},
+      "d1.2": {"name": "d1.2", "type": "decision", "modalities": {"input": ["text", "image", "audio"], "output": ["text"]}, "limit": {"context": 65536}}
+    }
   },
   "listenai": {
     "id": "listenai",
@@ -10725,7 +10748,25 @@
     ],
     "doc": "https://docs.llm7.io/api-reference/introduction",
     "icon": "llm7.png",
-    "models": {}
+    "models": {
+      "Inkling-Small": {"name": "Inkling Small", "limit": {"context": 512000}},
+      "Qwen3.8-Flash": {"name": "Qwen3.8 Flash", "limit": {"context": 976000}},
+      "XiaomiMiMo/MiMo-V2.6-Flash": {"name": "MiMo V2.6 Flash", "limit": {"context": 1024000}},
+      "deepseek-v4.1-flash": {"name": "DeepSeek V4.1 Flash", "limit": {"context": 1048576}},
+      "gemma4:31b": {"name": "Gemma 4 31B"},
+      "gpt-oss:20b": {"name": "GPT-OSS 20B"},
+      "minimax-m2.7": {"name": "MiniMax M2.7"},
+      "mistral-Nemo-Instruct-2407": {"name": "Mistral Nemo Instruct 2407"},
+      "chroma-v.46-flash": {"name": "Chroma v.46 Flash", "type": "image"},
+      "flux-2-pro": {"name": "FLUX.2 Pro", "type": "image"},
+      "z-image-turbo": {"name": "Z-Image Turbo", "type": "image"},
+      "kling-v3-standard-image-to-video": {"name": "Kling V3 Standard Image to Video", "type": "video"},
+      "minimax-h3-max-image-to-video": {"name": "MiniMax H3 Max Image to Video", "type": "video"},
+      "Voxtral-Mini-3B-2507": {"name": "Voxtral Mini 3B 2507", "type": "transcription"},
+      "Voxtral-Small-24B-2507": {"name": "Voxtral Small 24B 2507", "type": "transcription"},
+      "whisper-large-v3": {"name": "Whisper Large V3", "type": "transcription"},
+      "whisper-large-v3-turbo": {"name": "Whisper Large V3 Turbo", "type": "transcription"}
+    }
   },
   "llmbase": {
     "id": "llmbase",

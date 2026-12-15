@@ -19872,8 +19872,12 @@
   "vakyam": {
     "id": "vakyam",
     "name": "Vakyam AI",
+    "doc": "https://docs.vakyam.ai/concepts/voices-and-languages",
     "api": "https://api.vakyam.ai",
-    "homepage": "https://vakyam.ai/"
+    "homepage": "https://vakyam.ai/",
+    "models": {
+      "raaga-v1": { "name": "Raaga v1", "type": "speech" }
+    }
   },
   "vambo": {
     "id": "vambo",
@@ -19979,8 +19983,13 @@
   "verbatik": {
     "id": "verbatik",
     "name": "Verbatik",
+    "doc": "https://docs.verbatik.com/docs/api/text-to-speech",
     "api": "https://app.verbatik.com/api/v1",
-    "homepage": "https://verbatik.com/"
+    "homepage": "https://verbatik.com/",
+    "models": {
+      "verbatik/speech-lite": { "name": "Speech Lite", "type": "speech" },
+      "fal-ai/minimax/speech-2.8-turbo": { "name": "Speech Cloning (MiniMax Speech 2.8 Turbo)", "type": "speech" }
+    }
   },
   "vercel": {
     "_existing_only": true,
@@ -20018,8 +20027,14 @@
   "vgenv": {
     "id": "vgenv",
     "name": "vgenv",
+    "doc": "https://vgenv.com/developers/docs",
     "api": "https://api.vgenv.com",
-    "homepage": "https://vgenv.com/"
+    "homepage": "https://vgenv.com/",
+    "models": {
+      "base": { "name": "Base", "type": "video" },
+      "cinematic": { "name": "Cinematic", "type": "video" },
+      "origin": { "name": "Origin", "type": "video" }
+    }
   },
   "viettel": {
     "id": "viettel",
@@ -20118,30 +20133,108 @@
   "vocametrix": {
     "id": "vocametrix",
     "name": "Vocametrix",
-    "homepage": "https://www.vocametrix.com/"
+    "doc": "https://www.vocametrix.com/api-docs.txt",
+    "api": "https://platform.vocametrix.com",
+    "homepage": "https://www.vocametrix.com/",
+    "models": {
+      "logatome-adultes-champion": { "name": "Logatome Adultes Champion", "type": "decision" },
+      "logatome-enfants-champion": { "name": "Logatome Enfants Champion", "type": "decision" }
+    }
   },
   "voiceai": {
     "id": "voiceai",
     "name": "Voice.ai",
+    "doc": "https://voice.ai/docs/guides/voice-agents/configuration",
     "api": "https://dev.voice.ai/api/v1",
-    "homepage": "https://voice.ai"
+    "homepage": "https://voice.ai",
+    "models": {
+      "voiceai-tts-v1-latest": { "name": "VoiceAI tts v1 latest", "type": "speech" },
+      "voiceai-tts-v1-2026-02-10": { "name": "VoiceAI tts v1 2026 02 10", "type": "speech" },
+      "voiceai-tts-lite-v1-latest": { "name": "VoiceAI tts lite v1 latest", "type": "speech" },
+      "voiceai-tts-lite-v1-2026-04-15": { "name": "VoiceAI tts lite v1 2026 04 15", "type": "speech" },
+      "voiceai-tts-multilingual-v1-latest": { "name": "VoiceAI tts multilingual v1 latest", "type": "speech" },
+      "voiceai-tts-multilingual-v1-2026-02-10": { "name": "VoiceAI tts multilingual v1 2026 02 10", "type": "speech" }
+    }
   },
   "voicegain": {
     "id": "voicegain",
     "name": "Voicegain",
+    "doc": "https://www.voicegain.ai/developers",
     "api": "https://api.voicegain.ai/v1",
-    "homepage": "https://support.voicegain.ai/hc/en-us"
+    "homepage": "https://support.voicegain.ai/hc/en-us",
+    "models": {
+      "kappa": { "name": "Kappa", "type": "transcription" },
+      "VoiceGain-omega": { "name": "Omega", "type": "transcription" }
+    }
   },
   "voicelab-uz": {
     "id": "voicelab-uz",
     "name": "VoiceLab Uzbekistan",
+    "doc": "https://docs.voicelab.uz/api/llm",
     "api": "https://api.voicelab.uz",
-    "homepage": "https://voicelab.uz/"
+    "homepage": "https://voicelab.uz/",
+    "models": {
+      "aisha-gemma-4": {
+        "name": "Gemma 4 (31B)",
+        "type": "text",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 262144
+        }
+      },
+      "aisha-orbit": {
+        "name": "Aisha Orbit",
+        "type": "text",
+        "limit": {
+          "context": 1048576
+        }
+      },
+      "aisha-halo": {
+        "name": "Aisha Halo",
+        "type": "text",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1048576
+        }
+      },
+      "aisha-muon": {
+        "name": "Aisha Muon",
+        "type": "text",
+        "limit": {
+          "context": 1000000
+        }
+      },
+      "lison": { "name": "Lison v1", "type": "speech" },
+      "lison-v2": { "name": "Lison v2", "type": "speech" },
+      "lison-v2-live": { "name": "Lison v2 Live", "type": "speech" }
+    }
   },
   "voicemaker": {
     "id": "voicemaker",
     "name": "Voicemaker",
-    "homepage": "https://voicemaker.in/api"
+    "doc": "https://developer.voicemaker.in/apidocs/speech-to-text-api",
+    "api": "https://developer.voicemaker.in",
+    "homepage": "https://voicemaker.in/api",
+    "models": {
+      "stt-flagship-v1": { "name": "Flagship V1", "type": "transcription" },
+      "stt-flagship-realtime": { "name": "Flagship Realtime", "type": "transcription" }
+    }
   },
   "voicerss": {
     "id": "voicerss",
@@ -20314,8 +20407,19 @@
   "voyslity": {
     "id": "voyslity",
     "name": "VoysLity",
+    "doc": "https://voyslity.com/api-entegrasyonu",
     "api": "https://api.voyslity.com",
-    "homepage": "https://voyslity.com/"
+    "homepage": "https://voyslity.com/",
+    "models": {
+      "eleven_multilingual_v2": { "name": "Eleven Multilingual v2", "type": "speech" },
+      "eleven_turbo_v2_5": { "name": "Eleven Turbo v2.5", "type": "speech" },
+      "eleven_flash_v2_5": { "name": "Eleven Flash v2.5", "type": "speech" },
+      "eleven_v3": { "name": "Eleven v3", "type": "speech" },
+      "eleven_v4": { "name": "Eleven v4", "type": "speech" },
+      "eleven_v4_turbo": { "name": "Eleven v4 Turbo", "type": "speech" },
+      "eleven_multilingual_sts_v2": { "name": "Eleven Multilingual STS v2", "type": "speech" },
+      "eleven_english_sts_v2": { "name": "Eleven English STS v2", "type": "speech" }
+    }
   },
   "vsegpt": {
     "id": "vsegpt",
@@ -20433,8 +20537,15 @@
   "waven": {
     "id": "waven",
     "name": "Waven.ai",
+    "doc": "https://waven.ai/docs",
     "api": "https://waven.ai/api/v1",
-    "homepage": "https://waven.ai/"
+    "homepage": "https://waven.ai/",
+    "models": {
+      "kokoro": { "name": "Kokoro", "type": "speech" },
+      "chatterbox": { "name": "Chatterbox", "type": "speech" },
+      "parakeet": { "name": "Parakeet", "type": "transcription" },
+      "voxtral": { "name": "Voxtral (Cohere Transcribe 2)", "type": "transcription" }
+    }
   },
   "wavespeed": {
     "id": "wavespeed",
@@ -20511,14 +20622,36 @@
   "webwright": {
     "id": "webwright",
     "name": "WebWright",
+    "doc": "https://webwright.ai/v1",
     "api": "https://webwright.ai/v1",
-    "homepage": "https://webwright.ai"
+    "homepage": "https://webwright.ai",
+    "models": {
+      "wren-r1": {
+        "name": "Wren R1",
+        "type": "text",
+        "limit": {
+          "context": 200000
+        }
+      },
+      "wren-r1-fast": {
+        "name": "Wren R1 Fast",
+        "type": "text",
+        "limit": {
+          "context": 200000
+        }
+      },
+      "whisper-large-v3-turbo": { "name": "Whisper Large v3 Turbo", "type": "transcription" }
+    }
   },
   "wellsaid": {
     "id": "wellsaid",
     "name": "WellSaid Labs",
     "homepage": "https://docs.wellsaidlabs.com/",
-    "doc": "https://docs.wellsaidlabs.com/"
+    "doc": "https://docs.wellsaidlabs.com/",
+    "models": {
+      "legacy": { "name": "Legacy", "type": "speech" },
+      "caruso": { "name": "Caruso", "type": "speech" }
+    }
   },
   "whatstoken": {
     "id": "whatstoken",
@@ -20535,7 +20668,22 @@
     "api_key_url": "https://www.whatstoken.ai/console/token",
     "doc": "https://www.whatstoken.ai/",
     "icon": "whatstoken.png",
-    "models": {}
+        "models": {
+      "doubao-seedream-5-0-flash-260915": { "name": "Seedream 5.0 Flash", "type": "image" },
+      "doubao-seedream-5-0-pro-260628": { "name": "Seedream 5.0 Pro", "type": "image" },
+      "doubao-seedream-5-0-260128": { "name": "Seedream 5.0 Lite", "type": "image" },
+      "doubao-seedance-2-5-260628": { "name": "Seedance 2.5", "type": "video" },
+      "doubao-seedance-2-0-260128": { "name": "Seedance 2.0", "type": "video" },
+      "doubao-seedance-2-0-fast-260128": { "name": "Seedance 2.0 Fast", "type": "video" },
+      "doubao-seedance-2-0-mini-260615": { "name": "Seedance 2.0 Mini", "type": "video" },
+      "doubao-seed-audio-1-5-261128": { "name": "Seed Audio 1.5", "type": "speech" },
+      "doubao-seed-tts-3.0": { "name": "Seed TTS 3.0", "type": "speech" },
+      "seed-tts-2.0": { "name": "Seed TTS 2.0", "type": "speech" },
+      "seed-audio-1.0": { "name": "Seed Audio 1.0", "type": "speech" },
+      "qwen-audio-3.1-tts-flash": { "name": "Qwen Audio 3.1 TTS Flash", "type": "speech" },
+      "qwen-audio-3.1-tts-plus": { "name": "Qwen Audio 3.1 TTS Plus", "type": "speech" },
+      "qwen-audio-3.1-tts-next": { "name": "Qwen Audio 3.1 TTS Next", "type": "speech" }
+    }
   },
   "wiozen": {
     "id": "wiozen",
@@ -20571,20 +20719,129 @@
     ],
     "doc": "https://workai.su/docs/api",
     "icon": "workai.png",
-    "models": {}
+        "models": {
+      "anthropic/claude-fable-5-1": {
+        "name": "claude-fable-5-1",
+        "type": "text",
+        "limit": {
+          "context": 1000000
+        }
+      },
+      "anthropic/claude-fable-5-2": {
+        "name": "claude-fable-5-2",
+        "type": "text",
+        "limit": {
+          "context": 1000000
+        }
+      },
+      "anthropic/claude-opus-4-6": {
+        "name": "claude-opus-4-6",
+        "type": "text",
+        "limit": {
+          "context": 1000000
+        }
+      },
+      "anthropic/claude-opus-4-7": {
+        "name": "claude-opus-4-7",
+        "type": "text",
+        "limit": {
+          "context": 1000000
+        }
+      },
+      "anthropic/claude-opus-4-8": {
+        "name": "claude-opus-4-8",
+        "type": "text",
+        "limit": {
+          "context": 1000000
+        }
+      },
+      "anthropic/claude-opus-5": {
+        "name": "claude-opus-5",
+        "type": "text",
+        "limit": {
+          "context": 1000000
+        }
+      },
+      "anthropic/claude-opus-5-5": {
+        "name": "claude-opus-5-5",
+        "type": "text",
+        "limit": {
+          "context": 1000000
+        }
+      },
+      "anthropic/claude-sonnet-5-5": {
+        "name": "claude-sonnet-5-5",
+        "type": "text",
+        "limit": {
+          "context": 1000000
+        }
+      },
+      "anthropic/claude-haiku-5-5": {
+        "name": "claude-haiku-5-5",
+        "type": "text",
+        "limit": {
+          "context": 1000000
+        }
+      },
+      "openai/gpt-6.2-astra": {
+        "name": "gpt-6.2-astra",
+        "type": "text",
+        "limit": {
+          "context": 1000000
+        }
+      },
+      "openai/gpt-6.2-sol": {
+        "name": "gpt-6.2-sol",
+        "type": "text",
+        "limit": {
+          "context": 1000000
+        }
+      },
+      "openai/gpt-6.1-terra": {
+        "name": "gpt-6.1-terra",
+        "type": "text",
+        "limit": {
+          "context": 1000000
+        }
+      },
+      "openai/gpt-6-luna": {
+        "name": "gpt-6-luna",
+        "type": "text",
+        "limit": {
+          "context": 1000000
+        }
+      },
+      "openai/text-embedding-3-small": { "name": "text-embedding-3-small", "type": "embedding" }
+    }
   },
   "worldlabs": {
     "id": "worldlabs",
     "name": "World Labs",
     "api": "https://api.worldlabs.ai/marble/v1",
     "homepage": "https://docs.worldlabs.ai/",
-    "doc": "https://docs.worldlabs.ai/"
+    "doc": "https://docs.worldlabs.ai/api/models",
+    "models": {
+      "marble-1.1-plus": { "name": "Marble 1.1 Plus" },
+      "marble-1.1": { "name": "Marble 1.1" },
+      "marble-1.0": { "name": "Marble 1.0" },
+      "marble-1.0-draft": { "name": "Marble 1.0 Draft" }
+    }
   },
   "writer": {
     "id": "writer",
     "name": "Writer",
+    "doc": "https://dev.writer.com/home/models",
     "api": "https://api.writer.com/v1/chat",
-    "homepage": "https://dev.writer.com/"
+    "homepage": "https://dev.writer.com/",
+    "models": {
+      "palmyra-x6": {
+        "name": "Palmyra X6",
+        "type": "text",
+        "limit": {
+          "context": 1000000
+        }
+      }
+    }
   },
   "xai": {
     "_existing_only": true,

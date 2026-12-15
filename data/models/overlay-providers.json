@@ -16878,7 +16878,387 @@
       "gemma-3-12b-it": {"name": "gemma-3-12b-it", "modalities": {"input": ["text"], "output": ["text"]}, "limit": {"context": 32768}},
       "gemma-3-27b-it": {"name": "gemma-3-27b-it", "modalities": {"input": ["text", "image"], "output": ["text"]}, "limit": {"context": 131072}},
       "command-a-03-2025": {"name": "command-a-03-2025", "modalities": {"input": ["text"], "output": ["text"]}, "limit": {"context": 256000}},
-      "command-r7b-12-2024": {"name": "command-r7b-12-2024", "modalities": {"input": ["text"], "output": ["text"]}, "limit": {"context": 128000}}
+      "command-r7b-12-2024": {"name": "command-r7b-12-2024", "modalities": {"input": ["text"], "output": ["text"]}, "limit": {"context": 128000}},
+      "command-a-translate-08-2025": {
+        "name": "command-a-translate-08-2025",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 8000 }
+      },
+      "command-a-reasoning-08-2025": {
+        "name": "command-a-reasoning-08-2025",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 256000 }
+      },
+      "command-r-08-2024": {
+        "name": "command-r-08-2024",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 128000 }
+      },
+      "glm-4.7": {
+        "name": "glm-4.7",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 202752 }
+      },
+      "nemotron-3-nano-30b-a3b": {
+        "name": "nemotron-3-nano-30b-a3b",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 256000 }
+      },
+      "deepseek-v3.2": {
+        "name": "deepseek-v3.2",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 163840 }
+      },
+      "devstral-2512": {
+        "name": "devstral-2512",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 262144 }
+      },
+      "glm-4.6": {
+        "name": "glm-4.6",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 202752 }
+      },
+      "deepseek-v3.2-exp": {
+        "name": "deepseek-v3.2-exp",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 163840 }
+      },
+      "deepseek-v3.1-terminus": {
+        "name": "deepseek-v3.1-terminus",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 163840 }
+      },
+      "qwen3-235b-a22b-2507": {
+        "name": "qwen3-235b-a22b-2507",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 262000 }
+      },
+      "qwen3-235b-a22b-thinking-2507": {
+        "name": "qwen3-235b-a22b-thinking-2507",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 262000 }
+      },
+      "aion-1.0-mini": {
+        "name": "aion-1.0-mini",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 131072 }
+      },
+      "aion-rp-llama-3.1-8b": {
+        "name": "aion-rp-llama-3.1-8b",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 32768 }
+      },
+      "deepseek-v3.1": {
+        "name": "deepseek-v3.1",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 163840 }
+      },
+      "glm-4.5-air": {
+        "name": "glm-4.5-air",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 131072 }
+      },
+      "llama-4-maverick": {
+        "name": "llama-4-maverick",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 1048576 }
+      },
+      "llama-4-scout": {
+        "name": "llama-4-scout",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 1048576 }
+      },
+      "deepseek-r1-0528": {
+        "name": "deepseek-r1-0528",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 163840 }
+      },
+      "deepseek-v3-0324": {
+        "name": "deepseek-v3-0324",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 163840 }
+      },
+      "llama-3.2-3b-instruct": {
+        "name": "llama-3.2-3b-instruct",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 16384 }
+      },
+      "llama-3.1-405b-instruct": {
+        "name": "llama-3.1-405b-instruct",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 65536 }
+      },
+      "llama-3.3-70b-instruct": {
+        "name": "llama-3.3-70b-instruct",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 131072 }
+      },
+      "deepseek-v3.1-nex-n1": {
+        "name": "deepseek-v3.1-nex-n1",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 131072 }
+      },
+      "nano-banana-2-fast": {
+        "name": "nano-banana-2-fast",
+        "type": "image",
+        "modalities": { "input": ["text", "image"], "output": ["image"] }
+      },
+      "nano-banana-pro-ultra": {
+        "name": "nano-banana-pro-ultra",
+        "type": "image",
+        "modalities": { "input": ["text", "image"], "output": ["image"] }
+      },
+      "seedream-v4": {
+        "name": "seedream-v4",
+        "type": "image",
+        "modalities": { "input": ["text", "image"], "output": ["image"] }
+      },
+      "seedream-v4.5-sequential": {
+        "name": "seedream-v4.5-sequential",
+        "type": "image",
+        "modalities": { "input": ["text", "image"], "output": ["image"] }
+      },
+      "seedream-v5.0-lite-sequential": {
+        "name": "seedream-v5.0-lite-sequential",
+        "type": "image",
+        "modalities": { "input": ["text", "image"], "output": ["image"] }
+      },
+      "hunyuan-image-3-instruct": {
+        "name": "hunyuan-image-3-instruct",
+        "type": "image",
+        "modalities": { "input": ["text", "image"], "output": ["image"] }
+      },
+      "nano-banana": {
+        "name": "nano-banana",
+        "type": "image",
+        "modalities": { "input": ["text", "image"], "output": ["image"] }
+      },
+      "riverflow-2-standard": {
+        "name": "riverflow-2-standard",
+        "type": "image",
+        "modalities": { "input": ["text", "image"], "output": ["image"] }
+      },
+      "riverflow-2-max": {
+        "name": "riverflow-2-max",
+        "type": "image",
+        "modalities": { "input": ["text", "image"], "output": ["image"] }
+      },
+      "riverflow-2.0-pro": {
+        "name": "riverflow-2.0-pro",
+        "type": "image",
+        "modalities": { "input": ["text", "image"], "output": ["image"] }
+      },
+      "flux-2-turbo": {
+        "name": "flux-2-turbo",
+        "type": "image",
+        "modalities": { "input": ["text", "image"], "output": ["image"] }
+      },
+      "flux-2-flash": {
+        "name": "flux-2-flash",
+        "type": "image",
+        "modalities": { "input": ["text", "image"], "output": ["image"] }
+      },
+      "flux-2-dev-lora": {
+        "name": "flux-2-dev-lora",
+        "type": "image",
+        "modalities": { "input": ["text", "image"], "output": ["image"] }
+      },
+      "flux-2-flex": {
+        "name": "flux-2-flex",
+        "type": "image",
+        "modalities": { "input": ["text", "image"], "output": ["image"] }
+      },
+      "flux-2-pro": {
+        "name": "flux-2-pro",
+        "type": "image",
+        "modalities": { "input": ["text", "image"], "output": ["image"] }
+      },
+      "z-image-base": {
+        "name": "z-image-base",
+        "type": "image",
+        "modalities": { "input": ["text", "image"], "output": ["image"] }
+      },
+      "z-image-turbo": {
+        "name": "z-image-turbo",
+        "type": "image",
+        "modalities": { "input": ["text", "image"], "output": ["image"] }
+      },
+      "z-image-turbo-lora": {
+        "name": "z-image-turbo-lora",
+        "type": "image",
+        "modalities": { "input": ["text", "image"], "output": ["image"] }
+      },
+      "seedream-v3": {
+        "name": "seedream-v3",
+        "type": "image",
+        "modalities": { "input": ["text", "image"], "output": ["image"] }
+      },
+      "hidream": {
+        "name": "hidream",
+        "type": "image",
+        "modalities": { "input": ["text", "image"], "output": ["image"] }
+      },
+      "flux-1-crea-dev": {
+        "name": "flux-1-crea-dev",
+        "type": "image",
+        "modalities": { "input": ["text", "image"], "output": ["image"] }
+      },
+      "ideogram-v3-quality": {
+        "name": "ideogram-v3-quality",
+        "type": "image",
+        "modalities": { "input": ["text", "image"], "output": ["image"] }
+      },
+      "recraft-v3": {
+        "name": "recraft-v3",
+        "type": "image",
+        "modalities": { "input": ["text", "image"], "output": ["image"] }
+      },
+      "recraft-v4": {
+        "name": "recraft-v4",
+        "type": "image",
+        "modalities": { "input": ["text", "image"], "output": ["image"] }
+      },
+      "recraft-v4-pro": {
+        "name": "recraft-v4-pro",
+        "type": "image",
+        "modalities": { "input": ["text", "image"], "output": ["image"] }
+      },
+      "sdxl-arlimix-v1": {
+        "name": "sdxl-arlimix-v1",
+        "type": "image",
+        "modalities": { "input": ["text", "image"], "output": ["image"] }
+      },
+      "flux-1.1-pro": {
+        "name": "flux-1.1-pro",
+        "type": "image",
+        "modalities": { "input": ["text", "image"], "output": ["image"] }
+      },
+      "chroma": {
+        "name": "chroma",
+        "type": "image",
+        "modalities": { "input": ["text", "image"], "output": ["image"] }
+      },
+      "ideogram-v2": {
+        "name": "ideogram-v2",
+        "type": "image",
+        "modalities": { "input": ["text", "image"], "output": ["image"] }
+      },
+      "flux-lightning": {
+        "name": "flux-lightning",
+        "type": "image",
+        "modalities": { "input": ["text", "image"], "output": ["image"] }
+      },
+      "stable-diffusion-v3.5-large": {
+        "name": "stable-diffusion-v3.5-large",
+        "type": "image",
+        "modalities": { "input": ["text", "image"], "output": ["image"] }
+      },
+      "ideogram-v2-turbo": {
+        "name": "ideogram-v2-turbo",
+        "type": "image",
+        "modalities": { "input": ["text", "image"], "output": ["image"] }
+      },
+      "playground-v2.5": {
+        "name": "playground-v2.5",
+        "type": "image",
+        "modalities": { "input": ["text", "image"], "output": ["image"] }
+      },
+      "ideogram-v3-turbo": {
+        "name": "ideogram-v3-turbo",
+        "type": "image",
+        "modalities": { "input": ["text", "image"], "output": ["image"] }
+      },
+      "ideogram-v3-default": {
+        "name": "ideogram-v3-default",
+        "type": "image",
+        "modalities": { "input": ["text", "image"], "output": ["image"] }
+      },
+      "hidream-i1-fast": {
+        "name": "hidream-i1-fast",
+        "type": "image",
+        "modalities": { "input": ["text", "image"], "output": ["image"] }
+      },
+      "juggernaut-pro-flux": {
+        "name": "juggernaut-pro-flux",
+        "type": "image",
+        "modalities": { "input": ["text", "image"], "output": ["image"] }
+      },
+      "juggernaut-lightning-flux": {
+        "name": "juggernaut-lightning-flux",
+        "type": "image",
+        "modalities": { "input": ["text", "image"], "output": ["image"] }
+      },
+      "proteus": {
+        "name": "proteus",
+        "type": "image",
+        "modalities": { "input": ["text", "image"], "output": ["image"] }
+      },
+      "gemma-4-31b-it-gembrain-heretic": {
+        "name": "gemma-4-31b-it-gembrain-heretic",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 262144 }
+      },
+      "gemma-4-26b-a4b-it-meromero": {
+        "name": "gemma-4-26b-a4b-it-meromero",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 131072 }
+      },
+      "gemma-4-26b-a4b-it-musica": {
+        "name": "gemma-4-26b-a4b-it-musica",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 131072 }
+      },
+      "gemma-4-26b-a4b-it-shadowsiren": {
+        "name": "gemma-4-26b-a4b-it-shadowsiren",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 131072 }
+      },
+      "gemma-4-26b-a4b-it-chimerax": {
+        "name": "gemma-4-26b-a4b-it-chimerax",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 131072 }
+      },
+      "gemma-4-26b-a4b-it-luminous": {
+        "name": "gemma-4-26b-a4b-it-luminous",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 131072 }
+      },
+      "gemma-4-26b-a4b-it-darksoul": {
+        "name": "gemma-4-26b-a4b-it-darksoul",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 131072 }
+      },
+      "gemma-4-26b-a4b-it-moonlight": {
+        "name": "gemma-4-26b-a4b-it-moonlight",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 131072 }
+      },
+      "gemma-4-26b-a4b-it-opusdistill": {
+        "name": "gemma-4-26b-a4b-it-opusdistill",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 131072 }
+      },
+      "qwen3.8-27b-fable": {
+        "name": "qwen3.8-27b-fable",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 131072 }
+      },
+      "gemma-4-31b-it-gemsicle": {
+        "name": "gemma-4-31b-it-gemsicle",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 131072 }
+      },
+      "deepseek-v4.1-flash-1017": {
+        "name": "deepseek-v4.1-flash-1017",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 1048576 }
+      },
+      "muse-spark-open": {
+        "name": "muse-spark-open",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 1048576 }
+      }
     }
   },
   "rozetta": {
@@ -19399,7 +19779,92 @@
       "deepseek-v4-flash": {"name": "deepseek-v4-flash", "modalities": {"input": ["text"], "output": ["text"]}},
       "claude-haiku-4-5-20251001": {"name": "claude-haiku-4-5-20251001", "modalities": {"input": ["text", "image"], "output": ["text"]}},
       "gpt-image-1.5": {"name": "gpt-image-1.5", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}},
-      "glm-5.1": {"name": "glm-5.1", "modalities": {"input": ["text"], "output": ["text"]}}
+      "glm-5.1": {"name": "glm-5.1", "modalities": {"input": ["text"], "output": ["text"]}},
+      "glm-5": {
+        "name": "glm-5",
+        "modalities": { "input": ["text"], "output": ["text"] }
+      },
+      "glm-5v-turbo": {
+        "name": "glm-5v-turbo",
+        "modalities": { "input": ["text", "image", "video"], "output": ["text"] }
+      },
+      "kimi-k2.5": {
+        "name": "kimi-k2.5",
+        "modalities": { "input": ["text", "image", "video"], "output": ["text"] }
+      },
+      "dola-seed-2.0-pro": {
+        "name": "dola-seed-2.0-pro",
+        "modalities": { "input": ["text"], "output": ["text"] }
+      },
+      "gemini-3.5-flash-lite": {
+        "name": "gemini-3.5-flash-lite",
+        "modalities": { "input": ["text"], "output": ["text"] }
+      },
+      "gemini-3.1-flash-lite": {
+        "name": "gemini-3.1-flash-lite",
+        "modalities": { "input": ["text"], "output": ["text"] }
+      },
+      "gemini-3-flash-preview": {
+        "name": "gemini-3-flash-preview",
+        "modalities": { "input": ["text"], "output": ["text"] }
+      },
+      "gemini-2.5-flash-lite": {
+        "name": "gemini-2.5-flash-lite",
+        "modalities": { "input": ["text"], "output": ["text"] }
+      },
+      "gemini-2.5-flash": {
+        "name": "gemini-2.5-flash",
+        "modalities": { "input": ["text"], "output": ["text"] }
+      },
+      "nano-banana-2": {
+        "name": "nano-banana-2",
+        "type": "image",
+        "modalities": { "input": ["text", "image"], "output": ["image"] }
+      },
+      "qwen3.6-flash": {
+        "name": "qwen3.6-flash",
+        "modalities": { "input": ["text", "image", "audio"], "output": ["text"] }
+      },
+      "viduq1-image": {
+        "name": "viduq1-image",
+        "type": "video",
+        "modalities": { "input": ["image", "text"], "output": ["video"] }
+      },
+      "gpt-5-nano": {
+        "name": "gpt-5-nano",
+        "modalities": { "input": ["text", "image"], "output": ["text"] }
+      },
+      "gpt-5.4": {
+        "name": "gpt-5.4",
+        "modalities": { "input": ["text", "image"], "output": ["text"] }
+      },
+      "gemini-2.5-flash-image": {
+        "name": "gemini-2.5-flash-image",
+        "type": "image",
+        "modalities": { "input": ["text", "image"], "output": ["image"] }
+      },
+      "qwen3.5-flash": {
+        "name": "qwen3.5-flash",
+        "modalities": { "input": ["text", "image"], "output": ["text"] }
+      },
+      "qwen3.5-plus": {
+        "name": "qwen3.5-plus",
+        "modalities": { "input": ["text", "image", "video"], "output": ["text"] }
+      },
+      "qwen3.6-plus": {
+        "name": "qwen3.6-plus",
+        "modalities": { "input": ["text", "image", "video"], "output": ["text"] }
+      },
+      "wan2.6-image": {
+        "name": "wan2.6-image",
+        "type": "image",
+        "modalities": { "input": ["text", "image"], "output": ["image"] }
+      },
+      "wan2.7-image": {
+        "name": "wan2.7-image",
+        "type": "image",
+        "modalities": { "input": ["text", "image"], "output": ["image"] }
+      }
     }
   },
   "token8341": {
@@ -21431,6 +21896,666 @@
       "sensenova/sensenova-u1.5-lite": { "name": "sensenova/sensenova-u1.5-lite", "type": "image" },
       "xkiro-voice": {
         "name": "xKiro Voice"
+      },
+      "openai/gpt-6.1-terra": {
+        "name": "GPT-6.1 Terra",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 1050000 }
+      },
+      "openai/gpt-6-astra": {
+        "name": "GPT-6 Astra",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 1050000 }
+      },
+      "openai/gpt-5.6-sol": {
+        "name": "GPT-5.6 Sol",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 1000000 }
+      },
+      "openai/gpt-5.6-terra": {
+        "name": "GPT-5.6 Terra",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 1000000 }
+      },
+      "openai/gpt-5.6-luna": {
+        "name": "GPT-5.6 Luna",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 1000000 }
+      },
+      "anthropic/claude-fable-5-1": {
+        "name": "Fable 5.1",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 1000000 }
+      },
+      "anthropic/claude-fable-5": {
+        "name": "Fable 5",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 1000000 }
+      },
+      "anthropic/claude-opus-5": {
+        "name": "Opus 5",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 1000000 }
+      },
+      "anthropic/claude-sonnet-5": {
+        "name": "Sonnet 5",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 1000000 }
+      },
+      "anthropic/claude-opus-4.8": {
+        "name": "Opus 4.8",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 1000000 }
+      },
+      "anthropic/claude-opus-4.7": {
+        "name": "Opus 4.7",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 1000000 }
+      },
+      "anthropic/claude-opus-4.6": {
+        "name": "Opus 4.6",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 1000000 }
+      },
+      "anthropic/claude-sonnet-4.6": {
+        "name": "Sonnet 4.6",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 1000000 }
+      },
+      "anthropic/claude-opus-4.5": {
+        "name": "Opus 4.5",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 200000 }
+      },
+      "anthropic/claude-haiku-4.5": {
+        "name": "Haiku 4.5",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 200000 }
+      },
+      "google/gemini-4-carbon": {
+        "name": "Gemini 4 Carbon",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 1048576 }
+      },
+      "google/gemini-4-argon": {
+        "name": "Gemini 4 Argon",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 1048576 }
+      },
+      "google/gemini-4-hydrogen": {
+        "name": "Gemini 4 Hydrogen",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 1048576 }
+      },
+      "google/gemini-3.8-flash": {
+        "name": "Gemini 3.8 Flash",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 1000000 }
+      },
+      "x-ai/grok-4.7": {
+        "name": "Grok 4.7 Slow",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 500000 }
+      },
+      "x-ai/grok-4.6": {
+        "name": "Grok 4.6 Slow",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 500000 }
+      },
+      "x-ai/grok-4.5": {
+        "name": "Grok 4.5 Slow",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 500000 }
+      },
+      "moonshotai/kimi-k3.1-pro": {
+        "name": "Kimi K3.1 Pro",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 1048576 }
+      },
+      "moonshotai/kimi-k3-agent": {
+        "name": "Kimi K3 Agent Slow",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 262144 }
+      },
+      "moonshotai/kimi-k2.8-preview-agent": {
+        "name": "Kimi K2.8 Preview Agent Slow",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 262144 }
+      },
+      "moonshotai/kimi-k3": {
+        "name": "Kimi K3",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 1048576 }
+      },
+      "moonshotai/kimi-k2.7-code-highspeed": {
+        "name": "Kimi K2.7 Code HighSpeed",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 262144 }
+      },
+      "deepseek/deepseek-v4.1-flash-free": {
+        "name": "DeepSeek V4.1 Flash Free",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 1000000 }
+      },
+      "deepseek/deepseek-v4.1-flash": {
+        "name": "DeepSeek V4.1 Flash",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 1048576 }
+      },
+      "deepseek/deepseek-v4-flash-0731": {
+        "name": "DeepSeek V4 Flash 0731",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 1048576 }
+      },
+      "deepseek/deepseek-v4-pro": {
+        "name": "DeepSeek V4 Pro",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 1048576 }
+      },
+      "deepseek/deepseek-v4-flash": {
+        "name": "DeepSeek V4 Flash",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 1048576 }
+      },
+      "deepseek/deepseek-v3.2": {
+        "name": "DeepSeek V3.2",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 131072 }
+      },
+      "deepseek/deepseek-chat-v3.1": {
+        "name": "DeepSeek V3.1",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 163840 }
+      },
+      "z-ai/glm-5.3-flash-free": {
+        "name": "GLM 5.3 Flash Free",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 1000000 }
+      },
+      "z-ai/glm-5.3-flash": {
+        "name": "GLM-5.3 Flash",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 1000000 }
+      },
+      "z-ai/glm-5.3": {
+        "name": "GLM-5.3",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 1000000 }
+      },
+      "z-ai/glm-5.3-flashx": {
+        "name": "GLM-5.3 FlashX",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 1000000 }
+      },
+      "z-ai/glm-5.3-flashx-legal": {
+        "name": "GLM-5.3 FlashX Legal",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 1000000 }
+      },
+      "z-ai/glm-5.2": {
+        "name": "GLM-5.2",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 1000000 }
+      },
+      "z-ai/glm-5.1": {
+        "name": "GLM-5.1",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 200000 }
+      },
+      "z-ai/glm-5-turbo": {
+        "name": "GLM-5 Turbo",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 200000 }
+      },
+      "z-ai/glm-5": {
+        "name": "GLM-5",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 200000 }
+      },
+      "z-ai/glm-5v-turbo": {
+        "name": "GLM-5V Turbo",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 200000 }
+      },
+      "minimax/minimax-m4": {
+        "name": "MiniMax M4",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 1000000 }
+      },
+      "minimax/minimax-m3.1-flash-free": {
+        "name": "MiniMax M3.1 Flash Free",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 1000000 }
+      },
+      "minimax/minimax-m3.1-flash": {
+        "name": "MiniMax M3.1 Flash",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 1000000 }
+      },
+      "minimax/minimax-m3": {
+        "name": "MiniMax M3",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 1000000 }
+      },
+      "minimax/minimax-m2.7": {
+        "name": "MiniMax M2.7",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 204800 }
+      },
+      "minimax/minimax-m2.7-highspeed": {
+        "name": "MiniMax M2.7 Highspeed",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 204800 }
+      },
+      "minimax/minimax-m2.5": {
+        "name": "MiniMax M2.5",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 204800 }
+      },
+      "minimax/minimax-m2.5-highspeed": {
+        "name": "MiniMax M2.5 Highspeed",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 204800 }
+      },
+      "minimax/minimax-m2.1": {
+        "name": "MiniMax M2.1",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 204800 }
+      },
+      "minimax/minimax-m2.1-highspeed": {
+        "name": "MiniMax M2.1 Highspeed",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 204800 }
+      },
+      "minimax/minimax-m2": {
+        "name": "MiniMax M2",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 204800 }
+      },
+      "tencent/hy4": {
+        "name": "Hy4",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 1000000 }
+      },
+      "tencent/hy4-flash": {
+        "name": "Hy4 Flash",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 1000000 }
+      },
+      "tencent/hy4-preview": {
+        "name": "Hy4 Preview",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 1000000 }
+      },
+      "tencent/hy3": {
+        "name": "Hy3",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 1000000 }
+      },
+      "tencent/hy-mt3-30b-a3b": {
+        "name": "Hy-MT3-30B-A3B",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 8192 }
+      },
+      "tencent/hy-mt3-7b": {
+        "name": "Hy-MT3-7B",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 8192 }
+      },
+      "xiaomi/mimo-v2.6-pro": {
+        "name": "MiMo v2.6 Pro",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 1048576 }
+      },
+      "tencent/hy-mt3-1.8b": {
+        "name": "Hy-MT3-1.8B",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 8192 }
+      },
+      "xiaomi/mimo-v2.6-flash": {
+        "name": "MiMo v2.6 Flash",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 1048576 }
+      },
+      "qwen/qwen4-max": {
+        "name": "Qwen4 Max",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 1000000 }
+      },
+      "qwen/qwen3.8-max-prime": {
+        "name": "Qwen3.8 Max Prime",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 1000000 }
+      },
+      "qwen/qwen3.7-plus": {
+        "name": "Qwen3.7 Plus",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 1000000 }
+      },
+      "qwen/qwen3.6-plus": {
+        "name": "Qwen3.6 Plus",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 1000000 }
+      },
+      "qwen/qwen3.6-flash": {
+        "name": "Qwen3.6 Flash",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 1000000 }
+      },
+      "qwen/qwen3.6-27b": {
+        "name": "Qwen3.6 27B",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 262144 }
+      },
+      "qwen/qwen3.5-397b-a17b": {
+        "name": "Qwen3.5 397B A17B",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 262144 }
+      },
+      "qwen/qwen3.5-plus": {
+        "name": "Qwen3.5 Plus",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 1000000 }
+      },
+      "qwen/qwen3.5-122b-a10b": {
+        "name": "Qwen3.5 122B A10B",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 262144 }
+      },
+      "qwen/qwen3.5-27b": {
+        "name": "Qwen3.5 27B",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 262144 }
+      },
+      "qwen/qwen3-coder": {
+        "name": "Qwen3 Coder",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 262144 }
+      },
+      "qwen/qwen3-coder-flash": {
+        "name": "Qwen3 Coder Flash",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 1000000 }
+      },
+      "qwen/qwen3-vl-235b-a22b-instruct": {
+        "name": "Qwen3 VL 235B A22B Instruct",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 262144 }
+      },
+      "qwen/qwen3-vl-8b-instruct": {
+        "name": "Qwen3 VL 8B Instruct",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 262144 }
+      },
+      "qwen/qwen3.8-omni-flash:free": {
+        "name": "Qwen3.8 Omni Flash (Free)",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 1000000 }
+      },
+      "qwen/qwen3.8-max:free": {
+        "name": "Qwen3.8 Max (Free)",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 1000000 }
+      },
+      "qwen/qwen3.8-max-preview:free": {
+        "name": "Qwen3.8 Max Preview (Free)",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 1000000 }
+      },
+      "qwen/qwen3.7-max:free": {
+        "name": "Qwen3.7 Max (Free)",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 1000000 }
+      },
+      "qwen/qwen3.7-plus:free": {
+        "name": "Qwen3.7 Plus (Free)",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 1000000 }
+      },
+      "qwen/qwen3.7-flash:free": {
+        "name": "Qwen3.7 Flash (Free)",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 1000000 }
+      },
+      "qwen/qwen3.6-plus:free": {
+        "name": "Qwen3.6 Plus (Free)",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 1000000 }
+      },
+      "qwen/qwen3.6-max-preview:free": {
+        "name": "Qwen3.6 Max Preview (Free)",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 262144 }
+      },
+      "qwen/qwen3.6-27b:free": {
+        "name": "Qwen3.6 27B (Free)",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 262144 }
+      },
+      "qwen/qwen3.5-plus:free": {
+        "name": "Qwen3.5 Plus (Free)",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 1000000 }
+      },
+      "qwen/qwen3.5-omni-plus:free": {
+        "name": "Qwen3.5 Omni Plus (Free)",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 262144 }
+      },
+      "qwen/qwen3.6-35b-a3b:free": {
+        "name": "Qwen3.6 35B A3B (Free)",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 262144 }
+      },
+      "qwen/qwen3.5-flash:free": {
+        "name": "Qwen3.5 Flash (Free)",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 1000000 }
+      },
+      "qwen/qwen3.5-397b-a17b:free": {
+        "name": "Qwen3.5 397B A17B (Free)",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 262144 }
+      },
+      "qwen/qwen3.5-omni-flash:free": {
+        "name": "Qwen3.5 Omni Flash (Free)",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 262144 }
+      },
+      "qwen/qwen3-max:free": {
+        "name": "Qwen3 Max (Free)",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 262144 }
+      },
+      "qwen/qwen-plus-2025-07-28:free": {
+        "name": "Qwen Plus 0728 (Free)",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 131072 }
+      },
+      "qwen/qwen3-coder-plus:free": {
+        "name": "Qwen3 Coder Plus (Free)",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 1048576 }
+      },
+      "qwen/qwen3-vl-plus:free": {
+        "name": "Qwen3 VL Plus (Free)",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 262144 }
+      },
+      "qwen/qwen3-omni-flash:free": {
+        "name": "Qwen3 Omni Flash (Free)",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 262144 }
+      },
+      "inclusionai/ling-3.1-flash-1019": {
+        "name": "Ling 3.1 Flash 1019",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 1000000 }
+      },
+      "inclusionai/ling-3.1-flash": {
+        "name": "Ling 3.1 Flash",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 1000000 }
+      },
+      "meta/muse-ember-1.1:free": {
+        "name": "Muse Ember 1.1 (Free)",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 1048576 }
+      },
+      "meta/muse-spark-1.2-contributor": {
+        "name": "Muse Spark 1.2 Contributor",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 1048576 }
+      },
+      "meta/muse-spark-1.3": {
+        "name": "Muse Spark 1.3",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 1048576 }
+      },
+      "meta/muse-spark-1.3-contributor": {
+        "name": "Muse Spark 1.3 Contributor",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 1048576 }
+      },
+      "meta/muse-spark-1.2": {
+        "name": "Muse Spark 1.2",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 1048576 }
+      },
+      "meta/muse-spark-open": {
+        "name": "Muse Spark Open",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 1048576 }
+      },
+      "nvidia/nemotron-3.5-super-vl": {
+        "name": "Nemotron 3.5 Super VL",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 1000000 }
+      },
+      "nvidia/nemotron-3-ultra": {
+        "name": "Nemotron 3 Ultra",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 1000000 }
+      },
+      "nvidia/nemotron-3-nano-omni": {
+        "name": "Nemotron 3 Nano Omni",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 256000 }
+      },
+      "meituan/longcat-2.0": {
+        "name": "LongCat 2.0",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 1048576 }
+      },
+      "stealth/glyph-cluster:free": {
+        "name": "Glyph Cluster (Free)",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 256000 }
+      },
+      "stealth/iceman:free": {
+        "name": "Iceman Contributor (Free)",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 262144 }
+      },
+      "reflection/beam-contributor:free": {
+        "name": "Beam 1.0 Contributor (Free)",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 1048576 }
+      },
+      "recursive/flint-v1.1:free": {
+        "name": "Flint 1.1 (Free)",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 262144 }
+      },
+      "subquadratic/subq-savant-1.4:free": {
+        "name": "SubQ Savant 1.4 (Free)",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 4194304 }
+      },
+      "sensenova/sensenova-6.8-flash-lite": {
+        "name": "SenseNova 6.8 Flash-Lite",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 262144 }
+      },
+      "cohere/command-a-plus": {
+        "name": "Command A+",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 436000 }
+      },
+      "cohere/north-mini-code": {
+        "name": "North Mini Code",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 256000 }
+      },
+      "cohere/command-a-reasoning": {
+        "name": "Command A Reasoning",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 288768 }
+      },
+      "cohere/command-a-vision": {
+        "name": "Command A Vision",
+        "modalities": { "input": ["text", "image"], "output": ["text"] },
+        "limit": { "context": 128000 }
+      },
+      "cohere/command-a": {
+        "name": "Command A",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 288000 }
+      },
+      "cohere/command-a-translate": {
+        "name": "Command A Translate",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 8992 }
+      },
+      "cohere/north-small-translate": {
+        "name": "North Small Translate",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 32768 }
+      },
+      "cohere/command-r-plus-08-2024": {
+        "name": "Command R+ (08-2024)",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 128000 }
+      },
+      "cohere/command-r-08-2024": {
+        "name": "Command R (08-2024)",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 128000 }
+      },
+      "cohere/command-r7b-12-2024": {
+        "name": "Command R7B (12-2024)",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 132000 }
+      },
+      "cohere/aya-expanse-32b": {
+        "name": "Aya Expanse 32B",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 128000 }
+      },
+      "cohere/aya-vision-32b": {
+        "name": "Aya Vision 32B",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 16384 }
+      },
+      "cohere/tiny-aya-global": {
+        "name": "Tiny Aya Global",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 8192 }
+      },
+      "cohere/tiny-aya-earth": {
+        "name": "Tiny Aya Earth",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 8192 }
+      },
+      "cohere/tiny-aya-fire": {
+        "name": "Tiny Aya Fire",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 8192 }
+      },
+      "cohere/tiny-aya-water": {
+        "name": "Tiny Aya Water",
+        "modalities": { "input": ["text"], "output": ["text"] },
+        "limit": { "context": 8192 }
       }
     },
     "models_url": "https://api.xkiro.com/v1/models"

@@ -20871,6 +20871,25 @@
     "doc": "https://xhuoapi.ai/",
     "icon": "xhuoapi.png",
     "models": {
+      "deepseek-v4.1-flash": { "name": "deepseek-v4.1-flash" },
+      "deepseek-v4-pro": { "name": "deepseek-v4-pro" },
+      "qwen3.8-max": { "name": "qwen3.8-max" },
+      "glm-5.3": { "name": "glm-5.3" },
+      "kimi-k3": { "name": "kimi-k3" },
+      "doubao-seed-2-1-pro": { "name": "doubao-seed-2-1-pro" },
+      "gpt-6.1-sol": { "name": "gpt-6.1-sol" },
+      "gpt-6-sol": { "name": "gpt-6-sol" },
+      "gpt-6-luna": { "name": "gpt-6-luna" },
+      "gpt-5.6-sol": { "name": "gpt-5.6-sol" },
+      "claude-fable-5-2": { "name": "claude-fable-5-2" },
+      "claude-opus-5-5": { "name": "claude-opus-5-5" },
+      "claude-sonnet-5-5": { "name": "claude-sonnet-5-5" },
+      "gemini-4-argon": { "name": "gemini-4-argon" },
+      "gemini-4-carbon": { "name": "gemini-4-carbon" },
+      "grok-4.5": { "name": "grok-4.5" },
+      "gpt-image-2.5": { "name": "gpt-image-2.5", "type": "image" },
+      "text-embedding-3-large": { "name": "text-embedding-3-large", "type": "embedding" },
+      "tts-1": { "name": "tts-1", "type": "speech" },
       "gpt-4o": {
         "name": "gpt-4o"
       }
@@ -21003,9 +21022,31 @@
         "catalog_pricing": false
       }
     ],
-    "doc": "https://router.xiu.ai/",
+    "doc": "https://docs.xiu.ai/en/router/models-pricing-usage/",
     "icon": "xiurouter.png",
-    "models": {}
+    "models": {
+      "claude-fable-5-2": { "name": "claude-fable-5-2" },
+      "claude-opus-5-5": { "name": "claude-opus-5-5" },
+      "claude-sonnet-5-5": { "name": "claude-sonnet-5-5" },
+      "claude-haiku-5-5": { "name": "claude-haiku-5-5" },
+      "gpt-6.3-astra": { "name": "gpt-6.3-astra" },
+      "gpt-6.2-astra": { "name": "gpt-6.2-astra" },
+      "gpt-6.2-sol": { "name": "gpt-6.2-sol" },
+      "gpt-6.1-sol": { "name": "gpt-6.1-sol" },
+      "gpt-6-sol": { "name": "gpt-6-sol" },
+      "gpt-6-luna": { "name": "gpt-6-luna" },
+      "gemini-4-neon": { "name": "gemini-4-neon" },
+      "gemini-4-hydrogen": { "name": "gemini-4-hydrogen" },
+      "gemini-4-carbon": { "name": "gemini-4-carbon" },
+      "qwen3.8-max": { "name": "qwen3.8-max" },
+      "kimi-k3": { "name": "kimi-k3" },
+      "glm-5.3-flash": { "name": "glm-5.3-flash" },
+      "gemini-3.1-flash-image": { "name": "gemini-3.1-flash-image", "type": "image" },
+      "doubao-seedance-2-5-260628": { "name": "doubao-seedance-2-5-260628", "type": "video" },
+      "dreamina-seedance-2-0-260128": { "name": "dreamina-seedance-2-0-260128", "type": "video" },
+      "MiniMax-H3-uncensored": { "name": "MiniMax-H3-uncensored", "type": "video" },
+      "dreamina-seedance-2-5-flash-261115": { "name": "dreamina-seedance-2-5-flash-261115", "type": "video" }
+    }
   },
   "xkiro": {
     "id": "xkiro",
@@ -21029,6 +21070,22 @@
     "doc": "https://docs.xkiro.com/api/chat-completions/",
     "icon": "xkiro.svg",
     "models": {
+      "openai/gpt-6.3-astra": { "name": "openai/gpt-6.3-astra" },
+      "openai/gpt-6.2-astra": { "name": "openai/gpt-6.2-astra" },
+      "openai/gpt-6.2-sol": { "name": "openai/gpt-6.2-sol" },
+      "openai/gpt-6.1-sol": { "name": "openai/gpt-6.1-sol" },
+      "openai/gpt-6-sol": { "name": "openai/gpt-6-sol" },
+      "openai/gpt-6-luna": { "name": "openai/gpt-6-luna" },
+      "anthropic/claude-fable-5-2": { "name": "anthropic/claude-fable-5-2" },
+      "anthropic/claude-opus-5.5": { "name": "anthropic/claude-opus-5.5" },
+      "anthropic/claude-sonnet-5.5": { "name": "anthropic/claude-sonnet-5.5" },
+      "anthropic/claude-haiku-5.5": { "name": "anthropic/claude-haiku-5.5" },
+      "google/gemini-4-neon": { "name": "google/gemini-4-neon" },
+      "z-ai/glm-5.4": { "name": "z-ai/glm-5.4" },
+      "qwen/qwen3.8-max": { "name": "qwen/qwen3.8-max" },
+      "qwen/qwen3.8-2.4t-a95b": { "name": "qwen/qwen3.8-2.4t-a95b" },
+      "qwen/qwen3.7-max": { "name": "qwen/qwen3.7-max" },
+      "sensenova/sensenova-u1.5-lite": { "name": "sensenova/sensenova-u1.5-lite", "type": "image" },
       "xkiro-voice": {
         "name": "xKiro Voice"
       }
@@ -21072,6 +21129,13 @@
     "doc": "https://aistudio.yandex.ru/en/docs/ai-studio/concepts/generation/models",
     "homepage": "https://aistudio.yandex.ru/",
     "models": {
+      "glm-5.4": { "name": "glm-5.4" },
+      "deepseek-v4.1-flash": { "name": "deepseek-v4.1-flash" },
+      "qwen3.6-35b-a3b": { "name": "qwen3.6-35b-a3b" },
+      "aliceai-image-art-3.0": { "name": "aliceai-image-art-3.0", "type": "image" },
+      "speech-realtime-deepseek-v4-flash": { "name": "speech-realtime-deepseek-v4-flash", "type": "speech" },
+      "speech-realtime-max-tts-live/latest": { "name": "speech-realtime-max-tts-live/latest", "type": "speech" },
+      "speech-realtime-tts-live/latest": { "name": "speech-realtime-tts-live/latest", "type": "speech" },
       "aliceai-llm": {
         "name": "Alice AI LLM"
       },
@@ -21123,6 +21187,11 @@
     "doc": "https://yenisei.ru/docs/api/chat-completions",
     "icon": "yenisei.png",
     "models": {
+      "yenisei-mana": { "name": "yenisei-mana" },
+      "yenisei-max": { "name": "yenisei-max" },
+      "yenisei-free": { "name": "yenisei-free" },
+      "yenisei-image": { "name": "yenisei-image", "type": "image" },
+      "yenisei-voice": { "name": "yenisei-voice", "type": "transcription" },
       "yenisei-100": {
         "name": "yenisei-100"
       }
@@ -21143,6 +21212,24 @@
     "doc": "https://docs.yepapi.com/ai-models/chat-completions",
     "icon": "yepapi.png",
     "models": {
+      "openai/gpt-6.1-sol": { "name": "openai/gpt-6.1-sol" },
+      "openai/gpt-6-sol": { "name": "openai/gpt-6-sol" },
+      "anthropic/claude-opus-5.5": { "name": "anthropic/claude-opus-5.5" },
+      "anthropic/claude-sonnet-5.5": { "name": "anthropic/claude-sonnet-5.5" },
+      "anthropic/claude-haiku-5.5": { "name": "anthropic/claude-haiku-5.5" },
+      "google/gemini-4-argon": { "name": "google/gemini-4-argon" },
+      "google/gemini-3.8-flash": { "name": "google/gemini-3.8-flash" },
+      "x-ai/grok-4.7": { "name": "x-ai/grok-4.7" },
+      "deepseek/deepseek-v4.1-flash-economy": { "name": "deepseek/deepseek-v4.1-flash-economy" },
+      "moonshotai/kimi-k3": { "name": "moonshotai/kimi-k3" },
+      "qwen/qwen3.8-max-0902": { "name": "qwen/qwen3.8-max-0902" },
+      "z-ai/glm-5.3-flash": { "name": "z-ai/glm-5.3-flash" },
+      "perplexity/sonar-pro": { "name": "perplexity/sonar-pro" },
+      "inception/mercury-3": { "name": "inception/mercury-3" },
+      "bytedance/seedance-2.5": { "name": "bytedance/seedance-2.5", "type": "video" },
+      "kwaivgi/kling-v3.0-4k": { "name": "kwaivgi/kling-v3.0-4k", "type": "video" },
+      "elevenlabs/eleven-v4": { "name": "elevenlabs/eleven-v4", "type": "speech" },
+      "fish-audio/s2-pro": { "name": "fish-audio/s2-pro", "type": "speech" },
       "anthropic/claude-sonnet-4.6": {
         "name": "anthropic/claude-sonnet-4.6"
       }
@@ -21161,15 +21248,49 @@
       }
     ],
     "api_key_url": "https://platform.yeta.ai/keys",
-    "doc": "https://platform.yeta.ai/docs",
+    "doc": "https://yeta.ai/models/",
     "icon": "yeta.svg",
-    "models": {}
+    "models": {
+      "deepseek-v4.1-flash-uncensored": { "name": "deepseek-v4.1-flash-uncensored" },
+      "deepseek-v4.1-flash": { "name": "deepseek-v4.1-flash" },
+      "glm-5.3-flash": { "name": "glm-5.3-flash" },
+      "seedream-5.5-uncensored": { "name": "seedream-5.5-uncensored", "type": "image" },
+      "seedream-5.5": { "name": "seedream-5.5", "type": "image" },
+      "seedance-2.5-uncensored": { "name": "seedance-2.5-uncensored", "type": "video" },
+      "seedance-2.5": { "name": "seedance-2.5", "type": "video" },
+      "seedance-2.5-flash-uncensored": { "name": "seedance-2.5-flash-uncensored", "type": "video" },
+      "seedance-2.0-pro-uncensored": { "name": "seedance-2.0-pro-uncensored", "type": "video" },
+      "seedance-2.0-pro": { "name": "seedance-2.0-pro", "type": "video" },
+      "seedance-2.0-fast-uncensored": { "name": "seedance-2.0-fast-uncensored", "type": "video" },
+      "seedance-2.0-fast": { "name": "seedance-2.0-fast", "type": "video" },
+      "seedance-2.0-mini-uncensored": { "name": "seedance-2.0-mini-uncensored", "type": "video" },
+      "seedance-2.0-mini": { "name": "seedance-2.0-mini", "type": "video" },
+      "wan-3.0-uncensored": { "name": "wan-3.0-uncensored", "type": "video" }
+    }
   },
   "yir-ai": {
     "id": "yir-ai",
     "name": "yir.ai",
     "api": "https://gateway.yir.ai/v1",
-    "homepage": "https://yir.ai/"
+    "doc": "https://yir.ai/docs/guides/image-generation",
+    "homepage": "https://yir.ai/",
+    "models": {
+      "openai/gpt-image-2.6-flare": { "name": "openai/gpt-image-2.6-flare", "type": "image" },
+      "openai/gpt-image-2.6-sunburst": { "name": "openai/gpt-image-2.6-sunburst", "type": "image" },
+      "google/nano-banana-3": { "name": "google/nano-banana-3", "type": "image" },
+      "google/gemini-3.1-flash-lite-image": { "name": "google/gemini-3.1-flash-lite-image", "type": "image" },
+      "bfl/flux-3.1-image": { "name": "bfl/flux-3.1-image", "type": "image" },
+      "recraft/recraft-v4.1": { "name": "recraft/recraft-v4.1", "type": "image" },
+      "minimax/minimax-h3-image-highspeed": { "name": "minimax/minimax-h3-image-highspeed", "type": "image" },
+      "tencent/hy-image-3.5-preview": { "name": "tencent/hy-image-3.5-preview", "type": "image" },
+      "microsoft/mai-image-2.7": { "name": "microsoft/mai-image-2.7", "type": "image" },
+      "bytedance/seedream-5.5": { "name": "bytedance/seedream-5.5", "type": "image" },
+      "klingai/kling-4.0": { "name": "klingai/kling-4.0", "type": "video" },
+      "bfl/flux-3.1-video": { "name": "bfl/flux-3.1-video", "type": "video" },
+      "google/veo-3.1-generate-001": { "name": "google/veo-3.1-generate-001", "type": "video" },
+      "sand-ai/magi-2": { "name": "sand-ai/magi-2", "type": "video" },
+      "minimax/speech-2.8-hd": { "name": "minimax/speech-2.8-hd", "type": "speech" }
+    }
   },
   "yoloauto": {
     "id": "yoloauto",
@@ -21286,7 +21407,11 @@
     "id": "zerolimitai",
     "name": "ZeroLimitAI",
     "api": "https://www.zerolimitai.com/api/v1",
-    "homepage": "https://www.zerolimitai.com"
+    "doc": "https://www.zerolimitai.com/docs/api",
+    "homepage": "https://www.zerolimitai.com",
+    "models": {
+      "auto": { "name": "auto" }
+    }
   },
   "zhipuai": {
     "_existing_only": true,
@@ -21338,7 +21463,14 @@
     "id": "zoom",
     "name": "Zoom (AI Services)",
     "api": "https://api.zoom.us/v2",
-    "homepage": "https://www.zoom.com/en/products/ai-services/scribe-api/"
+    "doc": "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration/",
+    "homepage": "https://www.zoom.com/en/products/ai-services/scribe-api/",
+    "models": {
+      "zoom-scribe-en": { "name": "zoom-scribe-en", "type": "transcription" },
+      "zoom-scribe-en-pro": { "name": "zoom-scribe-en-pro", "type": "transcription" },
+      "zoom-scribe-multilingual": { "name": "zoom-scribe-multilingual", "type": "transcription" },
+      "whisper": { "name": "whisper", "type": "transcription" }
+    }
   },
   "zowy": {
     "id": "zowy",
@@ -21410,6 +21542,8 @@
     "doc": "https://zyloai.net/",
     "icon": "zyloapi.png",
     "models": {
+      "claude-opus-4.8": { "name": "claude-opus-4.8" },
+      "gemini-3.1-pro-preview": { "name": "gemini-3.1-pro-preview" },
       "gpt-5.5": {
         "name": "gpt-5.5"
       }
@@ -21430,6 +21564,9 @@
     "doc": "https://www.zyphra.com/models/zaya1-8b?from=%2Four-work%2Fzaya1-8b",
     "icon": "zyphra-cloud.png",
     "models": {
+      "zai-org/GLM-5.3": { "name": "zai-org/GLM-5.3" },
+      "zyphra/ZONOS2": { "name": "zyphra/ZONOS2", "type": "speech" },
+      "zyphra/ZONOS3-Mini": { "name": "zyphra/ZONOS3-Mini", "type": "speech" },
       "zyphra/ZAYA1-8B": {
         "name": "zyphra/ZAYA1-8B"
       }

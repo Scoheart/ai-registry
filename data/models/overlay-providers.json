@@ -384,8 +384,13 @@
   "adobe": {
     "id": "adobe",
     "name": "Adobe",
+    "api": "https://firefly-api.adobe.io",
     "homepage": "https://developer.adobe.com/firefly-services/docs/firefly-api/",
-    "doc": "https://developer.adobe.com/firefly-services/docs/firefly-api/"
+    "doc": "https://developer.adobe.com/firefly-services/docs/firefly-api/",
+    "models": {
+      "firefly_image": {"name": "Firefly Image Model 5", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}},
+      "precise_upsampler_v1": {"name": "Firefly Precise Upsampler v1", "type": "image", "modalities": {"input": ["image"], "output": ["image"]}}
+    }
   },
   "adzuki": {
     "_existing_only": true,
@@ -31861,6 +31866,7 @@
   "photoroom": {
     "id": "photoroom",
     "name": "Photoroom",
+    "api": "https://image-api.photoroom.com",
     "homepage": "https://docs.photoroom.com/",
     "doc": "https://docs.photoroom.com/"
   },
@@ -36330,7 +36336,55 @@
     "name": "RunPod Public Endpoints",
     "api": "https://api.runpod.ai/v2",
     "homepage": "https://docs.runpod.io/public-endpoints/overview",
-    "doc": "https://docs.runpod.io/public-endpoints/overview"
+    "doc": "https://docs.runpod.io/public-endpoints/reference",
+    "models": {
+      "black-forest-labs-flux-1-dev": {"name": "Flux Dev", "type": "image", "modalities": {"input": ["text"], "output": ["image"]}},
+      "black-forest-labs-flux-1-schnell": {"name": "Flux Schnell", "type": "image", "modalities": {"input": ["text"], "output": ["image"]}},
+      "black-forest-labs-flux-1-kontext-dev": {"name": "Flux Kontext Dev", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}},
+      "p-image-t2i": {"name": "P-Image T2I", "type": "image", "modalities": {"input": ["text"], "output": ["image"]}},
+      "p-image-edit": {"name": "P-Image Edit", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}},
+      "qwen-image-t2i": {"name": "Qwen Image", "type": "image", "modalities": {"input": ["text"], "output": ["image"]}},
+      "qwen-image-t2i-lora": {"name": "Qwen Image LoRA", "type": "image", "modalities": {"input": ["text"], "output": ["image"]}},
+      "qwen-image-edit": {"name": "Qwen Image Edit", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}},
+      "qwen-image-edit-2511": {"name": "Qwen Image Edit 2511", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}},
+      "qwen-image-edit-2511-lora": {"name": "Qwen Image Edit 2511 LoRA", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}},
+      "seedream-v4-t2i": {"name": "Seedream 4.0 T2I", "type": "image", "modalities": {"input": ["text"], "output": ["image"]}},
+      "seedream-v4-edit": {"name": "Seedream 4.0 Edit", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}},
+      "wan-2-6-t2i": {"name": "WAN 2.6 T2I", "type": "image", "modalities": {"input": ["text"], "output": ["image"]}},
+      "z-image-turbo": {"name": "Z-Image Turbo", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}},
+      "nano-banana-pro-edit": {"name": "Nano Banana Pro Edit", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}},
+      "google-nano-banana-2-edit": {"name": "Nano Banana 2 Edit", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}},
+      "infinitetalk": {"name": "InfiniteTalk", "type": "video", "modalities": {"input": ["text", "image", "audio"], "output": ["video"]}},
+      "kling-v2-6-std-motion-control": {"name": "Kling v2.6 Motion Control", "type": "video", "modalities": {"input": ["text", "image", "video"], "output": ["video"]}},
+      "kling-video-o1-r2v": {"name": "Kling Video O1 R2V", "type": "video", "modalities": {"input": ["text", "image", "video"], "output": ["video"]}},
+      "16jsvx5ncmm24x": {"name": "Seedance 2.5 I2V", "type": "video", "modalities": {"input": ["text", "image"], "output": ["video"]}},
+      "tdq07exynr7zux": {"name": "Seedance 2.5 T2V", "type": "video", "modalities": {"input": ["text", "image", "video", "audio"], "output": ["video"]}},
+      "sora-2-i2v": {"name": "SORA 2 I2V", "type": "video", "modalities": {"input": ["text", "image"], "output": ["video"]}},
+      "sora-2-pro-i2v": {"name": "SORA 2 Pro I2V", "type": "video", "modalities": {"input": ["text", "image"], "output": ["video"]}},
+      "wan-2-6-t2v": {"name": "WAN 2.6 T2V", "type": "video", "modalities": {"input": ["text", "audio"], "output": ["video"]}},
+      "wan-2-5": {"name": "WAN 2.5", "type": "video", "modalities": {"input": ["text", "image", "audio"], "output": ["video"]}},
+      "wan-2-2-t2v-720-lora": {"name": "WAN 2.2 I2V 720p LoRA", "type": "video", "modalities": {"input": ["text", "image"], "output": ["video"]}},
+      "wan-2-2-i2v-720": {"name": "WAN 2.2 I2V 720p", "type": "video", "modalities": {"input": ["text", "image"], "output": ["video"]}},
+      "wan-2-1-i2v-720": {"name": "WAN 2.1 I2V 720p", "type": "video", "modalities": {"input": ["text", "image"], "output": ["video"]}},
+      "wan-2-6-i2v": {"name": "WAN 2.6 I2V", "type": "video", "modalities": {"input": ["text", "image", "audio"], "output": ["video"]}},
+      "minimax-hailuo-02-std": {"name": "Hailuo 02 Standard", "type": "video", "modalities": {"input": ["text", "image"], "output": ["video"]}},
+      "minimax-hailuo-2-3-fast": {"name": "Hailuo 2.3 Fast", "type": "video", "modalities": {"input": ["text", "image"], "output": ["video"]}},
+      "google-veo3-1-fast-i2v": {"name": "Veo 3.1 Fast I2V", "type": "video", "modalities": {"input": ["text", "image"], "output": ["video"]}},
+      "p-video": {"name": "Pruna Video", "type": "video", "modalities": {"input": ["text", "image", "audio"], "output": ["video"]}},
+      "p-video-edit": {"name": "Pruna Video Edit", "type": "video", "modalities": {"input": ["text", "image", "video"], "output": ["video"]}},
+      "vidu-q3-i2v": {"name": "Vidu Q3 I2V", "type": "video", "modalities": {"input": ["text", "image"], "output": ["video"]}},
+      "vidu-q3-t2v": {"name": "Vidu Q3 T2V", "type": "video", "modalities": {"input": ["text"], "output": ["video"]}},
+      "b1dd8hy2hqo1nb": {"name": "GLM-5.3", "modalities": {"input": ["text"], "output": ["text"]}, "cost": {"input": 0.77, "output": 2.42, "cache_read": 0.143}},
+      "granite-4-0-h-small": {"name": "IBM Granite 4.0 H Small", "modalities": {"input": ["text"], "output": ["text"]}},
+      "kimi-k2.6": {"name": "Kimi K2.6", "modalities": {"input": ["text", "image"], "output": ["text"]}, "cost": {"input": 0.95, "output": 4.0}},
+      "kimi-k2.7-code": {"name": "Kimi K2.7 Code", "modalities": {"input": ["text"], "output": ["text"]}, "cost": {"input": 0.95, "output": 4.0}},
+      "kimi-k3": {"name": "Kimi K3", "modalities": {"input": ["text"], "output": ["text"]}, "cost": {"input": 3.0, "output": 15.0}},
+      "kimi-k3.1-pro": {"name": "Kimi K3.1 Pro", "modalities": {"input": ["text"], "output": ["text"]}, "cost": {"input": 2.0, "output": 10.0}},
+      "kimi-k3.1-pro-highspeed": {"name": "Kimi K3.1 Pro Highspeed", "modalities": {"input": ["text"], "output": ["text"]}, "cost": {"input": 4.0, "output": 20.0}},
+      "qwen3-32b-awq": {"name": "Qwen3 32B AWQ", "modalities": {"input": ["text"], "output": ["text"]}},
+      "chatterbox-turbo": {"name": "Chatterbox Turbo", "type": "speech", "modalities": {"input": ["text", "audio"], "output": ["audio"]}},
+      "minimax-speech-02-hd": {"name": "Minimax Speech 02 HD", "type": "speech", "modalities": {"input": ["text"], "output": ["audio"]}}
+    }
   },
   "runware": {
     "id": "runware",

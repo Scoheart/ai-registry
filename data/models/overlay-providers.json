@@ -32354,7 +32354,155 @@
       }
     ],
     "api_key_url": "https://indus.sarvam.ai/key-management",
-    "icon": "sarvam.png"
+    "icon": "sarvam.png",
+    "models": {
+      "deepseekv4.1-flash-1214": {
+        "name": "DeepSeek V4.1 Flash 1214",
+        "tool_call": true,
+        "reasoning": true,
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 0.148936,
+          "output": 0.585106,
+          "cache_read": 0.00266
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseekv4-pro": {
+        "name": "DeepSeek V4 Pro",
+        "tool_call": true,
+        "reasoning": true,
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 1.223404,
+          "output": 3.723404,
+          "cache_read": 0.042553
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "kimi-k3.1-pro": {
+        "name": "Kimi K3.1 Pro",
+        "tool_call": true,
+        "reasoning": true,
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 2.12766,
+          "output": 10.106383,
+          "cache_read": 0.212766
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen38-27b": {
+        "name": "Qwen 3.8 27B",
+        "tool_call": true,
+        "reasoning": true,
+        "limit": {
+          "context": 262144
+        },
+        "cost": {
+          "input": 0.191489,
+          "output": 2.446809,
+          "cache_read": 0.053191
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "sarvam-prism": {
+        "name": "Sarvam Prism",
+        "type": "decision",
+        "limit": {
+          "context": 32768
+        },
+        "cost": {
+          "input": 0.042553,
+          "output": 0
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "clef": {
+        "name": "Clef",
+        "type": "decision",
+        "limit": {
+          "context": 64000
+        },
+        "cost": {
+          "input": 0.212766,
+          "output": 0
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "embeddinggemma-2": {
+        "name": "EmbeddingGemma 2",
+        "type": "embedding",
+        "limit": {
+          "context": 8000
+        },
+        "cost": {
+          "input": 0.021277,
+          "output": 0
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   },
   "sautiai": {
     "id": "sautiai",

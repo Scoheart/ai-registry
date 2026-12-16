@@ -228366,6 +228366,30 @@
       "overlay"
     ],
     "models": {
+      "amazon-ergo": {
+        "id": "amazon-ergo",
+        "name": "Ergo 1.0",
+        "limit": {
+          "context": 1048576,
+          "output": 131072
+        },
+        "cost": {
+          "input": 1.008902,
+          "output": 3.00524,
+          "cache_read": 0.032199
+        },
+        "status": "beta",
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "clef": {
         "id": "clef",
         "name": "Clef",
@@ -228597,6 +228621,31 @@
             "text",
             "image",
             "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "kimi-k3.1-pro": {
+        "id": "kimi-k3.1-pro",
+        "name": "Kimi K3.1 Pro",
+        "limit": {
+          "context": 1048576,
+          "output": 1048576
+        },
+        "cost": {
+          "input": 1.93194,
+          "output": 9.6597,
+          "cache_read": 0.193194
+        },
+        "status": "beta",
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
           ],
           "output": [
             "text"
@@ -238818,6 +238867,28 @@
           ]
         }
       },
+      "bytedance-seed-2-0-code": {
+        "id": "bytedance-seed-2-0-code",
+        "name": "Seed 2.0 Code",
+        "limit": {
+          "context": 128000,
+          "output": 128000
+        },
+        "cost": {
+          "input": 1.42,
+          "output": 2.83
+        },
+        "tool_call": true,
+        "reasoning": false,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "deepseek-v4-flash:web": {
         "id": "deepseek-v4-flash:web",
         "name": "DeepSeek V4 Flash (Web)",
@@ -238853,6 +238924,52 @@
         },
         "tool_call": true,
         "reasoning": false,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.2:web": {
+        "id": "glm-5.2:web",
+        "name": "GLM-5.2 (Web)",
+        "limit": {
+          "context": 200000,
+          "output": 131072
+        },
+        "cost": {
+          "input": 1.25,
+          "output": 4.4
+        },
+        "tool_call": true,
+        "reasoning": false,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5-4-mini": {
+        "id": "gpt-5-4-mini",
+        "name": "GPT-5.4 mini",
+        "limit": {
+          "context": 128000,
+          "input": 128000,
+          "output": 128000
+        },
+        "cost": {
+          "input": 0.75,
+          "output": 4.5
+        },
+        "tool_call": true,
+        "reasoning": true,
         "modalities": {
           "input": [
             "text",
@@ -238968,6 +239085,28 @@
           "output": 2.8
         },
         "tool_call": true,
+        "reasoning": false,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "venice-uncensored": {
+        "id": "venice-uncensored",
+        "name": "Venice Uncensored",
+        "limit": {
+          "context": 32000,
+          "output": 8192
+        },
+        "cost": {
+          "input": 0.2,
+          "output": 0.9
+        },
+        "tool_call": false,
         "reasoning": false,
         "modalities": {
           "input": [
@@ -267363,7 +267502,43 @@
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "Qwen/Qwen3.8-27B": {
+        "id": "Qwen/Qwen3.8-27B",
+        "name": "Qwen3.8-27B",
+        "cost": {
+          "input": 0.2,
+          "output": 2.5,
+          "cache_read": 0.15
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "zai-org/GLM-5.3": {
+        "id": "zai-org/GLM-5.3",
+        "name": "GLM 5.3",
+        "cost": {
+          "input": 1.4,
+          "output": 4.4,
+          "cache_read": 0.25
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   },
   "ntechlab": {
     "id": "ntechlab",

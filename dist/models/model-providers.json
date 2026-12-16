@@ -167380,10 +167380,97 @@
     "id": "hyper3d",
     "name": "Deemos / Hyper3D",
     "api": "https://api.hyper3d.com/api/v2",
+    "api_key_url": "https://docs.hyper3d.ai/en/api-specification/rodin-gen2-5",
+    "doc": "https://docs.hyper3d.ai/en/api-specification/rodin-gen2-5",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "Gen-2.5-Extreme-High": {
+        "id": "Gen-2.5-Extreme-High",
+        "name": "Rodin Gen-2.5-Extreme-High",
+        "type": "3d",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "3d"
+          ]
+        }
+      },
+      "Gen-2.5-Extreme-Low": {
+        "id": "Gen-2.5-Extreme-Low",
+        "name": "Rodin Gen-2.5-Extreme-Low",
+        "type": "3d",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "3d"
+          ]
+        }
+      },
+      "Gen-2.5-High": {
+        "id": "Gen-2.5-High",
+        "name": "Rodin Gen-2.5-High",
+        "type": "3d",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "3d"
+          ]
+        }
+      },
+      "Gen-2.5-Low": {
+        "id": "Gen-2.5-Low",
+        "name": "Rodin Gen-2.5-Low",
+        "type": "3d",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "3d"
+          ]
+        }
+      },
+      "Gen-2.5-Max": {
+        "id": "Gen-2.5-Max",
+        "name": "Rodin Gen-2.5-Max",
+        "type": "3d",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "3d"
+          ]
+        }
+      },
+      "Gen-2.5-Medium": {
+        "id": "Gen-2.5-Medium",
+        "name": "Rodin Gen-2.5-Medium",
+        "type": "3d",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "3d"
+          ]
+        }
+      }
+    }
   },
   "hyperbolic": {
     "id": "hyperbolic",
@@ -337186,12 +337273,1058 @@
   "roboflow": {
     "id": "roboflow",
     "name": "Roboflow",
-    "api_key_url": "https://docs.roboflow.com/models/supported-models",
-    "doc": "https://docs.roboflow.com/models/supported-models",
+    "api": "https://serverless.roboflow.com",
+    "api_key_url": "https://docs.roboflow.com/models/pretrained-aliases",
+    "doc": "https://docs.roboflow.com/models/pretrained-aliases",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "rfdetr-2xlarge": {
+        "id": "rfdetr-2xlarge",
+        "name": "RF-DETR (2xlarge)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "rfdetr-atto": {
+        "id": "rfdetr-atto",
+        "name": "RF-DETR (atto)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "rfdetr-femto": {
+        "id": "rfdetr-femto",
+        "name": "RF-DETR (femto)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "rfdetr-keypoint-preview": {
+        "id": "rfdetr-keypoint-preview",
+        "name": "RF-DETR Keypoint Preview",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "rfdetr-large": {
+        "id": "rfdetr-large",
+        "name": "RF-DETR (large)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "rfdetr-medium": {
+        "id": "rfdetr-medium",
+        "name": "RF-DETR (medium)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "rfdetr-nano": {
+        "id": "rfdetr-nano",
+        "name": "RF-DETR (nano)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "rfdetr-pico": {
+        "id": "rfdetr-pico",
+        "name": "RF-DETR (pico)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "rfdetr-seg-2xlarge": {
+        "id": "rfdetr-seg-2xlarge",
+        "name": "RF-DETR Segmentation (2xlarge)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "rfdetr-seg-large": {
+        "id": "rfdetr-seg-large",
+        "name": "RF-DETR Segmentation (large)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "rfdetr-seg-medium": {
+        "id": "rfdetr-seg-medium",
+        "name": "RF-DETR Segmentation (medium)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "rfdetr-seg-nano": {
+        "id": "rfdetr-seg-nano",
+        "name": "RF-DETR Segmentation (nano)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "rfdetr-seg-small": {
+        "id": "rfdetr-seg-small",
+        "name": "RF-DETR Segmentation (small)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "rfdetr-seg-xlarge": {
+        "id": "rfdetr-seg-xlarge",
+        "name": "RF-DETR Segmentation (xlarge)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "rfdetr-sem-2xlarge": {
+        "id": "rfdetr-sem-2xlarge",
+        "name": "RF-DETR Semantic (2xlarge)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "rfdetr-sem-large": {
+        "id": "rfdetr-sem-large",
+        "name": "RF-DETR Semantic (large)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "rfdetr-sem-medium": {
+        "id": "rfdetr-sem-medium",
+        "name": "RF-DETR Semantic (medium)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "rfdetr-sem-nano": {
+        "id": "rfdetr-sem-nano",
+        "name": "RF-DETR Semantic (nano)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "rfdetr-sem-small": {
+        "id": "rfdetr-sem-small",
+        "name": "RF-DETR Semantic (small)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "rfdetr-sem-xlarge": {
+        "id": "rfdetr-sem-xlarge",
+        "name": "RF-DETR Semantic (xlarge)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "rfdetr-small": {
+        "id": "rfdetr-small",
+        "name": "RF-DETR (small)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "rfdetr-xlarge": {
+        "id": "rfdetr-xlarge",
+        "name": "RF-DETR (xlarge)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolo-nas-l-640": {
+        "id": "yolo-nas-l-640",
+        "name": "YOLO-NAS (large)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolo-nas-m-640": {
+        "id": "yolo-nas-m-640",
+        "name": "YOLO-NAS (medium)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolo-nas-s-640": {
+        "id": "yolo-nas-s-640",
+        "name": "YOLO-NAS (small)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolo26l-640": {
+        "id": "yolo26l-640",
+        "name": "YOLOv26l (Object Detection)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolo26l-pose-640": {
+        "id": "yolo26l-pose-640",
+        "name": "YOLOv26l Keypoint Detection",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolo26l-seg-640": {
+        "id": "yolo26l-seg-640",
+        "name": "YOLOv26l (Instance Segmentation)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolo26m-640": {
+        "id": "yolo26m-640",
+        "name": "YOLOv26m (Object Detection)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolo26m-pose-640": {
+        "id": "yolo26m-pose-640",
+        "name": "YOLOv26m Keypoint Detection",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolo26m-seg-640": {
+        "id": "yolo26m-seg-640",
+        "name": "YOLOv26m (Instance Segmentation)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolo26n-640": {
+        "id": "yolo26n-640",
+        "name": "YOLO26n (Object Detection)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolo26n-pose-640": {
+        "id": "yolo26n-pose-640",
+        "name": "YOLO26n Keypoint Detection",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolo26n-seg-640": {
+        "id": "yolo26n-seg-640",
+        "name": "YOLO26n (Instance Segmentation)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolo26s-640": {
+        "id": "yolo26s-640",
+        "name": "YOLOv26s (Object Detection)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolo26s-pose-640": {
+        "id": "yolo26s-pose-640",
+        "name": "YOLOv26s Keypoint Detection",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolo26s-seg-640": {
+        "id": "yolo26s-seg-640",
+        "name": "YOLOv26s (Instance Segmentation)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolo26x-640": {
+        "id": "yolo26x-640",
+        "name": "YOLOv26x (Object Detection)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolo26x-pose-640": {
+        "id": "yolo26x-pose-640",
+        "name": "YOLOv26x Keypoint Detection",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolo26x-seg-640": {
+        "id": "yolo26x-seg-640",
+        "name": "YOLOv26x (Instance Segmentation)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolov10b-640": {
+        "id": "yolov10b-640",
+        "name": "YOLOv10b",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolov10l-640": {
+        "id": "yolov10l-640",
+        "name": "YOLOv10l",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolov10m-640": {
+        "id": "yolov10m-640",
+        "name": "YOLOv10m",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolov10n-640": {
+        "id": "yolov10n-640",
+        "name": "YOLOv10n",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolov10s-640": {
+        "id": "yolov10s-640",
+        "name": "YOLOv10s",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolov10x-640": {
+        "id": "yolov10x-640",
+        "name": "YOLOv10x",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolov11l-1280": {
+        "id": "yolov11l-1280",
+        "name": "YOLOv11l (Object Detection)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolov11l-640": {
+        "id": "yolov11l-640",
+        "name": "YOLOv11l (Object Detection)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolov11l-seg-640": {
+        "id": "yolov11l-seg-640",
+        "name": "YOLOv11l (Instance Segmentation)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolov11m-1280": {
+        "id": "yolov11m-1280",
+        "name": "YOLOv11m (Object Detection)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolov11m-640": {
+        "id": "yolov11m-640",
+        "name": "YOLOv11m (Object Detection)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolov11m-seg-640": {
+        "id": "yolov11m-seg-640",
+        "name": "YOLOv11m (Instance Segmentation)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolov11n-1280": {
+        "id": "yolov11n-1280",
+        "name": "YOLOv11n (Object Detection)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolov11n-640": {
+        "id": "yolov11n-640",
+        "name": "YOLOv11n (Object Detection)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolov11n-seg-640": {
+        "id": "yolov11n-seg-640",
+        "name": "YOLOv11n (Instance Segmentation)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolov11s-1280": {
+        "id": "yolov11s-1280",
+        "name": "YOLOv11s (Object Detection)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolov11s-640": {
+        "id": "yolov11s-640",
+        "name": "YOLOv11s (Object Detection)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolov11s-seg-640": {
+        "id": "yolov11s-seg-640",
+        "name": "YOLOv11s (Instance Segmentation)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolov11x-1280": {
+        "id": "yolov11x-1280",
+        "name": "YOLOv11x (Object Detection)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolov11x-640": {
+        "id": "yolov11x-640",
+        "name": "YOLOv11x (Object Detection)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolov11x-seg-640": {
+        "id": "yolov11x-seg-640",
+        "name": "YOLOv11x (Instance Segmentation)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolov8l-1280": {
+        "id": "yolov8l-1280",
+        "name": "YOLOv8l (Object Detection)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolov8l-640": {
+        "id": "yolov8l-640",
+        "name": "YOLOv8l (Object Detection)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolov8l-pose-640": {
+        "id": "yolov8l-pose-640",
+        "name": "YOLOv8l Keypoint Detection",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolov8l-seg-1280": {
+        "id": "yolov8l-seg-1280",
+        "name": "YOLOv8l Instance Segmentation (Instance Segmentation)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolov8l-seg-640": {
+        "id": "yolov8l-seg-640",
+        "name": "YOLOv8l Instance Segmentation (Instance Segmentation)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolov8m-1280": {
+        "id": "yolov8m-1280",
+        "name": "YOLOv8m (Object Detection)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolov8m-640": {
+        "id": "yolov8m-640",
+        "name": "YOLOv8m (Object Detection)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolov8m-pose-640": {
+        "id": "yolov8m-pose-640",
+        "name": "YOLOv8m Keypoint Detection",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolov8m-seg-1280": {
+        "id": "yolov8m-seg-1280",
+        "name": "YOLOv8m Instance Segmentation (Instance Segmentation)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolov8m-seg-640": {
+        "id": "yolov8m-seg-640",
+        "name": "YOLOv8m Instance Segmentation (Instance Segmentation)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolov8n-1280": {
+        "id": "yolov8n-1280",
+        "name": "YOLOv8n (Object Detection)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolov8n-640": {
+        "id": "yolov8n-640",
+        "name": "YOLOv8n (Object Detection)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolov8n-pose-640": {
+        "id": "yolov8n-pose-640",
+        "name": "YOLOv8n Keypoint Detection",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolov8n-seg-1280": {
+        "id": "yolov8n-seg-1280",
+        "name": "YOLOv8n Instance Segmentation (Instance Segmentation)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolov8n-seg-640": {
+        "id": "yolov8n-seg-640",
+        "name": "YOLOv8n Instance Segmentation (Instance Segmentation)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolov8s-1280": {
+        "id": "yolov8s-1280",
+        "name": "YOLOv8s (Object Detection)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolov8s-640": {
+        "id": "yolov8s-640",
+        "name": "YOLOv8s (Object Detection)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolov8s-pose-640": {
+        "id": "yolov8s-pose-640",
+        "name": "YOLOv8s Keypoint Detection",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolov8s-seg-1280": {
+        "id": "yolov8s-seg-1280",
+        "name": "YOLOv8m Instance Segmentation (Instance Segmentation)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolov8s-seg-640": {
+        "id": "yolov8s-seg-640",
+        "name": "YOLOv8s Instance Segmentation",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolov8x-1280": {
+        "id": "yolov8x-1280",
+        "name": "YOLOv8x (Object Detection)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolov8x-640": {
+        "id": "yolov8x-640",
+        "name": "YOLOv8x (Object Detection)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolov8x-pose-1280": {
+        "id": "yolov8x-pose-1280",
+        "name": "YOLOv8x Keypoint Detection (Keypoint Detection)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolov8x-pose-640": {
+        "id": "yolov8x-pose-640",
+        "name": "YOLOv8x Keypoint Detection (Keypoint Detection)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolov8x-seg-1280": {
+        "id": "yolov8x-seg-1280",
+        "name": "YOLOv8x Instance Segmentation (Instance Segmentation)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "yolov8x-seg-640": {
+        "id": "yolov8x-seg-640",
+        "name": "YOLOv8x Instance Segmentation (Instance Segmentation)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   },
   "rodium": {
     "id": "rodium",
@@ -357122,12 +358255,474 @@
     "id": "sightengine",
     "name": "Sightengine",
     "api": "https://api.sightengine.com/1.0",
-    "api_key_url": "https://www.sightengine.com/docs/reference",
-    "doc": "https://www.sightengine.com/docs/reference",
+    "api_key_url": "https://sightengine.com/docs/models",
+    "doc": "https://sightengine.com/docs/models",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "ai_music": {
+        "id": "ai_music",
+        "name": "AI-Generated Music Detection",
+        "modalities": {
+          "input": [
+            "audio",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "ai_speech": {
+        "id": "ai_speech",
+        "name": "AI-Generated Speech Detection",
+        "modalities": {
+          "input": [
+            "audio",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "alcohol": {
+        "id": "alcohol",
+        "name": "Alcohol Detection",
+        "modalities": {
+          "input": [
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "audio-moderation": {
+        "id": "audio-moderation",
+        "name": "Audio Moderation",
+        "modalities": {
+          "input": [
+            "audio",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepfake": {
+        "id": "deepfake",
+        "name": "Deepfake Detection",
+        "modalities": {
+          "input": [
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "destruction": {
+        "id": "destruction",
+        "name": "Destruction & Fire Detection",
+        "modalities": {
+          "input": [
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "face-age": {
+        "id": "face-age",
+        "name": "Age Estimation & Minor Detection",
+        "modalities": {
+          "input": [
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "face-analysis": {
+        "id": "face-analysis",
+        "name": "Face Detection & Analysis",
+        "modalities": {
+          "input": [
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "face-presence": {
+        "id": "face-presence",
+        "name": "Face Presence",
+        "modalities": {
+          "input": [
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gambling": {
+        "id": "gambling",
+        "name": "Gambling Detection",
+        "modalities": {
+          "input": [
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "genai": {
+        "id": "genai",
+        "name": "AI-Generated Image & Video Detection",
+        "modalities": {
+          "input": [
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "general": {
+        "id": "general",
+        "name": "Text Moderation - General (ML)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gore-2.0": {
+        "id": "gore-2.0",
+        "name": "Gore & Disgusting Content Detection",
+        "modalities": {
+          "input": [
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "lipsync": {
+        "id": "lipsync",
+        "name": "Lip-sync Detection",
+        "modalities": {
+          "input": [
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "liveness": {
+        "id": "liveness",
+        "name": "Face Liveness Detection",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "medical": {
+        "id": "medical",
+        "name": "Medical Drug Detection",
+        "modalities": {
+          "input": [
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "military": {
+        "id": "military",
+        "name": "Military Scene Detection",
+        "modalities": {
+          "input": [
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "money": {
+        "id": "money",
+        "name": "Money & Cash Detection",
+        "modalities": {
+          "input": [
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "nudity-2.1": {
+        "id": "nudity-2.1",
+        "name": "Nudity Detection",
+        "modalities": {
+          "input": [
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "ocr": {
+        "id": "ocr",
+        "name": "OCR for Images and Videos",
+        "modalities": {
+          "input": [
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "offensive-2.0": {
+        "id": "offensive-2.0",
+        "name": "Hate & Offensive Content Detection",
+        "modalities": {
+          "input": [
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "people-counting": {
+        "id": "people-counting",
+        "name": "People Counting",
+        "modalities": {
+          "input": [
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "properties": {
+        "id": "properties",
+        "name": "Image Properties & Color Detection",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qr-content": {
+        "id": "qr-content",
+        "name": "QR Code Moderation",
+        "modalities": {
+          "input": [
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "quality": {
+        "id": "quality",
+        "name": "Image Quality Detection",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "recapture": {
+        "id": "recapture",
+        "name": "Image Recapture Detection",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "recreational_drug": {
+        "id": "recreational_drug",
+        "name": "Recreational Drug Detection",
+        "modalities": {
+          "input": [
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "religion": {
+        "id": "religion",
+        "name": "Religious Content Detection",
+        "modalities": {
+          "input": [
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "screenshot": {
+        "id": "screenshot",
+        "name": "Screenshot Detection",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "self-harm": {
+        "id": "self-harm",
+        "name": "Self-harm Detection",
+        "modalities": {
+          "input": [
+            "image",
+            "video",
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "text": {
+        "id": "text",
+        "name": "Embedded Text Detection",
+        "modalities": {
+          "input": [
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "text-content-2.0": {
+        "id": "text-content-2.0",
+        "name": "Text Moderation in Images and Videos",
+        "modalities": {
+          "input": [
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "tobacco": {
+        "id": "tobacco",
+        "name": "Smoking & Tobacco Product Detection",
+        "modalities": {
+          "input": [
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "type": {
+        "id": "type",
+        "name": "Image Type Detection",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "violence": {
+        "id": "violence",
+        "name": "Violence Detection",
+        "modalities": {
+          "input": [
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "weapon": {
+        "id": "weapon",
+        "name": "Weapon Firearms and Knife Detection",
+        "modalities": {
+          "input": [
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   },
   "sighthound": {
     "id": "sighthound",

@@ -268546,10 +268546,460 @@
     "id": "nlpcloud",
     "name": "NLP Cloud",
     "api": "https://api.nlpcloud.io/v1",
+    "api_key_url": "https://docs.nlpcloud.com/",
+    "doc": "https://docs.nlpcloud.com/",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "bart-large-cnn": {
+        "id": "bart-large-cnn",
+        "name": "Bart Large CNN",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "bart-large-mnli-yahoo-answers": {
+        "id": "bart-large-mnli-yahoo-answers",
+        "name": "Bart Large MNLI Yahoo Answers",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "chatdolphin": {
+        "id": "chatdolphin",
+        "name": "ChatDolphin",
+        "limit": {
+          "context": 8192,
+          "output": 2048
+        },
+        "cost": {
+          "input": 0.5,
+          "output": 0.5
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "da_core_news_lg": {
+        "id": "da_core_news_lg",
+        "name": "spaCy Danish Large",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "de_core_news_lg": {
+        "id": "de_core_news_lg",
+        "name": "spaCy German Large",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "distilbert-base-uncased-emotion": {
+        "id": "distilbert-base-uncased-emotion",
+        "name": "Distilbert Emotion",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "distilbert-base-uncased-finetuned-sst-2-english": {
+        "id": "distilbert-base-uncased-finetuned-sst-2-english",
+        "name": "Distilbert Finetuned SST-2 English",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "dolphin-mixtral-8x7b": {
+        "id": "dolphin-mixtral-8x7b",
+        "name": "Dolphin Mixtral 8x7B",
+        "limit": {
+          "context": 8192,
+          "output": 2048
+        },
+        "cost": {
+          "input": 0.5,
+          "output": 0.5
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "dolphin-yi-34b": {
+        "id": "dolphin-yi-34b",
+        "name": "Dolphin Yi 34B",
+        "limit": {
+          "context": 8192,
+          "output": 2048
+        },
+        "cost": {
+          "input": 0.5,
+          "output": 0.5
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "el_core_news_lg": {
+        "id": "el_core_news_lg",
+        "name": "spaCy Greek Large",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "en_core_web_lg": {
+        "id": "en_core_web_lg",
+        "name": "spaCy English Large",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "es_core_news_lg": {
+        "id": "es_core_news_lg",
+        "name": "spaCy Spanish Large",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "finetuned-llama-3-70b": {
+        "id": "finetuned-llama-3-70b",
+        "name": "Fine-tuned LLaMA 3.3 70B",
+        "limit": {
+          "context": 128000,
+          "output": 4096
+        },
+        "cost": {
+          "input": 1.8,
+          "output": 1.8
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "fr_core_news_lg": {
+        "id": "fr_core_news_lg",
+        "name": "spaCy French Large",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-oss-120b": {
+        "id": "gpt-oss-120b",
+        "name": "GPT-OSS 120B",
+        "limit": {
+          "context": 128000,
+          "output": 4096
+        },
+        "cost": {
+          "input": 1.8,
+          "output": 1.8
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "it_core_news_lg": {
+        "id": "it_core_news_lg",
+        "name": "spaCy Italian Large",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "ja_core_news_lg": {
+        "id": "ja_core_news_lg",
+        "name": "spaCy Japanese Large",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "ja_ginza_electra": {
+        "id": "ja_ginza_electra",
+        "name": "Ginza Electra",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "llama-3-1-405b": {
+        "id": "llama-3-1-405b",
+        "name": "LLaMA 3.1 405B",
+        "limit": {
+          "context": 128000,
+          "output": 4096
+        },
+        "cost": {
+          "input": 1.8,
+          "output": 1.8
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "lt_core_news_lg": {
+        "id": "lt_core_news_lg",
+        "name": "spaCy Lithuanian Large",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "nb_core_news_lg": {
+        "id": "nb_core_news_lg",
+        "name": "spaCy Norwegian Bokmål Large",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "nl_core_news_lg": {
+        "id": "nl_core_news_lg",
+        "name": "spaCy Dutch Large",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "nllb-200-3-3b": {
+        "id": "nllb-200-3-3b",
+        "name": "NLLB 200 3.3B",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "paraphrase-multilingual-mpnet-base-v2": {
+        "id": "paraphrase-multilingual-mpnet-base-v2",
+        "name": "Paraphrase Multilingual MPNet Base V2",
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "pl_core_news_lg": {
+        "id": "pl_core_news_lg",
+        "name": "spaCy Polish Large",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "pt_core_news_lg": {
+        "id": "pt_core_news_lg",
+        "name": "spaCy Portuguese Large",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "python-langdetect": {
+        "id": "python-langdetect",
+        "name": "Python LangDetect",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "ro_core_news_lg": {
+        "id": "ro_core_news_lg",
+        "name": "spaCy Romanian Large",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "speech-t5": {
+        "id": "speech-t5",
+        "name": "Speech T5",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "t5-base-en-generate-headline": {
+        "id": "t5-base-en-generate-headline",
+        "name": "T5 Base EN Generate Headline",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "whisper": {
+        "id": "whisper",
+        "name": "Whisper Large",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "xlm-roberta-large-xnli": {
+        "id": "xlm-roberta-large-xnli",
+        "name": "XLM Roberta Large XNLI",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "zh_core_web_lg": {
+        "id": "zh_core_web_lg",
+        "name": "spaCy Chinese Large",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   },
   "nls": {
     "id": "nls",
@@ -347899,12 +348349,145 @@
   "sber": {
     "id": "sber",
     "name": "Sber",
-    "api_key_url": "https://developers.sber.ru/portal/products/gigachat-api",
-    "doc": "https://developers.sber.ru/portal/products/gigachat-api",
+    "api": "https://api.giga.chat/v1",
+    "api_key_url": "https://developers.sber.ru/docs/ru/gigachat/models/main",
+    "doc": "https://developers.sber.ru/docs/ru/gigachat/models/main",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "Embeddings": {
+        "id": "Embeddings",
+        "name": "Embeddings",
+        "limit": {
+          "context": 512
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "Embeddings-2": {
+        "id": "Embeddings-2",
+        "name": "Embeddings-2",
+        "limit": {
+          "context": 512
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "EmbeddingsGigaR": {
+        "id": "EmbeddingsGigaR",
+        "name": "EmbeddingsGigaR",
+        "limit": {
+          "context": 4096
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "GigaChat-2": {
+        "id": "GigaChat-2",
+        "name": "GigaChat 2 Lite",
+        "limit": {
+          "context": 128000
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text",
+            "image"
+          ]
+        }
+      },
+      "GigaChat-2-Max": {
+        "id": "GigaChat-2-Max",
+        "name": "GigaChat 2 Max",
+        "limit": {
+          "context": 128000
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio"
+          ],
+          "output": [
+            "text",
+            "image"
+          ]
+        }
+      },
+      "GigaChat-2-Pro": {
+        "id": "GigaChat-2-Pro",
+        "name": "GigaChat 2 Pro",
+        "limit": {
+          "context": 128000
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio"
+          ],
+          "output": [
+            "text",
+            "image"
+          ]
+        }
+      },
+      "GigaChat-3-Ultra": {
+        "id": "GigaChat-3-Ultra",
+        "name": "GigaChat 3 Ultra",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "GigaEmbeddings-3B-2025-09": {
+        "id": "GigaEmbeddings-3B-2025-09",
+        "name": "GigaEmbeddings-3B-2025-09",
+        "limit": {
+          "context": 4096
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   },
   "scaledown": {
     "id": "scaledown",

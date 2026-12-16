@@ -144910,6 +144910,259 @@
       }
     }
   },
+  "indierouter": {
+    "id": "indierouter",
+    "name": "IndieRouter",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://api.indierouter.ai/v1",
+    "models_url": "https://api.indierouter.ai/v1/models",
+    "api_key_url": "https://indierouter.ai/",
+    "doc": "https://indierouter.ai/",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.indierouter.ai/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "deepseek-v4-flash": {
+        "id": "deepseek-v4-flash",
+        "name": "DeepSeek V4 Flash",
+        "limit": {
+          "context": 256000
+        },
+        "cost": {
+          "input": 0.082,
+          "output": 0.57,
+          "cache_read": 0.0033
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4.1-flash": {
+        "id": "deepseek-v4.1-flash",
+        "name": "DeepSeek V4.1 Flash",
+        "limit": {
+          "context": 256000
+        },
+        "cost": {
+          "input": 0.082,
+          "output": 0.57,
+          "cache_read": 0.0033
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4.1-flash-1m": {
+        "id": "deepseek-v4.1-flash-1m",
+        "name": "DeepSeek V4.1 Flash 1M",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 0.083,
+          "output": 0.58,
+          "cache_read": 0.0035
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemma-4-26b-a4b-it": {
+        "id": "gemma-4-26b-a4b-it",
+        "name": "Gemma 4 26B A4B",
+        "limit": {
+          "context": 16000
+        },
+        "cost": {
+          "input": 0.084,
+          "output": 0.41,
+          "cache_read": 0.017
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemma-4-31b-it": {
+        "id": "gemma-4-31b-it",
+        "name": "Gemma 4 31B",
+        "limit": {
+          "context": 256000
+        },
+        "cost": {
+          "input": 0.17,
+          "output": 0.49,
+          "cache_read": 0.062
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.3-flash": {
+        "id": "glm-5.3-flash",
+        "name": "GLM-5.3 Flash",
+        "limit": {
+          "context": 256000
+        },
+        "cost": {
+          "input": 0.073,
+          "output": 0.24,
+          "cache_read": 0.015
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.3-flash-1m": {
+        "id": "glm-5.3-flash-1m",
+        "name": "GLM-5.3 Flash 1M",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 0.17,
+          "output": 0.56,
+          "cache_read": 0.037
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "inkling-2-mini": {
+        "id": "inkling-2-mini",
+        "name": "Inkling 2 Mini",
+        "limit": {
+          "context": 256000
+        },
+        "cost": {
+          "input": 0.09,
+          "output": 0.36,
+          "cache_read": 0.018
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "inkling-2-small": {
+        "id": "inkling-2-small",
+        "name": "Inkling 2 Small",
+        "limit": {
+          "context": 128000
+        },
+        "cost": {
+          "input": 0.36,
+          "output": 1.21,
+          "cache_read": 0.036
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3.8-27b-fp8": {
+        "id": "qwen3.8-27b-fp8",
+        "name": "Qwen 3.8 27B",
+        "limit": {
+          "context": 256000
+        },
+        "cost": {
+          "input": 0.37,
+          "output": 2.9,
+          "cache_read": 0.099
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen4-35b-a3b": {
+        "id": "qwen4-35b-a3b",
+        "name": "Qwen4 35B-A3B",
+        "limit": {
+          "context": 256000
+        },
+        "cost": {
+          "input": 0.065,
+          "output": 0.27,
+          "cache_read": 0.011
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "indorouter": {
     "id": "indorouter",
     "name": "indorouter.ai",

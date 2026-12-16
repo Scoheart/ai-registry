@@ -54120,6 +54120,155 @@
       }
     }
   },
+  "clodei": {
+    "id": "clodei",
+    "name": "Clodei",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://inference.clodei.com/v1",
+    "models_url": "https://inference.clodei.com/v1/models",
+    "api_key_url": "https://clodei.com/en/manual",
+    "doc": "https://clodei.com/en/manual",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://inference.clodei.com/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "bge-m3": {
+        "id": "bge-m3",
+        "name": "BGE-M3",
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-oss-120b": {
+        "id": "gpt-oss-120b",
+        "name": "gpt-oss-120b",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "kimi-k3": {
+        "id": "kimi-k3",
+        "name": "Kimi K3",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "llama-4-scout": {
+        "id": "llama-4-scout",
+        "name": "Llama 4 Scout",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3-embedding-8b": {
+        "id": "qwen3-embedding-8b",
+        "name": "Qwen3-Embedding 8B",
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3-reranker-8b": {
+        "id": "qwen3-reranker-8b",
+        "name": "Qwen3-Reranker 8B",
+        "type": "reranking",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3-vl-235b": {
+        "id": "qwen3-vl-235b",
+        "name": "Qwen3-VL 235B",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3.6-27b": {
+        "id": "qwen3.6-27b",
+        "name": "Qwen3.6-27B",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "voxtral-small": {
+        "id": "voxtral-small",
+        "name": "Voxtral Small",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "whisper-large-v3-turbo": {
+        "id": "whisper-large-v3-turbo",
+        "name": "Whisper large-v3 turbo",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "cloud-ru-evolution-foundation-models": {
     "id": "cloud-ru-evolution-foundation-models",
     "name": "Cloud.ru Evolution Foundation Models",

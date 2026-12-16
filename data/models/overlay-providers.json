@@ -32233,7 +32233,9 @@
         "limit": {
           "context": 1048575
         }
-      }
+      },
+      "whisper-large-v3-turbo": {"name": "whisper-large-v3-turbo", "type": "transcription", "modalities": {"input": ["audio"], "output": ["text"]}},
+      "multilingual-e5-large": {"name": "multilingual-e5-large", "type": "embedding", "modalities": {"input": ["text"], "output": ["text"]}}
     }
   },
   "salad-cloud": {
@@ -85559,6 +85561,43 @@
           ]
         }
       }
+    }
+  },
+  "plaingateway": {
+    "id": "plaingateway",
+    "name": "plaingateway",
+    "api": "https://api.plaingateway.com/api/v1",
+    "models_url": "https://api.plaingateway.com/api/v1/models",
+    "connections": [
+      {"protocol": "openai-compatible", "base_url": "https://api.plaingateway.com/api/v1", "auth_required": true, "catalog_pricing": false},
+      {"protocol": "openai-responses", "base_url": "https://api.plaingateway.com/api/v1", "auth_required": true, "catalog_pricing": false},
+      {"protocol": "anthropic", "base_url": "https://api.plaingateway.com/api", "auth_required": true, "catalog_pricing": false}
+    ],
+    "doc": "https://plaingateway.com/docs/overview/agents",
+    "homepage": "https://plaingateway.com",
+    "models": {
+      "deepseek/deepseek-v4.1-flash": {"name": "DeepSeek V4.1 Flash", "modalities": {"input": ["text", "image"], "output": ["text"]}, "tool_call": true, "reasoning": true, "limit": {"context": 1048576, "output": 943718}, "cost": {"input": 0.3, "output": 1.2, "cache_read": 0.006}},
+      "openai/gpt-6-luna": {"name": "GPT-6 Luna", "modalities": {"input": ["image", "text", "pdf"], "output": ["text"]}, "tool_call": true, "reasoning": true, "limit": {"context": 1050000, "output": 128000}, "cost": {"input": 0.1, "output": 0.5, "cache_read": 0.01}},
+      "openai/gpt-6.1-sol": {"name": "GPT-6.1 Sol", "modalities": {"input": ["image", "text", "pdf"], "output": ["text"]}, "tool_call": true, "reasoning": true, "limit": {"context": 1050000, "output": 128000}, "cost": {"input": 2.0, "output": 10.0, "cache_read": 0.1}},
+      "openai/gpt-5.6-luna": {"name": "GPT-5.6 Luna", "modalities": {"input": ["image", "text", "pdf"], "output": ["text"]}, "tool_call": true, "reasoning": true, "limit": {"context": 1050000, "output": 128000}, "cost": {"input": 0.2, "output": 1.2, "cache_read": 0.02}},
+      "openai/gpt-5.6-sol": {"name": "GPT-5.6 Sol", "modalities": {"input": ["image", "text", "pdf"], "output": ["text"]}, "tool_call": true, "reasoning": true, "limit": {"context": 1050000, "output": 128000}, "cost": {"input": 4.0, "output": 20.0, "cache_read": 0.4}},
+      "openai/gpt-6-sol": {"name": "GPT-6 Sol", "modalities": {"input": ["image", "text", "pdf"], "output": ["text"]}, "tool_call": true, "reasoning": true, "limit": {"context": 1050000, "output": 128000}, "cost": {"input": 2.0, "output": 10.0, "cache_read": 0.2}},
+      "deepseek/deepseek-v4-pro": {"name": "DeepSeek V4 Pro 0423", "modalities": {"input": ["text"], "output": ["text"]}, "tool_call": true, "reasoning": true, "limit": {"context": 1048576, "output": 943718}, "cost": {"input": 1.74, "output": 3.48, "cache_read": 0.145}},
+      "openai/gpt-5.2": {"name": "GPT-5.2", "modalities": {"input": ["image", "text", "pdf"], "output": ["text"]}, "tool_call": true, "reasoning": true, "limit": {"context": 400000, "output": 128000}, "cost": {"input": 1.75, "output": 14.0, "cache_read": 0.175}},
+      "openai/gpt-5.2-codex": {"name": "GPT-5.2-Codex", "modalities": {"input": ["text", "image"], "output": ["text"]}, "tool_call": true, "reasoning": true, "limit": {"context": 400000, "output": 128000}, "cost": {"input": 1.75, "output": 14.0, "cache_read": 0.175}},
+      "openai/gpt-5.3-codex": {"name": "GPT-5.3-Codex", "modalities": {"input": ["text", "image", "pdf"], "output": ["text"]}, "tool_call": true, "reasoning": true, "limit": {"context": 400000, "output": 128000}, "cost": {"input": 1.75, "output": 14.0, "cache_read": 0.175}},
+      "openai/gpt-5.4": {"name": "GPT-5.4", "modalities": {"input": ["text", "image", "pdf"], "output": ["text"]}, "tool_call": true, "reasoning": true, "limit": {"context": 1050000, "output": 128000}, "cost": {"input": 2.5, "output": 15.0, "cache_read": 0.25}},
+      "openai/gpt-5.4-mini": {"name": "GPT-5.4 Mini", "modalities": {"input": ["image", "text", "pdf"], "output": ["text"]}, "tool_call": true, "reasoning": true, "limit": {"context": 400000, "output": 128000}, "cost": {"input": 0.75, "output": 4.5, "cache_read": 0.075}},
+      "openai/gpt-5.4-nano": {"name": "GPT-5.4 Nano", "modalities": {"input": ["image", "text", "pdf"], "output": ["text"]}, "tool_call": true, "reasoning": true, "limit": {"context": 400000, "output": 128000}, "cost": {"input": 0.2, "output": 1.25, "cache_read": 0.02}},
+      "openai/gpt-5.4-pro": {"name": "GPT-5.4 Pro", "modalities": {"input": ["text", "image", "pdf"], "output": ["text"]}, "tool_call": true, "reasoning": true, "limit": {"context": 1050000, "output": 128000}, "cost": {"input": 30.0, "output": 180.0, "cache_read": 30.0}},
+      "openai/gpt-5.5": {"name": "GPT-5.5", "modalities": {"input": ["image", "text", "pdf"], "output": ["text"]}, "tool_call": true, "reasoning": true, "limit": {"context": 1050000, "output": 128000}, "cost": {"input": 5.0, "output": 30.0, "cache_read": 0.5}},
+      "openai/gpt-5.6-terra": {"name": "GPT-5.6 Terra", "modalities": {"input": ["image", "text", "pdf"], "output": ["text"]}, "tool_call": true, "reasoning": true, "limit": {"context": 1050000, "output": 128000}, "cost": {"input": 2.0, "output": 12.0, "cache_read": 0.2}},
+      "openai/gpt-6-astra": {"name": "GPT-6 Astra", "modalities": {"input": ["image", "text", "pdf"], "output": ["text"]}, "tool_call": true, "reasoning": true, "limit": {"context": 1050000, "output": 128000}, "cost": {"input": 10.0, "output": 50.0, "cache_read": 1.0}},
+      "openai/gpt-6.2-astra": {"name": "GPT-6.2 Astra", "modalities": {"input": ["image", "text", "pdf"], "output": ["text"]}, "tool_call": true, "reasoning": true, "limit": {"context": 1050000, "output": 128000}, "cost": {"input": 8.0, "output": 40.0, "cache_read": 0.4}},
+      "openai/gpt-6.2-sol": {"name": "GPT-6.2 Sol", "modalities": {"input": ["image", "text", "pdf"], "output": ["text"]}, "tool_call": true, "reasoning": true, "limit": {"context": 1050000, "output": 128000}, "cost": {"input": 2.0, "output": 10.0, "cache_read": 0.1}},
+      "openai/text-embedding-3-small": {"name": "Text Embedding 3 Small", "type": "embedding", "modalities": {"input": ["text"], "output": ["text"]}, "limit": {"context": 8192}, "cost": {"input": 0.02, "output": 0.0}},
+      "openai/text-embedding-3-large": {"name": "Text Embedding 3 Large", "type": "embedding", "modalities": {"input": ["text"], "output": ["text"]}, "limit": {"context": 8192}, "cost": {"input": 0.13, "output": 0.0}},
+      "openai/text-embedding-ada-002": {"name": "Text Embedding Ada 002", "type": "embedding", "modalities": {"input": ["text"], "output": ["text"]}, "limit": {"context": 8192}, "cost": {"input": 0.1, "output": 0.0}}
     }
   }
 }

@@ -1,0 +1,59 @@
+{
+  "id": "kimi-file-extract-limited-free-20261121",
+  "title": "Kimi 开放平台：文件解析（file-extract）官方文档写明限时免费",
+  "platform": "Kimi 开放平台",
+  "product": "文件解析 file-extract",
+  "model": null,
+  "type": "限时免费",
+  "deadline": null,
+  "url": "https://platform.kimi.com/docs/api/files-upload",
+  "source": "Kimi 开放平台文档",
+  "summary": "月之暗面 Kimi 开放平台官方「上传文件」文档当前写明：文件解析服务限时免费，请求高峰期可能会限流。单文件大小上限 100 MiB；文件个数改为按组织总存储量限制，默认 10 GiB。purpose=file-extract 用于文本内容抽取，结果为 Markdown，可再放入对话消息；图片文件不再支持 file-extract，图片理解需改用 purpose=image。官方未公布这项限时免费的开始日或截止日期。该免费只覆盖文件解析本身，随后的对话或模型调用仍按普通 API 计费。无法从公开页确认该表述是否就在过去 24 小时内才写入文档，只确认此刻官方文档仍如此写，且现有目录中原先没有这一条。",
+  "claim_steps": [
+    "打开 Kimi 开放平台文档「上传文件」",
+    "登录或注册开放平台并创建 API Key",
+    "向 https://api.moonshot.cn/v1/files 上传文件，purpose 设为 file-extract，再用 files.content 取文本"
+  ],
+  "claim_guide": [
+    {
+      "step": "阅读官方文档",
+      "detail": "打开「上传文件」文档，核对 file-extract 的用途、大小和存储限制。",
+      "url": "https://platform.kimi.com/docs/api/files-upload"
+    },
+    {
+      "step": "登录开放平台",
+      "detail": "打开 Kimi 开放平台，登录或注册后创建 API Key。文档示例使用环境变量 MOONSHOT_API_KEY。",
+      "url": "https://platform.kimi.com/"
+    },
+    {
+      "step": "上传并抽取",
+      "detail": "调用 https://api.moonshot.cn/v1/files ，上传时将 purpose 设为 file-extract，再用 files.content 接口取出 Markdown 文本。",
+      "url": "https://platform.kimi.com/docs/api/files-upload",
+      "note": "图片不要再用 file-extract，文档要求改用 purpose=image"
+    },
+    {
+      "step": "再用于对话（可选）",
+      "detail": "抽取结果可放入后续对话消息。文档示例里的对话模型名为 kimi-k3.1-pro，对话本身按普通 API 计费，不在这次文件解析限免里。"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Kimi 开放平台",
+      "action_url": "https://platform.kimi.com/docs/api/files-upload"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "api"
+  ],
+  "barriers": [],
+  "category": "providers",
+  "collected_at": "2026-11-21T00:20:29+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "需登录或注册 Kimi 开放平台并创建 API Key；注册表里未见该平台账号，本轮自动化不能代填登录或保存新密码。",
+    "at": "2026-11-21T00:20:29+08:00"
+  }
+}

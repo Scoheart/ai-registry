@@ -1,0 +1,73 @@
+{
+  "id": "gemini-api-free-tier-gemini-25-flash-lite-20261202",
+  "title": "Gemini API 免费档：gemini-2.5-flash-lite 标准接口输入/输出官方标 Free of charge",
+  "platform": "Google AI Studio",
+  "product": "Gemini API",
+  "model": "gemini-2.5-flash-lite",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://ai.google.dev/gemini-api/docs/pricing#gemini-2.5-flash-lite",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验官方 Gemini Developer API 定价页 https://ai.google.dev/gemini-api/docs/pricing#gemini-2.5-flash-lite 。标准接口表格将 Free Tier 的 Input price（text, image, video）与 Output price（含 thinking tokens）写为 Free of charge；Context caching 为 Not available；Grounding with Google Search 在免费档为 Free of charge, up to 500 RPD（与 Flash 的 RPD 共享）。免费档 Used to improve our products 为 Yes。调用名 gemini-2.5-flash-lite。同一页对 gemini-2.5-pro 与 gemini-2.5-flash 已写 2026-12-01 起弃用并自动路由，但本模型页本节未见同等弃用声明。不要把已弃用的 2.5-pro / 2.5-flash 写成独立免费档。",
+  "summary": "Google 官方 Gemini API 定价页本轮核验：gemini-2.5-flash-lite（官方写面向规模化使用的小模型）在标准接口的 Free Tier 下，输入（文本/图片/视频）与输出（含 thinking tokens）均标为 Free of charge。上下文缓存在免费档为 Not available。与较新的 Gemini 3 免费档不同，本模型的免费档将 Google Search Grounding 标为 Free of charge，最多 500 RPD（与 Flash 的 RPD 共享）；Maps Grounding 写 500 RPD。免费档数据会被用于改进 Google 产品。同一官方定价页已宣布 gemini-2.5-pro、gemini-2.5-flash 自 2026-12-01 起弃用并分别路由到 3.8-flash、3.5-flash-lite；本节未见对本模型的同等弃用声明。在 Google AI Studio 创建 API Key，项目不开结算即为免费档。限额以官方 rate-limits 文档和 AI Studio 用量页为准。官方未为该免费档公布结束日期。需要能访问 Google 的网络。不要为使用这条免费档去开通 Paid 或绑卡。",
+  "free_terms": "入口：https://ai.google.dev/gemini-api/docs/pricing#gemini-2.5-flash-lite ；在 https://aistudio.google.com/apikey 用 Google 账号创建 Key，模型名必须是 gemini-2.5-flash-lite。限额：官方标准接口 Free Tier 将输入（文本/图片/视频）与输出标为 Free of charge；Search Grounding 免费最多 500 RPD（与 Flash 共享）。次数/速率以官方 rate-limits 与 AI Studio 用量页为准。门槛：Google 账号，项目不开结算即为免费档；免费档数据用于改进 Google 产品。截止：官方未公布结束日期。不要与已于 2026-12-01 弃用的 gemini-2.5-pro / gemini-2.5-flash 混淆。若申请 Key 时被要求绑卡、开通 Paid 或自动扣费，请停止。",
+  "claim_steps": [
+    "打开 https://ai.google.dev/gemini-api/docs/pricing#gemini-2.5-flash-lite ，确认标准接口 Free Tier 的输入/输出仍写 Free of charge，并确认本节仍未宣布弃用",
+    "用 Google 账号登录 https://aistudio.google.com/apikey 创建或复制 Key；所在项目不开结算即为免费档。若被要求绑卡或开通 Paid，立即停止",
+    "调用时模型名必须是 gemini-2.5-flash-lite，不要用已弃用的 gemini-2.5-pro 或 gemini-2.5-flash",
+    "限额以 https://ai.google.dev/gemini-api/docs/rate-limits 和 AI Studio 用量页为准。官方未写免费档截止日，改价或下架以定价页为准"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方定价表",
+      "detail": "打开官方定价页对应章节，确认该模型标准接口的 Free Tier 输入价与输出价仍写 Free of charge。",
+      "url": "https://ai.google.dev/gemini-api/docs/pricing#gemini-2.5-flash-lite"
+    },
+    {
+      "step": "登录 AI Studio 并创建 Key",
+      "detail": "用 Google 账号登录 Google AI Studio，在 API Key 页面创建或复制 Key。所在项目不开结算账号即为免费档。若申请 Key 或开通项目时被要求绑卡、开通 Paid 或自动扣费，请停止。",
+      "url": "https://aistudio.google.com/apikey",
+      "note": "需要能访问 Google 的网络；免费档数据会被用于改进 Google 产品"
+    },
+    {
+      "step": "按官方模型名调用",
+      "detail": "在 AI Studio 对话中选择该模型，或用 Gemini API / 官方 SDK，模型名填 gemini-2.5-flash-lite。",
+      "url": "https://aistudio.google.com/prompts/new_chat?model=gemini-2.5-flash-lite"
+    },
+    {
+      "step": "查看限额与范围",
+      "detail": "限额以官方 rate-limits 文档和 AI Studio 用量页为准，按项目计算，太平洋时间零点重置。不要把付费档的 Grounding、Batch 等能力当成免费档默认权益。",
+      "url": "https://ai.google.dev/gemini-api/docs/rate-limits"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Google AI Studio",
+      "action_url": "https://aistudio.google.com/apikey"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "gemini-2.5-flash-lite",
+      "action_url": "https://aistudio.google.com/prompts/new_chat?model=gemini-2.5-flash-lite"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "multimodal"
+  ],
+  "barriers": [
+    "need_key",
+    "need_google",
+    "region_block"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "需要本人用 Google 账号登录 AI Studio 并创建免费档 API Key，本轮不能代注册。官方 Free 档不要求先开通 Paid；若被要求绑卡或自动扣费，请停止。",
+    "at": "2026-12-02T01:56:58+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T01:56:58+08:00"
+}

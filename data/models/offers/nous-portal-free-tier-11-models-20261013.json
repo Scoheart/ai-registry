@@ -1,0 +1,75 @@
+{
+  "id": "nous-portal-free-tier-11-models-20261013",
+  "title": "Nous Portal 免费档：当前官方 Free Models 为 3 个 $0 模型（Tinsel Alpha / Step 3.7 Flash / Solar Mini 4.5）",
+  "model": "stealth/tinsel-alpha、stepfun/step-3.7-flash:free、upstage/solar-mini-4-5:free",
+  "type": "API",
+  "deadline": null,
+  "url": "https://portal.nousresearch.com/models",
+  "summary": "据 Nous Portal 官方模型目录本轮核验：Free Models 分区当前有且仅有 3 个标 FREE、isFree 为 true、输入输出 $0 / 1M 的模型，分别是隐身模型 Tinsel Alpha（stealth/tinsel-alpha）、StepFun: Step 3.7 Flash (free)（stepfun/step-3.7-flash:free）和 Upstage: Solar Mini 4.5 (free)（upstage/solar-mini-4-5:free）。这与 2026-10 入库时「11 个免费模型」的名单已经不同，免费档本身并未整体结束，只是在架模型减少并更换。后两款以及 Tinsel 的 Nous 入口另有专条。需 Nous Portal 账号。此前实测免费档账户余额为 $0 时不能创建 API Key，免费模型可在 Portal 网页或 Hermes Agent 里用。官方未公布这三款当前的结束日，名单可能随时调整。不要为调用这些 $0 模型去绑卡或充值。",
+  "source": "dextune",
+  "collected_at": "2026-10-13T01:05:00+08:00",
+  "expired": false,
+  "source_post_id": "2109676718877458501",
+  "product": "Nous Portal free tier",
+  "providers": [
+    {
+      "name": "Nous Portal",
+      "action_url": "https://portal.nousresearch.com/models"
+    }
+  ],
+  "agents": [
+    {
+      "name": "Hermes Agent",
+      "action_url": "https://hermes-agent.nousresearch.com/"
+    }
+  ],
+  "models": [
+    {
+      "name": "Nous Portal 模型列表",
+      "action_url": "https://portal.nousresearch.com/models"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "platform": "Nous Portal",
+  "claim_guide": [
+    {
+      "step": "打开 Portal",
+      "detail": "打开 Nous Portal。免费档可以免绑卡使用页面上标为 FREE / $0 的模型",
+      "url": "https://portal.nousresearch.com"
+    },
+    {
+      "step": "登录或注册",
+      "detail": "按页面注册或登录免费账号。有 Google 登录时优先使用，否则用邮箱",
+      "url": "https://portal.nousresearch.com"
+    },
+    {
+      "step": "在网页中选用免费模型",
+      "detail": "打开模型列表 https://portal.nousresearch.com/models，只挑选仍标 FREE 或 $0 的模型。2026-11-10 实测：免费模型在网页上能看到也能在 Portal 界面里用。但免费档账户余额为 $0 时，不能创建 API Key。想走 API 需先自行充值，未充值请只用网页或 Hermes Agent",
+      "url": "https://portal.nousresearch.com/models",
+      "note": "免费档余额 $0 时不能建 API Key。免费模型仅网页（及 Hermes）可用"
+    },
+    {
+      "step": "浏览免费名单",
+      "detail": "2026-11-10 仍可见的免费项以当日 Portal 标价为准，过期模型不要再按免费调用"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "在 Portal 对话里对所选 :Free 模型发一条短消息，能正常回复即成功。不要因为建不了 Key 就反复刷新账单。免费档本来就可能没有 API 权限"
+    }
+  ],
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "账户余额为 $0，无法创建 API key；免费模型只能在网页使用",
+    "at": "2026-11-10"
+  },
+  "updated_at": "2026-12-05T21:10:27+08:00",
+  "update_note": "官方 Free Models 现为 3 个 $0 模型，不再是标题原先写的 11 个；免费档未整体结束",
+  "last_verified_at": "2026-12-05T21:10:27+08:00",
+  "category": "providers"
+}

@@ -1,0 +1,65 @@
+{
+  "agents": [],
+  "models": [],
+  "expired": false,
+  "collected_at": "2026-11-11T03:05:00+08:00",
+  "auto_claim": {
+    "status": "success",
+    "note": "已用 Google 注册，余额 $5，已建 key「Scoheart」（控制台不支持额度上限和过期）。",
+    "at": "2026-11-11T03:28:00+08:00"
+  },
+  "id": "yepapi-5usd-free-credit-no-card-20261111",
+  "providers": [
+    {
+      "name": "YepAPI",
+      "action_url": "https://yepapi.com/"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat",
+    "image"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "title": "YepAPI：注册送 $5 免费额度（免绑卡，一个 Key 调用 285 个 AI 模型和 184 个数据接口）",
+  "platform": "YepAPI",
+  "product": "YepAPI",
+  "model": "",
+  "type": "额度",
+  "deadline": "",
+  "url": "https://yepapi.com/",
+  "source": "YepAPI 官网 yepapi.com；aifree.dev 收录页",
+  "summary": "据 YepAPI 官网：一个 API Key 可同时调用 SEO、抓取、社交数据等 184 个数据接口和 285 个 AI 模型（Claude、GPT、DeepSeek、Seedance 等），按次或按 Token 计费，没有月费。据 aifree.dev，$5 为一次性，用完按量付费。注册即得 $5 一次性额度，可用于全部模型和数据接口；平台另有 Nemotron 3 Super 等 $0 模型。无需绑卡。截止：无月费、无截止日。",
+  "claim_steps": [
+    "打开 https://yepapi.com/ 点 Get your API key",
+    "注册账号，$5 额度到账",
+    "在控制台复制 API Key",
+    "按官网文档调用模型或数据接口"
+  ],
+  "claim_guide": [
+    {
+      "step": "打开官网",
+      "detail": "进入 YepAPI 首页，点 Get your API key",
+      "url": "https://yepapi.com/"
+    },
+    {
+      "step": "注册账号",
+      "detail": "完成注册，官网写明 $5 free credit, no card required"
+    },
+    {
+      "step": "复制 API Key",
+      "detail": "在控制台复制 API Key，具体位置以页面为准"
+    },
+    {
+      "step": "调用",
+      "detail": "按官网 Read the docs 的说明调用 AI 模型或 SEO / 抓取 / 社交数据接口，同一个 Key 通用"
+    },
+    {
+      "step": "注意",
+      "detail": "$5 是一次性额度，按每次调用或每百万 Token 计价扣费（如 Claude Opus 5.5 每百万 Token $5.91/$29.54），用完需充值",
+      "url": "https://aifree.dev/offer/yepapi-free-credit"
+    }
+  ]
+}

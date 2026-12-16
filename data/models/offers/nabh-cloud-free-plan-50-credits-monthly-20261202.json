@@ -1,0 +1,79 @@
+{
+  "id": "nabh-cloud-free-plan-50-credits-monthly-20261202",
+  "title": "nabh.cloud：Free 档注册送 50 credits，之后每月 50，官方写免绑卡",
+  "platform": "nabh.cloud",
+  "product": "nabh.cloud API",
+  "model": "gpt-oss-20b（官方写 Free 档仅此模型；其他模型需充值后的 Developer / Pro）",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://nabh.cloud/pricing/",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验 nabh.cloud 官方定价页 https://nabh.cloud/pricing/ 、官方文档 https://nabh.cloud/docs/ 、https://nabh.cloud/docs/pricing/ 、https://nabh.cloud/docs/quickstart/ 与错误码说明 https://nabh.cloud/docs/errors/ 。",
+  "summary": "nabh.cloud 是官方托管的 OpenAI 兼容推理 API，可直接调用，不必自行部署。官方定价与 Quickstart 写明：注册即送 50 free credits，立刻到账，「no card needed / no card required」。Free 档为 ₹0，注册 50 credits 之后每月再发 50；官方 FAQ 写 Free 档账户会在每月 1 日自动再得 50 free credits，叠加在注册赠额之上。1 nabh credit = ₹1。这是按量扣费额度，不是把模型单价标成免费：调用按官方目录从余额扣费。Free 档只能调用 GPT OSS 20B（文档模型 id 为 gpt-oss-20b）；首次充值 ₹500 及以上才会升到 Developer 并打开更多模型，未解锁模型返回 403 PERMISSION_DENIED。余额用尽时请求被拒绝，错误码 INSUFFICIENT_BALANCE，HTTP 402，不会透支。官方限速为每分钟 5 次、每天 500 次。调用基址为 https://api.nabh.cloud/v1 ，例如 POST /chat/completions ，Authorization: Bearer，Key 以 nbh_ 开头。注册入口为 https://app.nabh.cloud/signup 。已购买 credits 官方写永不过期；不要把 UPI/国内卡支付说明理解成 Free 档仍要绑国际卡。",
+  "free_terms": "入口：https://nabh.cloud/pricing/ 。在 https://app.nabh.cloud/signup 注册并在控制台创建以 nbh_ 开头的 Key，官方写 50 free credits 立即到账、免绑卡。调用 https://api.nabh.cloud/v1 ，模型填 gpt-oss-20b。限额：注册送 50 credits，之后 Free 档每月 1 日再发 50；用尽返回 402 INSUFFICIENT_BALANCE。Free 仅 GPT OSS 20B，5 次/分钟、500 次/天。这是按量扣费额度，不是单价免费。若注册或创建 Key 时被要求绑卡或打开自动续费，请停止。",
+  "claim_steps": [
+    "打开 https://nabh.cloud/pricing/ 确认 Free 档仍为 ₹0、注册送 50 credits、之后每月 50，并且仍写 credits land instantly、no card needed",
+    "在 https://app.nabh.cloud/signup 注册，到控制台 API Keys 创建 Key（以 nbh_ 开头）；若流程要求绑卡或自动充值，立即停止",
+    "把 OpenAI 兼容请求发到 https://api.nabh.cloud/v1 ，例如 POST /chat/completions，Authorization: Bearer，模型必须是 gpt-oss-20b。不要对 Free 档未开放的模型发请求，否则会 403",
+    "这是按量扣费额度（1 credit = ₹1）。用尽会 402。Free 每月 1 日再发 50 credits。不要为打开完整目录去充值 ₹500，除非你自己决定付费。改价以官方定价页为准"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方定价页",
+      "detail": "确认 Free 档仍是 ₹0，注册送 50 credits、之后每月 50，并且仍写免绑卡。看清这是按量扣费额度，Free 档只有 GPT OSS 20B。",
+      "url": "https://nabh.cloud/pricing/"
+    },
+    {
+      "step": "注册并创建 Key",
+      "detail": "在 app.nabh.cloud 注册并创建以 nbh_ 开头的 API Key。官方写 50 credits 立即到账、不必绑卡。",
+      "url": "https://app.nabh.cloud/signup",
+      "note": "若出现绑卡或自动充值，不要继续。"
+    },
+    {
+      "step": "按官方接口调用 Free 档模型",
+      "detail": "基址 https://api.nabh.cloud/v1 ，Authorization: Bearer，模型填 gpt-oss-20b。其他模型需充值升级，不是这条 Free 档的范围。",
+      "url": "https://nabh.cloud/docs/quickstart/"
+    },
+    {
+      "step": "注意额度与边界",
+      "detail": "用尽返回 402 INSUFFICIENT_BALANCE。Free 为 5 RPM / 500 RPD。不要为打开 16 或 20 个模型去充值，除非你自己决定付费。",
+      "url": "https://nabh.cloud/docs/pricing/"
+    }
+  ],
+  "providers": [
+    {
+      "name": "nabh.cloud 定价",
+      "action_url": "https://nabh.cloud/pricing/"
+    },
+    {
+      "name": "nabh.cloud 注册",
+      "action_url": "https://app.nabh.cloud/signup"
+    },
+    {
+      "name": "nabh.cloud API 文档",
+      "action_url": "https://nabh.cloud/docs/"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "gpt-oss-20b",
+      "action_url": "https://nabh.cloud/docs/quickstart/"
+    }
+  ],
+  "scenes": [
+    "chat"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方 Free 档可自助注册并创建 Key，官方写不必绑卡；登录/注册需要本人在场，本轮不能代填凭据，也未代注册。不要为打开完整目录去充值或绑卡。",
+    "at": "2026-12-02T03:28:30+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T03:28:30+08:00"
+}

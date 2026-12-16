@@ -1,0 +1,91 @@
+{
+  "id": "nutrient-ai-gateway-free-5usd-monthly-20261202",
+  "title": "Nutrient AI Gateway 免费档：每月 $5 用量，官方写免绑卡，超额无钱包即暂停",
+  "platform": "Nutrient",
+  "product": "AI Gateway API",
+  "model": "nutrient-s / nutrient-m / nutrient-l / nutrient-document-decision / nutrient-systemone / nutrient-embedding",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://www.nutrient.io/api/pricing",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验官方定价页 https://www.nutrient.io/api/pricing 与 AI Gateway 页 https://www.nutrient.io/api/ai-gateway-api/ 。官方写 Free 计划 $0、No credit card needed；The free plan includes $5 of usage every month without a card；Without a wallet, requests pause until your monthly usage resets；You add a payment method when you set up a wallet or choose a paid plan。Processor 输出在免费档带水印，加钱包后才去水印。AI Gateway 官方示例与报价表给出可调用模型代码 nutrient-s、nutrient-m、nutrient-l、nutrient-document-decision、nutrient-systemone、nutrient-embedding，base URL 为 https://api.nutrient.io/ai/v1 。账本此前没有 Nutrient 条目。不要把 Document Decision / System One 报价表上 Output 为 Free 误当成整模型免费，其输入仍按官方单价从每月 $5 用量里扣。",
+  "summary": "Nutrient 官方云端 AI Gateway 是可直接调用的托管模型接口，不是要自行部署的权重。官方定价页本轮核验：免费档 $0，每月包含 $5 用量，不需要信用卡；没有钱包时，用量用完请求会暂停，等到下个周期重置，不会自动扣费。支付方式只在你主动开通钱包或付费计划时才需要。同一笔每月 $5 用量也覆盖 Nutrient 其他云端 API。AI Gateway 兼容 OpenAI Responses 与 Chat Completions，官方可调用模型包括 nutrient-s（Small）、nutrient-m（Medium）、nutrient-l（Large）、nutrient-document-decision、nutrient-systemone、nutrient-embedding。各模型按官方每百万 tokens 单价从这 $5 里扣；Document Decision 与 System One 的 Output 在报价表标 Free，但输入仍计价。Processor 免费档输出带评估水印。官方未为该免费档公布结束日期。不要为使用这条免费档去开通钱包或绑卡。",
+  "free_terms": "入口：https://www.nutrient.io/api/pricing ；在官网创建账号与 API Key，调用 https://api.nutrient.io/ai/v1 ，模型名用官方代码（如 nutrient-s、nutrient-document-decision）。限额：官方免费档每月 $5 用量，免绑卡；无钱包时超额即暂停至下周期。门槛：注册账号；支付方式仅在开通钱包或付费计划时才需要。截止：官方未公布结束日期。若申请时被要求绑卡或自动扣费，请停止。",
+  "claim_steps": [
+    "打开 https://www.nutrient.io/api/pricing ，确认 Free 计划仍写 $0、No credit card needed，且每月仍包含 $5 用量，无钱包时超额暂停",
+    "用邮箱注册 Nutrient 账号并创建可用于 AI Gateway 的 API Key。若被要求绑卡、开通钱包或付费计划才能开始，立即停止",
+    "按官方 AI Gateway 页调用 https://api.nutrient.io/ai/v1 ，模型名必须是官方代码，例如 nutrient-s 或 nutrient-document-decision，不要把报价表里 Output 为 Free 的行理解成整模型不扣用量",
+    "用量以控制台为准。不要为这条免费档去充值钱包。官方未写免费档截止日，改价以定价页为准"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方定价",
+      "detail": "确认免费档仍是每月 $5 用量、免绑卡，且无钱包时超额暂停而不是自动扣费。",
+      "url": "https://www.nutrient.io/api/pricing"
+    },
+    {
+      "step": "注册并创建 Key",
+      "detail": "注册 Nutrient 账号，创建可用于 AI Gateway 的 API Key。不要为使用免费档去开通钱包。",
+      "url": "https://www.nutrient.io/api/ai-gateway-api/"
+    },
+    {
+      "step": "按官方模型名调用",
+      "detail": "base URL 为 https://api.nutrient.io/ai/v1 ，模型名填 nutrient-s、nutrient-m、nutrient-l、nutrient-document-decision、nutrient-systemone 或 nutrient-embedding。",
+      "url": "https://www.nutrient.io/api/ai-gateway-api/"
+    },
+    {
+      "step": "查看用量",
+      "detail": "每月 $5 用量由全部 Nutrient 云端 API 共享，以控制台为准。",
+      "url": "https://www.nutrient.io/api/pricing"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Nutrient",
+      "action_url": "https://www.nutrient.io/api/pricing"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "nutrient-s",
+      "action_url": "https://www.nutrient.io/api/ai-gateway-api/"
+    },
+    {
+      "name": "nutrient-m",
+      "action_url": "https://www.nutrient.io/api/ai-gateway-api/"
+    },
+    {
+      "name": "nutrient-l",
+      "action_url": "https://www.nutrient.io/api/ai-gateway-api/"
+    },
+    {
+      "name": "nutrient-document-decision",
+      "action_url": "https://www.nutrient.io/api/ai-gateway-api/"
+    },
+    {
+      "name": "nutrient-systemone",
+      "action_url": "https://www.nutrient.io/api/ai-gateway-api/"
+    },
+    {
+      "name": "nutrient-embedding",
+      "action_url": "https://www.nutrient.io/api/ai-gateway-api/"
+    }
+  ],
+  "scenes": [
+    "multimodal",
+    "embedding"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "需要本人在 Nutrient 官网注册并创建 API Key，本轮不能代注册。官方免费档不要求先开通钱包或付费计划；若被要求绑卡或自动扣费，请停止。",
+    "at": "2026-12-02T02:18:24+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T02:18:24+08:00"
+}

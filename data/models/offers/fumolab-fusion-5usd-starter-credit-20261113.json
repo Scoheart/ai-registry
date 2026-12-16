@@ -1,0 +1,79 @@
+{
+  "id": "fumolab-fusion-5usd-starter-credit-20261113",
+  "title": "FUMO Lab：Fusion 融合模型新用户 $5 试用额度（需绑卡核资格）",
+  "platform": "FUMO Lab",
+  "product": "Fusion Model API",
+  "model": "Fusion Max 2.0 / Fusion Code 1.0",
+  "type": "注册送额度",
+  "deadline": null,
+  "url": "https://fumolab.ai/en/",
+  "source": "X",
+  "source_post_id": "2120875992143085750",
+  "post_time_bj": "2026-11-12 21:46",
+  "summary": "据 X 上的报道，并经 FUMO Lab 官网核对：新加坡公司 Fusion Lab Pte. Ltd. 推出的 Fusion 融合模型（Fusion Max 2.0、Fusion Code 1.0）由自家路由模型按任务挑选并组合多个模型作答，提供 OpenAI 兼容的 Chat Completions 和 Responses 接口。官网横幅写明新用户可用 $5 免费额度试用（1 credit = $0.005，即 1000 credits）；帖子按输入价换算约等于 167 万 token 的 Fusion Max 2.0，或 250 万 token 的 Fusion Code 1.0。Fusion Max 2.0 标价输入 $3、输出 $20 每百万 token，Fusion Code 1.0 为输入 $2、输出 $6。官方入门文档写明要先在账户里绑定支付卡，再查看是否符合新用户试用额度资格，所以这笔额度有绑卡门槛；没有写截止日期。",
+  "claim_steps": [
+    "打开 FUMO Lab 官网，用邮箱验证码或 Google / GitHub 注册",
+    "在 Account 页查看新用户试用额度资格（官方要求先绑定支付卡）",
+    "在控制台 API Keys 页创建 Key，调用 fusion-max-2.0 或 fusion-code-1.0"
+  ],
+  "claim_guide": [
+    {
+      "step": "打开官网",
+      "detail": "进入 FUMO Lab 官网，点击 Sign in / Create an account",
+      "url": "https://fumolab.ai/en/"
+    },
+    {
+      "step": "注册账号",
+      "detail": "可用邮箱和验证码注册，也可以直接用 Google 或 GitHub 登录；没有销售代码就跳过",
+      "url": "https://fumolab.ai/en/login/"
+    },
+    {
+      "step": "查看试用额度资格",
+      "detail": "进入 Account 页查看 starter credit 是否已到账或是否符合资格。官方文档写明这一步要先绑定支付卡",
+      "note": "需要绑卡；只想白嫖可以在这一步停下"
+    },
+    {
+      "step": "创建 API Key",
+      "detail": "在控制台 API Keys 页点 Create New Key，命名后创建并复制保存，不要发到聊天或网页里"
+    },
+    {
+      "step": "按文档调用",
+      "detail": "按入门文档填写 Base URL 和模型 ID（fusion-max-2.0 或 fusion-code-1.0），可接入 Claude Code、Codex、Cursor、OpenCode 等工具；在 Account 页查看余额",
+      "url": "https://fumolab.ai/en/docs/getting-started/"
+    }
+  ],
+  "providers": [
+    {
+      "name": "FUMO Lab",
+      "action_url": "https://fumolab.ai/en/dashboard/"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Fusion Max 2.0",
+      "action_url": "https://fumolab.ai/en/pricing/"
+    },
+    {
+      "name": "Fusion Code 1.0",
+      "action_url": "https://fumolab.ai/en/pricing/"
+    }
+  ],
+  "scenes": [
+    "api",
+    "coding",
+    "agent"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_card"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-13T00:40:00+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方入门文档要求先绑定支付卡才能核对和领取 $5 试用额度，按规则不代绑卡。如愿意绑卡，请你本人在 https://fumolab.ai/en/login/ （支持 Google 登录）注册后到 Account 页查看。",
+    "at": "2026-11-13T00:40:00+08:00"
+  }
+}

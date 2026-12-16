@@ -1,0 +1,84 @@
+{
+  "id": "commandcode-subq-savant-14-free-while-tier-lasts-20261207",
+  "title": "Command Code：SubQ Savant 1.4 在免费档持续期间 $0（subquadratic/subq-savant-1.4）",
+  "deadline": null,
+  "url": "https://commandcode.ai/docs/resources/pricing-limits#subq-savant-1-4-free",
+  "summary": "据 Command Code 官方价格与限制文档、套餐页和模型页本轮核验：SubQ Savant 1.4（目录 ID 为 subquadratic/subq-savant-1.4，优惠 id 为 subq-savant-1-4-free）在免费档持续期间输入、输出和缓存读均为每百万 Token $0.00，选该模型后自动生效，不另扣套餐里按模型分配的额度。这是 Command Code 上的托管调用，不是要用户自己部署。适用 Go、GOAT、Pro、Max、Ultra 和 Team Pro；官方写开始会话前账户里需要有 1 美元额度。每账号每天 1000 次，在 UTC 零点重置。官方未公布结束日，并写免费档可随时变更或结束；若之后开始收费，请求将按当时标价计费。提供方可能保留并用于训练提示词和输出，该模型不会在 CMD_ZDR=1 的会话里运行。Command Code 没有零元套餐，最低为按月付费的 Go 档，并可能开启自动充值。不要为了这条去新开或续订付费套餐，也不要打开自动充值。这与已有的 OpenCode Zen「subq-savant-1.4-free」不是同一项权益，不要合并。",
+  "claim_steps": [
+    "打开 https://commandcode.ai/docs/resources/pricing-limits#subq-savant-1-4-free 确认该优惠仍在",
+    "若你已经有可用的 Command Code 套餐，登录客户端或 CLI，不要为这条去新开订阅或打开自动充值",
+    "在会话里用 /model 选择，或运行 cmd --model subquadratic/subq-savant-1.4"
+  ],
+  "collected_at": "2026-12-07T15:12:00+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方优惠只面向已有 Go 及以上套餐、且账户里已有至少 1 美元额度的用户，自动生效，不必另领码。本轮未代为登录，更不能为领取去新开订阅、绑卡或打开自动充值。若你已经有符合条件的账号，请本人在客户端选用 subquadratic/subq-savant-1.4，并先打开优惠页确认仍有效。",
+    "at": "2026-12-07T15:12:00+08:00"
+  },
+  "platform": "Command Code",
+  "category": "providers",
+  "claim_guide": [
+    {
+      "step": "核对官方优惠页",
+      "detail": "打开价格与限制文档中的 SubQ Savant 1.4 优惠锚点，确认该 deal 仍在。",
+      "url": "https://commandcode.ai/docs/resources/pricing-limits#subq-savant-1-4-free"
+    },
+    {
+      "step": "确认已有可用账号",
+      "detail": "只在已经开通的 Command Code 套餐上使用。不要为这条去新开或升级订阅，也不要打开自动充值。",
+      "url": "https://commandcode.ai/pricing",
+      "note": "没有零元套餐。"
+    },
+    {
+      "step": "打开客户端或 CLI",
+      "detail": "从官网安装或打开已有的 Command Code 客户端，并登录已有账号。",
+      "url": "https://commandcode.ai/docs/quickstart"
+    },
+    {
+      "step": "选择模型",
+      "detail": "在会话中输入 /model 并选中 SubQ Savant 1.4，或运行 cmd --model subquadratic/subq-savant-1.4。目录 ID 是 subquadratic/subq-savant-1.4，不是 OpenCode Zen 的 subq-savant-1.4-free。"
+    },
+    {
+      "step": "可选：走兼容接口",
+      "detail": "若你已在套餐里开通 Provider API，再按官方文档配置兼容端点，模型名同样填写 subquadratic/subq-savant-1.4。",
+      "url": "https://commandcode.ai/docs/plans/goat"
+    }
+  ],
+  "product": "Command Code",
+  "model": "subquadratic/subq-savant-1.4",
+  "type": "限时免费",
+  "source": "本轮 2026-12-07 15:00 档核验官方页面 https://commandcode.ai/docs/resources/pricing-limits#subq-savant-1-4-free 、https://commandcode.ai/docs/plans/goat 、https://commandcode.ai/models/subq-savant-1-4 与 https://commandcode.ai/pricing 。GitHub Fei-Craft/real-api-pricing#290 仅作线索。",
+  "providers": [
+    {
+      "name": "Command Code 价格与限制",
+      "action_url": "https://commandcode.ai/docs/resources/pricing-limits#subq-savant-1-4-free"
+    }
+  ],
+  "provider_id": "commandcode",
+  "model_ids": [
+    "subquadratic/subq-savant-1.4"
+  ],
+  "agents": [
+    {
+      "name": "Command Code 快速上手",
+      "action_url": "https://commandcode.ai/docs/quickstart"
+    }
+  ],
+  "models": [
+    {
+      "name": "subquadratic/subq-savant-1.4",
+      "action_url": "https://commandcode.ai/models/subq-savant-1-4"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "api"
+  ],
+  "barriers": [
+    "need_client",
+    "paid_plan"
+  ],
+  "section": "provider",
+  "last_verified_at": "2026-12-07T15:12:00+08:00"
+}

@@ -1,0 +1,83 @@
+{
+  "id": "graphn-1usd-signup-inference-credit-20261202",
+  "title": "GraphN：新账号送 $1 推理额度，官方写免绑卡",
+  "platform": "GraphN",
+  "product": "GraphN Inference API",
+  "model": "qwen3-80b（官方默认聊天模型；另有 deepseek-v4.1-flash 等，以定价页与控制台 Models 为准）",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://graphn.ai/docs/inference-quickstart",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验 GraphN 官方推理入门 https://graphn.ai/docs/inference-quickstart 与官方定价页 https://graphn.ai/pricing 。入门页写明 New accounts include $1 of inference credit. No credit card required. 定价页写 $1 in free credits，并给出按 token 计价的内置模型表。",
+  "summary": "GraphN 提供官方托管的 OpenAI 兼容推理 API，可直接调用，不必自行部署。官方推理入门写明：新账号含 $1 inference credit，「No credit card required。」定价页同步写「$1 in free credits」，内置模型按 token 从额度扣费。这是按量扣费注册额度，不是把模型单价标成免费。官方基址为 https://model.graphn.ai/v1 ，POST /chat/completions，Authorization: Bearer，Key 以 gn_ 开头，在应用侧栏 API keys 创建。文档示例默认聊天模型为 qwen3-80b，并推荐 DeepSeek V4.1 Flash（deepseek-v4.1-flash）；定价页还列出 kimi-k2.5、mistral-large-3、qwen3-vl-235b、qwen3.8-27b、gpt-oss-120b、glm-5.3 等，以控制台 Models 与定价页为准。额度用尽时官方故障表写 402 The organization is out of credit。本条只收托管内置模型推理，不含自定义权重按 GPU 秒计费、也不含工作流平台。GraphN 页脚虽写 by Lightning AI，但域名、基址与赠额都不同于已上线的 Lightning AI Studio / https://lightning.ai/api/v1 条目，不要把两笔额度混为一谈，也不要改写那条已发布记录。",
+  "free_terms": "入口：https://graphn.ai/docs/inference-quickstart 与 https://graphn.ai/pricing 。在 https://graphn.ai/signup 注册，到应用侧栏 API keys 创建以 gn_ 开头的 Key，官方写免绑卡。调用 https://model.graphn.ai/v1 ，例如 POST /chat/completions，Authorization: Bearer。限额：新账号送 $1 推理额度，按 token 扣费；用尽返回 402。这是按量扣费额度，不是单价免费。若注册或创建 Key 时被要求绑卡或打开自动续费，请停止。",
+  "claim_steps": [
+    "打开 https://graphn.ai/docs/inference-quickstart 与 https://graphn.ai/pricing ，确认仍写新账号 $1 inference credit / $1 in free credits，并且仍写 No credit card required",
+    "在 https://graphn.ai/signup 注册，到应用侧栏 API keys 创建以 gn_ 开头的 Key；若流程要求绑卡或自动充值，立即停止",
+    "把 OpenAI 兼容请求发到 https://model.graphn.ai/v1 ，例如 POST /chat/completions，Authorization: Bearer。模型可先试官方默认 qwen3-80b，实际目录以定价页与控制台 Models 为准",
+    "这是按量扣费注册额度（$1），不是单价免费。用尽返回 402。不要把自定义 GPU 部署或已上线的 Lightning AI 条目算进本条。不要为续用去充值，除非你自己决定付费。改价以官方定价页为准"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方入门与定价页",
+      "detail": "确认仍写新账号 $1 推理额度，并且仍写 No credit card required。这是按量扣费额度，不是单价免费。",
+      "url": "https://graphn.ai/docs/inference-quickstart"
+    },
+    {
+      "step": "注册并创建 Key",
+      "detail": "在 graphn.ai 注册后，到侧栏 API keys 创建以 gn_ 开头的密钥。官方写不必绑卡。",
+      "url": "https://graphn.ai/signup",
+      "note": "若出现绑卡或自动充值，不要继续。"
+    },
+    {
+      "step": "按官方接口调用",
+      "detail": "基址 https://model.graphn.ai/v1 ，Authorization: Bearer，示例模型 qwen3-80b。不要调用自定义 GPU 部署来消耗或扩大这条赠额说明。",
+      "url": "https://graphn.ai/docs/inference-quickstart"
+    },
+    {
+      "step": "注意额度与边界",
+      "detail": "组织额度用尽返回 402。不要与已发布的 Lightning AI 免费档条目混用。不要为续用去充值，除非你自己决定付费。",
+      "url": "https://graphn.ai/pricing"
+    }
+  ],
+  "providers": [
+    {
+      "name": "GraphN 推理入门",
+      "action_url": "https://graphn.ai/docs/inference-quickstart"
+    },
+    {
+      "name": "GraphN 定价",
+      "action_url": "https://graphn.ai/pricing"
+    },
+    {
+      "name": "GraphN 注册",
+      "action_url": "https://graphn.ai/signup"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "qwen3-80b",
+      "action_url": "https://graphn.ai/docs/inference-quickstart"
+    },
+    {
+      "name": "deepseek-v4.1-flash",
+      "action_url": "https://graphn.ai/pricing"
+    }
+  ],
+  "scenes": [
+    "chat"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方写新账号送 $1 推理额度、不必绑卡；登录/注册需要本人在场，本轮不能代填凭据，也未代注册。不要为续用去绑卡或充值，也不要与已上线的 Lightning AI 条目混用。",
+    "at": "2026-12-02T04:04:00+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T04:04:00+08:00"
+}

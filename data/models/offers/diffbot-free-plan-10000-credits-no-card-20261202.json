@@ -1,0 +1,82 @@
+{
+  "id": "diffbot-free-plan-10000-credits-no-card-20261202",
+  "title": "Diffbot：官方 Free 档每月 10,000 credits，免绑卡（按量额度，不是单价免费）",
+  "platform": "Diffbot",
+  "product": "Diffbot Free plan (Extract / NLP / Knowledge Graph / Web Search)",
+  "model": "Diffbot Natural Language / Extract APIs",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://www.diffbot.com/pricing",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验 Diffbot 官方定价页 https://www.diffbot.com/pricing 、官方注册页 https://app.diffbot.com/get-started/ 、官方鉴权文档 https://www.diffbot.com/docs/authentication 、官方额度文档 https://www.diffbot.com/docs/credits 、官方限速文档 https://www.diffbot.com/docs/rate-limits 、官方 Natural Language 文档 https://www.diffbot.com/docs/natural-language/process-text ，以及官方文档导言 https://www.diffbot.com/docs/ 。",
+  "summary": "Diffbot 官方定价页本轮核验：Free 档 $0 / mo，对照表写 “Kick the tires on every API. 10,000 credits / month All four APIs included No credit card required”。FAQ 写 “Do I need a credit card to sign up for the free plan? No. Signing up for the Free plan doesn’t require a credit card; you only add payment details when you upgrade.” 官方注册页同样写 “Your free plan includes 10,000 credits per month” 与 “No credit card required.”，表单为邮箱与密码（另有姓名、角色与用途），未见信用卡字段。注册页后续步骤另有 “Unfortunately, you've reached the limits of our trial.” 文案，但官方定价页仍把 Free 写成常设 $0 / mo 方案。定价页计算器可显示 9,500 credits 的示例工作负载，官方额度仍是每月 10,000 credits。官方额度文档写 “Credit allotment for non-enterprise plans are refreshed monthly and do not rollover.” 这是按官方额度表从每月 10,000 credits 里扣减的按量额度，不是单价免费。官方 FAQ 写 Free 档在用尽 10,000 credits 或触发限速时返回 429 Quota Exceeded，额度在每个 billing period 初重置。官方限速表对 Free 另写 All APIs 每分钟 5 次、Extract 每月 10,000 次、Natural Language 每月 500 次、DQL 与 Enhance 每月各 400 entities；Crawl / Bulk Extract 在 Free 为 n/a。官方鉴权文档写 “Supply your Diffbot API token to the token parameter of any request.” 调用须带 token 查询参数；官方示例包括 GET https://api.diffbot.com/v3/analyze?token=… 、POST https://kg.diffbot.com/kg/v3/enhance?token=… 、POST https://nl.diffbot.com/v1/?token=… 。这是官方同一套 Free 托管 API 额度，不要按 Extract / NLP / Knowledge Graph / Web Search 拆成多条。不要把 Startup $299 / Plus $899 / Enterprise，或 “Diffbot for Students” 学术档写成新条。官方额度文档另有付费档超额按单价出账的一般性表述，与 Free 档 FAQ 的 429 不同，本条只采用官方对 Free 档的说明。本轮未代注册。",
+  "free_terms": "入口：https://www.diffbot.com/pricing 。在 https://app.diffbot.com/get-started/ 注册（官方写 No credit card required；官方条款与对照表均写 Free 档免绑卡，仅在升级时才添加支付信息）。到 Dashboard 取 token，把 token 作为查询参数调用官方接口，例如 GET https://api.diffbot.com/v3/analyze 、POST https://nl.diffbot.com/v1/ 、POST https://kg.diffbot.com/kg/v3/enhance 。限额：官方 Free 档每月 10,000 credits（按量扣减，不是单价免费；官方写每月刷新、不结转）。官方限速：全 API 每分钟 5 次；Extract 每月 10,000 次；Natural Language 每月 500 次；DQL 与 Enhance 每月各 400 entities。官方写 Free 档用尽额度或触发限速时返回 429 Quota Exceeded。不要臆造 402。若注册或创建 token 时被要求绑卡或自动续费，请停止。不要为提额去开通 Startup / Plus 等付费计划，除非你自己决定付费。",
+  "claim_steps": [
+    "打开 https://www.diffbot.com/pricing 确认 Free 档仍为 $0 / mo、每月 10,000 credits，且对照表与 FAQ 仍写免绑卡",
+    "在 https://app.diffbot.com/get-started/ 用邮箱与密码注册；官方写 No credit card required。若流程要求绑卡或自动续费，立即停止",
+    "在 Diffbot Dashboard 取出 token，以查询参数 token 调用官方接口，例如 GET https://api.diffbot.com/v3/analyze 、POST https://nl.diffbot.com/v1/ ，不要按产品拆成多条",
+    "官方 Free 档每月 10,000 credits，用尽或超限官方写返回 429 Quota Exceeded。这是按量额度，不是单价免费。不要为提额去开通付费计划，除非你自己决定付费"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方定价页",
+      "detail": "确认 Free 档仍为 $0 / mo、每月 10,000 credits，对照表写 No credit card required，并分清与 Startup / Plus / Enterprise 及 Students 学术档的区别。",
+      "url": "https://www.diffbot.com/pricing"
+    },
+    {
+      "step": "注册免费账户",
+      "detail": "官方注册页写 Your free plan includes 10,000 credits per month，以及 No credit card required。若出现绑卡或自动续费，不要继续。",
+      "url": "https://app.diffbot.com/get-started/"
+    },
+    {
+      "step": "按官方接口调用",
+      "detail": "鉴权用查询参数 token。官方示例包括 GET https://api.diffbot.com/v3/analyze 、POST https://nl.diffbot.com/v1/ 、POST https://kg.diffbot.com/kg/v3/enhance 。同一 Free 额度不要按 API 拆条。",
+      "url": "https://www.diffbot.com/docs/authentication"
+    },
+    {
+      "step": "注意额度、限速与 429",
+      "detail": "每月 10,000 credits 按量扣减、不结转，不是单价免费。官方 Free 限速为每分钟 5 次，并对 Extract / NLP / DQL / Enhance 另有月度上限。用尽或超限官方写 429 Quota Exceeded，不要臆造 402。",
+      "url": "https://www.diffbot.com/docs/credits"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Diffbot 定价页",
+      "action_url": "https://www.diffbot.com/pricing"
+    },
+    {
+      "name": "Diffbot 注册",
+      "action_url": "https://app.diffbot.com/get-started/"
+    },
+    {
+      "name": "Diffbot 鉴权文档",
+      "action_url": "https://www.diffbot.com/docs/authentication"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Diffbot Natural Language API（官方 Free 档同一额度）",
+      "action_url": "https://www.diffbot.com/docs/natural-language/process-text"
+    },
+    {
+      "name": "Diffbot Extract API（官方 Free 档同一额度）",
+      "action_url": "https://www.diffbot.com/docs/authentication"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方写 Free 档 $0、每月 10,000 credits、No credit card required；登录/注册需要本人在场，本轮不能代填凭据，也未代注册。这是按量额度，不是单价免费。不要为提额去开通付费计划。",
+    "at": "2026-12-02T08:28:00+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T08:28:00+08:00"
+}

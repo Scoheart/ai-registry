@@ -1,0 +1,72 @@
+{
+  "id": "trustedrouter-1m-free-tokens-deepseek-20261013",
+  "title": "TrustedRouter：新用户 100 万免费 token（DeepSeek 等，无需绑卡）",
+  "model": "DeepSeek 等（数百路由，OpenAI 兼容）",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://x.com/TrustedRouter/status/2109767398194917522",
+  "summary": "TrustedRouter 是隐私优先的 OpenAI 兼容 AI 网关（base_url https://api.trustedrouter.com/v1），官网写明无需信用卡、新用户起步。目录含数百模型路由，支持零保留/机密计算等隐私标签，可从 OpenRouter 改一行 base_url 迁移。新用户约 1M 免费 token；用完后按量付费；文档称可接 Codex、Claude Code、Cursor 等；免费额度用完后按量计费（约供应商成本 +5.5%）。无需绑卡。",
+  "source": "TrustedRouter",
+  "collected_at": "2026-10-13T06:46:23+08:00",
+  "expired": false,
+  "source_post_id": "2109767398194917522",
+  "product": "TrustedRouter",
+  "providers": [
+    {
+      "name": "TrustedRouter",
+      "action_url": "https://trustedrouter.com/"
+    },
+    {
+      "name": "TrustedRouter Docs",
+      "action_url": "https://trustedrouter.com/docs"
+    }
+  ],
+  "agents": [
+    {
+      "name": "Cline",
+      "action_url": "https://marketplace.visualstudio.com/items?itemName=saoudrizwan.claude-dev"
+    },
+    {
+      "name": "OpenCode",
+      "action_url": "https://opencode.ai/"
+    }
+  ],
+  "models": [
+    {
+      "name": "DeepSeek（TrustedRouter 路由页）",
+      "action_url": "https://trustedrouter.com/providers/deepseek"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "platform": "TrustedRouter",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "打开该平台的官网、控制台或文档中给出的注册页。可用的官方入口包括：TrustedRouter：https://trustedrouter.com/。TrustedRouter Docs：https://trustedrouter.com/docs",
+      "url": "https://trustedrouter.com/"
+    },
+    {
+      "step": "登录或注册",
+      "detail": "打开登录或注册页，优先点「Continue with Google / 使用 Google 登录」。没有谷歌按钮时，再用邮箱注册（推荐 Gmail），然后到邮箱查收验证邮件或验证码。不要勾选不必要的营销订阅。遇到手机验证、绑卡、实名或人机验证且无法继续时，请自行在该页完成，不要寻找绕过方法",
+      "url": "https://trustedrouter.com/"
+    },
+    {
+      "step": "领取额度或创建 API Key",
+      "detail": "新用户约 1M 免费 token。无需绑卡。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+    },
+    {
+      "step": "建议的密钥设置",
+      "detail": "能设过期时间就选大约一周，能设额度上限就设较低上限。若页面只有「永久」或没有限额选项，按实际界面创建，并尽快把密钥放到安全的地方，而不是聊天记录里"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "回到控制台查看免费额度、余额、模型列表或订单/密钥列表，确认对应项目已经出现。如果是 API，把密钥放到环境变量里，按官方文档发一条最小请求。能正常返回即表示领取成功"
+    }
+  ]
+}

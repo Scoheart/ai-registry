@@ -1,0 +1,81 @@
+{
+  "id": "pruna-build-program-20-300usd-credits-20261112",
+  "title": "Pruna Build Program：绑定账单信息先得 $20，用完解锁 $300 免费额度，按用量最多累计 $3,900",
+  "platform": "Pruna AI",
+  "product": "Pruna API（P-Models 图像 / 视频等高性能模型）",
+  "model": "Pruna P-Models",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://www.pruna.ai/blog/pruna-build-program",
+  "source": "Pruna AI 官方博客《Introducing the Pruna Build Program》（11/12 00:10 北京抓取）、Pruna 官方 LinkedIn；据 X 上的报道（@PrunaAI 11/12 00:06 北京）",
+  "summary": "Pruna AI 是一家做模型压缩加速的公司，提供更快更便宜的图像、视频等生成模型 API（P-Models）。它的 Build Program 分阶段送额度：Stage 0 填写账单信息加入后得 $20 免费额度；用完这 $20 即进入 Stage 1，获得 $300 免费额度（自助）；之后 60 天内实际消费 $900 解锁 Stage 2 再加 $900，90 天内再消费 $2,700 解锁 Stage 3 再加 $2,700，最多累计 $3,900，后两档附私聊群、优先支持和曝光机会。面向在做真实 AI 产品（SaaS、API、基础设施等）的团队，不要求注册公司。限制：官方称会审查用量是否符合计划用途，申请每月第三周集中审核；后两档要求真实付费消费，对个人白嫖意义主要在 $20 + $300。门槛：加入时必须提供账单信息（绑卡），需填写申请。",
+  "claim_steps": [
+    "打开 Pruna Build Program 页面，点「Apply in 2 minutes」填写申请",
+    "在 Pruna Dashboard 注册登录并填写账单信息，领取 Stage 0 的 $20",
+    "用完 $20 后自动进入 Stage 1，获得 $300 额度",
+    "在 Dashboard 创建 API Key，按 Pruna API 文档调用模型"
+  ],
+  "claim_guide": [
+    {
+      "step": "阅读计划说明",
+      "detail": "打开 Pruna Build Program 官方博客，了解各阶段解锁条件",
+      "url": "https://www.pruna.ai/blog/pruna-build-program",
+      "note": ""
+    },
+    {
+      "step": "提交申请",
+      "detail": "在页面点「Apply in 2 minutes」，填写团队与产品信息",
+      "url": "https://www.pruna.ai/blog/pruna-build-program",
+      "note": "每月第三周集中审核"
+    },
+    {
+      "step": "注册 Dashboard",
+      "detail": "打开 Pruna Dashboard 注册登录",
+      "url": "https://dashboard.pruna.ai/login",
+      "note": ""
+    },
+    {
+      "step": "填写账单信息",
+      "detail": "在 Dashboard 的账单 / Billing 处绑定付款方式，领取 Stage 0 的 $20",
+      "url": "https://dashboard.pruna.ai/login",
+      "note": "需绑卡"
+    },
+    {
+      "step": "创建 API Key 并调用",
+      "detail": "在 Dashboard 创建 API Key，按 API 文档调用 P-Models",
+      "url": "https://docs.api.pruna.ai/",
+      "note": "用完 $20 后进入 Stage 1 拿 $300"
+    },
+    {
+      "step": "控制用量",
+      "detail": "在 Dashboard 关注余额，额度用完后会按绑定的付款方式扣费",
+      "url": "https://dashboard.pruna.ai/login",
+      "note": ""
+    }
+  ],
+  "providers": [
+    {
+      "name": "Pruna API",
+      "action_url": "https://dashboard.pruna.ai/login"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "image",
+    "video"
+  ],
+  "barriers": [
+    "need_key",
+    "need_card",
+    "need_review"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-12T00:15:00+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "加入需填写申请并绑定账单信息（信用卡），只能你本人操作",
+    "at": "2026-11-12 00:15 北京"
+  }
+}

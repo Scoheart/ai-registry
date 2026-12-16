@@ -1,0 +1,63 @@
+{
+  "id": "agnes-30-flash-free-api-20261017",
+  "title": "Agnes 3.0 Flash API 当前 $0 调用（512K 上下文，兼容 OpenAI/Anthropic 接口）",
+  "model": "Agnes 3.0 Flash、Agnes 2.5 Flash",
+  "type": "API",
+  "deadline": null,
+  "url": "https://x.com/EastSavin/status/2111368756614361287",
+  "summary": "新加坡团队 Agnes AI 的 agnes-3.0-flash 托管 API 目前缓存输入、输入、输出全部 $0（刊例价 $0.05/$0.15 每百万 tokens），agnes-2.5-flash 同样免费，官方定价页没写截止时间。512K 上下文、最多 65,536 输出 tokens，支持 Chat Completions、Responses、Anthropic Messages 三种接口。限速以账号 Key 为准（帖子称 20 次/分钟）。门槛：发帖人称邮箱或 GitHub 注册即可建 Key、无需绑卡、免费 Key 限 20 次/分钟（这几点官方文档未写明，以账号内显示为准）。",
+  "source": "x.com/EastSavin；官方定价见 wiki.agnes-ai.com",
+  "collected_at": "2026-10-17T16:50:00+08:00",
+  "expired": false,
+  "source_post_id": "2111368756614361287",
+  "product": "Agnes AI API",
+  "post_time_bj": "2026-10-17T16:08:33+08:00",
+  "providers": [
+    {
+      "name": "Agnes AI",
+      "action_url": "https://platform.agnes-ai.com/"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Agnes 3.0 Flash",
+      "action_url": "https://wiki.agnes-ai.com/en/docs/agnes-30-flash"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "platform": "Agnes AI",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "打开该平台的官网、控制台或文档中给出的注册页。可用的官方入口包括：Agnes AI：https://platform.agnes-ai.com/",
+      "url": "https://platform.agnes-ai.com/"
+    },
+    {
+      "step": "登录或注册",
+      "detail": "打开登录或注册页，优先点「Continue with Google / 使用 Google 登录」。没有谷歌按钮时，再用邮箱注册（推荐 Gmail），然后到邮箱查收验证邮件或验证码。不要勾选不必要的营销订阅。遇到手机验证、绑卡、实名或人机验证且无法继续时，请自行在该页完成，不要寻找绕过方法",
+      "url": "https://platform.agnes-ai.com/"
+    },
+    {
+      "step": "领取额度或创建 API Key",
+      "detail": "若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+    },
+    {
+      "step": "建议的密钥设置",
+      "detail": "能设过期时间就选大约一周，能设额度上限就设较低上限。若页面只有「永久」或没有限额选项，按实际界面创建，并尽快把密钥放到安全的地方，而不是聊天记录里"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "回到控制台查看免费额度、余额、模型列表或订单/密钥列表，确认对应项目已经出现。如果是 API，把密钥放到环境变量里，按官方文档发一条最小请求。能正常返回即表示领取成功"
+    }
+  ],
+  "claim_steps": [
+    "接口地址 https://apihub.agnes-ai.com/v1"
+  ]
+}

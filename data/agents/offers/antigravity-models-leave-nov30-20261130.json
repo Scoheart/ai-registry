@@ -1,0 +1,57 @@
+{
+  "id": "antigravity-models-leave-nov30-20261130",
+  "title": "已结束：Google Antigravity：11/30 下架已在官方模型页落实（Claude 4.6 与 GPT-OSS-120b 已从表中消失，Argon / 3.8 Flash 仅企业档；Hydrogen 仍为免费档默认）",
+  "platform": "Google Antigravity",
+  "product": "Antigravity",
+  "model": "Gemini 4 Hydrogen（下架后免费档仅明确保留此项）",
+  "type": "官方变更",
+  "deadline": "2026-11-30T23:59:59+08:00",
+  "url": "https://antigravity.google/docs/models/",
+  "source": "Google Antigravity 官方模型页 antigravity.google/docs/models/（2026-12-01 核验）",
+  "summary": "这是官方下架说明的结果更新，不是新的免费赠额。本轮打开官方模型页时，此前将于 2026 年 11 月 30 日移除的脚注已不在页面上。GPT-OSS-120b、Claude Sonnet 4.6、Claude Opus 4.6 在本页已检索不到。Gemini 4 Argon 与 Gemini 3.8 Flash 仍出现在可用性表中，但 Free、Plus、Pro、Ultra 列均不可用，仅 Enterprise 可用。Gemini 4 Hydrogen 官方仍写在所有方案可用，并仍是 Free、Google AI Plus 以及标准 Google AI Pro 试用账号的默认模型。官方另写 Gemini 4 Neon 不在 Free 和 Plus 提供。本页未宣布免费档用量数字同时改变，也未新写免费档必须绑卡。原下架说明未写精确时刻与时区；按原条目截止 2026-11-30T23:59:59+08:00 已过，现将本条标为结束。",
+  "claim_steps": [
+    "打开 https://antigravity.google/docs/models/ 查看当前模型表和脚注是否仍写 11 月 30 日下架",
+    "若你在免费档或 Google AI Plus 使用 Claude 4.6、Gemini 3.8 Flash 或 GPT-OSS-120b，请先自行改选仍保留的 Gemini 4 Hydrogen，以免任务中途找不到模型",
+    "不要为保留这些即将下架的模型去开通 Google AI Pro / Ultra"
+  ],
+  "claim_guide": [
+    {
+      "step": "查看官方模型页",
+      "detail": "以脚注和正文的 11 月 30 日下架说明为准，未写时刻与时区。",
+      "url": "https://antigravity.google/docs/models/"
+    },
+    {
+      "step": "免费档改选 Hydrogen",
+      "detail": "下架后免费档官方表中仅明确保留 Gemini 4 Hydrogen。",
+      "note": "不要为此开通付费方案。"
+    }
+  ],
+  "providers": [],
+  "agents": [
+    {
+      "name": "Google Antigravity",
+      "action_url": "https://antigravity.google/docs/models/"
+    }
+  ],
+  "models": [
+    {
+      "name": "Gemini 4 Hydrogen",
+      "action_url": "https://antigravity.google/docs/models/"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "agent"
+  ],
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "agents",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "这是官方下架说明，不是新赠额。本轮未登录 Antigravity 查看模型选择器是否已实际移除。",
+    "at": "2026-11-30T23:59:57+08:00"
+  },
+  "expired": true,
+  "collected_at": "2026-11-30T23:59:57+08:00"
+}

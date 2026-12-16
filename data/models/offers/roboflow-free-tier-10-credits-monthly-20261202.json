@@ -1,0 +1,75 @@
+{
+  "id": "roboflow-free-tier-10-credits-monthly-20261202",
+  "title": "Roboflow：Free 档每月 10 credits 托管推理 API，官方写免绑卡",
+  "platform": "Roboflow",
+  "product": "Roboflow Serverless Cloud API",
+  "model": "官方 Serverless 目录中的模型（定价页列出 RF-DETR / YOLO26 / YOLOv8 Nano、SAM 3、Qwen3-VL 等；model_id 以官方文档为准，不要自行编造）",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://roboflow.com/pricing",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验 Roboflow 官方定价页 https://roboflow.com/pricing 、官方 Serverless Cloud API 文档 https://docs.roboflow.com/deployment/roboflow-cloud/serverless-api.md 与用量计价 https://docs.roboflow.com/deployment/roboflow-cloud/serverless-api/model-pricing.md。",
+  "summary": "Roboflow 官方定价 FAQ 写明：Free Tier 为 $0，每月包含 10 credits，「does not require a credit card」，只有购买 credit pack 或预付额度时才会收费。对照表把 Serverless Hosted API（文档现称 Serverless Cloud API）列为包含项。托管推理按官方模型价目扣 credits，例如检测类 Nano 档为每 1,000 张图 0.125 credits（即每张 0.000125 credits）；定价页营销句「约 80,000 次推理」按最便宜档估算，实际次数随模型而变，不要当成所有模型的固定张数。可直接调用的官方端点基址为 https://serverless.roboflow.com ，SDK 示例 InferenceHTTPClient(api_url=\"https://serverless.roboflow.com\")，新代码推荐把 API Key 放在 Authorization: Bearer 请求头，model_id 按官方格式填写。本条只收录官方云端 Serverless API；官方写在自有硬件上跑 Inference 免费，那不属于托管 API，不要和本条混为一谈。不要为继续调用去绑定信用卡购买 credit pack。官方未公布该免费档结束日期。",
+  "free_terms": "入口：https://roboflow.com/pricing 。官方 Free Tier $0，每月 10 credits，FAQ 写明不需要信用卡。托管推理走 https://serverless.roboflow.com ，按官方 Serverless 价目扣 credits。截止：官方未公布。若注册时被要求绑卡或购买 credit pack，请停止。",
+  "claim_steps": [
+    "打开 https://roboflow.com/pricing ，核对 Free Tier 仍为 $0、每月 10 credits，FAQ 仍写「The Free Tier is $0 and does not require a credit card」",
+    "通过定价页 Start for Free 注册 Roboflow 工作区并创建 API Key。官方写免绑卡；若流程要求绑卡、购买 credit pack 或开通按需额度，立即停止",
+    "把推理请求发到官方 Serverless Cloud API 基址 https://serverless.roboflow.com ，API Key 用 Authorization: Bearer（文档推荐 header 传输）。model_id 从官方文档或控制台复制，不要自行编造。查阅 https://docs.roboflow.com/deployment/roboflow-cloud/serverless-api/model-pricing.md 了解每张图消耗的 credits",
+    "10 credits 用尽即停，等到下个计费周期重置。不要为继续调用去买 credit pack。自有硬件部署虽然官方写免费，但不构成本条的托管 API。改价以定价页为准"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方定价页",
+      "detail": "确认 Free Tier 仍是 $0、每月 10 credits，且 FAQ 写明不需要信用卡。",
+      "url": "https://roboflow.com/pricing"
+    },
+    {
+      "step": "注册并创建 Key",
+      "detail": "创建工作区与 API Key。若要求绑卡或购买额度，不要继续。",
+      "url": "https://roboflow.com/pricing",
+      "note": "若出现绑卡或自动扣费，不要继续。"
+    },
+    {
+      "step": "调用官方 Serverless Cloud API",
+      "detail": "基址 https://serverless.roboflow.com ，Key 放在 Authorization: Bearer，model_id 以官方文档为准。",
+      "url": "https://docs.roboflow.com/deployment/roboflow-cloud/serverless-api.md"
+    },
+    {
+      "step": "按官方价目控制用量",
+      "detail": "credits 按模型计价，用尽即停，不要为超额去买 credit pack。",
+      "url": "https://docs.roboflow.com/deployment/roboflow-cloud/serverless-api/model-pricing.md"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Roboflow 定价页",
+      "action_url": "https://roboflow.com/pricing"
+    },
+    {
+      "name": "Serverless Cloud API 文档",
+      "action_url": "https://docs.roboflow.com/deployment/roboflow-cloud/serverless-api.md"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Roboflow Serverless Cloud API",
+      "action_url": "https://docs.roboflow.com/deployment/roboflow-cloud/serverless-api.md"
+    }
+  ],
+  "scenes": [
+    "multimodal"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方 Free Tier 可自助注册，FAQ 写明免绑卡；登录/注册需要本人在场，本轮不能代填凭据，也未代注册。不要为超额去购买 credit pack。",
+    "at": "2026-12-02T02:58:40+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T02:58:40+08:00"
+}

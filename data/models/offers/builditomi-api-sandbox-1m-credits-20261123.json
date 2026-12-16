@@ -1,0 +1,59 @@
+{
+  "id": "builditomi-api-sandbox-1m-credits-20261123",
+  "title": "BuildItOmi API Sandbox：每账号一次 100 万 credits（免绑卡，用尽 HTTP 402 硬停）",
+  "platform": "BuildItOmi API",
+  "product": "BuildItOmi API Sandbox",
+  "model": "",
+  "type": "API 赠金",
+  "deadline": null,
+  "url": "https://api.builditomi.com/pricing",
+  "source": "BuildItOmi API 官方定价页（本轮核验）",
+  "summary": "据 BuildItOmi API 官方定价页：Sandbox 档 $0 forever，无需绑卡，每个账号一次 10,00,000 credits（页上即 100 万，约 1,000 次调用），1 把 API key，每 key 每分钟最多 10 次、每天 1,000 次调用。用尽后请求返回 HTTP 402，官方写明不会在套餐之外自动扣费；可另买不过期的积分包，但不是领取本赠额的前提。这是应用构建 / AI gateway API 的免费沙箱，不是聊天模型广场。与同公司 Omi CLI 的免费档是分开的产品和额度。官方未写活动截止日，更像常驻免费档，本轮为漏收录入。",
+  "claim_steps": [
+    "打开 https://api.builditomi.com/pricing 确认 Sandbox 条款",
+    "在页上点 Get a free key 或打开 https://api.builditomi.com/keys 注册（不要选付费套餐或购买积分包）",
+    "创建 API key 后按 Quickstart 调用；用尽会返回 402"
+  ],
+  "claim_guide": [
+    {
+      "step": "阅读 API 定价页",
+      "detail": "确认 Sandbox 免绑卡、一次 100 万 credits、用尽 402、不会自动扣费。",
+      "url": "https://api.builditomi.com/pricing"
+    },
+    {
+      "step": "领取免费 key",
+      "detail": "在定价页点 Get a free key，或打开钥匙页注册/登录。",
+      "url": "https://api.builditomi.com/keys"
+    },
+    {
+      "step": "不要开通付费项",
+      "detail": "不要选 Starter/Pro/Scale，也不要购买 credit pack。"
+    },
+    {
+      "step": "按 Quickstart 调用",
+      "detail": "用控制台 key 按官方 Quickstart 调用接口。",
+      "url": "https://api.builditomi.com/quickstart",
+      "note": "若能给 key 设额度上限或过期时间，尽量设较小上限和约 7 天过期。"
+    }
+  ],
+  "providers": [
+    {
+      "name": "BuildItOmi API",
+      "action_url": "https://api.builditomi.com/keys"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "coding"
+  ],
+  "barriers": [],
+  "category": "providers",
+  "auto_claim": {
+    "status": "success",
+    "note": "2026-11-23 01:03 北京已用 bot inbox 完成邮箱验证并登录。控制台 https://api.builditomi.com/keys 显示 API sandbox、1,000,000 free sandbox credits left（总量 100 万，pack credits 0，近 14 天 spent 0）。未填支付方式、未买套餐或积分包。控制台未显示到期日，也未显示支付方式或自动充值状态。API keys 仍为 0 of 1，尚未创建 key；完整 key 不要写入聊天。",
+    "at": "2026-11-24T00:19:26+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-11-23T00:25:01+08:00"
+}

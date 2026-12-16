@@ -1,0 +1,64 @@
+{
+  "id": "heygen-voice-turbo-free-3-generations-20261201",
+  "title": "HeyGen Voice Turbo Free：每个 standard direct API workspace 共 3 次免费生成（官方已去掉 11/30 限期）",
+  "platform": "HeyGen",
+  "product": "HeyGen Voice Turbo Free",
+  "model": "heygen-voice-1-turbo-free",
+  "type": "免费体验",
+  "deadline": null,
+  "url": "https://developers.heygen.com/docs/models/heygen-voice.md",
+  "source": "HeyGen 官方开发者文档 https://developers.heygen.com/docs/models/heygen-voice.md 与语音文档（本轮 2026-12-01 21:00 核验）",
+  "summary": "据 HeyGen 官方开发者文档本轮核验：原「HeyGen Voice Turbo Free 免费到 2026 年 11 月 30 日」的表述已从文档删除，改为 Turbo Free includes 3 free generations for each standard direct API workspace，模型 ID 为 heygen-voice-1-turbo-free；3 次用完后改用 heygen-voice-1-turbo。文档写 Turbo Free requests have no charge，超额返回 insufficient_credit。这是额度缩为每工作区 3 次的常设体验，不是重新开放无限期免费，也不应把已结束的 11/30 限时条重新打开。博客相对下午扫描未再改，仍可见 First 3 generations free / $0 for 3 generations / No credit card 等表述。须注册并创建 API Key。不要订阅付费档，也不要为继续使用去改调付费模型。",
+  "claim_steps": [
+    "打开 https://developers.heygen.com/docs/models/heygen-voice.md 确认仍写每 workspace 3 次免费生成",
+    "注册或登录 HeyGen 开发者账号，在控制台创建 API Key",
+    "调用模型 heygen-voice-1-turbo-free；不要改用 heygen-voice-1-turbo 或 heygen-voice-1 来「续用」",
+    "若要求绑卡、订阅或购买 Professional Clone slot，立即停止"
+  ],
+  "claim_guide": [
+    {
+      "step": "阅读官方文档",
+      "detail": "确认 Turbo Free 仍是每个 standard direct API workspace 共 3 次，模型名为 heygen-voice-1-turbo-free。",
+      "url": "https://developers.heygen.com/docs/models/heygen-voice.md"
+    },
+    {
+      "step": "注册并创建 API Key",
+      "detail": "登录 HeyGen 开发者控制台创建 Key。能设额度上限就设较低上限。密钥使用 X-Api-Key，不要发到聊天或网页里。",
+      "url": "https://developers.heygen.com/docs/voices/heygen-voice-speech"
+    },
+    {
+      "step": "调用免费模型名",
+      "detail": "使用 heygen-voice-1-turbo-free。文档写这 3 次请求 no charge，超额返回 insufficient_credit。",
+      "note": "不要改用 heygen-voice-1-turbo 或付费模型继续生成。"
+    },
+    {
+      "step": "不要开通付费能力",
+      "detail": "若页面引导订阅、绑卡或购买 Professional Clone slot，立即停止。"
+    }
+  ],
+  "providers": [
+    {
+      "name": "HeyGen",
+      "action_url": "https://developers.heygen.com/docs/models/heygen-voice.md"
+    }
+  ],
+  "agents": [],
+  "models": [
+    "heygen-voice-1-turbo-free"
+  ],
+  "scenes": [
+    "api",
+    "tts"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方现写每 workspace 3 次免费生成，但注册和建 key 需要本人在场，本轮不能安全代填凭据，未代领取。不要改用付费模型或订阅档。",
+    "at": "2026-12-01T21:12:20+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-01T21:12:20+08:00"
+}

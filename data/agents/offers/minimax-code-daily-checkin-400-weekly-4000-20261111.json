@@ -1,0 +1,65 @@
+{
+  "id": "minimax-code-daily-checkin-400-weekly-4000-20261111",
+  "title": "MiniMax Code 每日签到：每天 400 积分，连签第 4、7 天各 1000，一周 4000（30 天有效）",
+  "platform": "MiniMax",
+  "product": "MiniMax Code 每日签到",
+  "model": "MiniMax Code 内文本 / 多模态模型",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://agent.minimax.cn/docs/code/account/usage",
+  "source": "MiniMax Code 官方文档《M Plan 与积分》（11/11 21:00 北京抓取）；FreeEgg 赛博鸡蛋收录；据 X 上的报道（@xiao_wang24004 11/11 羊毛日报）",
+  "summary": "MiniMax Code 官方文档写明：打开 MiniMax Code 完成每日签到即可领积分，每天 400 积分，连续签到第 4 天、第 7 天单日加码到 1000 积分，签满一周共 4000 积分；签到积分可累计，到账起 30 天内有效。积分可在 MiniMax Code 产品内调用文本和多模态模型。限制：只能在 MiniMax Code 里用，不是 API 额度；据 X 上的报道仅电脑端可签到。门槛：需登录 MiniMax 账号（国内版通常手机号）。和 10 月 24 日那次限时签到加码不同，这是常驻签到。",
+  "claim_steps": [
+    "打开 MiniMax Code 电脑端并登录",
+    "进入设置 → 用量页",
+    "点每日签到领取积分"
+  ],
+  "claim_guide": [
+    {
+      "step": "下载登录",
+      "detail": "下载 MiniMax Code 电脑端并登录 MiniMax 账号",
+      "url": "https://agent.minimaxi.com/download",
+      "note": ""
+    },
+    {
+      "step": "进入用量页",
+      "detail": "打开设置里的「用量」页面，查看套餐、积分余额",
+      "url": "https://agent.minimax.cn/docs/code/account/usage",
+      "note": ""
+    },
+    {
+      "step": "每日签到",
+      "detail": "在用量页完成每日签到，每天 400 积分，第 4、7 天各 1000",
+      "url": "https://agent.minimax.cn/docs/code/account/usage",
+      "note": "断签会影响加码"
+    },
+    {
+      "step": "使用积分",
+      "detail": "在 MiniMax Code 里调用模型时自动扣积分，注意 30 天有效期",
+      "url": "https://agent.minimax.cn/docs/code/account/usage",
+      "note": ""
+    }
+  ],
+  "providers": [],
+  "agents": [
+    {
+      "name": "MiniMax Code",
+      "action_url": "https://agent.minimaxi.com/download"
+    }
+  ],
+  "models": [],
+  "scenes": [
+    "coding"
+  ],
+  "barriers": [
+    "need_client"
+  ],
+  "category": "agents",
+  "collected_at": "2026-11-11T21:20:00+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "需要在你电脑上的 MiniMax Code 客户端里每天签到，无法远程代领",
+    "at": "2026-11-11 21:20 北京"
+  }
+}

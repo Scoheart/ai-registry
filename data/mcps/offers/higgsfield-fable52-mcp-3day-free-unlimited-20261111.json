@@ -1,0 +1,68 @@
+{
+  "id": "higgsfield-fable52-mcp-3day-free-unlimited-20261111",
+  "title": "Higgsfield MCP × Claude Fable 5.2：新用户 3 天免费无限量生成（图像 / 视频前沿模型，通过 Claude 连接器）",
+  "platform": "Higgsfield",
+  "product": "Higgsfield MCP",
+  "model": "Higgsfield 上的图像 / 视频模型（Seedream 5.5 等）",
+  "type": "限时",
+  "deadline": null,
+  "url": "https://higgsfield.ai/mcp",
+  "source": "Higgsfield 官网首页与 MCP 页（11/11 21:05 北京抓取）；据 X 上的报道（@higgsfield 官推 11/10 04:06 北京，及 @bokilapgtk 11/11）",
+  "summary": "AI 视频 / 图像平台 Higgsfield 配合 Anthropic 新模型 Claude Fable 5.2 发布，推出「Fable 5.2 × Higgsfield MCP」活动。官网首页写明：新用户通过 Claude MCP 可在前沿模型上无限量生成。据 X 上的报道，Higgsfield 官方称在 Higgsfield MCP 里开 3 天免费试用，期间所有顶级视频和图像模型免费、不限量。用法是把 Higgsfield 作为连接器加到 Claude（也支持 ChatGPT 等），让 Claude 指挥生成。限制：只限新用户，3 天试用，官方标注「限时活动、以条款为准」，未公布具体截止日；试用到期后是否自动转付费、是否需绑卡官方页没写清，开通前看清条款；需要有 Claude 账号来连接 MCP。",
+  "claim_steps": [
+    "打开 Higgsfield MCP 页面，选择 Connect to Claude",
+    "在 Claude 里添加 Higgsfield 连接器并登录 / 注册 Higgsfield",
+    "按提示开通 3 天免费试用",
+    "在 Claude 里让 Fable 5.2 调用 Higgsfield 生成图像或视频"
+  ],
+  "claim_guide": [
+    {
+      "step": "打开 MCP 页",
+      "detail": "访问 Higgsfield MCP 页面，查看「How to connect」",
+      "url": "https://higgsfield.ai/mcp",
+      "note": ""
+    },
+    {
+      "step": "连接 Claude",
+      "detail": "点 Connect to Claude，按说明在 Claude 的设置 → 连接器里添加 Higgsfield",
+      "url": "https://higgsfield.ai/mcp",
+      "note": "需要 Claude 账号"
+    },
+    {
+      "step": "注册 Higgsfield",
+      "detail": "授权时注册或登录 Higgsfield 账号（新用户才有试用）",
+      "url": "https://higgsfield.ai/",
+      "note": "看清试用到期后是否自动扣费"
+    },
+    {
+      "step": "开始生成",
+      "detail": "在 Claude 里选 Fable 5.2，让它调用 Higgsfield 生成图像或视频",
+      "url": "https://higgsfield.ai/mcp",
+      "note": "3 天后结束"
+    }
+  ],
+  "providers": [],
+  "agents": [
+    {
+      "name": "Higgsfield MCP",
+      "action_url": "https://higgsfield.ai/mcp"
+    }
+  ],
+  "models": [],
+  "scenes": [
+    "image",
+    "video"
+  ],
+  "barriers": [
+    "new_user_only"
+  ],
+  "category": "agents",
+  "collected_at": "2026-11-11T21:20:00+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "需要把 Higgsfield 连接器加到你本人的 Claude 账号里并开通 3 天试用，试用条款可能涉及绑卡，需你本人决定",
+    "at": "2026-11-11 21:20 北京"
+  },
+  "section": "agent"
+}

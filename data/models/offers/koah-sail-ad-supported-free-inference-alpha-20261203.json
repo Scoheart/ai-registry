@@ -1,0 +1,103 @@
+{
+  "id": "koah-sail-ad-supported-free-inference-alpha-20261203",
+  "title": "Koah × Sail Research：广告补贴免费推理 Alpha（申请制，面向美国消费级 AI 产品）",
+  "platform": "Koah",
+  "product": "Koah Free Inference（Sail 托管）",
+  "model": "sail/*-free（GLM-5.3 / Flash、DeepSeek V4.1 Flash 1017、DeepSeek V4 Flash 0731、Gemma 4 31B/12B、Qwen3.6-35B-A3B 等，目录可能变化）",
+  "type": "申请制免费",
+  "deadline": null,
+  "url": "https://www.koahlabs.com/blog/free-inference",
+  "source": "Koah 官方博客 https://www.koahlabs.com/blog/free-inference（文内日期 December 3, 2026）；Sail Research 官方博客 https://www.sailresearch.com/blog/frontier-intelligence-for-everyone（Dec 03 2026）；模型与限速文档 https://docs.koahlabs.com/inference/models 、https://docs.koahlabs.com/inference/limits ；GlobeNewswire 通稿时间戳 2026-12-03T14:00:00Z（北京 22:00）",
+  "summary": "据 Koah 与 Sail Research 官方博客（均标 2026-12-03）及 GlobeNewswire 通稿（2026-12-03T14:00:00Z，合北京 22:00）核验：双方开放广告补贴免费推理的 Alpha 申请。获批后可通过 Sail 提供的 OpenAI / Anthropic 兼容托管接口调用若干开源模型，输入与输出官方标为 Free，由应用内展示的、带 Sponsored 标注的原生广告收入覆盖合格推理费用。官方模型文档列出 sail/GLM-5.3-free、sail/GLM-5.3-Flash-free、sail/DeepSeek-V4.1-Flash-1017-free、sail/DeepSeek-V4-Flash-0731-free、sail/gemma-4-31B-it-free、sail/Gemma-4-31B-IT-NVFP4-free、sail/gemma-4-12B-it-free、sail/Qwen3.6-35B-A3B-free，并写目录可能变化。这是申请制且邀请制的 Alpha：首批仅面向美国、以美国流量为主的消费级 AI 产品；编程助手不在本阶段范围；免费只覆盖用户在线上产品中的对话，不覆盖开发构建成本；须安装 Koah SDK、展示指定广告并符合内容规范。官方未公布活动截止日，也未写明绑卡或自动续费要求。Rate Limits 文档给出计划中的私有预览默认限额（Basic 120 RPM / 50 万 TPM，Pro 120 RPM / 100 万 TPM），并写明可能变更。这与账本已有的 Sail Research 每月 $5 额度（需绑卡）不是同一活动。未获批前不能调用，不能当成公开可领的赠额。",
+  "claim_steps": [
+    "阅读 https://www.koahlabs.com/blog/free-inference 与 https://www.koahlabs.com/inference，确认仍在接受 Alpha 申请且资格未改",
+    "若你的产品属于美国消费级 AI 且主要服务美国流量，通过 Koah 官网申请（本轮未定位到申请表直链；博客页有 Apply 入口，猜测路径 /inference/apply 曾返回 404）",
+    "获批后按文档安装 Koah SDK，并接入 Sail 的 OpenAI / Anthropic 兼容接口；模型名形如 sail/DeepSeek-V4.1-Flash-1017-free",
+    "在面向用户的线上产品里展示指定的 Sponsored 广告并符合内容规范，合格推理才免费"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方说明与资格",
+      "detail": "阅读 Koah 博客与产品页，确认仍是申请制 Alpha，且首批只面向美国消费级 AI 产品、以美国流量为主。编程助手本阶段不在范围内。如果你的产品不符合这些条件，不要申请。",
+      "url": "https://www.koahlabs.com/blog/free-inference"
+    },
+    {
+      "step": "通过 Koah 官网申请",
+      "detail": "官方写通过 Koah 网站申请，与工程师沟通产品、用户和广告位置。本轮未能定位到可用的申请表直链（猜测路径 /inference/apply 返回 404），请以官网当时展示的 Apply 入口为准。未获批前不能调用。",
+      "url": "https://www.koahlabs.com/inference",
+      "note": "Sail 博客亦写 initially invite-only，申请走 Koah 网站"
+    },
+    {
+      "step": "获批后接入 SDK 与推理接口",
+      "detail": "按官方文档安装 Koah SDK，并连接 Sail 提供的 OpenAI / Anthropic 兼容接口。模型 ID 使用 sail/<模型>-free，例如 sail/DeepSeek-V4.1-Flash-1017-free。完整目录以模型文档为准，可能变化。",
+      "url": "https://docs.koahlabs.com/inference/models"
+    },
+    {
+      "step": "在线上产品中展示指定广告",
+      "detail": "免费只覆盖用户在线上产品中的合格对话，不覆盖开发构建成本。须按规范展示带 Sponsored 标注的原生广告。默认预览限额见 Rate Limits 文档，官方写可能变更。不要为这条去绑卡或购买付费推理。",
+      "url": "https://docs.koahlabs.com/inference/limits"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Koah",
+      "action_url": "https://www.koahlabs.com/inference"
+    },
+    {
+      "name": "Koah 模型文档",
+      "action_url": "https://docs.koahlabs.com/inference/models"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "sail/GLM-5.3-free",
+      "action_url": "https://docs.koahlabs.com/inference/models"
+    },
+    {
+      "name": "sail/GLM-5.3-Flash-free",
+      "action_url": "https://docs.koahlabs.com/inference/models"
+    },
+    {
+      "name": "sail/DeepSeek-V4.1-Flash-1017-free",
+      "action_url": "https://docs.koahlabs.com/inference/models"
+    },
+    {
+      "name": "sail/DeepSeek-V4-Flash-0731-free",
+      "action_url": "https://docs.koahlabs.com/inference/models"
+    },
+    {
+      "name": "sail/gemma-4-31B-it-free",
+      "action_url": "https://docs.koahlabs.com/inference/models"
+    },
+    {
+      "name": "sail/Gemma-4-31B-IT-NVFP4-free",
+      "action_url": "https://docs.koahlabs.com/inference/models"
+    },
+    {
+      "name": "sail/gemma-4-12B-it-free",
+      "action_url": "https://docs.koahlabs.com/inference/models"
+    },
+    {
+      "name": "sail/Qwen3.6-35B-A3B-free",
+      "action_url": "https://docs.koahlabs.com/inference/models"
+    }
+  ],
+  "scenes": [
+    "chat"
+  ],
+  "barriers": [
+    "application",
+    "us_only"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "申请制且邀请制 Alpha，首批仅限美国消费级产品、以美国流量为主，编程助手被排除。本轮未定位到申请表直链，未代为申请。不符合资格请不要申请。",
+    "at": "2026-12-04T15:30:18+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-04T15:30:18+08:00",
+  "terms_url": "https://www.koahlabs.com/blog/free-inference",
+  "section": "provider"
+}

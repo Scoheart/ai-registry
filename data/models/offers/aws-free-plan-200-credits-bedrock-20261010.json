@@ -1,0 +1,59 @@
+{
+  "id": "aws-free-plan-200-credits-bedrock-20261010",
+  "title": "AWS Free Plan：新用户最高约 $200 积分（可用于 Bedrock 等）",
+  "model": "Amazon Bedrock 等（AWS 账单抵扣）",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://x.com/likeDesigning/status/2108822068217172434",
+  "summary": "AWS 官方 Free Plan：新客户开户即送约 $100 积分，完成关键服务探索任务可再攒约 $100，合计最高约 $200，约 6 个月内有效。入口：https://aws.amazon.com/free/。社区实测用 Budgets/Lambda/EC2/Bedrock playground/RDS 等任务攒满，积分可抵 Bedrock 等模型调用账单；注意：须保持 Free Plan、别误升 Paid；Free Plan 期间不意外扣费（除非升 Paid 或开仅付费服务）；账号到期或积分用尽后 Free Plan 会关闭；条件：新 AWS 账号；积分规则以官网为准。",
+  "source": "x @likeDesigning",
+  "collected_at": "2026-10-10T15:42:23+08:00",
+  "expired": false,
+  "source_post_id": "2108822068217172434",
+  "product": "AWS Free Plan credits",
+  "providers": [
+    {
+      "name": "AWS Free Tier",
+      "action_url": "https://aws.amazon.com/free/"
+    },
+    {
+      "name": "Amazon Bedrock",
+      "action_url": "https://console.aws.amazon.com/bedrock"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "coding",
+    "chat",
+    "image"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "platform": "AWS",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "打开该平台的官网、控制台或文档中给出的注册页。可用的官方入口包括：AWS Free Tier：https://aws.amazon.com/free/。Amazon Bedrock：https://console.aws.amazon.com/bedrock。注册/登录入口：https://aws.amazon.com/",
+      "url": "https://aws.amazon.com/free/"
+    },
+    {
+      "step": "登录或注册",
+      "detail": "先完成注册（优先 Google，其次邮箱）。该优惠通常还要绑定付款方式才能激活免费额度或 API。是否绑卡请你自己决定。绑卡前看清是否会自动扣费",
+      "url": "https://aws.amazon.com/free/"
+    },
+    {
+      "step": "领取额度或创建 API Key",
+      "detail": "新用户最高约 $200 积分（开户 $100 + 任务最多 $100），约 6 个月。可抵 Bedrock 等。须 Free Plan。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+    },
+    {
+      "step": "建议的密钥设置",
+      "detail": "能设过期时间就选大约一周，能设额度上限就设较低上限。若页面只有「永久」或没有限额选项，按实际界面创建，并尽快把密钥放到安全的地方，而不是聊天记录里"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "回到控制台查看免费额度、余额、模型列表或订单/密钥列表，确认对应项目已经出现。如果是 API，把密钥放到环境变量里，按官方文档发一条最小请求。能正常返回即表示领取成功"
+    }
+  ]
+}

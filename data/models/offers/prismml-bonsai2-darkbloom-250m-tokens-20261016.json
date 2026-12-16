@@ -1,0 +1,67 @@
+{
+  "id": "prismml-bonsai2-darkbloom-250m-tokens-20261016",
+  "title": "Darkbloom：前 100 名用户送 2.5 亿免费 token（可在线调用 Bonsai 2 9B）",
+  "model": "Ternary Bonsai 2 2B / 4B / 9B（另有既有 27B）",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://prismml.com/news/bonsai-2-family",
+  "summary": "PrismML 官方为 Bonsai 2 提供托管试用平台 Darkbloom（console.darkbloom.dev）。官方写明前 100 名用户可获 2.5 亿免费 token，可在线试用 Bonsai 2 9B；名额有限、先到先得，截止日未写死。这是托管推理额度，不是开源权重下载。注册或领取时若要求绑卡、充值或打开自动扣费，请停止。",
+  "source": "prismml.com/news/bonsai-2-family + x.com/@PrismML/status/2110823964650164348 + @MichaelWaitze/status/2110907375305863264",
+  "collected_at": "2026-10-16T10:45:00+08:00",
+  "expired": false,
+  "source_post_id": "2110907375305863264",
+  "related_post_urls": [
+    "https://x.com/PrismML/status/2110823964650164348",
+    "https://x.com/MichaelWaitze/status/2110907375305863264"
+  ],
+  "product": "Darkbloom",
+  "providers": [
+    {
+      "name": "Darkbloom 控制台",
+      "action_url": "https://console.darkbloom.dev"
+    },
+    {
+      "name": "PrismML 公告",
+      "action_url": "https://prismml.com/news/bonsai-2-family"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Bonsai 2 9B（Darkbloom 托管）",
+      "action_url": "https://console.darkbloom.dev"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat",
+    "image"
+  ],
+  "barriers": [
+    "need_key",
+    "need_client"
+  ],
+  "platform": "Darkbloom / PrismML",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "打开 Darkbloom 控制台或 PrismML 公告，确认仍写前 100 名用户可获 2.5 亿免费 token。入口：https://console.darkbloom.dev ；公告：https://prismml.com/news/bonsai-2-family。",
+      "url": "https://console.darkbloom.dev"
+    },
+    {
+      "step": "登录或注册",
+      "detail": "在 https://console.darkbloom.dev 登录或注册。优先使用 Google 登录；没有谷歌按钮时再用邮箱。遇到手机验证、绑卡、实名或人机验证且无法继续时，请自行在该页完成，不要寻找绕过方法。若要求绑卡、充值或打开自动扣费，请停止。",
+      "url": "https://console.darkbloom.dev"
+    },
+    {
+      "step": "确认免费额度并创建 API Key",
+      "detail": "前 100 名用户可获 2.5 亿免费 token，名额有限、先到先得。在控制台确认额度已到账后创建 API Key。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里。"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "回到控制台查看免费额度或密钥列表。若提供 API，把密钥放到环境变量里，按官方文档发一条最小请求。能正常返回即表示领取成功。"
+    }
+  ],
+  "updated_at": "2026-12-01T22:29:42+08:00",
+  "update_note": "2026-12-01 校对：去掉开源权重下载作为主权益，只保留 Darkbloom 托管免费 token。"
+}

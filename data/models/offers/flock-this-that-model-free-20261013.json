@@ -1,0 +1,63 @@
+{
+  "id": "flock-this-that-model-free-20261013",
+  "title": "FLock API Platform：THIS / THAT 决策模型 1.2 免费调用（$0/百万 token）",
+  "model": "THIS / THAT Model 1.2（Qwen3.5 2B 后训练，开源决策模型）",
+  "type": "API",
+  "deadline": null,
+  "url": "https://x.com/flock_io/status/2109856170571862076",
+  "summary": "FLock.io 官方宣布其开源决策模型 THIS / THAT Model 1.2（基于 Qwen3.5 2B 后训练，专做决策、路由、分类、打分，官方称 1,710 次决策测试胜过所有托管模型、响应约 31ms）现可在 FLock API Platform 免费调用。OpenAI 兼容端点 https://api.flock.io/v1，需注册并创建 API Key。$0/百万 token（输入输出）；仅支持 json_schema 枚举决策输出；平台模型列表（platform.flock.io/api/models）显示 this-that-model-1.0 输入/输出均 $0；该模型仅接受 response_format.json_schema 枚举式的“类型化决策”请求，不生成长文本。限额：未见公开限额说明。",
+  "source": "flock_io",
+  "collected_at": "2026-10-13T12:55:00+08:00",
+  "expired": false,
+  "source_post_id": "2109856170571862076",
+  "product": "FLock API Platform – THIS / THAT Model",
+  "providers": [
+    {
+      "name": "FLock API Platform",
+      "action_url": "https://platform.flock.io/"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "THIS / THAT Model（$0）",
+      "action_url": "https://platform.flock.io/models"
+    }
+  ],
+  "docs_url": "https://docs.flock.io/flock-products/api-platform/api-endpoint",
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "platform": "FLock",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "打开该平台的官网、控制台或文档中给出的注册页。可用的官方入口包括：FLock API Platform：https://platform.flock.io/",
+      "url": "https://platform.flock.io/"
+    },
+    {
+      "step": "登录或注册",
+      "detail": "打开登录或注册页，优先点「Continue with Google / 使用 Google 登录」。没有谷歌按钮时，再用邮箱注册（推荐 Gmail），然后到邮箱查收验证邮件或验证码。不要勾选不必要的营销订阅。遇到手机验证、绑卡、实名或人机验证且无法继续时，请自行在该页完成，不要寻找绕过方法",
+      "url": "https://platform.flock.io/"
+    },
+    {
+      "step": "领取额度或创建 API Key",
+      "detail": "$0/百万 token（输入输出）。需注册 + API Key。仅支持 json_schema 枚举决策输出。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+    },
+    {
+      "step": "建议的密钥设置",
+      "detail": "能设过期时间就选大约一周，能设额度上限就设较低上限。若页面只有「永久」或没有限额选项，按实际界面创建，并尽快把密钥放到安全的地方，而不是聊天记录里"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "回到控制台查看免费额度、余额、模型列表或订单/密钥列表，确认对应项目已经出现。如果是 API，把密钥放到环境变量里，按官方文档发一条最小请求。能正常返回即表示领取成功"
+    }
+  ],
+  "claim_steps": [
+    "模型页 https://api.flock.io/v1"
+  ]
+}

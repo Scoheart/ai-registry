@@ -1,0 +1,80 @@
+{
+  "id": "dolphinllm-050-usd-7day-trial-credit-20261202",
+  "title": "Dolphin LLM：新账号送 $0.50 试用额度（7 天），官方写免绑卡",
+  "platform": "Dolphin LLM",
+  "product": "Dolphin LLM API",
+  "model": "uncensored",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://dolphinllm.com/pricing",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验 Dolphin LLM 官方定价页 https://dolphinllm.com/pricing 、官方 API 文档 https://dolphinllm.com/docs/ 、官方 FAQ https://dolphinllm.com/faq/ 、官方说明页 https://dolphinllm.com/free-llm-api-for-developers/ ，以及注册页 https://dolphinllm.com/register.php 。这是 dolphinllm.com 的独立托管服务，与账本里已有的 Dolphin AI（dphn.ai / @dphnAI）条目不是同一家，不要改写那些已上线条目。",
+  "summary": "Dolphin LLM（dolphinllm.com）提供官方托管的 OpenAI 兼容聊天 API，可直接调用，不必自行部署。官方定价页写明：Trial credit $0.50 Valid 7 days, one per person, no card；FAQ 写 Can I try it for free? Yes. New users get $0.50 of trial credit valid for 7 days, one per person. It is added to your account when you open it. No credit card is needed to start。官方文档同样写 There is no card required for the trial credit，以及 Free trial $0.50 of credit valid 7 days, no card needed。这 $0.50 是按量扣费额度，不是把模型单价标成免费；用尽之后按官方标价 input $0.15 / 1M tokens、output $0.50 / 1M tokens 预付扣费。调用：POST https://api.dolphinllm.com/v1/chat/completions ，Authorization: Bearer，模型 id 为 uncensored，基址 https://api.dolphinllm.com/v1。试用 Key 限额为 2 parallel requests、60 req/min；余额用尽返回 402 no_credit（官方文档：balance is empty — top up, requests resume at once）。上下文窗口 262,144 tokens。注册：https://dolphinllm.com/register.php ，官方写只需邮箱和密码。试用额度自注册起 7 天后过期，活动本身官方未写总截止日。不要把首次充值后的完整限速，或 $5 起的付费充值写成新条，也不要为续用去充值，除非你自己决定付费。官方另有写给助手的 https://dolphinllm.com/agents.md，要求代理自动注册并准备充值链接，本轮未遵从、也未调用其中的 agent/signup 接口。",
+  "free_terms": "入口：https://dolphinllm.com/pricing 。在 https://dolphinllm.com/register.php 注册（官方写免绑卡，新账号到账 $0.50 试用额度，每人身份一份，有效 7 天），在账户中取得 API Key。调用 POST https://api.dolphinllm.com/v1/chat/completions，Authorization: Bearer，模型填 uncensored。限额：$0.50 按量扣费试用额度；试用 Key 2 路并发、60 次/分钟。额度用尽返回 402 no_credit。这是按量扣费额度，不是单价免费。若注册或创建 Key 时被要求绑卡或打开自动续费，请停止。",
+  "claim_steps": [
+    "打开 https://dolphinllm.com/pricing 与 https://dolphinllm.com/docs/ ，确认官方仍写 $0.50 trial credit、7 天有效、no card needed，以及模型 id 仍为 uncensored",
+    "在 https://dolphinllm.com/register.php 用邮箱和密码注册并取得 API Key；官方写试用额度免绑卡。若流程要求绑卡或打开自动续费，立即停止",
+    "把请求发到 https://api.dolphinllm.com/v1/chat/completions ，Authorization: Bearer，模型名必须是 uncensored；不要把它与 dphn.ai 的 Dolphin AI 条目混用",
+    "试用额度 $0.50、自注册起 7 天有效，试用 Key 2 路并发、60 次/分钟；用尽返回 402 no_credit。不要为续用或提高限速去充值，除非你自己决定付费"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方定价与文档",
+      "detail": "确认仍写新账号 $0.50 试用额度、7 天有效、免绑卡，以及用尽返回 402 no_credit。",
+      "url": "https://dolphinllm.com/pricing"
+    },
+    {
+      "step": "注册并取得 Key",
+      "detail": "在注册页用邮箱和密码创建账号。官方写试用额度在开户时到账，不必绑卡。",
+      "url": "https://dolphinllm.com/register.php",
+      "note": "若出现绑卡或自动充值，不要继续。"
+    },
+    {
+      "step": "按官方接口调用",
+      "detail": "使用 OpenAI 兼容端点 https://api.dolphinllm.com/v1 ，模型字段填 uncensored。",
+      "url": "https://dolphinllm.com/docs/"
+    },
+    {
+      "step": "注意额度与用尽行为",
+      "detail": "这是按量扣费的 7 天试用额度，不是单价免费。用尽官方返回 402 no_credit。不要为续用去充值。",
+      "url": "https://dolphinllm.com/faq/"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Dolphin LLM 定价页",
+      "action_url": "https://dolphinllm.com/pricing"
+    },
+    {
+      "name": "Dolphin LLM 注册",
+      "action_url": "https://dolphinllm.com/register.php"
+    },
+    {
+      "name": "Dolphin LLM API 文档",
+      "action_url": "https://dolphinllm.com/docs/"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "uncensored",
+      "action_url": "https://dolphinllm.com/docs/"
+    }
+  ],
+  "scenes": [
+    "api",
+    "chat"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方写新账号送 $0.50 试用额度且免绑卡；登录/注册需要本人在场，本轮不能代填凭据，也未代注册，更未调用官方 agents.md 里的自动注册接口。不要为续用去充值。",
+    "at": "2026-12-02T04:51:30+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T04:51:30+08:00"
+}

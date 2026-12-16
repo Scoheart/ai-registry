@@ -1,0 +1,83 @@
+{
+  "id": "1nce-ai-5usd-signup-credits-20261202",
+  "title": "1NCE AI：新账号送 $5 额度，官方写起步免绑卡",
+  "platform": "1NCE AI",
+  "product": "1NCE AI Platform API",
+  "model": "以官方定价表为准（本轮 PDF 含 amazon.nova-2-lite-v1:0、openai.gpt-oss-20b-1:0、anthropic.claude-haiku-4-5-20251001-v1:0 等）",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://www.1nce.com/en-us/1nce-connect/features/1nce-ai",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验 1NCE 官方产品页 https://www.1nce.com/en-us/1nce-connect/features/1nce-ai 与官方定价 PDF https://a.storyblok.com/f/335000/x/cab42a8338/1nce-ai-pricing.pdf （产品页链出）。",
+  "summary": "1NCE AI 提供官方托管的 OpenAI 兼容推理 API，可直接调用，不必自行准备 AWS 账号或部署模型。官方产品页写明：Every new account gets $5 in free credits at sign-up，以及 No credit card required to start；并写 credits 无时间限制、无订阅、无月度最低消费。这是按量扣费注册额度（官方按 AWS Bedrock 同级 token 价从额度扣费），不是把模型单价标成免费。官方基址为 https://api.1nce.ai/v1 。注册用工作邮箱，控制台入口为 https://portal.1nce.ai/auth/sign-in 。官方定价 PDF 列出可调用模型 id，例如 amazon.nova-2-lite-v1:0、openai.gpt-oss-20b-1:0、anthropic.claude-haiku-4-5-20251001-v1:0、qwen.qwen3-coder-30b-a3b-v1:0 等（德国 eu-central-1 托管表；部分 OpenAI Frontier 标为美国区域）。本轮官方开发者文档站 docs.1nce.com 返回 inactive/401，且本环境请求 https://api.1nce.ai/v1/models 未能完成 TLS，因此未钉公开模型目录接口与额度用尽的 HTTP 状态码；请以产品页、定价 PDF 和实际响应为准。不要为续用去充值，除非你自己决定付费。",
+  "free_terms": "入口：https://www.1nce.com/en-us/1nce-connect/features/1nce-ai 。在 https://portal.1nce.ai/auth/sign-in 用工作邮箱注册并创建 API Key，官方写起步免绑卡、新账号送 $5 credits。调用 https://api.1nce.ai/v1 。模型 id 以官方定价 PDF 为准。限额：按量扣减 $5 注册额度，官方写额度无时间限制。本轮未钉用尽时的 HTTP 状态码。这是按量扣费额度，不是单价免费。若注册或创建 Key 时被要求绑卡或打开自动续费，请停止。",
+  "claim_steps": [
+    "打开 https://www.1nce.com/en-us/1nce-connect/features/1nce-ai 确认仍写新账号 $5 free credits，并且仍写 No credit card required to start",
+    "在 https://portal.1nce.ai/auth/sign-in 用工作邮箱注册并创建 API Key；若流程要求绑卡或自动充值，立即停止",
+    "把 OpenAI 兼容客户端的基址设为 https://api.1nce.ai/v1 。模型 id 请用官方定价 PDF 中的值，例如 openai.gpt-oss-20b-1:0 或 amazon.nova-2-lite-v1:0，不要臆造",
+    "这是按量扣费注册额度（$5），不是单价免费。本轮未钉用尽状态码。不要为续用去充值，除非你自己决定付费。改价以官方产品页与定价 PDF 为准"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方产品页",
+      "detail": "确认仍写新账号 $5 credits，并且仍写起步免绑卡。这是按量扣费额度，不是单价免费。",
+      "url": "https://www.1nce.com/en-us/1nce-connect/features/1nce-ai"
+    },
+    {
+      "step": "注册并创建 Key",
+      "detail": "用工作邮箱在 portal.1nce.ai 注册并创建 API Key。官方写起步不必绑卡。",
+      "url": "https://portal.1nce.ai/auth/sign-in",
+      "note": "若出现绑卡或自动充值，不要继续。"
+    },
+    {
+      "step": "按官方接口调用",
+      "detail": "基址 https://api.1nce.ai/v1 。模型 id 以官方定价 PDF 为准。",
+      "url": "https://a.storyblok.com/f/335000/x/cab42a8338/1nce-ai-pricing.pdf"
+    },
+    {
+      "step": "注意额度边界",
+      "detail": "$5 按 token 扣减，官方写额度无时间限制。本轮未钉用尽 HTTP 状态码。不要为续用去充值，除非你自己决定付费。",
+      "url": "https://www.1nce.com/en-us/1nce-connect/features/1nce-ai"
+    }
+  ],
+  "providers": [
+    {
+      "name": "1NCE AI 产品页",
+      "action_url": "https://www.1nce.com/en-us/1nce-connect/features/1nce-ai"
+    },
+    {
+      "name": "1NCE AI 控制台",
+      "action_url": "https://portal.1nce.ai/auth/sign-in"
+    },
+    {
+      "name": "1NCE AI 定价 PDF",
+      "action_url": "https://a.storyblok.com/f/335000/x/cab42a8338/1nce-ai-pricing.pdf"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "openai.gpt-oss-20b-1:0",
+      "action_url": "https://a.storyblok.com/f/335000/x/cab42a8338/1nce-ai-pricing.pdf"
+    },
+    {
+      "name": "amazon.nova-2-lite-v1:0",
+      "action_url": "https://a.storyblok.com/f/335000/x/cab42a8338/1nce-ai-pricing.pdf"
+    }
+  ],
+  "scenes": [
+    "chat"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方写新账号送 $5 credits、起步不必绑卡；登录/注册需要本人在场（工作邮箱），本轮不能代填凭据，也未代注册。不要为续用去充值。",
+    "at": "2026-12-02T04:21:20+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T04:21:20+08:00"
+}

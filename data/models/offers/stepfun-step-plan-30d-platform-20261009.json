@@ -1,0 +1,57 @@
+{
+  "id": "stepfun-step-plan-30d-platform-20261009",
+  "title": "阶跃星辰开放平台：首次调用送 30 天 Step Plan（含 Step 5 Preview）",
+  "model": "Step 5 Preview / Step Plan",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://x.com/k4451849352617/status/2108588531887309032",
+  "summary": "社区与 AIX财经报道：在 platform.stepfun.com 注册登录并完成首次模型调用后，可获得约 30 天 Step Plan 免费使用权（覆盖 Step 5 Preview 等）。开放平台注册登录并首次调用后送约 30 天 Step Plan；注意：月度套餐曾售罄，领到后尽快用；与 OpenRouter / Cline / OpenCode 上一周限免是不同渠道；模型偏“话唠”，输出 token 多，复杂任务建议设 max_tokens；条件：开放平台账号 + 完成首次 API/控制台调用；权重计划约 10/15 开源。",
+  "source": "k4451849352617",
+  "collected_at": "2026-10-10T01:01:00+08:00",
+  "expired": false,
+  "source_post_id": "2108588531887309032",
+  "product": "StepFun Step Plan（含 Step 5 Preview）",
+  "providers": [
+    {
+      "name": "阶跃星辰开放平台",
+      "action_url": "https://platform.stepfun.com"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Step 5 Preview",
+      "action_url": "https://platform.stepfun.com"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key",
+    "cn_account"
+  ],
+  "platform": "阶跃星辰开放平台",
+  "claim_guide": [
+    {
+      "step": "打开控制台",
+      "detail": "打开该国内平台的控制台或活动页。请使用官方域名，不要从来路不明的短链接登录。可用的官方入口包括：阶跃星辰开放平台：https://platform.stepfun.com。注册/登录入口：https://platform.stepfun.com/",
+      "url": "https://platform.stepfun.com"
+    },
+    {
+      "step": "登录",
+      "detail": "该平台通常需要手机号接收短信验证码才能注册或继续。若同时提供 Google 登录，可先试谷歌。仍要验证手机时，请自行在页面完成，不要寻找绕过方法",
+      "url": "https://platform.stepfun.com",
+      "note": "通常需要国内手机号"
+    },
+    {
+      "step": "创建 API Key（若需要接口）",
+      "detail": "领取成功后，如果要走 API，到控制台的密钥/API Key 管理页创建。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "在费用中心或额度页看到赠送余额/免费额度，或在体验中心成功调用目标模型。再用官方示例发一条最小 API 请求（如已建 Key）"
+    }
+  ]
+}

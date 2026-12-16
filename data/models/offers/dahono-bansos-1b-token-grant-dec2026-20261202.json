@@ -1,0 +1,80 @@
+{
+  "id": "dahono-bansos-1b-token-grant-dec2026-20261202",
+  "title": "Dahono Router Bansos：2026 年 12 月免费 token 活动（免绑卡免充值，按量扣费额度，不是单价免费）",
+  "platform": "Dahono Router",
+  "product": "Bansos AI Token Grant (Dec 2026)",
+  "model": "以官方模型目录为准（Bansos 可用于目录中几乎所有付费模型；官方排除 :netra 与 :unfiltered。当前官方博客示例 dahono/kimi-k2.7-code；活动页 curl 仍写 dahono/claude-opus-5-5，但官方博客写截至 2026-11-30 该模型已不在目录中）",
+  "type": "免费档",
+  "deadline": "2026-12-31T23:59:00+07:00",
+  "url": "https://router.dahono.com/bansos",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验 Dahono 官方 Bansos 页 https://router.dahono.com/bansos 、官方博客 https://router.dahono.com/blog/bansos-token-ai-gratis-claude-deepseek ，以及官方文档 https://router.dahono.com/docs 。",
+  "summary": "Dahono Router 提供官方托管的 OpenAI 兼容网关，基址 https://gateway.dahono.com/v1 ，Key 以 dahono- 开头。官方 Bansos 活动页写：Sepanjang Desember 2026, Dahono Router membagikan 1.000.000.000 token gratis。Klaim sekali, reroll hingga 4 kali, lalu panggil model flagship berbayar tanpa memotong saldo Credit。结束时间为 31 Desember 2026 pukul 23:59 WIB，pool 用尽也会提前关闭。每个已验证账号可索赔一次、最多 4 次 reroll；开始通过 API 使用或手动锁定后奖励锁定。奖励按官方概率表随机发放（30 万 token 占 60%，最高 jackpot 5,000 万 token 占 0.1%），并写明所需 Credit 余额为 Rp 0。官方博客 FAQ：Apakah Bansos benar-benar gratis? Ya. Klaim tidak memerlukan top up atau kartu kredit。Token Bansos hanya berlaku sampai akhir periode program, dan sisa yang belum terpakai hangus otomatis。同一篇写 Safe Lock 默认开启：Bansos 用尽后付费模型请求会被拦住，不会悄悄扣除 rupiah 余额。官方文档：所有 402 的 error.type 为 insufficient_quota；Bansos 用尽且 Safe Lock 开启时 error.code 为 bansos_exhausted。官方博客（2026-11-14 发布，正文写截至 2026-11-30）称 Claude Opus 5.5 已不在模型目录，因此当前不能用 Bansos 调用；活动页 curl 仍把 dahono/claude-opus-5-5 当作示例，调用前以当时目录为准，本条改用官方博客当前示例 dahono/kimi-k2.7-code。这是按量扣费额度，不是单价免费；具体到账量要等索赔/抽奖后看控制台。:netra 与 :unfiltered 不在 Bansos 覆盖内，此时可能返回 bansos_excluded。不要为这笔活动去充值，也不要为继续调用去关闭 Safe Lock 或发送 allow-paid 回退头，除非你自己决定付费。本轮未代为登录或点击索赔。",
+  "free_terms": "入口：https://router.dahono.com/bansos 。在 https://router.dahono.com/login 注册或登录已验证账号（官方博客写索赔不必充值或信用卡），在 Bansos 页领取一次（最多 4 次 reroll），到控制台取 API key。调用 https://gateway.dahono.com/v1/chat/completions ，模型填目录中的付费模型 id（不要用 :netra / :unfiltered）。这是按量扣费额度，不是单价免费；奖励数量随机，活动到 2026-12-31 23:59 WIB 或总池用尽为止，未用完自动作废。用尽且 Safe Lock 开启时返回 402 insufficient_quota / bansos_exhausted。若注册或索赔时被要求绑卡或打开自动续费，请停止。不要为继续调用去关闭 Safe Lock 或充值，除非你自己决定付费。",
+  "claim_steps": [
+    "打开 https://router.dahono.com/bansos 与 https://router.dahono.com/blog/bansos-token-ai-gratis-claude-deepseek ，确认活动仍在 2026-12-31 23:59 WIB 截止前，且仍写索赔不必充值或信用卡",
+    "在 https://router.dahono.com/login 注册或登录已验证账号，在 Bansos 页完成一次索赔（最多 4 次 reroll）。若流程要求绑卡、充值或打开自动续费，立即停止。本轮不能代领",
+    "把请求发到 https://gateway.dahono.com/v1/chat/completions ，Authorization: Bearer，模型用官方目录中的普通付费 id（当前官方博客示例 dahono/kimi-k2.7-code；不要沿用活动页仍写出的 dahono/claude-opus-5-5，官方博客写该模型截至 2026-11-30 已不在目录），不要用 :netra 或 :unfiltered。这是按量扣费额度，具体 token 数以索赔结果为准",
+    "默认 Safe Lock 会在 Bansos 用尽后返回 402 bansos_exhausted，避免扣除 Credit。不要为继续调用去关闭 Safe Lock 或加 allow-paid 头，除非你自己决定付费。未用完的 Bansos token 在活动结束时作废"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方活动页",
+      "detail": "确认仍在 2026-12-31 23:59 WIB 前发放 10 亿免费 token，且官方博客仍写索赔不必充值或信用卡。",
+      "url": "https://router.dahono.com/bansos"
+    },
+    {
+      "step": "用已验证账号索赔一次",
+      "detail": "每账号/已验证设备一次，最多 4 次 reroll。奖励数量随机。不要为索赔去充值。",
+      "url": "https://router.dahono.com/login",
+      "note": "若出现绑卡或自动充值，不要继续。本轮不能代领。"
+    },
+    {
+      "step": "按官方网关调用",
+      "detail": "基址 https://gateway.dahono.com/v1 ，用普通付费模型 id；不要用 :netra / :unfiltered。",
+      "url": "https://router.dahono.com/docs"
+    },
+    {
+      "step": "注意用尽行为与截止",
+      "detail": "Safe Lock 默认开启，用尽返回 402 bansos_exhausted。不要为继续调用去关 Safe Lock。未用完额度在活动结束时作废。",
+      "url": "https://router.dahono.com/docs"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Dahono Bansos 活动页",
+      "action_url": "https://router.dahono.com/bansos"
+    },
+    {
+      "name": "Dahono 登录/注册",
+      "action_url": "https://router.dahono.com/login"
+    },
+    {
+      "name": "Dahono 文档",
+      "action_url": "https://router.dahono.com/docs"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "dahono/claude-opus-5-5（官方示例；以当时目录为准）",
+      "action_url": "https://router.dahono.com/bansos"
+    }
+  ],
+  "scenes": [
+    "api",
+    "chat"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方写已验证账号可免绑卡免充值索赔一次，登录/索赔需要本人在场，本轮不能代填凭据，也未代注册或点击领取。不要为继续调用去关闭 Safe Lock。",
+    "at": "2026-12-02T05:28:00+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T05:28:00+08:00"
+}

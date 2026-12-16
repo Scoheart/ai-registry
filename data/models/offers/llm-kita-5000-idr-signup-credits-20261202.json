@@ -1,0 +1,79 @@
+{
+  "id": "llm-kita-5000-idr-signup-credits-20261202",
+  "title": "LLM KITA：注册送 Rp 5.000 起步额度，官方写免绑卡",
+  "platform": "LLM KITA",
+  "product": "LLM KITA API",
+  "model": "以 GET /api/v1/models 为准（文档示例含 glm-5.3、auto；媒体示例含 nano-banana-2、omni-flash 等）",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://www.llm-kita.com/en/pricing",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验 LLM KITA 官方英文定价页 https://www.llm-kita.com/en/pricing 、官方英文首页 https://www.llm-kita.com/en/ 、官方文档 https://www.llm-kita.com/en/docs 与官方 llms.txt https://www.llm-kita.com/llms.txt 。",
+  "summary": "LLM KITA 是官方托管的 OpenAI 兼容推理网关，可直接调用聊天、图像、视频、语音与演示文稿接口，不必自行部署。官方英文定价页写明：Rp 5.000 signup bonus，「Sign up free and get Rp 5.000 in credits. Start using chat, images, video, and voice right away, no top-up needed。」同一页 FAQ 写「No credit card is required to try it; top up whenever you are ready。」官方 llms.txt 写 1 credit = IDR 1，预付、无订阅、无自动扣款。这是按量扣费起步额度，不是把模型单价标成免费。不要把这笔注册赠额和同页付费套餐 Coding Kilat（也标 Rp 5.000、为 1 天 500 次聊天请求的付费包）搞混。官方文档基址为 https://api.llm-kita.com/api/v1 （部分营销页会写成 https://api.llm-kita.com/v1 ，调用请以文档与 llms.txt 的 /api/v1 为准），Authorization: Bearer，Key 以 sk-kita- 开头。文档要求先 GET /api/v1/models 再填写模型 id；示例包括聊天的 glm-5.3 与 auto，以及媒体侧的 nano-banana-2、omni-flash 等。余额或配额不足返回 402。注册入口为 https://www.llm-kita.com/signup ，Key 在 /dashboard/keys 创建。官方文档还提醒本网关实现的是 Chat Completions，没有 /api/v1/responses。",
+  "free_terms": "入口：https://www.llm-kita.com/en/pricing 。在 https://www.llm-kita.com/signup 注册，到 /dashboard/keys 创建 Key，官方写注册送 Rp 5.000 credits，试用不必绑卡。调用 https://api.llm-kita.com/api/v1 ，例如 POST /chat/completions ，Authorization: Bearer。模型 id 先用 GET /api/v1/models 核对。限额：Rp 5.000 为按量扣费起步额度（1 credit = IDR 1），不是单价免费；余额或配额不足返回 402。若注册或创建 Key 时被要求绑卡或打开自动续费，请停止。不要把注册赠额和同页付费套餐 Coding Kilat（Rp 5.000 / 1 天）搞混。",
+  "claim_steps": [
+    "打开 https://www.llm-kita.com/en/pricing 确认仍写 Rp 5.000 signup bonus，并且 FAQ 仍写 No credit card is required to try it。不要把注册赠额和同页付费套餐 Coding Kilat（也是 Rp 5.000）搞混",
+    "在 https://www.llm-kita.com/signup 注册（官方写可用 Google），到 /dashboard/keys 创建 Key（sk-kita- 开头）；若流程要求绑卡或自动扣款，立即停止",
+    "把 OpenAI 兼容请求发到 https://api.llm-kita.com/api/v1 ，不要只用营销页上的 /v1（缺 /api）。先 GET /models 再填模型 id；文档聊天示例包括 glm-5.3 与 auto。本网关是 Chat Completions，没有 /api/v1/responses",
+    "这是按量扣费额度，用尽或配额不足会 402。不要为继续调用去充值，除非你自己决定付费。改价以官方定价页为准"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方定价页",
+      "detail": "确认仍提供 Rp 5.000 注册赠额，并且仍写试用不必绑卡。这是按量扣费额度（1 credit = IDR 1），不是单价免费。不要把注册赠额和同页付费套餐 Coding Kilat（Rp 5.000 / 1 天）搞混。",
+      "url": "https://www.llm-kita.com/en/pricing"
+    },
+    {
+      "step": "注册并创建 Key",
+      "detail": "在 llm-kita.com 注册并到 dashboard/keys 创建 Key。官方写不必绑卡，可先使用赠额。",
+      "url": "https://www.llm-kita.com/signup",
+      "note": "若出现绑卡或自动扣款，不要继续。"
+    },
+    {
+      "step": "按官方接口调用",
+      "detail": "基址必须是 https://api.llm-kita.com/api/v1 ，Authorization: Bearer。用 GET /models 选择模型。不要调用不存在的 /api/v1/responses。",
+      "url": "https://www.llm-kita.com/en/docs"
+    },
+    {
+      "step": "注意额度与边界",
+      "detail": "余额或配额不足返回 402。不要为续用去充值，除非你自己决定付费。",
+      "url": "https://www.llm-kita.com/en/docs"
+    }
+  ],
+  "providers": [
+    {
+      "name": "LLM KITA 定价",
+      "action_url": "https://www.llm-kita.com/en/pricing"
+    },
+    {
+      "name": "LLM KITA 注册",
+      "action_url": "https://www.llm-kita.com/signup"
+    },
+    {
+      "name": "LLM KITA API 文档",
+      "action_url": "https://www.llm-kita.com/en/docs"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "以 GET /api/v1/models 为准（文档示例 glm-5.3 / auto）",
+      "action_url": "https://www.llm-kita.com/en/docs"
+    }
+  ],
+  "scenes": [
+    "chat"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方写注册送 Rp 5.000 credits、试用不必绑卡；登录/注册需要本人在场，本轮不能代填凭据，也未代注册。不要为续用去绑卡或充值。",
+    "at": "2026-12-02T03:28:30+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T03:28:30+08:00"
+}

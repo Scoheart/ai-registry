@@ -1,0 +1,79 @@
+{
+  "id": "saina-free-plan-daily-credit-20261202",
+  "title": "Saina：Free 档 $0，使用日赠 1 credit（1 万 input tokens），官方写免绑卡",
+  "platform": "Saina",
+  "product": "Saina Hosted API",
+  "model": "saina-helm-2-0.8b",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://saina.run/api/docs/",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验 Saina 官方托管 API 文档 https://saina.run/api/docs/ 与官方定价页 https://saina.run/pricing/ 。API 文档给出 Free 档、$0、每日 1 credit（10,000 input tokens，每笔赠额保留 30 天）、调用示例与 402；定价页同一套餐表并写明 No credit card is required for the free plan。",
+  "summary": "Saina 提供官方托管的决策模型 API，可直接调用，不必自行部署。官方托管 API 文档写明：Free 档赠额为每个实际使用的 UTC 日 1 credit（相当于 10,000 input tokens），每笔赠额保留 30 天；调用 POST https://api.saina.run/v1/ask ，Authorization: Bearer，模型 id 为 saina-helm-2-0.8b；零余额返回 402 insufficient_credits。官方定价页同一张套餐表（Free $0，每日 1 credit，保留 30 天），并写「No credit card is required for the free plan。」这是按量扣费的每日赠额（官方按 input tokens 扣 credit，output 不收费），不是把模型标成单价永久免费。首页与定价页同时介绍面向座席质检的 Studio 产品，本条只收官方托管 API，不要把 Studio 监控界面当成开发者接口。文档虽提到自托管服务器可用同一 /v1/ask 格式，本条只收录 api.saina.run 上的官方托管接口，不要自行部署。注册：https://saina.run/signup （官方用邮箱登录链接，无密码）。Key 在控制台 Keys 创建。不要为续用去开通付费档或打开自动充值，除非你自己决定付费。",
+  "free_terms": "入口：https://saina.run/api/docs/ 与 https://saina.run/pricing/ 。在 https://saina.run/signup 注册（官方写 Free 档不必绑卡），到控制台 Keys 创建 Key。调用 POST https://api.saina.run/v1/ask ，Authorization: Bearer，模型填 saina-helm-2-0.8b。限额：每个实际使用的 UTC 日赠 1 credit（1 万 input tokens），赠额保留 30 天；Free 档官方还写 10 次/分钟。零余额返回 402 insufficient_credits。这是按量扣费赠额，不是单价免费。若注册或创建 Key 时被要求绑卡或打开自动续费，请停止。",
+  "claim_steps": [
+    "打开 https://saina.run/pricing/ 确认 Free 档仍为 $0、使用日赠 1 credit，并且仍写 No credit card is required for the free plan；再打开 https://saina.run/api/docs/ 核对托管 API 说明",
+    "在 https://saina.run/signup 用邮箱注册（官方发送一次性登录链接），到控制台 Keys 创建 API Key（完整密钥只显示一次）；若流程要求绑卡或自动充值，立即停止",
+    "把请求发到 POST https://api.saina.run/v1/ask ，Authorization: Bearer，模型必须是 saina-helm-2-0.8b。不要把它当成自托管部署说明，也不要把 Studio 质检界面当成这条 API",
+    "赠额按 input tokens 扣减，用尽返回 402 insufficient_credits。不要为续用去购买 top-up 或改走付费档，除非你自己决定付费"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方定价与 API 文档",
+      "detail": "确认 Free 档仍是 $0、使用日赠 1 credit，并且仍写免绑卡。本条只收托管 API，不含 Studio 质检产品界面。",
+      "url": "https://saina.run/pricing/"
+    },
+    {
+      "step": "注册并创建 Key",
+      "detail": "用邮箱在 saina.run/signup 注册，到控制台 Keys 创建密钥。官方写 Free 档不必绑卡。",
+      "url": "https://saina.run/signup",
+      "note": "若出现绑卡或自动充值，不要继续。"
+    },
+    {
+      "step": "按官方托管接口调用",
+      "detail": "POST https://api.saina.run/v1/ask ，Authorization: Bearer，模型填 saina-helm-2-0.8b。",
+      "url": "https://saina.run/api/docs/"
+    },
+    {
+      "step": "注意额度与边界",
+      "detail": "零余额返回 402 insufficient_credits。每日赠额按使用日发放、保留 30 天。不要为续用去充值，除非你自己决定付费。",
+      "url": "https://saina.run/api/docs/"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Saina 托管 API 文档",
+      "action_url": "https://saina.run/api/docs/"
+    },
+    {
+      "name": "Saina 定价",
+      "action_url": "https://saina.run/pricing/"
+    },
+    {
+      "name": "Saina 注册",
+      "action_url": "https://saina.run/signup"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "saina-helm-2-0.8b",
+      "action_url": "https://saina.run/api/docs/"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方 Free 档可自助注册并创建 Key，定价页写不必绑卡；登录/注册需要本人在场（邮箱登录链接），本轮不能代填凭据，也未代注册。",
+    "at": "2026-12-02T04:21:20+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T04:21:20+08:00"
+}

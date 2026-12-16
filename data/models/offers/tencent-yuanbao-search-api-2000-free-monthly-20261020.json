@@ -1,0 +1,65 @@
+{
+  "id": "tencent-yuanbao-search-api-2000-free-monthly-20261020",
+  "title": "腾讯元宝搜索开放给开发者：API / MCP / Skill 接入，每月 2000 次免费调用（限时）",
+  "model": "元宝搜索（Tencent Yuanbao Search，WSA）极速版 / 标准版 / 旗舰版",
+  "type": "API",
+  "deadline": null,
+  "url": "https://x.com/shaoxiao_si/status/2112509011950236079",
+  "summary": "腾讯 10 月 20 日把内部 Agent 在用的联网搜索引擎「元宝搜索」通过腾讯云开放给个人开发者和企业，可用 API、MCP（streamableHttp 地址加 API Key 即可，工具 SearchPro，支持限站点、限时间、指定新闻/学术/财经等垂类）或 Skill 三种方式接入，适合给自己的 Agent 加联网搜索。只免搜索调用，不含大模型 token；官方推出每月 2000 次的限时免费福利；超出后按量计费，极速版 14 元/千次、标准版 20 元/千次、旗舰版 26 元/千次，调用失败不计费。截止：福利为限时，具体发放规则以腾讯云活动专区页面为准，截止时间未公布。",
+  "source": "x @shaoxiao_si；腾讯云元宝搜索产品页、元宝搜索 MCP 页与极客公园报道已核实",
+  "collected_at": "2026-10-21T02:50:00+08:00",
+  "expired": false,
+  "source_post_id": "2112509011950236079",
+  "post_time_bj": "2026-10-20T19:39:31+08:00",
+  "product": "腾讯云 元宝搜索（WSA）",
+  "providers": [
+    {
+      "name": "腾讯云 元宝搜索（开通服务/查看计费）",
+      "action_url": "https://cloud.tencent.com/product/wsa"
+    },
+    {
+      "name": "元宝搜索 MCP 接入说明",
+      "action_url": "https://cloud.tencent.com/developer/mcp/server/11764"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key",
+    "cn_account"
+  ],
+  "platform": "腾讯云",
+  "claim_guide": [
+    {
+      "step": "打开控制台",
+      "detail": "打开该国内平台的控制台或活动页。请使用官方域名，不要从来路不明的短链接登录。可用的官方入口包括：腾讯云 元宝搜索（开通服务/查看计费）：https://cloud.tencent.com/product/wsa。元宝搜索 MCP 接入说明：https://cloud.tencent.com/developer/mcp/server/11764。注册/登录入口：https://cloud.tencent.com/",
+      "url": "https://cloud.tencent.com/product/wsa"
+    },
+    {
+      "step": "登录",
+      "detail": "按控制台提示填写本人信息，不要使用他人身份",
+      "url": "https://cloud.tencent.com/product/wsa",
+      "note": "通常需要国内手机号"
+    },
+    {
+      "step": "完成实名等门槛",
+      "detail": "腾讯系国内账号，通常要微信/手机号/实名",
+      "note": "需要实名认证时请用本人信息，不要寻找绕过方法"
+    },
+    {
+      "step": "创建 API Key（若需要接口）",
+      "detail": "领取成功后，如果要走 API，到控制台的密钥/API Key 管理页创建。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "在费用中心或额度页看到赠送余额/免费额度，或在体验中心成功调用目标模型。再用官方示例发一条最小 API 请求（如已建 Key）"
+    }
+  ],
+  "claim_steps": [
+    "需腾讯云账号（实名）开通元宝搜索服务并创建 API Key，到活动专区领取每月 2000 次免费额度"
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "protoface-api-50-free-credits-20261202",
+  "title": "Protoface API：起步 50 免费 credits，官方写免绑卡（免费额度视频带水印）",
+  "platform": "Protoface",
+  "product": "Protoface API",
+  "model": "官方目录中的托管生成模型（文档示例 bytedance/seedance-2.5；以 https://www.protoface.com/pricing 与官方 catalog 为准）",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://www.protoface.com/pricing",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验 Protoface 官方定价页 https://www.protoface.com/pricing 、官方文档首页 https://docs.protoface.com/ 与额度说明 https://docs.protoface.com/reference/quotas.md 。",
+  "summary": "Protoface 官方定价页写明：起步免费，「Start free, with no credit card needed, and pay-as-you-go。」同一页列出 50 Free credits，并写 1 credit = 1 cent、API 可按量付费、不必先订订阅。无付款记录的账户用免费 credits 生成的视频仅供评估，会带水印。官方文档把 API 用量按 credits 计费，每个 credit 0.01 美元。可直接调用：POST https://api.protoface.com/v1/run/bytedance/seedance-2.5 （或其他官方 catalog 路径），请求头 Authorization: Bearer，再 GET /v1/runs/{id} 取结果。余额可用 GET /v1/billing/quota。官方额度文档在实时会话一节写明「Free monthly credits do not roll over」，购买的 credits 可结转且不过期；定价页的 50 免费 credits 表述为起步额度（Free To start），不要自行写成每月自动刷新 50 credits。余额为 0 时，官方写会话创建返回 402 insufficient_credit_balance。不要为继续调用去绑卡购买 credits。官方未公布这 50 起步 credits 的结束日期。",
+  "free_terms": "入口：https://www.protoface.com/pricing 。官方写起步免费、免绑卡，并列出 50 Free credits（1 credit = $0.01）。无付款记录时，免费 credits 生成的视频带水印、仅供评估。调用 POST https://api.protoface.com/v1/run/<官方模型路径> ，Authorization: Bearer，再用 GET /v1/runs/{id} 取结果。官方写免费月度 credits 不结转；不要把起步 50 credits 自行理解成每月刷新。截止：官方未公布。若注册时被要求绑卡或开通付费计划，请停止。",
+  "claim_steps": [
+    "打开 https://www.protoface.com/pricing ，核对仍写免绑卡、起步 50 Free credits，并读清无付款记录时免费额度视频带水印",
+    "在 https://app.protoface.com/signup 注册并创建 API Key。官方写免绑卡；若流程要求绑卡、开通 Studio/Realtime 订阅或自动充值，立即停止",
+    "按官方文档调用，例如 POST https://api.protoface.com/v1/run/bytedance/seedance-2.5 ，请求头 Authorization: Bearer，再 GET https://api.protoface.com/v1/runs/{id} 取结果。模型路径以官方 catalog 为准，不要编造。可用 GET /v1/billing/quota 查看余额",
+    "免费 credits 用尽即停。官方写免费月度 credits 不结转。不要为继续调用或去掉水印去绑卡购买额度。改价以定价页为准"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方定价页",
+      "detail": "确认仍写免绑卡和 50 Free credits，并了解免费额度视频在无付款记录时带水印。",
+      "url": "https://www.protoface.com/pricing"
+    },
+    {
+      "step": "注册并创建 Key",
+      "detail": "在 Protoface 控制台注册并创建 API Key。若要求绑卡或订阅，不要继续。",
+      "url": "https://app.protoface.com/signup",
+      "note": "若出现绑卡或自动扣费，不要继续。"
+    },
+    {
+      "step": "按官方接口调用",
+      "detail": "POST /v1/run/<官方模型路径>，Bearer 认证，再用 GET /v1/runs/{id} 取结果。文档示例为 bytedance/seedance-2.5。",
+      "url": "https://docs.protoface.com/"
+    },
+    {
+      "step": "用尽即停",
+      "detail": "起步 50 credits 用尽即停。不要自行假设每月自动刷新。不要为去水印或超额去买额度。",
+      "url": "https://docs.protoface.com/reference/quotas.md"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Protoface 定价页",
+      "action_url": "https://www.protoface.com/pricing"
+    },
+    {
+      "name": "Protoface 文档",
+      "action_url": "https://docs.protoface.com/"
+    },
+    {
+      "name": "注册",
+      "action_url": "https://app.protoface.com/signup"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "bytedance/seedance-2.5（文档示例）",
+      "action_url": "https://docs.protoface.com/"
+    }
+  ],
+  "scenes": [
+    "multimodal"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方定价页写明起步免绑卡；登录/注册需要本人在场，本轮不能代填凭据，也未代注册。免费额度视频在无付款记录时带水印。不要为超额或去水印去绑卡购买 credits。",
+    "at": "2026-12-02T03:10:20+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T03:10:20+08:00"
+}

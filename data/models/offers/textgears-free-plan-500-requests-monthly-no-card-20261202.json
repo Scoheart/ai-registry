@@ -1,0 +1,78 @@
+{
+  "id": "textgears-free-plan-500-requests-monthly-no-card-20261202",
+  "title": "TextGears：官方 Free 档每月 500 次文本检查，免绑卡（按量额度，不是单价免费）",
+  "platform": "TextGears",
+  "product": "TextGears Grammar and spelling check API (Free plan)",
+  "model": "TextGears text analysis APIs",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://textgears.com/#pricing",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验 TextGears 官方首页价格表 https://textgears.com/#pricing 、官方 API 文档 https://textgears.com/api ，以及官方注册页 https://textgears.com/signup 。",
+  "summary": "TextGears 官方首页价格表本轮核验：Free 档标 “Free $ 0.00/month No credit card required.” 额度写 “Text checking requests 500/month”、“Characters to translate or rephrase 200k/month”、“Length of text in request up to 4k characters”，以及 “Payment fee 0%”。这是官方托管文本分析 API，不要把同页面向消费者的 “Free online check” 或 “Free on textgears.com!” 当成开发者 API 证据。官方文档写所有请求发到 api.textgears.com，也可显式使用 https://eu.api.textgears.com 、https://us.api.textgears.com 、https://sg.api.textgears.com 集群。官方语法检查示例为 GET https://api.textgears.com/grammar?key=DEMO_KEY&text=… ；鉴权可将 key 作为 GET/POST 参数、JSON 字段，或放在 HTTP 头 Authorization: Basic YOURKEY。每月 500 次文本检查等是按量额度，不是按次单价免费。同一 Free 额度覆盖官方语法/拼写/改写等文本 API，不要按接口形态拆成多条。不要把 Silver（官方写 $29.95/month）、Gold 或 Platinum 付费档写成新条。官方错误示例在 JSON 里返回 status: false 与 error_code；额度用尽时官方写 607 Allowed number of requests exceeded。官方未公布用尽时的 HTTP 状态，不要臆造 HTTP 402/429。官方价格表 Free 档对 24/7 support、Usage statistics、AI、Choosing a data center 为勾选，对 Dictionary setup 标了 −；不要按这些能力拆成多条。本轮未代注册。",
+  "free_terms": "入口：https://textgears.com/#pricing 。在 https://textgears.com/signup 注册并选择需要 API；官方写 No credit card required。取出 API key 后，把请求发到 https://api.textgears.com/ ，例如 GET /grammar ，用 key 参数或 Authorization: Basic YOURKEY 鉴权。限额：每月 500 次文本检查、每月 200k 字符用于翻译或改写、单次最多 4k 字符，按量额度，不是单价免费。官方额度用尽时 error_code 为 607 Allowed number of requests exceeded；官方未公布对应 HTTP 状态，不要臆造 402/429。若注册或创建 Key 时被要求绑卡或自动续费，请停止。不要为提额去开通 Silver / Gold / Platinum 等付费计划，除非你自己决定付费。",
+  "claim_steps": [
+    "打开 https://textgears.com/#pricing 确认仍有 Free 档：$0.00/month、每月 500 次文本检查，且仍写 No credit card required",
+    "在 https://textgears.com/signup 注册并选择需要 API；官方写免绑卡。若流程要求绑卡或自动续费，立即停止",
+    "取出 API key，将请求发到 https://api.textgears.com/ ，例如 GET /grammar ，用 key 参数或 Authorization: Basic 鉴权。不要按语法/拼写/摘要等接口拆成多条",
+    "Free 档每月 500 次文本检查等是按量额度，不是单价免费。额度用尽时官方 error_code 为 607。不要为提额去开通付费计划，除非你自己决定付费"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方价格表",
+      "detail": "确认 Free 档仍标 $0.00/month、每月 500 次文本检查，且仍写 No credit card required。分清与 Silver / Gold / Platinum 付费档的区别。不要把消费者在线校对套餐当成开发者 API 证据。",
+      "url": "https://textgears.com/#pricing"
+    },
+    {
+      "step": "注册账户",
+      "detail": "官方写 No credit card required。注册页提供姓名、邮箱和密码，并可选 “I need API and demo account”。若出现绑卡或自动续费，不要继续。",
+      "url": "https://textgears.com/signup"
+    },
+    {
+      "step": "按官方接口调用",
+      "detail": "基址 https://api.textgears.com/ ，也可使用官方 eu / us / sg 集群。官方语法检查示例为 GET /grammar ，鉴权可用 key 参数或 Authorization: Basic YOURKEY。同一 Free 额度不要按接口形态拆条。",
+      "url": "https://textgears.com/api"
+    },
+    {
+      "step": "注意按量额度与错误码",
+      "detail": "每月 500 次文本检查、每月 200k 字符用于翻译或改写、单次最多 4k 字符，按量额度，不是单价免费。额度用尽时官方 error_code 为 607 Allowed number of requests exceeded。官方未公布对应 HTTP 状态，不要臆造 402/429。",
+      "url": "https://textgears.com/api"
+    }
+  ],
+  "providers": [
+    {
+      "name": "TextGears 价格表",
+      "action_url": "https://textgears.com/#pricing"
+    },
+    {
+      "name": "TextGears 注册",
+      "action_url": "https://textgears.com/signup"
+    },
+    {
+      "name": "TextGears API 文档",
+      "action_url": "https://textgears.com/api"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "TextGears grammar（官方 Free 档同一额度）",
+      "action_url": "https://textgears.com/api"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方写 Free 档 $0.00/month、每月 500 次文本检查，且 No credit card required；登录/注册需要本人在场，本轮不能代填凭据，也未代注册。这是按量额度，不是单价免费。不要为提额去开通付费计划。",
+    "at": "2026-12-02T08:42:00+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T08:42:00+08:00"
+}

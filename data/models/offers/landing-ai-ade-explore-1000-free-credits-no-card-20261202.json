@@ -1,0 +1,78 @@
+{
+  "id": "landing-ai-ade-explore-1000-free-credits-no-card-20261202",
+  "title": "LandingAI ADE：官方 Explore 档 1000 免费 credits，免绑卡（按量额度，不是单价免费；注册后 90 天到期）",
+  "platform": "LandingAI",
+  "product": "LandingAI Agentic Document Extraction (Explore)",
+  "model": "ADE DPT-3 Parse/Extract 等托管 API（同一 Explore 额度）",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://landing.ai/pricing-agentic-apis",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验 LandingAI 官方 Agentic APIs 定价页 https://landing.ai/pricing-agentic-apis 、官方 Plans & Billing 文档 https://docs.landing.ai/ade/ade-pricing 、官方 Quickstart https://docs.landing.ai/dpt3/quickstart 、官方 API Key 文档 https://docs.landing.ai/dpt3/agentic-api-key 、官方 Parse 排障文档 https://docs.landing.ai/dpt3/parse-troubleshoot 、官方 Rate Limits 文档 https://docs.landing.ai/dpt3/rate-limits ，以及官方 EU 文档 https://docs.landing.ai/dpt3/eu 。",
+  "summary": "LandingAI 官方 Agentic Document Extraction（ADE）定价页本轮核验：页脚写 “Free tier available. No credit card required.” Explore 档写 “Pay-as-you-go $1 buys 100 credits. Start with 1000 free credits”。官方 Plans & Billing 文档写 “All users start on our pay-as-you-go Explore plan with free credits.” 计划表同一行写 “Start with 1000 free credits”。官方 FAQ 写 “Can I get a free trial? Yes. When you sign up, you’re automatically on the Explore plan, which includes 1000 free credits.” 以及 “Do I need to put down a credit card to get started? No, you do not need to put down a credit card to get started with ADE! When you sign up, you’re automatically on the Explore plan, which includes free credits and doesn’t require upfront payment.” 这是注册赠金，按官方 credit 单价从余额扣减，不是按页/按次单价免费，也不是每月自动重置；官方 Credit Expiration 表写 “Free credits included in the Explore plan Expire 90 days after you create your account”。用尽后官方写 Explore 档 “you can only use the credits you have purchased. If you run out of credits, you can purchase additional credits to continue using Agentic Document Extraction.” 不要为提额去购入 credits 或升级 Team（官方 Credit packs start at $250/mo）/ Enterprise，除非你自己决定付费。这是官方托管文档解析 / 抽取 API：Quickstart 示例为 POST https://api.ade.landing.ai/v2/parse/jobs ，请求头 Authorization: Bearer，成功创建任务返回 HTTP 202 与 job_id；默认基址 https://api.ade.landing.ai 。在 https://ade.landing.ai/ 登录后于 API 视图复制或创建 API key。官方排障文档写 HTTP 401 Unauthorized（Missing or invalid API key）、HTTP 402 Payment Required（Your account does not have enough credits to complete processing）。官方 Rate Limits 与排障文档写超限返回 HTTP 429 Too Many Requests，原因可以是限额暂时用尽，或文档对当前档过大。Explore 档在购入 credits 后为 Priority 100 pages per minute、Standard 6,000 pages per hour，并写 “During the free trial, a lower standard limit applies”，官方页未公布该更低限额的具体数字，不要臆造。EU 部署另有 https://ade.eu-west-1.landing.ai/ 与基址 https://api.ade.eu-west-1.landing.ai ，API key 不可跨区混用。同一 Explore 额度覆盖官方 Parse / Extract / Classify / Split 等 ADE 接口，不要按接口、模型版本（DPT-3 Pro / Verity）或文档类型拆成多条。不要把 Team、Enterprise、Auto Recharge、Snowflake 上的 ADE，或需自行部署的方案写成新条。本轮未代注册。",
+  "free_terms": "入口：https://landing.ai/pricing-agentic-apis 。在 https://ade.landing.ai/ 注册或登录；官方写免绑卡，并自动进入带 1000 free credits 的 Explore 档。在首页 API 视图复制或创建 API key，将文档发到 POST https://api.ade.landing.ai/v2/parse/jobs ，请求头 Authorization: Bearer。限额：注册赠予 1000 free credits，按官方费率从余额扣减（Explore/Team 官方写 1 credit = $0.01，$1 buys 100 credits），按量额度，不是单价免费，也不是每月重置；官方写这些免费 credits 在创建账户 90 天后到期。额度不足时官方返回 HTTP 402 Payment Required。超限时官方返回 HTTP 429 Too Many Requests（限额暂时用尽，或文档对当前档过大）；免费试用期内官方写 Standard 限额更低，但未公布具体数字，不要臆造。若注册或创建 Key 时被要求绑卡或自动续费，请停止。不要为提额去购买 credits、开通 Auto Recharge 或升级 Team / Enterprise，除非你自己决定付费。",
+  "claim_steps": [
+    "打开 https://landing.ai/pricing-agentic-apis 确认仍写 Free tier available. No credit card required，以及 Start with 1000 free credits",
+    "在 https://ade.landing.ai/ 注册或登录；官方写免绑卡并自动进入 Explore 档。若流程要求绑卡或自动续费，立即停止",
+    "在首页 API 视图复制或创建 API key，将文档发到 POST https://api.ade.landing.ai/v2/parse/jobs ，请求头 Authorization: Bearer。不要按 Parse/Extract/Classify/Split 或文档类型拆成多条",
+    "1000 free credits 是按量扣减的注册赠金，不是单价免费，也不是每月重置；官方写创建账户 90 天后到期。余额不足时官方返回 HTTP 402。不要为提额去购入 credits 或升级付费计划，除非你自己决定付费"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方定价与计费页",
+      "detail": "确认仍写 Free tier available. No credit card required，以及 Start with 1000 free credits。分清与 Team（Credit packs start at $250/mo）和 Enterprise 付费档的区别。这是注册赠金，不是每月重置；官方写免费 credits 在创建账户 90 天后到期。",
+      "url": "https://landing.ai/pricing-agentic-apis"
+    },
+    {
+      "step": "注册或登录 ADE",
+      "detail": "官方 FAQ 写不必先放信用卡，注册后自动进入带免费 credits 的 Explore 档。若出现绑卡或自动续费，不要继续。",
+      "url": "https://ade.landing.ai/"
+    },
+    {
+      "step": "按官方接口调用",
+      "detail": "官方 Quickstart 示例为 POST https://api.ade.landing.ai/v2/parse/jobs ，请求头 Authorization: Bearer。成功创建任务返回 HTTP 202 与 job_id。同一额度不要按 Parse/Extract/Classify/Split 或文档类型拆条。EU 用户改用官方 EU 基址与对应 API key。",
+      "url": "https://docs.landing.ai/dpt3/quickstart"
+    },
+    {
+      "step": "注意按量额度、到期与官方错误码",
+      "detail": "1000 free credits 按官方费率扣减，不是单价免费；官方写创建账户 90 天后到期。余额不足时官方返回 HTTP 402 Payment Required。超限时官方返回 HTTP 429 Too Many Requests（限额暂时用尽，或文档对当前档过大）；免费试用期内 Standard 限额更低，官方未公布具体数字，不要臆造。",
+      "url": "https://docs.landing.ai/ade/ade-pricing"
+    }
+  ],
+  "providers": [
+    {
+      "name": "LandingAI Agentic APIs 定价页",
+      "action_url": "https://landing.ai/pricing-agentic-apis"
+    },
+    {
+      "name": "LandingAI ADE 登录",
+      "action_url": "https://ade.landing.ai/"
+    },
+    {
+      "name": "LandingAI API Key 文档",
+      "action_url": "https://docs.landing.ai/dpt3/agentic-api-key"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "ADE DPT-3 Parse Jobs（官方 Explore 档同一额度）",
+      "action_url": "https://docs.landing.ai/dpt3/quickstart"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方写 Free tier available. No credit card required，注册后自动进入带 1000 free credits 的 Explore 档；登录/注册需要本人在场，本轮不能代填凭据，也未代注册。这是按量额度，不是单价免费，也不是每月重置；官方写免费 credits 在创建账户 90 天后到期。不要为提额去购入 credits 或开通付费计划。",
+    "at": "2026-12-02T09:10:00+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T09:10:00+08:00"
+}

@@ -1,0 +1,87 @@
+{
+  "id": "packetai-token-factory-launch-free-20261119",
+  "title": "packet.ai Token Factory：三款开源模型免费至 2026-12-16（免绑卡，需短信验证）",
+  "platform": "packet.ai",
+  "product": "Token Factory",
+  "model": "DeepSeek V4.1 Flash NVFP4 / MiniMax M3.1 Flash / Qwen2.5 1.5B Instruct",
+  "type": "限时免费",
+  "deadline": "2026-12-16T00:00:00Z",
+  "url": "https://dash.packet.ai/docs/token-factory-billing",
+  "source": "packet.ai 官方 Token Factory 页与计费文档",
+  "summary": "据 packet.ai 官方 Token Factory 页与计费文档：三款开源权重模型 DeepSeek-V4.1-Flash-NVFP4（131K 上下文）、MiniMax-M3.1-Flash（131K）和 Qwen2.5-1.5B-Instruct（33K）在免费期内输入、输出 token 均为 $0，新老账号都可，无需绑卡，但每个账号要做一次手机短信验证。接口兼容 OpenAI，基址为 https://api.packet.ai/v1。营销页写 free until December 16, 2026；计费文档更精确：Token Factory is free until 15 Dec 2026，Usage made before 16 Dec 2026 00:00 UTC is not charged。本条截止按计费文档记为 2026-12-16T00:00:00Z（北京时间 12/16 08:00）。此后按 token 从钱包扣费，不是永久免费。",
+  "claim_steps": [
+    "打开 packet.ai Token Factory 或控制台 Serverless 页注册账号",
+    "完成手机短信验证后创建 API Key",
+    "将基址设为 https://api.packet.ai/v1，调用官方给出的模型名"
+  ],
+  "claim_guide": [
+    {
+      "step": "打开产品页或控制台",
+      "detail": "打开 Token Factory 产品页，或直接进入控制台的 Serverless 模型页。",
+      "url": "https://packet.ai/token-factory"
+    },
+    {
+      "step": "注册或登录",
+      "detail": "没有账号就先注册。官方博客写免绑卡，但文档要求做一次手机短信验证。",
+      "url": "https://dash.packet.ai/serverless",
+      "note": "需要短信，本轮不能代为完成"
+    },
+    {
+      "step": "创建 API Key",
+      "detail": "在控制台生成 Token Factory / Serverless 的 API Key。",
+      "url": "https://dash.packet.ai/serverless"
+    },
+    {
+      "step": "设置接口地址",
+      "detail": "官方产品页给出的 OpenAI 兼容基址是 https://api.packet.ai/v1。",
+      "url": "https://packet.ai/token-factory"
+    },
+    {
+      "step": "选择模型",
+      "detail": "官方产品页给出的模型名为 nvidia/DeepSeek-V4.1-Flash-NVFP4、MiniMaxAI/MiniMax-M3.1-Flash、Qwen/Qwen2.5-1.5B-Instruct。调用前在控制台确认标价是否仍为免费。",
+      "url": "https://dash.packet.ai/serverless"
+    }
+  ],
+  "providers": [
+    {
+      "name": "packet.ai Token Factory",
+      "action_url": "https://packet.ai/token-factory"
+    },
+    {
+      "name": "控制台 Serverless",
+      "action_url": "https://dash.packet.ai/serverless"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "nvidia/DeepSeek-V4.1-Flash-NVFP4",
+      "action_url": "https://packet.ai/token-factory"
+    },
+    {
+      "name": "MiniMaxAI/MiniMax-M3.1-Flash",
+      "action_url": "https://packet.ai/token-factory"
+    },
+    {
+      "name": "Qwen/Qwen2.5-1.5B-Instruct",
+      "action_url": "https://packet.ai/token-factory"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "coding"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key",
+    "need_phone"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-19T00:16:12+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "需要手机短信验证，本轮不能代为完成；控制台现价也尚未交叉确认为零。",
+    "at": "2026-11-19T00:16:12+08:00"
+  }
+}

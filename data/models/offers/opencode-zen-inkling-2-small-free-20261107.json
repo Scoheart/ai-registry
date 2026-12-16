@@ -1,0 +1,71 @@
+{
+  "id": "opencode-zen-inkling-2-small-free-20261107",
+  "title": "OpenCode Zen：Inkling 2 Small Free 限时 $0（Thinking Machines）",
+  "model": "inkling-2-small-free",
+  "type": "限时",
+  "deadline": null,
+  "url": "https://opencode.ai/docs/zen/",
+  "summary": "OpenCode Zen 文档与公开模型表已列入 Inkling 2 Small Free（id: inkling-2-small-free），输入/输出/缓存读 $0。为 Thinking Machines Lab 的 Inkling 2 Small 限时免费档；官方注明免费期数据可能保留并用于训练，且欧盟及若干地区不可用。权重计划稍后以 Apache 2.0 开放。欧盟/俄乌朝伊古等地区不可用。截止：未官宣。",
+  "source": "opencode.ai/docs/zen（定价表与 Free models 节已列 Inkling 2 Small Free；$0；有地区限制与训练数据说明）",
+  "collected_at": "2026-11-07T18:47:32+08:00",
+  "expired": true,
+  "providers": [
+    {
+      "name": "OpenCode Zen",
+      "action_url": "https://opencode.ai/zen"
+    }
+  ],
+  "agents": [
+    {
+      "name": "OpenCode",
+      "action_url": "https://opencode.ai/"
+    }
+  ],
+  "models": [
+    {
+      "name": "Inkling 2 Small Free",
+      "action_url": "https://opencode.ai/docs/zen/"
+    },
+    {
+      "name": "Zen 模型列表",
+      "action_url": "https://opencode.ai/inference/v1/models"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_client",
+    "need_key"
+  ],
+  "platform": "OpenCode",
+  "claim_guide": [
+    {
+      "step": "打开官方文档或下载页",
+      "detail": "这类免费模型主要在 OpenCode 客户端（含 Zen / 部分 Go）里使用，通常不能当成通用 API 接到任意其他工具。可用的官方入口包括：OpenCode Zen：https://opencode.ai/zen。注册/登录入口：https://opencode.ai/。官方页面：https://opencode.ai/docs/zen/",
+      "url": "https://opencode.ai/docs/zen/"
+    },
+    {
+      "step": "安装并启动客户端",
+      "detail": "从官网安装 OpenCode，或按条目写明的方式安装（例如 npm i -g opencode-ai，或以官网安装脚本为准）。只使用官方来源。安装后在终端运行 opencode，或打开对应图形/桌面入口"
+    },
+    {
+      "step": "连接 Zen 或登录（按该模型要求）",
+      "detail": "若条目要求 /connect 并粘贴 Console API Key，再到 OpenCode 控制台查看如何取得 Key（有 Google 登录则优先）。若条目写明无需充值、在 /models 里直接选免费模型，就先尝试直接选择，不要额外充值。控制台 Key 的具体登录方式以官方 Zen 文档为准",
+      "url": "https://opencode.ai/docs/zen/"
+    },
+    {
+      "step": "选用本条目的免费模型",
+      "detail": "如何领取：打开 OpenCode → /connect 选 Zen 并粘贴 Console API Key → /models 选 Inkling 2 Small Free（inkling-2-small-free）。限时 $0。欧盟/俄乌朝伊古等地区不可用。入口文档 https://opencode.ai/docs/zen/"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "在 OpenCode 会话里对所选免费模型发一条短消息，能正常回复即成功。若只在别的 IDE 里填同一个名字，可能会无法使用（有的条目写明免费档只能在 OpenCode 客户端用）"
+    }
+  ],
+  "claim_steps": [
+    "打开 OpenCode → /connect 选 Zen 并粘贴 Console API Key → /models 选 Inkling 2 Small Free（inkling-2-small-free）。",
+    "入口文档 https://opencode.ai/docs/zen/"
+  ]
+}

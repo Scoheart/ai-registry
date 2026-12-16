@@ -1,0 +1,59 @@
+{
+  "id": "youcom-mcp-free-profile-100-daily-20261108",
+  "title": "You.com MCP 免费档：免注册免 Key，每天 100 次联网搜索",
+  "model": "you-search / you-discover（You.com Web Search MCP）",
+  "type": "API",
+  "deadline": null,
+  "url": "https://x.com/linkeverythingy/status/2119415515739509052",
+  "summary": "You.com 官方 MCP 提供免 Key 免费档。适合给个人 Agent 补零配置搜索，不是大模型本身。或本地 npx @youdotcom-oss/mcp 并设 YDC_PROFILE=free）；免费档仅 you-search / you-discover，每天 100 次；不要把 ?profile=free 加到 /mcp/research 或 /mcp/finance（会变成零工具）；要网页提取或深度研究，再到 申请 Key；官网定价页与 MCP 文档确认：免费档每天 100 次查询，只开放 you-search（网页搜索）和 you-discover；网页全文提取、深度研究、金融研究要到平台申请 Key。不用注册、不用 Key、无需绑卡。截止：长期政策，无截止日期。",
+  "source": "X @linkeverythingy；官网 https://you.com/pricing 与 https://you.com/docs/agents/mcp-server 、https://you.com/docs/using-the-api/authentication 核实",
+  "collected_at": "2026-11-08T21:46:00+08:00",
+  "expired": false,
+  "source_post_id": "2119415515739509052",
+  "post_time_bj": "2026-11-08T21:03:30+08:00",
+  "product": "You.com MCP / Web Search API",
+  "providers": [
+    {
+      "name": "You.com MCP 文档（领取）",
+      "action_url": "https://you.com/docs/agents/mcp-server"
+    },
+    {
+      "name": "You.com 定价",
+      "action_url": "https://you.com/pricing"
+    },
+    {
+      "name": "You.com Platform（申请 Key）",
+      "action_url": "https://you.com/platform"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "zero_signup"
+  ],
+  "platform": "You.com",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "这一条通常免注册、免 API Key，打开即可用。不要被社交媒体链接带到仿冒站，优先用下面的官方地址。可用的官方入口包括：You.com MCP 文档（领取）：https://you.com/docs/agents/mcp-server。You.com 定价：https://you.com/pricing。You.com Platform（申请 Key）：https://you.com/platform。注册/登录入口：https://duck.ai/",
+      "url": "https://you.com/docs/agents/mcp-server"
+    },
+    {
+      "step": "直接使用",
+      "detail": "如何领取：在 MCP 客户端填入 https://api.you.com/mcp?profile=free（VS Code 可用 code --add-mcp '{\"name\":\"youdotcom\",\"url\":\"https://api.you.com/mcp?profile=free\",\"type\":\"http\"}'。或本地 npx @youdotcom-oss/mcp 并设 YDC_PROFILE=free）。不用注册、不用 Key、不用绑卡。免费档仅 you-search / you-discover，每天 100 次。不要把 ?profile=free 加到 /mcp/research 或 /mcp/finance（会变成零工具）。要网页提取或深度研究，再到 https://you.com/platform 申请 Key"
+    },
+    {
+      "step": "如需接入工具",
+      "detail": "若要把公开端点接到本地工具，只填写条目或官方文档里已经写明的 URL、请求头或模型名。不要把其他平台的密钥填进去。免 Key 的公共接口往往有排队、限流，且不稳定"
+    }
+  ],
+  "claim_steps": [
+    "在 MCP 客户端填入 https://api.you.com/mcp?profile=free（VS Code 可用 code --add-mcp '{\"name\":\"youdotcom\",\"url\":\"https://api.you.com/mcp?profile=free\",\"type\":\"http\"}'",
+    "相关链接 https://you.com/platform"
+  ],
+  "section": "provider"
+}

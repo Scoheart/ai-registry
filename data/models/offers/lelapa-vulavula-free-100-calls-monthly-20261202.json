@@ -1,0 +1,69 @@
+{
+  "id": "lelapa-vulavula-free-100-calls-monthly-20261202",
+  "title": "Lelapa Vulavula Free：每月 100 次 API 调用，官方写免绑卡",
+  "platform": "Lelapa AI",
+  "product": "Vulavula API",
+  "model": "Vulavula Transcribe / Vulavula Translate",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://docs.lelapa.ai/overview/plans",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验官方计划页 https://docs.lelapa.ai/overview/plans（Markdown：https://docs.lelapa.ai/overview/plans.md ）、文档首页 https://docs.lelapa.ai/ 、转写文档 https://docs.lelapa.ai/transcribe/sync.md 、翻译文档 https://docs.lelapa.ai/translate/translate.md 与鉴权页 https://docs.lelapa.ai/integrations/authentication.md 。官方计划页写 Every account starts with a Free plan — 100 API calls per month, no card required。对照表：Free 计划 Price 为 Free，每月 100 API calls，每分钟 60 次，包含 Vulavula Transcribe 与 Vulavula Translate。文档首页同样写 every account gets 100 free calls a month, no credit card required。转写端点 POST https://api.lelapa.ai/v1/transcribe/sync ，用 lang_code（如 zul、eng、afr、sot、fra）选择语言，不是另填聊天模型名。翻译端点 POST https://api.lelapa.ai/v1/translate/process ，源/目标语言代码如 zul_Latn、eng_Latn。鉴权头为 X-CLIENT-TOKEN，在 https://vulavula.lelapa.ai/ 注册并生成 Key；官方写 Key 每 90 天过期需自行重新生成。用尽当月额度返回 429 Token has exceeded monthly limit，额度在每个公历月 1 日（UTC）重置。营销定价页 https://lelapa.ai/pricing 本轮只列出付费 Dev/SMME/Enterprise Pass，免费档以文档计划页为准。账本此前没有 Lelapa / Vulavula 条目。自托管 Helm 企业路径不是这条托管免费档，不要写成可自助部署的权重。",
+  "summary": "Lelapa AI 的 Vulavula 是官方托管的非洲语言语音转写与翻译 API，可直接调用，不是要自行部署的开源权重。官方计划页本轮核验：每个账号默认进入 Free 计划，每月 100 次 API 调用，不需要信用卡；包含 Vulavula Transcribe 与 Vulavula Translate，速率限制为每分钟 60 次（同一项目下所有 Key 共享每分钟限额与每月额度）。转写调用 POST https://api.lelapa.ai/v1/transcribe/sync ，用查询参数 lang_code 指定语言（官方文档列出 afr、zul、sot、eng、fra）。翻译调用 POST https://api.lelapa.ai/v1/translate/process ，用 source_lang / target_lang 如 zul_Latn、eng_Latn。注册入口为 https://vulavula.lelapa.ai/ ，请求头使用 X-CLIENT-TOKEN；官方写 API Key 每 90 天过期。每月额度用尽会 429，并在各公历月 1 日（UTC）重置，不会因此自动扣费。付费 Dev Pass 起价 $9.99/月，不要为领取这条免费档去升级或在 Stripe 绑卡。官方未为该免费档公布结束日期。",
+  "free_terms": "入口：https://docs.lelapa.ai/overview/plans 与 https://vulavula.lelapa.ai/ ；注册后在平台生成 API Key，请求头用 X-CLIENT-TOKEN。转写调用 https://api.lelapa.ai/v1/transcribe/sync ，翻译调用 https://api.lelapa.ai/v1/translate/process 。限额：官方 Free 档每月 100 次 API 调用、每分钟 60 次；月额度用尽返回 429，下个公历月 1 日（UTC）重置。门槛：注册账号，官方写不需要信用卡。截止：官方未公布结束日期。若申请 Key 时被要求绑卡或订阅付费 Pass 才能开始，请停止。",
+  "claim_steps": [
+    "打开 https://docs.lelapa.ai/overview/plans ，确认 Free 计划仍写 100 API calls per month、no card required，并包含 Transcribe 与 Translate",
+    "在 https://vulavula.lelapa.ai/ 注册并生成 API Key。若被要求绑卡或先订阅 Dev Pass 才能获得这 100 次调用，立即停止",
+    "按官方文档调用：转写 POST https://api.lelapa.ai/v1/transcribe/sync （lang_code 用官方代码）；翻译 POST https://api.lelapa.ai/v1/translate/process （source_lang / target_lang 用官方代码）。请求头必须是 X-CLIENT-TOKEN",
+    "官方写 Key 每 90 天过期，需自行在平台重新生成。每月 100 次用尽即停止，不要为续用去升级付费计划。改价以官方计划页为准"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方免费档",
+      "detail": "确认每个账号仍默认 Free 计划：每月 100 次调用、免绑卡、60 RPM，并包含 Transcribe 与 Translate。",
+      "url": "https://docs.lelapa.ai/overview/plans"
+    },
+    {
+      "step": "注册并创建 Key",
+      "detail": "在 Vulavula 平台注册并生成 API Key，请求头使用 X-CLIENT-TOKEN。官方写 Key 每 90 天过期。不要为这条免费档去 Stripe 订阅。",
+      "url": "https://vulavula.lelapa.ai/"
+    },
+    {
+      "step": "按官方端点调用",
+      "detail": "转写：POST https://api.lelapa.ai/v1/transcribe/sync 。翻译：POST https://api.lelapa.ai/v1/translate/process 。语言代码以官方文档为准，不要当作通用聊天模型名去填。",
+      "url": "https://docs.lelapa.ai/transcribe/sync"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Lelapa AI",
+      "action_url": "https://docs.lelapa.ai/overview/plans"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Vulavula Transcribe",
+      "action_url": "https://docs.lelapa.ai/transcribe/sync"
+    },
+    {
+      "name": "Vulavula Translate",
+      "action_url": "https://docs.lelapa.ai/translate/translate"
+    }
+  ],
+  "scenes": [
+    "chat"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "需要本人在 Vulavula 平台注册并生成 API Key，本轮不能代注册。官方 Free 档写明免绑卡；若被要求绑卡或订阅付费计划，请停止。",
+    "at": "2026-12-02T02:30:12+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T02:30:12+08:00"
+}

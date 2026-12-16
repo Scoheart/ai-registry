@@ -1,0 +1,78 @@
+{
+  "id": "vercel-flint-v10-free-20261202",
+  "title": "Vercel AI Gateway：Recursive Flint v1.1 免费调用（recursive/flint-v1.1；已取代 flint-v1）",
+  "platform": "Vercel AI Gateway",
+  "product": "Vercel AI Gateway",
+  "model": "recursive/flint-v1.1",
+  "type": "免费调用",
+  "deadline": null,
+  "url": "https://vercel.com/changelog/flint-v1-1-now-available-on-ai-gateway-for-free",
+  "section": "provider",
+  "source": "Vercel 官方 Changelog「Flint v1.1 now available on AI Gateway for free」（Published: December 2, 2026）；2026-12-03 15:00 与 21:00 档再次打开 Changelog，文案仍为 now available on AI Gateway for free, replacing recursive/flint-v1。原 v1 / v1.0 模型页本轮仍为 404。",
+  "summary": "据 Vercel 官方 Changelog 核验：Recursive 的 Flint v1.1 已在 AI Gateway 上线并可免费调用，文案为 now available on AI Gateway for free, replacing recursive/flint-v1。模型名 recursive/flint-v1.1；原 recursive/flint-v1 或 flint-v1.0 模型页本轮仍为 404。官方介绍为面向编程代理的混合专家模型，约 398 亿总参数、每 Token 激活约 25 亿，上下文 262K，推理默认开启，支持工具调用和结构化输出。可通过 AI SDK、Chat Completions、Responses、Anthropic Messages 或编程代理调用。官方未公布免费截止日期。文档里「使用免费 AI Gateway Credits 需为团队添加有效支付方式」是另一套额度说明，不能直接等同于这款目录价为免费的模型的计费边界。不要为了这条去新加支付方式或打开自动充值。这与 OpenRouter 上的 recursive/flint-v1.1:free 不是同一条入口。开源权重不作为本条权益。",
+  "free_terms": "入口：https://vercel.com/ai-gateway/models/recursive/flint-v1.0 ；也可在 https://vercel.com/ai-gateway 的 Ongoing promotions 表核对是否仍为 Free。注册或登录 Vercel 后创建 AI Gateway API Key，把请求发到 https://ai-gateway.vercel.sh/v1/chat/completions ，模型名必须是 recursive/flint-v1.0。限额：该模型本身标价 $0，官方未在模型页公布每日次数；免费档请求按模型另有比付费档更低的限速，超限返回 429。门槛：需要 Vercel 账号。官方未在该模型页写免绑卡；但入门文档写使用每月免费 Credits 须添加付款方式。截止：促销区标 Limited time，模型页未给日期。若出现绑卡或自动充值，请停止。",
+  "claim_steps": [
+    "打开 https://vercel.com/changelog/flint-v1-1-now-available-on-ai-gateway-for-free 与 https://vercel.com/ai-gateway/models/recursive/flint-v1.1，确认仍写免费",
+    "用已有 Vercel 账号登录，在 AI Gateway 创建或续建 API Key（能设额度就设小，能设过期就约 7 天）；不要为了这条去新加支付方式",
+    "调用时使用模型名 recursive/flint-v1.1，Base URL 为 https://ai-gateway.vercel.sh/v1"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方 Changelog 与模型页",
+      "detail": "打开 Changelog 确认仍写 for free, replacing recursive/flint-v1，并打开模型页确认仍可免费调用。",
+      "url": "https://vercel.com/changelog/flint-v1-1-now-available-on-ai-gateway-for-free",
+      "note": "模型页：https://vercel.com/ai-gateway/models/recursive/flint-v1.1"
+    },
+    {
+      "step": "登录已有 Vercel 账号",
+      "detail": "打开 AI Gateway 控制台，用已有账号登录。不要为此新开团队，也不要为了这条去添加支付方式或打开自动充值。",
+      "url": "https://vercel.com/dashboard/ai-gateway"
+    },
+    {
+      "step": "创建或续建 API Key",
+      "detail": "若现有 AI Gateway key 已过期，就新建一把。能设额度上限就尽量设小，能设过期时间就设约 7 天。密钥请自行保存，不要写到聊天或网页。",
+      "url": "https://vercel.com/dashboard/ai-gateway"
+    },
+    {
+      "step": "按模型名调用",
+      "detail": "Base URL 用 https://ai-gateway.vercel.sh/v1，模型名填 recursive/flint-v1.1。也可在模型页 Playground 先试，或按官方文档用 AI SDK / Chat Completions / Responses / Anthropic Messages 调用。",
+      "url": "https://vercel.com/ai-gateway/models/recursive/flint-v1.1"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Vercel AI Gateway",
+      "action_url": "https://vercel.com/docs/ai-gateway"
+    },
+    {
+      "name": "Vercel AI Gateway 模型目录 API",
+      "action_url": "https://ai-gateway.vercel.sh/v1/models"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "recursive/flint-v1.1",
+      "action_url": "https://vercel.com/ai-gateway/models/recursive/flint-v1.1"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "已有 Vercel 账号和团队；先前 AI Gateway key 记录的过期时间是 2026-11-17 23:35，现已过期。本轮自动化无法代填登录来续建 key。请在 https://vercel.com/dashboard/ai-gateway 新建一把（能设额度就设小、能设过期就约 7 天），不要为了这条去新加支付方式。同一把 key 也可用于同平台已入库的 Fish Audio 限免模型。",
+    "at": "2026-12-03T21:19:49+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T01:26:00+08:00",
+  "updated_at": "2026-12-03T21:19:49+08:00",
+  "last_verified_at": "2026-12-03T21:19:49+08:00",
+  "update_source": "https://vercel.com/changelog/flint-v1-1-now-available-on-ai-gateway-for-free",
+  "update_note": "2026-12-03 21:00 档：官方 Changelog 仍写 Flint v1.1 在 AI Gateway 免费上线，取代 recursive/flint-v1；v1 / v1.0 模型页仍 404。更新本条模型名与入口，不另开新 id。"
+}

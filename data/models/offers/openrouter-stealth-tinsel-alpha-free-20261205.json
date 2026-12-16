@@ -1,0 +1,70 @@
+{
+  "id": "openrouter-stealth-tinsel-alpha-free-20261205",
+  "title": "OpenRouter：隐身模型 Tinsel Alpha 免费调用（stealth/tinsel-alpha，1M 上下文）",
+  "deadline": null,
+  "url": "https://openrouter.ai/stealth/tinsel-alpha",
+  "summary": "据 X 上的报道，@OpenRouter 于北京时间 2026-12-05 09:20 宣布隐身模型 Tinsel Alpha 免费上架。本轮核验 OpenRouter 官方模型页与 GET /api/v1/models：模型 id 为 stealth/tinsel-alpha，输入与输出均为 $0，FAQ 写明不对 prompt 或 completion token 收费；上下文 1,048,576，支持工具调用与结构化输出，输入可为文本、图像、视频、文件和音频，输出为文本。官方写这是为收集反馈而提供的 stealth model，发布日期为 2026-12-04；OpenRouter 只做路由，不是该模型的开发者或提供方。提示词与补全可能被提供方保留，但不用于训练。官方未公布结束日或该页上的单独限额。门槛只需 OpenRouter 账号与 API Key；模型页未要求为此绑卡。这与已入库的 OpenCode Zen tinsel-alpha-free，以及本轮同时上架的 Vercel AI Gateway 入口，不是同一接入渠道。免费档随时可能调整或下架。",
+  "claim_steps": [
+    "打开 https://openrouter.ai/stealth/tinsel-alpha 确认价格仍为 $0 / Free",
+    "用已有 OpenRouter 账号登录，在 Keys 页面创建或使用已有 API Key（建议设很低的额度上限）",
+    "OpenAI 兼容客户端里 base_url 填 https://openrouter.ai/api/v1，模型名填 stealth/tinsel-alpha"
+  ],
+  "collected_at": "2026-12-05T15:10:35+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "success",
+    "note": "已有 OpenRouter 账号。官方模型页与 API 已标零价，无需另领；用现有 key 即可调用。本轮未新建 key，也未实测推理请求。",
+    "at": "2026-12-05T15:10:35+08:00"
+  },
+  "platform": "OpenRouter",
+  "category": "providers",
+  "claim_guide": [
+    {
+      "step": "登录 OpenRouter",
+      "detail": "用已有账号登录 OpenRouter，没有就用 Google 账号注册。",
+      "url": "https://openrouter.ai/",
+      "note": "已有账号无需重新注册"
+    },
+    {
+      "step": "创建或使用 API Key",
+      "detail": "进入 Keys 页面，若已有可用 Key 可直接使用；否则创建一把并给 Key 设一个很低的额度上限。",
+      "url": "https://openrouter.ai/settings/keys"
+    },
+    {
+      "step": "确认模型在线",
+      "detail": "打开模型页确认仍显示 Free，输入输出价格为 $0。",
+      "url": "https://openrouter.ai/stealth/tinsel-alpha",
+      "note": "免费档随时可能下架"
+    },
+    {
+      "step": "调用",
+      "detail": "OpenAI 兼容客户端 base_url 填 https://openrouter.ai/api/v1，模型名填 stealth/tinsel-alpha。",
+      "url": "https://openrouter.ai/docs/quickstart"
+    }
+  ],
+  "product": "OpenRouter Tinsel Alpha",
+  "model": "stealth/tinsel-alpha",
+  "type": "限时免费",
+  "source": "据 X 上的报道 https://x.com/OpenRouter/status/2129023077044670466（@OpenRouter，北京时间 2026-12-05 09:20）；官方模型页 https://openrouter.ai/stealth/tinsel-alpha 与 GET https://openrouter.ai/api/v1/models（本轮 2026-12-05 15:00 档核验，prompt/completion 均为 0）",
+  "providers": [
+    {
+      "name": "OpenRouter",
+      "action_url": "https://openrouter.ai/settings/keys"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "stealth/tinsel-alpha",
+      "action_url": "https://openrouter.ai/stealth/tinsel-alpha"
+    }
+  ],
+  "scenes": [
+    "api",
+    "coding",
+    "agent"
+  ],
+  "barriers": [
+    "need_key"
+  ]
+}

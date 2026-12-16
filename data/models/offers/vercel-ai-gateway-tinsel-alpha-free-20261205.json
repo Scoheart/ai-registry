@@ -1,0 +1,73 @@
+{
+  "id": "vercel-ai-gateway-tinsel-alpha-free-20261205",
+  "title": "Vercel AI Gateway：隐身模型 Tinsel Alpha 隐身期免费（stealth/tinsel-alpha，1M 上下文）",
+  "deadline": null,
+  "url": "https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway",
+  "summary": "据 Vercel 官方 Changelog（Published: December 4, 2026）核验：Tinsel Alpha 已作为 stealth preview 上线 AI Gateway，文案为 free to use during the stealth period。模型名为 stealth/tinsel-alpha；模型页标价 Free，JSON-LD 报价为 0 美元，上下文约 1,048,576，面向可重复的编程子任务与工具调用，也可做文档摘要和抽取。可通过 AI SDK、OpenAI 兼容的 Chat Completions 与 Responses、Anthropic Messages，或接入 AI Gateway 的编程代理调用。官方写明不支持 Zero Data Retention；提示词与输出可能被提供方保留。未公布隐身期结束日。模型页另有 AI Gateway 通用说明：未付费用户每 30 天有 5 美元额度、按 API 价计费；这是平台通用额度说明，不能直接等同于这款目录价为零的模型的计费边界。不要为了这条去新加支付方式或打开自动充值。这与 OpenCode Zen 的 tinsel-alpha-free，以及本轮 OpenRouter 上的同名模型，不是同一接入渠道。",
+  "claim_steps": [
+    "打开 https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway 与 https://vercel.com/ai-gateway/models/stealth/tinsel-alpha，确认仍写免费",
+    "用已有 Vercel 账号登录，在 AI Gateway 创建或续建 API Key（能设额度就设小，能设过期就约 7 天）；不要为了这条去新加支付方式",
+    "调用时使用模型名 stealth/tinsel-alpha，Base URL 为 https://ai-gateway.vercel.sh/v1"
+  ],
+  "collected_at": "2026-12-05T15:10:35+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "已有 Vercel 账号和团队；先前 AI Gateway key 记录的过期时间是 2026-11-17 23:35，现已过期。本轮自动化无法代填登录来续建 key。请在 https://vercel.com/dashboard/ai-gateway 新建一把（能设额度就设小、能设过期就约 7 天），不要为了这条去新加支付方式。同一把 key 也可用于同平台已入库的 Flint v1.1 与 Fish Audio 限免模型。",
+    "at": "2026-12-05T15:10:35+08:00"
+  },
+  "platform": "Vercel AI Gateway",
+  "category": "providers",
+  "claim_guide": [
+    {
+      "step": "核对官方 Changelog 与模型页",
+      "detail": "打开 Changelog 确认仍写 free to use during the stealth period，并打开模型页确认仍标 Free。",
+      "url": "https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway",
+      "note": "模型页：https://vercel.com/ai-gateway/models/stealth/tinsel-alpha"
+    },
+    {
+      "step": "登录已有 Vercel 账号",
+      "detail": "打开 AI Gateway 控制台，用已有账号登录。不要为此新开团队，也不要为了这条去添加支付方式或打开自动充值。",
+      "url": "https://vercel.com/dashboard/ai-gateway"
+    },
+    {
+      "step": "创建或续建 API Key",
+      "detail": "若现有 AI Gateway key 已过期，就新建一把。能设额度上限就尽量设小，能设过期时间就设约 7 天。密钥请自行保存，不要写到聊天或网页。",
+      "url": "https://vercel.com/dashboard/ai-gateway"
+    },
+    {
+      "step": "按模型名调用",
+      "detail": "Base URL 用 https://ai-gateway.vercel.sh/v1，模型名填 stealth/tinsel-alpha。也可在模型页 Playground 先试，或按官方文档用 AI SDK / Chat Completions / Responses / Anthropic Messages 调用。",
+      "url": "https://vercel.com/ai-gateway/models/stealth/tinsel-alpha"
+    }
+  ],
+  "product": "Vercel AI Gateway Tinsel Alpha",
+  "model": "stealth/tinsel-alpha",
+  "type": "隐身期免费",
+  "source": "Vercel 官方 Changelog「Tinsel Alpha is now available in stealth for free on AI Gateway」（Published: December 4, 2026）https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway ；模型页 https://vercel.com/ai-gateway/models/stealth/tinsel-alpha（本轮 2026-12-05 15:00 档核验，标价 Free）",
+  "providers": [
+    {
+      "name": "Vercel AI Gateway",
+      "action_url": "https://vercel.com/docs/ai-gateway"
+    },
+    {
+      "name": "Vercel AI Gateway 模型目录",
+      "action_url": "https://vercel.com/ai-gateway/models/stealth/tinsel-alpha"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "stealth/tinsel-alpha",
+      "action_url": "https://vercel.com/ai-gateway/models/stealth/tinsel-alpha"
+    }
+  ],
+  "scenes": [
+    "api",
+    "coding",
+    "agent"
+  ],
+  "barriers": [
+    "need_key"
+  ]
+}

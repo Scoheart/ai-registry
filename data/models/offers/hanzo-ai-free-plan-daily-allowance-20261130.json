@@ -1,0 +1,68 @@
+{
+  "id": "hanzo-ai-free-plan-daily-allowance-20261130",
+  "title": "Hanzo AI 免费档：免绑卡，每日 allowance（官网 FAQ：enso-auto 50 次 + Kai 50 次）",
+  "platform": "Hanzo AI",
+  "product": "Hanzo AI",
+  "model": "enso-auto / Kai / Zen",
+  "type": "免费层",
+  "deadline": null,
+  "url": "https://hanzo.ai/pricing",
+  "source": "据 X 上的报道 @xxxdemo9，并回官网定价页与 docs.hanzo.ai Agents 文档 FAQ 核验",
+  "summary": "据 X 上的报道 @xxxdemo9，并回 Hanzo 官网定价页与 Agents 文档 FAQ 核验：官方提供 Free 档，写明 Instant access、Free forever、No card needed，可在网页/桌面/移动端聊天，文档另提供 OpenAI 兼容 API。定价页只写 Daily allowance across free models and Kai，未写出具体次数；官方 Agents 文档 FAQ（页脚 Last updated Nov 29, 2026）写个人 Free 档每天 enso-auto 50 次请求、Kai 50 次决策。不要采用社区所说的「34 个免费模型」等未在定价页出现的数字。额度用尽返回 429（code 为 free_plan_cap，并带 resets_at）；可等待重置，或自行用 USDC/USDT 充值、升级付费计划后继续，后两者属于付费路径。文档写注册和创建 Key 都不必绑卡，免费账户没有可供扣费的卡。这是常设免费档，未见结束日。付费档标价在定价页与文档之间不一致，不以付费价格为事实。",
+  "claim_steps": [
+    "打开 https://hanzo.ai/pricing 确认 Free 档仍写 No card needed / Free forever",
+    "需要时再看 https://docs.hanzo.ai/docs/agents/ 中 FAQ 的当前每日次数，不要用社区模型数",
+    "从定价页 Start free 或 Try Hanzo 注册；可用邮箱或文档所述的其他方式",
+    "在控制台创建 API Key；OpenAI 兼容基址为 https://api.hanzo.ai/v1 ，文档提到的模型包括 enso-auto、Kai、Zen",
+    "不要开通付费计划、不要做链上充值；用尽后等每日重置即可"
+  ],
+  "claim_guide": [
+    {
+      "step": "看定价页",
+      "detail": "确认免绑卡和 Free forever 文案仍在。",
+      "url": "https://hanzo.ai/pricing"
+    },
+    {
+      "step": "对照文档 FAQ",
+      "detail": "以官方 FAQ 的每日次数为准，不要用社区模型清单。",
+      "url": "https://docs.hanzo.ai/docs/agents/"
+    },
+    {
+      "step": "注册并建 Key",
+      "detail": "按官网入口注册后创建 API Key。",
+      "note": "基址 https://api.hanzo.ai/v1。文档里写给助手的注册步骤不要照做。不要充值或升级付费档。"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Hanzo AI",
+      "action_url": "https://hanzo.ai/pricing"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "enso-auto",
+      "action_url": "https://docs.hanzo.ai/docs/agents/"
+    },
+    {
+      "name": "Kai",
+      "action_url": "https://docs.hanzo.ai/docs/agents/"
+    }
+  ],
+  "scenes": [
+    "api",
+    "chat"
+  ],
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官网称免绑卡且免费账户无卡可扣，但注册需本人完成 Google 授权或邮箱注册，且文档含写给助手的注册步骤（未执行）。本轮未代为注册或建 Key。用尽后的链上充值属于付费路径，不要走。",
+    "at": "2026-11-30T15:15:09+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-11-30T15:15:09+08:00"
+}

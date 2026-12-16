@@ -1,0 +1,79 @@
+{
+  "id": "larprouter-daily-free-deepseek-glm-20261024",
+  "title": "LarpRouter：DeepSeek-V4.1 Flash / GLM-5.3 Flash 日免费用量（OpenAI 兼容）",
+  "model": "deepseek-v4.1-flash / glm-5.3-flash",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://x.com/guxiaochun888/status/2113981801513505163",
+  "summary": "LarpRouter（larprouter.com）公开目录把 deepseek-v4.1-flash、glm-5.3-flash 标为 Free tier：日免费用量用完后按标价扣费。邀请码首次登录另赠 1M Gift tokens（限指定模型）；邀请页另写首次登录可领 100 万 Gift tokens（限 clef-flash / deepseek-v4.1-flash / glm-5.3-flash）；社区流传的 2M/10M/20M 数字不一致，以控制台与邀请页为准。截止：公开目录 Free tier：日免费用量覆盖 deepseek-v4.1-flash、glm-5.3-flash（用尽后按正常价扣费，不设截止日期）。",
+  "source": "X @guxiaochun888 等；官网 /models 与邀请页核实",
+  "collected_at": "2026-10-24T21:49:33+08:00",
+  "expired": false,
+  "source_post_id": "2113981801513505163",
+  "post_time_bj": "2026-10-24T21:11:52+08:00",
+  "product": "LarpRouter",
+  "providers": [
+    {
+      "name": "LarpRouter",
+      "action_url": "https://larprouter.com"
+    },
+    {
+      "name": "注册 / 登录",
+      "action_url": "https://larprouter.com/sign-in"
+    },
+    {
+      "name": "模型目录",
+      "action_url": "https://larprouter.com/models"
+    },
+    {
+      "name": "Docs",
+      "action_url": "https://larprouter.com/docs"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "deepseek-v4.1-flash",
+      "action_url": "https://larprouter.com/models"
+    },
+    {
+      "name": "glm-5.3-flash",
+      "action_url": "https://larprouter.com/models"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "platform": "LarpRouter",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "打开该平台的官网、控制台或文档中给出的注册页。可用的官方入口包括：LarpRouter：https://larprouter.com。注册 / 登录：https://larprouter.com/sign-in。模型目录：https://larprouter.com/models。Docs：https://larprouter.com/docs",
+      "url": "https://larprouter.com"
+    },
+    {
+      "step": "登录或注册",
+      "detail": "打开登录或注册页，优先点「Continue with Google / 使用 Google 登录」。没有谷歌按钮时，再用邮箱注册（推荐 Gmail），然后到邮箱查收验证邮件或验证码。不要勾选不必要的营销订阅。遇到手机验证、绑卡、实名或人机验证且无法继续时，请自行在该页完成，不要寻找绕过方法",
+      "url": "https://larprouter.com"
+    },
+    {
+      "step": "领取额度或创建 API Key",
+      "detail": "邀请码首次登录另赠 1M Gift tokens（限指定模型）。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+    },
+    {
+      "step": "建议的密钥设置",
+      "detail": "能设过期时间就选大约一周，能设额度上限就设较低上限。若页面只有「永久」或没有限额选项，按实际界面创建，并尽快把密钥放到安全的地方，而不是聊天记录里"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "回到控制台查看免费额度、余额、模型列表或订单/密钥列表，确认对应项目已经出现。如果是 API，把密钥放到环境变量里，按官方文档发一条最小请求。能正常返回即表示领取成功"
+    }
+  ],
+  "claim_steps": [
+    "接口地址 https://larprouter.com/v1"
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "byteplus-modelark-newuser-free-quota-20261202",
+  "title": "BytePlus ModelArk：新用户免费推理额度（LLM 多为每模型 50 万 Token，官方写不过期但可变更）",
+  "platform": "BytePlus",
+  "product": "BytePlus ModelArk",
+  "model": "DeepSeek-V3.1、GPT-OSS-120B、Kimi-K2、Seed 系列等（以活动页实时名单为准）",
+  "type": "新用户免费额度",
+  "deadline": null,
+  "url": "https://www.byteplus.com/en/activity/free",
+  "source": "BytePlus 官方活动页 https://www.byteplus.com/en/activity/free 与官方文档 https://docs.byteplus.com/docs/en/modelark/free-inference-quota.md（本轮 2026-12-02 09:10 北京核验）",
+  "summary": "据 BytePlus 官方新用户活动页与 ModelArk 免费推理额度文档本轮核验：新用户可获模型推理试用额度，活动页写 500K free tokens per model，合计超过 10M tokens；另有 Seedream 图像各 200 张、Seedance 视频 2M tokens 等视觉额度，以活动页实时展示为准。活动页写额度 does not expire, but is subject to change，且 There is no charge to use these products up to their specified free quota。文档写只需注册并完成认证（Register and authenticate），免费额度按模型分别计算、在主账号下共享，只能抵扣按 token 计费的在线推理，不能抵插件、知识库、Batch 推理或上下文缓存存储费。免费额度用尽后调用会失败；若再手动开通对应模型推理服务，可能按量收费。官方提供 Free Tokens Only Mode，在该模式下只消耗赠送的免费额度，接近用尽时会暂停服务以避免额外费用。活动页与额度文档未写免绑卡。本轮未代为注册，也未核到必须先绑卡才能领额度的原文，不能写成已确认免绑卡。不要为试用去开通付费或关闭仅免费模式。同页还有创业云券等其他优惠，不计入本条。",
+  "claim_steps": [
+    "打开 https://www.byteplus.com/en/activity/free 确认新用户免费推理额度仍在展示",
+    "注册 BytePlus 并完成官方要求的认证；若要求绑卡、充值或开通付费，立即停止",
+    "在 ModelArk 控制台查看各模型免费额度，并按文档开启 Free Tokens Only Mode，避免用尽后继续扣费",
+    "在控制台创建 API key。不要手动开通会转为按量付费的模型服务来“续用”赠额"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方活动页",
+      "detail": "确认仍写每模型 50 万 Token 等新用户免费额度，以及额度不过期但可能变更。",
+      "url": "https://www.byteplus.com/en/activity/free"
+    },
+    {
+      "step": "阅读额度规则",
+      "detail": "确认免费额度只抵在线推理、用尽会失败，以及 Free Tokens Only Mode 可在接近额度时暂停以免额外费用。",
+      "url": "https://docs.byteplus.com/docs/en/modelark/free-inference-quota.md"
+    },
+    {
+      "step": "注册并认证",
+      "detail": "按官方流程注册 BytePlus 并完成认证。若弹出绑卡、充值或付费开通，立即停止。",
+      "url": "https://www.byteplus.com/en/activity/free"
+    },
+    {
+      "step": "打开仅免费模式并建 Key",
+      "detail": "在 ModelArk 控制台核对额度，开启 Free Tokens Only Mode，再创建 API key。能设额度上限就设较低上限。",
+      "note": "不要为试用关闭该模式或手动开通按量付费。"
+    }
+  ],
+  "providers": [
+    {
+      "name": "BytePlus 新用户活动页",
+      "action_url": "https://www.byteplus.com/en/activity/free"
+    },
+    {
+      "name": "ModelArk 免费额度文档",
+      "action_url": "https://docs.byteplus.com/docs/en/modelark/free-inference-quota.md"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "api"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_auth",
+    "card_uncertain"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "须注册并认证 BytePlus；官方未在活动页/额度文档写明免绑卡，用尽后若手动开通可能按量收费。本轮不能代填凭据，未代注册。请先打开 Free Tokens Only Mode。",
+    "at": "2026-12-02T09:10:00+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T09:10:00+08:00"
+}

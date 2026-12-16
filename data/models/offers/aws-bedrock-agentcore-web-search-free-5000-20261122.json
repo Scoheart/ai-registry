@@ -1,0 +1,62 @@
+{
+  "id": "aws-bedrock-agentcore-web-search-free-5000-20261122",
+  "title": "Amazon Bedrock AgentCore：网页搜索每月免费查询额度",
+  "platform": "Amazon Bedrock AgentCore",
+  "product": "Web Search API / Web Search Tool",
+  "model": null,
+  "type": "免费层",
+  "deadline": null,
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/bedrock-agentcore-free-web-search-queries/",
+  "source": "AWS What's New（2026-11-17）与 AgentCore 开发者文档",
+  "summary": "AWS 官方 What's New（2026-11-17）写明：通过 AgentCore Gateway 的 Web Search Tool 与 Web Search API，每月提供 5,000 次免费网页搜索查询。开发者指南确认存在每月免费查询，对每个 AWS 账号自动生效、不必单独开通；Tool 与 API 共用额度，在支持的商业区之间共享，组织内各账号按 AWS Free Tier 口径共享，每个日历月开始时按 UTC 重置，未用完不结转。超出后按标准价格计费，不会中断请求。支持区域包括 us-east-1、us-east-2、us-west-2、eu-west-1、ap-southeast-2、ap-northeast-1；不适用于 AWS GovCloud（US）的 API。本轮核验时定价页正文只写 Web Search 为 $7 / 1,000 queries，未再展示 5,000 这个免费数量，具体免费次数以 What's New 为准，超量单价以定价页为准。这不是聊天模型额度，也未公布活动结束日。",
+  "claim_steps": [
+    "对照 AWS What's New 与 Web Search API 文档核对规则",
+    "使用已有或新建的 AWS 账号，在支持区域通过 InvokeWebSearch API 或把 Web Search Tool 加到 AgentCore Gateway",
+    "在 AWS Billing 查看用量；建议先设零支出预算，避免超出后按定价计费"
+  ],
+  "claim_guide": [
+    {
+      "step": "阅读官方公告",
+      "detail": "打开 AWS What's New，核对每月免费查询的说明和适用区域。",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/bedrock-agentcore-free-web-search-queries/"
+    },
+    {
+      "step": "阅读开发者文档",
+      "detail": "查看 Web Search API 文档，确认自动生效、共用额度、按 UTC 每月重置等规则。",
+      "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/web-search-api.html"
+    },
+    {
+      "step": "用 AWS 账号调用",
+      "detail": "使用已有或新建的 AWS 账号，在支持区域通过 InvokeWebSearch API 调用，或把 Web Search Tool 加到 AgentCore Gateway。官方称免费额度自动生效，不必另外领取。",
+      "note": "需要 IAM（API）或 Gateway/JWT（Tool）。旧路径 web-search-tool.html 会落到指南根路径，不要用。"
+    },
+    {
+      "step": "查看用量并设预算",
+      "detail": "用量可在 AWS Billing 查看；免费查询显示为无费用。建议按官方文档创建零支出预算，避免超出后按定价页的 $7 / 1,000 次计费。",
+      "url": "https://aws.amazon.com/bedrock/agentcore/pricing/"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Amazon Bedrock AgentCore",
+      "action_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/bedrock-agentcore-free-web-search-queries/"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "search",
+    "api"
+  ],
+  "barriers": [
+    "aws_account"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-22T00:24:27+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "success",
+    "note": "官方写明对每个 AWS 账号自动生效，不必单独领取；你已有 AWS 账号。本轮未登录控制台核实用量。超额会按次计费，建议先设零支出预算。",
+    "at": "2026-11-22T00:24:27+08:00"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "freepi-coding-agent-15k-daily-credits-20261015",
+  "title": "free-pi：广告补贴的免费终端编码 Agent，每天 15k 免费额度",
+  "model": "free-pi 托管模型（额度用尽降级为较慢模型）",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://x.com/DennisonBertram/status/2110742244701491304",
+  "summary": "free-pi 是基于 Pi agent harness（Mario Zechner / earendil-works）预配置的终端编码 Agent，推理费用由终端内小广告承担，用户无需 API Key、无需支付信息。每日 15k 免费额度，超额降级为较慢模型；广告补贴；需 GitHub 登录；作者 10/15 宣布：所有用户每天 15k 免费额度、各国相同；用完不会断，而是降级到较慢模型；用法：npx free-pi-cli，GitHub 设备码登录；仍属早期实验。注意：会话数据可能被用于训练模型。",
+  "source": "x.com/@DennisonBertram/status/2110742244701491304",
+  "collected_at": "2026-10-15T22:47:00+08:00",
+  "expired": false,
+  "source_post_id": "2110742244701491304",
+  "product": "free-pi",
+  "providers": [],
+  "agents": [
+    {
+      "name": "free-pi 官网",
+      "action_url": "https://freepi.ai"
+    },
+    {
+      "name": "free-pi-cli（npm）",
+      "action_url": "https://www.npmjs.com/package/free-pi-cli"
+    }
+  ],
+  "models": [],
+  "scenes": [
+    "coding"
+  ],
+  "barriers": [
+    "need_client"
+  ],
+  "platform": "free-pi",
+  "claim_guide": [
+    {
+      "step": "打开官方站点或下载页",
+      "detail": "这一条主要在客户端、IDE 或插件内领取，而不是只在网页开 Key。可用的官方入口包括：注册/登录入口：https://alysiscode.com",
+      "url": "https://alysiscode.com"
+    },
+    {
+      "step": "安装应用",
+      "detail": "只从官方站点或条目给出的官方地址安装，避免第三方改装包。安装后打开应用"
+    },
+    {
+      "step": "在应用内登录",
+      "detail": "需要先安装对应的客户端、插件或 IDE。安装后在应用内登录：若有 Google 登录请优先使用，否则按应用支持的 GitHub / 邮箱方式登录",
+      "url": "https://alysiscode.com"
+    },
+    {
+      "step": "领取或启用免费额度",
+      "detail": "主要在客户端、IDE 或插件里领取，不只是网页开一个 Key。都要装客户端/插件，或 GitHub 登录，或候补邀请。不适合批量自动网页申请。每日 15k 免费额度，超额降级为较慢模型。广告补贴。需 GitHub 登录"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "在应用内对目标模型发一条短消息，或查看用量页出现了免费额度/次数，即表示领取成功。若完全没有 API Key 入口，就不必强行去找"
+    }
+  ]
+}

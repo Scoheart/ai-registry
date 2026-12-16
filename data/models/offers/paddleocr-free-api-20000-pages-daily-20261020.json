@@ -1,0 +1,66 @@
+{
+  "id": "paddleocr-free-api-20000-pages-daily-20261020",
+  "title": "PaddleOCR 官网免费 API：每天文档解析上限提到 20,000 页，支持批量 PDF、MCP 与 Skills",
+  "model": "PaddleOCR-VL-1.6（0.9B）/ PP-OCRv6 / PP-StructureV3",
+  "type": "API",
+  "deadline": null,
+  "url": "https://x.com/seve156/status/2112510345906724879",
+  "summary": "百度飞桨 PaddleOCR 官方文档写明：官网免费 API 支持大批量 PDF 解析，并提供 MCP 和 Agent Skills，可直接接进 Claude Code 等 AI 工具做扫描件转文字、表格公式识别。每日文档解析上限 20,000 页。需登录百度 AI Studio 获取 Token，额度以官网当天显示为准。",
+  "source": "x @seve156；PaddleOCR 官方文档首页 Tips 已核实（每日 20,000 页免费）",
+  "collected_at": "2026-10-20T20:52:00+08:00",
+  "expired": false,
+  "source_post_id": "2112510345906724879",
+  "post_time_bj": "2026-10-20T19:44:49+08:00",
+  "product": "PaddleOCR 官网 API（百度飞桨）",
+  "providers": [
+    {
+      "name": "PaddleOCR 官网（在线使用 / API）",
+      "action_url": "https://www.paddleocr.com"
+    },
+    {
+      "name": "百度 AI Studio PaddleOCR",
+      "action_url": "https://aistudio.baidu.com/paddleocr"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "PaddleOCR 文档",
+      "action_url": "https://www.paddleocr.ai/main/index.html"
+    },
+    {
+      "name": "PaddleOCR GitHub",
+      "action_url": "https://github.com/PaddlePaddle/PaddleOCR"
+    }
+  ],
+  "scenes": [
+    "ocr",
+    "coding"
+  ],
+  "barriers": [
+    "need_key",
+    "cn_account"
+  ],
+  "platform": "PaddleOCR",
+  "claim_guide": [
+    {
+      "step": "打开控制台",
+      "detail": "打开该国内平台的控制台或活动页。请使用官方域名，不要从来路不明的短链接登录。可用的官方入口包括：PaddleOCR 官网（在线使用 / API）：https://www.paddleocr.com。百度 AI Studio PaddleOCR：https://aistudio.baidu.com/paddleocr。注册/登录入口：https://www.paddleocr.com/",
+      "url": "https://www.paddleocr.com"
+    },
+    {
+      "step": "登录",
+      "detail": "按控制台提示填写本人信息，不要使用他人身份",
+      "url": "https://www.paddleocr.com",
+      "note": "通常需要国内手机号"
+    },
+    {
+      "step": "创建 API Key（若需要接口）",
+      "detail": "领取成功后，如果要走 API，到控制台的密钥/API Key 管理页创建。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "在费用中心或额度页看到赠送余额/免费额度，或在体验中心成功调用目标模型。再用官方示例发一条最小 API 请求（如已建 Key）"
+    }
+  ]
+}

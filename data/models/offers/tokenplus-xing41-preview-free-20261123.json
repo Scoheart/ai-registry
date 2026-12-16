@@ -1,0 +1,76 @@
+{
+  "id": "tokenplus-xing41-preview-free-20261123",
+  "title": "TokenPlus：中国电信 Xing4.1-Preview 免费线路（teleai/xing4.1-preview:free，模型页标 ¥0）",
+  "platform": "TokenPlus",
+  "product": "TokenPlus 模型广场",
+  "model": "teleai/xing4.1-preview:free",
+  "type": "限免",
+  "deadline": null,
+  "url": "https://www.tokenplus.cn/models",
+  "source": "据 X 上的报道（@panghuggggg，2026-11-27T15:56:13Z）后回 TokenPlus 模型广场核验（本轮抓取）",
+  "summary": "据 X 上的社区报道并回 TokenPlus 官网核验：模型广场目前列出「天翼 XingChen-AGI: Xing4.1-Preview（免费）」，模型 ID 为 teleai/xing4.1-preview:free，输入、输出和缓存均为 ¥0.00，服务商为天翼，发布时间 2026/11/23；同页不带 :free 后缀的 teleai/xing4.1-preview 价目也显示 ¥0.00。上下文 1M、最大输出 128K。TokenPlus 是多服务商统一 API 聚合平台，不是天翼官方站点。社区称可免费用到 12 月 15 日，但 TokenPlus 模型页与文档总览未写免费结束时间，不能当作已核验截止。是否免绑卡、限速和配额也未在公开模型页写清。天翼官方产品页本轮未核到对应免费期或配额说明。",
+  "claim_steps": [
+    "打开 https://www.tokenplus.cn/models 确认 teleai/xing4.1-preview:free 仍显示 ¥0",
+    "阅读 https://www.tokenplus.cn/docs/guides/overview ，如注册或建 key 时要求绑卡、充值或开通付费请停止",
+    "在 TokenPlus 注册或登录并创建 API Key（不要把完整密钥写到聊天或网页里）",
+    "按文档设置兼容接口的 base_url，模型名填写 teleai/xing4.1-preview:free",
+    "先在控制台查看是否有额度或限速说明，不要把模型页 ¥0 当成已到账的定额度"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对模型广场",
+      "detail": "确认「Xing4.1-Preview（免费）」和模型 ID teleai/xing4.1-preview:free 仍标 ¥0。",
+      "url": "https://www.tokenplus.cn/models"
+    },
+    {
+      "step": "阅读平台文档",
+      "detail": "先看接入说明，并注意这是聚合平台而不是天翼官网。",
+      "url": "https://www.tokenplus.cn/docs/guides/overview"
+    },
+    {
+      "step": "注册或登录",
+      "detail": "仅在不要求绑卡、充值或开通付费套餐时继续；否则停止。"
+    },
+    {
+      "step": "创建 API Key",
+      "detail": "在控制台创建密钥，不要把完整密钥粘贴到聊天或无关网页。"
+    },
+    {
+      "step": "按文档填写接口",
+      "detail": "使用文档中的 base_url，模型名填写 teleai/xing4.1-preview:free。"
+    },
+    {
+      "step": "查看控制台限额",
+      "detail": "模型页未写截止、配额和是否免绑卡；社区所说的 12 月 15 日尚未被官网证实。",
+      "note": "天翼官方免费期本轮未核到。"
+    }
+  ],
+  "providers": [
+    {
+      "name": "TokenPlus",
+      "action_url": "https://www.tokenplus.cn/models"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "teleai/xing4.1-preview:free",
+      "action_url": "https://www.tokenplus.cn/models"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "barriers": [
+    "need_signup",
+    "terms_unclear"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "at": "2026-11-28T00:25:01+08:00",
+    "note": "TokenPlus 公开页未写清是否免绑卡、配额和截止，零费用边界不能确认，本轮未代为注册或建 key。"
+  },
+  "expired": false,
+  "collected_at": "2026-11-28T00:25:01+08:00"
+}

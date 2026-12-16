@@ -1,0 +1,79 @@
+{
+  "id": "jevapi-pro-20-signup-credits-no-card-20261202",
+  "title": "Jev API Pro：新账号 20 决策积分，官方免绑卡试用（按量扣费额度，不是单价免费）",
+  "platform": "Jev API Pro",
+  "product": "Jev API Pro decision API",
+  "model": "Jev 决策模型（官方通过 OpenRouter 访问 TypeSafe 的 Jev；调用 POST /api/v1/decisions 时不必另填模型 id）",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://jevapi.pro/",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验 Jev API Pro 官方首页 https://jevapi.pro/ 、官方定价页 https://jevapi.pro/pricing 、官方登录页 https://jevapi.pro/login 、官方 Quickstart https://jevapi.pro/guides/jevapi-quickstart 、官方鉴权文档 https://jevapi.pro/docs/authentication 、官方限额与积分规则 https://jevapi.pro/docs/rate-limits ，以及官方错误处理页 https://jevapi.pro/docs/errors 。不要把该独立工作区与 TypeSafe 官方产品或已上线的 meraGPT 任务模型混用，也不要把 $29 积分包、年付套餐或导航上的「2 months free」写成新条。",
+  "summary": "Jev API Pro（jevapi.pro）是独立开发者工作区，通过 OpenRouter 访问 TypeSafe 的 Jev 决策模型，提供可直接调用的托管 REST API，不必自行部署。官方反复写明：它不是 TypeSafe 官方网站或计费控制台，Not affiliated with TypeSafe。官方首页与多处页脚写 20 signup credits · No card for the trial，以及 One anonymous decision a day · 20 credits when you sign up · No card for the trial。官方登录页写 New accounts receive 20 credits。官方鉴权文档写 A successful first sign-in grants 20 decision credits, once per account。官方限额页写 New accounts receive 20 credits once. A signed-in daily check-in adds two credits once per UTC day。FAQ：What does a credit buy? One completed classification within the published input limits uses one credit. Signed-in accounts receive 20 signup credits and can claim two daily check-in credits。每日领取弹层写 Claim 2 free credits each UTC day — 14 across seven claims. No purchase needed. Credits do not expire。这是按量扣费额度，不是单价免费；一次成功决策扣 1 积分（单标签或最多四个 typed questions 同价），失败的账号请求会退还积分。入口：在 https://jevapi.pro/login 用 Google 或邮箱验证码登录，到工作区仪表盘创建 Key（以 jvp_ 开头，只显示一次，每天最多创建 5 个）。调用 POST https://jevapi.pro/api/v1/decisions ，Authorization: Bearer，并带 Idempotency-Key。官方错误页：402 means the account has no decision credits left；429 means a rate limit。限额页：HTTP 402 means the account needs credits or an active plan；已登录账号最多每分钟 60 次决策请求。不要为领取这 20 积分或每日签到去购买 $29 积分包或年付套餐；导航上的 2 months free 是年付套餐相对 12 期月付的折扣表述，不是免费 API 赠额。无需账号的浏览器试用是每源地址每个 UTC 日 1 次，属于网页试用，不是这条带 Key 的 API 赠额。本轮未代为登录或点击每日领取。官方未公布这条注册赠额活动本身的结束日期。",
+  "free_terms": "入口：https://jevapi.pro/ 。在 https://jevapi.pro/login 用 Google 或邮箱验证码登录（官方写 No card for the trial，首次登录一次发放 20 决策积分），到工作区仪表盘创建以 jvp_ 开头的 API Key。调用 POST https://jevapi.pro/api/v1/decisions 。这是按量扣费额度，不是单价免费；一次成功决策扣 1 积分。已登录账号每个 UTC 日可再领取 2 积分，积分官方写不会过期。用尽返回 402，限流返回 429。若注册或创建 Key 时被要求绑卡或打开自动续费，请停止。不要为领取免费积分去购买积分包或套餐。不要把 TypeSafe 或 OpenRouter 的 Key 拿到这里用。",
+  "claim_steps": [
+    "打开 https://jevapi.pro/ 与 https://jevapi.pro/docs/rate-limits ，确认仍写 20 signup credits、No card for the trial，以及 New accounts receive 20 credits once",
+    "在 https://jevapi.pro/login 用 Google 或邮箱验证码登录，到工作区仪表盘创建 API Key（以 jvp_ 开头，只显示一次）。官方写试用不必绑卡。若流程要求绑卡或打开自动续费，立即停止。不要为领取这 20 积分去购买 $29 积分包",
+    "把请求发到 https://jevapi.pro/api/v1/decisions ，Authorization: Bearer，并带唯一 Idempotency-Key。这是按量扣费额度，一次成功决策扣 1 积分。已登录账号如需每日 2 积分，须在工作区自行领取，本轮不能代领",
+    "积分用尽官方返回 402；限流返回 429。不要为继续调用去购买套餐或积分包，除非你自己决定付费。不要把 TypeSafe / OpenRouter Key 用在此工作区"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方首页与限额页",
+      "detail": "确认仍写新账号 20 积分、试用不必绑卡。这是按量扣费额度，不是单价免费。该站是独立工作区，不是 TypeSafe 官方产品。",
+      "url": "https://jevapi.pro/"
+    },
+    {
+      "step": "登录并创建 Key",
+      "detail": "用 Google 或邮箱验证码登录。官方写首次登录一次发放 20 决策积分。Key 以 jvp_ 开头，只显示一次。",
+      "url": "https://jevapi.pro/login",
+      "note": "若出现绑卡或自动续费，不要继续。不要为领取免费积分去买 $29 包或年付套餐。每日 2 积分须自行领取，本轮不能代领。"
+    },
+    {
+      "step": "按官方接口调用",
+      "detail": "POST https://jevapi.pro/api/v1/decisions ，带 Bearer 与 Idempotency-Key。不必另填模型 id。",
+      "url": "https://jevapi.pro/guides/jevapi-quickstart"
+    },
+    {
+      "step": "注意用尽行为与限额",
+      "detail": "无决策积分返回 402；限流返回 429。已登录账号最多每分钟 60 次决策请求。",
+      "url": "https://jevapi.pro/docs/errors"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Jev API Pro 首页",
+      "action_url": "https://jevapi.pro/"
+    },
+    {
+      "name": "Jev API Pro 登录",
+      "action_url": "https://jevapi.pro/login"
+    },
+    {
+      "name": "Jev API Pro Quickstart",
+      "action_url": "https://jevapi.pro/guides/jevapi-quickstart"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Jev（POST /api/v1/decisions，官方不另填模型 id）",
+      "action_url": "https://jevapi.pro/guides/jevapi-quickstart"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方写可用 Google 或邮箱验证码免绑卡登录，首次获得 20 决策积分，然后自助创建 Key；登录/注册需要本人在场，本轮不能代填凭据，也未代注册或点击每日领取。不要为领取免费积分去绑卡或购买套餐。",
+    "at": "2026-12-02T05:44:00+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T05:44:00+08:00"
+}

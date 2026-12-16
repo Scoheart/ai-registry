@@ -1,0 +1,69 @@
+{
+  "id": "openference-qwen4-35b-a3b-uncensored-free-dec11-20261205",
+  "title": "Openference：Qwen4-35B-A3B-Uncensored-Free 限免至 2026-12-11 UTC（含当日）",
+  "deadline": "2026-12-12T07:59:59+08:00",
+  "url": "https://www.openference.com/free-ai-api",
+  "summary": "据 Openference 官方免费 API 页本轮核验，目录中仍有 Qwen4-35B-A3B-Uncensored-Free：上下文现为 256K（下午 15:00 档该格曾为 48K，本轮活页已改回 256K，页上已搜不到 48K），仍支持视觉与工具调用，最后免费日仍为 2026-12-11 UTC（含当日，合北京 2026-12-12 07:59:59）。免费调用不占用套餐额度、也不扣除余额；无套餐账号须至少有 1 美元余额作为门槛，免费调用不会花掉这笔余额，余额不足时返回 HTTP 402。已订阅套餐的账号不必另备这笔余额。必须开启流式请求，否则返回 400。受公平使用和每日限额约束，超限返回 429。过了最后免费日后会停止提供，不是转成低价计费。不要为了调用这条免费模型去充值或订阅。不要与 OpenRouter 上的付费 Qwen4 35B A3B 混用。",
+  "claim_steps": [
+    "打开 https://www.openference.com/free-ai-api 确认 Qwen4-35B-A3B-Uncensored-Free 仍在 Free today 表中",
+    "仅当账号已订阅套餐，或账户里已经有至少 1 美元余额时再继续；不要为了这条去充值或订阅",
+    "在控制台创建 API key，能限制模型时只放行该免费模型",
+    "调用 base URL https://api.openference.com/v1 ，模型名 Qwen4-35B-A3B-Uncensored-Free，必须设置 stream=true"
+  ],
+  "collected_at": "2026-12-05T09:12:48+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "无套餐账号须至少有 1 美元余额才能调用，本轮不能代为充值。已有套餐或已有余额的，需本人确认 Google 授权后才能进控制台。不要为这条去绑卡或充值。",
+    "at": "2026-12-05T09:12:48+08:00"
+  },
+  "platform": "Openference",
+  "category": "providers",
+  "claim_guide": [
+    {
+      "step": "阅读官方说明",
+      "detail": "打开官方免费 API 页，确认 Qwen4-35B-A3B-Uncensored-Free 仍在 Free today 表中。",
+      "url": "https://www.openference.com/free-ai-api"
+    },
+    {
+      "step": "确认自己是否已符合门槛",
+      "detail": "已订阅套餐，或账户里已经有至少 1 美元余额，才继续。不要为了这条去添加支付方式、购买套餐或充值。"
+    },
+    {
+      "step": "创建 API key",
+      "detail": "登录控制台进入 API Keys，点击 Create API Key。密钥只显示一次。如可限制模型，只放行该免费模型。",
+      "url": "https://openference.com"
+    },
+    {
+      "step": "配置调用",
+      "detail": "Base URL 为 https://api.openference.com/v1 ，使用 Bearer 鉴权。模型名为 Qwen4-35B-A3B-Uncensored-Free。请求必须带 stream=true。",
+      "url": "https://www.openference.com/free-ai-api"
+    }
+  ],
+  "product": "Openference Qwen4-35B-A3B-Uncensored-Free",
+  "model": "Qwen4-35B-A3B-Uncensored-Free",
+  "type": "限时免费",
+  "source": "Openference 官方免费 API 页 https://www.openference.com/free-ai-api（本轮 2026-12-05 21:00 档核验，上下文现为 256K）",
+  "providers": [
+    {
+      "name": "Openference",
+      "action_url": "https://www.openference.com/free-ai-api"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Qwen4-35B-A3B-Uncensored-Free",
+      "action_url": "https://www.openference.com/free-ai-api"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "barriers": [
+    "need_balance_or_plan"
+  ],
+  "updated_at": "2026-12-05T21:10:27+08:00",
+  "update_note": "官方免费表将该模型上下文由下午的 48K 改回 256K，截止日期未变",
+  "last_verified_at": "2026-12-05T21:10:27+08:00"
+}

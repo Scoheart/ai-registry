@@ -1,0 +1,80 @@
+{
+  "id": "opencode-zen-mimo-v26-flash-free-20261202",
+  "title": "OpenCode Zen：MiMo-V2.6-Flash Free 限时 $0（多模态，约 200K 上下文）",
+  "platform": "OpenCode",
+  "product": "MiMo-V2.6-Flash Free",
+  "model": "mimo-v2.6-flash-free",
+  "type": "限时",
+  "deadline": null,
+  "url": "https://opencode.ai/docs/console/models/",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验 OpenCode 官方文档 https://opencode.ai/docs/console/models/（含 Free models 与 Privacy 两节）以及官方模型目录 https://opencode.ai/zen/v1/models 与 https://opencode.ai/inference/v1/models。文档写明 MiMo-V2.6-Flash Free 限时在 OpenCode 上可用，团队用这段时间收集反馈；目录 API 中输入/输出/缓存读价格均为 0，上下文 200000、最大输出 32000，支持文本以及图像/音频/视频输入。本轮官方 Privacy 例外名单未单独列出该模型（与 Seaglass / Big Pickle 等不同），不以二手报道补写训练条款。",
+  "summary": "OpenCode 官方文档与 zen/v1/models、inference/v1/models 目录本轮核验：MiMo-V2.6-Flash Free（模型 ID mimo-v2.6-flash-free，客户端里也可写 opencode/mimo-v2.6-flash-free）仍在免费名单。官方 Free models 一节原文：限时在 OpenCode 上可用，团队用这段时间收集反馈。目录 API 中文本输入/输出/缓存读价格均为 0，上下文约 200K、单次最多约 32K 输出，支持工具调用与推理；输入模态包括文本、图像、音频和视频，输出为文本。本轮官方 Privacy 例外名单没有单独写该模型在免费期会把数据用于训练，因此不把「用于改进模型」写成已核实条款；但仍不要提交机密内容。官方写明免费档聊天模型须在 OpenCode 客户端内使用，不要为这条去加账单、充值或打开自动充值。官方未公布截止日期，也未公布每日请求上限。这是 OpenCode 托管调用，不是让你下载权重自己部署。",
+  "free_terms": "入口：https://opencode.ai/docs/console/models/ 。安装官方 OpenCode 客户端并登录，在会话里用 /connect 选择 OpenCode，不要去加信用卡或充值；再用 /models 选 MiMo-V2.6-Flash Free（mimo-v2.6-flash-free）。也可按文档使用 https://opencode.ai/inference/openai/v1/chat/completions ，但官方写明免费档聊天模型要求在 OpenCode 客户端内使用。限额：官方未公布每日次数；输入输出与缓存读均为 $0。门槛：OpenCode 账号，官方未要求为该免费模型绑卡。截止：官方只写 limited time，未给日期，可能随时下架。若出现绑卡或自动充值，请停止。",
+  "claim_steps": [
+    "打开 https://opencode.ai/docs/console/models/ 确认 Free models 一节仍列出 MiMo-V2.6-Flash Free，并阅读「限时可用、用于收集反馈」以及「免费档聊天模型须在 OpenCode 客户端使用」",
+    "从 https://opencode.ai/ 安装官方 OpenCode 客户端并登录。若控制台或 /connect 要求填写账单、绑卡或充值，先尝试只登录后在 /models 里选免费模型；仍被强制付费则停止，不要为这条免费模型去加卡或充值",
+    "在客户端会话里运行 /models，选择 MiMo-V2.6-Flash Free（模型 ID mimo-v2.6-flash-free，配置里可写 opencode/mimo-v2.6-flash-free）",
+    "官方未公布截止日，下架以文档/目录为准。不要在其他 IDE 里把它当通用免费 API 用，也不要提交机密内容"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方文档与目录",
+      "detail": "确认 MiMo-V2.6-Flash Free 仍在 Free models 名单，并阅读限时、收集反馈和「免费档须用 OpenCode 客户端」的说明。",
+      "url": "https://opencode.ai/docs/console/models/"
+    },
+    {
+      "step": "安装并登录客户端",
+      "detail": "从官网安装 OpenCode 并登录。先不要充值；若只为使用免费模型却被要求绑卡，请停止。",
+      "url": "https://opencode.ai/"
+    },
+    {
+      "step": "选用本模型",
+      "detail": "在客户端运行 /models，选择 MiMo-V2.6-Flash Free（mimo-v2.6-flash-free）。配置格式为 opencode/mimo-v2.6-flash-free。",
+      "url": "https://opencode.ai/docs/console/models/"
+    },
+    {
+      "step": "注意范围",
+      "detail": "官方未写截止日。免费档须在 OpenCode 客户端内使用，不要接到其他客户端当通用 API。"
+    }
+  ],
+  "providers": [
+    {
+      "name": "OpenCode 官方模型文档",
+      "action_url": "https://opencode.ai/docs/console/models/"
+    },
+    {
+      "name": "OpenCode 控制台/下载",
+      "action_url": "https://opencode.ai/"
+    }
+  ],
+  "agents": [
+    {
+      "name": "OpenCode",
+      "action_url": "https://opencode.ai/"
+    }
+  ],
+  "models": [
+    {
+      "name": "MiMo-V2.6-Flash Free",
+      "action_url": "https://opencode.ai/docs/console/models/"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat",
+    "multimodal"
+  ],
+  "barriers": [
+    "need_client",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方免费档在 OpenCode 客户端内选用，登录需要本人在场，本轮不能代注册或代登录，也未要求为该免费模型绑卡或充值。",
+    "at": "2026-12-02T01:26:00+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T01:26:00+08:00"
+}

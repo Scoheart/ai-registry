@@ -1,0 +1,70 @@
+{
+  "id": "opencode-beam-free-still-free-20261111",
+  "title": "已结束：OpenCode：官方文档已不再列出 Reflection Beam Free（beam-free）",
+  "platform": "OpenCode",
+  "product": "OpenCode Zen",
+  "model": "beam-free",
+  "type": "Agent",
+  "deadline": null,
+  "url": "https://opencode.ai/docs/zen/#free-models",
+  "source": "OpenCode Console 官方文档 Pricing / Free models 段落与 /zen/v1/models 实时列表（2026-11-11 17:05 北京抓取）；2026-12-02 状态更新：官方文档已撤下 beam-free（本轮 2026-12-02 09:10 核验）",
+  "summary": "本轮核验 OpenCode 官方 zen.md / console 模型文档：Beam Free（beam-free）已从免费模型名单中撤下，文档未另写 Ended。这与 provider 条目 opencode-zen-beam-free-20261202 是同一 OpenCode 入口，不要和 Vercel AI Gateway 的 reflection/beam-free 混淆。原条款回顾：输入输出和缓存读取曾为免费，限时免费，约 1M 上下文，须 OpenCode 账号，不对中国大陆（含港澳）等多个地区开放。",
+  "claim_steps": [
+    "安装 OpenCode 并登录 OpenCode Console 获取 API Key",
+    "在 OpenCode 里运行 /connect 粘贴 Key",
+    "运行 /models 选择 Beam Free（beam-free）"
+  ],
+  "claim_guide": [
+    {
+      "step": "安装 OpenCode",
+      "detail": "从 OpenCode 官网按说明安装客户端并在终端启动",
+      "url": "https://opencode.ai/",
+      "note": "只用官方来源安装"
+    },
+    {
+      "step": "获取 Console Key",
+      "detail": "登录 OpenCode Console，在 API Key 相关页面创建并复制 key",
+      "url": "https://opencode.ai/docs/zen/",
+      "note": "不对中国大陆及港澳开放"
+    },
+    {
+      "step": "连接 Key",
+      "detail": "在 OpenCode 里运行 /connect，选择 OpenCode 并粘贴 key",
+      "url": "https://opencode.ai/docs/zen/",
+      "note": ""
+    },
+    {
+      "step": "选择模型",
+      "detail": "运行 /models，选 Beam Free（beam-free）开始使用",
+      "url": "https://opencode.ai/docs/zen/",
+      "note": "限时免费，结束日未公布"
+    }
+  ],
+  "providers": [],
+  "agents": [
+    {
+      "name": "OpenCode",
+      "action_url": "https://opencode.ai/"
+    }
+  ],
+  "models": [
+    {
+      "name": "beam-free",
+      "action_url": "https://opencode.ai/docs/zen/"
+    }
+  ],
+  "scenes": [
+    "coding"
+  ],
+  "barriers": [
+    "need_client"
+  ],
+  "category": "agents",
+  "collected_at": "2026-11-11T17:12:00+08:00",
+  "expired": true,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方文档已不再列出 beam-free，不能再按该免费模型领取。",
+    "at": "2026-12-02T09:10:00+08:00"
+  }
+}

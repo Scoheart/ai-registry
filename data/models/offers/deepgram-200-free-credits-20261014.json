@@ -1,0 +1,63 @@
+{
+  "id": "deepgram-200-free-credits-20261014",
+  "title": "Deepgram：新账号送 $200 免费语音 API 额度（免绑卡）",
+  "model": "Nova-3 / Flux STT / Aura TTS / Voice Agent API",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://x.com/wiretap_ai/status/2110215367956336987",
+  "summary": "Deepgram 官方定价页确认：新账号 Pay As You Go 送 $200 免费额度。适合会议纪要、语音 Agent 原型。用完为止（官方称无 12 个月强制过期类限制，以控制台为准）；官方写明信用额用完前可用（约合 Nova 转录数万分钟量级）；覆盖语音转写（Nova/Flux）、TTS、Voice Agent 等公开模型 endpoint；用完后按量付费。门槛：Deepgram 官方定价页确认：新账号 Pay As You Go 送 $200 免费额度，无需绑卡、无最低消费。",
+  "source": "wiretap_ai",
+  "collected_at": "2026-10-14T12:48:55+08:00",
+  "expired": false,
+  "source_post_id": "2110215367956336987",
+  "product": "Deepgram $200 signup credit",
+  "providers": [
+    {
+      "name": "Deepgram 定价",
+      "action_url": "https://deepgram.com/pricing"
+    },
+    {
+      "name": "Deepgram Console 注册",
+      "action_url": "https://console.deepgram.com/signup"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Deepgram 模型/文档",
+      "action_url": "https://developers.deepgram.com/"
+    }
+  ],
+  "scenes": [
+    "chat"
+  ],
+  "barriers": [
+    "need_key",
+    "zero_signup"
+  ],
+  "platform": "Deepgram",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "打开该平台的官网、控制台或文档中给出的注册页。可用的官方入口包括：Deepgram 定价：https://deepgram.com/pricing。Deepgram Console 注册：https://console.deepgram.com/signup",
+      "url": "https://deepgram.com/pricing"
+    },
+    {
+      "step": "登录或注册",
+      "detail": "打开登录或注册页，优先点「Continue with Google / 使用 Google 登录」。没有谷歌按钮时，再用邮箱注册（推荐 Gmail），然后到邮箱查收验证邮件或验证码。不要勾选不必要的营销订阅。遇到手机验证、绑卡、实名或人机验证且无法继续时，请自行在该页完成，不要寻找绕过方法",
+      "url": "https://deepgram.com/pricing"
+    },
+    {
+      "step": "领取额度或创建 API Key",
+      "detail": "新账号 $200 免费额度。免绑卡。用完为止（官方称无 12 个月强制过期类限制，以控制台为准）。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+    },
+    {
+      "step": "建议的密钥设置",
+      "detail": "能设过期时间就选大约一周，能设额度上限就设较低上限。若页面只有「永久」或没有限额选项，按实际界面创建，并尽快把密钥放到安全的地方，而不是聊天记录里"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "回到控制台查看免费额度、余额、模型列表或订单/密钥列表，确认对应项目已经出现。如果是 API，把密钥放到环境变量里，按官方文档发一条最小请求。能正常返回即表示领取成功"
+    }
+  ]
+}

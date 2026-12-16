@@ -1,0 +1,57 @@
+{
+  "collected_at": "2026-11-11T01:15:00+08:00",
+  "expired": false,
+  "auto_claim": null,
+  "agents": [],
+  "models": [],
+  "deadline": "",
+  "id": "moark-gitee-ai-100-calls-daily-20261111",
+  "title": "模力方舟（原 Gitee AI）：免费体验访问令牌每天 100 次（免买资源包）",
+  "url": "https://moark.com/docs/FAQ",
+  "summary": "据模力方舟官方 FAQ 与访问令牌文档核实：购买前可在模型广场用系统默认创建的「免费体验访问令牌」体验，每位用户每天 100 次免费调用，使用该令牌不会扣费，也无法编辑或删除。达到当日上限会返回 400（已达到最大当日免费 API 使用次数）；OpenAI 兼容地址为，另有 Anthropic 兼容地址。门槛：模力方舟/Gitee 账号（国内平台，注册方式以官网为准）。官方明确该令牌仅供体验，不建议用于生产。官方未公布截止时间。",
+  "claim_steps": [
+    "打开 https://moark.com 注册或登录模力方舟账号",
+    "进入工作台 → 设置 → 访问令牌，复制系统默认的「免费体验访问令牌」",
+    "把客户端 base_url 设为 https://api.moark.com/v1，在模型广场选择可体验的模型调用",
+    "每天限额 100 次，仅供体验，不要把它当成生产密钥",
+    "接口地址 https://moark.com/anthropic"
+  ],
+  "platform": "模力方舟（Gitee AI / Moark）",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "打开 https://moark.com 注册或登录，并阅读 https://moark.com/docs/FAQ 与 https://moark.com/docs/account/access-token",
+      "url": "https://moark.com/docs/FAQ"
+    },
+    {
+      "step": "使用默认免费令牌",
+      "detail": "系统会默认创建「免费体验访问令牌」，无需购买资源包，也不会扣费。在工作台 → 设置 → 访问令牌中复制使用"
+    },
+    {
+      "step": "调用",
+      "detail": "推荐 OpenAI 兼容接口 https://api.moark.com/v1。也可用 https://moark.com/anthropic。模型以模型广场当时可体验的名单为准"
+    }
+  ],
+  "model": "模型广场可体验模型（以控制台为准）",
+  "type": "API",
+  "source": "https://moark.com/docs/FAQ ；https://moark.com/docs/account/access-token",
+  "product": "Moark/Gitee AI 免费体验访问令牌",
+  "providers": [
+    {
+      "name": "模力方舟 FAQ",
+      "action_url": "https://moark.com/docs/FAQ"
+    },
+    {
+      "name": "访问令牌文档",
+      "action_url": "https://moark.com/docs/account/access-token"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "coding"
+  ],
+  "barriers": [
+    "need_key",
+    "cn_account"
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "speechify-ai-free-plan-500k-chars-monthly-20261202",
+  "title": "SpeechifyAI：Free 档每月 50 万字符 TTS API，官方写免绑卡",
+  "platform": "SpeechifyAI",
+  "product": "SpeechifyAI Text-to-Speech API",
+  "model": "simba-3.5 / simba-3.2 / simba-3.0（推荐 simba-3.5；官方 GET /v1/audio/models 以当前工作区为准）",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://speechify.ai/pricing/",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验 SpeechifyAI 官方开发者 API 定价页 https://speechify.ai/pricing/ 、官方文档索引 https://docs.speechify.ai/llms.txt 与快速入门 https://docs.speechify.ai/build/text-to-speech-quickstart.md。这是开发者 API，与消费级 Reader 应用 speechify.com 分开计费，不要混用。",
+  "summary": "SpeechifyAI 是 Speechify 的托管文本转语音开发者 API，与 Reader 应用分开计费。官方定价页写明：Free 档 $0/月，「No credit card」，每月包含 50 万字符（若用推荐模型 simba-3.5 则为 33.3 万字符）；额度用尽后暂停到下个月，Free 档不能充值。可用目录音色、流式和 SSML，官方写明可用于商业用途。官方模型 id：simba-3.5（48 种语言，推荐）、simba-3.2（英语）、simba-3.0（英/德/西/法/意/葡，缺省模型）；已退役的 simba-english / simba-multilingual 新工作区会返回 400 model_retired。接口基址 https://api.speechify.ai，在 https://platform.speechify.ai/api-keys 创建 Key 后，POST https://api.speechify.ai/v1/audio/speech，请求头 Authorization: Bearer，字段为 input、voice_id、model（文档示例 voice_id=geffen_32、model=simba-3.5）。流式可用 POST /v1/audio/stream。不要为继续调用去开通 Starter/Pro/Scale 或打开自动充值。官方未公布该免费档结束日期。",
+  "free_terms": "入口：https://speechify.ai/pricing/ 。官方 Free 档 $0/月，免绑卡，每月 50 万字符（simba-3.5 为 33.3 万字符）；用尽后暂停到下个月，Free 不能充值。调用 POST https://api.speechify.ai/v1/audio/speech ，Authorization: Bearer，模型填 simba-3.5 / simba-3.2 / simba-3.0。这是开发者 API，不是 speechify.com 的 Reader 订阅。截止：官方未公布。若注册或创建 Key 时被要求绑卡或开通付费计划，请停止。",
+  "claim_steps": [
+    "打开 https://speechify.ai/pricing/ ，核对 Free 档仍为 $0/月、每月 50 万字符（simba-3.5 为 33.3 万），并仍写 No credit card；确认这是开发者 API 而不是 Reader 应用定价",
+    "在 https://platform.speechify.ai/api-keys 注册并创建 API Key。官方写 Free 免绑卡；若流程要求绑卡、订阅 Starter/Pro/Scale 或打开自动充值，立即停止",
+    "把请求发到 POST https://api.speechify.ai/v1/audio/speech ，请求头 Authorization: Bearer，JSON 字段用 input、voice_id、model（推荐 simba-3.5，文档示例 voice_id=geffen_32）。不要使用已退役的 simba-english / simba-multilingual。流式走 POST /v1/audio/stream",
+    "免费额度用尽即停，等到下月重置。不要为继续调用去开通付费计划。可用 GET /v1/audio/models 核对当前工作区可用模型。官方未写截止日，改价以定价页为准"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方定价页",
+      "detail": "确认 Free 档仍是 $0/月、免绑卡、每月 50 万字符，且这是开发者 API 而不是 Reader 应用。",
+      "url": "https://speechify.ai/pricing/"
+    },
+    {
+      "step": "创建 API Key",
+      "detail": "在平台控制台创建 Key。官方写 Free 不需要信用卡。",
+      "url": "https://platform.speechify.ai/api-keys",
+      "note": "若出现绑卡或自动充值，不要继续。"
+    },
+    {
+      "step": "按官方 TTS 接口调用",
+      "detail": "POST /v1/audio/speech，Bearer 认证，模型填 simba-3.5（推荐）或 simba-3.2 / simba-3.0。",
+      "url": "https://docs.speechify.ai/build/text-to-speech-quickstart.md"
+    },
+    {
+      "step": "用尽即停",
+      "detail": "Free 档用尽后暂停到下个月，不能充值。不要为超额去开通付费计划。",
+      "url": "https://speechify.ai/pricing/"
+    }
+  ],
+  "providers": [
+    {
+      "name": "SpeechifyAI 定价页",
+      "action_url": "https://speechify.ai/pricing/"
+    },
+    {
+      "name": "创建 API Key",
+      "action_url": "https://platform.speechify.ai/api-keys"
+    },
+    {
+      "name": "SpeechifyAI 文档",
+      "action_url": "https://docs.speechify.ai/build/text-to-speech-quickstart.md"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "simba-3.5",
+      "action_url": "https://docs.speechify.ai/llms.txt"
+    },
+    {
+      "name": "simba-3.2",
+      "action_url": "https://docs.speechify.ai/llms.txt"
+    },
+    {
+      "name": "simba-3.0",
+      "action_url": "https://docs.speechify.ai/llms.txt"
+    }
+  ],
+  "scenes": [
+    "chat"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方 Free 档可自助注册并创建 Key，定价页写免绑卡；登录/注册需要本人在场，本轮不能代填凭据，也未代注册。不要为超额去开通付费计划或自动充值。",
+    "at": "2026-12-02T02:58:40+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T02:58:40+08:00"
+}

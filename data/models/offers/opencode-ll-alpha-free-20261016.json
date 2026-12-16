@@ -1,0 +1,67 @@
+{
+  "id": "opencode-ll-alpha-free-20261016",
+  "title": "OpenCode Zen：隐身模型 LL Alpha Free（ll-alpha-free）限时免费",
+  "model": "LL Alpha Free（隐身推理模型，约 262K 上下文）",
+  "type": "限时",
+  "deadline": null,
+  "url": "https://x.com/aitrackerbot/status/2110987849411563915",
+  "summary": "OpenCode Zen 公开模型列表新增隐身模型 ll-alpha-free（社区称 LL Alpha）。限时免费；模型 id ll-alpha-free；提供方未公开；需 OpenCode / Zen 账号；公开 /v1/models 已核实存在 id ll-alpha-free；用法：打开 OpenCode 在 /models 选 LL Alpha Free，或经 Zen API Key 调用；早期实测有人反馈偏慢、效果一般，当玩具试即可。未公布，社区汇总：纯文本推理、约 262K 上下文 / 65K 输出、5 档推理强度（low/medium/high/xhigh/max）、支持工具调用与结构化输出，知识截止约 2026-06，提供方未公开（有人猜 GLM/Kimi 系）。",
+  "source": "x.com/@aitrackerbot/status/2110987849411563915（OpenCode Zen 公开 /v1/models 核实 ll-alpha-free；另见 @Smlay_ero/@liamxbtt/@kiaan_mittal 等）",
+  "collected_at": "2026-10-16T17:49:34+08:00",
+  "expired": false,
+  "source_post_id": "2110987849411563915",
+  "providers": [
+    {
+      "name": "OpenCode Zen",
+      "action_url": "https://opencode.ai/zen"
+    }
+  ],
+  "agents": [
+    {
+      "name": "OpenCode",
+      "action_url": "https://opencode.ai/download"
+    }
+  ],
+  "models": [
+    {
+      "name": "ll-alpha-free（Zen /v1/models）",
+      "action_url": "https://opencode.ai/zen/v1/models"
+    },
+    {
+      "name": "Zen 文档",
+      "action_url": "https://opencode.ai/docs/zen/"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_client"
+  ],
+  "platform": "OpenCode",
+  "claim_guide": [
+    {
+      "step": "打开官方文档或下载页",
+      "detail": "这类免费模型主要在 OpenCode 客户端（含 Zen / 部分 Go）里使用，通常不能当成通用 API 接到任意其他工具。可用的官方入口包括：OpenCode Zen：https://opencode.ai/zen。注册/登录入口：https://opencode.ai/",
+      "url": "https://opencode.ai/zen"
+    },
+    {
+      "step": "安装并启动客户端",
+      "detail": "从官网安装 OpenCode，或按条目写明的方式安装（例如 npm i -g opencode-ai，或以官网安装脚本为准）。只使用官方来源。安装后在终端运行 opencode，或打开对应图形/桌面入口"
+    },
+    {
+      "step": "连接 Zen 或登录（按该模型要求）",
+      "detail": "若条目要求 /connect 并粘贴 Console API Key，再到 OpenCode 控制台查看如何取得 Key（有 Google 登录则优先）。若条目写明无需充值、在 /models 里直接选免费模型，就先尝试直接选择，不要额外充值。控制台 Key 的具体登录方式以官方 Zen 文档为准",
+      "url": "https://opencode.ai/docs/zen/"
+    },
+    {
+      "step": "选用本条目的免费模型",
+      "detail": "限时免费。模型 id ll-alpha-free。提供方未公开。需 OpenCode / Zen 账号"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "在 OpenCode 会话里对所选免费模型发一条短消息，能正常回复即成功。若只在别的 IDE 里填同一个名字，可能会无法使用（有的条目写明免费档只能在 OpenCode 客户端用）"
+    }
+  ]
+}

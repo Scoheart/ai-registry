@@ -1,0 +1,54 @@
+{
+  "id": "opencode-go-hungerg-free-paid-sub-20261125",
+  "title": "OpenCode Go：HungerG Free 对已有付费订阅限时免费（不要新开订阅）",
+  "platform": "OpenCode",
+  "product": "OpenCode Go HungerG Free",
+  "model": "HungerG Free",
+  "type": "编程 Agent 限时免费模型",
+  "deadline": null,
+  "url": "https://opencode.ai/docs/console/go",
+  "source": "OpenCode 官方 Go 文档（本轮核验）；社区线索据 X 上的报道",
+  "summary": "据 OpenCode 官方 Go 文档：HungerG Free 写明 Free for a limited time，但没有公布具体结束日。该档只面向已有 OpenCode Go 付费订阅的用户。官方列出 Go $10/月、Go Plus $40/月、Go Teams $20/人/月（2 人起订），开通流程需要 subscribe 并提交账单信息，存在自动续费。未订阅 Go 不能调用该档。这与 Qoder 个人用户零积分使用 HungerG 不是同一入口，也不是面向未付费用户的免费档。不要为领取这个模型新开订阅。",
+  "claim_steps": [
+    "仅在已有 OpenCode Go / Go Plus / Go Teams 订阅时，打开 https://opencode.ai/docs/console/go 查看 HungerG Free",
+    "在 OpenCode 中选择 HungerG Free 使用；若尚未订阅，不要为此新开套餐或添加账单信息"
+  ],
+  "claim_guide": [
+    {
+      "step": "确认已有付费 Go 订阅",
+      "detail": "没有 Go / Go Plus / Go Teams 就不要继续，也不要为这个模型去订阅。",
+      "url": "https://opencode.ai/docs/console/go"
+    },
+    {
+      "step": "在 OpenCode 中选用",
+      "detail": "已有订阅时可在产品里选择 HungerG Free。官方只写 limited time，未公布结束日。"
+    }
+  ],
+  "providers": [],
+  "agents": [
+    {
+      "name": "OpenCode Go",
+      "action_url": "https://opencode.ai/docs/console/go"
+    }
+  ],
+  "models": [
+    {
+      "name": "HungerG Free",
+      "action_url": "https://opencode.ai/docs/console/go"
+    }
+  ],
+  "scenes": [
+    "coding"
+  ],
+  "barriers": [
+    "need_paid"
+  ],
+  "category": "agents",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "只面向已有 OpenCode Go 付费订阅的用户，开通需账单信息并会自动续费。不要为领取该模型新开订阅。",
+    "at": "2026-11-25T00:21:35+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-11-25T00:21:35+08:00"
+}

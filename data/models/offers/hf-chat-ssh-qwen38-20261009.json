@@ -1,0 +1,61 @@
+{
+  "id": "hf-chat-ssh-qwen38-20261009",
+  "title": "Hugging Face chat.hf.co：终端 ssh 免费用 Qwen3.8-27B 等模型",
+  "model": "Qwen3.8-27B（及 HF Inference Providers 可选模型）",
+  "type": "限时",
+  "deadline": null,
+  "url": "https://x.com/justingu/status/2108477766421070245",
+  "summary": "社区实测：终端执行 ssh chat.hf.co 即可进入聊天界面，无需注册、API Key 或本地安装。零注册；模型列表随 HF 托管变化；可选用 HF Inference Providers 上托管的模型（含 Qwen3.8-27B）；额度与稳定性以 Hugging Face 实际为准，属零门槛试玩通道；另有 HF Space：victor/Qwen3.8-27B-free-endpoint。",
+  "source": "justingu",
+  "collected_at": "2026-10-09T17:23:25+08:00",
+  "expired": false,
+  "source_post_id": "2108477766421070245",
+  "product": "Hugging Face chat.hf.co / Qwen3.8-27B",
+  "providers": [
+    {
+      "name": "Hugging Face",
+      "action_url": "https://chat.hf.co"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Qwen3.8-27B free endpoint",
+      "action_url": "https://huggingface.co/spaces/victor/Qwen3.8-27B-free-endpoint"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "coding"
+  ],
+  "barriers": [
+    "zero_signup"
+  ],
+  "platform": "Hugging Face",
+  "claim_guide": [
+    {
+      "step": "免注册试用 ssh 聊天",
+      "detail": "在终端执行：ssh chat.hf.co。条目写明无需注册、API Key 或本地安装，即可进入聊天并选用 HF Inference Providers 上托管的模型（含 Qwen3.8-27B）。模型列表会随托管情况变化",
+      "url": "https://chat.hf.co"
+    },
+    {
+      "step": "可选登录",
+      "detail": "零注册即可试玩。若要更稳定或关联账号，再按需登录 Hugging Face（见登录说明）",
+      "url": "https://huggingface.co/login",
+      "note": "实测登录页可能只有账号密码"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "终端出现聊天界面并能发出一条消息，即表示通道可用。额度与稳定性以 Hugging Face 当时为准"
+    },
+    {
+      "step": "注意事项",
+      "detail": "这是试用通道，不适合把敏感内容送进公共托管推理。另有社区提到的 Space 端点请自行打开对应 Space 查看是否仍可用"
+    }
+  ],
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "登录页只支持账号密码，未能自动完成申请",
+    "at": "2026-11-10"
+  }
+}

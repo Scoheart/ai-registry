@@ -1,0 +1,73 @@
+{
+  "id": "gemini-api-free-tier-gemini-35-flash-lite-20261202",
+  "title": "Gemini API 免费档：gemini-3.5-flash-lite 标准接口输入/输出官方标 Free of charge",
+  "platform": "Google AI Studio",
+  "product": "Gemini API",
+  "model": "gemini-3.5-flash-lite",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://ai.google.dev/gemini-api/docs/pricing#gemini-3.5-flash-lite",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验官方 Gemini Developer API 定价页 https://ai.google.dev/gemini-api/docs/pricing#gemini-3.5-flash-lite 。标准接口表格将 Free Tier 的 Input price 与 Output price（含 thinking tokens）写为 Free of charge；Context caching 为 Not available；Google Search / Maps Grounding 在免费档为 Not available（脚注写可在 AI Studio 中测试）。免费档 Used to improve our products 为 Yes。调用名 gemini-3.5-flash-lite。官方同一页还写，自 2026-12-01 起已弃用的 gemini-2.5-flash 请求会自动路由到本模型并按本模型价格计费，因此不要再把 2.5-flash 写成一条独立免费档。",
+  "summary": "Google 官方 Gemini API 定价页本轮核验：gemini-3.5-flash-lite（官方写面向高并发 agent、翻译和简单数据处理）在标准接口的 Free Tier 下，输入与输出（含 thinking tokens）均标为 Free of charge。上下文缓存、Search/Maps Grounding 在免费档为 Not available（Grounding 脚注写可在 AI Studio 测试）。免费档数据会被用于改进 Google 产品。官方同一页还注明：已弃用的 gemini-2.5-flash 自 2026-12-01 起会自动路由到本模型。在 Google AI Studio 创建 API Key，项目不开结算即为免费档。限额以官方 rate-limits 文档和 AI Studio 用量页为准。官方未为该免费档公布结束日期。需要能访问 Google 的网络。不要为使用这条免费档去开通 Paid 或绑卡。",
+  "free_terms": "入口：https://ai.google.dev/gemini-api/docs/pricing#gemini-3.5-flash-lite ；在 https://aistudio.google.com/apikey 用 Google 账号创建 Key，模型名必须是 gemini-3.5-flash-lite。限额：官方标准接口 Free Tier 将输入、输出标为 Free of charge；缓存与 Search/Maps Grounding 在免费档为 Not available。次数/速率以官方 rate-limits 与 AI Studio 用量页为准。门槛：Google 账号，项目不开结算即为免费档；免费档数据用于改进 Google 产品。截止：官方未公布结束日期。若申请 Key 时被要求绑卡、开通 Paid 或自动扣费，请停止。",
+  "claim_steps": [
+    "打开 https://ai.google.dev/gemini-api/docs/pricing#gemini-3.5-flash-lite ，确认标准接口 Free Tier 的输入/输出仍写 Free of charge",
+    "用 Google 账号登录 https://aistudio.google.com/apikey 创建或复制 Key；所在项目不开结算即为免费档。若被要求绑卡或开通 Paid，立即停止",
+    "调用时模型名必须是 gemini-3.5-flash-lite，不要再把已弃用并会改走本模型的 gemini-2.5-flash 当成独立免费档",
+    "限额以 https://ai.google.dev/gemini-api/docs/rate-limits 和 AI Studio 用量页为准。官方未写免费档截止日，改价或下架以定价页为准"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方定价表",
+      "detail": "打开官方定价页对应章节，确认该模型标准接口的 Free Tier 输入价与输出价仍写 Free of charge。",
+      "url": "https://ai.google.dev/gemini-api/docs/pricing#gemini-3.5-flash-lite"
+    },
+    {
+      "step": "登录 AI Studio 并创建 Key",
+      "detail": "用 Google 账号登录 Google AI Studio，在 API Key 页面创建或复制 Key。所在项目不开结算账号即为免费档。若申请 Key 或开通项目时被要求绑卡、开通 Paid 或自动扣费，请停止。",
+      "url": "https://aistudio.google.com/apikey",
+      "note": "需要能访问 Google 的网络；免费档数据会被用于改进 Google 产品"
+    },
+    {
+      "step": "按官方模型名调用",
+      "detail": "在 AI Studio 对话中选择该模型，或用 Gemini API / 官方 SDK，模型名填 gemini-3.5-flash-lite。",
+      "url": "https://aistudio.google.com/prompts/new_chat?model=gemini-3.5-flash-lite"
+    },
+    {
+      "step": "查看限额与范围",
+      "detail": "限额以官方 rate-limits 文档和 AI Studio 用量页为准，按项目计算，太平洋时间零点重置。不要把付费档的 Grounding、Batch 等能力当成免费档默认权益。",
+      "url": "https://ai.google.dev/gemini-api/docs/rate-limits"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Google AI Studio",
+      "action_url": "https://aistudio.google.com/apikey"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "gemini-3.5-flash-lite",
+      "action_url": "https://aistudio.google.com/prompts/new_chat?model=gemini-3.5-flash-lite"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "multimodal"
+  ],
+  "barriers": [
+    "need_key",
+    "need_google",
+    "region_block"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "需要本人用 Google 账号登录 AI Studio 并创建免费档 API Key，本轮不能代注册。官方 Free 档不要求先开通 Paid；若被要求绑卡或自动扣费，请停止。",
+    "at": "2026-12-02T01:56:58+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T01:56:58+08:00"
+}

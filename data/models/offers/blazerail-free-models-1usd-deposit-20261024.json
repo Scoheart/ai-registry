@@ -1,0 +1,84 @@
+{
+  "id": "blazerail-free-models-1usd-deposit-20261024",
+  "title": "BlazeRail：充 $1 解锁 :free 模型（Claude / GPT / DeepSeek / GLM 等 $0）",
+  "model": "BlazeRail :free（含 deepseek/deepseek-v4.1-flash:free 等）",
+  "type": "API",
+  "deadline": null,
+  "url": "https://x.com/guxiaochun888/status/2113981801513505163",
+  "summary": "BlazeRail（blazerail.com）Free Models 页写明：一次性充 $1（计入余额、非订阅）即可调用目录里 $0/token 的 :free 模型 ID（如 deepseek/deepseek-v4.1-flash:free），有速率限制。一次性 $1 充值（可花在请求上）解锁 :free 模型；$0/token、有 rate limit；普通 ID 仍按价计费；注意：网上流传「$1 送 Gemini 4 Argon 2M」已被证伪，以 /free 页为准。截止：无固定截止日，以 /free 与目录为准。",
+  "source": "X 社区合集帖；官网 blazerail.com/free 与 /v1/models 核实",
+  "collected_at": "2026-10-24T21:49:33+08:00",
+  "expired": false,
+  "source_post_id": "2113981801513505163",
+  "post_time_bj": "2026-10-24T21:11:52+08:00",
+  "product": "BlazeRail",
+  "providers": [
+    {
+      "name": "BlazeRail",
+      "action_url": "https://www.blazerail.com"
+    },
+    {
+      "name": "Free Models",
+      "action_url": "https://www.blazerail.com/free"
+    },
+    {
+      "name": "API Keys",
+      "action_url": "https://www.blazerail.com/dashboard/api-keys"
+    },
+    {
+      "name": "Docs",
+      "action_url": "https://www.blazerail.com/docs"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Free Models 目录",
+      "action_url": "https://www.blazerail.com/free"
+    },
+    {
+      "name": "全量模型",
+      "action_url": "https://www.blazerail.com/models"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key",
+    "deposit_hold"
+  ],
+  "platform": "BlazeRail",
+  "claim_guide": [
+    {
+      "step": "先阅读风险说明",
+      "detail": "BlazeRail 被规划标记为需谨慎的第三方渠道（例如非常用域名、需先充值才能「免费」调用、或存在灰色中转风险）。是否继续完全由你自己判断。不要在不信任的网站绑定常用银行卡，也不要把其他平台的正式密钥粘贴进去。可用的官方入口包括：BlazeRail：https://www.blazerail.com。Free Models：https://www.blazerail.com/free。API Keys：https://www.blazerail.com/dashboard/api-keys。Docs：https://www.blazerail.com/docs",
+      "url": "https://www.blazerail.com",
+      "note": "第三方中转/需充值渠道，请自行判断风险"
+    },
+    {
+      "step": "若仍决定注册",
+      "detail": "先完成注册（优先 Google，其次邮箱）。该优惠通常还要绑定付款方式才能激活免费额度或 API。是否绑卡请你自己决定。绑卡前看清是否会自动扣费。建议使用独立邮箱，不要复用重要账户的密码"
+    },
+    {
+      "step": "看清真正的付费门槛",
+      "detail": "可能会要求绑定付款方式、预充值或冻结一笔金额后，免费额度才可用。典型灰色转售/汇流，跳过。一次性 $1 充值（可花在请求上）解锁 :free 模型。$0/token、有 rate limit"
+    },
+    {
+      "step": "创建密钥（仅在你接受条款后）",
+      "detail": "在其控制台创建 API Key，并只使用该站文档里写明的 Base URL 和模型名。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+    },
+    {
+      "step": "验证与止损",
+      "detail": "即便测试调用成功，也要立刻在账单页确认不会自动扣超出预期的费用。用完或决定不用时，删除密钥并退出登录"
+    },
+    {
+      "step": "注意事项",
+      "detail": "宣传中的无限免费、高额赠金可能随时失效"
+    }
+  ],
+  "claim_steps": [
+    "模型页 https://api.blazerail.com/v1"
+  ]
+}

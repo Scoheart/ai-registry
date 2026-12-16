@@ -1,0 +1,63 @@
+{
+  "id": "apisfreellm-free-ai-no-key-20261202",
+  "title": "APIsFreeLLM：托管 free-ai 免费 API，无需 Key、注册或付费",
+  "platform": "APIsFreeLLM",
+  "product": "APIsFreeLLM hosted free-ai",
+  "model": "free-ai",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://apisfreellm.com/",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验 APIsFreeLLM 官方页 https://apisfreellm.com/ （页脚标注 Updated 2026-11-11）。",
+  "summary": "APIsFreeLLM 在自有 GPU 服务器上托管名为 free-ai 的开源权重聊天模型（官方写约 35B 参数、uncensored fine-tune），提供可直接调用的 OpenAI 兼容 Chat Completions 接口，不必自行部署。官方写：The base URL is https://api.apisfreellm.com/v1 。There is no key, no signup and no payment。FAQ：Is the hosted API really free, with no key? Yes. There is no key, no account, no payment and no trial period that ends. If a library insists on a key, any string such as free works。官方明确这是免费托管 API，不是按量扣费额度，也没有会结束的试用期。限额按 IP：每天 10,000 次请求或 10,000,000 token（先到为准），在 00:00 UTC 重置；另有每秒 1 次、2 路并发、32,000 token 上下文、回答最多 16,000 token。超限返回 HTTP 429 并带 Retry-After；模型繁忙返回 503。官方写两条硬规则始终有效：no sexual content involving minors and no operational instructions for weapons capable of mass casualties；你须对合法使用负责。服务会记录时间、IP、User-Agent、国家、端点、状态和体积，IP 用于计数；官方提醒把它当作公开服务，不要发送密码、密钥或机密材料。页面标注 Updated 2026-11-11。官方未公布这条免费接口的结束日期。",
+  "free_terms": "入口：https://apisfreellm.com/ 。无需注册或付费。把请求发到 https://api.apisfreellm.com/v1/chat/completions ，模型名填 free-ai；若客户端强制要求 Key，官方写任意字符串（如 free）即可。这是官方免费托管接口，不是按量扣费额度。限额：每 IP 每天 10,000 次或 1,000 万 token（先到为准），00:00 UTC 重置；每秒 1 次、2 路并发。超限返回 429。须遵守官方两条硬规则并自行保证合法使用。官方未写截止日。",
+  "claim_steps": [
+    "打开 https://apisfreellm.com/ ，确认仍写 There is no key, no signup and no payment，以及模型 id 仍为 free-ai",
+    "无需注册或绑卡。把请求发到 https://api.apisfreellm.com/v1/chat/completions ，模型名填 free-ai；若库强制要 Key，按官方说明填任意占位字符串（如 free）",
+    "按 IP 限制为每天 10,000 次或 1,000 万 token（先到为准），00:00 UTC 重置；另有每秒 1 次和 2 路并发。超限返回 429，模型繁忙返回 503",
+    "官方两条硬规则必须遵守。不要把密码、密钥或机密发到该公开接口。官方未写截止日，以官网为准"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方页",
+      "detail": "确认仍写无需 Key、注册或付费，模型为 free-ai，基址为 https://api.apisfreellm.com/v1 。",
+      "url": "https://apisfreellm.com/"
+    },
+    {
+      "step": "直接调用",
+      "detail": "POST /v1/chat/completions ，模型名 free-ai。若客户端强制要 Key，官方允许任意占位字符串。",
+      "url": "https://apisfreellm.com/"
+    },
+    {
+      "step": "注意限额与规则",
+      "detail": "每 IP 每天 10,000 次或 1,000 万 token，00:00 UTC 重置；超限 429。遵守官方两条硬规则，并把该接口当作公开服务。",
+      "url": "https://apisfreellm.com/"
+    }
+  ],
+  "providers": [
+    {
+      "name": "APIsFreeLLM 官方页",
+      "action_url": "https://apisfreellm.com/"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "free-ai",
+      "action_url": "https://apisfreellm.com/"
+    }
+  ],
+  "scenes": [
+    "api",
+    "chat"
+  ],
+  "barriers": [],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方写无需注册或 Key 即可调用，本轮未代发请求。须遵守官方使用规则并自行保证合法使用。",
+    "at": "2026-12-02T05:28:00+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T05:28:00+08:00"
+}

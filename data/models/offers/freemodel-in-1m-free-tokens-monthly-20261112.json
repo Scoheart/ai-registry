@@ -1,0 +1,83 @@
+{
+  "id": "freemodel-in-1m-free-tokens-monthly-20261112",
+  "title": "FreeModel：第三方 OpenAI 兼容网关，免费档每月 100 万 Tokens、可调全部 29 个模型（免绑卡，60 RPM）",
+  "platform": "FreeModel",
+  "product": "FreeModel API",
+  "model": "Claude / GPT / Gemini / DeepSeek / GLM / Kimi 等 29 个模型",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://freemodel.in/",
+  "source": "FreeModel 官网首页、定价页、文档与更新日志（v1.0 于 2026-08-21 上线，v1.1 于 11-07）；据 X 上的报道（@ishhan_ 邀请帖，11/12 04:53 北京）",
+  "summary": "FreeModel 是一个第三方 AI 模型聚合网关，用一个 OpenAI 兼容接口转接 Claude、GPT、Gemini、DeepSeek、GLM、Kimi、MiMo 等 29 个模型。据其官网和定价页，免费档每月送 100 万 Tokens（输入和输出合计，每月重置），免费档也能调用目录里的全部模型，限速每分钟 60 次请求、每分钟 10 万 Tokens；注册免绑卡，额度用完且余额为零时请求会直接返回 402，不会自动扣费。门槛与风险：可用 Google 或邮箱注册；付费只收 UPI（印度）和 USDT（BEP-20）。这是非官方的转售平台，能以极低价格提供闭源大厂模型，来源和稳定性无法核实，条款也禁止多开账号，不建议发送敏感数据；无截止日期。消息最早见于 X 上的邀请链接帖。",
+  "claim_steps": [
+    "打开 freemodel.in/register，用 Google 账号或邮箱注册",
+    "登录后在控制台 API keys 页新建一个 Key（可限定 inference 范围）",
+    "把 OpenAI 兼容客户端的 base_url 设为 https://freemodel.in/v1，填入 Key",
+    "model 填模型目录里的 id（如 deepseek-v4.1-flash、glm-5.3-flash），先发一条测试请求"
+  ],
+  "claim_guide": [
+    {
+      "step": "注册账号",
+      "detail": "打开注册页，选 Google 登录或用邮箱注册；手机号一栏可不填",
+      "url": "https://freemodel.in/register",
+      "note": "不要点任何付费套餐或充值"
+    },
+    {
+      "step": "创建 API Key",
+      "detail": "登录后进入控制台的 API keys 页，新建一个 Key，范围选 inference",
+      "url": "https://freemodel.in/docs",
+      "note": "Key 只显示一次，记得保存"
+    },
+    {
+      "step": "配置客户端",
+      "detail": "在 OpenAI SDK、Cline、Kilo Code、opencode 等工具里把 base_url 设为 https://freemodel.in/v1，粘贴 Key",
+      "url": "https://freemodel.in/docs",
+      "note": "文档里有各编程 Agent 的接入说明"
+    },
+    {
+      "step": "选择模型",
+      "detail": "在模型目录查模型 id，例如 deepseek-v4.1-flash、glm-5.3-flash、claude-sonnet-5",
+      "url": "https://freemodel.in/models",
+      "note": ""
+    },
+    {
+      "step": "测试与查看用量",
+      "detail": "发一条 /v1/chat/completions 测试请求，在控制台用量页查看本月剩余免费 Tokens",
+      "url": "https://freemodel.in/",
+      "note": ""
+    }
+  ],
+  "providers": [
+    {
+      "name": "FreeModel",
+      "action_url": "https://freemodel.in/register"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "deepseek-v4.1-flash",
+      "action_url": "https://freemodel.in/models"
+    },
+    {
+      "name": "glm-5.3-flash",
+      "action_url": "https://freemodel.in/models"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key",
+    "third_party"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-12T08:05:00+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "failed",
+    "note": "freemodel.in 的 HTTPS 证书不受信任（ERR_CERT_AUTHORITY_INVALID），为安全未绕过，未注册未建 key",
+    "at": "2026-11-12 08:15 北京"
+  }
+}

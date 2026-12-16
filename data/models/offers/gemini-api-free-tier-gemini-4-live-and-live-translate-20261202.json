@@ -1,0 +1,75 @@
+{
+  "id": "gemini-api-free-tier-gemini-4-live-and-live-translate-20261202",
+  "title": "Gemini API 免费档：gemini-4-live 与 gemini-4-live-translate 输入输出官方标 Free of charge",
+  "platform": "Google AI Studio",
+  "product": "Gemini Live API",
+  "model": "gemini-4-live / gemini-4-live-translate",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://ai.google.dev/gemini-api/docs/pricing",
+  "source": "Google 官方博客（2026-12-02）https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/ 、Gemini Developer API 定价页 https://ai.google.dev/gemini-api/docs/pricing 、模型文档与 Rate limits（本轮 2026-12-03 核验）",
+  "summary": "据 Google 官方博客（2026-12-02）与 Gemini Developer API 定价页、限速页核验：gemini-4-live（实时语音对话，输入 131,072 / 输出 65,536，支持文本、图像、音频、视频输入及文本和音频输出）与 gemini-4-live-translate（70 多种语言实时语音翻译，输入 16,384 / 输出 32,768）已在 Google AI Studio 和 Gemini Live API 上线。两款在 Free Tier 的输入、输出均标 Free of charge；官方未公布该免费档结束日。免费档内容会用于改进 Google 产品，付费档不会。免费档限速：gemini-4-live 为 65,000 TPM，gemini-4-live-translate 为 20,000 TPM，RPM 与 RPD 均为 Not set；按项目计，RPD 在太平洋时间午夜重置。官方写实际容量可能变化。定价页写 Start building free of charge；从免费档升到付费档需绑定结算账号。不要为了这条去开通付费账单。",
+  "claim_steps": [
+    "打开 https://ai.google.dev/gemini-api/docs/pricing 确认两款模型的 Free Tier 仍标 Free of charge",
+    "用已有 Google 账号登录 https://aistudio.google.com/apikey ，使用已有免费档项目中的 API Key，不必新开通付费账单",
+    "按 Gemini Live API 文档调用模型 gemini-4-live 或 gemini-4-live-translate"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方定价",
+      "detail": "打开 Gemini Developer API 定价页，确认 gemini-4-live 与 gemini-4-live-translate 的 Free Tier 仍标 Free of charge。",
+      "url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "note": "限速：https://ai.google.dev/gemini-api/docs/rate-limits；博客：https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+    },
+    {
+      "step": "登录 AI Studio",
+      "detail": "用已有 Google 账号打开 API Key 页。已有免费档项目不必新开项目，也不要为此开通付费账单。",
+      "url": "https://aistudio.google.com/apikey"
+    },
+    {
+      "step": "使用已有免费档密钥",
+      "detail": "直接使用已有 Gemini 免费档 API Key。如需新建，创建时通常不能设置过期时间或额度上限。不要改动你已经在用的旧密钥，除非你明确要轮换。不要把密钥写到聊天或网页。",
+      "url": "https://aistudio.google.com/apikey",
+      "note": "创建 Key 时不能设过期或额度"
+    },
+    {
+      "step": "按 Live API 调用",
+      "detail": "这两款走 Gemini Live API，不是普通的一次性文本补全。按模型文档使用 gemini-4-live 或 gemini-4-live-translate；也可在 AI Studio 里直接试音。",
+      "url": "https://aistudio.google.com/docs/models/gemini-4-live",
+      "note": "翻译模型：https://aistudio.google.com/docs/models/gemini-4-live-translate"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Google AI Studio",
+      "action_url": "https://aistudio.google.com/apikey"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "gemini-4-live",
+      "action_url": "https://aistudio.google.com/docs/models/gemini-4-live"
+    },
+    {
+      "name": "gemini-4-live-translate",
+      "action_url": "https://aistudio.google.com/docs/models/gemini-4-live-translate"
+    }
+  ],
+  "scenes": [
+    "live",
+    "api",
+    "translate"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "success",
+    "note": "已有 Google AI Studio 免费档项目和 API key（未设过期、项目未绑账单），无需新领；本轮未实测 Live API 调用。",
+    "at": "2026-12-03T09:25:00+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-03T09:25:00+08:00"
+}

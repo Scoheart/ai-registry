@@ -1,0 +1,59 @@
+{
+  "id": "dgrid-free-models-router-dgridai-free-20261129",
+  "title": "DGrid AI Gateway：Free Models Router（dgridai/free）标准档 10 RPM / 每天 100 次请求",
+  "platform": "DGrid AI",
+  "product": "DGrid AI Gateway",
+  "model": "dgridai/free",
+  "type": "免费层",
+  "deadline": null,
+  "url": "https://docs.dgrid.ai/ai-gateway/free-models-router",
+  "source": "GitHub 合集 velo4705/awesome-free-byok-models（窗口内 2026-11-29 提交），回 DGrid 官方文档核验",
+  "summary": "据窗口内 GitHub 合集线索并回 DGrid 官方 Free Models Router 与 Quickstart 文档核验：调用固定模型 ID dgridai/free，由平台在免费推理容量中自动路由，不保证每次后端模型相同。官方速率表：未完成至少 5 美元合格充值的标准档为每分钟 10 次、每天 100 次；完成至少 5 美元合格充值后为每分钟 20 次、每天 1000 次。合格充值指直接向账户余额加款。文档未写 token 总量上限或活动截止日，表述为面向全球用户的免费智能网关，不像限时促销。官方免费路由页未写必须绑信用卡，也未写死是否必须用数字钱包才能注册；提高限额才需要至少 5 美元充值。平台其余模型与 Auto Deposit 是付费能力，用错模型 ID 可能产生费用。上线日期官方未写，本条不能当成过去 24 小时才开通的新赠额。",
+  "claim_steps": [
+    "阅读 https://docs.dgrid.ai/ai-gateway/free-models-router 与 https://docs.dgrid.ai/quickstart 的当前免费档说明",
+    "按文档创建账号并生成 API Key（密钥只显示一次）",
+    "使用基址 https://api.dgrid.ai/v1 ，模型 ID 填 dgridai/free",
+    "不要充值、不要开启 Auto Deposit、不要改用其他付费模型 ID；若注册要求绑卡、钱包签名或预授权，请停止"
+  ],
+  "claim_guide": [
+    {
+      "step": "阅读免费路由文档",
+      "detail": "确认标准档 10 RPM / 每天 100 次仍有效。",
+      "url": "https://docs.dgrid.ai/ai-gateway/free-models-router"
+    },
+    {
+      "step": "注册并建 Key",
+      "detail": "按 Quickstart 创建账号和 API Key，密钥只显示一次。",
+      "url": "https://docs.dgrid.ai/quickstart",
+      "note": "基址 https://api.dgrid.ai/v1，模型 ID dgridai/free。不要充值。平台含 Web3 支付，若要求钱包签名或绑卡请停止。"
+    }
+  ],
+  "providers": [
+    {
+      "name": "DGrid AI",
+      "action_url": "https://docs.dgrid.ai/ai-gateway/free-models-router"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "dgridai/free",
+      "action_url": "https://docs.dgrid.ai/ai-gateway/free-models-router"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "barriers": [
+    "need_signup",
+    "terms_unclear"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "需本人注册并创建 API Key。平台含 Web3 支付，钱包要求和是否完全免支付方式未在官网写清，本轮未代为注册。不要为提高限额充值 5 美元。",
+    "at": "2026-11-30T15:15:09+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-11-30T15:15:09+08:00"
+}

@@ -1,0 +1,70 @@
+{
+  "agents": [],
+  "models": [],
+  "expired": false,
+  "collected_at": "2026-11-11T03:05:00+08:00",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "只支持邮箱注册（无 Google），且 $5 需 CLI 登录领取，未注册，需你本人处理。",
+    "at": "2026-11-11T03:28:00+08:00"
+  },
+  "id": "vectoree-5usd-welcome-credit-cli-20261111",
+  "providers": [
+    {
+      "name": "Vectoree",
+      "action_url": "https://vectoree.ai/"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "agent"
+  ],
+  "barriers": [
+    "need_key",
+    "need_client"
+  ],
+  "title": "Vectoree：CLI 登录并关联项目后送 $5 欢迎额度（模型网关 + Agent 后端，OpenAI 兼容）",
+  "platform": "Vectoree",
+  "product": "Vectoree Model Plaza 网关",
+  "model": "vectoree/auto",
+  "type": "额度",
+  "deadline": "",
+  "url": "https://vectoree.ai/",
+  "source": "Vectoree 官网 vectoree.ai；aifree.dev 收录页；free-llm.com 11 月盘点",
+  "summary": "据 Vectoree 官网：Vectoree 是给编程 Agent 用的后端，含 OpenAI 兼容模型网关（Model Plaza，可调用 xAI、OpenAI、Google、Anthropic、DeepSeek 等）、MCP 工具中心、认证、Postgres 和对象存储，共用一个项目 Key。运行 npx @vectoree/cli login --api-url，再运行 npx @vectoree/cli link 关联项目，$5 欢迎额度到账（一次性）；项目 Key 写在 .vectoree/config.json（前缀 sk-ve-v1-）；用完需 Stripe 充值；没有月费，用 CLI 登录并关联项目后送 $5 欢迎额度；之后按量从组织钱包扣，钱包空了就不能调用网关，充值走 Stripe。截止：无月费，无截止日。",
+  "claim_steps": [
+    "打开 https://vectoree.ai/ 注册并创建项目",
+    "终端运行 npx @vectoree/cli login --api-url https://vectoree.ai",
+    "运行 npx @vectoree/cli link 关联项目，$5 欢迎额度到账",
+    "用 OpenAI SDK，baseURL https://vectoree.ai/api/v1，模型 vectoree/auto",
+    "网关 base_url https://vectoree.ai/api/v1，模型如 vectoree/auto"
+  ],
+  "claim_guide": [
+    {
+      "step": "注册并建项目",
+      "detail": "在 Vectoree 官网注册账号并创建一个项目",
+      "url": "https://vectoree.ai/"
+    },
+    {
+      "step": "CLI 登录",
+      "detail": "终端执行 npx @vectoree/cli login --api-url https://vectoree.ai，按提示在浏览器里完成授权",
+      "url": "https://docs.vectoree.ai/quickstart"
+    },
+    {
+      "step": "关联项目",
+      "detail": "执行 npx @vectoree/cli link 关联项目。官网写明 CLI 登录并关联后才发放 $5 欢迎额度"
+    },
+    {
+      "step": "取项目 Key",
+      "detail": "项目 Key 保存在 .vectoree/config.json，格式为 sk-ve-v1-…"
+    },
+    {
+      "step": "调用网关",
+      "detail": "OpenAI 兼容：baseURL 填 https://vectoree.ai/api/v1，模型可填 vectoree/auto，也可在 Model Plaza 选具体模型"
+    },
+    {
+      "step": "注意扣费",
+      "detail": "按模型目录价从组织钱包扣，$5 为一次性。钱包为 0 时网关调用会失败，充值走 Stripe"
+    }
+  ]
+}

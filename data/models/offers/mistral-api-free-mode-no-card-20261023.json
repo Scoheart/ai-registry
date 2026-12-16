@@ -1,0 +1,64 @@
+{
+  "id": "mistral-api-free-mode-no-card-20261023",
+  "title": "Mistral API：官方免费资格说明冲突，旧 Free mode 承诺待核实",
+  "model": "Mistral API（Free mode）",
+  "type": "API",
+  "deadline": null,
+  "url": "https://x.com/AionVoid/status/2113605265639530681",
+  "summary": "2026-11-12 复核发现官方资料互相冲突：当前 Docs 的 Usage and limits 明确写 Free mode 不含 API，创建 Key 和 API 调用需激活账单及 pay-as-you-go；API Key quickstart 也要求含 API access 的套餐。但 Help Center 的 API rate limits 文章仍称默认 Free mode 可用于测试/原型。无法据此保证新账号免绑卡免费调用，也不能断言所有旧账号均已停止免费使用。保留本条原有失效/隐藏状态，等待官方澄清，不作为已确认免费 API 推荐。请按自己的套餐、API Keys 按钮与 Limits 核对，不把免费 Vibe/Studio 网页使用等同于免费 API。旧资格结束的统一日期和各账号待遇未获确认。",
+  "source": "原线索：X @AionVoid；2026-11-12 复核 Mistral Docs Usage and limits / API Key quickstart，与 Help Center API rate limits 文章存在冲突",
+  "collected_at": "2026-10-23T20:45:15+08:00",
+  "expired": true,
+  "source_post_id": "2113605265639530681",
+  "post_time_bj": "2026-10-23T20:15:38+08:00",
+  "product": "Mistral AI Studio / API Free mode",
+  "providers": [
+    {
+      "name": "Mistral Console",
+      "action_url": "https://console.mistral.ai/"
+    },
+    {
+      "name": "Mistral Docs：创建 API Key",
+      "action_url": "https://docs.mistral.ai/getting-started/quickstarts/studio/activate-and-generate-api-key"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "mistral-small-latest（示例）",
+      "action_url": "https://docs.mistral.ai/getting-started/quickstarts/studio/activate-and-generate-api-key"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "platform": "Mistral",
+  "claim_guide": [
+    {
+      "step": "查看当前 API 限制文档",
+      "detail": "当前文档称 Free mode 不含 API，创建 Key 和使用 API 需激活账单与 pay-as-you-go。",
+      "url": "https://docs.mistral.ai/admin/billing-usage/usage-limits"
+    },
+    {
+      "step": "注意官方说法冲突",
+      "detail": "Help Center API rate limits 文章仍把默认 Free mode 描述为可用于测试和原型，与当前 Docs 冲突，不能保证账号免费可用。",
+      "url": "https://help.mistral.ai/en/articles/698531-why-am-i-hitting-api-rate-limits-and-how-do-i-increase-them"
+    },
+    {
+      "step": "核对自己的账号",
+      "detail": "查看当前套餐、API Keys 和 Limits；未确认免费资格就停止，不把升级、充值或绑卡当作免费领取步骤。",
+      "url": "https://docs.mistral.ai/getting-started/quickstarts/studio/activate-and-generate-api-key"
+    }
+  ],
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "Free 套餐不含 API，需要升级后才能创建 key",
+    "at": "2026-11-10"
+  },
+  "updated_at": "2026-11-12T09:00:00+08:00",
+  "expired_reason": "官方 Docs 与 Help Center 对 Free mode API 资格的说明冲突；保留原有隐藏状态，免费资格待核实。"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "tinyfish-free-search-fetch-api-20261017",
+  "title": "TinyFish：Search 与 Fetch API 永久免费（无需绑卡），已接入 treg 开源 WebAccess",
+  "model": "TinyFish Search API、Fetch API",
+  "type": "API",
+  "deadline": null,
+  "url": "https://x.com/Tiny_Fish/status/2111130139874795828",
+  "summary": "面向 AI Agent 的网页基础设施 TinyFish 官方号宣布：Search（网页搜索）和 Fetch（任意 URL 转干净正文）免费开放，注册不用绑卡，并成为 treg 开源 WebAccess 的首选免费通道。适合给编码 Agent 配免费联网搜索/抓取，不是大模型本身。Fetch 150 URL/分钟、1000 URL/天；Agent、Browser 等其他接口仍按钱包余额计费。限额：官网定价页写明两者 $0：Search 限 30 次/分钟、500 次/小时，Fetch 限 150 个 URL/分钟、1000 个/天。截止：均 $0，无需绑卡，未写截止时间。",
+  "source": "x.com/Tiny_Fish（TinyFish 官方号）",
+  "collected_at": "2026-10-17T13:45:00+08:00",
+  "expired": false,
+  "source_post_id": "2111130139874795828",
+  "product": "TinyFish",
+  "post_time_bj": "2026-10-17T00:20:22+08:00",
+  "providers": [
+    {
+      "name": "TinyFish",
+      "action_url": "https://agent.tinyfish.ai/api-keys"
+    }
+  ],
+  "agents": [
+    {
+      "name": "treg WebAccess",
+      "action_url": "https://treg.to/web-access"
+    }
+  ],
+  "models": [],
+  "scenes": [
+    "coding"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "platform": "TinyFish",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "打开该平台的官网、控制台或文档中给出的注册页。可用的官方入口包括：TinyFish：https://agent.tinyfish.ai/api-keys。注册/登录入口：https://agent.tinyfish.ai/",
+      "url": "https://agent.tinyfish.ai/api-keys"
+    },
+    {
+      "step": "登录或注册",
+      "detail": "打开登录或注册页，优先点「Continue with Google / 使用 Google 登录」。没有谷歌按钮时，再用邮箱注册（推荐 Gmail），然后到邮箱查收验证邮件或验证码。不要勾选不必要的营销订阅。遇到手机验证、绑卡、实名或人机验证且无法继续时，请自行在该页完成，不要寻找绕过方法",
+      "url": "https://agent.tinyfish.ai/api-keys"
+    },
+    {
+      "step": "领取额度或创建 API Key",
+      "detail": "Fetch 150 URL/分钟、1000 URL/天。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+    },
+    {
+      "step": "建议的密钥设置",
+      "detail": "能设过期时间就选大约一周，能设额度上限就设较低上限。若页面只有「永久」或没有限额选项，按实际界面创建，并尽快把密钥放到安全的地方，而不是聊天记录里"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "回到控制台查看免费额度、余额、模型列表或订单/密钥列表，确认对应项目已经出现。如果是 API，把密钥放到环境变量里，按官方文档发一条最小请求。能正常返回即表示领取成功"
+    }
+  ]
+}

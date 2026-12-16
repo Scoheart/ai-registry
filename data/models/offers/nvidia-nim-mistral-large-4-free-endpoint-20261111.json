@@ -1,0 +1,71 @@
+{
+  "id": "nvidia-nim-mistral-large-4-free-endpoint-20261111",
+  "title": "NVIDIA NIM：Mistral Large 4 免费 API endpoint（1T 总参 MoE，OpenAI 兼容）",
+  "platform": "NVIDIA NIM",
+  "product": "NVIDIA NIM",
+  "model": "Mistral Large 4（mistralai/mistral-large-4-1t-a52b）",
+  "type": "API",
+  "deadline": null,
+  "url": "https://build.nvidia.com/mistralai/mistral-large-4",
+  "source": "build.nvidia.com 模型目录（2026-11-11 14:10 北京抓取，标 Free Endpoint）；integrate.api.nvidia.com/v1/models 列出该模型；X @Longhousecat（2026-11-08）",
+  "summary": "据 NVIDIA build.nvidia.com 模型目录，Mistral AI 的 Mistral Large 4 已标为 Free Endpoint，可免费调用；X 上的报道称 11 月 8 日前后已可免费使用。模型是 1T 总参、52B 激活的细粒度 MoE，支持文本和图片输入、推理、函数调用和结构化输出，NVIDIA 以 NVFP4 精度提供服务。免费端点不用绑卡，但注册 NVIDIA 开发者账号通常要手机验证；NIM 免费端点一般限约每分钟 40 次，具体按模型和负载调整，仅供测试评估、不适合生产，免费档数据可能被用于训练。官方没有公布截止日期。",
+  "claim_steps": [
+    "登录 build.nvidia.com（NVIDIA 开发者账号）",
+    "到 build.nvidia.com/settings/api-keys 生成 API Key",
+    "base_url 填 https://integrate.api.nvidia.com/v1，模型名 mistralai/mistral-large-4-1t-a52b"
+  ],
+  "claim_guide": [
+    {
+      "step": "登录",
+      "detail": "打开 build.nvidia.com，点右上角 Login 用已有 NVIDIA 账号登录",
+      "url": "https://build.nvidia.com/",
+      "note": "新账号需加入免费 Developer Program，可能要手机验证"
+    },
+    {
+      "step": "打开模型页",
+      "detail": "进入 Mistral Large 4 模型页，确认标有 Free Endpoint，可先在页面试用",
+      "url": "https://build.nvidia.com/mistralai/mistral-large-4",
+      "note": ""
+    },
+    {
+      "step": "生成 API Key",
+      "detail": "到 API Keys 设置页点生成新 Key，复制保存",
+      "url": "https://build.nvidia.com/settings/api-keys",
+      "note": "Key 只显示一次"
+    },
+    {
+      "step": "调用",
+      "detail": "任意 OpenAI SDK 里 base_url 填 https://integrate.api.nvidia.com/v1，model 填 mistralai/mistral-large-4-1t-a52b",
+      "url": "https://integrate.api.nvidia.com/v1/models",
+      "note": "免费端点有速率限制"
+    }
+  ],
+  "providers": [
+    {
+      "name": "NVIDIA NIM API Keys",
+      "action_url": "https://build.nvidia.com/settings/api-keys"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Mistral Large 4（NIM）",
+      "action_url": "https://build.nvidia.com/mistralai/mistral-large-4"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-11T14:25:00+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "failed",
+    "note": "已有 NVIDIA 账号，但登录页一直空白，本轮没建成 key，下轮重试",
+    "at": "2026-11-11T14:12:00+08:00"
+  }
+}

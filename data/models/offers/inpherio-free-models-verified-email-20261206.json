@@ -1,0 +1,74 @@
+{
+  "id": "inpherio-free-models-verified-email-20261206",
+  "title": "Inpherio：验证邮箱后可在限额内免费调用标有 Free* 的开源模型（免绑卡）",
+  "deadline": null,
+  "url": "https://inpherio.co.uk/free-models",
+  "summary": "据 Inpherio 官方免费模型页和首页本轮核验：任何已验证邮箱的账号都可以调用市场上标有 Free* 的开源模型，无需绑卡，也不需要先有余额。这是平台提供的 OpenAI 兼容托管接口，不是要用户自己部署。免费档按模型设有每小时调用上限（官方写最高每小时 50 次，具体写在各模型卡片上），全账户所有免费模型合计每天最多 100 次，同时只能有 1 个免费请求，文本模型还有提示词和回复长度限制。官方写明哪些模型免费及其限额可以改变。超过限额时，若账户里已有余额则按该模型标价计费；没有余额则请求被拒绝并返回 HTTP 402，官方写不会在无余额时突然扣费。免费请求会给付费流量让路，也可能被安全分类器拦截，一天内多次被拦会暂停该账户免费使用权 24 小时。官方未公布结束日期，并写免费使用没有服务等级、可随时调整或结束。不要为了验证去充值（官方最小充值为 10 英镑）或添加支付方式。本条只记录调用平台上已托管的 Free* 模型，不包括把自有 GPU 接入网格或本地下载客户端。",
+  "claim_steps": [
+    "打开 https://inpherio.co.uk/free-models 查看当前仍标 Free* 的模型及其卡片上的限额",
+    "注册账号并完成邮箱验证",
+    "在控制台 API keys 下创建 Key，不要添加支付方式或充值",
+    "将 OpenAI 兼容基址设为 https://inpherio.co.uk/v1 ，模型名使用当时仍标 Free* 的 ID（页面示例曾用 qwen3.5:2b，目录会变，请以当时卡片为准）"
+  ],
+  "collected_at": "2026-12-07T09:14:00+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方写验证邮箱即可，免绑卡。本轮定时任务不能安全代填注册或登录，未代为注册或建 key。请本人打开 https://inpherio.co.uk/free-models 注册并验证邮箱后，在控制台创建 API key。不要充值或添加支付方式；用尽免费限额且没有余额时请求会被拒绝，若已充值则可能按标价计费。",
+    "at": "2026-12-07T09:14:00+08:00"
+  },
+  "platform": "Inpherio",
+  "category": "providers",
+  "claim_guide": [
+    {
+      "step": "查看当前免费模型",
+      "detail": "打开官方免费模型页，确认仍有标 Free* 的模型，并记下卡片上的限额和模型 ID（目录会变）。",
+      "url": "https://inpherio.co.uk/free-models"
+    },
+    {
+      "step": "注册并验证邮箱",
+      "detail": "创建账号后按邮件完成验证。免费调用需要已验证的邮箱。",
+      "url": "https://inpherio.co.uk/"
+    },
+    {
+      "step": "创建 API Key",
+      "detail": "登录后在控制台的 API keys 下创建 key。",
+      "note": "不要添加支付方式，不要充值。"
+    },
+    {
+      "step": "配置接口",
+      "detail": "OpenAI 兼容基址为 https://inpherio.co.uk/v1 。"
+    },
+    {
+      "step": "填写模型名",
+      "detail": "使用当时仍标 Free* 的模型 ID。响应头 X-Inpherio-Free-Tier 会标明这次是否按免费档处理。"
+    }
+  ],
+  "product": "Inpherio 免费模型",
+  "model": "市场上标有 Free* 的开源模型（目录会变）",
+  "type": "免费档",
+  "source": "本轮 2026-12-07 09:00 档核验官方页面 https://inpherio.co.uk/free-models 与 https://inpherio.co.uk/ 。社区合集仓库提交仅作线索。",
+  "providers": [
+    {
+      "name": "Inpherio",
+      "action_url": "https://inpherio.co.uk/free-models"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Free* 开源模型（以官方卡片为准）",
+      "action_url": "https://inpherio.co.uk/free-models"
+    }
+  ],
+  "scenes": [
+    "api",
+    "chat"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_email_verify"
+  ],
+  "section": "provider",
+  "last_verified_at": "2026-12-07T09:14:00+08:00"
+}

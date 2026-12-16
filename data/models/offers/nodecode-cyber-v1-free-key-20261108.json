@@ -1,0 +1,72 @@
+{
+  "id": "nodecode-cyber-v1-free-key-20261108",
+  "title": "Nodecode Cyber v1：充值 $2 后可在官方 CLI 免费调用",
+  "model": "Cyber v1（nodecode-cyber-v1；基于 DeepSeek V4.1 Flash + Foresight Labs 微调）",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://x.com/CallMeCSZ/status/2119339141510906107",
+  "summary": "Nodecode 官方文档确认：账户充值后可在官方 CLI 领取 Cyber v1 的 Free key，不按 token 扣费。仅限 Nodecode 客户端。仅限官方 CLI 和 Cyber v1（换客户端或换模型会 403）；免费档 256K 上下文、40 次/分钟；一般不限每日量，首次充值后 14 天内每天 3M token 且同时 1 路（之后 2 路）。门槛：账户充值至少 2 美元或欧元（需绑卡，余额留账户，Free key 不扣）。",
+  "source": "X @CallMeCSZ / @v10se；官方 https://nodecode.ai/docs/models 与 changelog 0.1.11（Updated Nov 6, 2026）核实",
+  "collected_at": "2026-11-08T16:55:00+08:00",
+  "expired": false,
+  "providers": [
+    {
+      "name": "Nodecode",
+      "action_url": "https://nodecode.ai/docs/models"
+    },
+    {
+      "name": "Nodecode 充值",
+      "action_url": "https://nodecode.ai/account/top-up"
+    }
+  ],
+  "agents": [
+    {
+      "name": "Nodecode",
+      "action_url": "https://nodecode.ai/"
+    }
+  ],
+  "models": [
+    {
+      "name": "Cyber v1（Free key）",
+      "action_url": "https://nodecode.ai/docs/models"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_client",
+    "deposit_hold"
+  ],
+  "platform": "Nodecode",
+  "claim_guide": [
+    {
+      "step": "打开官方站点或下载页",
+      "detail": "这一条主要在客户端、IDE 或插件内领取，而不是只在网页开 Key。可用的官方入口包括：Nodecode：https://nodecode.ai/docs/models。Nodecode 充值：https://nodecode.ai/account/top-up。注册/登录入口：https://nodecode.ai/",
+      "url": "https://nodecode.ai/docs/models"
+    },
+    {
+      "step": "安装应用",
+      "detail": "只从官方站点或条目给出的官方地址安装，避免第三方改装包。安装后打开应用"
+    },
+    {
+      "step": "在应用内登录",
+      "detail": "先完成注册（优先 Google，其次邮箱）。该优惠通常还要绑定付款方式才能激活免费额度或 API。是否绑卡请你自己决定。绑卡前看清是否会自动扣费",
+      "url": "https://nodecode.ai/docs/models"
+    },
+    {
+      "step": "领取或启用免费额度",
+      "detail": "可能会要求绑定付款方式、预充值或冻结一笔金额后，免费额度才可用。主要在客户端、IDE 或插件里领取，不只是网页开一个 Key。必须先充值 $2。如何领取：打开 nodecode.ai 注册 → account/top-up 充值至少 $2/€2（需绑卡，余额留账户，Free key 不扣）→ 用官网 install.sh 安装 CLI，运行 nodecode login，页面选 Free key 并 Allow → /models 选 nodecode-free/nodecode-cyber-v1。仅限官方 CLI 和 Cyber v1（换客户端或换模型会 403）。一般不限每日量，首次充值后 14 天内每天 3M token 且同时 1 路（之后 2 路）"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "在应用内对目标模型发一条短消息，或查看用量页出现了免费额度/次数，即表示领取成功。若完全没有 API Key 入口，就不必强行去找"
+    }
+  ],
+  "claim_steps": [
+    "打开 nodecode.ai 注册，到 account/top-up 充值至少 $2/€2",
+    "用官网 install.sh 安装 CLI，运行 nodecode login，页面选 Free key 并 Allow",
+    "/models 选 nodecode-free/nodecode-cyber-v1"
+  ]
+}

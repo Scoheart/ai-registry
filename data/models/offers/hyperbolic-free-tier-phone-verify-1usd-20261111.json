@@ -1,0 +1,66 @@
+{
+  "agents": [],
+  "models": [],
+  "expired": false,
+  "collected_at": "2026-11-11T03:05:00+08:00",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "已用 Google 注册并建 key，余额 $0；免费档需你本人在控制台完成手机号验证。",
+    "at": "2026-11-11T03:28:00+08:00"
+  },
+  "id": "hyperbolic-free-tier-phone-verify-1usd-20261111",
+  "providers": [
+    {
+      "name": "Hyperbolic",
+      "action_url": "https://app.hyperbolic.ai"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key",
+    "need_phone"
+  ],
+  "title": "Hyperbolic 重开推理 API：免费档验证手机号即可调用，并送 $1 额度",
+  "platform": "Hyperbolic",
+  "product": "Hyperbolic Serverless Inference",
+  "model": "",
+  "type": "额度",
+  "deadline": "",
+  "url": "https://www.hyperbolic.ai/docs/faq/account-billing",
+  "source": "Hyperbolic 官方文档（账户与计费 FAQ、2026-10-26 周 changelog）；free-llm.com 11 月盘点",
+  "summary": "据 Hyperbolic 官方文档：Hyperbolic 在 10 月重新上线 Serverless 推理 API。据 free-llm.com，可用模型包括 DeepSeek V4 Flash、DeepSeek V4.1 Flash、GLM-5.3 Flash、Qwen3.8 27B 等。免费档个人账号验证手机号后即可调用推理，验证同时送 $1 额度（只能用于推理，不能租 GPU）；一个手机号只能给一个账号解锁；未验证电信号码的免费账号调用会返回 403 inference_requires_verified_phone。限额：每个 Key 每分钟 300 次（据 free-llm.com）。需验证手机号。无截止日。",
+  "claim_steps": [
+    "打开 https://app.hyperbolic.ai 注册，在入门引导、邀请链接或 Settings > Plan 中验证手机号",
+    "在 https://app.hyperbolic.ai/settings/api-keys 创建 API Key",
+    "OpenAI 兼容 base_url 为 https://api.hyperbolic.ai/inference/v1（旧地址 api.hyperbolic.xyz 已停用）"
+  ],
+  "claim_guide": [
+    {
+      "step": "注册 Hyperbolic",
+      "detail": "打开 Hyperbolic 控制台注册个人账号（默认是 Free Tier）",
+      "url": "https://app.hyperbolic.ai"
+    },
+    {
+      "step": "验证手机号",
+      "detail": "在入门引导、邀请链接或 Settings > Plan 里验证手机号。验证后免费档账号可以调用推理，并到账 $1 额度",
+      "note": "一个手机号只能给一个账号解锁。顶部原来的 $1 横幅已撤下，但验证入口仍在"
+    },
+    {
+      "step": "创建 API Key",
+      "detail": "到 Settings 的 API Keys 页面创建 Key",
+      "url": "https://app.hyperbolic.ai/settings/api-keys"
+    },
+    {
+      "step": "配置调用",
+      "detail": "OpenAI 兼容：base_url 填 https://api.hyperbolic.ai/inference/v1。旧地址 api.hyperbolic.xyz 及其模型 ID 已停用",
+      "url": "https://www.hyperbolic.ai/docs/faq/account-billing"
+    },
+    {
+      "step": "注意限制",
+      "detail": "用完后需一次性充值 $5 以上升级 Pro。没验证手机号会返回 403 inference_requires_verified_phone"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "lightning-ai-free-tier-credits-tokens-20261130",
+  "title": "Lightning AI 免费档：免绑卡可开 1 个 Studio；文档称起步最多约 4,000 万 tokens，注册另有 complimentary credits",
+  "platform": "Lightning AI",
+  "product": "Lightning AI Model APIs / Studio",
+  "model": "",
+  "type": "免费层",
+  "deadline": null,
+  "url": "https://lightning.ai/docs/platform/inference/model-apis",
+  "source": "据 X 上的报道 @sky888233，并回官方 Model APIs 文档、定价页与账单 FAQ 核验",
+  "summary": "据 X 上的报道 @sky888233，并回 Lightning AI 官方文档核验：Model APIs 文档写 Users get up to 40 million free tokens to start，免费档限速 15 RPM / 120,000 TPM。不要把 4,000 万写成固定到账赠金，这只是文档的上限表述，与账单 FAQ 里的 complimentary credits 如何换算未写清。定价页写可免信用卡运行 1 个 Studio（需每 4 小时重启），并称免费档 truly free，最多约 30 个免费 credits；定价页 FAQ 写注册得 5 个 Lightning credits，加卡再得 25 个，不用则 12 个月过期，可用于计算、存储和 tokens。加卡路径不要走。账单 FAQ 写免费积分可用于计算、推理和存储，平台可随时调整规则；存储方面定价页与账单 FAQ 表述不完全一致（一个写 Free 50GB persistent，一个写总量上限 200GB、仅前 10GB 免费）。注册可能要求手机号以防滥用。额度用尽后的按量计费边界未完全写清，没有卡时通常应无法扣费，但不能写成已保证永不扣费。这是常设免费档，未见结束日。",
+  "claim_steps": [
+    "打开 https://lightning.ai/pricing 确认免费档仍写 No credit card",
+    "打开 https://lightning.ai/docs/platform/inference/model-apis 核对当前免费 tokens 表述和限速",
+    "从官网注册，优先免绑卡路径；若要求手机号或加卡才能完成，请停止或自行决定",
+    "不要为了多拿 25 credits 去加卡",
+    "在控制台创建 API Key；文档给出的 OpenAI 兼容基址为 https://lightning.ai/api/v1",
+    "文档示例模型包括 deepseek-v4.1-flash、glm-5.3；以控制台模型目录为准"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对定价页",
+      "detail": "确认仍可免信用卡运行 1 个 Studio，以及免费 credits 的当前说明。",
+      "url": "https://lightning.ai/pricing"
+    },
+    {
+      "step": "核对 Model APIs 文档",
+      "detail": "查看起步免费 tokens 的原文和免费档限速，不要把「up to」当成固定到账数字。",
+      "url": "https://lightning.ai/docs/platform/inference/model-apis"
+    },
+    {
+      "step": "注册免费档",
+      "detail": "从官网注册 Lightning AI 账号。优先走免绑卡路径。",
+      "note": "若弹出手机号验证，需本人完成。不要为额外 25 credits 添加信用卡。"
+    },
+    {
+      "step": "创建 API Key",
+      "detail": "在控制台获取 API Key。完整密钥只显示一次，请自行保存，不要发给任何人。",
+      "url": "https://lightning.ai/"
+    },
+    {
+      "step": "配置接口",
+      "detail": "文档 OpenCode 示例中的基址是 https://lightning.ai/api/v1。示例模型名包括 deepseek-v4.1-flash、glm-5.3，实际可用模型以控制台目录为准。",
+      "url": "https://lightning.ai/docs/platform/inference/model-apis"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Lightning AI",
+      "action_url": "https://lightning.ai/docs/platform/inference/model-apis"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "api",
+    "studio"
+  ],
+  "barriers": [
+    "need_signup",
+    "maybe_phone"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "免费档可不绑卡，但注册可能要手机号；加卡才能再拿 25 credits，本轮不绑卡。额度用尽后是否按量扣费未完全写清，且可能出现需本人确认的登录或手机验证，本轮未代为注册或建 Key。",
+    "at": "2026-11-30T21:28:10+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-11-30T21:28:10+08:00"
+}

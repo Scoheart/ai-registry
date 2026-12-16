@@ -1,0 +1,148 @@
+{
+  "id": "felo-api-platform-free-models-zero-balance-20261202",
+  "title": "Felo API Platform：官方 $0 Free 模型目录可在零余额调用，创建 Key 不必绑卡",
+  "platform": "Felo API Platform",
+  "product": "Felo Model API Free models",
+  "model": "以官方免费目录为准（本轮 https://openapi.felo.ai/free-llm-api 与定价页共 18 个 :free id：lingdt-decision-fast-1.0:free、pplx-decider-flash-v1.3:free、pplx-decider-v1.3:free、decisions-fast:free、dots-3-note-preview:free、ernie-5.5-flash-preview:free、s2.1-pro-free:free、flint-v1.0:free、gemma-4-26b-a4b-it:free、heygen-voice-1-turbo:free、lfm-3-1.7b:free、ling-3.2-flash:free、nemotron-3-ultra-550b-a55b:free、nemotron-3.5-lightning:free、nemotron-3.5-super-vl:free、recraft-v4.1-flash-v2:free、inkling-2-small:free、xing4.0-29b-a4b:free）",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://openapi.felo.ai/free-llm-api",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验 Felo API Platform 官方免费模型页 https://openapi.felo.ai/free-llm-api 、官方定价页 https://openapi.felo.ai/pricing 、官方 Model API 快速入门 https://openapi.felo.ai/docs/model-api/description/introduction 、Getting Started https://openapi.felo.ai/docs/getting-started.md 、鉴权文档 https://openapi.felo.ai/docs/authentication.md 、错误与限速文档 https://openapi.felo.ai/docs/guides/errors-and-limits.md ，以及控制台 Key 页 https://openapi.felo.ai/console/api-keys 。不要把 felo.ai 消费级应用（Felo AI app）的套餐或注册赠额当成这条开发者 API 的证据。",
+  "summary": "Felo API Platform（openapi.felo.ai）提供官方托管的 OpenAI / Anthropic 兼容 Model API，可直接调用，不必自行部署。官方免费模型页写明：18 models at $0；Free LLM API: models that cost $0 to call；目录按实时目录刷新，本轮 Rates checked 为 2026-12-01 21:08 UTC，18 个条目均标注 Free Rate is $0 in the live catalog。定价页对应 :free id（如 lingdt-decision-fast-1.0:free）的 Input/Output 均为 $0。官方对「free」的定义是：单价为 $0 的模型（badge Free），以及限时试用（badge Free trial）；试用价可能随时变化，以发请求时模型页公布费率为准。官方 FAQ 写：Creating a key is free and requires no credit card。A zero balance does not block free model requests; a negative balance does。A positive balance is not required for free model requests: zero is allowed, but a negative balance blocks them。这是官方单价 $0 的 Free 目录，不是按量扣费额度。官方同时写 Free credits are limited in time and amount，但本轮未钉住这笔「free credits」的具体金额或有效期，因此不把未定量的注册赠额写成另一条；也不要把从 $1 起的服务积分充值、Felo Pro 或 felo.ai 应用里的 Free 200 积分活动写成新条。Getting Started 的通用起步路径写 You need both a Felo key and service credits，这是付费按量路径的表述；同一平台的免费模型页明确零余额可以调用 $0 模型，本条以免费模型页为准。OpenAI 兼容基址为 https://openapi.felo.ai/api/v1（POST /chat/completions），Anthropic 兼容基址为 https://openapi.felo.ai/api。在 https://openapi.felo.ai/console/api-keys 用 Felo 账号登录并创建 Key，完整 Key 只显示一次。错误码文档：余额不足返回 402 INSUFFICIENT_CREDITS（官方说明针对服务积分不足，需在控制台充值后再试）；限流返回 429 RATE_LIMITED。官方写 /v2/chat 是目前唯一写明强制限速的 Felo 端点，不要写死数字限额，以响应头为准；Model API 仍可能被上游限流并以 429 出现。本轮目录里不只有聊天模型，也包含 Decision、音频、图像和视频路由，调用前要看该模型页的模态与端点。本条为一条伞型，不按 18 个 :free id 拆条。官方未公布这条 $0 目录的结束日期，实时目录可能增减或改价。",
+  "free_terms": "入口：https://openapi.felo.ai/free-llm-api 。在 https://openapi.felo.ai/console/api-keys 用 Felo 账号登录并创建 API Key；官方写 Creating a key is free and requires no credit card。调用 https://openapi.felo.ai/api/v1 （OpenAI 兼容），模型填官方免费目录中的精确 :free id。官方写零余额可以调用免费模型，负余额会拦截；这是单价 $0，不是按量扣费额度。限速：官方未给 Model API 写死数字限额，超额返回 429 RATE_LIMITED；服务积分不足返回 402 INSUFFICIENT_CREDITS。若注册或创建 Key 时被要求绑卡或打开自动续费，请停止。不要为调用 $0 目录去充值，除非你自己决定使用付费模型。官方未写截止日，下架或改价以当时免费目录与模型页为准。",
+  "claim_steps": [
+    "打开 https://openapi.felo.ai/free-llm-api 与 https://openapi.felo.ai/pricing ，确认官方仍把目标模型标为 Free，且 :free id 的费率仍为 $0",
+    "在 https://openapi.felo.ai/console/api-keys 用 Felo 账号登录并创建 API Key；官方写创建 Key 免费且不必绑卡。若流程要求绑卡或打开自动续费，立即停止。不要为调用 $0 目录去从 $1 起充值，除非你自己决定付费",
+    "把请求发到 https://openapi.felo.ai/api/v1/chat/completions （OpenAI 兼容；Anthropic 兼容则把基址设为 https://openapi.felo.ai/api），Authorization: Bearer，模型名必须是官方免费目录里的精确 :free id；不要给任意付费 id 自行加 :free，也不要把付费模型当作免费回退。部分 :free 路由是 Decision / 音频 / 图像 / 视频，不要一律按聊天端点调用",
+    "官方写零余额可以调用免费模型，负余额会拦截。限流返回 429，服务积分不足返回 402。不要为提高限额或解锁付费模型去充值，除非你自己决定付费。官方未写截止日，下架或改价以免费目录与模型页为准"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方免费目录与定价",
+      "detail": "确认仍写 18 models at $0，以及 A zero balance does not block free model requests；并核对该 :free id 在定价页仍为 Input/Output $0。",
+      "url": "https://openapi.felo.ai/free-llm-api"
+    },
+    {
+      "step": "登录并创建 Key",
+      "detail": "在 Felo API Console 的 API Keys 页用 Felo 账号登录并创建 Key。官方写 Creating a key is free and requires no credit card。完整 Key 只显示一次。",
+      "url": "https://openapi.felo.ai/console/api-keys",
+      "note": "若出现绑卡或自动充值，不要继续。不要为调用 $0 目录去充值。"
+    },
+    {
+      "step": "按官方接口调用",
+      "detail": "OpenAI 兼容基址 https://openapi.felo.ai/api/v1 ，模型填官方目录中的精确 :free id。聊天类可参考本轮仍在目录中的 ernie-5.5-flash-preview:free 或 gemma-4-26b-a4b-it:free。",
+      "url": "https://openapi.felo.ai/docs/getting-started.md"
+    },
+    {
+      "step": "注意用尽行为与限速",
+      "detail": "免费模型官方允许零余额调用，负余额会拦截。402 INSUFFICIENT_CREDITS 表示服务积分不足；429 RATE_LIMITED 表示触达限速。Model API 的数字限额官方未写死，以响应头为准。",
+      "url": "https://openapi.felo.ai/docs/guides/errors-and-limits.md"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Felo API Platform 免费模型页",
+      "action_url": "https://openapi.felo.ai/free-llm-api"
+    },
+    {
+      "name": "Felo API Console 创建 Key",
+      "action_url": "https://openapi.felo.ai/console/api-keys"
+    },
+    {
+      "name": "Felo API Platform 定价页",
+      "action_url": "https://openapi.felo.ai/pricing"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "lingdt-decision-fast-1.0:free",
+      "action_url": "https://openapi.felo.ai/free-llm-api"
+    },
+    {
+      "name": "pplx-decider-flash-v1.3:free",
+      "action_url": "https://openapi.felo.ai/free-llm-api"
+    },
+    {
+      "name": "pplx-decider-v1.3:free",
+      "action_url": "https://openapi.felo.ai/free-llm-api"
+    },
+    {
+      "name": "decisions-fast:free",
+      "action_url": "https://openapi.felo.ai/free-llm-api"
+    },
+    {
+      "name": "dots-3-note-preview:free",
+      "action_url": "https://openapi.felo.ai/free-llm-api"
+    },
+    {
+      "name": "ernie-5.5-flash-preview:free",
+      "action_url": "https://openapi.felo.ai/free-llm-api"
+    },
+    {
+      "name": "s2.1-pro-free:free",
+      "action_url": "https://openapi.felo.ai/free-llm-api"
+    },
+    {
+      "name": "flint-v1.0:free",
+      "action_url": "https://openapi.felo.ai/free-llm-api"
+    },
+    {
+      "name": "gemma-4-26b-a4b-it:free",
+      "action_url": "https://openapi.felo.ai/free-llm-api"
+    },
+    {
+      "name": "heygen-voice-1-turbo:free",
+      "action_url": "https://openapi.felo.ai/free-llm-api"
+    },
+    {
+      "name": "lfm-3-1.7b:free",
+      "action_url": "https://openapi.felo.ai/free-llm-api"
+    },
+    {
+      "name": "ling-3.2-flash:free",
+      "action_url": "https://openapi.felo.ai/free-llm-api"
+    },
+    {
+      "name": "nemotron-3-ultra-550b-a55b:free",
+      "action_url": "https://openapi.felo.ai/free-llm-api"
+    },
+    {
+      "name": "nemotron-3.5-lightning:free",
+      "action_url": "https://openapi.felo.ai/free-llm-api"
+    },
+    {
+      "name": "nemotron-3.5-super-vl:free",
+      "action_url": "https://openapi.felo.ai/free-llm-api"
+    },
+    {
+      "name": "recraft-v4.1-flash-v2:free",
+      "action_url": "https://openapi.felo.ai/free-llm-api"
+    },
+    {
+      "name": "inkling-2-small:free",
+      "action_url": "https://openapi.felo.ai/free-llm-api"
+    },
+    {
+      "name": "xing4.0-29b-a4b:free",
+      "action_url": "https://openapi.felo.ai/free-llm-api"
+    }
+  ],
+  "scenes": [
+    "api",
+    "chat"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方 $0 Free 目录可自助创建 Key，不必先充值或绑卡；登录/注册需要本人在场，本轮不能代填凭据，也未代注册，也未执行官方文档里的 feloapi onboard。不要为调用 $0 目录去绑卡或从 $1 起充值。",
+    "at": "2026-12-02T05:13:00+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T05:13:00+08:00"
+}

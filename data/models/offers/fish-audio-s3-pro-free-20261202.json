@@ -1,0 +1,69 @@
+{
+  "id": "fish-audio-s3-pro-free-20261202",
+  "title": "Fish Audio：s3-pro-free 免费 TTS API（与付费 S3 Pro 同模型，$0/百万 UTF-8 字节，公平使用；官方称其取代 s2.1-pro-free）",
+  "platform": "Fish Audio",
+  "product": "Fish Audio TTS API",
+  "model": "s3-pro-free",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://docs.fish.audio/developer-guide/models-pricing/models/s3-pro",
+  "source": "据 X 上的报道 https://x.com/FishAudio/status/2128174502060409062（@FishAudio，2026-12-02T17:08:35Z）；官方模型卡、Changelog（2026-12-02）、定价页与博客 https://fish.audio/blog/fish-audio-s3-pro/（本轮 2026-12-03 核验）",
+  "summary": "据 Fish Audio 官方模型卡、Changelog（2026-12-02）与定价页核验：s3-pro-free 与付费档 s3-pro 是同一 TTS 模型，定价为 $0.00/百万 UTF-8 字节，用于测试、原型和开发，受公平使用限制；没有企业协议下的 TTFA、DPA、ZDR 保证，也不可用 latency: \"low\"。官方写明它取代 s2.1-pro-free；旧模型 ID 的请求仍会路由到新免费档并保持免费。按量付费（$0 月费）档并发上限为 5。官方未公布该免费档下线日。社区所说「每月 8000 credits、单次 500 字符」未出现在官方定价或模型卡，不能当作已核清的限额。另有官方 X 提到发布后 48 小时内注册可获一个月 S3 Pro，产品页未写清额度，不能把它当成这条免费模型的截止或已可领取的独立赠额。年经常性收入等商用资格以官方为准。",
+  "claim_steps": [
+    "打开 https://docs.fish.audio/developer-guide/models-pricing/models/s3-pro 与定价页，确认 s3-pro-free 仍标 $0.00",
+    "用已有 Fish Audio 账号登录 https://fish.audio ，在控制台确认或创建 API Key（能设过期就设约 7 天）",
+    "向 https://api.fish.audio/v1/tts 发请求，在 model 头使用 s3-pro-free，不要设置 latency: \"low\""
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方条款",
+      "detail": "打开 S3 Pro 模型卡、Changelog 和定价页，确认 s3-pro-free 仍为 $0.00/百万 UTF-8 字节。",
+      "url": "https://docs.fish.audio/developer-guide/models-pricing/models/s3-pro",
+      "note": "Changelog：https://docs.fish.audio/developer-guide/getting-started/changelog；定价：https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits"
+    },
+    {
+      "step": "登录已有账号",
+      "detail": "打开 Fish Audio 官网，用已有账号登录。不要为此新注册第二个号。",
+      "url": "https://fish.audio/"
+    },
+    {
+      "step": "确认或创建 API Key",
+      "detail": "到控制台查看现有 Key 是否仍有效；如需新建，能设过期时间就设约 7 天，能设额度就尽量设小。密钥只显示一次时立刻自行保存，不要写到聊天或网页。",
+      "url": "https://fish.audio/"
+    },
+    {
+      "step": "按免费模型调用",
+      "detail": "使用同一端点 POST https://api.fish.audio/v1/tts，把 model 请求头设为 s3-pro-free，不要加 latency: \"low\"。原先发 s2.1-pro-free 的请求仍会路由并保持免费，但建议改成新模型 ID。",
+      "url": "https://api.fish.audio/v1/tts",
+      "note": "博客示例：https://fish.audio/blog/fish-audio-s3-pro/"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Fish Audio",
+      "action_url": "https://fish.audio/"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "s3-pro-free",
+      "action_url": "https://docs.fish.audio/developer-guide/models-pricing/models/s3-pro"
+    }
+  ],
+  "scenes": [
+    "tts",
+    "api"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "已有 Fish Audio 账号；2026-11-11 领取记录写当时把 key 过期设为约 7 天，本轮自动化无法代填登录来核验或续建。请在 https://fish.audio 登录后确认或新建 key，调用时把 model 设为 s3-pro-free。",
+    "at": "2026-12-03T09:25:00+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-03T09:25:00+08:00"
+}

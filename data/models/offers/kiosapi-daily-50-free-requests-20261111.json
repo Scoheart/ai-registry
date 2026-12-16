@@ -1,0 +1,60 @@
+{
+  "collected_at": "2026-11-11T01:15:00+08:00",
+  "expired": false,
+  "auto_claim": null,
+  "agents": [],
+  "models": [],
+  "deadline": "",
+  "id": "kiosapi-daily-50-free-requests-20261111",
+  "title": "Kiosapi.id：免费模型每天 50 次请求（免充值，OpenAI 兼容）",
+  "url": "https://kiosapi.id/docs",
+  "summary": "据 Kiosapi.id 官方文档核实：登录后可在网页聊天里使用带「Gratis」标记的免费模型，官方写明每天 50 次请求、无需充值。若要在 Cursor 等客户端调用，到控制台 Kunci API 创建 kios_live_ 前缀的 Key，把 base_url 设为 https://api.kiosapi.id/v1。具体免费模型名单以登录后的模型选择器为准。门槛：注册登录（文档未要求绑卡）。官方未公布截止时间。",
+  "claim_steps": [
+    "打开 https://kiosapi.id/ 注册并登录",
+    "到控制台 Kunci API /dashboard/keys 创建 kios_live_ 密钥，自行妥善保存",
+    "把客户端 base_url 设为 https://api.kiosapi.id/v1，选用带免费标记的模型",
+    "免费模型每天 50 次，以控制台当时名单为准",
+    "API 则到 /dashboard/keys 创建 Key"
+  ],
+  "platform": "Kiosapi.id",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "打开 https://kiosapi.id/ 注册登录，并阅读 https://kiosapi.id/docs",
+      "url": "https://kiosapi.id/docs"
+    },
+    {
+      "step": "创建 Key",
+      "detail": "到控制台 API Key 页创建 kios_live_ 密钥，只显示一次，自行保存"
+    },
+    {
+      "step": "调用",
+      "detail": "base_url 为 https://api.kiosapi.id/v1。网页聊天也可直接用 Gratis 模型，不需要单独配 Key"
+    },
+    {
+      "step": "限额",
+      "detail": "官方文档写明免费模型每天 50 次、无需充值。模型名单以登录后选择器为准"
+    }
+  ],
+  "model": "带 Gratis 标记的免费模型（以控制台为准）",
+  "type": "API",
+  "source": "https://kiosapi.id/docs",
+  "product": "Kiosapi.id daily free models",
+  "providers": [
+    {
+      "name": "Kiosapi 文档",
+      "action_url": "https://kiosapi.id/docs"
+    },
+    {
+      "name": "官网",
+      "action_url": "https://kiosapi.id/"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "coding"
+  ],
+  "barriers": [
+    "need_key"
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "id": "60db-free-plan-3000-credits-monthly-20261202",
+  "title": "60db：Free 档每月 3,000 credits，官方写免绑卡",
+  "platform": "60db",
+  "product": "60db API",
+  "model": "vyas（Chat 默认）；TTS 示例 60db-fast-v01 / 60db-quality-v01；STT 示例 60db-stt-v01（以官方目录为准）",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://60db.ai/pricing",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验 60db 官方定价页 https://60db.ai/pricing 、官方 llms-full.txt https://60db.ai/llms-full.txt 、官方文档 https://docs.60db.ai/quickstart.md 、https://docs.60db.ai/authentication.md 、https://docs.60db.ai/get-started/plans-credits-and-top-ups.md 、https://docs.60db.ai/api-reference/introduction.md 与 Chat / TTS / STT 模型说明。",
+  "summary": "60db 是官方托管的语音与语言模型 API，可直接调用文本转语音、语音转写与 Chat Completions，不是要自行部署的开源权重。官方定价 FAQ 与 llms-full.txt 写明：Free 档为 $0 forever，每月 3,000 credits，覆盖全部 60db 模型与 API，且「no credit card required」。1 credit 等于 1 个 TTS 字符；官方用量说明里，Chat（Vyas）为每 100 万 token 计 25,000 credits，STT（Garuda）为每分钟音频 25 credits。计划 credits 按月发放，未用完默认不结转。额度用尽后调用停止，账单接口返回 402（PLAN_CREDITS_EXHAUSTED / INSUFFICIENT_CREDITS）；Free 与 Starter 不能自行充值，对充值接口会返回 403 TOPUP_NOT_AVAILABLE_ON_PLAN。官方基址为 https://api.60db.ai ，请求头 Authorization: Bearer。Chat 走 POST /v1/chat/completions，文档默认模型为 vyas；TTS 为 POST /tts-synthesize，目录示例 id 包括 60db-fast-v01、60db-quality-v01；STT 为 POST /stt，示例 id 为 60db-stt-v01。认证文档列出 Free 档每分钟 10 次、每天 1,000 次。这是开发者 API 的 Free 档，不要和一次性购买的 60db Flow（官方写不含 API credits）、按席位计费的 60db Coding（文档示例模型 60db-glm-5.3-flash，需付费 seats）、需要 Starter 及以上才能发送的 WhatsApp，或另计预付余额的 Dialer 电话业务混为一谈。官方 Judge 文档里的 systemone 评估入口也不是 System One Models 那条已有记录。",
+  "free_terms": "入口：https://60db.ai/pricing 。在 https://app.60db.ai 注册并到 Developers → API Keys 创建 Key，官方写 Free 档免绑卡。调用 https://api.60db.ai ，Authorization: Bearer。限额：Free 档每月 3,000 credits，用尽即停并返回 402，Free 不能充值；未用完的计划 credits 默认不结转。认证文档另列 Free 档 10 次/分钟、1,000 次/天。截止：官方将 Free 标为 $0 forever，未写结束日。若注册或创建 Key 时被要求绑卡或打开自动续费，请停止。",
+  "claim_steps": [
+    "打开 https://60db.ai/pricing 确认 Free 档仍为 $0、每月 3,000 credits，并且 FAQ 仍写 no credit card required",
+    "在 https://app.60db.ai 注册账号，到 Developers → API Keys 创建 Key；若流程要求绑卡或自动续费，立即停止",
+    "把请求发到 https://api.60db.ai ，头为 Authorization: Bearer。Chat 用 POST /v1/chat/completions、模型填 vyas；TTS 用 POST /tts-synthesize；STT 用 POST /stt。不要把付费的 60db Coding 模型 60db-glm-5.3-flash、WhatsApp 发送或 Dialer 预付余额当成 Free 档额度",
+    "Free 档每月 3,000 credits，用尽后会 402 且不能充值，只能等到下月发放或自行升级。不要为继续调用去绑卡。官方未写 Free 档结束日，改价以定价页为准"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方定价页",
+      "detail": "确认 Free 档仍是 $0 forever、每月 3,000 credits，并且 FAQ 仍写免绑卡。看清 1 credit = 1 个 TTS 字符，以及其他服务的 credits 扣费表。",
+      "url": "https://60db.ai/pricing"
+    },
+    {
+      "step": "注册并创建 Key",
+      "detail": "在 app.60db.ai 注册，到 Developers → API Keys 创建工作区 Key。官方写 Free 档不必绑卡。",
+      "url": "https://app.60db.ai",
+      "note": "若出现绑卡或自动续费，不要继续。"
+    },
+    {
+      "step": "按官方接口调用",
+      "detail": "基址 https://api.60db.ai ，Authorization: Bearer。Chat 默认模型 vyas；TTS / STT 模型 id 以官方目录为准。不要把 60db Coding、Flow、WhatsApp 发送或 Dialer 算进这条 Free 档。",
+      "url": "https://docs.60db.ai/api-reference/introduction"
+    },
+    {
+      "step": "注意额度与边界",
+      "detail": "计划 credits 按月发放、默认不结转。用尽返回 402；Free 不能充值。认证文档另有 10 RPM / 1,000 RPD。不要为续用去升级或绑卡，除非你自己决定付费。",
+      "url": "https://docs.60db.ai/get-started/plans-credits-and-top-ups"
+    }
+  ],
+  "providers": [
+    {
+      "name": "60db 定价",
+      "action_url": "https://60db.ai/pricing"
+    },
+    {
+      "name": "60db 控制台",
+      "action_url": "https://app.60db.ai"
+    },
+    {
+      "name": "60db API 文档",
+      "action_url": "https://docs.60db.ai/api-reference/introduction"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "vyas",
+      "action_url": "https://docs.60db.ai/api-reference/llm/chat-completion"
+    },
+    {
+      "name": "60db-fast-v01 / 60db-quality-v01（TTS 目录示例）",
+      "action_url": "https://docs.60db.ai/api-reference/models/get-models"
+    },
+    {
+      "name": "60db-stt-v01（STT 目录示例）",
+      "action_url": "https://docs.60db.ai/api-reference/models/get-stt-models"
+    }
+  ],
+  "scenes": [
+    "chat"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方 Free 档可自助注册并创建 Key，官方写不必绑卡；登录/注册需要本人在场，本轮不能代填凭据，也未代注册。不要为续用或提额去绑卡、充值或打开自动续费。",
+    "at": "2026-12-02T03:20:00+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T03:20:00+08:00"
+}

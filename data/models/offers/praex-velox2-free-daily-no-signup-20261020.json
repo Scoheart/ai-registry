@@ -1,0 +1,51 @@
+{
+  "id": "praex-velox2-free-daily-no-signup-20261020",
+  "title": "Praex Velox II：独立团队自训模型，网页免注册、终端 CLI 每天免费用",
+  "model": "Velox II（Praex 自研后训练模型）；Pro 版 Faber II",
+  "type": "模型",
+  "deadline": null,
+  "url": "https://x.com/ai_fengshou/status/2112487489340428672",
+  "summary": "Praex 是一个从开源模型自行后训练、自己部署的 AI 编程/对话助手，不转接第三方 API。Velox II 每天免费（有每日额度，数字未公开），网页免注册即用；CLI 开源，可自带 Key 用任意模型免费；终端 CLI 是 opencode 的开源分支（MIT），也能接自己的 Key 免费跑其他模型；Pro 版 20 美元/月，解锁更大的 Faber II 和 5 倍每日额度；Max 档 Lucia II 尚未开放；官网写明免费档有每日额度，具体数字未公开。门槛：免费档模型 Velox II 每天可免费用，网页聊天无需注册按回车就能问。",
+  "source": "x @ai_fengshou；praex.ai 官网核实",
+  "collected_at": "2026-10-20T18:52:00+08:00",
+  "expired": false,
+  "source_post_id": "2112487489340428672",
+  "post_time_bj": "2026-10-20T18:14:00+08:00",
+  "product": "Praex（Velox II / Faber II）",
+  "providers": [
+    {
+      "name": "Praex 网页聊天（免注册）",
+      "action_url": "https://praex.ai/chat"
+    }
+  ],
+  "agents": [
+    {
+      "name": "Praex CLI / App 下载（官网）",
+      "action_url": "https://praex.ai"
+    }
+  ],
+  "models": [],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "zero_signup"
+  ],
+  "platform": "Praex",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "这一条通常免注册、免 API Key，打开即可用。不要被社交媒体链接带到仿冒站，优先用下面的官方地址。可用的官方入口包括：Praex 网页聊天（免注册）：https://praex.ai/chat。注册/登录入口：https://duck.ai/",
+      "url": "https://praex.ai/chat"
+    },
+    {
+      "step": "直接使用",
+      "detail": "Velox II 每天免费（有每日额度，数字未公开），网页免注册即用。CLI 开源，可自带 Key 用任意模型免费"
+    },
+    {
+      "step": "如需接入工具",
+      "detail": "若要把公开端点接到本地工具，只填写条目或官方文档里已经写明的 URL、请求头或模型名。不要把其他平台的密钥填进去。免 Key 的公共接口往往有排队、限流，且不稳定"
+    }
+  ]
+}

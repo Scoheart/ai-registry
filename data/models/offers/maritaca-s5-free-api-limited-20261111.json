@@ -1,0 +1,78 @@
+{
+  "id": "maritaca-s5-free-api-limited-20261111",
+  "title": "已结束：Maritaca AI：Sabiá S5 推出免费 API 版 S5-free（限时，零 token 费，60 RPM，OpenAI 兼容）",
+  "platform": "Maritaca AI",
+  "product": "Maritaca API",
+  "model": "S5-free（Sabiá 5）",
+  "type": "限时",
+  "deadline": "2026-11-18",
+  "url": "https://docs.maritaca.ai/en/s5-quick-start",
+  "source": "Maritaca 官方文档 docs.maritaca.ai（Getting started with S5、Rate Limits、Overview）；X @MaritacaAI 官方帖 2118780186472652919；X @Kashcol_com 转述",
+  "summary": "据 Maritaca 官方文档（docs.maritaca.ai）：巴西 Maritaca AI 的最新模型 Sabiá S5 在 API 上提供限时免费版 S5-free，不收 token 费，只支持文本（不含 Batch API、Flex 和内置工具、PDF/图片输入），属上线优惠，可能随时结束。API 兼容 OpenAI，base_url 为 https://chat.maritaca.ai/api。模型名 S5-free（小写 s5-free 也可）；仅文本；付费版 S5 为 R$0.50/R$2.50 每百万 token。限额：S5-free 固定限额 60 RPM、输入/输出各 256k TPM，各档位相同。截止：限时，无公布截止。 2026-12-03 21:00 北京核验官方模型页：S5-free 已列入 Deprecated models，弃用日 2026-11-18（未写时刻或时区），建议替换为付费 S5。当前定价页与入门页不再列出该免费模型。",
+  "claim_steps": [
+    "在 Maritaca 平台 plataforma.maritaca.ai 注册账号",
+    "到 API keys 页面创建 Key",
+    "把 OpenAI SDK 的 base_url 设为 https://chat.maritaca.ai/api",
+    "model 填 S5-free 调用（仅文本，60 RPM）",
+    "base_url https://chat.maritaca.ai/api（OpenAI 兼容）"
+  ],
+  "claim_guide": [
+    {
+      "step": "注册账号",
+      "detail": "在 Maritaca 平台创建账号",
+      "url": "https://plataforma.maritaca.ai/"
+    },
+    {
+      "step": "创建 API Key",
+      "detail": "进入 API keys 页面点创建新 Key 并保存",
+      "url": "https://plataforma.maritaca.ai/chaves-de-api"
+    },
+    {
+      "step": "配置接口",
+      "detail": "OpenAI 兼容：base_url = https://chat.maritaca.ai/api，curl 路径 /api/chat/completions",
+      "url": "https://docs.maritaca.ai/en/s5-quick-start"
+    },
+    {
+      "step": "选免费模型",
+      "detail": "model 填 S5-free。免费版只接受文本，不含 Batch、Flex、内置工具",
+      "url": "https://docs.maritaca.ai/en/s5-quick-start",
+      "note": "上线优惠，可能随时结束"
+    },
+    {
+      "step": "注意限额",
+      "url": "https://docs.maritaca.ai/en/rate-limits"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Maritaca 平台",
+      "action_url": "https://plataforma.maritaca.ai/"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "S5-free（Maritaca API）",
+      "action_url": "https://docs.maritaca.ai/en/s5-quick-start"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "coding"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "collected_at": "2026-11-11T06:05:00+08:00",
+  "expired": true,
+  "auto_claim": {
+    "status": "success",
+    "note": "已用 Google 注册并建 Key（上限 R$1/月，无过期选项），可调用 S5-free",
+    "at": "2026-11-11T06:20:00+08:00"
+  },
+  "update_note": "2026-12-03 21:00 档：官方模型页 Deprecated models 表写明 S5-free 的 Deprecation date 为 2026-11-18，推荐替换为付费 S5；定价页与入门页已不再列出 S5-free。官方未写具体时刻或时区。",
+  "updated_at": "2026-12-03T21:16:53+08:00",
+  "update_source": "https://docs.maritaca.ai/en/models",
+  "section": "provider",
+  "category": "providers"
+}

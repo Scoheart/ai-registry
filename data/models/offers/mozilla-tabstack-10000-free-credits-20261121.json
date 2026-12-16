@@ -1,0 +1,61 @@
+{
+  "id": "mozilla-tabstack-10000-free-credits-20261121",
+  "title": "Mozilla Tabstack：新账号送 10,000 免费 API credits（免绑卡）",
+  "platform": "Tabstack",
+  "product": "Tabstack API",
+  "model": null,
+  "type": "免费层",
+  "deadline": null,
+  "url": "https://tabstack.ai/pricing",
+  "source": "Tabstack 官方定价页与文档；Product Hunt 本周再次发布",
+  "summary": "Mozilla 的 Tabstack 是给模型或 Agent 用的托管网页 API（研究、抽取、生成、浏览器自动化），不是大模型本身。官方定价页写明每个新账号含 10,000 free credits，无需信用卡；文档称 Trial 用尽免费 credits 后请求停止且从不扣费。Trial 速率限制为每账号每分钟 10 次请求（按账号而不是按 key 或端点），官方未写每日或每小时请求上限。官方定价 FAQ 按公布单价举例：10,000 credits 约合 1,000 次 Markdown 抽取，或 40 次 Fast Research，或二者混合；Extract/Generate 按次固定消耗，Automate 与 Research 按任务实际 action 数计费。官方未写明这 10,000 credits 是否会过期。该产品 2026 年已多次在 Product Hunt 发布（页面写 This is the 7th launch），此次更像再次推广既有免费试用，而非全新限时活动；现有目录里原先没有该平台。",
+  "claim_steps": [
+    "打开 https://console.tabstack.ai/signup 注册（定价页 Get an API key / Start free 指向此处）",
+    "登录控制台，在 API Keys 中 Create New API Key",
+    "按文档调用 https://api.tabstack.ai/v1/ 下的接口，请求头 Authorization: Bearer $TABSTACK_API_KEY"
+  ],
+  "claim_guide": [
+    {
+      "step": "打开定价页",
+      "detail": "先看官方定价，确认新账号 10,000 credits、免绑卡。",
+      "url": "https://tabstack.ai/pricing"
+    },
+    {
+      "step": "注册账号",
+      "detail": "打开控制台注册页创建账号，优先用「使用 Google 登录」；不支持再用邮箱注册。不要勾选营销订阅，遇到绑卡或付款就停下。",
+      "url": "https://console.tabstack.ai/signup"
+    },
+    {
+      "step": "创建 API Key",
+      "detail": "登录 https://console.tabstack.ai ，在 API Keys 中 Create New API Key。能设过期就选大约一周，能设额度上限就设较低上限。密钥通常只显示一次，请自行妥善保存，不要发到聊天或网页里。",
+      "url": "https://console.tabstack.ai"
+    },
+    {
+      "step": "按文档调用",
+      "detail": "官方 Quickstart 示例使用 https://api.tabstack.ai/v1/extract/markdown 与 https://api.tabstack.ai/v1/research ，请求头为 Authorization: Bearer $TABSTACK_API_KEY。也可用 npm 包 @tabstack/sdk 或 PyPI 包 tabstack。",
+      "url": "https://docs.tabstack.ai/getting-started/quick-start/"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Tabstack",
+      "action_url": "https://tabstack.ai/pricing"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "api",
+    "search",
+    "browser"
+  ],
+  "barriers": [],
+  "category": "providers",
+  "collected_at": "2026-11-21T00:20:29+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "需在 console.tabstack.ai 注册新账号并创建 API Key；本轮自动化不能代填登录或保存新密码。",
+    "at": "2026-11-21T00:20:29+08:00"
+  }
+}

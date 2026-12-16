@@ -1,0 +1,68 @@
+{
+  "id": "telnyx-pretrial-25usd-ai-credit-no-card-20261116",
+  "title": "Telnyx Pretrial 账号：邮箱注册送 $25 AI 额度（免绑卡，含 Inference 开源模型）",
+  "platform": "Telnyx",
+  "product": "Telnyx AI（Inference / AI Assistants）",
+  "model": null,
+  "type": "额度",
+  "deadline": null,
+  "url": "https://support.telnyx.com/en/articles/14327893-telnyx-pretrial-accounts",
+  "source": "Telnyx 官方帮助中心 Pretrial Accounts 与开发者文档（2026-11-15 核对）；AI 优惠雷达；据 X 上的报道（@KevinWwwrz）",
+  "summary": "据 Telnyx 官方帮助中心，通信与 AI 基础设施公司 Telnyx 推出 Pretrial（预试用）账号：用邮箱注册、通过魔法链接登录，无需信用卡和付款设置，自动获得 $25 AI 额度和一个免费美国本地号码，可用于 Telnyx Inference（GLM-5.3 Flash、DeepSeek V4.1 Flash、Kimi K3 等开放模型，OpenAI 兼容）、AI Assistants 等 AI 产品。额度有使用期限（后台显示剩余天数），用完即停，Pretrial 账号不能充值。注意：Telnyx 开发者文档另写 Pretrial 账号不能使用 Inference、不能创建 AI Assistants（需 Trial 或更高等级），两处官方说法不一致，以实际控制台为准；升级为完整账号需用 LinkedIn 或 GitHub 验证身份，升级后 $25 AI 额度会被换成 $5 通用额度。",
+  "claim_steps": [
+    "在 Telnyx 注册页用邮箱注册",
+    "在邮箱里点魔法链接登录，$25 AI 额度自动生效",
+    "在控制台创建 API Key 并试调 Inference"
+  ],
+  "claim_guide": [
+    {
+      "step": "注册",
+      "detail": "在 Telnyx 注册页用邮箱注册 Pretrial 账号",
+      "url": "https://telnyx.com/sign-up",
+      "note": "无需信用卡"
+    },
+    {
+      "step": "登录",
+      "detail": "打开邮箱里的魔法链接登录，额度自动到账",
+      "url": "https://telnyx.com/sign-up",
+      "note": "无密码登录"
+    },
+    {
+      "step": "创建 Key 并试调",
+      "detail": "在 Portal 创建 API Key，调用 Inference 接口确认 Pretrial 是否可用",
+      "url": "https://support.telnyx.com/en/articles/14327893-telnyx-pretrial-accounts",
+      "note": "官方文档对 Pretrial 能否用 Inference 说法不一"
+    },
+    {
+      "step": "谨慎升级",
+      "detail": "想多用 AI 额度时先别升级完整账号",
+      "url": "https://support.telnyx.com/en/articles/14327893-telnyx-pretrial-accounts",
+      "note": "升级后 $25 变 $5"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Telnyx",
+      "action_url": "https://telnyx.com/sign-up"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "chat",
+    "voice"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key",
+    "need_email"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-16T00:15:00+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "待浏览器领取：需邮箱注册并点魔法链接登录 Telnyx；Gmail 未见 Telnyx 账号",
+    "at": "2026-11-16T00:15:00+08:00"
+  }
+}

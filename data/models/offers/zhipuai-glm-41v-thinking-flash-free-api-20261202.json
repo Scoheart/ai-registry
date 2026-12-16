@@ -1,0 +1,79 @@
+{
+  "id": "zhipuai-glm-41v-thinking-flash-free-api-20261202",
+  "title": "智谱开放平台：GLM-4.1V-Thinking-Flash 长期免费视觉推理 API（glm-4.1v-thinking-flash，64K 上下文）",
+  "platform": "智谱开放平台",
+  "product": "GLM-4.1V-Thinking-Flash",
+  "model": "glm-4.1v-thinking-flash",
+  "type": "API",
+  "deadline": null,
+  "url": "https://docs.bigmodel.cn/cn/guide/models/free/glm-4.1v-thinking-flash",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验官方免费模型文档 https://docs.bigmodel.cn/cn/guide/models/free/glm-4.1v-thinking-flash （HTTP 200，Markdown 原文称「免费视觉推理模型」）、官方 API 定价 https://docs.bigmodel.cn/cn/guide/start/pricing （视觉栏：上下文 64K，输入/输出免费，缓存存储限时免费，缓存命中不支持）、官方模型概览 https://docs.bigmodel.cn/cn/guide/start/model-overview （全部模型表标注「免费模型，支持视觉推理」，上下文 64K、最大输出 16K），以及官方 OpenAPI 枚举含 glm-4.1v-thinking-flash。体验中心 modelCode=glm-4.1v-thinking-flash。不要和付费的 GLM-4.1V-Thinking-FlashX（定价表输入/输出各 2 元/百万 Tokens）混为一条，也不要和第三方 NovAI 捆绑列表代替官方条目。",
+  "summary": "智谱官方 /free/ 模型文档、定价页与模型概览本轮核验：GLM-4.1V-Thinking-Flash（调用名 glm-4.1v-thinking-flash）是官方托管的免费视觉推理 API。文档原文称「免费视觉推理模型」，默认内置深度思考，支持图片、视频、文件理解与流式输出。官方定价表上下文 64K，输入、输出标为免费，缓存存储限时免费，缓存命中不支持；模型概览写最大输出 16K。接口为 https://open.bigmodel.cn/api/paas/v4/chat/completions ，需创建 API Key。官方 OpenAPI 枚举包含该调用名。付费的 glm-4.1v-thinking-flashx 不在本条范围内。速率以控制台为准，官方未公布每日总量上限，也未公布截止日期。需要智谱开放平台账号（通常要国内手机号）。不要为这条免费模型去绑卡或打开自动充值。",
+  "free_terms": "入口：https://docs.bigmodel.cn/cn/guide/models/free/glm-4.1v-thinking-flash ；在 https://open.bigmodel.cn/ 注册并创建 API Key，把请求发到 https://open.bigmodel.cn/api/paas/v4/chat/completions ，模型名必须是 glm-4.1v-thinking-flash。限额：官方定价表将输入、输出标为免费；缓存存储限时免费，缓存命中不支持。上下文 64K，概览写最大输出 16K。并发/速率以控制台为准。门槛：智谱开放平台账号，通常需要国内手机号；官方未要求为该免费模型先充值。截止：官方未公布结束日期。不要误用付费的 glm-4.1v-thinking-flashx。若注册或创建 Key 时被要求绑卡或自动充值，请停止。",
+  "claim_steps": [
+    "打开 https://docs.bigmodel.cn/cn/guide/models/free/glm-4.1v-thinking-flash 与 https://docs.bigmodel.cn/cn/guide/start/pricing ，确认 GLM-4.1V-Thinking-Flash / glm-4.1v-thinking-flash 仍标为免费，并与付费的 FlashX 区分",
+    "在 https://open.bigmodel.cn/ 注册或登录智谱开放平台（通常需要国内手机号）并创建 API Key。若只为调用这条免费模型却被要求绑卡或打开自动充值，立即停止",
+    "把请求发到 https://open.bigmodel.cn/api/paas/v4/chat/completions ，模型名必须是 glm-4.1v-thinking-flash，不要用 glm-4.1v-thinking-flashx",
+    "并发上限以控制台速率限制页为准。官方未写截止日，改价或下架以文档和定价页为准"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方免费模型文档与定价",
+      "detail": "确认 glm-4.1v-thinking-flash 仍在 /free/ 文档和定价页中标为免费，并看清与付费 FlashX 的区别。",
+      "url": "https://docs.bigmodel.cn/cn/guide/models/free/glm-4.1v-thinking-flash"
+    },
+    {
+      "step": "注册并创建 API Key",
+      "detail": "打开智谱开放平台，按提示用本人信息注册或登录（通常要国内手机号），到控制台创建 Key。若只为调用这条免费模型却被要求绑卡或打开自动充值，立即停止。",
+      "url": "https://open.bigmodel.cn/",
+      "note": "通常需要国内手机号"
+    },
+    {
+      "step": "按官方模型名调用",
+      "detail": "请求发到 https://open.bigmodel.cn/api/paas/v4/chat/completions ，模型名填 glm-4.1v-thinking-flash。",
+      "url": "https://open.bigmodel.cn/api/paas/v4/chat/completions"
+    },
+    {
+      "step": "注意限速与范围",
+      "detail": "并发以控制台为准。不要和付费 FlashX 或第三方网关捆绑列表混淆。"
+    }
+  ],
+  "providers": [
+    {
+      "name": "智谱开放平台",
+      "action_url": "https://open.bigmodel.cn/"
+    },
+    {
+      "name": "GLM-4.1V-Thinking-Flash 免费模型文档",
+      "action_url": "https://docs.bigmodel.cn/cn/guide/models/free/glm-4.1v-thinking-flash"
+    },
+    {
+      "name": "智谱 API 定价",
+      "action_url": "https://docs.bigmodel.cn/cn/guide/start/pricing"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "glm-4.1v-thinking-flash",
+      "action_url": "https://docs.bigmodel.cn/cn/guide/models/free/glm-4.1v-thinking-flash"
+    }
+  ],
+  "scenes": [
+    "multimodal",
+    "chat"
+  ],
+  "barriers": [
+    "need_key",
+    "cn_account"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "需要本人在智谱开放平台注册或登录（通常要国内手机号）并创建 API Key，本轮不能代注册。官方未要求为该免费模型充值或绑卡。",
+    "at": "2026-12-02T01:46:37+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T01:46:37+08:00"
+}

@@ -1,0 +1,71 @@
+{
+  "id": "saanora-api-020-signup-credit-20261202",
+  "title": "Saanora API：官方新账号邮箱验证后送 $0.20 额度，免绑卡",
+  "platform": "Saanora",
+  "product": "Saanora API",
+  "model": "clara-1 / mark-1x-27b",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://saanora.com/blog/saanora-api",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验官方博客 https://saanora.com/blog/saanora-api 与官方 API 文档 https://api.saanora.com/docs 。博客写 New accounts start with $0.20 of credit, with no card needed；Every new account gets $0.20 of credit once its email is verified, about 12,000 small requests, with no card needed. Top-ups start at $5 and the credit never expires。API 文档确认：模型 clara-1（决策模型，输入 $0.10/1M，输出 $0）与 mark-1x-27b（对话模型，输入 $0.10/1M，输出 $0.60/1M）均为 Live；新组织在邮箱验证后获得 $0.20 额度，Tier 0 为 30 RPM、50K TPM。Clara 调用 POST https://api.saanora.com/v1/decisions 。不要把面向消费者的 saanora.com/pricing（Free/Lite/Spark 聊天产品）当成这条开发者 API 额度。账本此前没有 Saanora 条目。",
+  "summary": "Saanora 官方开发者平台是可直接调用的托管模型 API，不是开源权重自部署。官方博客与 API 文档本轮核验：新账号完成邮箱验证后获得一次性 $0.20 预付额度，官方写不需要信用卡；额度不过期。模型本身按量计价，不是单价免费：clara-1 是决策模型，输入 $0.10/百万 tokens、输出 $0；mark-1x-27b 是推理对话模型，输入 $0.10、输出 $0.60。Clara 走 POST https://api.saanora.com/v1/decisions ，文档写 Mark 1x-27B 走 OpenAI 兼容 chat completions。新组织默认 Tier 0：每分钟 30 次请求、5 万 tokens。后续充值从 $5 起，会升到更高速率档。不要把官网消费者聊天套餐（Free/Lite/Spark）和这条 API 额度混为一谈。$0.20 用尽后继续调用需自行充值；不要为领取这 $0.20 去绑卡或开通自动续费。",
+  "free_terms": "入口：https://saanora.com/blog/saanora-api 与 https://api.saanora.com/docs ；用邮箱注册并完成验证，创建 API Key，调用官方接口，模型名为 clara-1 或 mark-1x-27b。限额：新账号一次性 $0.20 预付额度，官方写不过期；Tier 0 为 30 RPM、50K TPM。门槛：邮箱验证，官方写不需要信用卡。截止：该注册赠额官方未写领取截止日。若注册或创建 Key 时被要求绑卡或自动扣费，请停止。",
+  "claim_steps": [
+    "打开 https://saanora.com/blog/saanora-api 与 https://api.saanora.com/docs ，确认新账号邮箱验证后仍送 $0.20，且仍写 no card needed",
+    "在官方开发者平台用邮箱注册并完成验证，创建 API Key。若被要求绑卡或先充值 $5 才能获得这 $0.20，立即停止",
+    "按官方文档调用：决策用模型 clara-1 请求 https://api.saanora.com/v1/decisions ；对话用 mark-1x-27b。两者都按官方单价从额度里扣，不是单价 $0 的永久免费模型",
+    "不要把 saanora.com/pricing 上的消费者 Free/Lite/Spark 套餐当成这条 API 额度。额度用尽后若不想付费，请停止调用"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方额度说明",
+      "detail": "确认新账号邮箱验证后仍送 $0.20，且官方仍写不需要信用卡。充值最低 $5 是后续付费，不是领取赠额的前提。",
+      "url": "https://saanora.com/blog/saanora-api"
+    },
+    {
+      "step": "注册并创建 Key",
+      "detail": "在官方开发者平台完成邮箱验证并创建 API Key。",
+      "url": "https://api.saanora.com/docs"
+    },
+    {
+      "step": "按官方模型名调用",
+      "detail": "clara-1 用于决策接口 /v1/decisions；mark-1x-27b 用于官方文档所述的对话接口。两者从 $0.20 额度按官方单价扣费。",
+      "url": "https://api.saanora.com/docs"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Saanora",
+      "action_url": "https://api.saanora.com/docs"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "clara-1",
+      "action_url": "https://api.saanora.com/docs"
+    },
+    {
+      "name": "mark-1x-27b",
+      "action_url": "https://api.saanora.com/docs"
+    }
+  ],
+  "scenes": [
+    "agent",
+    "chat"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key",
+    "need_email"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "需要本人用邮箱在 Saanora 开发者平台注册、完成验证并创建 API Key，本轮不能代注册。官方写领取 $0.20 不需要信用卡；若被要求绑卡或自动扣费，请停止。",
+    "at": "2026-12-02T02:18:24+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T02:18:24+08:00"
+}

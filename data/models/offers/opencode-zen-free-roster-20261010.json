@@ -1,0 +1,81 @@
+{
+  "id": "opencode-zen-free-roster-20261010",
+  "title": "OpenCode Zen：十余个限时免费模型（Exo / Ling / LongCat / Space Bunny 等）",
+  "model": "OpenCode Zen free 合集",
+  "type": "限时",
+  "deadline": null,
+  "url": "https://x.com/Israfilv2/status/2108778555429756958",
+  "summary": "OpenCode Zen 官方定价表当前将一批模型标为 Free（输入/输出/缓存读均为 $0），社区帖汇总约 11+ 个：Exo Free、Ling 3.1 Flash Free、LongCat 2.5 Preview Free、Space Bunny Free、MiMo-V2.6-Flash Free、Step 5 Preview Free、Muse Spark 1.3 Contributor Free、Ling 3.0 Flash Fin Free、Nemotron 3.5 Lightning Free、Nemotron 3 Ultra Free、Big Pickle，另有 Jev 1.13 Free、MiMo-V2.5 Free 等。用法：登录 Zen 取 API Key，OpenCode 里 /models 选 free 模型，或 Base URL https://opencode.ai/zen/v1。限时，结束日未统一公布；条件：需 OpenCode Zen 账号与 API Key。部分模型免费期可能用于训练，见官方 Privacy 说明；部分免费期可能用于训练（Exo/Big Pickle/Ling/Nemotron 等例外说明见文档），敏感代码慎用。 2026-12-02 复核：官方目录 API（https://opencode.ai/zen/v1/models 与 /inference/v1/models）已找不到本条原先列举的 Exo Free、Ling 3.1/3.0 Flash Free、LongCat 2.5 Preview Free、Space Bunny Free 等型号；Tidepool Alpha Free 虽仍出现在文档表中，但目录 API 亦无该 ID。本条按过期处理，不再当作当前可领的合集。仍在架且可核验的免费模型（如 Seaglass Alpha Free、Big Pickle、MiMo-V2.6-Flash Free、Beam Free、Flint 40B Free、Hy4 flash Free、Nemotron 3.5 Lightning Free 以及账本已有的 iceman-free、deepseek-v4.1-flash-free、jev-1.13-free、nemotron-3.5-super-vl-free）改由各条独立记录为准。",
+  "source": "Israfilv2；2026-12-02 复核官方目录 API 与 https://opencode.ai/docs/console/models/：原合集点名的 Exo / Ling / LongCat / Space Bunny 已不在架，本条改为过期。",
+  "collected_at": "2026-10-10T12:42:50+08:00",
+  "expired": true,
+  "source_post_id": "2108778555429756958",
+  "product": "OpenCode Zen free models",
+  "providers": [
+    {
+      "name": "OpenCode Zen",
+      "action_url": "https://opencode.ai/docs/zen/"
+    }
+  ],
+  "agents": [
+    {
+      "name": "OpenCode",
+      "action_url": "https://opencode.ai/"
+    }
+  ],
+  "models": [
+    {
+      "name": "Exo Free",
+      "action_url": "https://opencode.ai/docs/zen/"
+    },
+    {
+      "name": "Ling 3.1 Flash Free",
+      "action_url": "https://opencode.ai/docs/zen/"
+    },
+    {
+      "name": "LongCat 2.5 Preview Free",
+      "action_url": "https://opencode.ai/docs/zen/"
+    },
+    {
+      "name": "Space Bunny Free",
+      "action_url": "https://opencode.ai/docs/zen/"
+    },
+    {
+      "name": "Big Pickle",
+      "action_url": "https://opencode.ai/docs/zen/"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key",
+    "need_client"
+  ],
+  "platform": "OpenCode",
+  "claim_guide": [
+    {
+      "step": "打开官方文档或下载页",
+      "detail": "这类免费模型主要在 OpenCode 客户端（含 Zen / 部分 Go）里使用，通常不能当成通用 API 接到任意其他工具。可用的官方入口包括：OpenCode Zen：https://opencode.ai/docs/zen/。注册/登录入口：https://opencode.ai/",
+      "url": "https://opencode.ai/docs/zen/"
+    },
+    {
+      "step": "安装并启动客户端",
+      "detail": "从官网安装 OpenCode，或按条目写明的方式安装（例如 npm i -g opencode-ai，或以官网安装脚本为准）。只使用官方来源。安装后在终端运行 opencode，或打开对应图形/桌面入口"
+    },
+    {
+      "step": "连接 Zen 或登录（按该模型要求）",
+      "detail": "若条目要求 /connect 并粘贴 Console API Key，再到 OpenCode 控制台查看如何取得 Key（有 Google 登录则优先）。若条目写明无需充值、在 /models 里直接选免费模型，就先尝试直接选择，不要额外充值。控制台 Key 的具体登录方式以官方 Zen 文档为准",
+      "url": "https://opencode.ai/docs/zen/"
+    },
+    {
+      "step": "选用本条目的免费模型",
+      "detail": "OpenCode Zen 标价 Free。限时，结束日未统一公布"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "在 OpenCode 会话里对所选免费模型发一条短消息，能正常回复即成功。若只在别的 IDE 里填同一个名字，可能会无法使用（有的条目写明免费档只能在 OpenCode 客户端用）"
+    }
+  ]
+}

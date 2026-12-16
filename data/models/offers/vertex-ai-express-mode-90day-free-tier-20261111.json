@@ -1,0 +1,74 @@
+{
+  "id": "vertex-ai-express-mode-90day-free-tier-20261111",
+  "title": "Google Cloud Agent Platform（Vertex AI）Express Mode：Gmail 新用户 90 天免费层，免绑卡送 API Key（Gemini 3.1 Pro 预览 / 3 Flash 等）",
+  "platform": "Google",
+  "product": "Gemini Enterprise Agent Platform（Vertex AI）Express Mode",
+  "model": "gemini-3.1-pro-preview · gemini-3-flash-preview · gemini-2.5-pro/flash 等",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/start/express-mode/overview",
+  "source": "Google Cloud 官方文档（2026-11-10 UTC 更新）；线索来自火花工坊「今日 AI 免费额度」",
+  "summary": "据 Google Cloud 官方文档（11/10 更新）：用 @gmail.com 账号、且从未用过 Google Cloud 的新用户，可开通 Agent Platform（原 Vertex AI）Express Mode 免费层。与 Google Cloud $300 免费试用是两条路线。90 天内在配额内免费调用支持 Express Mode 的接口，不用填结算信息，开通时自动生成 API Key；已是 Google Cloud 老用户或开启结算后，90 天免费层即取消。限额：可用模型含 gemini-3.1-pro-preview、gemini-3-flash-preview、gemini-3-pro-image、gemini-3.1-flash-image（动态限速）和 gemini-2.5-pro / flash / flash-lite / flash-image（10 RPM）。需 @gmail.com 且为从未用过 Google Cloud 的新用户，无需绑卡。",
+  "claim_steps": [
+    "确认用的是 @gmail.com 账号，且这个账号从没开过 Google Cloud（老用户不适用）",
+    "打开文档里的「Go to Express Mode」进入 Google Cloud 控制台开通 Express Mode，不填结算信息",
+    "开通后在 APIs & Services → Credentials 复制自动生成的 API Key",
+    "请求 https://aiplatform.googleapis.com/v1/publishers/google/models/MODEL_ID:streamGenerateContent，头部 x-goog-api-key 带 Key"
+  ],
+  "claim_guide": [
+    {
+      "step": "确认资格",
+      "detail": "必须是 @gmail.com Google 账号，且是 Google Cloud 新用户。已在用 Google Cloud（含 $300 免费试用计划）的账号不适用",
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/start/express-mode/overview",
+      "note": "本账号若已开过 Google Cloud，可能拿不到"
+    },
+    {
+      "step": "开通 Express Mode",
+      "detail": "在文档「Sign up for express mode」一节点 Go to Express Mode，进入 Google Cloud 控制台按提示开通，选地区。免费层不需要填结算信息"
+    },
+    {
+      "step": "拿 API Key",
+      "detail": "开通时会自动生成 Key。在控制台 APIs & Services → Credentials（或 API Keys 页）复制 Generative Language API Key"
+    },
+    {
+      "step": "调用",
+      "detail": "端点 https://aiplatform.googleapis.com/v1/publishers/google/models/MODEL_ID:streamGenerateContent，HTTP 头 x-goog-api-key。或用 google-genai SDK：genai.Client(vertexai=True, api_key=...)。可用模型见文档表格"
+    },
+    {
+      "step": "注意",
+      "detail": "免费层 90 天、按配额。开启结算或升级为标准账户后免费层取消。仅支持文档表格中的模型，Live API 不可用"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Google Cloud",
+      "action_url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/start/express-mode/overview"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "gemini-3.1-pro-preview",
+      "action_url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/start/express-mode/overview"
+    },
+    {
+      "name": "gemini-3-flash-preview",
+      "action_url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/start/express-mode/overview"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "coding",
+    "image"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "collected_at": "2026-11-11T04:05:00+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "只限从没用过 Google Cloud 的账号，你的 Gmail 已开过 AI Studio 计费，大概率不符合；要领需你本人用新 Gmail 试",
+    "at": "2026-11-11T04:14:00+08:00"
+  }
+}

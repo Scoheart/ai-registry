@@ -1,0 +1,57 @@
+{
+  "id": "deepseek-harness-6rmb-credit-round2-20261017",
+  "title": "DeepSeek Harness 0.2.1：新一轮 6 元体验赠金，首次登录即领（到账 7 天有效）",
+  "model": "DeepSeek V4.1-Flash-1017",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://x.com/hodu382759/status/2111426653293609034",
+  "summary": "DeepSeek Harness 桌面端 10/17 更新到 0.2.1，适配新发布的 V4.1-Flash-1017，同时重开 6 元体验赠金。首次登录 Harness 领 6 元赠金，7 天有效，限量；DeepSeek Harness 桌面端 10/17 更新到 0.2.1，适配新发布的 V4.1-Flash-1017，同时重开 6 元体验赠金：活动前已注册的 DeepSeek 用户，或活动后用 +86 大陆手机号（不含虚拟号段）新注册的用户，第一次登录 Harness 就能领，不用充值；每号一次；到账后 7 天有效，限量送完即止；上一轮（9/29–10/6）领过的账号这次一般领不到；之前登录过的要先退出再登录；只支持 macOS（Apple 芯片）和 Windows 64 位，请从 deepseek.com 官方下载。截止：官方没写活动截止时间。",
+  "source": "x.com/hodu382759；规则参考 linux.do 讨论与 AI Promo Now 整理",
+  "collected_at": "2026-10-17T20:50:00+08:00",
+  "expired": false,
+  "source_post_id": "2111426653293609034",
+  "product": "DeepSeek Harness",
+  "post_time_bj": "2026-10-17T19:58:37+08:00",
+  "providers": [],
+  "agents": [
+    {
+      "name": "DeepSeek Harness",
+      "action_url": "https://www.deepseek.com/harness/"
+    }
+  ],
+  "models": [
+    {
+      "name": "DeepSeek V4.1 Flash",
+      "action_url": "https://www.deepseek.com/harness/"
+    }
+  ],
+  "scenes": [
+    "coding"
+  ],
+  "barriers": [
+    "need_client",
+    "cn_account"
+  ],
+  "platform": "DeepSeek",
+  "claim_guide": [
+    {
+      "step": "打开控制台",
+      "detail": "打开该国内平台的控制台或活动页。请使用官方域名，不要从来路不明的短链接登录。可用的官方入口包括：注册/登录入口：https://platform.deepseek.com/",
+      "url": "https://platform.deepseek.com/"
+    },
+    {
+      "step": "登录",
+      "detail": "该平台通常需要手机号接收短信验证码才能注册或继续。若同时提供 Google 登录，可先试谷歌。仍要验证手机时，请自行在页面完成，不要寻找绕过方法",
+      "url": "https://platform.deepseek.com/",
+      "note": "通常需要国内手机号"
+    },
+    {
+      "step": "创建 API Key（若需要接口）",
+      "detail": "领取成功后，如果要走 API，到控制台的密钥/API Key 管理页创建。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "在费用中心或额度页看到赠送余额/免费额度，或在体验中心成功调用目标模型。再用官方示例发一条最小 API 请求（如已建 Key）"
+    }
+  ]
+}

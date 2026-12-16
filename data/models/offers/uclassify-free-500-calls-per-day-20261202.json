@@ -1,0 +1,78 @@
+{
+  "id": "uclassify-free-500-calls-per-day-20261202",
+  "title": "uClassify：官方 Free 档每天 500 次托管 Web API 调用（注册只需用户名、邮箱与密码）",
+  "platform": "uClassify",
+  "product": "uClassify Web API (Free)",
+  "model": "uClassify/Sentiment",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://www.uclassify.com/pricing",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验 uClassify 官方定价页 https://www.uclassify.com/pricing 、官方首页 https://www.uclassify.com/ 、官方 JSON REST API 文档 https://www.uclassify.com/docs/restapi 、官方文档索引 https://www.uclassify.com/docs 、官方注册页 https://www.uclassify.com/account/register ，以及官方条款 https://www.uclassify.com/docs/terms 。",
+  "summary": "uClassify 官方定价页本轮核验：Web API 标明 “Using the web service is free up to 500 calls per day.”，Free 档写 “Everyone can use our web service for free up to 500 calls per day.” 官方托管接口基址为 https://api.uclassify.com/v1/ ，须走 HTTPS；请求头为 Content-Type: application/json 与 Authorization:Token YOUR_API_KEY_HERE（官方写用 read 或 write key，登录后见 Api keys）。官方示例把文本发到 POST https://api.uclassify.com/v1/uClassify/Sentiment/classify 。这是官方同一套 Free 托管分类 API。官方文档把 URL REST、JSON REST 与 XML 都列在 Web API 下，定价页按 web service 计算每天 500 次，不要按分类器或接口形态拆成多条。官方条款写 “To use uClassify apis you need to register an account, the account requires a username, an email and a password.” 官方注册页标题为 “Create a new free account”，表单只有 Username、Email、Password、Confirm password；官方页没有出现 “no credit card required” 这句原词。免费订阅若做公开作品，官方要求可见署名 uClassify.com。官方错误码只公布 400=BAD_REQUEST、413=REQUEST_ENTITY_TOO_LARGE、500=INTERNAL_SERVER_ERROR、530=SERVICE_UNAVAILABLE，未公布用尽每天 500 次时的 HTTP 状态，不要臆造 402 或 429。不要把 Indie / Professional 付费订阅，或可本地下载的 Local Classification Server（含 Evaluation 评估许可）写成新条。本轮未代注册。",
+  "free_terms": "入口：https://www.uclassify.com/pricing 。在 https://www.uclassify.com/account/register 注册免费账户（官方条款写账户只需 username、email 与 password；官方页未写 “no credit card required” 原词）。登录后在账户的 Api keys 处取 read/write key，把请求发到 https://api.uclassify.com/v1/ ，例如 POST /v1/uClassify/Sentiment/classify ，请求头 Authorization:Token <key>。限额：官方 Free 档每天 500 次调用，超出需自行升级付费订阅，除非你决定付费。免费订阅的公开作品须可见署名 uClassify.com。官方未公布额度用尽时的 HTTP 码，用尽即停，不要臆造 402/429。若注册或创建 Key 时被要求绑卡或自动续费，请停止。",
+  "claim_steps": [
+    "打开 https://www.uclassify.com/pricing 确认 Free 档仍写每天 500 次免费调用，并阅读官方对付费订阅与 Local Classification Server 的区分",
+    "在 https://www.uclassify.com/account/register 用用户名、邮箱与密码注册免费账户；官方条款写账户只需这三项。若流程要求绑卡或自动续费，立即停止",
+    "登录后在账户的 Api keys 处取得 read 或 write key，把 HTTPS 请求发到 https://api.uclassify.com/v1/ ，例如官方示例 POST /v1/uClassify/Sentiment/classify ，请求头为 Content-Type: application/json 与 Authorization:Token <key>",
+    "官方 Free 档每天 500 次。免费订阅的公开作品须可见署名 uClassify.com。官方未写用尽时的 HTTP 码，用尽即停，不要为提额去开通付费订阅，除非你自己决定付费"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方定价页",
+      "detail": "确认 Web API 仍写 free up to 500 calls per day，并分清 Free 档与 Indie / Professional 付费订阅、以及本地下载的 Local Classification Server。",
+      "url": "https://www.uclassify.com/pricing"
+    },
+    {
+      "step": "注册免费账户",
+      "detail": "官方注册页为 Create a new free account，表单为用户名、邮箱与密码。官方条款写使用 API 只需这三项。若出现绑卡或自动续费，不要继续。",
+      "url": "https://www.uclassify.com/account/register"
+    },
+    {
+      "step": "按官方接口调用",
+      "detail": "基址 https://api.uclassify.com/v1/ ，须 HTTPS。示例：POST /v1/uClassify/Sentiment/classify ，请求头 Authorization:Token <read key>。官方文档把 URL REST、JSON REST 与 XML 都列在 Web API 下，不要按分类器或接口形态拆条。",
+      "url": "https://www.uclassify.com/docs/restapi"
+    },
+    {
+      "step": "注意限额与署名",
+      "detail": "官方 Free 档每天 500 次；免费订阅的公开作品须可见署名 uClassify.com。官方错误码只列出 400 / 413 / 500 / 530，未公布额度用尽时的状态码，用尽即停。",
+      "url": "https://www.uclassify.com/docs/terms"
+    }
+  ],
+  "providers": [
+    {
+      "name": "uClassify 定价页",
+      "action_url": "https://www.uclassify.com/pricing"
+    },
+    {
+      "name": "uClassify 注册",
+      "action_url": "https://www.uclassify.com/account/register"
+    },
+    {
+      "name": "uClassify JSON REST API 文档",
+      "action_url": "https://www.uclassify.com/docs/restapi"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "uClassify/Sentiment（官方示例分类器，同一 Free 档）",
+      "action_url": "https://www.uclassify.com/docs/restapi"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方写 Web API 每天 500 次免费调用，注册账户只需用户名、邮箱与密码；登录/注册需要本人在场，本轮不能代填凭据，也未代注册。不要为提高限额去开通付费订阅。免费订阅的公开作品须按官方要求署名。",
+    "at": "2026-12-02T08:22:00+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T08:22:00+08:00"
+}

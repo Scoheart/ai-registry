@@ -1,0 +1,63 @@
+{
+  "id": "nvidia-nim-glm-53-flash-free-endpoint-20261108",
+  "title": "NVIDIA NIM：GLM-5.3-Flash 免费 API endpoint（1M 上下文，OpenAI 兼容）",
+  "model": "GLM-5.3-Flash（z-ai/glm-5.3-flash）",
+  "type": "API",
+  "deadline": null,
+  "url": "https://x.com/Jkggiaqy/status/2119220779149656409",
+  "summary": "NVIDIA build.nvidia.com 上智谱 GLM-5.3-Flash 标为 Free Endpoint，可免费调用：320B 总参/18B 激活的多模态 MoE，1M 上下文，支持推理和工具调用，走 OpenAI 兼容接口。不绑卡；注意满血 GLM-5.3 的免费端点已于 10/28 下线，免费的只剩 Flash 版。限额：官方限约 40 次/分钟，按模型和流量可能更低。仅限测试评估、不可生产用，免费档数据可能被用于训练。截止：仅限测试，截止未公布。",
+  "source": "X @Jkggiaqy（社区帖）；核实 build.nvidia.com/z-ai/glm-5-3-flash 显示 Free Endpoint: Available",
+  "collected_at": "2026-11-08T08:45:00+08:00",
+  "expired": false,
+  "source_post_id": "2119220779149656409",
+  "post_time_bj": "2026-11-08T08:09:41+08:00",
+  "product": "NVIDIA NIM",
+  "providers": [
+    {
+      "name": "NVIDIA NIM API Keys",
+      "action_url": "https://build.nvidia.com/settings/api-keys"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "GLM-5.3-Flash（NIM）",
+      "action_url": "https://build.nvidia.com/z-ai/glm-5-3-flash"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "platform": "NVIDIA NIM",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "打开该平台的官网、控制台或文档中给出的注册页。可用的官方入口包括：NVIDIA NIM API Keys：https://build.nvidia.com/settings/api-keys",
+      "url": "https://build.nvidia.com/settings/api-keys"
+    },
+    {
+      "step": "登录或注册",
+      "detail": "该平台通常需要手机号接收短信验证码才能注册或继续。若同时提供 Google 登录，可先试谷歌。仍要验证手机时，请自行在页面完成，不要寻找绕过方法",
+      "url": "https://build.nvidia.com/settings/api-keys"
+    },
+    {
+      "step": "领取额度或创建 API Key",
+      "detail": "如何领取：打开 build.nvidia.com 注册/登录 NVIDIA 账号（加入免费 Developer Program，需手机验证）→ 到 build.nvidia.com/settings/api-keys 生成 API Key → Base URL 填 https://integrate.api.nvidia.com/v1，模型填 z-ai/glm-5.3-flash。不绑卡。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+    },
+    {
+      "step": "建议的密钥设置",
+      "detail": "能设过期时间就选大约一周，能设额度上限就设较低上限。若页面只有「永久」或没有限额选项，按实际界面创建，并尽快把密钥放到安全的地方，而不是聊天记录里"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "回到控制台查看免费额度、余额、模型列表或订单/密钥列表，确认对应项目已经出现。如果是 API，把密钥放到环境变量里，按官方文档发一条最小请求。能正常返回即表示领取成功"
+    }
+  ],
+  "claim_steps": [
+    "打开 build.nvidia.com 注册/登录 NVIDIA 账号（加入免费 Developer Program，需手机验证）→ 到 build.nvidia.com/settings/api-keys 生成 API Key → Base URL 填 https://integrate.api.nvidia.com/v1，模型填 z-ai/glm-5.3-flash。"
+  ]
+}

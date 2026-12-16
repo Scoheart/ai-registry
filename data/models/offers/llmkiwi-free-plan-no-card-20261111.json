@@ -1,0 +1,61 @@
+{
+  "collected_at": "2026-11-11T01:15:00+08:00",
+  "expired": false,
+  "auto_claim": null,
+  "agents": [],
+  "models": [],
+  "deadline": "",
+  "id": "llmkiwi-free-plan-no-card-20261111",
+  "title": "LLM.kiwi：当前免费计划免绑卡（Google/GitHub 登录，3 个 API Key，基线限速）",
+  "url": "https://docs.llm.kiwi/limits",
+  "summary": "据 LLM.kiwi 官方限额、定价和入门文档核实：服务当前免费使用，不需要信用卡。用 Google 或 GitHub 在 https://llm.kiwi/login 登录后，到控制台创建以 sk_kiwi_ 开头的 Key。Free 计划包含 3 个有效 API Key、AUTO 路由和基线速率限制；OpenAI 兼容地址为，推荐模型名为 auto。限额：Free 计划 3 个有效 Key，基线限速以运行时 429 / Retry-After 为准；官方不把固定 RPM/日限额写死在文档里，要求以响应头和 429 为准。门槛：Google 或 GitHub，无需绑卡。截止：官方写的是「当前免费」，可能随容量调整。",
+  "claim_steps": [
+    "打开 https://llm.kiwi/login 用 Google 或 GitHub 登录",
+    "到 https://llm.kiwi/dashboard 创建 API Key（sk_kiwi_ 前缀），自行妥善保存",
+    "把客户端 base_url 设为 https://api.llm.kiwi/v1，模型填 auto",
+    "遇到 429 时按 Retry-After 或退避重试，不要用多 Key 规避限速",
+    "base_url https://api.llm.kiwi/v1，模型可用 auto"
+  ],
+  "platform": "LLM.kiwi",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "阅读 https://docs.llm.kiwi/quickstart 与 https://docs.llm.kiwi/limits，再去 https://llm.kiwi/login 用 Google 或 GitHub 登录",
+      "url": "https://docs.llm.kiwi/quickstart"
+    },
+    {
+      "step": "创建 Key",
+      "detail": "在 https://llm.kiwi/dashboard 创建密钥，复制 sk_kiwi_ 开头的值并自行保存。Free 计划最多 3 个有效 Key",
+      "url": "https://llm.kiwi/dashboard"
+    },
+    {
+      "step": "调用",
+      "detail": "base_url 为 https://api.llm.kiwi/v1。一般用途先用 model=auto，也可查询 GET /v1/models"
+    },
+    {
+      "step": "限速",
+      "detail": "收到 429 时尊重 Retry-After。官方还写明不要为了规避限额去建很多 Key"
+    }
+  ],
+  "model": "auto（以及 GET /v1/models 当时可用的模型）",
+  "type": "API",
+  "source": "https://docs.llm.kiwi/limits ；https://docs.llm.kiwi/quickstart ；https://llm.kiwi/pricing",
+  "product": "LLM.kiwi Free plan",
+  "providers": [
+    {
+      "name": "LLM.kiwi 限额文档",
+      "action_url": "https://docs.llm.kiwi/limits"
+    },
+    {
+      "name": "登录",
+      "action_url": "https://llm.kiwi/login"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "coding"
+  ],
+  "barriers": [
+    "need_key"
+  ]
+}

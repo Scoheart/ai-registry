@@ -1,0 +1,63 @@
+{
+  "id": "v0-for-students-20usd-monthly-1year-20261120",
+  "title": "v0 for Students：指定 15 所合作院校在读学生每月 $20 额度，连送 1 年",
+  "platform": "v0",
+  "product": "v0 for Students",
+  "model": "",
+  "type": "学生计划",
+  "deadline": null,
+  "url": "https://v0.app/students",
+  "source": "v0 官方学生计划页",
+  "summary": "v0 官方学生计划页写明：在 active school 验证学生身份后，可获得 1 年 complimentary v0 access。FAQ 原文：验证通过后每月领取 20 美元 credits，连续免费 1 年。资格是当前就读于官方名单中的合作院校，并提供有效学生邮箱。页面列出的 15 所学校为 Stanford、Harvard、MIT、Princeton、UC Berkeley、San Francisco State、Arizona State、Georgia Institute of Technology、University of Waterloo、NYU、Grand Canyon University、Northwestern、University of Washington、Cornell、University of Southern California。官方未写是否需要绑卡，也未写计划总截止日；额度为验证后起算 1 年。本条为库存补录，页面称其为新计划，但未给出上线日期。",
+  "claim_steps": [
+    "打开 https://v0.app/students，确认自己在官方 15 所合作院校名单中",
+    "用有效的学生邮箱验证在读身份",
+    "验证通过后按页面提示领取每月 $20 的 v0 额度"
+  ],
+  "claim_guide": [
+    {
+      "step": "打开学生计划页",
+      "detail": "打开 v0 for Students 页面，先核对自己的学校是否在当前 active schools 名单里。",
+      "url": "https://v0.app/students"
+    },
+    {
+      "step": "准备学生邮箱",
+      "detail": "官方要求 currently enrolled at one of our active schools，并提供有效学生邮箱。",
+      "url": "https://v0.app/students",
+      "note": "不在这 15 所院校的无法领"
+    },
+    {
+      "step": "验证学生身份",
+      "detail": "在页面上按提示用学生邮箱完成在读身份验证。",
+      "url": "https://v0.app/students"
+    },
+    {
+      "step": "领取额度",
+      "detail": "验证通过后按页面提示领取complimentary 访问；官方写明是每月 $20 credits，持续 1 年。",
+      "url": "https://v0.app/students"
+    }
+  ],
+  "providers": [],
+  "agents": [
+    {
+      "name": "v0",
+      "action_url": "https://v0.app/students"
+    }
+  ],
+  "models": [],
+  "scenes": [
+    "coding",
+    "app"
+  ],
+  "barriers": [
+    "need_student"
+  ],
+  "category": "agents",
+  "collected_at": "2026-11-20T00:21:30+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "需指定 15 所合作院校的在读学生邮箱完成验证，本轮无法代领。",
+    "at": "2026-11-20T00:21:30+08:00"
+  }
+}

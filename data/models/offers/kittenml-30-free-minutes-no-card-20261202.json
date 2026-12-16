@@ -1,0 +1,91 @@
+{
+  "id": "kittenml-30-free-minutes-no-card-20261202",
+  "title": "KittenML：官方免绑卡免费档，30 免费分钟覆盖托管 TTS / ASR API（按量扣费额度，不是单价免费）",
+  "platform": "KittenML",
+  "product": "KittenML public API",
+  "model": "以官方目录为准（本轮官方 Quickstart 示例为 kitten-tts-2-latest / kitten-asr-pro-enhanced；官方模型页写 kittenasr-enhanced-preview 是同一托管模型的兼容别名，新接入应使用 kitten-asr-pro-enhanced；官方文档另写 KittenTTS 0.8 Mini / kitten-tts-mini-0.8 为 free 但仍需鉴权；同一免费档与 30 分钟额度覆盖官方托管 TTS / STT，不按音色、别名或接口拆条）",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://kittenml.com/",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验官方首页定价区 https://kittenml.com/ 、官方文档总览 https://docs.kittenml.com/ 、官方 Quickstart https://docs.kittenml.com/getting-started 、官方 Usage and billing https://docs.kittenml.com/usage-and-billing 、官方 Errors https://docs.kittenml.com/errors 、官方 Models https://docs.kittenml.com/models 、官方限速 https://docs.kittenml.com/rate-limits ，以及官方注册页 https://platform.kittenml.com/register 。官方模型页写 kittenasr-enhanced-preview 是同一托管模型的兼容别名，请以 kitten-asr-pro-enhanced 为准，不要按别名拆条。不要把用尽后的按量价、Pro $14.99 套餐、开源权重商用许可或需自行部署的 on-device SDK 写成新条。本轮未代注册或创建 Key。",
+  "summary": "KittenML（Stellon Labs）提供官方托管的语音 Developer API（文本转语音与语音转文本），可直接调用，不必自行部署。官方首页定价区写：Free Start building today. No card and no subscription；$0；30 FREE MINUTES, THEN PAY AS YOU GO；Included: 30 free minutes of speech and transcription；并写 Free minutes cover Kitten-TTS 2 and Kitten-ASR Pro alike, in the playground and through the API。这是按量扣费额度，不是单价免费：用完 30 免费分钟后官方进入 pay as you go（例如首页列出的 Kitten-TTS 2 每百万字符 $15、Kitten-ASR Pro 每音频小时 $1），不要把这些付费价或 Pro $14.99 套餐写成新条。官方文档另写 KittenTTS 0.8 Mini is free, but authentication is still required；模型页 id 为 kitten-tts-mini-0.8。注册入口是 https://platform.kittenml.com/register ，可用 Google、GitHub 或邮箱。在平台创建 API key（官方示例以 sk_kitten_live_ 开头）。基址为 https://api.kittenml.com 。官方 Quickstart：POST https://api.kittenml.com/v1/audio/transcriptions ，模型填 kitten-asr-pro-enhanced；POST https://api.kittenml.com/v1/audio/speech ，模型填 kitten-tts-2-latest，voice 示例 eleanor_en。官方模型页写 kittenasr-enhanced-preview remains accepted as a compatibility alias for the same hosted model，且 New integrations should use kitten-asr-pro-enhanced；首页一处 curl 仍写出预览别名，请以官方模型页和 Quickstart 为准，不要当成另一个模型或另开一条。同一免费档覆盖官方托管 TTS / STT，本条为一条伞型，不按音色或接口拆条。不要把开源权重或 on-device SDK 当成这条托管 API。余额或免费额度不足以支付请求时，官方 Usage and billing 写返回 402；官方 Errors 写 402 Insufficient credit or suspended billing state，以及 insufficient_credit / out_of_credits。超并发返回 429（官方为同一组织 ASR 同时 5 路、流式 TTS 同时 2 路）。若注册或创建 Key 时被要求绑卡、付款或打开自动续费，请停止。不要为领取这 30 免费分钟去购买 Pro 或充值。官方未公布这条免费档本身的活动截止日，余量以控制台为准。",
+  "free_terms": "入口：https://kittenml.com/ 。在 https://platform.kittenml.com/register 用 Google、GitHub 或邮箱注册（官方写 No card and no subscription）。在平台创建 API key，调用 https://api.kittenml.com ；TTS 示例 POST /v1/audio/speech 、模型 kitten-tts-2-latest；STT 示例 POST /v1/audio/transcriptions 、模型 kitten-asr-pro-enhanced。官方写 30 免费分钟覆盖 Kitten-TTS 2 与 Kitten-ASR Pro 的 playground 和 API，这是按量扣费额度，不是单价免费。官方文档另写 KittenTTS 0.8 Mini 免费但仍需鉴权。额度不足返回 402。若注册或创建 Key 时被要求绑卡、付款或打开自动续费，请停止。不要为领取这 30 分钟去购买付费套餐。官方未写活动截止日，余量以控制台为准。",
+  "claim_steps": [
+    "打开 https://kittenml.com/ 与 https://docs.kittenml.com/usage-and-billing ，确认仍写 No card and no subscription、30 free minutes of speech and transcription（覆盖 playground 与 API），以及额度不足返回 402",
+    "在 https://platform.kittenml.com/register 用 Google、GitHub 或邮箱注册。官方写免绑卡、无订阅。若流程要求绑卡、付款或打开自动续费，立即停止。不要为领取这 30 免费分钟去购买 Pro 或充值",
+    "在 KittenML 平台创建 API key（官方示例以 sk_kitten_live_ 开头），把请求发到 https://api.kittenml.com 。STT：POST /v1/audio/transcriptions ，模型用官方 Quickstart 的 kitten-asr-pro-enhanced（kittenasr-enhanced-preview 只是同一模型的兼容别名）；TTS：POST /v1/audio/speech ，模型 kitten-tts-2-latest，voice 以官方目录为准。这是按量扣费额度，不是单价免费。不要按音色拆条",
+    "额度不足官方返回 402 Insufficient credit；超并发返回 429（官方为同一组织 ASR 同时 5 路、流式 TTS 同时 2 路）。不要为继续调用去购买套餐或充值，除非你自己决定付费。余量以控制台为准"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方定价与额度文档",
+      "detail": "确认仍写免绑卡、无订阅，以及 30 免费分钟覆盖 Kitten-TTS 2 与 Kitten-ASR Pro 的 API。这是按量扣费额度，不是单价免费。",
+      "url": "https://kittenml.com/"
+    },
+    {
+      "step": "注册并创建 API key",
+      "detail": "官方注册页可用 Google、GitHub 或邮箱。官方写 No card and no subscription。",
+      "url": "https://platform.kittenml.com/register",
+      "note": "若出现绑卡、付款或自动续费，不要继续。本轮不能代注册。不要为领取这 30 分钟去购买付费套餐。"
+    },
+    {
+      "step": "按官方接口调用",
+      "detail": "基址 https://api.kittenml.com 。官方 Quickstart：POST /v1/audio/transcriptions（kitten-asr-pro-enhanced），POST /v1/audio/speech（kitten-tts-2-latest）。",
+      "url": "https://docs.kittenml.com/getting-started"
+    },
+    {
+      "step": "注意用尽行为与限速",
+      "detail": "免费额度或余额不足返回 402；超并发返回 429。不要为继续调用去充值或购买 Pro。",
+      "url": "https://docs.kittenml.com/usage-and-billing"
+    }
+  ],
+  "providers": [
+    {
+      "name": "KittenML 首页定价",
+      "action_url": "https://kittenml.com/"
+    },
+    {
+      "name": "KittenML 注册",
+      "action_url": "https://platform.kittenml.com/register"
+    },
+    {
+      "name": "KittenML 文档",
+      "action_url": "https://docs.kittenml.com/"
+    },
+    {
+      "name": "KittenML Quickstart",
+      "action_url": "https://docs.kittenml.com/getting-started"
+    },
+    {
+      "name": "KittenML Usage and billing",
+      "action_url": "https://docs.kittenml.com/usage-and-billing"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "kitten-tts-2-latest（官方 Quickstart 示例）",
+      "action_url": "https://docs.kittenml.com/getting-started"
+    },
+    {
+      "name": "kitten-asr-pro-enhanced（官方 Quickstart 示例）",
+      "action_url": "https://docs.kittenml.com/getting-started"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方写可用 Google、GitHub 或邮箱免绑卡注册，免费档含 30 分钟语音与转写额度（覆盖 playground 与 API），然后自助创建 API key。登录/注册需要本人在场，本轮不能代填凭据，也未代注册。不要为领取这 30 分钟去绑卡、购买 Pro 或打开自动续费。",
+    "at": "2026-12-02T06:30:00+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T06:30:00+08:00"
+}

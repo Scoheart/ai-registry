@@ -1,0 +1,77 @@
+{
+  "id": "openrouter-perplexity-decider-v13-free-nov19-20261114",
+  "title": "OpenRouter：Perplexity Decider V1.3 / Flash V1.3 限时免费再延长约三周（决策模型）",
+  "platform": "OpenRouter",
+  "product": "OpenRouter",
+  "model": "perplexity/pplx-decider-v1.3:free",
+  "type": "限免",
+  "deadline": "2026-12-10T23:59:59+08:00",
+  "url": "https://openrouter.ai/perplexity/pplx-decider-v1.3:free",
+  "source": "据 X 上的报道（OpenRouter 官方账号、Perplexity CEO @AravSrinivas）；OpenRouter 模型页",
+  "summary": "据 X 上的报道，Perplexity CEO 于 2026-11-19 宣布，已决定将决策模型 Decider V1.3 及其 Flash 在 OpenRouter 上的免费期再延长约三周；OpenRouter 官方账号同日转发并写明 “3 more weeks of free Perplexity Decider-v1.3”。官方只说 another 3 weeks，没有精确日历截止日，本条暂按发帖日加三周记到 2026 年 12 月 10 日，实际以模型页是否仍标 Free 为准。这是结构化决策和抽取模型，不是聊天生成：对传入内容一次回答多个具名问题，须走 OpenRouter 的 Decisions 接口，普通聊天补全调用不了。免费线路有速率限制，不提供欧盟区域内路由。只需 OpenRouter 账号，不用绑卡。更早的条目曾把免费期写到 11 月 19 日，此次为同一活动的延期。",
+  "claim_steps": [
+    "登录 OpenRouter，在 Keys 页面创建或使用已有 API Key（建议设低额度上限）",
+    "打开模型页确认 perplexity/pplx-decider-v1.3:free 或 perplexity/pplx-decider-flash-v1.3:free 价格仍为 Free",
+    "用 Decisions 接口调用，端点为 https://openrouter.ai/api/alpha/decisions，不要用 chat completions；模型名填上述 :free ID"
+  ],
+  "claim_guide": [
+    {
+      "step": "登录 OpenRouter",
+      "detail": "用已有账号登录 OpenRouter，没有就用 Google 账号注册",
+      "url": "https://openrouter.ai/",
+      "note": "已有账号无需重新注册"
+    },
+    {
+      "step": "创建或使用 API Key",
+      "detail": "进入 Keys 页面创建 Key，并给 Key 设一个很低的额度上限；已有 Key 也可直接用",
+      "url": "https://openrouter.ai/settings/keys",
+      "note": ""
+    },
+    {
+      "step": "确认免费模型仍在",
+      "detail": "打开 Decider V1.3 或 Flash V1.3 模型页，确认价格仍显示 Free",
+      "url": "https://openrouter.ai/perplexity/pplx-decider-v1.3:free",
+      "note": "Flash 页：https://openrouter.ai/perplexity/pplx-decider-flash-v1.3:free"
+    },
+    {
+      "step": "用 Decisions 接口调用",
+      "detail": "向 https://openrouter.ai/api/alpha/decisions 发送请求，模型名填 perplexity/pplx-decider-v1.3:free 或 perplexity/pplx-decider-flash-v1.3:free；传入 state 和 questions，不要用 OpenAI 兼容的 chat completions",
+      "url": "https://openrouter.ai/docs/api-reference/decisions",
+      "note": "聊天补全 SDK 调不了这个模型"
+    }
+  ],
+  "providers": [
+    {
+      "name": "OpenRouter",
+      "action_url": "https://openrouter.ai/settings/keys"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "perplexity/pplx-decider-v1.3:free",
+      "action_url": "https://openrouter.ai/perplexity/pplx-decider-v1.3:free"
+    },
+    {
+      "name": "perplexity/pplx-decider-flash-v1.3:free",
+      "action_url": "https://openrouter.ai/perplexity/pplx-decider-flash-v1.3:free"
+    }
+  ],
+  "scenes": [
+    "classification",
+    "api"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-14T00:25:00+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "success",
+    "note": "你已有 OpenRouter 账号和 key，不用新领，现有 key 直接调用 Decisions 接口即可。",
+    "at": "2026-11-14T00:25:00+08:00"
+  },
+  "updated_at": "2026-11-21T00:20:29+08:00",
+  "update_note": "据 X 上的报道，Perplexity CEO 与 OpenRouter 官方于 2026-11-19 宣布再免费约三周；官方未给精确日历日，截止暂按发帖日加三周记为 12 月 10 日。"
+}

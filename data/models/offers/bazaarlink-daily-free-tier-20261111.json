@@ -1,0 +1,56 @@
+{
+  "collected_at": "2026-11-11T01:15:00+08:00",
+  "expired": false,
+  "auto_claim": null,
+  "agents": [],
+  "models": [],
+  "deadline": "",
+  "id": "bazaarlink-daily-free-tier-20261111",
+  "title": "BazaarLink：免绑卡每日免费档（约 10 RPM / 60 加权单位，OpenAI 兼容）",
+  "url": "https://bazaarlink.ai/free",
+  "summary": "据 BazaarLink 官方免费档页面核实（目录快照 2026-11-10 09:34 UTC）：注册后无需信用卡即可调用当时开放的免费模型。模型以免费页当时列表为准（曾见 qwen/qwen3.7-flash、nvidia/nemotron-3.5-lightning-free、stealth/glyph-cluster、deepseek/deepseek-v4-flash-0731free，也可用 auto:free）；长输入会消耗更多每日单位；接口地址。限额：无余额账号共享限额为每分钟 10 次、每天 60 个加权单位（有余额则为 20 RPM / 120 单位），全站免费 RPM 上限 20、每账号同时免费请求 2 个，每日 00:00 UTC 重置。未公布，名单会轮换。",
+  "claim_steps": [
+    "打开 https://bazaarlink.ai/login 注册账号（官方写明）",
+    "到 https://bazaarlink.ai/keys 创建 API Key，自行妥善保存",
+    "把客户端 base_url 设为 https://api.bazaarlink.ai/v1，选用免费页当时列出的模型或 auto:free",
+    "注意无余额账号每天约 60 个加权单位、10 RPM，额度用尽会限流；长上下文会更快耗尽每日单位"
+  ],
+  "platform": "BazaarLink",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "阅读官方免费档 https://bazaarlink.ai/free，再去 https://bazaarlink.ai/login 注册",
+      "url": "https://bazaarlink.ai/free"
+    },
+    {
+      "step": "创建 Key",
+      "detail": "登录后打开 https://bazaarlink.ai/keys 创建密钥。Key 只应自己保存，不要发到聊天里",
+      "url": "https://bazaarlink.ai/keys"
+    },
+    {
+      "step": "调用",
+      "detail": "OpenAI 兼容 base_url 为 https://api.bazaarlink.ai/v1。免费模型名单会变，以免费页或 GET /v1/models 为准"
+    }
+  ],
+  "model": "轮换免费模型（如 Qwen3.7 Flash / Nemotron 3.5 Lightning Free / DeepSeek V4 Flash 等）",
+  "type": "API",
+  "source": "https://bazaarlink.ai/free ；https://bazaarlink.ai/en/docs",
+  "product": "BazaarLink daily free tier",
+  "providers": [
+    {
+      "name": "BazaarLink 免费档",
+      "action_url": "https://bazaarlink.ai/free"
+    },
+    {
+      "name": "创建 API Key",
+      "action_url": "https://bazaarlink.ai/keys"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "coding"
+  ],
+  "barriers": [
+    "need_key"
+  ]
+}

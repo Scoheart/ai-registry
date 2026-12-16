@@ -1,0 +1,68 @@
+{
+  "id": "kiro-students-1000-credits-monthly-1year-20261020",
+  "title": "Kiro 学生计划：合格高校学生每月 1,000 Credits，免费一年，无需绑卡",
+  "model": "Kiro 内置模型（含部分付费档模型）",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://x.com/alleywu270684/status/2112532196124918029",
+  "summary": "AWS 旗下 Kiro 的学生档：名单内高校的在读学生（18 岁以上）用学校邮箱注册 Kiro 账号，在 Usage 页通过 SheerID 认证后，每月 1,000 Credits，连续一年，不用信用卡。每月 1,000 credits，为期一年；额度每月重置不累计、不能加购，到期自动降回免费档；官网名单约 130 所高校，暂未见中国大陆高校。",
+  "source": "x @alleywu270684；kiro.dev/students 官方页面已核实（1,000 credits/月、一年、无需信用卡、SheerID 认证、高校名单）",
+  "collected_at": "2026-10-20T21:55:00+08:00",
+  "expired": false,
+  "source_post_id": "2112532196124918029",
+  "post_time_bj": "2026-10-20T21:11:39+08:00",
+  "product": "Kiro Students",
+  "providers": [
+    {
+      "name": "Kiro 学生计划",
+      "action_url": "https://kiro.dev/students/"
+    },
+    {
+      "name": "Kiro 账号 Usage 页（认证入口）",
+      "action_url": "https://app.kiro.dev"
+    }
+  ],
+  "agents": [
+    {
+      "name": "Kiro",
+      "action_url": "https://kiro.dev/"
+    }
+  ],
+  "models": [
+    {
+      "name": "Kiro 模型文档",
+      "action_url": "https://kiro.dev/docs/models/"
+    }
+  ],
+  "scenes": [
+    "coding"
+  ],
+  "barriers": [
+    "need_client"
+  ],
+  "platform": "AWS Kiro",
+  "claim_guide": [
+    {
+      "step": "打开官方站点或下载页",
+      "detail": "这一条主要在客户端、IDE 或插件内领取，而不是只在网页开 Key。可用的官方入口包括：Kiro 学生计划：https://kiro.dev/students/。Kiro 账号 Usage 页（认证入口）：https://app.kiro.dev。注册/登录入口：https://kiro.dev/pricing/",
+      "url": "https://kiro.dev/students/"
+    },
+    {
+      "step": "安装应用",
+      "detail": "只从官方站点或条目给出的官方地址安装，避免第三方改装包。安装后打开应用"
+    },
+    {
+      "step": "在应用内登录",
+      "detail": "需要先安装对应的客户端、插件或 IDE。安装后在应用内登录：若有 Google 登录请优先使用，否则按应用支持的 GitHub / 邮箱方式登录",
+      "url": "https://kiro.dev/students/"
+    },
+    {
+      "step": "领取或启用免费额度",
+      "detail": "主要在客户端、IDE 或插件里领取，不只是网页开一个 Key。免费档要装 Kiro 客户端。学生要学籍认证。黑客松要在 Devpost 填表。名单内高校在读学生、年满 18 岁、账号关联学校邮箱并通过 SheerID 认证。每月 1,000 credits，为期一年"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "在应用内对目标模型发一条短消息，或查看用量页出现了免费额度/次数，即表示领取成功。若完全没有 API Key 入口，就不必强行去找"
+    }
+  ]
+}

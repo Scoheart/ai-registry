@@ -1,0 +1,59 @@
+{
+  "id": "livekit-cloud-build-free-tier-20261124",
+  "title": "LiveKit Cloud Build：$0/月、免信用卡；每月 $2.50 推理额度与 1,000 agent 分钟（超额硬停）",
+  "platform": "LiveKit Cloud",
+  "product": "LiveKit Cloud Build",
+  "model": "",
+  "type": "云平台免费档",
+  "deadline": null,
+  "url": "https://livekit.com/pricing",
+  "source": "LiveKit 官方定价页与配额文档（本轮核验）",
+  "summary": "据 LiveKit 官方定价页：Build 档 $0/月，标注 Start for free、无需信用卡，含 Agent 部署、Inference credits 和 1 个免费电话号码等。表格写明每月 1,000 agent session minutes，以及 $2.50 LiveKit Inference credits（页上约合 50 minutes，按模型价格估算）。官方配额文档写明：免费 Build 项目的 included allowance 是 hard cap，超额后新请求失败、不产生超限费用；免费项目额度在同一用户的所有免费项目间共享，每月 1 日重置、不结转。这是常驻免费档，不是限时活动。不要升级到 Ship/Scale，也不要添加会按量计费的付费项。控制台是否把上述额度显示为余额，以实际账单/配额页为准。",
+  "claim_steps": [
+    "打开 https://livekit.com/pricing 确认 Build 档 $0、免信用卡和 included allowance",
+    "到 https://cloud.livekit.io/login 注册或登录，创建项目时选择 Build，不要选 Ship/Scale，不要添加支付方式",
+    "在项目设置的账单或配额页查看 included allowance；如需调用再在能安全保存的前提下创建 API key"
+  ],
+  "claim_guide": [
+    {
+      "step": "阅读定价页",
+      "detail": "确认 Build 档 $0/月、无需信用卡，以及每月 1,000 agent session minutes 和 $2.50 Inference credits。",
+      "url": "https://livekit.com/pricing"
+    },
+    {
+      "step": "对照配额文档",
+      "detail": "确认免费档 included allowance 是硬上限，超额请求失败、不产生超限费用。",
+      "url": "https://docs.livekit.io/deploy/admin/quotas-and-limits/"
+    },
+    {
+      "step": "登录并创建免费项目",
+      "detail": "打开 LiveKit Cloud 登录，创建项目时停留在 Build 档，不要升级 Ship/Scale，不要添加支付方式。",
+      "url": "https://cloud.livekit.io/login"
+    },
+    {
+      "step": "查看账单或配额后再建 key",
+      "detail": "在项目设置里查看账单和额度显示。若要调用 API，在能安全保存的前提下再创建或查看 key。",
+      "note": "完整 key 不要写入聊天或网页。"
+    }
+  ],
+  "providers": [
+    {
+      "name": "LiveKit Cloud",
+      "action_url": "https://cloud.livekit.io/login"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "coding"
+  ],
+  "barriers": [],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "已用 bot inbox magic link 登录并创建 free-models 项目（id p_1xvi788wfoa）的 Build 免费档；账单页为 Build、$0.00 next invoice。控制台未显示每月 $2.50 Inference credits 或 1,000 agent minutes 的余额，不能记额度到账。未查看或创建 key。不要升级 Ship/Scale，不要添加支付方式。",
+    "at": "2026-11-24T00:19:26+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-11-24T00:19:26+08:00"
+}

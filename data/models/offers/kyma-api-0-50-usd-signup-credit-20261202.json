@@ -1,0 +1,79 @@
+{
+  "id": "kyma-api-0-50-usd-signup-credit-20261202",
+  "title": "Kyma API：邮箱验证后送 $0.50 起步额度，官方写免绑卡",
+  "platform": "Kyma API",
+  "product": "Kyma API",
+  "model": "官方 Quickstart 示例 deepseek-v4-flash；免费档合格模型以定价页与 GET /v1/models 为准",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://kymaapi.com/pricing",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验 Kyma 官方定价页 https://kymaapi.com/pricing 、官方文档定价 https://docs.kymaapi.com/pricing.md 与 Quickstart https://docs.kymaapi.com/quickstart.md 。",
+  "summary": "Kyma API 是官方托管的按量推理网关，OpenAI 兼容，可直接调用，不必自行部署。官方定价页写明：邮箱验证后发放 $0.50 free credit，仅用于合格的 free-tier 模型，并写「No card required」。这是按量扣费额度，不是把模型单价标成免费。官方文档：用邮箱注册的新账号余额先为 $0，需点开验证邮件后才会到账 $0.50；用 Google 注册可跳过该步。未验证时任何模型调用都返回 402。该赠额只花在 free tier：文档写在购买 credits 之前，适用于输出单价不高于 $3/M、输入不高于 $0.50/M 的文本模型，以及计费单元不高于 $0.01 的媒体模型（定价页声明需要先充值的除外）。Quickstart 示例用 deepseek-v4-flash；官方当时列出的免费档媒体 id 包括 gemini-3.5-transcribe、gpt-4o-mini-transcribe-2025-12-15、gpt-transcribe、minimax-image-01、whisper-v3-turbo。文档写该名单随标价变动，其他媒体/高级模型在未充值时会 402 model_requires_paid。余额不足同样 402。调用基址为 https://kymaapi.com/v1 ，例如 POST https://kymaapi.com/v1/chat/completions ，Authorization: Bearer。官方写 credits 永不过期；任何正式购买（含 $5 套餐）会永久打开完整目录。不要把未列入免费档的模型当成 $0.50 赠额可以调用的对象。",
+  "free_terms": "入口：https://kymaapi.com/pricing 。在 https://kymaapi.com 注册（Google 或邮箱），到 https://kymaapi.com/keys 管理 Key。官方写 $0.50 赠额在邮箱验证后发放，免绑卡；邮箱注册需先验证，否则余额为 $0、调用会 402。调用 https://kymaapi.com/v1 ，示例 POST /chat/completions，模型可用官方免费档中的 id（Quickstart 示例为 deepseek-v4-flash）。限额：赠额只用于合格 free-tier 模型，按官方单价扣费，不是单价免费；用尽或调用非免费档模型会 402。官方写 credits 永不过期。若注册或创建 Key 时被要求绑卡或打开自动充值，请停止。",
+  "claim_steps": [
+    "打开 https://kymaapi.com/pricing 确认仍写 $0.50 free credit、仅用于合格 free-tier 模型，并且仍写 No card required",
+    "在 https://kymaapi.com 注册。邮箱注册需先完成验证，赠额才会到账；到 https://kymaapi.com/keys 保存 Key。若流程要求绑卡或打开自动充值，立即停止",
+    "把 OpenAI 兼容请求发到 https://kymaapi.com/v1 ，例如 POST /chat/completions，Authorization: Bearer。先确认模型属于免费档（文档示例 deepseek-v4-flash），不要对未列入免费档的媒体或高价模型使用这笔赠额",
+    "这是按量扣费额度，用尽或打到非免费档模型会 402。不要为继续调用或打开完整目录去充值，除非你自己决定付费。合格模型名单随标价变动，以定价页和 GET /v1/models 为准"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方定价页",
+      "detail": "确认仍提供 $0.50 赠额、免绑卡，并且看清赠额只用于合格 free-tier 模型，这是按量扣费额度，不是单价免费。",
+      "url": "https://kymaapi.com/pricing"
+    },
+    {
+      "step": "注册、验证邮箱并取得 Key",
+      "detail": "在 kymaapi.com 注册。邮箱注册必须先验证，否则余额为 $0、调用会 402。Google 注册官方写可跳过该步。Key 在 /keys 管理。",
+      "url": "https://kymaapi.com/keys",
+      "note": "若出现绑卡或自动充值，不要继续。"
+    },
+    {
+      "step": "按官方接口调用免费档模型",
+      "detail": "基址 https://kymaapi.com/v1 ，Chat 为 POST /chat/completions。Quickstart 示例模型为 deepseek-v4-flash。不要对需先充值的模型使用这笔赠额。",
+      "url": "https://docs.kymaapi.com/quickstart"
+    },
+    {
+      "step": "注意额度与边界",
+      "detail": "赠额按官方单价扣除；用尽或调用非免费档模型返回 402。官方写 credits 永不过期。不要为打开完整目录去购买套餐，除非你自己决定付费。",
+      "url": "https://docs.kymaapi.com/pricing"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Kyma API 定价",
+      "action_url": "https://kymaapi.com/pricing"
+    },
+    {
+      "name": "Kyma API Keys",
+      "action_url": "https://kymaapi.com/keys"
+    },
+    {
+      "name": "Kyma API 文档",
+      "action_url": "https://docs.kymaapi.com/quickstart"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "deepseek-v4-flash（官方 Quickstart 免费档示例）",
+      "action_url": "https://docs.kymaapi.com/quickstart"
+    }
+  ],
+  "scenes": [
+    "chat"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方写邮箱验证后发放 $0.50 赠额、不必绑卡；登录/注册与验证邮件需要本人在场，本轮不能代填凭据，也未代注册。不要为续用或打开完整目录去绑卡或充值。",
+    "at": "2026-12-02T03:20:00+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T03:20:00+08:00"
+}

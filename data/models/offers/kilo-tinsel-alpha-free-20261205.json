@@ -1,0 +1,74 @@
+{
+  "id": "kilo-tinsel-alpha-free-20261205",
+  "title": "Kilo AI Gateway：隐身模型 Tinsel Alpha 官方目录标免费（stealth/tinsel-alpha）",
+  "deadline": null,
+  "url": "https://kilo.ai/docs/gateway/models-and-providers",
+  "summary": "据 Kilo 官方模型目录 API 与 Models & Providers 文档本轮核验：stealth/tinsel-alpha（显示名 Tinsel Alpha）的 isFree 为 true，输入与输出报价为 0，上下文 1,048,576，支持工具调用与多模态输入（文本、图像、视频、文件、音频），输出为文本。官方文档写若干模型可免费使用，但名单一览会变，须对照当时目录；免费模型对已登录和匿名用户都开放，匿名用户限制为每 IP 每小时 200 次请求（这是免费模型总限额，不是本模型专属数字）。文档未公布这款模型自己的结束日，expiration_date 为空。目录将该模型的 mayTrainOnYourPrompts 标为 true，提示词可能被用于训练，与部分其他入口的表述不同，以 Kilo 自己的说明为准。需 Kilo 账号才能以登录身份调用；不要为这条去绑卡、充值或打开自动充值。这与已入库的 OpenRouter、Vercel AI Gateway、OpenCode Zen 以及本轮同时记录的 Nous Portal 入口，不是同一接入渠道。",
+  "claim_steps": [
+    "打开 https://kilo.ai/docs/gateway/models-and-providers 确认 stealth/tinsel-alpha 仍在免费目录",
+    "使用已有 Kilo 账号，在控制台或个人资料页查看或创建 API token（能设额度就设小、能设过期就约 7 天）",
+    "调用 base URL https://api.kilo.ai/api/gateway ，模型名 stealth/tinsel-alpha",
+    "也可在 Kilo Code 客户端的模型列表中直接选用该模型；不要为此去添加支付方式"
+  ],
+  "collected_at": "2026-12-05T21:10:27+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "success",
+    "note": "已有 Kilo 账号和此前保存的 API token（无法设额度上限和过期）。官方目录已将该模型标为 isFree 且报价为 0，无需另领，用现有 token 即可调用。本轮未新建 token，也未实测推理请求。",
+    "at": "2026-12-05T21:10:27+08:00"
+  },
+  "platform": "Kilo Code",
+  "category": "providers",
+  "claim_guide": [
+    {
+      "step": "确认目录仍免费",
+      "detail": "打开 Kilo 官方 Models & Providers 文档，或查看公开模型目录，确认 stealth/tinsel-alpha 仍标免费。",
+      "url": "https://kilo.ai/docs/gateway/models-and-providers"
+    },
+    {
+      "step": "登录已有账号",
+      "detail": "打开 Kilo 控制台，使用已有账号登录。有 Google 登录时优先使用。",
+      "url": "https://app.kilo.ai"
+    },
+    {
+      "step": "查看或创建 API token",
+      "detail": "在个人资料或 API 相关页面查看已有 token，或新建一把。能设额度就设较小试用上限，能设过期时间就设为约 7 天；若都设不了，记下即可。不要把 token 粘贴到聊天或无关网页。",
+      "url": "https://app.kilo.ai",
+      "note": "此前保存的 token 无法设额度上限和过期"
+    },
+    {
+      "step": "配置调用",
+      "detail": "Base URL 为 https://api.kilo.ai/api/gateway ，模型名 stealth/tinsel-alpha。也可在 Kilo Code 客户端的模型列表中直接选用该模型。不要为这条去添加支付方式或打开自动充值。",
+      "url": "https://kilo.ai/docs/gateway/models-and-providers"
+    }
+  ],
+  "product": "Kilo AI Gateway Tinsel Alpha",
+  "model": "stealth/tinsel-alpha",
+  "type": "限时免费",
+  "source": "Kilo 官方模型目录 https://ai-gateway.kilo.ai/api/v1/models 与文档 https://kilo.ai/docs/gateway/models-and-providers（2026-12-05 21:00 档核验，isFree=true、报价为 0）",
+  "providers": [
+    {
+      "name": "Kilo AI Gateway",
+      "action_url": "https://kilo.ai/docs/gateway/models-and-providers"
+    }
+  ],
+  "agents": [
+    {
+      "name": "Kilo Code",
+      "action_url": "https://kilo.ai/"
+    }
+  ],
+  "models": [
+    {
+      "name": "stealth/tinsel-alpha",
+      "action_url": "https://ai-gateway.kilo.ai/api/v1/models"
+    }
+  ],
+  "scenes": [
+    "api",
+    "coding"
+  ],
+  "barriers": [
+    "need_account"
+  ]
+}

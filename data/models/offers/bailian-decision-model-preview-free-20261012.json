@@ -1,0 +1,69 @@
+{
+  "id": "bailian-decision-model-preview-free-20261012",
+  "title": "阿里云百炼 / QwenCloud：decision-model-preview 限时免费，官方已定 2026-12-14 下线",
+  "model": "decision-model-preview（TypeSafe System One）",
+  "type": "限时",
+  "deadline": "2026-12-14T23:59:59Z",
+  "url": "https://x.com/ListenJet/status/2109472007960072503",
+  "summary": "百炼 / QwenCloud 上线结构化决策模型 decision-model-preview：一次请求对业务状态并行做 choice（多选一）、noul（是非）与 score（量表），返回概率与置信度，不生成长文。据 QwenCloud 官方下线通知（公告日 2026-11-28，本轮 2026-12-02 15:40 北京核验）：该模型将于 2026-12-14 End of Service，到期后调用不再返回结果，不会静默改道；自公告日起 QPM/TPM 限速已在下调，此前批准的提额回到默认。官方未写 12/14 的具体时区时刻。模型页在 Singapore 与 China North 2 (Beijing) 价目目前仍写 Limited-time free，并声明只展示原价、促销以控制台为准。走 POST /compatible-mode/v1/systemone（需 WorkspaceId），需百炼 API Key；不能当普通 Chat Completions 用。",
+  "source": "ListenJet；状态更新据 X 上的报道 @TheoZhang3321（https://x.com/TheoZhang3321/status/2127946544716612017，北京时间 2026-12-02 10:02），已回 https://docs.qwencloud.com/changelog/model-deprecations/decision-model-preview 核验",
+  "collected_at": "2026-10-12T10:48:23+08:00",
+  "expired": false,
+  "source_post_id": "2109472007960072503",
+  "product": "阿里云百炼 decision-model-preview",
+  "providers": [
+    {
+      "name": "百炼控制台",
+      "action_url": "https://bailian.console.aliyun.com/"
+    },
+    {
+      "name": "获取 API Key",
+      "action_url": "https://help.aliyun.com/zh/model-studio/get-api-key"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "decision-model-preview",
+      "action_url": "https://help.aliyun.com/zh/model-studio/decision-model-preview/"
+    },
+    {
+      "name": "决策模型 API",
+      "action_url": "https://help.aliyun.com/zh/model-studio/decision-model-api"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key",
+    "cn_account"
+  ],
+  "platform": "阿里云百炼",
+  "claim_guide": [
+    {
+      "step": "打开控制台",
+      "detail": "打开该国内平台的控制台或活动页。请使用官方域名，不要从来路不明的短链接登录。可用的官方入口包括：百炼控制台：https://bailian.console.aliyun.com/。获取 API Key：https://help.aliyun.com/zh/model-studio/get-api-key",
+      "url": "https://bailian.console.aliyun.com/"
+    },
+    {
+      "step": "登录",
+      "detail": "按控制台提示填写本人信息，不要使用他人身份",
+      "url": "https://bailian.console.aliyun.com/",
+      "note": "通常需要国内手机号"
+    },
+    {
+      "step": "创建 API Key（若需要接口）",
+      "detail": "领取成功后，如果要走 API，到控制台的密钥/API Key 管理页创建。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "在费用中心或额度页看到赠送余额/免费额度，或在体验中心成功调用目标模型。再用官方示例发一条最小 API 请求（如已建 Key）"
+    }
+  ],
+  "updated_at": "2026-12-02T15:40:00+08:00",
+  "update_note": "2026-12-02 15:40 北京据 X 线索回官方下线通知核验：补上 2026-12-14 EOS（时区未写），并记下公告日起限速下调。价目仍写限时免费。",
+  "last_verified_at": "2026-12-02T15:40:00+08:00",
+  "update_source": "https://docs.qwencloud.com/changelog/model-deprecations/decision-model-preview"
+}

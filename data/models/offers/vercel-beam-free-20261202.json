@@ -1,0 +1,73 @@
+{
+  "id": "vercel-beam-free-20261202",
+  "title": "Vercel AI Gateway：Reflection Beam 1.0（reflection/beam-free）当前标价输入输出均 $0",
+  "platform": "Vercel AI Gateway",
+  "product": "Vercel AI Gateway",
+  "model": "reflection/beam-free",
+  "type": "限时",
+  "deadline": null,
+  "url": "https://vercel.com/ai-gateway/models/reflection/beam-free",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验 Vercel 官方模型页 https://vercel.com/ai-gateway/models/reflection/beam-free 、官方模型目录 API https://ai-gateway.vercel.sh/v1/models 、AI Gateway 首页促销表 https://vercel.com/ai-gateway 与定价/入门文档 https://vercel.com/docs/ai-gateway/pricing 、https://vercel.com/docs/ai-gateway/getting-started。模型页标题为 Beam 1.0 (Free)，目录 API 中 input 与 output 均为 0，上下文 1048576；首页将 Beam 1.0 标为 Free。入门文档写明使用每月免费 Credits 须给团队添加付款方式。此前有一条多平台限时活动已过期，本条只记录当前仍在架、带 -free 后缀的 Vercel 模型 ID。不要调用不带 -free、且定价字段含 varies_by_provider 的 reflection/beam，以免落到付费提供方。",
+  "summary": "Vercel 官方模型页、模型目录 API 与 AI Gateway 首页本轮核验：Reflection Beam 的免费变体模型 ID 为 reflection/beam-free，页面标题写作 Beam 1.0 (Free)，目录 API 中输入/输出价格均为 0，首页促销把它标为 Free。官方说明这是 Reflection 面向编程与 agent 工作流的推理模型。上下文 1,048,576，最大输出 131,072，支持工具调用与结构化输出。首页把促销标为 Limited time / Ongoing promotions，但该模型页没有公布截止日期。调用走 https://ai-gateway.vercel.sh/v1/chat/completions ，需 Vercel 账号与 AI Gateway API Key。必须使用 reflection/beam-free；同目录里的 reflection/beam 虽然当前也显示 input/output 为 0，但带 varies_by_provider，可能被路由到付费提供方，不要当成免费入口。官方入门文档要求使用每月免费 Credits 须添加付款方式；若只想调用这条 $0 模型却被强制绑卡或自动充值，请停止，也不要为了用这条去购买 Credits。",
+  "free_terms": "入口：https://vercel.com/ai-gateway/models/reflection/beam-free 。注册或登录 Vercel 后创建 AI Gateway API Key，把请求发到 https://ai-gateway.vercel.sh/v1/chat/completions ，模型名必须是 reflection/beam-free，不要用 reflection/beam。限额：该变体标价 $0，官方未在模型页公布每日次数；免费档请求按模型另有更低限速，超限返回 429。门槛：需要 Vercel 账号。官方未在该模型页写免绑卡；入门文档写使用每月免费 Credits 须添加付款方式。截止：促销区标 Limited time，模型页未给日期。若出现绑卡或自动充值，请停止。",
+  "claim_steps": [
+    "打开 https://vercel.com/ai-gateway/models/reflection/beam-free 以及 https://vercel.com/ai-gateway 的促销表，确认仍标为 Free、输入输出 $0",
+    "在 https://vercel.com/signup 注册或登录 Vercel，到 AI Gateway 创建 API Key。若你只想调用这条 $0 模型却被强制绑卡或打开自动充值，立即停止，不要去购买 Credits",
+    "把请求发到 https://ai-gateway.vercel.sh/v1/chat/completions ，模型名必须是 reflection/beam-free；不要用 reflection/beam，也不要在 fallback 里加入付费模型",
+    "官方未公布截止日，下架或改价以模型页、目录 API 和促销表为准"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方模型页与促销表",
+      "detail": "确认 reflection/beam-free 仍显示 Free、输入输出 $0。",
+      "url": "https://vercel.com/ai-gateway/models/reflection/beam-free"
+    },
+    {
+      "step": "创建 AI Gateway API Key",
+      "detail": "登录 Vercel 后创建 Key。若只为调用这条 $0 模型却被要求添加付款方式或自动充值，请停止。",
+      "url": "https://vercel.com/docs/ai-gateway/getting-started"
+    },
+    {
+      "step": "按官方免费 ID 调用",
+      "detail": "请求发到 https://ai-gateway.vercel.sh/v1/chat/completions ，模型名填 reflection/beam-free，不要用 reflection/beam。",
+      "url": "https://ai-gateway.vercel.sh/v1/models"
+    },
+    {
+      "step": "注意时限与付款边界",
+      "detail": "促销区标 Limited time，未给日期。不要为这条去购买 Credits。"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Vercel AI Gateway",
+      "action_url": "https://vercel.com/docs/ai-gateway"
+    },
+    {
+      "name": "Vercel AI Gateway 模型目录 API",
+      "action_url": "https://ai-gateway.vercel.sh/v1/models"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "reflection/beam-free",
+      "action_url": "https://vercel.com/ai-gateway/models/reflection/beam-free"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "需要本人注册或登录 Vercel 并创建 AI Gateway API Key。官方写明要使用每月免费 Credits 必须给团队添加付款方式；本条记录的是标价 $0 的模型，但若创建 Key 或调用时被要求绑卡、自动充值，应停止。本轮不代注册。",
+    "at": "2026-12-02T01:26:00+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T01:26:00+08:00"
+}

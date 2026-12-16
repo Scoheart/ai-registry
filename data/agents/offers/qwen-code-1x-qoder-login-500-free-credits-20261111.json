@@ -1,0 +1,79 @@
+{
+  "id": "qwen-code-1x-qoder-login-500-free-credits-20261111",
+  "title": "Qwen Code 1.0 Preview：用 Qoder 账号登录领 500 免费 Credits（Qwen Code 专属，30 天有效，11/11–11/24 可领）",
+  "platform": "Qoder",
+  "product": "Qwen Code 1.0 Preview（Qoder 登录）",
+  "model": "Qwen4-Max-Preview 等 Qoder 账号可用模型（以客户端为准）",
+  "type": "限时",
+  "deadline": "2026-11-24T23:59:59+08:00",
+  "url": "https://linux.do/t/topic/3155773",
+  "source": "LINUX DO 帖《qwen code 1.x preview + qoder auth 可以领 500 credit》（Qwen Code 贡献者 sorrycc，11/11 16:00 北京）；GitHub QwenLM/qwen-code v1.0.0-preview 发布说明；据 X 上的报道（@NFT_Chen、@ShuaiMaLong、@hjdiandian，11/11）",
+  "summary": "阿里 11 月 11 日发布开源编程 Agent「Qwen Code 1.0 Preview」，把 Qoder 的 Agent 运行框架并入 Qwen Code，新版支持用 Qwen 账号或 Qoder 账号登录。LINUX DO 上 Qwen Code 贡献者 sorrycc 分享：装 1.x 预览版后用 Qoder 账号登录并关联 GitHub，就会到账 500 Credits，不用绑卡、不用付费。据 X 上的报道和截图，这批是 Qwen Code 专属额度，30 天有效（约 12 月 11 日过期），领取窗口为 11 月 11 日至 24 日，可用来跑 Qwen4 等模型。注意：这不是官方公告，官方文档和 GitHub 发布说明都没写赠送额度；只有 1.x 预览版才有 Qoder 登录入口，旧版 0.x 没有；需要 Qoder 账号并关联 GitHub；额度只能在 Qwen Code 里用，不是可导出的 API Key。另外 dev.to 评测提醒，Qwen 官方 OAuth 免费档 2026 年 4 月已结束，额度用完后要自己接付费模型。",
+  "claim_steps": [
+    "安装 Qwen Code 1.x 预览版（官方 GitHub v1.0.0-preview 下载对应系统安装包，或用贡献者给的安装脚本）",
+    "终端里运行 qwen",
+    "在 Qwen Code 里输入 /auth，选择 Qoder 登录",
+    "按提示在浏览器登录 Qoder 账号，如未关联 GitHub 就关联一下",
+    "回到 Qwen Code 查看 Credits 是否到账，再选模型开始用"
+  ],
+  "claim_guide": [
+    {
+      "step": "下载 1.x 预览版",
+      "detail": "打开 Qwen Code 的 GitHub Releases，下载 v1.0.0-preview 对应系统的原生安装包；也可以用 LINUX DO 帖子里的安装脚本 curl -fsSL https://qwen-code.oss-accelerate.aliyuncs.com/install.sh | bash",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v1.0.0-preview",
+      "note": "必须是 1.x，0.x 没有 Qoder 登录入口"
+    },
+    {
+      "step": "启动 Qwen Code",
+      "detail": "在任意项目目录的终端里运行 qwen",
+      "url": "https://qwenlm.github.io/qwen-code-docs/1.x/zh/users/overview/",
+      "note": ""
+    },
+    {
+      "step": "选择 Qoder 登录",
+      "detail": "输入 /auth，在账号列表里选 Qoder，按提示在浏览器中登录 Qoder 账号",
+      "url": "https://qoder.com/",
+      "note": "Qoder 支持 Google / GitHub 等方式登录，以登录页为准"
+    },
+    {
+      "step": "关联 GitHub",
+      "detail": "如果 Qoder 账号还没关联 GitHub，按页面提示完成关联",
+      "url": "https://qoder.com/",
+      "note": "帖子说关联后才到账"
+    },
+    {
+      "step": "确认到账",
+      "detail": "回到 Qwen Code 查看账号 Credits，确认 500 Credits 到账后再开始任务",
+      "url": "https://linux.do/t/topic/3155773",
+      "note": "非官方渠道消息，以实际到账为准"
+    }
+  ],
+  "providers": [],
+  "agents": [
+    {
+      "name": "Qwen Code 1.0 Preview",
+      "action_url": "https://github.com/QwenLM/qwen-code/releases/tag/v1.0.0-preview"
+    },
+    {
+      "name": "Qoder",
+      "action_url": "https://qoder.com/"
+    }
+  ],
+  "models": [],
+  "scenes": [
+    "coding"
+  ],
+  "barriers": [
+    "need_client"
+  ],
+  "category": "agents",
+  "collected_at": "2026-11-11T19:15:00+08:00",
+  "expired": true,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "需在你自己电脑装 Qwen Code 1.x，终端里 /auth 选 Qoder 登录并关联 GitHub 才到账",
+    "at": "2026-11-11 19:20 北京"
+  },
+  "updated_at": "2026-11-25T00:21:35+08:00",
+  "update_note": "2026-11-25 核验：领取窗至 2026-11-24 23:59 北京已过。GitHub Qwen Code 1.0 Preview 仍在，但公开页仍未见 500 Credits 或延期说明。"
+}

@@ -1,0 +1,72 @@
+{
+  "id": "tencent-tokenhub-deepseek-search-fetch-unbilled-20261121",
+  "title": "腾讯云 TokenHub：DeepSeek 原厂直供模型的服务端 Search/Fetch 不再计费",
+  "platform": "腾讯云",
+  "product": "TokenHub",
+  "model": "DeepSeek 原厂直供",
+  "type": "计费政策",
+  "deadline": null,
+  "url": "https://cloud.tencent.com/announce/detail/2586",
+  "source": "腾讯云公告",
+  "summary": "腾讯云于北京时间 2026 年 11 月 20 日 15:29 发布 TokenHub 公告：自北京时间 2026 年 11 月 18 日 12:00:00 起，调用名称中带「原厂直供」标识的 DeepSeek 模型时，触发的服务端搜索（Search）、网页抓取（Fetch）不再计费，只按模型 Token 用量计费。公告写明会触发服务端搜索的接口为 Anthropic API 的 web_search 工具、Responses API 的 web_search 工具。对 11 月 18 日 12:00 之后已产生的这类联网搜索费用，将启动退费，并于 11 月 30 日 23:59:59 前统一退还，无需单独申请。这是平台计费政策变更，公告未写该免费政策本身的结束日期。开通并使用腾讯云 TokenHub 通常需要腾讯云账号和实名认证。这与 DeepSeek 官方 API 自 11 月 18 日起的同类不计费政策不是同一平台。",
+  "claim_steps": [
+    "打开腾讯云公告核对适用范围",
+    "登录已有腾讯云账号并进入 TokenHub 控制台",
+    "调用名称带「原厂直供」标识的 DeepSeek 模型，通过 Anthropic API 或 Responses API 的 web_search 触发服务端搜索"
+  ],
+  "claim_guide": [
+    {
+      "step": "阅读官方公告",
+      "detail": "打开腾讯云公告，确认适用范围是模型名称带「原厂直供」标识的 DeepSeek 模型，以及会触发服务端搜索的接口。",
+      "url": "https://cloud.tencent.com/announce/detail/2586"
+    },
+    {
+      "step": "登录 TokenHub",
+      "detail": "使用已有腾讯云账号登录大模型服务平台 TokenHub 控制台。若尚未开通，按控制台提示开通（通常需要实名认证）。",
+      "url": "https://console.cloud.tencent.com/"
+    },
+    {
+      "step": "选用原厂直供模型",
+      "detail": "在模型列表中选择名称带「原厂直供」标识的 DeepSeek 模型，不要选错成其他托管线路。",
+      "url": "https://console.cloud.tencent.com/"
+    },
+    {
+      "step": "按公告接口调用",
+      "detail": "通过 Anthropic API 的 web_search 工具，或 Responses API 的 web_search 工具触发服务端搜索。公告另指向「DeepSeek 原厂联网搜索使用指引」和 TokenHub 模型价格页。",
+      "note": "公告正文未列出具体模型 ID 或 base_url，以控制台和指引为准"
+    },
+    {
+      "step": "核对退费",
+      "detail": "若在 11 月 18 日 12:00 之后已产生过服务端联网搜索费用，无需单独申请，等待 11 月 30 日 23:59:59 前统一退还，并在账单中核对。",
+      "url": "https://cloud.tencent.com/announce/detail/2586"
+    }
+  ],
+  "providers": [
+    {
+      "name": "腾讯云 TokenHub",
+      "action_url": "https://cloud.tencent.com/announce/detail/2586"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "DeepSeek 原厂直供",
+      "action_url": "https://cloud.tencent.com/announce/detail/2586"
+    }
+  ],
+  "scenes": [
+    "api",
+    "search"
+  ],
+  "barriers": [
+    "need_realname"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-21T00:20:29+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "这是已有 TokenHub 账号的计费政策变更，不用另领券；开通腾讯云通常要实名，注册表里未见该平台账号，本轮未代办。",
+    "at": "2026-11-21T00:20:29+08:00"
+  }
+}

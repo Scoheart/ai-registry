@@ -1,0 +1,58 @@
+{
+  "id": "empero-qwen38-27b-free-api-20261010",
+  "title": "Empero：Qwen3.8-27B-FP8 免费社区 API（免 Key，当前维护中）",
+  "model": "Qwen3.8-27B-FP8",
+  "type": "API",
+  "deadline": null,
+  "url": "https://x.com/Oluwaphilemon1/status/2108729382323822826",
+  "summary": "社区整理 Empero 免费社区端点：Base URL 为 https://free.empero.org/v1，API Key 填 free，模型 ID 为 Qwen/Qwen3.8-27B-FP8，OpenAI 兼容。free.empero.org 免 Key（Authorization: Bearer free）；采集时维护中，恢复后可用；落地页标题写明 free community endpoint，德国独立实验室 Empero 运营；实测采集时接口返回维护错误（endpoint offline / quick restart），页面提示稍后恢复并让关注 @EmperoAI 获取更多免费端点；同帖还提到 TokenHarbor，但官网模型表多为标价调用，未核实免费，故不列入；条件：免注册，Key=free；有速率/可用性限制；当前维护中。",
+  "source": "Oluwaphilemon1",
+  "collected_at": "2026-10-10T09:46:06+08:00",
+  "expired": false,
+  "source_post_id": "2108729382323822826",
+  "product": "Empero free community endpoint · Qwen3.8-27B-FP8",
+  "providers": [
+    {
+      "name": "Empero Free API",
+      "action_url": "https://free.empero.org/"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Qwen3.8-27B-FP8",
+      "action_url": "https://free.empero.org/"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "zero_signup"
+  ],
+  "platform": "Empero",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "这一条通常免注册、免 API Key，打开即可用。不要被社交媒体链接带到仿冒站，优先用下面的官方地址。可用的官方入口包括：Empero Free API：https://free.empero.org/。注册/登录入口：https://duck.ai/",
+      "url": "https://free.empero.org/"
+    },
+    {
+      "step": "直接使用",
+      "detail": "free.empero.org 免 Key（Authorization: Bearer free）。采集时维护中，恢复后可用"
+    },
+    {
+      "step": "如需接入工具",
+      "detail": "若要把公开端点接到本地工具，只填写条目或官方文档里已经写明的 URL、请求头或模型名。不要把其他平台的密钥填进去。免 Key 的公共接口往往有排队、限流，且不稳定"
+    },
+    {
+      "step": "注意维护状态",
+      "detail": "条目采集时写明 free.empero.org 免 Key（Authorization: Bearer free），但当时处于维护中。打开后若不可用，即尚未恢复，不要改用来路不明的替代地址",
+      "url": "https://free.empero.org/"
+    }
+  ],
+  "claim_steps": [
+    "接口地址 https://free.empero.org/v1"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "deepseek-search-fetch-free-claude-code-codex-nov1-20261020",
+  "title": "DeepSeek Search/Fetch 联网工具：经 Claude Code / Codex / DeepSeek Harness 调用免费至 11/1",
+  "model": "DeepSeek Search API、Fetch API（配合 DeepSeek V4.1 Flash / V4 Pro 等模型）",
+  "type": "限时",
+  "deadline": "2026-11-01T00:00:00+08:00",
+  "url": "https://x.com/suntao8023/status/2112440799283810595",
+  "summary": "DeepSeek 把自家 App 背后的搜索引擎开放给开发者：Search 返回排序后的网页结果，Fetch 把任意网页转成 Markdown，正常价每千次成功请求 $0.75（失败、空结果、超时不计费）。仅限经 DeepSeek Harness / Claude Code / Codex 走 DeepSeek API 时服务端自动发起的 Search/Fetch 调用免费，至北京时间 2026-11-01 00:00；模型 token 仍按量计费，需账户有余额；官方文档写明：通过 DeepSeek Harness、Claude Code 或 Codex 使用 DeepSeek API 时，模型在服务端自动发起的 Search/Fetch 调用目前免费，北京时间 2026-11-01 00:00 起才按次计费；注意只免搜索和抓取，模型 token 照常扣余额；自己写代码直接调这两个接口也照常收费。",
+  "source": "x @suntao8023；DeepSeek 官方文档 Search & Fetch 与定价页核实",
+  "collected_at": "2026-10-20T15:44:00+08:00",
+  "expired": true,
+  "source_post_id": "2112440799283810595",
+  "post_time_bj": "2026-10-20T15:08:28+08:00",
+  "product": "DeepSeek API · Search & Fetch",
+  "providers": [
+    {
+      "name": "DeepSeek 开放平台（创建 API Key）",
+      "action_url": "https://platform.deepseek.com/api_keys"
+    },
+    {
+      "name": "DeepSeek Search & Fetch 文档",
+      "action_url": "https://api-docs.deepseek.com/guides/search/"
+    },
+    {
+      "name": "DeepSeek 定价页",
+      "action_url": "https://api-docs.deepseek.com/quick_start/pricing/"
+    }
+  ],
+  "agents": [
+    {
+      "name": "Claude Code",
+      "action_url": "https://github.com/anthropics/claude-code"
+    },
+    {
+      "name": "Codex CLI",
+      "action_url": "https://github.com/openai/codex"
+    }
+  ],
+  "models": [],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key",
+    "need_client"
+  ]
+}

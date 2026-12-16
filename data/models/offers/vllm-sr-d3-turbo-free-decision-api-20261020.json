@@ -1,0 +1,64 @@
+{
+  "id": "vllm-sr-d3-turbo-free-decision-api-20261020",
+  "title": "vLLM Semantic Router Decision API：d3-turbo 等决策模型免注册免费调用（一键领 Key）",
+  "model": "d3-turbo（27B，文本/图片/视频输入）；免费 API 同时提供 d3-flash 9B、d3-mini 4B、d3-nano、d3-lite、d3-edge",
+  "type": "API",
+  "deadline": null,
+  "url": "https://x.com/de2pressed/status/2112437748678394008",
+  "summary": "vLLM Semantic Router 团队在 decision.vllm-sr.ai 提供托管 Decision API，可调用 d3-turbo（27B）以及 d3-flash 9B、d3-mini 4B、d3-nano、d3-lite、d3-edge。适合路由、分类、审核：输入文本/JSON/图片/视频和一组问题（选择、是非、打分、图中定位框、视频跟踪），直接返回每个答案的概率，不生成文本。官方免费 API 在首页一键生成 Key，无需注册账号。d3-turbo 每 Key 每分钟 540 次请求、每天 5.4 亿 token；每 IP 每小时最多 5 个、每天最多 20 个 Key；每请求最多 64 个问题、约 13 万 token。注意它不是 OpenAI 兼容的聊天接口，且服务端开启了日志。这是现成的托管免费接口，不是让用户自行部署权重。",
+  "source": "x @de2pressed；Hugging Face 模型页与 decision.vllm-sr.ai/api/info 核实",
+  "collected_at": "2026-10-20T15:44:00+08:00",
+  "expired": false,
+  "source_post_id": "2112437748678394008",
+  "post_time_bj": "2026-10-20T14:56:21+08:00",
+  "product": "vLLM Semantic Router · Decision API",
+  "providers": [
+    {
+      "name": "Decision API（一键领免费 Key）",
+      "action_url": "https://decision.vllm-sr.ai"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Decision API",
+      "action_url": "https://decision.vllm-sr.ai"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "image"
+  ],
+  "barriers": [
+    "zero_signup"
+  ],
+  "platform": "vLLM Semantic Router",
+  "claim_guide": [
+    {
+      "step": "打开免费 API 页",
+      "detail": "打开官方托管接口 https://decision.vllm-sr.ai ，确认仍提供一键领取免费 Key。",
+      "url": "https://decision.vllm-sr.ai"
+    },
+    {
+      "step": "一键领取 Key",
+      "detail": "在首页一键生成 Key，无需注册账号。每 IP 每小时最多 5 个、每天最多 20 个 Key。密钥只显示时请自行妥善保存，不要发到聊天或网页里。",
+      "url": "https://decision.vllm-sr.ai"
+    },
+    {
+      "step": "按文档调用",
+      "detail": "这是决策/分类接口，不是 OpenAI 兼容聊天接口。按官方页面或 /api/info 的说明发请求；注意服务端开启了日志，不要发送敏感内容。d3-turbo 限额为每 Key 每分钟 540 次、每天 5.4 亿 token，每请求最多 64 个问题、约 13 万 token。"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "用领取的 Key 发一条最小请求，能正常返回各选项概率即表示成功。"
+    }
+  ],
+  "claim_steps": [
+    "打开 https://decision.vllm-sr.ai 确认仍可一键领取免费 Key",
+    "在首页生成 Key（无需注册）；每 IP 每天最多 20 个 Key",
+    "按官方说明调用 Decision API，不要把它当成 OpenAI 兼容聊天接口",
+    "注意服务端开启日志，不要发送敏感内容"
+  ],
+  "updated_at": "2026-12-01T22:29:42+08:00",
+  "update_note": "2026-12-01 校对：去掉开源权重自部署作为主权益，只保留 decision.vllm-sr.ai 托管免费 API。"
+}

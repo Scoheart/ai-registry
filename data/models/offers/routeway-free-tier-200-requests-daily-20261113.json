@@ -1,0 +1,85 @@
+{
+  "id": "routeway-free-tier-200-requests-daily-20261113",
+  "title": "Routeway：免费档每天 200 次请求，9 个 :free 模型（DeepSeek V4.1 Flash、MiniMax M3.1 Flash 等）",
+  "platform": "Routeway",
+  "product": "Routeway",
+  "model": "deepseek-v4.1-flash:free 等",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://routeway.ai/",
+  "source": "Routeway 官网定价区与官方 /v1/models 接口（2026-11-13 08:15 北京核对）；据 X 上的报道（@jhl880617，2026-11-13）",
+  "summary": "Routeway 是一个 OpenAI 兼容的 API 网关，聚合 280 多个模型。据官网定价区，免费的 Starter 档每天 200 次请求，可用实验性模型，走共享低优先级队列、尽力而为、同时只能跑 1 个请求。官方 /v1/models 接口里目前带 :free 后缀的免费模型有 9 个：deepseek-v4.1-flash、minimax-m3.1-flash、muse-glimmer-30b 和 6 个 Gemma 4 26B 微调版。据 X 上的报道，注册不用绑卡。没有公布截止时间。注意：这是第三方聚合网关，免费线路是低优先级共享资源，不建议发敏感数据。",
+  "claim_steps": [
+    "打开 routeway.ai 点 Get started / Sign In 注册账号",
+    "在控制台 Dashboard 里创建 API Key",
+    "OpenAI 兼容客户端 base_url 填 https://api.routeway.ai/v1，模型名带 :free 后缀，例如 deepseek-v4.1-flash:free"
+  ],
+  "claim_guide": [
+    {
+      "step": "注册",
+      "detail": "打开 Routeway 官网，点右上角 Sign In 或首页 Get started 注册账号",
+      "url": "https://routeway.ai/",
+      "note": "选免费 Starter 档即可"
+    },
+    {
+      "step": "进入控制台",
+      "detail": "登录后进入 Dashboard，找到 API Key 管理",
+      "url": "https://docs.routeway.ai/",
+      "note": "按钮位置以页面为准"
+    },
+    {
+      "step": "创建 API Key",
+      "detail": "新建一个 Key 并保存好",
+      "note": "Key 通常只显示一次"
+    },
+    {
+      "step": "选免费模型",
+      "detail": "在模型列表里找带 :free 后缀的模型，如 deepseek-v4.1-flash:free、minimax-m3.1-flash:free、muse-glimmer-30b:free",
+      "url": "https://api.routeway.ai/v1/models",
+      "note": ""
+    },
+    {
+      "step": "调用",
+      "detail": "OpenAI 兼容客户端 base_url 填 https://api.routeway.ai/v1，填入 Key 和带 :free 的模型名",
+      "url": "https://docs.routeway.ai/",
+      "note": "同时只能跑 1 个请求"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Routeway",
+      "action_url": "https://routeway.ai/"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "deepseek-v4.1-flash:free",
+      "action_url": "https://routeway.ai/"
+    },
+    {
+      "name": "minimax-m3.1-flash:free",
+      "action_url": "https://routeway.ai/"
+    },
+    {
+      "name": "muse-glimmer-30b:free",
+      "action_url": "https://routeway.ai/"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "coding"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-13T08:20:00+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "Gmail 里没有 Routeway 账号；注册要用邮箱密码或 Google 授权，这一轮没法代填密码或代你确认 Google 授权，未建 key。",
+    "at": "2026-11-13T08:20:00+08:00"
+  }
+}

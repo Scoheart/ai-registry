@@ -1,0 +1,76 @@
+{
+  "id": "vercel-ai-gateway-humansand-ampersand-free-nov13-20261107",
+  "title": "Vercel AI Gateway：Humans& Ampersand 免费至 11/13",
+  "model": "humansand/ampersand-v0.1",
+  "type": "限时",
+  "deadline": "2026-11-14T16:00:00+08:00",
+  "url": "https://x.com/engrbilalwaris/status/2119057286857634141",
+  "summary": "Vercel 官方 changelog：Humans& 的群聊模型 Ampersand（humansand/ampersand-v0.1，1M 上下文）在 AI Gateway 上免费到 2026-11-13。编码 Agent 可跑 npx vercel ai-gateway setup 后选该模型；需自定义 send_message/pass 工具，tool_choice 只能 auto/none；免费至 11/13（美西，约北京 11/14 16:00）；它每轮决定发言还是沉默，需调用方提供 send_message 和 pass 两个函数工具；支持 AI SDK、OpenAI 兼容 Chat Completions 及 Claude Code/Codex/Cursor。截止北京时间 2026-11-14 16:00。",
+  "source": "X @engrbilalwaris；Vercel changelog 与 Humans& 模型页",
+  "collected_at": "2026-11-07T21:50:00+08:00",
+  "expired": true,
+  "source_post_id": "2119057286857634141",
+  "providers": [
+    {
+      "name": "Vercel AI Gateway（Humans& 模型页）",
+      "action_url": "https://vercel.com/ai-gateway/models/providers/humansand"
+    },
+    {
+      "name": "Vercel changelog",
+      "action_url": "https://vercel.com/changelog/humans-and-ampersand-now-available-on-ai-gateway"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "humansand/ampersand-v0.1",
+      "action_url": "https://vercel.com/ai-gateway/models/providers/humansand"
+    }
+  ],
+  "scenes": [
+    "chat"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "platform": "Vercel AI Gateway",
+  "claim_guide": [
+    {
+      "step": "打开注册或登录页",
+      "detail": "打开 Vercel 注册页。若已有 Vercel 账号，直接登录后去 AI Gateway",
+      "url": "https://vercel.com/signup"
+    },
+    {
+      "step": "登录或注册",
+      "detail": "若有 Google 登录可优先使用。2026-11-10 实测：注册/登录过程会发送邮箱验证码，需要到邮箱查收并填回页面后才能继续",
+      "note": "需要邮箱验证码"
+    },
+    {
+      "step": "打开 AI Gateway 密钥页",
+      "detail": "登录后进入 AI Gateway 的 API Keys 页面，点「Create key」或「Create API Key」。官方文档与 2026-11-10 实测一致：创建对话框可以设置过期时间和预算",
+      "url": "https://vercel.com/docs/ai-gateway/authentication-and-byok/api-keys"
+    },
+    {
+      "step": "设置过期与预算",
+      "detail": "过期时间可选 7d、30d、60d、90d、1y 或不过期。预算以美元计，最低 $1，还可选按日/周/月重置或累计不重置。建议选 7 天过期，并设较低预算（例如 $1）。团队还有每月赠送的 AI Gateway 免费额度（实测见到每月 $5，请以账单页当前显示为准）。密钥只显示一次，请立刻保存",
+      "note": "建议 7 天过期 + 较低预算（最低 $1）"
+    },
+    {
+      "step": "选用 Ampersand",
+      "detail": "在 AI Gateway 模型页或 changelog 确认 Humans& Ampersand 仍为免费，再在请求里填对应模型 ID",
+      "url": "https://vercel.com/changelog/humans-and-ampersand-now-available-on-ai-gateway"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "用环境变量 AI_GATEWAY_API_KEY（或官方文档指定的变量名）发一条最小请求。同时在密钥列表查看预算消耗是否开始计数"
+    }
+  ],
+  "auto_claim": {
+    "status": "success",
+    "note": "已创建 API key，有效期 7 天至 11/17 23:35，预算 $1，团队每月 $5 额度",
+    "at": "2026-11-10"
+  },
+  "claim_steps": [
+    "如何领取：登录 Vercel → AI Gateway 创建 API Key（模型页“Get API key”）→ 用 OpenAI 兼容接口或 AI SDK 调 humansand/ampersand-v0.1"
+  ]
+}

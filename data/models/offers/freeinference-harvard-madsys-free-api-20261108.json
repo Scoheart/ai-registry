@@ -1,0 +1,65 @@
+{
+  "id": "freeinference-harvard-madsys-free-api-20261108",
+  "title": "FreeInference（哈佛 MadSys）：免费 LLM API，OpenAI/Anthropic 兼容，可接 Claude Code",
+  "model": "DeepSeek V4 Flash（1M）、Qwen3.6 35B（262K）、BGE-M3 嵌入等（以 /v1/models 为准）",
+  "type": "API",
+  "deadline": null,
+  "url": "https://x.com/Dr_ztc/status/2119354853516562485",
+  "summary": "哈佛 SEAS MadSys 实验室的免费推理服务，面向开源、科研和教育，免绑卡，提供 OpenAI 与 Anthropic 兼容接口，可直接接 Claude Code、Kilo、Hermes。harvard.edu 邮箱快速通道，其他邮箱据实测需人工审批，不一定能拿到 key；请求会被记录用于研究。配额与限速随算力动态调整，不保证可用；所有请求会被记录用于研究，勿传敏感数据。",
+  "source": "X @Dr_ztc；官网 freeinference.org、/v1/models、doc.freeinference.org 核实（Harvard SEAS · MadSys Lab）",
+  "collected_at": "2026-11-08T17:50:00+08:00",
+  "expired": false,
+  "providers": [
+    {
+      "name": "FreeInference 注册",
+      "action_url": "https://freeinference.org/signup"
+    },
+    {
+      "name": "FreeInference 文档",
+      "action_url": "https://doc.freeinference.org/"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "FreeInference 模型列表",
+      "action_url": "https://freeinference.org/v1/models"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "platform": "FreeInference",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "打开该平台的官网、控制台或文档中给出的注册页。可用的官方入口包括：FreeInference 注册：https://freeinference.org/signup。FreeInference 文档：https://doc.freeinference.org/",
+      "url": "https://freeinference.org/signup"
+    },
+    {
+      "step": "登录或注册",
+      "detail": "打开登录或注册页，优先点「Continue with Google / 使用 Google 登录」。没有谷歌按钮时，再用邮箱注册（推荐 Gmail），然后到邮箱查收验证邮件或验证码。不要勾选不必要的营销订阅。遇到手机验证、绑卡、实名或人机验证且无法继续时，请自行在该页完成，不要寻找绕过方法",
+      "url": "https://freeinference.org/signup"
+    },
+    {
+      "step": "领取额度或创建 API Key",
+      "detail": "如何领取：打开 freeinference.org/signup，勾选 4 项条款确认后用邮箱注册（免绑卡）。harvard.edu 邮箱走快速通道，其他邮箱需管理员人工审批，可能拿不到 key → 通过后在控制台一键创建 API Key → base_url 填 https://freeinference.org/v1。配额与限速随算力动态调整，不保证可用。所有请求会被记录用于研究，勿传敏感数据。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+    },
+    {
+      "step": "建议的密钥设置",
+      "detail": "能设过期时间就选大约一周，能设额度上限就设较低上限。若页面只有「永久」或没有限额选项，按实际界面创建，并尽快把密钥放到安全的地方，而不是聊天记录里"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "回到控制台查看免费额度、余额、模型列表或订单/密钥列表，确认对应项目已经出现。如果是 API，把密钥放到环境变量里，按官方文档发一条最小请求。能正常返回即表示领取成功"
+    }
+  ],
+  "claim_steps": [
+    "打开 freeinference.org/signup，勾选 4 项条款确认后用邮箱注册",
+    "harvard.edu 邮箱走快速通道，其他邮箱需管理员人工审批，可能拿不到 key → 通过后在控制台一键创建 API Key → base_url 填 https://freeinference.org/v1。"
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "kadegate-5usd-signup-credits-and-free-models-20261202",
+  "title": "Kadegate：新账号送 $5 credits，官方写免绑卡；另有标注 :free 模型单价 $0",
+  "platform": "Kadegate",
+  "product": "Kadegate API",
+  "model": "标注免费目录以官方定价/文档为准（本轮可见 google/gemma-4-26b-a4b-it:free、google/gemma-4-31b-it:free）；$5 额度可用于定价表中的按量模型",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://kadegate.com/pricing",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验 Kadegate 官方定价页 https://kadegate.com/pricing 与官方文档 https://kadegate.com/docs 。",
+  "summary": "Kadegate 提供官方托管的 OpenAI 兼容 API，可直接调用，不必自行部署。官方定价页写明：Every new account starts with $5 in free credits；Start free 卡片写 Free on signup — no card required。这 $5 是按量扣费注册额度，不是把付费模型单价标成免费。官方同时列出标注免费模型 google/gemma-4-26b-a4b-it:free 与 google/gemma-4-31b-it:free，输入/输出单价均为 $0。官方文档：注册后在控制台生成 Key，POST https://kadegate.com/api/v1/chat/completions，Authorization: Bearer（文档示例 Key 前缀为 uai_）。官方文档还写：余额用尽时返回 402 Payment Required，code 为 insufficient_credits；定价页 FAQ 写 When your balance runs out, requests are paused until you top up。官方写额度不会过期。注册：https://kadegate.com/register 。不要把文档示例里不带 :free 的付费 id（如 google/gemma-4-26b-a4b-it）当成单价免费。本条为一条伞型，不按 :free 模型拆条。不要为续用去充值，除非你自己决定付费。",
+  "free_terms": "入口：https://kadegate.com/pricing 。在 https://kadegate.com/register 注册（官方写免绑卡、新账号送 $5 credits），到控制台创建 API Key。调用 POST https://kadegate.com/api/v1/chat/completions，Authorization: Bearer。限额：$5 按量扣费；标注 :free 模型官方单价 $0。余额用尽返回 402 insufficient_credits。若注册或创建 Key 时被要求绑卡或打开自动续费，请停止。",
+  "claim_steps": [
+    "打开 https://kadegate.com/pricing 确认仍写新账号 $5 in free credits，并且仍写 Free on signup — no card required",
+    "在 https://kadegate.com/register 注册，到控制台生成 API Key；若流程要求绑卡或自动充值，立即停止",
+    "把请求发到 POST https://kadegate.com/api/v1/chat/completions，Authorization: Bearer。单价免费请用官方标注的 :free id；文档示例中的 google/gemma-4-26b-a4b-it（无 :free）是按量扣费模型，走 $5 额度",
+    "$5 是按量扣费注册额度，不是把付费模型标成单价免费。官方写额度不过期。余额用尽返回 402。不要为续用去充值，除非你自己决定付费"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方定价页",
+      "detail": "确认仍写新账号送 $5 credits、免绑卡，并仍列出标注 :free 模型单价 $0。$5 是按量扣费额度，不是单价免费。",
+      "url": "https://kadegate.com/pricing"
+    },
+    {
+      "step": "注册并创建 Key",
+      "detail": "在 kadegate.com/register 注册，到控制台创建密钥。官方写不必绑卡即可开始。",
+      "url": "https://kadegate.com/register",
+      "note": "若出现绑卡或自动充值，不要继续。"
+    },
+    {
+      "step": "按官方接口调用",
+      "detail": "POST https://kadegate.com/api/v1/chat/completions，Authorization: Bearer。免费单价请用官方 :free id。",
+      "url": "https://kadegate.com/docs"
+    },
+    {
+      "step": "注意额度与边界",
+      "detail": "余额用尽返回 402 Payment Required（insufficient_credits）。不要把不带 :free 的付费 id 当成单价免费。不要为续用去充值，除非你自己决定付费。",
+      "url": "https://kadegate.com/docs"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Kadegate 定价",
+      "action_url": "https://kadegate.com/pricing"
+    },
+    {
+      "name": "Kadegate 注册",
+      "action_url": "https://kadegate.com/register"
+    },
+    {
+      "name": "Kadegate 文档",
+      "action_url": "https://kadegate.com/docs"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "google/gemma-4-26b-a4b-it:free",
+      "action_url": "https://kadegate.com/pricing"
+    },
+    {
+      "name": "google/gemma-4-31b-it:free",
+      "action_url": "https://kadegate.com/pricing"
+    }
+  ],
+  "scenes": [
+    "chat"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方写新账号送 $5 credits 且免绑卡，并有标注 :free 模型；登录/注册需要本人在场，本轮不能代填凭据，也未代注册。不要为续用去充值。",
+    "at": "2026-12-02T04:31:20+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T04:31:20+08:00"
+}

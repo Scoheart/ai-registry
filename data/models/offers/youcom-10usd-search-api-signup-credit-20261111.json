@@ -1,0 +1,58 @@
+{
+  "agents": [],
+  "models": [],
+  "providers": [
+    {
+      "name": "You.com 定价页",
+      "action_url": "https://you.com/pricing"
+    }
+  ],
+  "scenes": [
+    "search",
+    "agent"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "expired": false,
+  "collected_at": "2026-11-11T02:06:00+08:00",
+  "auto_claim": {
+    "status": "success",
+    "note": "2026-11-11 已用 Google 注册，$10 搜索额度到账并已建 key。官方现写验证后再加 $90；本轮未再登录核验是否已完成验证，也不重复注册。不要打开 Auto Top-Up。",
+    "at": "2026-11-11T02:22:00+08:00"
+  },
+  "id": "youcom-10usd-search-api-signup-credit-20261111",
+  "title": "You.com：新账号注册送 $10 API credit，完成验证再加 $90，官方写免绑卡",
+  "platform": "You.com",
+  "product": "You.com Web Search API",
+  "model": "You.com Web Search / Contents / Research API",
+  "type": "API",
+  "deadline": "",
+  "url": "https://you.com/docs/administration/billing",
+  "source": "you.com 官方 Billing 与 Quickstart 文档（并据 X 上的报道提请复核）",
+  "summary": "据 You.com 官方 Billing 与 Quickstart 文档本轮核验：New accounts get $10 in free API credit at signup, plus $90 more when you verify your account. No credit card required。商业定价页仍多处写 $100 free credit to get started，Web Search API 为每 1,000 次调用 $5.00。无需 API key 的 MCP 免费档每天 100 次查询仍在，另有单独条目。官方账单页介绍了加卡后的 Auto Top-Up，但领取注册赠额官方写免绑卡，不要打开自动充值。社区称 credits 有效期 60 天，官方 Billing 可见全文中未出现用于赠额的到期说明，不能写成官方有效期。「verify your account」的具体核验方式官网摘录未展开。2026-11-11 已用 Google 注册并确认 $10 搜索额度到账；本轮不把商业页 $100 当成另一笔可再领赠额，也不重复注册。",
+  "claim_steps": [
+    "打开 https://you.com/docs/administration/billing 和 https://you.com/docs/quickstart 核对当前赠额说明",
+    "若还没有账号，到 https://you.com/platform 创建账号并取 API key（不要绑卡，也不要打开 Auto Top-Up）",
+    "注册后查看 $10 是否到账；若要官方所说的额外 $90，再按官网完成账号验证，以控制台余额为准"
+  ],
+  "claim_guide": [
+    {
+      "step": "打开官方定价页",
+      "detail": "打开 You.com 定价页，在 Web Search API 一栏可看到「$10 free credit = 2,000 searches」，点 Get an API key 进入注册",
+      "url": "https://you.com/pricing"
+    },
+    {
+      "step": "注册开发者账号",
+      "detail": "按页面流程注册 You.com 账号。官方 FAQ 有「Do I need a credit card to start?」一项，第三方核验（perq.sh 11/10）显示注册即得 $10，免绑卡"
+    },
+    {
+      "step": "查看余额与验证",
+      "detail": "在控制台查看是否到账 $10。据 X 上的报道，完成账号验证后会再到账 $90（合计 $100），注册额度 60 天过期。这两点官方定价页没有写明，以控制台显示为准"
+    },
+    {
+      "step": "创建 Key 调用",
+      "detail": "在控制台创建 API Key，调用 Web Search（$5/1k）、Contents、Research 等接口。Research 系列更贵（$12–$500/1k），会很快用完额度"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "core-today-50-free-credits-daily-no-card-20261202",
+  "title": "Core.Today：官方免绑卡每日 50 免费积分（按量扣费额度，不是单价免费）",
+  "platform": "Core.Today",
+  "product": "Core.Today AI API",
+  "model": "以控制台可用模型为准（官方示例 black-forest-labs/flux-schnell；LLM 走 OpenAI 兼容基址，首页示例模型名为 gpt-5）",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://console.core.today/en/pricing",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验 Core.Today 官方定价页 https://console.core.today/en/pricing 、英文首页 https://console.core.today/en 、官方 Quickstart https://console.core.today/en/docs/quickstart 、官方 Errors & FAQ https://console.core.today/en/docs/errors 、注册页 https://console.core.today/en/sign-up ，以及 Getting Started/认证页 https://console.core.today/en/docs/getting-started 。后者当前正文为韩文，且与定价页的每日免费积分数量不一致，已在条目中如实记录。",
+  "summary": "Core.Today 提供官方托管的图像/视频预测接口与 OpenAI / Anthropic 兼容 LLM API，可直接调用，不必自行部署。官方英文定价页标题旁写 50 free credits daily, no card，并列出 50 free credits / day、₩0 monthly fee；定价 FAQ 写：Can I start for free? Yes. Without a card, you get 50 free credits on your first use each day. Free credits expire at the end of the following month. 另一条 FAQ：Purchased credits do not expire. Only the free daily credits expire at the end of the following month. 官方英文首页写 Free credits every day · No credit card required，FAQ 写 Yes. Free credits top up daily after sign-up. Test every model without registering a credit card. Quickstart 写 You need a Core.Today account (free signup)，以及 50 credits are automatically granted on signup。这是按量扣费额度，不是单价免费：官方写 Every model call deducts credits，各模型积分价公开。官方换算 ₩1 ≈ 1 credit。图像/视频基址为 https://api.core.today/v1（POST /predictions，示例模型 black-forest-labs/flux-schnell；首页/注册页写 FLUX.1 Schnell 为 7 credits），LLM OpenAI 兼容基址为 https://api.core.today/llm/openai/v1，Anthropic 兼容基址为 https://api.core.today/llm/anthropic/v1。Key 以 cdt_ 开头，官方推荐 X-API-Key，也可用 Authorization: Bearer。注册：https://console.core.today/en/sign-up 。官方 Errors & FAQ：团队积分不足返回 402 insufficient_credits（The team is out of credits. Top up.），LLM 网关余额拒绝也可能是 402 payment_required，应同样视为积分不足；限流返回 429，以 Retry-After 与 error.code 为准，数字限额未写死。冲突须如实记录：同站 https://console.core.today/en/docs/getting-started 当前正文为韩文认证说明，写「매일 1 크레딧 자동 충전 (UTC 자정)」；Best Practices 也仍写「매일 무료 1 크레딧 활용」，并把 FLUX Schnell 标成 1 credit，与当前定价/首页的 7 credits 不一致，这些文档段落可能过时。请以控制台实际到账和定价页为准，若账号里只显示每日 1 积分，不要按 50 来规划。不要把 $6.99 起的积分包、存储包或企业套餐写成新条。官方未公布这条每日免费积分的结束日期。",
+  "free_terms": "入口：https://console.core.today/en/pricing 。在 https://console.core.today/en/sign-up 注册（官方写 No credit card required，定价 FAQ 写 Without a card, you get 50 free credits on your first use each day），到控制台创建以 cdt_ 开头的 API Key。图像/视频调用 https://api.core.today/v1/predictions ，LLM 调用 https://api.core.today/llm/openai/v1 。这是按量扣费额度，不是单价免费；官方定价写每日 50 免费积分，免费积分在次月结束时过期。若注册或创建 Key 时被要求绑卡或打开自动续费，请停止。不要为领取每日免费积分去购买积分包。官方 Getting Started 韩文段仍写每日 1 积分，请以控制台实际到账为准。",
+  "claim_steps": [
+    "打开 https://console.core.today/en/pricing ，确认仍写 50 free credits daily, no card，以及 Without a card, you get 50 free credits on your first use each day",
+    "在 https://console.core.today/en/sign-up 注册并到控制台创建 API Key（以 cdt_ 开头，只显示一次）。官方写不必注册信用卡。若流程要求绑卡或打开自动续费，立即停止。注册后核对控制台实际到账的免费积分数量，不要想当然按 50 规划",
+    "图像/视频请求发到 https://api.core.today/v1/predictions ，官方示例模型为 black-forest-labs/flux-schnell（当前首页标价 7 credits），请求头用 X-API-Key 或 Authorization: Bearer。LLM 把 OpenAI SDK 的 base_url 设为 https://api.core.today/llm/openai/v1 。积分按次扣除，不是单价免费",
+    "积分用尽返回 402 insufficient_credits 或 402 payment_required；限流返回 429。免费积分官方写在次月结束时过期。不要为继续调用去购买 $6.99 起的积分包，除非你自己决定付费。若控制台只显示每日 1 积分，以控制台为准"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方定价",
+      "detail": "确认仍写 50 free credits daily, no card，以及无卡时每天首次使用可得 50 免费积分；免费积分在次月结束时过期。这是按量扣费额度，不是单价免费。",
+      "url": "https://console.core.today/en/pricing"
+    },
+    {
+      "step": "注册并创建 Key",
+      "detail": "官方写 Free credits every day · No credit card required。在控制台创建 cdt_ Key，完整 Key 只显示一次。注册后请核对实际到账数量。",
+      "url": "https://console.core.today/en/sign-up",
+      "note": "若出现绑卡或自动充值，不要继续。不要为领取每日免费积分去买积分包。Getting Started 韩文段仍写每日 1 积分，以控制台为准。"
+    },
+    {
+      "step": "按官方接口调用",
+      "detail": "图像/视频基址 https://api.core.today/v1 ，示例模型 black-forest-labs/flux-schnell。LLM OpenAI 兼容基址 https://api.core.today/llm/openai/v1 。认证用 X-API-Key 或 Bearer。",
+      "url": "https://console.core.today/en/docs/quickstart"
+    },
+    {
+      "step": "注意用尽行为与文档冲突",
+      "detail": "积分不足返回 402 insufficient_credits 或 402 payment_required；限流返回 429。官方 Getting Started 韩文段写每日 1 积分（UTC 午夜），与定价页 50 不一致，请以控制台实际到账为准。",
+      "url": "https://console.core.today/en/docs/errors"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Core.Today 定价页",
+      "action_url": "https://console.core.today/en/pricing"
+    },
+    {
+      "name": "Core.Today 注册",
+      "action_url": "https://console.core.today/en/sign-up"
+    },
+    {
+      "name": "Core.Today Quickstart",
+      "action_url": "https://console.core.today/en/docs/quickstart"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "black-forest-labs/flux-schnell",
+      "action_url": "https://console.core.today/en/docs/quickstart"
+    },
+    {
+      "name": "LLM 目录以控制台为准（首页示例 gpt-5）",
+      "action_url": "https://console.core.today/en/docs/llm"
+    }
+  ],
+  "scenes": [
+    "api",
+    "chat"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方写免绑卡、每日免费积分可自助注册并创建 Key；登录/注册需要本人在场，本轮不能代填凭据，也未代注册。请在控制台核对实际到账数量（定价页写 50，Getting Started 韩文段写 1）。不要为领取每日免费积分去绑卡或购买积分包。",
+    "at": "2026-12-02T05:22:00+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T05:22:00+08:00"
+}

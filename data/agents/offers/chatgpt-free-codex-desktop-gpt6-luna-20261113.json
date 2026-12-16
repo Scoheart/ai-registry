@@ -1,0 +1,71 @@
+{
+  "id": "chatgpt-free-codex-desktop-gpt6-luna-20261113",
+  "title": "ChatGPT 免费版也能用 Codex：桌面 App 里免费跑 GPT-6 Luna（有限额度，逐步开放）",
+  "platform": "OpenAI",
+  "product": "OpenAI Codex",
+  "model": "GPT-6 Luna",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://developers.openai.com/codex/pricing",
+  "source": "OpenAI Codex 官方定价页（developers.openai.com/codex/pricing）、OpenAI 帮助中心《Using Codex with your ChatGPT plan》；据 X 上的报道（2026-11-12）",
+  "summary": "据 OpenAI Codex 官方定价页，Codex 现已包含在 ChatGPT 免费版（0 美元/月）中：免费用户可以在 ChatGPT 桌面 App 的 Codex 模式里用 GPT-6 Luna（标准速度）做快速编码任务，按地区和账号逐步开放。OpenAI 帮助中心也写明 Codex 覆盖包括 Free 和 Go 在内的所有 ChatGPT 套餐。限制：官方没有公布免费版的具体消息条数，只说是有限的试用额度，用完后需等待重置或升级；免费版不含 Codex Cloud、网页版 Codex、CLI 和 IDE 插件（这些从 Plus 起提供），也不含 Codex 内生图。门槛：需要 ChatGPT 账号和桌面 App，部分用户首次使用时会被要求验证手机号。无截止日期。",
+  "claim_steps": [
+    "下载并安装 ChatGPT 桌面 App，用免费 ChatGPT 账号登录",
+    "在 App 里切到 Codex 模式，打开本地项目目录",
+    "模型用 GPT-6 Luna 做小型编码任务；看不到入口说明还没推送到你的账号"
+  ],
+  "claim_guide": [
+    {
+      "step": "安装桌面 App",
+      "detail": "下载 ChatGPT 桌面 App（macOS / Windows）并用免费账号登录",
+      "url": "https://chatgpt.com/download",
+      "note": "免费版只能在桌面 App 里用 Codex，网页版、CLI、IDE 插件需 Plus"
+    },
+    {
+      "step": "进入 Codex 模式",
+      "detail": "在桌面 App 里切到 Codex 模式，选择要处理的本地项目文件夹",
+      "url": "https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan",
+      "note": "若被要求验证手机号，按提示完成"
+    },
+    {
+      "step": "选模型开始",
+      "detail": "模型使用 GPT-6 Luna（标准速度），描述要做的小改动或问题",
+      "url": "https://developers.openai.com/codex/pricing",
+      "note": "逐步开放，暂时看不到属正常"
+    },
+    {
+      "step": "留意额度",
+      "detail": "用完免费额度会提示等待重置时间或升级；可在设置里查看用量",
+      "note": "官方未公布免费消息条数"
+    }
+  ],
+  "providers": [],
+  "agents": [
+    {
+      "name": "Codex（ChatGPT 桌面 App）",
+      "action_url": "https://chatgpt.com/download"
+    }
+  ],
+  "models": [
+    {
+      "name": "GPT-6 Luna",
+      "action_url": "https://developers.openai.com/codex/pricing"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "agent"
+  ],
+  "barriers": [
+    "need_client",
+    "need_signup"
+  ],
+  "category": "agents",
+  "collected_at": "2026-11-13T04:30:00+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "需在 ChatGPT 桌面 App 里用你的 OpenAI 账号切到 Codex，功能逐步开放，部分账号要验证手机号，没有 API Key 可建。",
+    "at": "2026-11-13T04:20:00+08:00"
+  }
+}

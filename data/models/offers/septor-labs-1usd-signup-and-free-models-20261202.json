@@ -1,0 +1,83 @@
+{
+  "id": "septor-labs-1usd-signup-and-free-models-20261202",
+  "title": "Septor Labs：新账号送 $1 额度（90 天）且免绑卡，另有标注免费模型每日额度",
+  "platform": "Septor Labs",
+  "product": "Septor Labs API",
+  "model": "标注免费目录以 https://septorlabs.com/models 为准（本轮可见 command-a-plus-free、deepseek-v4-flash-free 等；也可试官方 auto）",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://septorlabs.com/docs/pricing",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验 Septor Labs 官方定价文档 https://septorlabs.com/docs/pricing 、官方 pricing.md https://septorlabs.com/pricing.md 、官方 Quickstart https://septorlabs.com/docs/quickstart 、官方鉴权 https://septorlabs.com/docs/authentication 、官方错误码 https://septorlabs.com/docs/rate-limits 、官方 llms.txt，以及官方模型目录 https://septorlabs.com/models 。",
+  "summary": "Septor Labs 提供官方托管的 OpenAI 兼容 API，可直接调用，不必自行部署。官方定价文档与 pricing.md 写明：Signup: $1 free credits, no card（赠额批次默认 90 天有效）；另有标注免费模型目录，每日 50 次请求与 250K tokens，以及 1 条 pipeline。$1 注册额度按量扣费（官方 1 credit = $1），不是把付费模型单价标成免费；标注免费目录才是单价免费，但受每日上限约束。官方基址：HTTP 客户端用 https://api.septorlabs.com/v1 ，OpenAI SDK 用 https://api.septorlabs.com ；Authorization: Bearer，Key 以 sk- 开头。在 https://septorlabs.com/register 注册。Quickstart 示例曾用 deepseek-v4-flash 与 auto；本轮目录里免费模型 id 带 -free 后缀（如 command-a-plus-free、deepseek-v4-flash-free），不要把去掉 -free 的付费 id 当成免费档。官方错误码：余额或预算不足返回 402 Payment required；限速返回 429。官方还写首次自行购买 $10 PAYG 后免费模型可提到每天 200 次，即使余额回到 $0——不要为提高免费限速去充值，除非你自己决定付费。本条不含按秒计费的 Hosted/Managed Agents（官方写额度空则 fail-closed），也不要把付费套餐额度当成这条免费档。",
+  "free_terms": "入口：https://septorlabs.com/docs/pricing 。在 https://septorlabs.com/register 注册并创建以 sk- 开头的 Key，官方写 $1 注册额度免绑卡（默认 90 天）。调用 https://api.septorlabs.com/v1 ，例如 POST /chat/completions，Authorization: Bearer。限额：标注免费模型本轮官方为每天 50 次 / 250K tokens；付费模型走 $1 按量扣费额度，用尽返回 402。免费模型 id 以官方目录标注为准。若注册或创建 Key 时被要求绑卡或打开自动续费，请停止。",
+  "claim_steps": [
+    "打开 https://septorlabs.com/docs/pricing 或 https://septorlabs.com/pricing.md ，确认仍写 Signup: $1 free credits, no card，以及标注免费模型的每日额度",
+    "在 https://septorlabs.com/register 注册，到控制台创建以 sk- 开头的 API Key；若流程要求绑卡或自动充值，立即停止",
+    "把 OpenAI 兼容请求发到 https://api.septorlabs.com/v1 （SDK 基址可为 https://api.septorlabs.com ），Authorization: Bearer。免费模型请用官方目录里带 -free 或标明 Free 的 id，或官方 auto；不要把 deepseek-v4-flash 等去掉 -free 的付费 id 当成免费档",
+    "$1 是按量扣费注册额度（默认 90 天），不是单价免费。标注免费模型超限会 429，付费模型余额不足会 402。不要为把免费模型提到每天 200 次去购买 $10，除非你自己决定付费"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方定价",
+      "detail": "确认仍写 $1 注册额度、免绑卡、默认 90 天，以及标注免费模型每日 50 次 / 250K tokens。",
+      "url": "https://septorlabs.com/docs/pricing"
+    },
+    {
+      "step": "注册并创建 Key",
+      "detail": "在 septorlabs.com 注册并创建以 sk- 开头的密钥。官方写不必绑卡即可获得 $1 赠额。",
+      "url": "https://septorlabs.com/register",
+      "note": "若出现绑卡或自动充值，不要继续。"
+    },
+    {
+      "step": "按官方接口调用",
+      "detail": "HTTP 基址 https://api.septorlabs.com/v1 ，Authorization: Bearer。免费模型 id 以 https://septorlabs.com/models 的标注免费目录为准。",
+      "url": "https://septorlabs.com/docs/quickstart"
+    },
+    {
+      "step": "注意额度与边界",
+      "detail": "付费调用余额不足返回 402。不要为提高免费模型每日上限去充值 $10，除非你自己决定付费。本条不含按秒计费的 Agents。",
+      "url": "https://septorlabs.com/docs/rate-limits"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Septor Labs 定价",
+      "action_url": "https://septorlabs.com/docs/pricing"
+    },
+    {
+      "name": "Septor Labs 注册",
+      "action_url": "https://septorlabs.com/register"
+    },
+    {
+      "name": "Septor Labs Quickstart",
+      "action_url": "https://septorlabs.com/docs/quickstart"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "command-a-plus-free",
+      "action_url": "https://septorlabs.com/models/command-a-plus-free"
+    },
+    {
+      "name": "GET/浏览官方免费目录",
+      "action_url": "https://septorlabs.com/models"
+    }
+  ],
+  "scenes": [
+    "chat"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方写新账号送 $1 额度且免绑卡，并有标注免费模型每日额度；登录/注册需要本人在场，本轮不能代填凭据，也未代注册。不要为提高免费限速去充值。",
+    "at": "2026-12-02T04:21:20+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T04:21:20+08:00"
+}

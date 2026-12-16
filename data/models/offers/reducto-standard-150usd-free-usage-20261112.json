@@ -1,0 +1,59 @@
+{
+  "id": "reducto-standard-150usd-free-usage-20261112",
+  "title": "Reducto Standard：文档解析/抽取 API 含一次性 $150 免费用量",
+  "platform": "Reducto",
+  "product": "Reducto Standard",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://reducto.ai/pricing",
+  "source": "Reducto",
+  "summary": "据 Reducto 官方定价页，Standard 按量套餐面向早期团队，包含一次性 150 美元免费用量，用完后按标准单价计费（定价页示例：r-1 mini Parse 每 1000 页 1 美元、r-1 Parse 每 1000 页 10 美元、Extract 每 1000 页 20 美元，以当时标价为准）。这是文档解析与抽取 API（Parse、Extract、Edit、Split 等，支持 30 多种文件类型），不是通用大模型对话网关。官方未写这笔免费额度的截止日期，定价页也未写领取时是否必须先绑卡。另有面向早期团队的 Startup Program，需融资低于 1500 万美元、年收入低于 300 万美元、员工少于 50 人，额外赠额未在定价页写死。",
+  "claim_steps": [
+    "打开 https://reducto.ai/pricing ，点 Try for free 或前往 https://studio.reducto.ai/auth 注册/登录",
+    "按页面选择 Standard 按量档，完成注册后在控制台查看 150 美元免费用量是否到账",
+    "在 Studio 或 API 设置里创建密钥；若弹出绑卡或付款页就停下，不要为领取免费额度去付费"
+  ],
+  "claim_guide": [
+    {
+      "step": "打开定价页或注册入口",
+      "detail": "访问官方定价页，或直接打开 Studio 登录/注册页",
+      "url": "https://studio.reducto.ai/auth",
+      "note": "定价页入口为 https://reducto.ai/pricing"
+    },
+    {
+      "step": "注册或登录",
+      "detail": "按页面提示注册或登录，优先看是否支持 Google 登录。不要勾选营销订阅"
+    },
+    {
+      "step": "确认 Standard 免费用量",
+      "detail": "进入控制台或用量页，确认 Standard 档的 150 美元免费用量已到账。若要求先绑卡或选择付费套餐，先停下来核对，不要为这条去开通付费",
+      "url": "https://studio.reducto.ai/"
+    },
+    {
+      "step": "创建 API 密钥",
+      "detail": "在 Studio 或 API 设置里创建密钥，自行保存，不要发到聊天或网页里。按官方文档调用 Parse / Extract 等接口"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Reducto",
+      "action_url": "https://studio.reducto.ai/auth"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "document"
+  ],
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-12T20:17:00+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "需要在 studio.reducto.ai 注册。本轮无法代填登录或完成需本人确认的授权，请你自行打开注册页领取 Standard 的 150 美元免费用量；若弹出绑卡或付款就停下。",
+    "at": "2026-11-12T20:17:00+08:00"
+  }
+}

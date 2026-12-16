@@ -1,0 +1,73 @@
+{
+  "id": "cline-solar-mini4-free-20261010",
+  "title": "Cline：Upstage Solar Mini 4 限时免费（cline-free/solar-mini4）",
+  "model": "Solar Mini 4",
+  "type": "限时",
+  "deadline": null,
+  "url": "https://x.com/cline/status/2108630302381994318",
+  "summary": "Cline 官方宣布：韩国 Upstage 的 Solar Mini 4 现可在 Cline 里免费用。用法：登录 Cline 账号，API Provider 选 Cline（usage-billing），在模型列表找标 FREE 的 Solar Mini 4，或直接选 cline-free/solar-mini4；轮换限时额度，仅 IDE/CLI；35B MoE（约 3B 激活）、约 524K 上下文、偏 agent/编码场景；仅 IDE 扩展与 CLI 可用，不走 Cline API；额度用完需转 ClinePass / 按量计费 / 自备 Key；免费名单会轮换，窗口期未公布。",
+  "source": "cline",
+  "collected_at": "2026-10-10T03:46:23+08:00",
+  "expired": false,
+  "source_post_id": "2108630302381994318",
+  "product": "Cline Free Models · Solar Mini 4",
+  "providers": [
+    {
+      "name": "Cline",
+      "action_url": "https://app.cline.bot"
+    },
+    {
+      "name": "Upstage Console",
+      "action_url": "https://console.upstage.ai/docs/models/solar-mini-4"
+    }
+  ],
+  "agents": [
+    {
+      "name": "Cline",
+      "action_url": "https://marketplace.visualstudio.com/items?itemName=saoudrizwan.claude-dev"
+    },
+    {
+      "name": "Cline CLI",
+      "action_url": "https://docs.cline.bot/"
+    }
+  ],
+  "models": [
+    {
+      "name": "Solar Mini 4 (cline-free/solar-mini4)",
+      "action_url": "https://docs.cline.bot/getting-started/free-models"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_client",
+    "need_key"
+  ],
+  "platform": "Cline / Kilo",
+  "claim_guide": [
+    {
+      "step": "打开官方站点或下载页",
+      "detail": "这一条主要在客户端、IDE 或插件内领取，而不是只在网页开 Key。可用的官方入口包括：Cline：https://app.cline.bot。Upstage Console：https://console.upstage.ai/docs/models/solar-mini-4。注册/登录入口：https://app.cline.bot/",
+      "url": "https://app.cline.bot"
+    },
+    {
+      "step": "安装应用",
+      "detail": "只从官方站点或条目给出的官方地址安装，避免第三方改装包。安装后打开应用"
+    },
+    {
+      "step": "在应用内登录",
+      "detail": "需要先安装对应的客户端、插件或 IDE。安装后在应用内登录：若有 Google 登录请优先使用，否则按应用支持的 GitHub / 邮箱方式登录",
+      "url": "https://app.cline.bot"
+    },
+    {
+      "step": "领取或启用免费额度",
+      "detail": "主要在客户端、IDE 或插件里领取，不只是网页开一个 Key。必须在 Cline/Kilo 客户端内使用，不是独立 API 注册。Cline 账号 + Provider=Cline 选 FREE 标签 Solar Mini 4。轮换限时额度，仅 IDE/CLI"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "在应用内对目标模型发一条短消息，或查看用量页出现了免费额度/次数，即表示领取成功。若完全没有 API Key 入口，就不必强行去找"
+    }
+  ]
+}

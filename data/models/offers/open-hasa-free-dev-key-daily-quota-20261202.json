@@ -1,0 +1,78 @@
+{
+  "id": "open-hasa-free-dev-key-daily-quota-20261202",
+  "title": "Open AI Service Hub（GITC）：官方免费开发键 sk-dev-*（每日成功调用 500 次等，邮件认证后发放）",
+  "platform": "Open AI Service Hub",
+  "product": "Open AI Service Hub 开发键（sk-dev-*）",
+  "model": "以官方目录为准（本轮官方 GET https://open.hasa.re.kr/v1/models 列出 LTX-2、qwen3-coder、llama-3.3-70b、exaone-4.0-32b 等托管模型；利用案内示例亦为 qwen3-coder、llama-3.3-70b、exaone-4.0-32b）。同一套免费开发键限额覆盖官方目录，不按模型拆条。",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://open.hasa.re.kr/guide",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验官方利用案内 https://open.hasa.re.kr/guide 、官方开发者中心 https://open.hasa.re.kr/docs 、官方注册页 https://open.hasa.re.kr/signup 、官方首页 https://open.hasa.re.kr/ ，以及官方模型目录 GET https://open.hasa.re.kr/v1/models 。不要把机构实证键、运营键或「导入预定」的月定额运营付费写成新条。本轮未代注册或代发开发键。",
+  "summary": "Open AI Service Hub 是庆北 IT 融合产业技术院（GITC）运营的公共托管模型平台，提供 OpenAI 兼容接口，可直接调用，不必自行部署。官方利用案内写：누구나 무료로 AI를 체험·개발할 수 있고，실서비스를 운영할 때는 월 정액으로 CPU·GPU 인프라를 이용할 수 있습니다。免费开发档面向市民、学生、个人开发者与企业 PoC：가입 후 발급(sk-dev-*)；官方限制为 키별 하루 성공 호출 500건(임베딩·리랭크 10,000건)，以及日 tokens、RPM、并发上限；官方开发键管理页还写계정당 활성 개발키 최대 1개(추가 불가)；대고객 실서비스에는 사용 불가。对照表写明开发键 RPM 10、并发 1、日 tokens 2천만、日成功事务 500（嵌入/重排 10,000）；성공(2xx)만 키별로 세고 KST 자정에 초기화합니다。官方注册页写个人可 개발키로 바로 시작、가입·인증 후 즉시 이용。官方开发者中心写 OpenAI 호환 API，第一步是「Base URL만 바꿔 OpenAI SDK로 호출」，并在利用案内示例中给出 Base URL: https://open.hasa.re.kr/v1 ，模型从 /v1/models 选取。本轮官方目录接口返回 object=list 的托管模型列表。官方写베타 기간에는 포털 내 결제(PG)가 없습니다，运营月费与门户自助支付仍为 도입 예정；门户 Beta 标记还写정식 유료 서비스 전 베타입니다. 기능·한도가 바뀔 수 있습니다。不要把运营键或未来付费写成新条。官方未公布用尽时的 HTTP 状态码，本条不臆造 402 或 429。本轮未代注册。",
+  "free_terms": "入口：https://open.hasa.re.kr/guide 。在 https://open.hasa.re.kr/signup 以个人身份注册并完成邮箱认证后，到 https://open.hasa.re.kr/account/dev-keys 发放免费开发键 sk-dev-* 。调用基址为 https://open.hasa.re.kr/v1 ，OpenAI 兼容，模型名以 GET /v1/models 为准（官方案内示例包括 qwen3-coder、llama-3.3-70b、exaone-4.0-32b）。官方免费开发限额：每账户同时只能有 1 个有效开发键（不可再增发）；每键每天成功调用 500 次（嵌入/重排 10,000 次）、RPM 10、并发 1、日 tokens 2,000 万；只统计 2xx，按韩国标准时间午夜重置。门户仍处正式付费服务前的 Beta，官方写功能与限额可能调整。官方写该开发键不可用于面向客户的正式服务。官方写 Beta 期间门户内没有支付（PG），运营月费与自助支付仍为预定项。不要为领取开发键去提交运营申请或等待未来付费流程。官方未写用尽 HTTP 状态码，也未写截止日期，改则以利用案内为准。",
+  "claim_steps": [
+    "打开 https://open.hasa.re.kr/guide ，确认仍写「누구나 무료로 AI를 체험·개발할 수 있고」、免费开发键 sk-dev-* 及每日成功调用 500 次等限额",
+    "在 https://open.hasa.re.kr/signup 选择个人账号注册并完成邮箱认证；官方写가입·인증 후 즉시 이용。若流程要求绑卡或付款，立即停止。本轮不能代注册",
+    "到 https://open.hasa.re.kr/account/dev-keys 发放 sk-dev-* ，把请求发到 https://open.hasa.re.kr/v1 （例如 /v1/chat/completions），模型名从官方 GET /v1/models 选择；不要按单个模型拆成新条",
+    "官方限额为每账户同时只能有 1 个有效开发键；每键每天成功调用 500 次（嵌入/重排 10,000）、RPM 10、并发 1、日 tokens 2,000 万，2xx 才计数，KST 午夜重置。门户仍处 Beta，官方写功能与限额可能调整。不要把机构实证键、运营键或「导入预定」的月定额付费写成新条。官方未公布用尽 HTTP 状态码，也不要为提限去申请运营键，除非你自己决定走机构/运营路径"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方利用案内",
+      "detail": "确认仍写人人可免费体验与开发，以及免费开发键 sk-dev-* 的每日成功调用 500 次、RPM 10 等限额。开发键官方写不可用于面向客户的正式服务。",
+      "url": "https://open.hasa.re.kr/guide"
+    },
+    {
+      "step": "个人注册并完成邮箱认证",
+      "detail": "官方注册页写个人可用开发键立即开始，认证后即可使用。若出现绑卡或付款，不要继续。",
+      "url": "https://open.hasa.re.kr/signup",
+      "note": "本轮不能代注册。官方写 Beta 期间门户内没有支付（PG）。"
+    },
+    {
+      "step": "发放开发键并按官方基址调用",
+      "detail": "在开发键管理页发放 sk-dev-* 。基址 https://open.hasa.re.kr/v1 ，模型以官方 /v1/models 目录为准，不按模型拆条。",
+      "url": "https://open.hasa.re.kr/account/dev-keys"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Open AI Service Hub 利用案内",
+      "action_url": "https://open.hasa.re.kr/guide"
+    },
+    {
+      "name": "Open AI Service Hub 注册",
+      "action_url": "https://open.hasa.re.kr/signup"
+    },
+    {
+      "name": "Open AI Service Hub 开发键管理",
+      "action_url": "https://open.hasa.re.kr/account/dev-keys"
+    },
+    {
+      "name": "Open AI Service Hub 开发者中心",
+      "action_url": "https://open.hasa.re.kr/docs"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "官方目录 GET /v1/models（示例 qwen3-coder、llama-3.3-70b、exaone-4.0-32b）",
+      "action_url": "https://open.hasa.re.kr/v1/models"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方写个人注册并完成邮箱认证后可发放免费开发键 sk-dev-* 。登录/注册需要本人在场，本轮不能代填凭据，也未代注册。不要为领取该开发键去申请运营键或等待未来的门户付费流程。",
+    "at": "2026-12-02T07:13:00+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T07:13:00+08:00"
+}

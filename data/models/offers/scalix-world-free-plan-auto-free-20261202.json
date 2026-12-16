@@ -1,0 +1,79 @@
+{
+  "id": "scalix-world-free-plan-auto-free-20261202",
+  "title": "Scalix World：Free 档 $0，默认免费模型 scalix-auto/free，官方写免绑卡",
+  "platform": "Scalix World",
+  "product": "Scalix AI",
+  "model": "scalix-auto/free（官方默认免费档；省略 model 时即用此 id）",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://scalix.world/pricing",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验 Scalix World 官方定价页 https://scalix.world/pricing 、官方账单文档 https://docs.scalix.world/platform/billing 、官方 AI 文档 https://docs.scalix.world/ai 、官方 Quickstart https://docs.scalix.world/getting-started ，以及官方公开模型目录 GET https://api.scalix.world/v1/ai/public/models。",
+  "summary": "Scalix World 提供官方托管的 OpenAI 兼容 AI 推理 API，可直接调用，不必自行部署。本条只收录该托管推理接口，不含 Scalix Computers / Functions / 数据库等算力或平台服务，也不要把消费者向的 Chat Plus（Chat PWA）当成开发者 API。官方定价页：Free 档 $0，含 $1 trial credit、AI inference（free tier），并写 “No credit card required”“Start free with no card required.” FAQ 写明 Free 档含 $1（100 credits）试用额度，免绑卡。官方账单文档：免费默认档模型 id 为 scalix-auto/free，不从额度池扣费，在每个套餐都可用，请求省略 model 时即走它；第三方目录模型 scalix-gw/<vendor>/<model> 按 token 从额度池扣费（1 credit = 1 cent）。官方公开目录把 scalix-auto/free 描述为 “Always available at $0 — no credits or card required.” 调用示例为 POST https://api.scalix.world/v1/ai/chat/completions ，Authorization: Bearer（官方示例 Key 形如 scalix_sk_…；Quickstart 也写 Full Access Key 以 scalix_at_ 开头），在 console.scalix.world/org/keys 创建。另有官方说明：额度池耗尽时，付费模型停止服务，免费默认档继续可用。同一账单文档的 “When Credits Run Out” 总表却写 Free 档 “All services blocked. Upgrade to continue.” 两条官方表述并存，本条以更具体的 AI 段落与公开目录说明为准，把总表冲突如实记下：持续可用的是 scalix-auto/free，不要把 $1 一次性试用额度当成长期推理保证。公开目录里还有若干 scalix-gw/…:free 条目，但套餐表写明 Free / Chat Plus / Starter 的 AI 权益是 Free default tier，上游目录从 Pro 起；因此本条不把那些 :free 网关 id 算进 Free 档。$1 试用额度是按量扣费，不是单价免费。",
+  "free_terms": "入口：https://scalix.world/pricing 。在 https://console.scalix.world/auth/signup 注册，到 https://console.scalix.world/org/keys 创建 API Key（官方示例形如 scalix_sk_…，也可是 scalix_at_ 开头的 Full Access Key），官方写免绑卡。调用 POST https://api.scalix.world/v1/ai/chat/completions（OpenAI SDK 基址可视为 https://api.scalix.world/v1/ai ），模型填 scalix-auto/free，或省略 model。限额：scalix-auto/free 官方标 $0、不扣额度池；Free 档另含一次性 $1（100 credits）试用额度，用于按量扣费的池内服务。用尽额度池后，官方 AI 段落写付费模型停止、免费默认档继续可用；同一页总表又写 Free 档全部服务会被阻断，请以实际响应为准。若注册或创建 Key 时被要求绑卡或打开自动续费，请停止。",
+  "claim_steps": [
+    "打开 https://scalix.world/pricing 确认 Free 档仍为 $0、$1 trial credit、AI inference（free tier），并且仍写 No credit card required",
+    "在 https://console.scalix.world/auth/signup 注册，到 https://console.scalix.world/org/keys 创建 API Key（官方示例 scalix_sk_…，或 Full Access Key scalix_at_…）；若流程要求绑卡或自动充值，立即停止",
+    "把 OpenAI 兼容请求发到 POST https://api.scalix.world/v1/ai/chat/completions ，Authorization: Bearer，模型填 scalix-auto/free（也可省略 model）。不要把 Chat Plus 或 Computers/Functions 算进本条",
+    "scalix-auto/free 官方标 $0、不扣额度。$1 试用额度是按量扣费，不是单价免费。不要为开通上游目录去升级 Pro，除非你自己决定付费。改价以官方定价页与公开目录为准"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方定价页",
+      "detail": "确认 Free 档仍是 $0，含 $1 trial credit 与 AI inference（free tier），并且仍写免绑卡。本条只收托管 AI 推理，不含算力或 Chat Plus。",
+      "url": "https://scalix.world/pricing"
+    },
+    {
+      "step": "注册并创建 Key",
+      "detail": "在 console.scalix.world 注册，到 org/keys 创建以 scalix_sk_ 开头的 API Key。官方写不必绑卡。",
+      "url": "https://console.scalix.world/auth/signup",
+      "note": "若出现绑卡或自动充值，不要继续。"
+    },
+    {
+      "step": "按官方接口调用免费默认档",
+      "detail": "POST https://api.scalix.world/v1/ai/chat/completions ，Authorization: Bearer，模型填 scalix-auto/free。公开目录见 GET https://api.scalix.world/v1/ai/public/models。",
+      "url": "https://docs.scalix.world/ai"
+    },
+    {
+      "step": "注意额度与官方表述冲突",
+      "detail": "免费默认档官方写 $0、不扣额度，额度池空时仍可用。同一账单页总表写 Free 档额度用尽后全部服务阻断。不要把公开目录里的 scalix-gw/…:free 默认算进 Free 档。$1 是按量扣费试用额度。",
+      "url": "https://docs.scalix.world/platform/billing"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Scalix World 定价",
+      "action_url": "https://scalix.world/pricing"
+    },
+    {
+      "name": "Scalix World 注册",
+      "action_url": "https://console.scalix.world/auth/signup"
+    },
+    {
+      "name": "Scalix AI 文档",
+      "action_url": "https://docs.scalix.world/ai"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "scalix-auto/free",
+      "action_url": "https://docs.scalix.world/ai"
+    }
+  ],
+  "scenes": [
+    "chat"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方 Free 档可自助注册并创建 Key，官方写不必绑卡；登录/注册需要本人在场，本轮不能代填凭据，也未代注册。不要为开通上游目录去升级或绑卡。",
+    "at": "2026-12-02T03:52:20+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T03:52:20+08:00"
+}

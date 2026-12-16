@@ -1,0 +1,53 @@
+{
+  "id": "empero-kojo-free-chat-20261027",
+  "title": "Empero 新模型 Kojo 上线：网页免登录免费聊天（按小时限额，API 需付费/内测）",
+  "model": "Kojo",
+  "type": "模型",
+  "deadline": null,
+  "url": "https://x.com/EmperoAI/status/2114780086067220529",
+  "summary": "Empero AI 发布自家新模型 Kojo，官网 kojo.sh 可免费聊天，支持联网搜索、识图、生成网页/小游戏。点 Sign in 登录 Empero 账号可同步记录、每小时额度翻倍；额度按小时滚动，用满会提示多久后恢复；API Key 在 kojo.sh/platform 创建，但需付费套餐或按量付费（目前也仅对内测开放），免费档不含 API；OpenAI 兼容 API（api.kojo.sh/v1）的 Key 目前要付费套餐或按量付费，或仅限内测用户，API 不算免费。",
+  "source": "X @EmperoAI；官网 https://kojo.sh ；API 文档 https://kojo.sh/docs",
+  "collected_at": "2026-10-27T02:45:00+08:00",
+  "expired": false,
+  "source_post_id": "2114780086067220529",
+  "post_time_bj": "2026-10-27T02:03:57+08:00",
+  "product": "Kojo（Empero AI）",
+  "providers": [
+    {
+      "name": "Empero AI（Kojo）",
+      "action_url": "https://kojo.sh"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Kojo",
+      "action_url": "https://kojo.sh"
+    }
+  ],
+  "scenes": [
+    "chat"
+  ],
+  "barriers": [
+    "zero_signup"
+  ],
+  "platform": "Empero",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "这一条通常免注册、免 API Key，打开即可用。不要被社交媒体链接带到仿冒站，优先用下面的官方地址。可用的官方入口包括：Empero AI（Kojo）：https://kojo.sh。注册/登录入口：https://duck.ai/",
+      "url": "https://kojo.sh"
+    },
+    {
+      "step": "直接使用",
+      "detail": "如何领取：打开 kojo.sh 直接对话，不用注册不绑卡（聊天记录存在本浏览器）。点 Sign in 登录 Empero 账号可同步记录、每小时额度翻倍。额度按小时滚动，用满会提示多久后恢复。API Key 在 kojo.sh/platform 创建，但需付费套餐或按量付费（目前也仅对内测开放），免费档不含 API"
+    },
+    {
+      "step": "如需接入工具",
+      "detail": "若要把公开端点接到本地工具，只填写条目或官方文档里已经写明的 URL、请求头或模型名。不要把其他平台的密钥填进去。免 Key 的公共接口往往有排队、限流，且不稳定"
+    }
+  ],
+  "claim_steps": [
+    "打开 kojo.sh 直接对话，不用注册不绑卡（聊天记录存在本浏览器）"
+  ]
+}

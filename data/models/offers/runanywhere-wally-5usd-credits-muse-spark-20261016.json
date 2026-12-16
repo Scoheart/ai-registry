@@ -1,0 +1,89 @@
+{
+  "id": "runanywhere-wally-5usd-credits-muse-spark-20261016",
+  "title": "RunAnywhere Wally：注册送 $5 免费额度，Day-0 上线 Muse Spark Open（OpenAI 兼容）",
+  "model": "Muse Spark Open / GLM-5.3 Flash / DeepSeek V4.1 Flash / Qwen3.8-27B / MiMo-V2.6-Pro 等",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://runanywhere.ai",
+  "summary": "RunAnywhere（YC W26）托管推理栈 Wally 宣布 Muse Spark Open Day-0 上线，官方称约 370 tok/s。额度用完后按量计费；有效期官方未写死；之后按 token 预付费；OpenAI 兼容端点（inference.runanywhere.ai/v1），可用 wally CLI（wally account login / wally opencode --cloud）接入 OpenCode、Claude Code 等；控制台 console.runanywhere.ai；另有 onboard 技能；与已收录的 Meta Muse Spark 开放权重下载不同：此处为托管 API 免费试用额度。门槛：注册送 $5 免费额度，无需绑卡。",
+  "source": "x.com/@RunAnywhereAI/status/2110918058189717579 + runanywhere.ai / YC",
+  "collected_at": "2026-10-16T10:45:00+08:00",
+  "expired": false,
+  "source_post_id": "2110918058189717579",
+  "related_post_urls": [
+    "https://x.com/RunAnywhereAI/status/2110918058189717579",
+    "https://x.com/RunAnywhereAI/status/2110918069539450914",
+    "https://x.com/RunAnywhereAI/status/2110918072127410673"
+  ],
+  "product": "RunAnywhere Wally Cloud",
+  "providers": [
+    {
+      "name": "RunAnywhere / Wally",
+      "action_url": "https://runanywhere.ai"
+    },
+    {
+      "name": "Wally 控制台",
+      "action_url": "https://console.runanywhere.ai"
+    },
+    {
+      "name": "Wally Cloud Quickstart",
+      "action_url": "https://docs.runanywhere.ai/wally-cloud/quickstart"
+    }
+  ],
+  "agents": [
+    {
+      "name": "OpenCode（经 wally）",
+      "action_url": "https://runanywhere.ai/SKILL.md"
+    },
+    {
+      "name": "Claude Code（经 wally）",
+      "action_url": "https://runanywhere.ai/SKILL.md"
+    }
+  ],
+  "models": [
+    {
+      "name": "muse-spark（Wally）",
+      "action_url": "https://x.com/RunAnywhereAI/status/2110918058189717579"
+    },
+    {
+      "name": "模型目录（控制台）",
+      "action_url": "https://console.runanywhere.ai"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key",
+    "zero_signup"
+  ],
+  "platform": "RunAnywhere",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "打开该平台的官网、控制台或文档中给出的注册页。可用的官方入口包括：RunAnywhere / Wally：https://runanywhere.ai。Wally 控制台：https://console.runanywhere.ai。Wally Cloud Quickstart：https://docs.runanywhere.ai/wally-cloud/quickstart。注册/登录入口：https://runanywhere.ai/",
+      "url": "https://runanywhere.ai"
+    },
+    {
+      "step": "登录或注册",
+      "detail": "打开登录或注册页，优先点「Continue with Google / 使用 Google 登录」。没有谷歌按钮时，再用邮箱注册（推荐 Gmail），然后到邮箱查收验证邮件或验证码。不要勾选不必要的营销订阅。遇到手机验证、绑卡、实名或人机验证且无法继续时，请自行在该页完成，不要寻找绕过方法",
+      "url": "https://runanywhere.ai"
+    },
+    {
+      "step": "领取额度或创建 API Key",
+      "detail": "注册送 $5 免费额度，无需绑卡。额度用完后按量计费。有效期官方未写死。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+    },
+    {
+      "step": "建议的密钥设置",
+      "detail": "能设过期时间就选大约一周，能设额度上限就设较低上限。若页面只有「永久」或没有限额选项，按实际界面创建，并尽快把密钥放到安全的地方，而不是聊天记录里"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "回到控制台查看免费额度、余额、模型列表或订单/密钥列表，确认对应项目已经出现。如果是 API，把密钥放到环境变量里，按官方文档发一条最小请求。能正常返回即表示领取成功"
+    }
+  ],
+  "claim_steps": [
+    "相关链接 https://runanywhere.ai/SKILL.md"
+  ]
+}

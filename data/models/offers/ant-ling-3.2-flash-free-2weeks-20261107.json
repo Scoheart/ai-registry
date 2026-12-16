@@ -1,0 +1,85 @@
+{
+  "id": "ant-ling-3.2-flash-free-2weeks-20261107",
+  "title": "蚂蚁百灵 Ling-3.2-flash：官方平台限时免费至北京时间 2026-11-28 10:00，之后按原价计费",
+  "model": "Ling-3.2-flash",
+  "type": "限时",
+  "deadline": "2026-11-28T10:00:00+08:00",
+  "url": "https://maas.antdigital.com/docs/updates/ling-3-2-flash-free-ending",
+  "summary": "据蚂蚁百灵官方退出免费期公告核验（2026-11-29 北京）：Ling-3.2-flash 官方平台限时免费已于北京时间 2026 年 11 月 28 日 10:00 结束，其后按原价计费（输入 ¥2 / 百万 Token、输出 ¥6、缓存命中 ¥0.4），生效前发起的调用仍按免费期规则。本轮未见延期公告。公告提醒计费后须保证账户余额充足，实际费用以账单为准。需中国支付宝/账号；已开通代扣者到期后可能按量扣费，不要为续用去充值或新开代扣。这是蚂蚁官方平台的免费期，与此前已过期的 OpenRouter inclusionai/ling-3.2-flash:free 不是同一条线路。",
+  "source": "蚂蚁数科 DTMaaS 官方「Ling-3.2-flash 退出免费期公告」（署 2026-11-18）；原 X @shengliao8 线索仍保留在条目历史中",
+  "collected_at": "2026-11-07T19:45:00+08:00",
+  "expired": true,
+  "source_post_id": "2119032646684868979",
+  "providers": [
+    {
+      "name": "退出免费期公告",
+      "action_url": "https://maas.antdigital.com/docs/updates/ling-3-2-flash-free-ending"
+    },
+    {
+      "name": "Ant Ling 定价（限免说明）",
+      "action_url": "https://developer.ant-ling.com/zh-CN/docs/models/price/"
+    },
+    {
+      "name": "Ant Ling 准备工作/控制台",
+      "action_url": "https://developer.ant-ling.com/zh-CN/docs/getting-started/prerequisites/"
+    },
+    {
+      "name": "Ant Ling 对话页",
+      "action_url": "https://chat.ant-ling.com"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Ling-3.2-flash",
+      "action_url": "https://developer.ant-ling.com/zh-CN/docs/models/price/"
+    },
+    {
+      "name": "Ant Ling 官网",
+      "action_url": "https://www.ant-ling.com/"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat",
+    "image"
+  ],
+  "barriers": [
+    "need_key",
+    "cn_account"
+  ],
+  "platform": "蚂蚁百灵 Ant Ling",
+  "claim_guide": [
+    {
+      "step": "打开控制台",
+      "detail": "打开该国内平台的控制台或活动页。请使用官方域名，不要从来路不明的短链接登录。可用的官方入口包括：Ant Ling 定价（限免说明）：https://developer.ant-ling.com/zh-CN/docs/models/price/。Ant Ling 准备工作/控制台：https://developer.ant-ling.com/zh-CN/docs/getting-started/prerequisites/。Ant Ling 对话页：https://chat.ant-ling.com。注册/登录入口：https://developer.ant-ling.com/",
+      "url": "https://developer.ant-ling.com/zh-CN/docs/models/price/"
+    },
+    {
+      "step": "登录",
+      "detail": "按控制台提示填写本人信息，不要使用他人身份",
+      "url": "https://developer.ant-ling.com/zh-CN/docs/models/price/",
+      "note": "通常需要国内手机号"
+    },
+    {
+      "step": "创建 API Key（若需要接口）",
+      "detail": "领取成功后，如果要走 API，到控制台的密钥/API Key 管理页创建。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "在费用中心或额度页看到赠送余额/免费额度，或在体验中心成功调用目标模型。再用官方示例发一条最小 API 请求（如已建 Key）"
+    }
+  ],
+  "claim_steps": [
+    "①网页体验打开 https://chat.ant-ling.com 注册登录试聊",
+    "官方文档 https://developer.ant-ling.com/zh-CN/docs/getting-started/prerequisites/",
+    "官方文档 https://api.ant-ling.com/v1",
+    "②API：读 完成支付宝绑定与开通，控制台创建 Token，base，model=Ling-3.2-flash"
+  ],
+  "expired_at": "2026-11-20T00:21:30+08:00",
+  "expired_reason": "条目原按官方「上线前 2 周限时免费」推算截止为 2026-11-19 23:59 北京时间，现已过点。2026-11-20 核验时官方 changelog 仍只有 11/5 该表述，未见结束或延期公告，官方 API 是否已恢复原价未获独立确认。",
+  "updated_at": "2026-11-28T00:25:01+08:00",
+  "last_verified_at": "2026-11-28T00:25:01+08:00",
+  "unexpired_at": "2026-11-27T00:30:57+08:00",
+  "unexpired_reason": "官方公告写明免费期至北京时间 2026-11-28 10:00，此前按「上线前两周」推算 11/19 过期不准确。"
+}

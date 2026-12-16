@@ -1,0 +1,65 @@
+{
+  "id": "literouter-basic-free-models-20261202",
+  "title": "LiteRouter Basic：官方免绑卡永久免费档，可调用 :free 模型",
+  "platform": "LiteRouter",
+  "product": "LiteRouter API",
+  "model": "deepseek-flash:free 等官方 :free 模型（以目录为准）",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://literouter.com/",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验官方首页 https://literouter.com/ 与模型目录 https://literouter.com/models 。官方写 Sign up for free, no credit card required；The Basic plan is free with no time limit and no credit card required；Always free, forever；$0。Basic 档对部分免费模型写 ∞ requests/day，同时写 1 concurrent free model request、7s cooldown。官方说明免费模型本身不收费，但上下文限制为 5,000 input tokens，超长提示会被自动摘要。官方调用示例模型名为 deepseek-flash:free，base URL 为 https://api.literouter.com/v1 。本轮在官方 /models 页见到多个 :free 模型 id。账本此前没有 LiteRouter 条目。这是聚合网关的免费模型伞型，不要拆成几乎相同的单模型行。Basic 档另有 50 daily premium credits，那是付费模型的少量日额度，不要把 400+ premium 模型当成免费。",
+  "summary": "LiteRouter 是官方提供的托管聚合网关，可直接用 OpenAI 兼容接口调用，不必自行部署。官方首页本轮核验：Basic 计划 $0、永久免费、注册不需要信用卡。免费模型本身不收费；Basic 档对部分免费模型写每日请求不限，但同时有 1 路免费模型并发和 7 秒冷却。官方写免费模型输入上下文限制为 5,000 tokens，超长提示会被自动摘要。官方示例模型 id 为 deepseek-flash:free，endpoint 为 https://api.literouter.com/v1/chat/completions 。完整 :free 清单以 https://literouter.com/models 为准，不要自行给付费 id 加 :free。Basic 档另列 50 daily premium credits，只覆盖付费模型的少量额度，不是全部 premium 模型免费。官方未为 Basic 免费档公布结束日期。不要为使用 :free 模型去开通付费计划或绑卡。",
+  "free_terms": "入口：https://literouter.com/ ；注册后在控制台创建 API Key，调用 https://api.literouter.com/v1 ，模型名必须是官方目录中的 :free id（例如 deepseek-flash:free）。限额：官方 Basic 档对部分免费模型写每日请求不限，但 1 路并发、7 秒冷却；免费模型输入上限 5,000 tokens。门槛：注册账号，官方写不需要信用卡。截止：官方写 Basic 永久免费、无时限。若申请 Key 时被要求绑卡或自动扣费，请停止。",
+  "claim_steps": [
+    "打开 https://literouter.com/ ，确认 Basic 计划仍写 $0、Always free, forever、no credit card required",
+    "按官方说明注册并创建 API Key。若被要求绑卡或开通付费计划才能调用 :free 模型，立即停止",
+    "在 https://literouter.com/models 核对当前 :free 模型 id，调用 https://api.literouter.com/v1/chat/completions ，不要给付费模型名自行加 :free",
+    "注意官方 5,000 input tokens 限制、1 路并发和 7 秒冷却。不要把 Basic 档的 50 daily premium credits 理解成全部付费模型免费"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方免费档",
+      "detail": "确认 Basic 仍是 $0、永久免费、免绑卡，并阅读并发/冷却与 5,000 input tokens 限制。",
+      "url": "https://literouter.com/"
+    },
+    {
+      "step": "注册并创建 Key",
+      "detail": "按官网注册，在控制台创建 API Key。不要为调用 :free 模型去买付费计划。",
+      "url": "https://literouter.com/"
+    },
+    {
+      "step": "按官方 :free 模型名调用",
+      "detail": "base URL 为 https://api.literouter.com/v1 ，模型名从官方目录复制，例如 deepseek-flash:free。",
+      "url": "https://literouter.com/models"
+    }
+  ],
+  "providers": [
+    {
+      "name": "LiteRouter",
+      "action_url": "https://literouter.com/"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "deepseek-flash:free",
+      "action_url": "https://literouter.com/models"
+    }
+  ],
+  "scenes": [
+    "chat"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "需要本人在 LiteRouter 官网注册并创建 API Key，本轮不能代注册。官方 Basic 档写明免绑卡；若被要求绑卡或自动扣费，请停止。",
+    "at": "2026-12-02T02:18:24+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T02:18:24+08:00"
+}

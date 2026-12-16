@@ -1,0 +1,70 @@
+{
+  "id": "kilo-cline-nemotron35-super-vl-free-20261016",
+  "title": "Kilo / Cline：NVIDIA Nemotron 3.5 Super VL 限时免费（编码 Agent 内直接用）",
+  "model": "NVIDIA Nemotron 3.5 Super VL",
+  "type": "限时",
+  "deadline": null,
+  "url": "https://x.com/kilocode/status/2110792238456623109",
+  "summary": "Kilo 官方宣布 NVIDIA Nemotron 3.5 Super VL 已上线 Kilo，在 Kilo Desktop、CLI、VS Code 与 JetBrains 插件中均可使用，限时完全免费。Cline：官方称 available for free，具体期限未说明；Cline 官方同日也宣布该模型可在 Cline 中免费使用；模型为 120B 总参、12B 激活的开放权重多模态 MoE，能看截图、图表、文档和视频，官方称输出速度约为 Nemotron 3 Ultra 的 5 倍。官方未公布截止时间，Kilo：限时免费（未写截止日）。",
+  "source": "x.com/@kilocode/status/2110792238456623109",
+  "collected_at": "2026-10-16T02:50:00+08:00",
+  "expired": false,
+  "source_post_id": "2110792238456623109",
+  "related_post_urls": [
+    "https://x.com/cline/status/2110784104488980727"
+  ],
+  "product": "Nemotron 3.5 Super VL in Kilo / Cline",
+  "providers": [],
+  "agents": [
+    {
+      "name": "Kilo",
+      "action_url": "https://kilo.ai/install"
+    },
+    {
+      "name": "Cline",
+      "action_url": "https://cline.bot/install"
+    }
+  ],
+  "models": [
+    {
+      "name": "HF BF16 权重",
+      "action_url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16"
+    },
+    {
+      "name": "NVIDIA 技术博客",
+      "action_url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-super-vl-powers-specialized-agents-with-multimodal-reasoning/"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "image"
+  ],
+  "barriers": [
+    "need_client"
+  ],
+  "platform": "Cline / Kilo",
+  "claim_guide": [
+    {
+      "step": "打开官方站点或下载页",
+      "detail": "这一条主要在客户端、IDE 或插件内领取，而不是只在网页开 Key。可用的官方入口包括：注册/登录入口：https://app.cline.bot/",
+      "url": "https://app.cline.bot/"
+    },
+    {
+      "step": "安装应用",
+      "detail": "只从官方站点或条目给出的官方地址安装，避免第三方改装包。安装后打开应用"
+    },
+    {
+      "step": "在应用内登录",
+      "detail": "需要先安装对应的客户端、插件或 IDE。安装后在应用内登录：若有 Google 登录请优先使用，否则按应用支持的 GitHub / 邮箱方式登录",
+      "url": "https://app.cline.bot/"
+    },
+    {
+      "step": "领取或启用免费额度",
+      "detail": "主要在客户端、IDE 或插件里领取，不只是网页开一个 Key。必须在 Cline/Kilo 客户端内使用，不是独立 API 注册。Cline：官方称 available for free，具体期限未说明"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "在应用内对目标模型发一条短消息，或查看用量页出现了免费额度/次数，即表示领取成功。若完全没有 API Key 入口，就不必强行去找"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "id": "synap-linkrra-qwen3-coder-30b-free-100k-daily-20261112",
+  "title": "Synap（Linkrra）：Google 登录即送免费 API，qwen3-coder-30b 每天 10 万 Tokens / 50 次请求（免绑卡，OpenAI 兼容）",
+  "platform": "Synap",
+  "product": "Synap by Linkrra 开放模型 API",
+  "model": "qwen3-coder-30b",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://synap402.com/docs",
+  "source": "synap402.com 首页、文档页与官方免费档接口 /api/account/free-tier（11/12 04:20 北京抓取）；据 X 上的报道（@linkrra 11/11 23:52 北京）",
+  "summary": "Linkrra 推出的开放模型 API 平台 Synap，主打零数据留存和比 OpenRouter 更低的价格，接口兼容 OpenAI，另有 Anthropic 协议端点可接 Claude Code（测试版）。用 Google 账号登录后有免费档：据官网和官方免费档接口，qwen3-coder-30b 每个账号每天 10 万 Tokens、50 次请求，每个 Key 每分钟 10 次，单次最多输出 4096 Tokens，每天 UTC 0 点（北京时间 8 点）重置；由 Linkrra 自营 GPU 提供，不转给第三方。门槛：必须用 Google 登录，同一 Google 账号和同一网络地址只算一份额度，先用完哪个算哪个；无需绑卡。其他模型需要充值，余额不足时接口返回 402。平台另有免登录网页聊天试用。无截止日期。",
+  "claim_steps": [
+    "打开 synap402.com，点 Sign up free / Get your free API key",
+    "用 Google 账号登录（只有 Google 登录账号有免费档）",
+    "在 Account 页创建 API Key（形如 sk-pool-…）",
+    "OpenAI 兼容客户端 base_url 填 https://synap402.com/v1，model 填 qwen3-coder-30b"
+  ],
+  "claim_guide": [
+    {
+      "step": "打开 Synap",
+      "detail": "进入 Synap 首页，点 Sign up free 或 Get your free API key",
+      "url": "https://synap402.com/",
+      "note": ""
+    },
+    {
+      "step": "用 Google 登录",
+      "detail": "选择 Google 登录；免费档只发给 Google 登录的账号",
+      "url": "https://synap402.com/",
+      "note": "每个 Google 账号和网络地址各一份额度"
+    },
+    {
+      "step": "创建 API Key",
+      "detail": "登录后进入 Account 页创建 Key，形如 sk-pool-…，立即保存",
+      "url": "https://synap402.com/docs",
+      "note": ""
+    },
+    {
+      "step": "配置客户端",
+      "detail": "base_url 填 https://synap402.com/v1，model 填 qwen3-coder-30b；Cline、Continue、Kilo Code 选 OpenAI Compatible 填这两项",
+      "url": "https://synap402.com/docs",
+      "note": "每天 10 万 Tokens、50 次请求，UTC 0 点重置"
+    },
+    {
+      "step": "（可选）接 Codex CLI",
+      "detail": "在 ~/.codex/config.toml 新增 provider：base_url = \"https://synap402.com/v1\"，env_key 指向存 Key 的环境变量，model = \"qwen3-coder-30b\"",
+      "url": "https://synap402.com/docs",
+      "note": ""
+    },
+    {
+      "step": "不要充值",
+      "detail": "不买 credits 只能用免费模型，其他模型会返回 402",
+      "url": "https://synap402.com/pricing",
+      "note": ""
+    }
+  ],
+  "providers": [
+    {
+      "name": "Synap",
+      "action_url": "https://synap402.com/"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "qwen3-coder-30b",
+      "action_url": "https://synap402.com/models"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key",
+    "need_google",
+    "third_party"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-12T04:35:00+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "failed",
+    "note": "本机浏览器访问 synap402.com 证书报错，HTTP 跳到阿里云安全验证页，未登录、未建 key，下轮再试。",
+    "at": "2026-11-12T04:30:00+08:00"
+  }
+}

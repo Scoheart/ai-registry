@@ -1,0 +1,67 @@
+{
+  "id": "sensenova-token-plan-free-beta-1500-per-5h-20261018",
+  "title": "商汤日日新 Token Plan 公测免费：每个模型每 5 小时 1500 次调用，含 U1.5 Lite 4K 生图",
+  "model": "SenseNova U1.5 Lite（sensenova-u1.5-lite，生图/改图）、SenseNova U1 Fast、SenseNova 6.8 Flash Lite（对话）",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://x.com/JaygoAI/status/2111753234637611163",
+  "summary": "商汤日日新 Token Plan 目前是免费公测档（官网标 0 元/月），每个模型每 5 小时 1500 次调用（特殊模型除外）。Lite/Pro 付费档未上线，公测结束时间未公布；生图模型 sensenova-u1.5-lite 支持文生图和参考图编辑、最高 4096×4096，公测期设 watermark=false 可免费出无水印图；对话模型有 sensenova-6.8-flash-lite。截止：官方说无水印等能力之后会转付费，截止时间未公布。",
+  "source": "x @JaygoAI；商汤官网公告 sensetime.com/cn/news/sensenova-u1-5-lite-token-plan-20260911-1741；商汤 FAQ sensetime.com/en/faq/",
+  "collected_at": "2026-10-18T17:50:00+08:00",
+  "expired": false,
+  "source_post_id": "2111753234637611163",
+  "product": "商汤日日新 SenseNova Token Plan",
+  "post_time_bj": "2026-10-18T17:36:20+08:00",
+  "providers": [
+    {
+      "name": "商汤日日新 SenseNova",
+      "action_url": "https://platform.sensenova.cn/"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "SenseNova U1.5 Lite",
+      "action_url": "https://www.sensetime.com/cn/news/sensenova-u1-5-lite-token-plan-20260911-1741"
+    }
+  ],
+  "scenes": [
+    "image",
+    "chat"
+  ],
+  "barriers": [
+    "need_key",
+    "cn_account"
+  ],
+  "platform": "商汤 SenseNova",
+  "claim_guide": [
+    {
+      "step": "打开控制台",
+      "detail": "打开该国内平台的控制台或活动页。请使用官方域名，不要从来路不明的短链接登录。可用的官方入口包括：商汤日日新 SenseNova：https://platform.sensenova.cn/",
+      "url": "https://platform.sensenova.cn/"
+    },
+    {
+      "step": "登录",
+      "detail": "按控制台提示填写本人信息，不要使用他人身份",
+      "url": "https://platform.sensenova.cn/",
+      "note": "通常需要国内手机号"
+    },
+    {
+      "step": "完成实名等门槛",
+      "detail": "实名",
+      "note": "需要实名认证时请用本人信息，不要寻找绕过方法"
+    },
+    {
+      "step": "创建 API Key（若需要接口）",
+      "detail": "领取成功后，如果要走 API，到控制台的密钥/API Key 管理页创建。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "在费用中心或额度页看到赠送余额/免费额度，或在体验中心成功调用目标模型。再用官方示例发一条最小 API 请求（如已建 Key）"
+    }
+  ],
+  "claim_steps": [
+    "模型页 https://token.sensenova.cn/v1",
+    "需注册商汤日日新平台并实名验证后创建 API Key"
+  ]
+}

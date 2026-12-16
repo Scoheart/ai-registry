@@ -1,0 +1,73 @@
+{
+  "id": "opencode-nemotron35-super-vl-free-20261016",
+  "title": "OpenCode：NVIDIA Nemotron 3.5 Super VL 限时免费（120B/12B 激活，多模态）",
+  "model": "NVIDIA Nemotron 3.5 Super VL",
+  "type": "限时",
+  "deadline": null,
+  "url": "https://x.com/opencode/status/2110819994238066934",
+  "summary": "OpenCode 官号宣布 Nemotron 3.5 Super VL 已在 OpenCode 上免费：120B 总参、12B 激活的开放权重多模态 MoE，面向长程 Agent。需 OpenCode 客户端。与 OpenRouter :free、Kilo/Cline 限时免费为不同产品入口。截止：官帖未写截止日。",
+  "source": "x.com/@opencode/status/2110819994238066934",
+  "collected_at": "2026-10-16T09:45:00+08:00",
+  "expired": false,
+  "source_post_id": "2110819994238066934",
+  "related_post_urls": [
+    "https://x.com/Moblacksoil/status/2110843154626912531",
+    "https://x.com/KevinWwwrz/status/2110909409127981105"
+  ],
+  "product": "Nemotron 3.5 Super VL on OpenCode",
+  "providers": [
+    {
+      "name": "OpenCode Zen / Console",
+      "action_url": "https://opencode.ai/v2/docs/console/models/"
+    }
+  ],
+  "agents": [
+    {
+      "name": "OpenCode",
+      "action_url": "https://opencode.ai/"
+    }
+  ],
+  "models": [
+    {
+      "name": "Nemotron 3.5 Super VL（OpenCode）",
+      "action_url": "https://opencode.ai/v2/docs/console/models/"
+    },
+    {
+      "name": "OpenRouter :free 对照",
+      "action_url": "https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat",
+    "image"
+  ],
+  "barriers": [
+    "need_client"
+  ],
+  "platform": "OpenCode",
+  "claim_guide": [
+    {
+      "step": "打开官方文档或下载页",
+      "detail": "这类免费模型主要在 OpenCode 客户端（含 Zen / 部分 Go）里使用，通常不能当成通用 API 接到任意其他工具。可用的官方入口包括：OpenCode Zen / Console：https://opencode.ai/v2/docs/console/models/。注册/登录入口：https://opencode.ai/",
+      "url": "https://opencode.ai/v2/docs/console/models/"
+    },
+    {
+      "step": "安装并启动客户端",
+      "detail": "从官网安装 OpenCode，或按条目写明的方式安装（例如 npm i -g opencode-ai，或以官网安装脚本为准）。只使用官方来源。安装后在终端运行 opencode，或打开对应图形/桌面入口"
+    },
+    {
+      "step": "连接 Zen 或登录（按该模型要求）",
+      "detail": "若条目要求 /connect 并粘贴 Console API Key，再到 OpenCode 控制台查看如何取得 Key（有 Google 登录则优先）。若条目写明无需充值、在 /models 里直接选免费模型，就先尝试直接选择，不要额外充值。控制台 Key 的具体登录方式以官方 Zen 文档为准",
+      "url": "https://opencode.ai/docs/zen/"
+    },
+    {
+      "step": "选用本条目的免费模型",
+      "detail": "OpenCode 内限时免费。具体额度/速率以产品内为准"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "在 OpenCode 会话里对所选免费模型发一条短消息，能正常回复即成功。若只在别的 IDE 里填同一个名字，可能会无法使用（有的条目写明免费档只能在 OpenCode 客户端用）"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "ant-ling-monthly-10yuan-voucher-new-20yuan-20261111",
+  "title": "蚂蚁百灵开放平台：每月 1 日送 10 元 Token 抵扣券 + 新用户 20 元券（替代原每日 50 万 Token）",
+  "platform": "蚂蚁百灵 Ant Ling",
+  "product": "百灵开放平台 新计费钱包权益",
+  "model": "百灵全部模型（Ling / Ring / Ming 等）",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://developer.ant-ling.com/zh-CN/docs/getting-started/changelog/billing-upgrade/",
+  "source": "蚂蚁百灵官方文档《百灵计量计费服务升级说明》（页面标注 2026-11-05 更新，11/11 21:05 北京抓取）；FreeEgg 赛博鸡蛋（freeegg.top）11/9 收录",
+  "summary": "蚂蚁百灵开放平台把计费从小程序云钱包迁到独立的「百灵新钱包」，免费权益随之调整。官方说明写明：新用户注册后立即获得 20 元 Token 消费券，老用户升级时也补发一张 20 元券；之后每月 1 日给使用新计费平台的账户发 1 张 10 元 Token 抵扣券，当月有效、月末作废不结转；月中才升级的账户当月不补月度券，从下月 1 日起发。原来每天 50 万 Token 的免费额度已停止。券按实际计费金额抵扣，可用于百灵模型的 API 调用，配合缓存命中计价能跑更多量。门槛：需注册百灵开放平台并开通新钱包（据 FreeEgg，需实名，通常要支付宝/国内手机号）；券不能提现或转让。",
+  "claim_steps": [
+    "打开百灵开放平台注册登录",
+    "按提示开通百灵新钱包",
+    "确认 20 元新人券到账，并在控制台创建 API Key",
+    "此后每月 1 日自动发 10 元券，调用时自动抵扣"
+  ],
+  "claim_guide": [
+    {
+      "step": "注册登录",
+      "detail": "打开蚂蚁百灵开放平台，按提示注册登录",
+      "url": "https://developer.ant-ling.com/",
+      "note": "通常需要国内手机号 / 支付宝"
+    },
+    {
+      "step": "开通新钱包",
+      "detail": "按控制台引导开通百灵新计费钱包（老用户按升级说明完成切换）",
+      "url": "https://developer.ant-ling.com/zh-CN/docs/getting-started/changelog/billing-upgrade/",
+      "note": "可能要求实名"
+    },
+    {
+      "step": "查看券",
+      "detail": "在新钱包 / 账单页确认 20 元新人券到账和有效期",
+      "url": "https://developer.ant-ling.com/",
+      "note": ""
+    },
+    {
+      "step": "创建 API Key",
+      "detail": "在控制台新建 API Key",
+      "url": "https://developer.ant-ling.com/zh-CN/docs/getting-started/prerequisites/",
+      "note": ""
+    },
+    {
+      "step": "调用模型",
+      "detail": "OpenAI 兼容客户端 base_url 填 https://api.ant-ling.com/v1，选择百灵模型调用，费用自动用券抵扣",
+      "url": "https://developer.ant-ling.com/zh-CN/docs/models/price/",
+      "note": "每月 10 元券当月用完，不结转"
+    }
+  ],
+  "providers": [
+    {
+      "name": "蚂蚁百灵开放平台",
+      "action_url": "https://developer.ant-ling.com/"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "chat",
+    "coding"
+  ],
+  "barriers": [
+    "need_realname",
+    "need_phone"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-11T21:20:00+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "需要国内手机号 / 支付宝注册并开通新钱包（可能要实名），需你本人操作",
+    "at": "2026-11-11 21:20 北京"
+  }
+}

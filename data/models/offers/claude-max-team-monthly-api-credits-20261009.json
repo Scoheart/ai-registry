@@ -1,0 +1,65 @@
+{
+  "id": "claude-max-team-monthly-api-credits-20261009",
+  "title": "Claude Max / Team：订阅用户每月 API 额度（$100–$200 / Team 最高 $500）",
+  "model": "Claude（Platform API 全系）",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://x.com/sakatayasha/status/2108429621901549715",
+  "summary": "Anthropic 为 Claude Max 与 Team 订阅用户提供每月 Claude Platform API 额度。Max 5x $100/月、Max 20x $200/月；Team 席位池化封顶 $500/月；需 Max/Team 订阅并链接 Console；需绑定 Console 组织领取，新订阅约满 7 天可领；周期结束过期不滚动；不含 Pro；Team 按席位池化（Standard $20 / Premium $100），合计封顶约 $500；可用于 Claude API、Managed Agents、Agent SDK、Console Playground；不含交互式 Claude Code 与 App 超额；额度按计费周期刷新且不滚动；Pro / Free / Enterprise 不适用。",
+  "source": "sakatayasha",
+  "collected_at": "2026-10-09T17:42:35+08:00",
+  "expired": false,
+  "source_post_id": "2108429621901549715",
+  "product": "Claude Platform API credits (Max / Team)",
+  "providers": [
+    {
+      "name": "Anthropic",
+      "action_url": "https://console.anthropic.com/"
+    }
+  ],
+  "agents": [
+    {
+      "name": "Cline",
+      "action_url": "https://marketplace.visualstudio.com/items?itemName=saoudrizwan.claude-dev"
+    }
+  ],
+  "models": [],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "platform": "Anthropic",
+  "claim_guide": [
+    {
+      "step": "打开 Claude / Console",
+      "detail": "这是 Max / Team 订阅用户的每月 API 额度，不含 Pro，也不是新号礼包。先登录 Claude，再准备链接 Anthropic Console",
+      "url": "https://console.anthropic.com/"
+    },
+    {
+      "step": "确认订阅与满 7 天",
+      "detail": "条目写明：Max 5x 约 $100/月、Max 20x 约 $200/月。Team 席位池化封顶约 $500/月。需要已有 Max/Team 订阅并链接 Console，满 7 天可领。周期结束过期、不滚动"
+    },
+    {
+      "step": "链接 Console 并领取",
+      "detail": "按官方说明把 Claude 订阅账号与 Console 组织关联，然后在账单或 credits 页面领取本周期额度。只用本人是管理员/所有者的组织"
+    },
+    {
+      "step": "创建 API Key（领取成功后）",
+      "detail": "额度到账后，如需调用 API，再在 Console 的 API Keys 页创建密钥。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "在 Console 账单看到本月 credits 余额，并用最小请求验证。下个周期开始前用完，过期不结转"
+    },
+    {
+      "step": "注意事项",
+      "detail": "Pro 用户不在此列。不要为了领额度去升级套餐，除非你自己决定订阅"
+    }
+  ],
+  "claim_steps": [
+    "模型页 https://support.claude.com/en/articles/17154008-monthly-api-credits-for-max-and-team-plans"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "iflytek-spark-lite-api-permanently-free-20261018",
+  "title": "讯飞星火 Spark Lite API 长期免费：Token 不限量，QPS 2",
+  "model": "Spark Lite（model=lite）",
+  "type": "API",
+  "deadline": null,
+  "url": "https://x.com/hodu382759/status/2111744423117881759",
+  "summary": "讯飞星火的轻量模型 Spark Lite 的 API 一直免费开放、不限时，适合小项目和练手。Spark Lite 免费、不限时，QPS 2；官方文档写明 Lite「支持免费使用」，社区汇总标注为 Token 总量不限、QPS 限 2；到讯飞开放平台控制台领取 Lite 免费额度并拿到 APIPassword，就能用兼容 OpenAI 的 HTTP 接口 填 lite）调用；Lite 最大输入 8K、输出 4K，不支持联网搜索插件。需注册讯飞开放平台（国内账号）并在控制台领取免费额度后获取 APIPassword。",
+  "source": "x @hodu382759；讯飞开放平台 HTTP 接口文档 xfyun.cn/doc/spark/HTTP调用文档.html",
+  "collected_at": "2026-10-18T17:50:00+08:00",
+  "expired": false,
+  "source_post_id": "2111744423117881759",
+  "product": "讯飞星火认知大模型 Spark Lite",
+  "post_time_bj": "2026-10-18T17:01:19+08:00",
+  "providers": [
+    {
+      "name": "讯飞开放平台",
+      "action_url": "https://console.xfyun.cn/services/cbm"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Spark Lite",
+      "action_url": "https://www.xfyun.cn/doc/spark/HTTP%E8%B0%83%E7%94%A8%E6%96%87%E6%A1%A3.html"
+    }
+  ],
+  "scenes": [
+    "chat"
+  ],
+  "barriers": [
+    "need_key",
+    "cn_account"
+  ],
+  "platform": "讯飞",
+  "claim_guide": [
+    {
+      "step": "打开控制台",
+      "detail": "打开该国内平台的控制台或活动页。请使用官方域名，不要从来路不明的短链接登录。可用的官方入口包括：讯飞开放平台：https://console.xfyun.cn/services/cbm。注册/登录入口：https://maas.xfyun.cn/",
+      "url": "https://console.xfyun.cn/services/cbm"
+    },
+    {
+      "step": "登录",
+      "detail": "按控制台提示填写本人信息，不要使用他人身份",
+      "url": "https://console.xfyun.cn/services/cbm",
+      "note": "通常需要国内手机号"
+    },
+    {
+      "step": "创建 API Key（若需要接口）",
+      "detail": "领取成功后，如果要走 API，到控制台的密钥/API Key 管理页创建。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "在费用中心或额度页看到赠送余额/免费额度，或在体验中心成功调用目标模型。再用官方示例发一条最小 API 请求（如已建 Key）"
+    }
+  ],
+  "claim_steps": [
+    "模型页 https://spark-api-open.xf-yun.com/v1/chat/completions",
+    "接口地址 https://spark-api-open.xf-yun.com/v1/chat/completions（model"
+  ]
+}

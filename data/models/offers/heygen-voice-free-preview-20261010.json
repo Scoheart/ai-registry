@@ -1,0 +1,65 @@
+{
+  "id": "heygen-voice-free-preview-20261010",
+  "title": "HeyGen Voice：自研 TTS #1，平台/API 免费预览（Instant Clone 免创建费）",
+  "model": "HeyGen Voice",
+  "type": "API",
+  "deadline": null,
+  "url": "https://x.com/PaulDerrington/status/2108973111022354646",
+  "summary": "HeyGen 于 2026-10-09 发布自研语音模型 HeyGen Voice，Artificial Analysis Controlled Voice 榜首（约 Elo 1201）。官方新闻稿称平台与 API 可免费使用；开发者文档确认 Instant Voice Clone 创建在 preview 期间免费（单段录音、秒级就绪），Professional Clone 需购买 slot（约 $99/月）且合成 0.6 API credits/分钟；Professional 付费；需 API Key；TTS：POST /v3/models/audio/tts；注意第三方榜单换算价与「免费」表述并存，实际以官方账单/文档为准。需注册并建 API Key（X-Api-Key）。",
+  "source": "x @PaulDerrington / @likeDesigning / PR Newswire",
+  "collected_at": "2026-10-11T01:40:41+08:00",
+  "expired": false,
+  "source_post_id": "2108973111022354646",
+  "product": "HeyGen Voice",
+  "providers": [
+    {
+      "name": "HeyGen",
+      "action_url": "https://www.heygen.com/"
+    },
+    {
+      "name": "HeyGen Developers",
+      "action_url": "https://developers.heygen.com/"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "HeyGen Voice",
+      "action_url": "https://developers.heygen.com/docs/models/heygen-voice"
+    }
+  ],
+  "scenes": [
+    "chat"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "platform": "HeyGen",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "打开该平台的官网、控制台或文档中给出的注册页。可用的官方入口包括：HeyGen：https://www.heygen.com/。HeyGen Developers：https://developers.heygen.com/。领取/控制台：https://app.heygen.com/",
+      "url": "https://www.heygen.com/"
+    },
+    {
+      "step": "登录或注册",
+      "detail": "打开登录或注册页，优先点「Continue with Google / 使用 Google 登录」。没有谷歌按钮时，再用邮箱注册（推荐 Gmail），然后到邮箱查收验证邮件或验证码。不要勾选不必要的营销订阅。遇到手机验证、绑卡、实名或人机验证且无法继续时，请自行在该页完成，不要寻找绕过方法",
+      "url": "https://www.heygen.com/"
+    },
+    {
+      "step": "领取额度或创建 API Key",
+      "detail": "新闻稿：平台与 API 免费可用。文档：Instant Clone 创建 preview 免费。Professional 付费。需 API Key。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+    },
+    {
+      "step": "建议的密钥设置",
+      "detail": "能设过期时间就选大约一周，能设额度上限就设较低上限。若页面只有「永久」或没有限额选项，按实际界面创建，并尽快把密钥放到安全的地方，而不是聊天记录里"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "回到控制台查看免费额度、余额、模型列表或订单/密钥列表，确认对应项目已经出现。如果是 API，把密钥放到环境变量里，按官方文档发一条最小请求。能正常返回即表示领取成功"
+    }
+  ],
+  "claim_steps": [
+    "官方文档 https://developers.heygen.com/docs/models/heygen-voice"
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "vercel-nemotron35-lightning-free-20261015",
+  "title": "Vercel AI Gateway：NVIDIA Nemotron 3.5 Lightning 免费调用（nvidia/nemotron-3.5-lightning-free）",
+  "model": "NVIDIA Nemotron 3.5 Lightning（30B / 3B 激活，1M 上下文）",
+  "type": "API",
+  "deadline": null,
+  "url": "https://vercel.com/changelog/nemotron-3-5-lightning-now-available-on-ai-gateway-for-free",
+  "summary": "Vercel 官方 Changelog（10/14）与 @vercel_dev 宣布：NVIDIA Nemotron 3.5 Lightning 在 AI Gateway 上免费提供，模型名 nvidia/nemotron-3.5-lightning-free，由 NVIDIA 托管。开放权重推理/对话模型，30B 总参、每 token 3B 激活（Mamba-2 + MoE 混合），1M 上下文，支持工具调用与结构化输出，适合长程 Agent、子代理、RAG。需 Vercel 账号与 AI Gateway API Key；注意：提供方可能保留提示词用于模型改进，勿传敏感数据；可走 AI SDK、Chat Completions / Responses / Messages API，或运行 npx vercel ai-gateway setup 接入 Claude Code、Codex、Cursor 等。未公布截止时间，无公布截止日。",
+  "source": "x.com/@vercel_dev/status/2110424759251136834",
+  "collected_at": "2026-10-15T07:40:28+08:00",
+  "expired": false,
+  "source_post_id": "2110424759251136834",
+  "product": "Vercel AI Gateway",
+  "providers": [
+    {
+      "name": "Vercel AI Gateway",
+      "action_url": "https://vercel.com/docs/ai-gateway"
+    }
+  ],
+  "agents": [
+    {
+      "name": "Claude Code（经 AI Gateway）",
+      "action_url": "https://vercel.com/docs/ai-gateway/coding-agents/claude-code"
+    },
+    {
+      "name": "Codex（经 AI Gateway）",
+      "action_url": "https://vercel.com/docs/ai-gateway/coding-agents/openai-codex"
+    }
+  ],
+  "models": [
+    {
+      "name": "nvidia/nemotron-3.5-lightning-free",
+      "action_url": "https://vercel.com/ai-gateway/models/nemotron-3.5-lightning-free"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "platform": "Vercel AI Gateway",
+  "claim_guide": [
+    {
+      "step": "打开注册或登录页",
+      "detail": "打开 Vercel 注册页。若已有 Vercel 账号，直接登录后去 AI Gateway",
+      "url": "https://vercel.com/signup"
+    },
+    {
+      "step": "登录或注册",
+      "detail": "若有 Google 登录可优先使用。2026-11-10 实测：注册/登录过程会发送邮箱验证码，需要到邮箱查收并填回页面后才能继续",
+      "note": "需要邮箱验证码"
+    },
+    {
+      "step": "打开 AI Gateway 密钥页",
+      "detail": "登录后进入 AI Gateway 的 API Keys 页面，点「Create key」或「Create API Key」。官方文档与 2026-11-10 实测一致：创建对话框可以设置过期时间和预算",
+      "url": "https://vercel.com/docs/ai-gateway/authentication-and-byok/api-keys"
+    },
+    {
+      "step": "设置过期与预算",
+      "detail": "过期时间可选 7d、30d、60d、90d、1y 或不过期。预算以美元计，最低 $1，还可选按日/周/月重置或累计不重置。建议选 7 天过期，并设较低预算（例如 $1）。团队还有每月赠送的 AI Gateway 免费额度（实测见到每月 $5，请以账单页当前显示为准）。密钥只显示一次，请立刻保存",
+      "note": "建议 7 天过期 + 较低预算（最低 $1）"
+    },
+    {
+      "step": "选用 Nemotron",
+      "detail": "在 AI Gateway 模型目录确认该 Nemotron 模型仍显示免费，再复制模型 ID 调用",
+      "url": "https://vercel.com/changelog/nemotron-3-5-lightning-now-available-on-ai-gateway-for-free"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "用环境变量 AI_GATEWAY_API_KEY（或官方文档指定的变量名）发一条最小请求。同时在密钥列表查看预算消耗是否开始计数"
+    }
+  ],
+  "auto_claim": {
+    "status": "success",
+    "note": "已创建 API key，有效期 7 天至 11/17 23:35，预算 $1，团队每月 $5 额度",
+    "at": "2026-11-10"
+  }
+}

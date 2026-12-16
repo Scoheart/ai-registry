@@ -1,0 +1,58 @@
+{
+  "id": "searlo-3000-signup-credits-1yr-20261123",
+  "title": "Searlo：注册送 3,000 credits（免绑卡，新用户 1 年有效，用尽 HTTP 402 硬停）",
+  "platform": "Searlo",
+  "product": "Searlo Search API",
+  "model": "",
+  "type": "搜索 API 赠金",
+  "deadline": null,
+  "url": "https://searlo.tech/pricing",
+  "source": "Searlo 官方定价页（本轮核验）；上一轮扩展扫描漏收",
+  "summary": "据 Searlo 官方定价页：注册免费账户即获 3,000 credits，无需信用卡；新用户该笔赠额自发放起 1 年有效（老用户文档曾写 unlimited，以当前页为准）。没有订阅或循环扣费，积分用尽后接口返回 HTTP 402 硬停，低余额只会发邮件提醒，不是扣费。这是 SERP/网页数据 API（含 MCP），不是聊天模型接口。页上有 11–12 月可能调价的预告，但不改变已发放赠额的使用规则。官方未写活动截止日期。",
+  "claim_steps": [
+    "打开 https://searlo.tech/pricing 确认免费档条款",
+    "到 https://dashboard.searlo.tech 注册（优先用 Google 登录），不要添加支付方式、不要购买积分包",
+    "在控制台创建 API key，并按官方文档调用 SERP 或网页接口"
+  ],
+  "claim_guide": [
+    {
+      "step": "阅读定价页",
+      "detail": "先看官方定价，确认注册赠额、免绑卡和用尽 402 硬停。",
+      "url": "https://searlo.tech/pricing"
+    },
+    {
+      "step": "打开控制台注册",
+      "detail": "进入 dashboard.searlo.tech，优先选 Google 登录或按页上方式注册。",
+      "url": "https://dashboard.searlo.tech"
+    },
+    {
+      "step": "不要添加支付方式",
+      "detail": "不要绑卡、不要购买 credit pack 或开启任何付费项。注册赠额应自动到账。"
+    },
+    {
+      "step": "创建 API key",
+      "detail": "在控制台创建 key，按文档调用 SERP/网页接口；用尽会返回 HTTP 402。",
+      "note": "若控制台能给 key 设额度上限或过期时间，尽量设较小上限和约 7 天过期。"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Searlo",
+      "action_url": "https://dashboard.searlo.tech"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "search"
+  ],
+  "barriers": [],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "条款已核验可零费用领取，但本轮定时任务无法代填登录凭据；请本人在 https://dashboard.searlo.tech 注册或登录（不要绑卡），确认 3,000 credits 到账并创建 key。",
+    "at": "2026-11-23T00:25:01+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-11-23T00:25:01+08:00"
+}

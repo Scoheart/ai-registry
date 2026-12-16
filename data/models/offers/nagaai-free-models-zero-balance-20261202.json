@@ -1,0 +1,83 @@
+{
+  "id": "nagaai-free-models-zero-balance-20261202",
+  "title": "NagaAI：官方 Free 档 :free 模型单价 $0，零余额即可调用（Free 档不含支付方式）",
+  "platform": "NagaAI",
+  "product": "NagaAI API",
+  "model": "以官方 GET https://api.naga.ac/v1/models 中 id 以 :free 结尾、pricing 为 0 的条目为准（官方定价页写 15+ models；本轮模型页筛选可见 Free 16；本轮公开目录 API 列出 19 个：scaledown/toolcall:free、inclusionai/ling-3.2-flash:free、baidu/ernie-5.5-flash-preview:free、liquid/lfm-3-1.7b:free、particle-ai/particle-1:free、recursive/flint-v1.0:free、nvidia/nemotron-3.5-embed-1b:free、nvidia/nemotron-3.5-embed-8b:free、nvidia/nemotron-3.5-rerank-8b:free、nvidia/nemotron-3.5-super-vl:free、google/gemini-3.8-flash-lite-tts:free、google/gemini-3.8-flash-tts:free、nvidia/nemotron-3.5-lightning:free、fish-audio/s2.1-pro-free:free、nvidia/nemotron-3-embed-1b:free、nvidia/nemotron-3-ultra-550b-a55b:free、nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free、google/gemma-4-26b-a4b-it:free、google/gemma-4-31b-it:free）",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://naga.ac/pricing",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验 NagaAI 官方定价页 https://naga.ac/pricing 、官方首页 https://naga.ac/ 、官方模型目录 https://naga.ac/models 、官方限速文档 https://docs.naga.ac/build/rate-limits.md 、官方计费文档 https://docs.naga.ac/build/billing.md 、官方错误码文档 https://docs.naga.ac/build/error-handling.md 、官方鉴权文档 https://docs.naga.ac/get-started/authentication.md 、官方 API 概览 https://docs.naga.ac/api-reference/overview.md ，以及公开接口 GET https://api.naga.ac/v1/models（无需 Key）。",
+  "summary": "NagaAI 提供官方托管的 OpenAI / Anthropic 兼容 API，可直接调用，不必自行部署。基址为 https://api.naga.ac/v1 。官方定价页写 Start free on zero-cost models, then switch to pay-as-you-go for the full catalog；Free 档为 $0，Free models only，15+ models，Chat and API access，限速 10 RPM / 100 RPD，按钮为 Get started for free。官方对照表 Compare plans Free and Pay-as-you-go compared 把 Free 档的 Payment options 写成 Not included，付费档才是 Card, PayPal, crypto。定价页 FAQ 写：What does Free mean on NagaAI? Free means your balance is zero and you can still use models with zero-cost usage, usually exposed as :free variants；Paid model access stops until you top up again, but free models remain available when they support zero-cost usage；Free users share a 10 RPM / 100 RPD limit across free models。官方首页写创建 Key 后 It opens with a first request ready to run, and free models answer right away，随后才是 Add credits for paid models。官方计费文档写 Models whose id ends in :free cost nothing。这是单价免费的官方 :free 目录，不是按量扣费额度，也不要把付费模型的充值积分或 Auto top-up 写成新条。官方未使用「no credit card required」原句，但 Free 档官方写明不含支付方式，且可在余额为 0 时调用 :free 模型。本条为一条伞型，不按 :free 模型拆条。本轮公开 GET /v1/models 列出 19 个 id 以 :free 结尾、标价为 0 的模型（定价页写 15+，模型页筛选为 Free 16），目录会变化，调用前以该接口为准。不要给任意付费 id 自行加 :free，也不要把去掉 :free 的付费 id 或 OpenRouter 等其他网关上的同名 :free 条目当成本条。NagaAI 是聚合路由，不要把它写成 OpenAI / Anthropic / Google / NVIDIA 等模型厂商的第一方接口。官方 FAQ 写 NagaAI does not train on your requests. Each request is processed by a third-party inference provider under its own terms, which may include training, so do not send data that may not be shared with third parties。注册：https://naga.ac/auth/sign-up （官方写 Google、GitHub、Discord 或 email）。创建 API Key：https://naga.ac/dashboard/api-keys ；官方鉴权文档写 Key 形如 ng- 加 32 个字符，模型接口用 Authorization: Bearer 或 x-api-key。调用可用官方示例的 OpenAI SDK（base_url https://api.naga.ac/v1 ）走 Responses / Chat Completions，或 Anthropic Messages。官方鉴权文档写 GET /v1/models 和 GET /v1/startups need no key。免费模型共用一个限速（任意余额、所有 Key 与所有 :free 模型合计）：每分钟 10 次、每天 100 次；超限官方返回 429 rate_limit_exceeded，并带 Retry-After。官方 402 insufficient_quota 只用于付费模型余额不足，不是 :free 目录的用尽码。不要为提高限速去充值并改调去掉 :free 的付费模型，除非你自己决定付费。官方未公布这条免费目录的结束日期。本轮未代注册、也未创建 Key。若注册或创建 Key 时被要求绑卡或打开自动充值，请停止。",
+  "free_terms": "入口：https://naga.ac/pricing 。在 https://naga.ac/auth/sign-up 注册（官方写 Google、GitHub、Discord 或 email），到 https://naga.ac/dashboard/api-keys 创建 API Key（官方形态为 ng- 加 32 个字符）。官方写 Free 档 $0、Payment options Not included，余额为 0 仍可调用单价为 0 的 :free 变体。调用 https://api.naga.ac/v1 ，Authorization: Bearer，模型必须填 GET /v1/models 中 id 以 :free 结尾且标价为 0 的条目。限额：所有 :free 模型共用 10 RPM / 100 RPD，超限返回 429 rate_limit_exceeded。:free 官方单价为 0，可在零余额下调用，不是按量扣费额度。官方 402 insufficient_quota 只针对付费模型。若注册或创建 Key 时被要求绑卡或打开自动续费，请停止。不要为提高限额去充值并改走付费模型，除非你自己决定付费。",
+  "claim_steps": [
+    "打开 https://naga.ac/pricing 确认仍写 Free $0、Free models only、Get started for free，且 FAQ 仍写余额为 0 也可使用 :free 变体；再用无需 Key 的 GET https://api.naga.ac/v1/models 核对当前 :free id",
+    "在 https://naga.ac/auth/sign-up 注册（官方写可用 Google、GitHub、Discord 或 email），到 https://naga.ac/dashboard/api-keys 创建 API Key。官方写 Free 档不含支付方式，不必为调用 :free 先充值。若流程要求绑卡或打开自动充值，立即停止",
+    "把请求发到 https://api.naga.ac/v1 （例如官方示例的 OpenAI SDK / Responses 或 POST /chat/completions），Authorization: Bearer，模型名必须是当前公开目录里以 :free 结尾的 id。不要用去掉 :free 的付费 id，也不要自行给付费模型加 :free",
+    "免费模型共用 10 RPM / 100 RPD，超限官方返回 429 rate_limit_exceeded。不要为提高限速去充值并改调付费模型，除非你自己决定付费。付费模型余额不足的 402 insufficient_quota 与本条 :free 档不是同一回事。官方未写截止日，下架或改价以官方定价页与 GET /v1/models 为准"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方定价与目录",
+      "detail": "确认 Free 档仍是 $0，且 FAQ 仍写余额为 0 也可使用 :free 变体。模型 id 以无需 Key 的 GET /v1/models 为准，目录数量可能变化。",
+      "url": "https://naga.ac/pricing"
+    },
+    {
+      "step": "注册并创建 Key",
+      "detail": "用官方提供的 Google、GitHub、Discord 或 email 注册，到 API Keys 页创建密钥（官方形态为 ng- 加 32 个字符）。官方写 Free 档不含支付方式，零余额即可调用 :free 模型。",
+      "url": "https://naga.ac/auth/sign-up"
+    },
+    {
+      "step": "按官方接口调用 :free 模型",
+      "detail": "基址 https://api.naga.ac/v1 ，Authorization: Bearer。模型必须用公开目录中以 :free 结尾、标价为 0 的 id，不要改走去掉 :free 的付费 id。",
+      "url": "https://docs.naga.ac/api-reference/overview"
+    },
+    {
+      "step": "注意限速、隐私与用尽行为",
+      "detail": "所有 :free 模型共用 10 RPM / 100 RPD，超限返回 429 rate_limit_exceeded。官方 402 只用于付费模型余额不足。请求由第三方推理供应商处理，其条款可能包含训练。不要为提额去充值，除非你自己决定付费。",
+      "url": "https://docs.naga.ac/build/rate-limits"
+    }
+  ],
+  "providers": [
+    {
+      "name": "NagaAI 定价页",
+      "action_url": "https://naga.ac/pricing"
+    },
+    {
+      "name": "NagaAI 注册",
+      "action_url": "https://naga.ac/auth/sign-up"
+    },
+    {
+      "name": "NagaAI 创建 Key",
+      "action_url": "https://naga.ac/dashboard/api-keys"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "官方 :free 目录（定价页写 15+；本轮公开 API 列出 19 个 id）",
+      "action_url": "https://naga.ac/models"
+    },
+    {
+      "name": "GET /v1/models（id 以 :free 结尾）",
+      "action_url": "https://api.naga.ac/v1/models"
+    }
+  ],
+  "scenes": [
+    "api",
+    "chat"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方写 Free 档 $0、不含支付方式，余额为 0 仍可调用 :free 模型；登录/注册需要本人在场，本轮不能代填凭据，也未代注册。不要为提高免费限速去充值并改走付费模型。",
+    "at": "2026-12-02T07:52:00+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T07:52:00+08:00"
+}

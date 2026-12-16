@@ -1,0 +1,78 @@
+{
+  "id": "zhipuai-cogview-3-flash-free-api-20261202",
+  "title": "智谱开放平台：CogView-3-Flash 长期免费文生图 API（cogview-3-flash）",
+  "platform": "智谱开放平台",
+  "product": "CogView-3-Flash",
+  "model": "cogview-3-flash",
+  "type": "API",
+  "deadline": null,
+  "url": "https://docs.bigmodel.cn/cn/guide/models/free/cogview-3-flash",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验官方免费模型文档 https://docs.bigmodel.cn/cn/guide/models/free/cogview-3-flash （HTTP 200，Markdown 原文称「免费图像生成模型」）、官方 API 定价 https://docs.bigmodel.cn/cn/guide/start/pricing （多模态生成栏：单价免费，Batch API 不支持）、官方模型概览 https://docs.bigmodel.cn/cn/guide/start/model-overview （图像生成表标注「免费模型 适合轻量图像创作」，支持多分辨率），以及官方图像生成接口文档与 OpenAPI：POST https://open.bigmodel.cn/api/paas/v4/images/generations ，模型枚举含 cogview-3-flash。体验中心 modelCode=cogview-3-flash。不要和付费的 CogView-4 / GLM-Image 混为一条，也不要用第三方 NovAI 捆绑列表代替官方条目。",
+  "summary": "智谱官方 /free/ 模型文档、定价页、模型概览与图像生成 OpenAPI 本轮核验：CogView-3-Flash（调用名 cogview-3-flash）是官方托管的免费文生图 API。文档原文称「免费图像生成模型」；定价表将该模型单价标为免费，Batch API 不支持；模型概览将其标为免费模型并写支持多分辨率。官方模型页列出的分辨率包括 1024x1024、768x1344、864x1152、1344x768、1152x864、1440x720、720x1440。调用接口是 https://open.bigmodel.cn/api/paas/v4/images/generations （不是对话补全；该免费模型页上的「接口文档」卡片曾链到对话接口，本条以官方图像生成 API 与 OpenAPI 为准）。需创建 API Key。速率以控制台为准，官方未公布每日总量上限，也未公布截止日期。需要智谱开放平台账号（通常要国内手机号）。不要为这条免费模型去绑卡或打开自动充值。",
+  "free_terms": "入口：https://docs.bigmodel.cn/cn/guide/models/free/cogview-3-flash ；在 https://open.bigmodel.cn/ 注册并创建 API Key，把请求发到 https://open.bigmodel.cn/api/paas/v4/images/generations ，模型名必须是 cogview-3-flash。限额：官方定价表将单价标为免费，Batch API 不支持。官方模型页列出多种分辨率。并发/速率以控制台为准。门槛：智谱开放平台账号，通常需要国内手机号；官方未要求为该免费模型先充值。截止：官方未公布结束日期。不要误用付费的 cogview-4 或 glm-image。若注册或创建 Key 时被要求绑卡或自动充值，请停止。",
+  "claim_steps": [
+    "打开 https://docs.bigmodel.cn/cn/guide/models/free/cogview-3-flash 与 https://docs.bigmodel.cn/cn/guide/start/pricing ，确认 CogView-3-Flash / cogview-3-flash 仍标为免费",
+    "在 https://open.bigmodel.cn/ 注册或登录智谱开放平台（通常需要国内手机号）并创建 API Key。若只为调用这条免费模型却被要求绑卡或打开自动充值，立即停止",
+    "把请求发到官方图像生成接口 https://open.bigmodel.cn/api/paas/v4/images/generations ，模型名必须是 cogview-3-flash，不要用付费的 cogview-4 或 glm-image",
+    "并发上限以控制台速率限制页为准。官方未写截止日，改价或下架以文档和定价页为准"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方免费模型文档与定价",
+      "detail": "确认 cogview-3-flash 仍在 /free/ 文档和定价页中标为免费（单价免费，Batch 不支持）。",
+      "url": "https://docs.bigmodel.cn/cn/guide/models/free/cogview-3-flash"
+    },
+    {
+      "step": "注册并创建 API Key",
+      "detail": "打开智谱开放平台，按提示用本人信息注册或登录（通常要国内手机号），到控制台创建 Key。若只为调用这条免费模型却被要求绑卡或打开自动充值，立即停止。",
+      "url": "https://open.bigmodel.cn/",
+      "note": "通常需要国内手机号"
+    },
+    {
+      "step": "按官方图像生成接口调用",
+      "detail": "请求发到 https://open.bigmodel.cn/api/paas/v4/images/generations ，模型名填 cogview-3-flash。这是图像生成接口，不是对话补全。",
+      "url": "https://docs.bigmodel.cn/api-reference/模型-api/图像生成"
+    },
+    {
+      "step": "注意限速与范围",
+      "detail": "并发以控制台为准。不要和付费 CogView-4、GLM-Image 或第三方网关捆绑列表混淆。"
+    }
+  ],
+  "providers": [
+    {
+      "name": "智谱开放平台",
+      "action_url": "https://open.bigmodel.cn/"
+    },
+    {
+      "name": "CogView-3-Flash 免费模型文档",
+      "action_url": "https://docs.bigmodel.cn/cn/guide/models/free/cogview-3-flash"
+    },
+    {
+      "name": "智谱 API 定价",
+      "action_url": "https://docs.bigmodel.cn/cn/guide/start/pricing"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "cogview-3-flash",
+      "action_url": "https://docs.bigmodel.cn/cn/guide/models/free/cogview-3-flash"
+    }
+  ],
+  "scenes": [
+    "image"
+  ],
+  "barriers": [
+    "need_key",
+    "cn_account"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "需要本人在智谱开放平台注册或登录（通常要国内手机号）并创建 API Key，本轮不能代注册。官方未要求为该免费模型充值或绑卡。",
+    "at": "2026-12-02T01:46:37+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T01:46:37+08:00"
+}

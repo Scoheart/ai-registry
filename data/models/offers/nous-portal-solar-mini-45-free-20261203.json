@@ -1,0 +1,68 @@
+{
+  "id": "nous-portal-solar-mini-45-free-20261203",
+  "title": "Nous Portal：Upstage Solar Mini 4.5 免费路由（upstage/solar-mini-4-5:free，官方标 $0.00/1M）",
+  "deadline": null,
+  "url": "https://portal.nousresearch.com/models",
+  "summary": "据 Nous Portal 公开模型目录核验：目录中同时列出付费的 upstage/solar-mini-4-5（约输入 $0.01 / 输出 $0.04 每百万 tokens）以及免费路由 Upstage: Solar Mini 4.5 (free)，模型 ID 为 upstage/solar-mini-4-5:free，标价 $0.00/1M，free 字段为 true。这是 Solar Mini 4.5 的免费线路，不要与已有免费档里的 Solar Mini 4、也不要与付费 ID 混用。需 Nous Portal 账号。此前实测免费档账户余额为 $0 时不能创建 API Key，免费模型可在 Portal 网页或 Hermes Agent 里用；想走 API 可能需先自行充值，未充值请只用网页或 Hermes。官方目录未公布这条免费路由的截止日，可能随时调整。不要为了调用这条免费模型去绑卡或充值。",
+  "claim_steps": [
+    "打开 https://portal.nousresearch.com/models 并登录已有 Nous Portal 账号",
+    "只选用仍标 FREE / $0 的 upstage/solar-mini-4-5:free，不要选付费的 upstage/solar-mini-4-5",
+    "可在 Portal 网页对话或 Hermes Agent 中使用；免费档余额为 $0 时可能无法创建 API Key，不要为此充值"
+  ],
+  "collected_at": "2026-12-04T21:16:19+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "已有 Nous Portal 账号。此前免费档余额为 $0 时不能创建 API Key，免费模型可在网页或 Hermes 使用。本轮自动化无法代填登录去复核。不要为这条去充值或绑卡。",
+    "at": "2026-12-04T21:16:19+08:00"
+  },
+  "platform": "Nous Portal",
+  "category": "providers",
+  "claim_guide": [
+    {
+      "step": "打开模型目录并登录",
+      "detail": "打开 Nous Portal 模型列表，使用已有账号登录。有 Google 登录时优先使用。",
+      "url": "https://portal.nousresearch.com/models"
+    },
+    {
+      "step": "选用免费模型 ID",
+      "detail": "只挑选仍标 FREE 或 $0 的 upstage/solar-mini-4-5:free，不要选用付费的 upstage/solar-mini-4-5。",
+      "url": "https://portal.nousresearch.com/models"
+    },
+    {
+      "step": "在网页或 Hermes 中使用",
+      "detail": "可在 Portal 对话或 Hermes Agent 里对该免费模型发一条短消息做验证。若账户余额为 $0 仍不能创建 API Key，请继续只用网页或 Hermes，不要为此充值或绑卡。",
+      "note": "免费档余额 $0 时可能没有 API 权限"
+    }
+  ],
+  "product": "Nous Portal Solar Mini 4.5 free",
+  "model": "upstage/solar-mini-4-5:free",
+  "type": "免费路由",
+  "source": "Nous Portal 公开模型目录 https://portal.nousresearch.com/models（2026-12-04 21:00 档抓取，条目为 Upstage: Solar Mini 4.5 (free)，tokenPrice $0.00/1M）",
+  "providers": [
+    {
+      "name": "Nous Portal",
+      "action_url": "https://portal.nousresearch.com/models"
+    }
+  ],
+  "agents": [
+    {
+      "name": "Hermes Agent",
+      "action_url": "https://hermes-agent.nousresearch.com/"
+    }
+  ],
+  "models": [
+    {
+      "name": "upstage/solar-mini-4-5:free",
+      "action_url": "https://portal.nousresearch.com/models"
+    }
+  ],
+  "scenes": [
+    "api",
+    "chat"
+  ],
+  "barriers": [
+    "need_account"
+  ],
+  "section": "provider"
+}

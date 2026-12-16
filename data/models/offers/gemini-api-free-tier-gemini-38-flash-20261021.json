@@ -1,0 +1,66 @@
+{
+  "id": "gemini-api-free-tier-gemini-38-flash-20261021",
+  "title": "Gemini API 免费层：gemini-3.8-flash 输入输出免费，无需开通付费账单",
+  "model": "Gemini 3.8 Flash",
+  "type": "API",
+  "deadline": null,
+  "url": "https://x.com/handlezex/status/2112759537073553531",
+  "summary": "Google 官方定价页（10/19 更新）显示 gemini-3.8-flash 在 Gemini API Free Tier 下输入、输出和上下文缓存均免费，只需在 AI Studio 创建 API Key 即可调用。免费层数据会被用于改进产品，且有速率限制，Search/Maps 联网不含在免费层。",
+  "source": "X @handlezex；官方定价页 https://ai.google.dev/gemini-api/docs/pricing",
+  "collected_at": "2026-10-21T12:50:00+08:00",
+  "expired": false,
+  "providers": [
+    {
+      "name": "Google AI Studio",
+      "action_url": "https://aistudio.google.com/apikey"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "gemini-3.8-flash",
+      "action_url": "https://ai.google.dev/gemini-api/docs/pricing"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "platform": "Google AI Studio",
+  "claim_guide": [
+    {
+      "step": "打开 API Key 页",
+      "detail": "打开 Google AI Studio 的 API Key 页面",
+      "url": "https://aistudio.google.com/apikey"
+    },
+    {
+      "step": "登录",
+      "detail": "使用你的 Google 账号登录。这是谷歌产品，直接用谷歌账号即可",
+      "url": "https://aistudio.google.com/apikey"
+    },
+    {
+      "step": "创建免费档密钥",
+      "detail": "在页面中创建 API Key，放到你的 Gemini 项目下。2026-11-10 实测：可在现有 Gemini 项目中创建免费档密钥，创建时不能设置过期时间或额度上限。免费档无需开通付费账单。不要改动你已经存在的旧密钥，除非你明确要轮换",
+      "note": "创建 Key 时不能设过期或额度"
+    },
+    {
+      "step": "确认免费模型与条款",
+      "detail": "到 Google AI 的官方定价页确认目标模型（条目写的是 gemini-3.8-flash）在 Free Tier 下是否仍显示输入、输出和上下文缓存免费。限额与可用地区以官方定价/配额页为准，不要沿用过期截图"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "把密钥放到环境变量，按 AI Studio 或 Gemini API 文档发一条最小请求。成功返回即领取完成。也可在 AI Studio 里直接试聊同一模型作对照"
+    }
+  ],
+  "auto_claim": {
+    "status": "success",
+    "note": "已创建 Gemini 免费档 API key，无过期时间和额度上限",
+    "at": "2026-11-10"
+  },
+  "claim_steps": [
+    "在 AI Studio 创建 API Key"
+  ]
+}

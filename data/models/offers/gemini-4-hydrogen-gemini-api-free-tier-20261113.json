@@ -1,0 +1,80 @@
+{
+  "id": "gemini-4-hydrogen-gemini-api-free-tier-20261113",
+  "title": "Gemini 4 Hydrogen 上线：Gemini API / AI Studio 免费档可直接调用（输入输出免费，1M 上下文）",
+  "platform": "Google AI Studio",
+  "product": "Gemini API",
+  "model": "gemini-4-hydrogen",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://ai.google.dev/gemini-api/docs/pricing#gemini-4-hydrogen",
+  "source": "Google 官方博客《Introducing Gemini 4 Hydrogen》（2026-11-12）、Gemini API 官方定价页；据 X 上的报道（@GoogleAIStudio 等，北京 11/13 02:00 前后）",
+  "summary": "Google 11 月 12 日（北京时间 13 日凌晨）发布 Gemini 4 Hydrogen，接替 Gemini 3.8 Flash，定位是快速、省钱的日常编码和 Agent 主力模型，支持 1M 上下文、最长约 1M 输出，有 low / medium / high（默认）/ xhigh 四档思考深度。据 Google 官方博客，它面向 Google AI Studio 和 Gemini API 的所有档位开放；官方定价页写明标准接口在免费档下输入、输出和缓存都免费，付费档为每百万输入 1.5 美元、输出 7.5 美元。限制：免费档没有 Google 搜索和地图接地（Grounding），Batch / Flex 等接口不在免费档，免费档数据会被用于改进 Google 产品；具体每分钟和每天的次数以 AI Studio 里显示的限额为准（按项目计算，每天太平洋时间零点重置）。门槛：只需 Google 账号，不用绑卡，网络要能访问 Google。官方未设截止日期。另外 Gemini App 免费用户只能在自动选型时用到它，Antigravity 里仅对付费 AI Pro / Ultra 开放。",
+  "claim_steps": [
+    "用 Google 账号登录 Google AI Studio",
+    "在 API Key 页面创建或复制免费档 Key（项目不开结算即为免费档）",
+    "调用时模型名填 gemini-4-hydrogen，或直接在 AI Studio 对话里选这个模型"
+  ],
+  "claim_guide": [
+    {
+      "step": "登录 AI Studio",
+      "detail": "用 Google 账号登录 Google AI Studio",
+      "url": "https://aistudio.google.com/",
+      "note": "需要能访问 Google 的网络"
+    },
+    {
+      "step": "创建免费档 Key",
+      "detail": "进入 API Key 页面新建或复制已有 Key；所在项目不开结算账号即为免费档",
+      "url": "https://aistudio.google.com/apikey",
+      "note": "免费档数据会被用于改进 Google 产品"
+    },
+    {
+      "step": "先在网页里试",
+      "detail": "在 AI Studio 新建对话，模型选择器里选 Gemini 4 Hydrogen",
+      "url": "https://aistudio.google.com/prompts/new_chat?model=gemini-4-hydrogen",
+      "note": ""
+    },
+    {
+      "step": "API 调用",
+      "detail": "用官方 google-genai SDK 或 OpenAI 兼容接口，模型名填 gemini-4-hydrogen",
+      "url": "https://ai.google.dev/gemini-api/docs/models/gemini-4-hydrogen",
+      "note": ""
+    },
+    {
+      "step": "查看限额",
+      "detail": "在 AI Studio 的用量与限额页面查看本项目的每分钟/每天限额",
+      "url": "https://ai.google.dev/gemini-api/docs/rate-limits",
+      "note": "限额按项目计算，太平洋时间零点重置"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Google AI Studio",
+      "action_url": "https://aistudio.google.com/apikey"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "gemini-4-hydrogen",
+      "action_url": "https://aistudio.google.com/prompts/new_chat?model=gemini-4-hydrogen"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "coding",
+    "agent"
+  ],
+  "barriers": [
+    "need_key",
+    "need_google",
+    "region_block"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-13T04:30:00+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "success",
+    "note": "你已有 Google AI Studio 账号和免费档 key，不用新领，直接用模型名 gemini-4-hydrogen 调用即可。",
+    "at": "2026-11-13T04:20:00+08:00"
+  }
+}

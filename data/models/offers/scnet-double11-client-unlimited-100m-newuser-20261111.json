@@ -1,0 +1,66 @@
+{
+  "agents": [
+    {
+      "name": "SCNet 客户端",
+      "action_url": "https://www.scnet.cn"
+    }
+  ],
+  "models": [],
+  "providers": [],
+  "scenes": [
+    "chat",
+    "science"
+  ],
+  "barriers": [
+    "need_client",
+    "cn_account"
+  ],
+  "expired": false,
+  "collected_at": "2026-11-11T02:06:00+08:00",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "需中国手机号注册并安装 SCNet 客户端。官网写明赠送 Tokens 用尽后会自动扣现金余额，不要在用尽后继续使用。",
+    "at": "2026-11-26T00:27:20+08:00"
+  },
+  "id": "scnet-double11-client-unlimited-100m-newuser-20261111",
+  "title": "超算互联网 SCNet 双11：新用户可领 1 亿 Tokens（领至 12/31，到账后 30 天有效；原客户端不限量文案已撤）",
+  "platform": "超算互联网 SCNet",
+  "product": "SCNet 11.11 年终钜惠",
+  "model": "SCNet-Max 等客户端旗舰模型",
+  "type": "限时",
+  "deadline": "2026-12-31T23:59:59+08:00",
+  "url": "https://www.scnet.cn/home/subject/double11/index.html",
+  "source": "iGetoken 快讯（官网活动页 + 中国科学报 / 赛迪网 / 环球网交叉）；每经网、界面新闻 11/6 报道",
+  "summary": "据 SCNet 官网双11活动页本轮核验。原「客户端旗舰模型词元不限量至 11/30」的表述已从官方活动页消失，不能再按不限量宣传；「旗舰模型」目前更多出现在 MaaS 特惠套餐等付费档。仍在的是新人礼「1亿 Tokens 免费领」：活动时间 2026-11-06 00:00 至 2026-12-31 23:59 北京时间，仅限活动期间新注册用户、每账号 1 次、每日库存有限，须在客户端「新人专享」入口领取；到账后有效期 30 天，首期默认发放 GLM-5.3-Flash 额度，实际模型可能调整。官网写明赠送 Tokens 优先使用，用完后将自动扣减现金余额；若不希望产生扣费，须在赠送 Tokens 用完前停止使用。国内账号，注册通常需手机号。这些客户端内权益不能导出为 API Key。不要购买秒杀或套餐来验证免费。",
+  "claim_steps": [
+    "打开 https://www.scnet.cn/home/subject/double11/index.html 确认新人礼仍在，并阅读用尽后扣现金余额的说明",
+    "从 https://www.scnet.cn 下载最新版客户端（Windows / macOS / Android）并注册或登录（活动期内新注册才有 1 亿 Tokens）",
+    "在客户端「新人专享」入口领取 1 亿 Tokens；不要购买秒杀、套餐或继续调用到现金扣费"
+  ],
+  "claim_guide": [
+    {
+      "step": "阅读活动页",
+      "detail": "打开超算互联网双11活动页，确认「1亿 Tokens 免费领」的时间窗、每账号一次和用尽后扣现金余额的说明。官方页已不再写客户端旗舰模型词元不限量。",
+      "url": "https://www.scnet.cn/home/subject/double11/index.html"
+    },
+    {
+      "step": "下载最新客户端",
+      "detail": "从 SCNet 官网下载最新版客户端（Windows 10+、macOS 13+、Android）。官方强调须用最新版，旧版可能没有领取入口。",
+      "url": "https://www.scnet.cn"
+    },
+    {
+      "step": "注册或登录",
+      "detail": "1 亿 Tokens 只给活动期间（至 2026-12-31 23:59 北京时间）新注册的账号。国内账号通常需要手机号。"
+    },
+    {
+      "step": "在客户端领取",
+      "detail": "登录后到客户端「新人专享」入口领取。到账后有效期 30 天，首期默认是 GLM-5.3-Flash 额度。"
+    },
+    {
+      "step": "避免扣费",
+      "detail": "赠送 Tokens 用尽后会自动扣减现金余额。不要在免费额度用完后继续调用，也不要购买秒杀或套餐来验证免费。这些额度不能导出为 API Key。",
+      "note": "未核验是否强制绑卡。"
+    }
+  ],
+  "last_verified_at": "2026-11-26T00:27:20+08:00"
+}

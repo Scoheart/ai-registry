@@ -1,0 +1,77 @@
+{
+  "id": "opencode-jev-113-free-decision-api-20261111",
+  "title": "OpenCode Console：Jev 1.13 Free 结构化决策模型限时免费（System One 接口）",
+  "platform": "OpenCode",
+  "product": "OpenCode Console (Zen)",
+  "model": "Jev 1.13 Free（jev-1.13-free）",
+  "type": "API",
+  "deadline": null,
+  "url": "https://opencode.ai/docs/zen/#jev",
+  "source": "OpenCode Zen 官方文档（2026-11-11 14:10 北京抓取）；火花工坊 11/10 免费额度汇总提及",
+  "summary": "据 OpenCode Zen 官方文档，OpenCode Console 新增 TypeSafe AI 的 Jev 1.13 决策模型，并上架免费版 Jev 1.13 Free，写明限时免费。Jev 属于 System One 类模型，不生成长文本，而是对一段状态按你定义的问题打分，直接返回是/否、多选或评分结果和概率，适合路由、分类、紧急程度判断等快速决策；一次请求可并行问多个问题。定价表中免费版的输入、输出均为 Free，付费版 Jev 1.13 另行计费。它走单独的 System One 接口，不是聊天模型，OpenCode 客户端里不能直接对话。需要 OpenCode Console 账号和 API Key，是否要先充值文档未单独说明；官方没有公布截止日期和每日限额。",
+  "claim_steps": [
+    "打开 opencode.ai 登录 OpenCode Console（Zen）",
+    "在 Console 的 API Keys 处创建 Key",
+    "向 https://opencode.ai/inference/systemone/v1/systemone 发 POST，Header 带 Authorization: Bearer <Key>",
+    "请求体 model 填 jev-1.13-free，state 填待判断的文本，questions 里按 noul / choice / score 定义问题"
+  ],
+  "claim_guide": [
+    {
+      "step": "登录 Console",
+      "detail": "打开 OpenCode 官网，点右上角登录进入 OpenCode Console（Zen）",
+      "url": "https://opencode.ai/",
+      "note": "登录方式以页面为准"
+    },
+    {
+      "step": "创建 API Key",
+      "detail": "在 Console 里找到 API Keys，新建一个 Key 并立即复制保存",
+      "url": "https://opencode.ai/docs/zen/",
+      "note": "能设额度上限就设低一些"
+    },
+    {
+      "step": "确认免费模型",
+      "detail": "在 Zen 文档的 Pricing / Free models 部分确认 Jev 1.13 Free 仍标为免费",
+      "url": "https://opencode.ai/docs/zen/",
+      "note": "名单会轮换"
+    },
+    {
+      "step": "发起调用",
+      "detail": "POST https://opencode.ai/inference/systemone/v1/systemone，Header 加 Authorization: Bearer <Key> 和 Content-Type: application/json；body 写 model=jev-1.13-free、state=待判断文本、questions={问题ID:{type:noul/choice/score, instructions:...}}",
+      "url": "https://opencode.ai/docs/zen/",
+      "note": "不是 chat/completions 接口"
+    },
+    {
+      "step": "查看结果",
+      "detail": "返回结果按问题 ID 给出取值和概率，可直接在代码里用",
+      "url": "https://opencode.ai/docs/zen/",
+      "note": ""
+    }
+  ],
+  "providers": [
+    {
+      "name": "OpenCode Console",
+      "action_url": "https://opencode.ai/"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Jev 1.13 Free",
+      "action_url": "https://opencode.ai/docs/zen/"
+    }
+  ],
+  "scenes": [
+    "coding"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-11T14:25:00+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "failed",
+    "note": "OpenCode Console 登录页空白、无登录选项，本轮没领成，下轮重试",
+    "at": "2026-11-11T14:12:00+08:00"
+  }
+}

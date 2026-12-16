@@ -1,0 +1,62 @@
+{
+  "id": "hiapi-signup-bonus-200-credits-20261201",
+  "title": "HiAPI：新用户注册自动送 200 credits，官方写不过期、不必兑换码（展示窗写到 2035-01-01）",
+  "platform": "HiAPI",
+  "product": "HiAPI",
+  "model": "官方写可用于 API、Playground 与生图，未在该页列出模型清单",
+  "type": "注册赠金",
+  "deadline": "2035-01-01T00:00:00+08:00",
+  "url": "https://hiapi.ai/en/promotions/signup-bonus-200",
+  "source": "HiAPI 官方活动页 https://hiapi.ai/en/promotions/signup-bonus-200 与中文页、促销总目录（本轮 2026-12-01 21:00 核验）",
+  "summary": "据 HiAPI 中英文官方活动页本轮核验：新用户注册时自动获得 200 credits，不必兑换码，可用于 API 调用、Playground 试模型和生图。官方写 credits remains valid indefinitely（到账后不过期）。活动展示窗印的是 Oct 20, 2026 – Jan 1, 2035，这是活动展示期，不是 credits 过期日。该页未说明 200 credits 的法币等值，也未写是否必须绑卡，不能自行补成免绑卡。用尽后如何续用，该页未展开。这是官网仍在展示的长期注册赠金，不是今天新宣布。与已结束的黑五每天 1000 万 DeepSeek Token 不是同一活动。不要为这笔赠金去充值或打开自动充值。",
+  "claim_steps": [
+    "打开 https://hiapi.ai/en/promotions/signup-bonus-200 或中文页 https://hiapi.ai/zh/promotions/signup-bonus-200 确认活动仍在展示",
+    "注册 HiAPI 账号；若弹出绑卡或付款，立即停止",
+    "注册后在控制台查看 200 credits 是否自动到账，再创建 API Key",
+    "不要为赠金去充值，也不要打开自动充值"
+  ],
+  "claim_guide": [
+    {
+      "step": "打开官方活动页",
+      "detail": "确认仍写注册自动送 200 credits、不必兑换码、credits 不过期。",
+      "url": "https://hiapi.ai/en/promotions/signup-bonus-200"
+    },
+    {
+      "step": "注册账号",
+      "detail": "按官网注册流程创建账号。该页未写是否必须绑卡；若要求添加支付方式或充值，立即停止。",
+      "url": "https://hiapi.ai/zh/promotions/signup-bonus-200"
+    },
+    {
+      "step": "确认到账",
+      "detail": "在控制台余额或账单页查看 200 credits 是否自动到账。官方写不必兑换码。"
+    },
+    {
+      "step": "创建 API Key",
+      "detail": "在控制台创建 Key。能设额度上限就设较低上限。密钥不要发到聊天或网页里。",
+      "note": "不要为赠金充值或打开自动充值。"
+    }
+  ],
+  "providers": [
+    {
+      "name": "HiAPI",
+      "action_url": "https://hiapi.ai/en/promotions/signup-bonus-200"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "api"
+  ],
+  "barriers": [
+    "need_signup",
+    "card_uncertain"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方写注册自动到账且 credits 不过期，但未写清是否必须绑卡，零费用边界未完全核实；本轮也不能安全代填登录凭据，未代注册。不要为赠金充值。",
+    "at": "2026-12-01T21:12:20+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-01T21:12:20+08:00"
+}

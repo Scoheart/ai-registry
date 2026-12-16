@@ -1,0 +1,59 @@
+{
+  "id": "bilibili-index-translate-35b-free-public-api-20261018",
+  "title": "B站 Index-Translate：35B-A3B 翻译模型免费公开 API，免注册免 Key，OpenAI 兼容",
+  "model": "Index-Translate-35B-A3B（另有 2B / 9B 开源权重）",
+  "type": "API",
+  "deadline": null,
+  "url": "https://x.com/ARTJUNKIEinc/status/2109978599981986204",
+  "summary": "B站（bilibili）开源的多语言翻译模型 Index-Translate 提供免费公开 API。只适合翻译，不是通用对话模型。官方 README 写 10/4 开放免费 API、10/10 加图片翻译；也可配合沉浸式翻译等插件通过官方脚本本地代理使用；2B/9B/35B 权重在 Hugging Face 和 ModelScope 开源，可本地跑；官方没写免费期限和限流规则。截止：未写截止时间与限流。",
+  "source": "x @ARTJUNKIEinc；官方 GitHub bilibili/Index-Translate",
+  "collected_at": "2026-10-18T11:50:00+08:00",
+  "expired": false,
+  "source_post_id": "2109978599981986204",
+  "product": "Index-Translate free public API",
+  "post_time_bj": "2026-10-13T20:04:34+08:00",
+  "providers": [
+    {
+      "name": "Index-Translate 免费 API（在线 Demo / API 入口）",
+      "action_url": "https://index-translate.bilibili.com/"
+    },
+    {
+      "name": "API 快速上手（GitHub README）",
+      "action_url": "https://github.com/bilibili/Index-Translate#option-1-free-online-api-zero-gpu-setup"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Index-Translate 权重（Hugging Face）",
+      "action_url": "https://huggingface.co/collections/IndexTeam/index-translate"
+    },
+    {
+      "name": "Index-Translate 权重（ModelScope）",
+      "action_url": "https://modelscope.cn/collections/IndexTeam/Index-Translate"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "translate"
+  ],
+  "barriers": [
+    "zero_signup"
+  ],
+  "platform": "Index-Translate",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "这一条通常免注册、免 API Key，打开即可用。不要被社交媒体链接带到仿冒站，优先用下面的官方地址。可用的官方入口包括：Index-Translate 免费 API（在线 Demo / API 入口）：https://index-translate.bilibili.com/。API 快速上手（GitHub README）：https://github.com/bilibili/Index-Translate#option-1-free-online-api-zero-gpu-setup。注册/登录入口：https://duck.ai/",
+      "url": "https://index-translate.bilibili.com/"
+    },
+    {
+      "step": "直接使用",
+      "detail": "公开 API 免费、免 Key"
+    },
+    {
+      "step": "如需接入工具",
+      "detail": "若要把公开端点接到本地工具，只填写条目或官方文档里已经写明的 URL、请求头或模型名。不要把其他平台的密钥填进去。免 Key 的公共接口往往有排队、限流，且不稳定"
+    }
+  ]
+}

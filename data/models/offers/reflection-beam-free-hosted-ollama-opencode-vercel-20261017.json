@@ -1,0 +1,64 @@
+{
+  "id": "reflection-beam-free-hosted-ollama-opencode-vercel-20261017",
+  "title": "Reflection Beam 免费托管调用：Ollama beam:cloud / OpenCode Zen beam-free / Vercel reflection/beam-free",
+  "model": "Reflection Beam 1.0（501B MoE / 23B 激活）",
+  "type": "限时",
+  "deadline": "2026-11-09T16:01:00+08:00",
+  "url": "https://x.com/ollama/status/2111087699574903061",
+  "summary": "Reflection 开源 Beam 1.0 后，多家平台同步上线免费托管版本。与已收录的 HF 开源权重条目不同，这里无需自备算力。Ollama 官方页写明 beam:cloud 免费到 2026-11-09 00:01 PST（北京时间 11/9 16:01），之后按 $0.125/$0.40 每百万输入/输出计费；领取：ollama.com 注册登录 → Settings → Keys 建 API Key，或装 Ollama 后 `ollama launch claude --model beam:cloud`；OpenCode Zen 需 Console Key 且不对中国大陆/港澳开放；Vercel 需 AI Gateway Key；Reflection 开源 Beam 1.0 后，多家平台同步上线免费托管版本：Ollama 官方宣布 beam:cloud 限时免费（美国托管、零数据保留，可用 `ollama launch claude --model beam:cloud` 接入 Claude Code，也支持 OpenCode / Hermes / OpenClaw）；OpenCode Zen 新增 Beam Free（beam-free），输入输出与缓存均免费，但不对中国大陆及港澳等地区开放，数据保留 30 天；Vercel AI Gateway 上架 reflection/beam-free（1M 上下文，最大输出 131K）；更新（11/8）：Ollama 模型页现已写明 beam:cloud 免费到北京时间 11/9 16:01，过后转为付费，脚本里写着 beam:cloud 的要提前换模型。截止：均未公布截止时间和额度上限，北京时间 2026-11-09 16:01。",
+  "source": "x.com/ollama/status/2111087699574903061 + x.com/EastSavin/status/2111124822394847299 + x.com/aiptsd/status/2111130775160537397；核实 ollama.com/library/beam、opencode.ai/docs/zen、vercel.com/ai-gateway/models/beam-free",
+  "collected_at": "2026-10-17T00:58:00+08:00",
+  "expired": true,
+  "source_post_id": "2111087699574903061",
+  "product": "Ollama Cloud beam:cloud / OpenCode Zen beam-free / Vercel AI Gateway reflection/beam-free",
+  "post_time_bj": "2026-10-16T21:31:44+08:00",
+  "providers": [
+    {
+      "name": "Ollama",
+      "action_url": "https://ollama.com/settings/keys"
+    },
+    {
+      "name": "OpenCode Zen",
+      "action_url": "https://opencode.ai/zen"
+    },
+    {
+      "name": "Vercel AI Gateway",
+      "action_url": "https://vercel.com/docs/ai-gateway"
+    }
+  ],
+  "agents": [
+    {
+      "name": "Ollama",
+      "action_url": "https://ollama.com/download"
+    },
+    {
+      "name": "OpenCode",
+      "action_url": "https://opencode.ai/download"
+    }
+  ],
+  "models": [
+    {
+      "name": "beam:cloud (Ollama)",
+      "action_url": "https://ollama.com/library/beam"
+    },
+    {
+      "name": "reflection/beam-free (Vercel)",
+      "action_url": "https://vercel.com/ai-gateway/models/beam-free"
+    },
+    {
+      "name": "Beam Free (OpenCode Zen)",
+      "action_url": "https://opencode.ai/docs/zen/"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key",
+    "need_client"
+  ],
+  "related_post_urls": [
+    "https://x.com/vastplan/status/2119224036760621455"
+  ]
+}

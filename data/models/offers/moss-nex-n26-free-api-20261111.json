@@ -1,0 +1,85 @@
+{
+  "id": "moss-nex-n26-free-api-20261111",
+  "title": "MOSS API：Nex-N2.6 多模态 Agent 模型限时免费调用（0 积分，OpenAI / Anthropic 兼容）",
+  "platform": "Moss 开放平台",
+  "product": "MOSS API · Nex-N2.6",
+  "model": "nex-n2.6",
+  "type": "API",
+  "deadline": null,
+  "url": "https://platform.moss.cn/docs/models/nex-n2-6",
+  "source": "MOSS API 官方模型文档 platform.moss.cn/docs/models/nex-n2-6（2026-11-11 21:05 北京抓取）；据 X 上的报道（@MOSS_Global、@NexEcosystem 官推，11/11 20:08–20:52 北京）",
+  "summary": "上海创智学院开源的多模态 Agent 模型 Nex-N2.6 于 11 月 11 日发布（基于 GLM-5.3-Flash 后训练，支持文本、图片、视频输入，文本输出，可函数调用）。据 X 上的报道，MOSS 官方账号宣布 Nex-N2.6 可通过 MOSS API 免费调用；MOSS API 官方模型文档写明计费为「限时免费」、0 积分，所有有效的 MOSS API Key 都能调用，同时支持 Chat Completions、Responses 和 Anthropic Messages 三种协议。限制：单次输出默认 8192、上限 131072 Token；请求体（含编码后的图片/视频）不超过 10 MiB，视频仅 MP4/WebM，不支持文件上传引用；官方未写免费截止时间和用量上限，响应里仍会返回 Token 用量。账号门槛：需注册 MOSS 开放平台账号并创建 API Key（登录方式以控制台为准）。注意：同平台的 MOSS-Image 生图 API 已于 11 月 11 日 12:00 开始收费，免费的只有 Nex-N2.6。",
+  "claim_steps": [
+    "打开 MOSS 开放平台控制台并注册登录",
+    "在 API Keys 页面创建 API Key",
+    "OpenAI 兼容客户端 base_url 填 https://api.mosi.cn/v1，model 填 nex-n2.6",
+    "Anthropic 兼容客户端用 https://api.mosi.cn（x-api-key + anthropic-version: 2023-06-01）"
+  ],
+  "claim_guide": [
+    {
+      "step": "打开控制台",
+      "detail": "进入 MOSS 开放平台控制台，按页面提示注册并登录",
+      "url": "https://platform.mosi.cn/",
+      "note": "登录方式以页面为准"
+    },
+    {
+      "step": "创建 API Key",
+      "detail": "在左侧 Configuration → API Keys 新建一个 Key，能设过期或额度就设上",
+      "url": "https://platform.mosi.cn/",
+      "note": "Key 只显示一次，立即保存"
+    },
+    {
+      "step": "查看模型文档",
+      "detail": "打开 Nex N2.6 模型页确认计费仍为「限时免费」、0 积分",
+      "url": "https://platform.moss.cn/docs/models/nex-n2-6",
+      "note": ""
+    },
+    {
+      "step": "配置 OpenAI 兼容客户端",
+      "detail": "base_url 填 https://api.mosi.cn/v1，鉴权用 Bearer Key，model 填 nex-n2.6，调用 /v1/chat/completions 或 /v1/responses",
+      "url": "https://platform.moss.cn/docs/models/nex-n2-6",
+      "note": ""
+    },
+    {
+      "step": "配置 Anthropic 兼容客户端（可选）",
+      "detail": "Messages 协议请求 https://api.mosi.cn/v1/messages，用 x-api-key 头并传 anthropic-version: 2023-06-01",
+      "url": "https://platform.moss.cn/docs/models/nex-n2-6",
+      "note": "Messages 协议不支持视频"
+    },
+    {
+      "step": "发一条测试请求",
+      "detail": "发一条短文本请求，确认返回正常并在用量页看到 0 积分扣费",
+      "url": "https://platform.mosi.cn/",
+      "note": ""
+    }
+  ],
+  "providers": [
+    {
+      "name": "MOSS 开放平台",
+      "action_url": "https://platform.mosi.cn/"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "nex-n2.6",
+      "action_url": "https://platform.moss.cn/docs/models/nex-n2-6"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat",
+    "vision"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-11T21:20:00+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "failed",
+    "note": "platform.mosi.cn 证书无效（ERR_CERT_AUTHORITY_INVALID），页面打不开，未注册",
+    "at": "2026-11-11 21:16 北京"
+  }
+}

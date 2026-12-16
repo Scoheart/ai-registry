@@ -1,0 +1,69 @@
+{
+  "id": "iteracompute-kimi-k3-free-route-20261021",
+  "title": "IteraCompute 上线 Kimi K3 Free：零 token 费调用 Kimi K3（需累计充值 $10，很慢）",
+  "model": "Kimi K3 (moonshotai/kimi-k3-free)",
+  "type": "API",
+  "deadline": null,
+  "url": "https://x.com/beingsalluu/status/2112850482435961126",
+  "summary": "据 IteraCompute 较早免费页整理：Kimi K3 Free 路由输入、缓存、输出都是 0 美元，1M 上下文，支持工具调用、推理、视觉和流式，OpenAI 兼容。开通这条线路的前提是账户累计净充值至少 10 美元（赠送额和手续费不算，退款后低于 10 美元会被停用）；官方明说这条免费线路特别慢、要排队，想要速度得用付费 Kimi K3。免绑卡的每月免费额度现已改在 Auto 路由上（每月 3000 万 tokens，128K 上下文），不再钉死 Qwen3.8-27B，官方写明该促销截止于 2026 年 11 月 24 日 00:00 太平洋时间（北京时间 16:00），详见 IteraCompute Auto 那条。",
+  "source": "X @beingsalluu；IteraCompute 免费页 https://iteracompute.com/free/ 核实",
+  "collected_at": "2026-10-21T18:45:00+08:00",
+  "expired": false,
+  "source_post_id": "2112850482435961126",
+  "post_time_bj": "2026-10-21T18:16:24+08:00",
+  "product": "IteraCompute · moonshotai/kimi-k3-free",
+  "providers": [
+    {
+      "name": "IteraCompute",
+      "action_url": "https://platform.iteracompute.com/sign-up"
+    },
+    {
+      "name": "API Keys",
+      "action_url": "https://platform.iteracompute.com/api-keys"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Kimi K3 Free 模型页",
+      "action_url": "https://iteracompute.com/models/kimi-k3-free/"
+    },
+    {
+      "name": "免费 API 说明",
+      "action_url": "https://iteracompute.com/free/"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key",
+    "deposit_hold"
+  ],
+  "platform": "IteraCompute",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "打开该平台的官网、控制台或文档中给出的注册页。可用的官方入口包括：IteraCompute：https://platform.iteracompute.com/sign-up。API Keys：https://platform.iteracompute.com/api-keys。注册/登录入口：https://platform.iteracompute.com/",
+      "url": "https://platform.iteracompute.com/sign-up"
+    },
+    {
+      "step": "登录或注册",
+      "detail": "先完成注册（优先 Google，其次邮箱）。该优惠通常还要绑定付款方式才能激活免费额度或 API。是否绑卡请你自己决定。绑卡前看清是否会自动扣费",
+      "url": "https://platform.iteracompute.com/sign-up"
+    },
+    {
+      "step": "领取额度或创建 API Key",
+      "detail": "Kimi K3 Free 需累计净充值 ≥ $10，之后 token 免费但线路很慢、无 SLA。Qwen3.8-27B 免费档每月 30M tokens、无需绑卡。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+    },
+    {
+      "step": "建议的密钥设置",
+      "detail": "能设过期时间就选大约一周，能设额度上限就设较低上限。若页面只有「永久」或没有限额选项，按实际界面创建，并尽快把密钥放到安全的地方，而不是聊天记录里"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "回到控制台查看免费额度、余额、模型列表或订单/密钥列表，确认对应项目已经出现。如果是 API，把密钥放到环境变量里，按官方文档发一条最小请求。能正常返回即表示领取成功"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "openrouter-free-collection-20261009",
+  "title": "OpenRouter 免费模型合集：当前 13 个零价模型（含 11 个 :free）",
+  "model": "OpenRouter free 合集",
+  "type": "API",
+  "deadline": null,
+  "url": "https://openrouter.ai/collections/free-models",
+  "summary": "本轮抓取 OpenRouter 官方模型目录，价格为 0 的模型共 13 个：baidu/ernie-5.5-flash-preview:free、liquid/lfm-3-1.7b:free、particle-ai/particle-1:free、recursive/flint-v1.0:free、nvidia/nemotron-3.5-super-vl:free、nvidia/nemotron-3.5-lightning:free、nvidia/nemotron-3-ultra-550b-a55b:free、nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free、google/gemma-4-26b-a4b-it:free、google/gemma-4-31b-it:free、google/lyria-3-pro-preview、google/lyria-3-clip-preview，以及路由 openrouter/free。其中 11 个 ID 以 :free 结尾。官方合集页写明：:free 变体用量不按 token 计费，也不要求先买额度，但有速率限制（文档为每分钟 20 次、每天 50 次；账户累计购买满 $10 额度后每天可升至 1,000 次，失败请求也计入）。其他标价 $0 但不带 :free 的模型（本轮为两个 Lyria 预览）仍可能要求账户有余额。名单会变动，不要当成固定目录。敏感内容慎用。此前条目曾写约 16–19 个并提到 Inkling 等，已按本轮官方目录更正。",
+  "source": "本轮直接请求 OpenRouter 官方 GET https://openrouter.ai/api/v1/models（2026-11-30 北京时间晚间），筛选 prompt 与 completion 价格均为 0 的模型；并对照官方免费合集页说明。",
+  "collected_at": "2026-10-09T17:23:25+08:00",
+  "expired": false,
+  "source_post_id": "2108335507100901756",
+  "product": "OpenRouter Free Models",
+  "providers": [
+    {
+      "name": "OpenRouter",
+      "action_url": "https://openrouter.ai/keys"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Free models collection",
+      "action_url": "https://openrouter.ai/collections/free-models"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "platform": "OpenRouter",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "打开 OpenRouter 登录页。一个账号可以调用当前所有 :free 或标价 $0 的端点，不必按模型重复注册",
+      "url": "https://openrouter.ai/sign-in"
+    },
+    {
+      "step": "登录或注册",
+      "detail": "打开登录页后，优先点「Continue with Google / 使用 Google 登录」。没有谷歌按钮时，再用邮箱注册（推荐 Gmail），然后到邮箱查收验证邮件或验证码。不要勾选不必要的营销订阅。遇到手机验证、绑卡、实名或人机验证且无法继续时，请自行在该页完成，不要寻找绕过方法。OpenRouter 支持 Google、GitHub 和邮箱登录",
+      "url": "https://openrouter.ai/sign-in"
+    },
+    {
+      "step": "创建 API Key",
+      "detail": "登录后打开 Keys 页面，创建一把 API Key。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里。Base URL 一般为 https://openrouter.ai/api/v1",
+      "url": "https://openrouter.ai/keys"
+    },
+    {
+      "step": "浏览免费合集",
+      "detail": "打开免费模型合集，按当前名单选用 Nemotron、Gemma、Inkling 等 :free 模型。适合当备用路由。敏感项目请谨慎"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "用环境变量里的 Key 调一次目标模型。若返回正常内容或明确的限流错误（而不是 401/模型不存在），说明账号和 Key 可用。免费名单变化很快，失败时先回模型页看是否还是 $0"
+    }
+  ]
+}

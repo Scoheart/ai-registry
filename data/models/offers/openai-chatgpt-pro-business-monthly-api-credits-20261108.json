@@ -1,0 +1,65 @@
+{
+  "id": "openai-chatgpt-pro-business-monthly-api-credits-20261108",
+  "title": "ChatGPT Pro / Business 订阅送每月 OpenAI API 额度（最高 $500/月）",
+  "model": "OpenAI API（Responses / Agents / Realtime / Images 等）",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://x.com/duoyun_77/status/2119131523316097072",
+  "summary": "OpenAI 官方：符合条件的 ChatGPT Pro 和 Business 订阅可以领每月 API 额度，绑定到自己名下的 API 组织。Business 进工作区账单或 Admin Console）→ 找到 API credits 权益 → 选择要绑定的 API 组织并确认；也可以在 API Platform Billing 里发起；条件：付费 Pro/Business 订阅已满 7 天（试用和赠送的订阅不算），本人同时是订阅/工作区和 API 组织的 owner，两边用同一个邮箱；按地区和批次开放；一个订阅只能绑一个组织，首月按剩余天数折算；Pro $100/$200/$500 档分别对应每月 $100/$200/$500；Business 每个付费 Standard 席位 $20、Premium 席位 $100，每个工作区每月最多 $500；额度当期有效、不结转，不需要 API 付款方式；不能抵 Codex API Key 的用量，也不会提高 ChatGPT/Codex 的使用上限。",
+  "source": "X @duoyun_77 / @OpenAIDevs；官方 https://developers.openai.com/api/docs/guides/chatgpt-api-credits 核实",
+  "collected_at": "2026-11-08T02:45:00+08:00",
+  "expired": false,
+  "source_post_id": "2119131523316097072",
+  "related_post_urls": [
+    "https://x.com/OpenAIDevs/status/2118856544733532452"
+  ],
+  "providers": [
+    {
+      "name": "OpenAI API 额度说明",
+      "action_url": "https://developers.openai.com/api/docs/guides/chatgpt-api-credits"
+    },
+    {
+      "name": "ChatGPT 账单设置",
+      "action_url": "https://chatgpt.com/settings/billing"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "coding",
+    "chat",
+    "image"
+  ],
+  "barriers": [
+    "need_key",
+    "deposit_hold"
+  ],
+  "platform": "OpenAI",
+  "claim_guide": [
+    {
+      "step": "打开账单设置",
+      "detail": "这是给已有 ChatGPT Pro / Business 订阅的月度 API 额度，不是新用户免费注册礼。打开 ChatGPT 设置里的账单页。Business 则进入工作区账单或 Admin Console。也可以从 API Platform Billing 发起",
+      "url": "https://chatgpt.com/settings/billing"
+    },
+    {
+      "step": "确认资格",
+      "detail": "条目写明：付费 Pro/Business 订阅需已满 7 天（试用和赠送的订阅不算）。你需要同时是订阅/工作区和 API 组织的 owner，两边用同一个邮箱。按地区和批次开放。一个订阅只能绑定一个 API 组织，首月按剩余天数折算。最高额度以官方说明为准（标题写过最高 $500/月）",
+      "url": "https://developers.openai.com/api/docs/guides/chatgpt-api-credits"
+    },
+    {
+      "step": "领取并绑定组织",
+      "detail": "在账单页找到 API credits 权益，选择要绑定的 API 组织并确认。不要把额度绑到错误的组织"
+    },
+    {
+      "step": "到 API 平台查看并创建密钥",
+      "detail": "到账后，在 OpenAI API Platform 的 Billing 看到对应 credits。若要调用 API，再创建密钥。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "在 API Billing 看到本周期 credits 余额与重置/到期说明，再用最小请求验证密钥"
+    }
+  ],
+  "claim_steps": [
+    "ChatGPT 网页 → 设置 → 账单（https://chatgpt.com/settings/billing"
+  ]
+}

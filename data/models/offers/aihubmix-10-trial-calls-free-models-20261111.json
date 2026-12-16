@@ -1,0 +1,51 @@
+{
+  "collected_at": "2026-11-11T01:15:00+08:00",
+  "expired": false,
+  "auto_claim": null,
+  "agents": [],
+  "models": [],
+  "deadline": "",
+  "id": "aihubmix-10-trial-calls-free-models-20261111",
+  "title": "AIHubMix：新账号免绑卡赠送 10 次免费模型试用（71 个 -free 模型）",
+  "url": "https://aihubmix.com/models/free",
+  "summary": "据 AIHubMix 官方免费模型页核实：该页列出 71 个由平台承担推理费用的免费模型，兼容 Chat Completions、Messages 和 Responses。每个账号在首次充值前有 10 次试用调用，不需要信用卡，试用次数不过期。只有充值至少 $1 之后，才会改为每天 100 次、每分钟 10 次、每天 100 万 Token 的长期日限额。未充值时不要把「每天 100 次」当成已经生效的额度。接口示例为 https://aihubmix.com/v1。日限额 100 次 / 10 RPM / 100 万 Token 需先充值至少 $1 才会生效（试用阶段不要充值，除非你自己决定）；模型 ID 以 -free 结尾，例如 coding-glm-5.3-flash-free。限额：未充值前总共 10 次免费模型试用且不过期。门槛：注册即可，无需绑卡。",
+  "claim_steps": [
+    "打开 https://aihubmix.com/models/free 注册账号并创建 API Key",
+    "把客户端 base_url 设为 https://aihubmix.com/v1，模型选用以 -free 结尾的 ID",
+    "未充值前只有总共 10 次试用，请精打细算",
+    "不要为了解锁每日 100 次而充值，除非你自己决定"
+  ],
+  "platform": "AIHubMix",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "打开 https://aihubmix.com/models/free 查看免费模型列表并注册",
+      "url": "https://aihubmix.com/models/free"
+    },
+    {
+      "step": "创建 Key 并调用",
+      "detail": "在控制台创建 API Key。base_url 为 https://aihubmix.com/v1，模型 ID 必须以官方目录中的 -free 后缀为准"
+    },
+    {
+      "step": "看清额度门槛",
+      "detail": "未充值：总共 10 次试用，不过期，无需信用卡。如果只想白嫖，就只用这 10 次，不要去充值"
+    }
+  ],
+  "model": "71 个 -free 模型（如 coding-glm-5.3-flash-free 等，以目录为准）",
+  "type": "API",
+  "source": "https://aihubmix.com/models/free",
+  "product": "AIHubMix 10 trial calls on free models",
+  "providers": [
+    {
+      "name": "AIHubMix 免费模型页",
+      "action_url": "https://aihubmix.com/models/free"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key"
+  ]
+}

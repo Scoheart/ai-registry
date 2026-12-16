@@ -1,0 +1,55 @@
+{
+  "id": "telemetry-dev-free-plan-30k-ingestion-units-20261122",
+  "title": "telemetry.dev 免费档：每月 3 万 ingestion units 的 LLM 可观测性",
+  "platform": "telemetry.dev",
+  "product": "免费档",
+  "model": null,
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://telemetry.dev/terms",
+  "source": "telemetry.dev 官网条款页核实；免信用卡为多家第三方核实",
+  "summary": "telemetry.dev 是面向 AI 应用与 agent 的 LLM 可观测性平台（OpenTelemetry 原生）：一次 agent 运行即一条 trace，含每次模型调用、工具调用的耗时、token 与成本。官网条款页免费档 $0：每月 30,000 ingestion units（一个 span、日志记录或指标点计 1 单位），14 天保留，1 个项目，2 个席位；当月超过 36,000 单位会拒绝写入。多家第三方核实免信用卡。2026-10-31 在 Product Hunt 上线，当日第三。适合给自己的 agent 加 trace 与成本追踪。",
+  "claim_steps": [
+    "打开 https://telemetry.dev/terms 查看免费档条款（每月 3 万 units、14 天保留）",
+    "注册 telemetry.dev 账号并创建免费档项目",
+    "按官方文档接入 OTLP/HTTP exporter，开始收 trace"
+  ],
+  "claim_guide": [
+    {
+      "step": "查看免费档条款",
+      "detail": "打开官网条款页的计划表，确认免费档 $0、每月 30,000 ingestion units、14 天保留、1 个项目、2 个席位。",
+      "url": "https://telemetry.dev/terms"
+    },
+    {
+      "step": "注册并创建项目",
+      "detail": "注册账号后创建免费档项目。本轮不代为注册。",
+      "url": "https://telemetry.dev/"
+    },
+    {
+      "step": "接入 exporter",
+      "detail": "按官方文档把 OTLP/HTTP exporter 或 OpenTelemetry Collector 接入自己的 agent，trace 即开始上报。"
+    }
+  ],
+  "providers": [
+    {
+      "name": "telemetry.dev",
+      "action_url": "https://telemetry.dev/"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "agent"
+  ],
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-22T15:57:54+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "需自行注册 telemetry.dev 账号并按文档接入 exporter；本轮不代注册。",
+    "at": "2026-11-22T15:57:54+08:00"
+  }
+}

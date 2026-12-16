@@ -1,0 +1,79 @@
+{
+  "id": "zhipuai-glm-46v-flash-free-api-20261202",
+  "title": "智谱开放平台：GLM-4.6V-Flash 长期免费视觉 API（glm-4.6v-flash，128K 上下文）",
+  "platform": "智谱开放平台",
+  "product": "GLM-4.6V-Flash",
+  "model": "glm-4.6v-flash",
+  "type": "API",
+  "deadline": null,
+  "url": "https://docs.bigmodel.cn/cn/guide/models/free/glm-4.6v-flash",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验智谱官方免费模型文档 https://docs.bigmodel.cn/cn/guide/models/free/glm-4.6v-flash 、官方 API 定价 https://docs.bigmodel.cn/cn/guide/start/pricing 与开放平台定价说明 https://open.bigmodel.cn/pricing 。文档写明这是 GLM-4.6V 的免费版本；定价页将输入/输出标为免费；开放平台 FAQ「智谱有免费的API模型吗？」将其与 GLM-4.7-Flash 并列，写输入、输出、缓存均免费。不要和已有的 glm-4.7-flash 文本免费条目，或第三方网关 NovAI 上的同名模型混为一条。",
+  "summary": "智谱官方免费模型文档与定价页本轮核验：GLM-4.6V-Flash（调用名 glm-4.6v-flash）是官方托管的视觉理解 API，文档原文称「GLM-4.6V 的免费版本」。输入可为视频、图像、文本、文件，输出为文本，上下文 128K（模型概览还写最大输出 32K），支持开关思考模式、工具调用、流式输出与上下文缓存。接口为 https://open.bigmodel.cn/api/paas/v4/chat/completions ，需在开放平台创建 API Key。官方 FAQ 将它与文本模型 GLM-4.7-Flash 列为平台当前的免费 API 模型，输入、输出、缓存均免费；定价表视觉栏对缓存存储另写「限时免费」、对缓存命中写「免费」，以官方最新定价页为准。速率按账户并发限制，具体以控制台「速率限制」为准，官方未在该模型页公布每日总量上限，也未公布截止日期。需要智谱开放平台账号（通常要国内手机号）。不要为这条免费模型去开通 Coding Plan、绑卡或打开自动充值。权重开源与否不影响本条：这里只记官方已提供的免费托管接口，不是让你自行部署。",
+  "free_terms": "入口：https://docs.bigmodel.cn/cn/guide/models/free/glm-4.6v-flash ；在 https://open.bigmodel.cn/ 注册并创建 API Key，把请求发到 https://open.bigmodel.cn/api/paas/v4/chat/completions ，模型名必须是 glm-4.6v-flash。限额：官方将输入、输出标为免费；FAQ 写缓存也免费，定价表对缓存存储写「限时免费」。并发/速率以控制台为准，模型页未写每日总量上限。门槛：智谱开放平台账号，通常需要国内手机号；官方未要求为该免费模型先充值。截止：官方未公布结束日期。若注册或创建 Key 时被要求绑卡或自动充值，请停止。",
+  "claim_steps": [
+    "打开 https://docs.bigmodel.cn/cn/guide/models/free/glm-4.6v-flash 与 https://docs.bigmodel.cn/cn/guide/start/pricing ，确认 GLM-4.6V-Flash / glm-4.6v-flash 仍标为免费",
+    "在 https://open.bigmodel.cn/ 注册或登录智谱开放平台（通常需要国内手机号）并创建 API Key。若只为调用这条免费模型却被要求绑卡或打开自动充值，立即停止",
+    "把请求发到 https://open.bigmodel.cn/api/paas/v4/chat/completions ，模型名必须是 glm-4.6v-flash；不要误用付费的 glm-4.6v 或 glm-4.6v-flashx",
+    "并发上限以控制台速率限制页为准。官方未写截止日，改价或下架以文档和定价页为准"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方免费模型文档与定价",
+      "detail": "确认 glm-4.6v-flash 仍在免费模型文档中，且定价页输入/输出为免费。",
+      "url": "https://docs.bigmodel.cn/cn/guide/models/free/glm-4.6v-flash"
+    },
+    {
+      "step": "注册并创建 API Key",
+      "detail": "打开智谱开放平台，按提示用本人信息注册或登录（通常要国内手机号），到控制台创建 Key。若被要求绑卡或自动充值，请停止。",
+      "url": "https://open.bigmodel.cn/",
+      "note": "通常需要国内手机号"
+    },
+    {
+      "step": "按官方模型名调用",
+      "detail": "请求发到 https://open.bigmodel.cn/api/paas/v4/chat/completions ，模型名填 glm-4.6v-flash，不要用付费的 glm-4.6v 或 glm-4.6v-flashx。",
+      "url": "https://open.bigmodel.cn/api/paas/v4/chat/completions"
+    },
+    {
+      "step": "注意限速与范围",
+      "detail": "并发以控制台为准。本条是官方视觉免费 API，不要和已有的 glm-4.7-flash 文本免费条目或第三方网关混淆。"
+    }
+  ],
+  "providers": [
+    {
+      "name": "智谱开放平台",
+      "action_url": "https://open.bigmodel.cn/"
+    },
+    {
+      "name": "GLM-4.6V-Flash 免费模型文档",
+      "action_url": "https://docs.bigmodel.cn/cn/guide/models/free/glm-4.6v-flash"
+    },
+    {
+      "name": "智谱 API 定价",
+      "action_url": "https://docs.bigmodel.cn/cn/guide/start/pricing"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "glm-4.6v-flash",
+      "action_url": "https://docs.bigmodel.cn/cn/guide/models/free/glm-4.6v-flash"
+    }
+  ],
+  "scenes": [
+    "multimodal",
+    "chat"
+  ],
+  "barriers": [
+    "need_key",
+    "cn_account"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "需要本人在智谱开放平台注册或登录（通常要国内手机号）并创建 API Key，本轮不能代注册。官方未要求为该免费模型充值或绑卡。",
+    "at": "2026-12-02T01:37:05+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T01:37:05+08:00"
+}

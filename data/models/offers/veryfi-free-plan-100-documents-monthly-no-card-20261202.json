@@ -1,0 +1,78 @@
+{
+  "id": "veryfi-free-plan-100-documents-monthly-no-card-20261202",
+  "title": "Veryfi：官方 Free 档每月 100 份文档，免绑卡（先 14 天试用，其后按件额度，不是单价免费）",
+  "platform": "Veryfi",
+  "product": "Veryfi OCR API (Free plan)",
+  "model": "Veryfi document OCR APIs",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://www.veryfi.com/pricing/",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验 Veryfi 官方定价页 https://www.veryfi.com/pricing/ 、官方文档导言 https://docs.veryfi.com/ 、官方鉴权文档 https://docs.veryfi.com/api/getting-started/authentication/ 、官方文档处理说明 https://docs.veryfi.com/api/getting-started/document-processing/ 、官方 Process a Document 文档 https://docs.veryfi.com/api/receipts-invoices/process-a-document/ 、官方错误码文档 https://docs.veryfi.com/api/getting-started/errors/ ，以及官方限速文档 https://docs.veryfi.com/api/getting-started/rate-limits/ 。",
+  "summary": "Veryfi 官方定价页本轮核验：FAQ 写 “Is there a free plan? Yes. Start with a free 14-day trial. After that, up to 100 documents a month, free. No credit card required.” 同页还写 “The Free plan includes 100 documents a month.” 以及 “Free 14-day trial, no credit card required.” 官方文档写 “You can start building with Veryfi for free.” 这是官方托管 OCR / 文档抽取 API：生产基址 https://api.veryfi.com/ ，官方示例将文档发到 POST https://api.veryfi.com/api/v8/partner/documents ；鉴权需 CLIENT-ID 请求头，并在 Authorization 中使用官方推荐的 Bearer API key，或仍支持的 Standard API key 形态 Authorization: apikey USERNAME:API_KEY。14 天试用结束后的 Free 档是每月 100 份文档的按件额度，不是按文档单价免费。同一 Free 额度覆盖官方文档抽取 API，不要按收据、发票、W-2、银行对账单等文档类型拆成多条。不要把 Starter（官方写每月 $500 文档额度）或 Growth 付费档写成新条。官方错误码写 429 Too many bad requests / Exceeded request quota，官方限速文档将其对应为每秒/每分钟请求上限（例如 POST Documents 60 RPS），并写明超限返回 429 与 retry-after；官方未公布每月 100 份文档用尽时的 HTTP 状态，不要把它写成 429，也不要臆造 402。本轮未代注册。",
+  "free_terms": "入口：https://www.veryfi.com/pricing/ 。在 https://app.veryfi.com/auth/register/ 注册；官方写先提供 14 天免费试用，之后 Free 档每月最多 100 份文档免费，且 No credit card required。到 Settings 的 Keys 取出 CLIENT_ID 与 API key，把请求发到 https://api.veryfi.com/ ，例如 POST /api/v8/partner/documents ，请求头带 CLIENT-ID 与 Authorization（官方推荐 Bearer，或 Standard 形态 apikey USERNAME:API_KEY）。限额：试用结束后每月 100 份文档，按件扣减，不是单价免费。官方限速：POST Documents 60 RPS 等，超限官方写返回 429 并带 retry-after。官方未公布月度 100 份额度用尽时的 HTTP 码，用尽即停，不要臆造 402/429。若注册或创建 Key 时被要求绑卡或自动续费，请停止。不要为提额去开通 Starter / Growth 等付费计划，除非你自己决定付费。",
+  "claim_steps": [
+    "打开 https://www.veryfi.com/pricing/ 确认仍有 Free plan：14 天试用后每月 100 份文档免费，且 FAQ 仍写 No credit card required",
+    "在 https://app.veryfi.com/auth/register/ 注册；官方写免绑卡。若流程要求绑卡或自动续费，立即停止",
+    "在 Settings 的 Keys 取出 CLIENT_ID 与 API key，将文档发到 POST https://api.veryfi.com/api/v8/partner/documents ，请求头带 CLIENT-ID 与 Authorization。不要按文档类型拆成多条",
+    "试用结束后官方 Free 档每月 100 份文档，按件额度，不是单价免费。官方 429 针对请求频率限速。月度件数用尽时官方未公布 HTTP 码，用尽即停。不要为提额去开通付费计划，除非你自己决定付费"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方定价页",
+      "detail": "确认 FAQ 仍写有 Free plan：先 14 天试用，之后每月最多 100 份文档免费，且 No credit card required。分清与 Starter / Growth 付费档的区别。",
+      "url": "https://www.veryfi.com/pricing/"
+    },
+    {
+      "step": "注册账户",
+      "detail": "官方写 Free 14-day trial, no credit card required。若出现绑卡或自动续费，不要继续。",
+      "url": "https://app.veryfi.com/auth/register/"
+    },
+    {
+      "step": "按官方接口调用",
+      "detail": "基址 https://api.veryfi.com/ 。官方示例为 POST /api/v8/partner/documents 。请求头需 CLIENT-ID，Authorization 使用官方推荐的 Bearer API key，或 Standard 形态 apikey USERNAME:API_KEY。同一 Free 额度不要按文档类型拆条。",
+      "url": "https://docs.veryfi.com/api/getting-started/authentication/"
+    },
+    {
+      "step": "注意件数额度与限速",
+      "detail": "试用结束后每月 100 份文档按件扣减，不是单价免费。官方 429 对应请求频率限速并带 retry-after。月度件数用尽时官方未公布 HTTP 码，用尽即停，不要臆造 402。",
+      "url": "https://docs.veryfi.com/api/getting-started/rate-limits/"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Veryfi 定价页",
+      "action_url": "https://www.veryfi.com/pricing/"
+    },
+    {
+      "name": "Veryfi 注册",
+      "action_url": "https://app.veryfi.com/auth/register/"
+    },
+    {
+      "name": "Veryfi 鉴权文档",
+      "action_url": "https://docs.veryfi.com/api/getting-started/authentication/"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Veryfi Process a Document（官方 Free 档同一额度）",
+      "action_url": "https://docs.veryfi.com/api/receipts-invoices/process-a-document/"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方写先 14 天试用，之后 Free 档每月 100 份文档免费，且 No credit card required；登录/注册需要本人在场，本轮不能代填凭据，也未代注册。这是按件额度，不是单价免费。不要为提额去开通付费计划。",
+    "at": "2026-12-02T08:38:00+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T08:38:00+08:00"
+}

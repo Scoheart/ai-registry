@@ -1,0 +1,84 @@
+{
+  "id": "allsmartllm-10m-free-tokens-no-card-20261202",
+  "title": "ALLSmartLLM：新账号 1,000 万免费 token，官方免绑卡免订阅（按量扣费额度，不是单价免费）",
+  "platform": "ALLSmartLLM",
+  "product": "ALLSmartLLM API",
+  "model": "以官方别名为准（文档示例 mid；另有 top、worker、coder、vision、fast、swift、judge、embed 等）",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://allsmartllm.com/en/docs/",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验 ALLSmartLLM 官方文档 https://allsmartllm.com/en/docs/ 、英文首页 https://allsmartllm.com/en/ 、说明页 https://allsmartllm.com/en/what/ ，以及注册/登录页 https://allsmartllm.com/en/login/?tab=up 。",
+  "summary": "ALLSmartLLM（ALL Smart GmbH，奥地利 Wels）提供官方托管的 OpenAI 兼容推理 API，模型跑在其自有硬件上，可直接调用，不必自行部署。官方文档写：After you confirm your e-mail we activate the account and let you know. Every new account starts with 10 million free tokens。同一页：The 10 million free tokens of every new account are used up first。英文首页写 10M tokens free to test and set up. No card, no subscription，并标 free tokens 10,000,000。说明页写 10M tokens free on signup. No base fee, no subscription, usage only，以及 10 million tokens free. No card, no subscription。注册页写 10,000,000 tokens free · no card, no subscription, usage only。这是按量扣费额度，不是单价免费；用尽后按模型类别的欧元单价计费。资格须如实写：注册页写 For companies and organisations. Individuals, schools and universities, please ask first via the contact form。企业/组织可用工作邮箱自助注册，个人、学校和大学须先经 https://allsmartllm.com/en/support/ 联系。基址官方文档与 curl 示例均为 https://allsmartllm.com/v1 ，Key 以 sk-allsmartllm- 开头，只显示一次。示例模型别名 mid（也可用 top 等；clef / clef-flash 不是聊天接口）。官方错误表：配额或限速用尽、队列满时返回 429，Retry-After 标明何时重试；未单独钉 402。免费 token 的过期日官方未写。不要把用尽后的按量欧计价写成免费。官方未公布这条注册赠额的结束日期。",
+  "free_terms": "入口：https://allsmartllm.com/en/docs/ 。企业/组织在 https://allsmartllm.com/en/login/?tab=up 用工作邮箱注册（官方写 no card, no subscription）；确认邮件后账号才会被开通。个人、学校和大学须先通过 https://allsmartllm.com/en/support/ 联系，不要自行当成已批准。到控制中心 Keys 创建以 sk-allsmartllm- 开头的 Key。调用 https://allsmartllm.com/v1/chat/completions ，模型填官方别名（如 mid）。这是按量扣费额度，不是单价免费；官方写 1,000 万免费 token 会先被用掉。配额或限速用尽返回 429。若注册时被要求绑卡或打开自动续费，请停止。不要为继续调用去充值，除非你自己决定付费。",
+  "claim_steps": [
+    "打开 https://allsmartllm.com/en/docs/ 与 https://allsmartllm.com/en/login/?tab=up ，确认仍写 Every new account starts with 10 million free tokens，以及 no card, no subscription",
+    "若你代表公司或组织：用工作邮箱在注册页创建账号，确认邮件并等待官方开通后再到控制中心创建 Key。若你是个人、学校或大学：先通过 https://allsmartllm.com/en/support/ 申请，不要把未批准的自助注册当成已开通。若流程要求绑卡或自动续费，立即停止",
+    "把请求发到 https://allsmartllm.com/v1/chat/completions ，Authorization: Bearer，模型名用官方别名（文档示例 mid）。这是按量扣费额度，1,000 万免费 token 会先被扣完",
+    "配额或限速用尽官方返回 429，按 Retry-After 再试。不要为继续调用去付费，除非你自己决定。官方未写免费 token 过期日或赠额截止日，以控制中心余额和文档为准"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对接官方文档与注册页",
+      "detail": "确认仍写新账号 1,000 万免费 token，以及 no card, no subscription。这是按量扣费额度，不是单价免费。",
+      "url": "https://allsmartllm.com/en/docs/"
+    },
+    {
+      "step": "按资格注册并创建 Key",
+      "detail": "企业/组织用工作邮箱自助注册，确认邮件并等待开通。个人、学校和大学须先经支持页申请。Key 以 sk-allsmartllm- 开头，只显示一次。",
+      "url": "https://allsmartllm.com/en/login/?tab=up",
+      "note": "若出现绑卡或自动充值，不要继续。个人不要跳过联系表直接当成已获准。"
+    },
+    {
+      "step": "按官方接口调用",
+      "detail": "基址 https://allsmartllm.com/v1 ，模型填官方别名（如 mid）。",
+      "url": "https://allsmartllm.com/en/docs/"
+    },
+    {
+      "step": "注意用尽行为",
+      "detail": "官方错误表写配额或限速用尽返回 429。免费 token 过期日未公布，以控制中心 Usage 为准。",
+      "url": "https://allsmartllm.com/en/docs/"
+    }
+  ],
+  "providers": [
+    {
+      "name": "ALLSmartLLM 文档",
+      "action_url": "https://allsmartllm.com/en/docs/"
+    },
+    {
+      "name": "ALLSmartLLM 注册",
+      "action_url": "https://allsmartllm.com/en/login/?tab=up"
+    },
+    {
+      "name": "ALLSmartLLM 支持（个人/学校申请）",
+      "action_url": "https://allsmartllm.com/en/support/"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "mid",
+      "action_url": "https://allsmartllm.com/en/docs/"
+    },
+    {
+      "name": "top",
+      "action_url": "https://allsmartllm.com/en/docs/"
+    }
+  ],
+  "scenes": [
+    "api",
+    "chat"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方写企业/组织可免绑卡注册并获 1,000 万免费 token，但需确认邮件并等待开通；个人、学校和大学须先联系。本轮不能代填凭据，也未代注册。",
+    "at": "2026-12-02T05:28:00+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T05:28:00+08:00"
+}

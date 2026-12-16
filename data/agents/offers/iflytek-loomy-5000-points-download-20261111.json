@@ -1,0 +1,80 @@
+{
+  "id": "iflytek-loomy-5000-points-download-20261111",
+  "title": "讯飞 Loomy 桌面 AI 助理：下载即送 5000 体验积分，可用默认模型（含 GLM-5.3-Flash 等）",
+  "platform": "讯飞 Loomy",
+  "product": "Loomy 客户端",
+  "model": "Loomy 默认模型服务（讯飞星火、DeepSeek、通义千问、豆包、Kimi、MiniMax 等）",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://loomy.xunfei.cn/download",
+  "source": "据 X 上的报道（@KOF97AI）；Loomy 官网下载页与积分文档（2026-11-11 10:10 北京抓取）",
+  "summary": "科大讯飞旗下桌面 AI 工作助理 Loomy 用积分支付默认模型调用。官网下载页写「下载即享 5000 体验积分」。分享给好友，双方各得 5000 积分；积分用于 Loomy 默认模型和任务能力，按任务消耗，官方称 5000 积分约可跑 50 个普通办公任务。需手机号短信登录。X 帖子称新用户登录送 10000 积分、每日签到再送 5000（当日有效），官网未写明，以客户端为准；仅限 Loomy 客户端内使用，官方未提供对外 API（社区把登录 session 当 key 外接属非官方用法，有封号风险）。无截止日。",
+  "claim_steps": [
+    "打开 loomy.xunfei.cn/download，下载 macOS（Apple Silicon）或 Windows x64 客户端",
+    "安装后用手机号短信验证码登录",
+    "在客户端里查看积分余额与获得记录",
+    "新建任务时用默认模型即消耗积分；也可在设置里填自己的模型 API Key（不扣积分）"
+  ],
+  "claim_guide": [
+    {
+      "step": "下载客户端",
+      "detail": "进入下载页，选 macOS（需 macOS 14+、M 芯片）或 Windows（x64，Beta）版本下载安装",
+      "url": "https://loomy.xunfei.cn/download",
+      "note": "Windows 安装路径不要含中文"
+    },
+    {
+      "step": "登录",
+      "detail": "打开客户端，用手机号接收短信验证码登录",
+      "url": "https://loomy.xunfei.cn/",
+      "note": "大致在首次启动的登录弹窗"
+    },
+    {
+      "step": "查看积分",
+      "detail": "在客户端里打开积分页，查看当前余额、获得方式与消耗记录",
+      "url": "https://loomy.xunfei.cn/docs/user-guide/credits",
+      "note": ""
+    },
+    {
+      "step": "开始任务",
+      "detail": "新建任务，选择工作目录和技能，用默认模型执行即按规则扣积分",
+      "url": "https://loomy.xunfei.cn/docs/user-guide/credits",
+      "note": ""
+    },
+    {
+      "step": "邀请好友（可选）",
+      "detail": "用客户端里的分享入口邀请好友加入",
+      "url": "https://loomy.xunfei.cn/docs/user-guide/credits",
+      "note": ""
+    }
+  ],
+  "providers": [],
+  "agents": [
+    {
+      "name": "Loomy",
+      "action_url": "https://loomy.xunfei.cn/download"
+    }
+  ],
+  "models": [
+    {
+      "name": "Loomy 默认模型",
+      "action_url": "https://loomy.xunfei.cn/"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "agent"
+  ],
+  "barriers": [
+    "need_client",
+    "cn_account"
+  ],
+  "category": "agents",
+  "collected_at": "2026-11-11T10:20:00+08:00",
+  "expired": false,
+  "source_post_id": "2120327105766711683",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "需要中国大陆手机号短信验证码登录客户端，且只能在桌面客户端里用，无法自动领取",
+    "at": "2026-11-11T10:20:00+08:00"
+  }
+}

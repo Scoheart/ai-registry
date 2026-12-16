@@ -1,0 +1,67 @@
+{
+  "id": "munito-launch-free-tier-20261012",
+  "title": "Munito：欧洲开源模型推理平台上线，Launch 日开放 Free tier",
+  "model": "开源模型（如 qwen/qwen3.8-27b、zai-org/glm-5.3-flash 等）",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://x.com/munitoai/status/2109409403611054184",
+  "summary": "Munito 官方宣布面向欧洲的开源模型推理平台上线：默认隐私、零数据留存，OpenAI / Anthropic 兼容 API，可在 EU/US 区域主机上调用。官网与条款写明 Launch offer / Free tier；邮箱验证可进 Console，有手机验证时通过滥用检查后激活免费档。文档示例模型含 qwen/qwen3.8-27b、zai-org/glm-5.3-flash 等；在 Console 创建 Inference API Key 后即可调用。条件：注册并完成验证；免费档具体额度以 Console 为准，无公开硬截止日。Launch 日开放 Free tier。",
+  "source": "munitoai",
+  "collected_at": "2026-10-12T06:44:13+08:00",
+  "expired": false,
+  "source_post_id": "2109409403611054184",
+  "product": "Munito Inference",
+  "providers": [
+    {
+      "name": "Munito Console",
+      "action_url": "https://console.munito.ai/keys"
+    },
+    {
+      "name": "Munito",
+      "action_url": "https://munito.ai/"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "API 文档",
+      "action_url": "https://docs.munito.ai/"
+    },
+    {
+      "name": "Quickstart",
+      "action_url": "https://docs.munito.ai/quickstart"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "platform": "Munito",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "打开该平台的官网、控制台或文档中给出的注册页。可用的官方入口包括：Munito Console：https://console.munito.ai/keys。Munito：https://munito.ai/。注册/登录入口：https://console.munito.ai/",
+      "url": "https://console.munito.ai/keys"
+    },
+    {
+      "step": "登录或注册",
+      "detail": "该平台通常需要手机号接收短信验证码才能注册或继续。若同时提供 Google 登录，可先试谷歌。仍要验证手机时，请自行在页面完成，不要寻找绕过方法",
+      "url": "https://console.munito.ai/keys"
+    },
+    {
+      "step": "领取额度或创建 API Key",
+      "detail": "Launch 日开放 Free tier。手机验证（可用时）激活。额度以 Console 为准。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+    },
+    {
+      "step": "建议的密钥设置",
+      "detail": "能设过期时间就选大约一周，能设额度上限就设较低上限。若页面只有「永久」或没有限额选项，按实际界面创建，并尽快把密钥放到安全的地方，而不是聊天记录里"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "回到控制台查看免费额度、余额、模型列表或订单/密钥列表，确认对应项目已经出现。如果是 API，把密钥放到环境变量里，按官方文档发一条最小请求。能正常返回即表示领取成功"
+    }
+  ]
+}

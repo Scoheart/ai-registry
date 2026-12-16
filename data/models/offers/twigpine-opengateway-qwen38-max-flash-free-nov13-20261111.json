@@ -1,0 +1,85 @@
+{
+  "id": "twigpine-opengateway-qwen38-max-flash-free-nov13-20261111",
+  "title": "Twigpine OpenGateway：Qwen 3.8 Max + Flash 限时 $0，到 11/13 08:00 北京（池子用完即止）",
+  "platform": "Twigpine OpenGateway",
+  "product": "Twigpine OpenGateway（原 Gitlawb）",
+  "model": "Qwen 3.8 Max · Qwen 3.8 Flash",
+  "type": "限时",
+  "deadline": "2026-11-13T08:00:00+08:00",
+  "url": "https://twigpine.com/opengateway/models/qwen/qwen3.8-max",
+  "source": "X @twigpine（2026-11-10 14:55 北京）；twigpine.com OpenGateway 模型页；api.twigpine.com/v1/models；Drix10 Blog 转述",
+  "source_post_id": "2120047640947917215",
+  "post_time_bj": "2026-11-10T14:55:20+08:00",
+  "summary": "据 X 上的报道：Twigpine 发布 OpenClaude 0.35 与 Zero 0.13，并把 OpenGateway 设为推荐 provider。免充值，零余额可调用；模型 qwen/qwen3.8-max（262K 上下文）与 qwen/qwen3.8-flash（1M 上下文）；OpenAI 兼容，也支持 Anthropic Messages；Qwen 3.8 Max 和 Qwen 3.8 Flash 在 OpenGateway 上 $0 输入/$0 输出，到 11 月 13 日 00:00 UTC，池子用完为止；官方模型页标注「free for everyone until November 13 — no credits needed」，余额为 0 也能调用；公开 /v1/models 中两者 prompt/completion 价格均为 0。截止：2026-11-13 00:00 UTC（北京 08:00），免费池用完可能提前结束。",
+  "claim_steps": [
+    "打开 twigpine.com/console 登录（Google / X / 邮件链接）",
+    "进入 Gateway Keys 创建 Key",
+    "OPENAI_BASE_URL 设为 https://api.twigpine.com/v1",
+    "model 填 qwen/qwen3.8-max 或 qwen/qwen3.8-flash",
+    "在 11/13 08:00（北京）前使用",
+    "OpenAI 兼容 https://api.twigpine.com/v1，也支持 Anthropic Messages"
+  ],
+  "claim_guide": [
+    {
+      "step": "登录控制台",
+      "detail": "打开 Twigpine 控制台，页面写明可用 Google、X 或邮件链接登录",
+      "url": "https://twigpine.com/console/signin?next=%2Fconsole%2Fgateway%2Fkeys"
+    },
+    {
+      "step": "创建 Key",
+      "detail": "在 Gateway → Keys 页面新建一个 Key（以 ogw_live_ 开头），可按项目分别创建、单独吊销",
+      "url": "https://twigpine.com/console/gateway/keys"
+    },
+    {
+      "step": "配置接口",
+      "detail": "OpenAI 兼容 base URL：https://api.twigpine.com/v1。Anthropic SDK 也可指向该网关",
+      "url": "https://twigpine.com/opengateway"
+    },
+    {
+      "step": "选择免费模型",
+      "detail": "model 填 qwen/qwen3.8-max 或 qwen/qwen3.8-flash。模型页标注 Billed $0，零余额可用",
+      "url": "https://twigpine.com/opengateway/models/qwen/qwen3.8-flash"
+    },
+    {
+      "step": "注意截止",
+      "detail": "免费到 2026-11-13 00:00 UTC（北京时间 08:00），官方说 while the pool lasts，池子用完可能更早结束",
+      "note": "不要用 model=auto，否则可能路由到收费模型"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Twigpine OpenGateway",
+      "action_url": "https://twigpine.com/console/gateway/keys"
+    }
+  ],
+  "agents": [
+    {
+      "name": "OpenClaude / Zero",
+      "action_url": "https://twigpine.com/opengateway"
+    }
+  ],
+  "models": [
+    {
+      "name": "qwen/qwen3.8-max（OpenGateway）",
+      "action_url": "https://twigpine.com/opengateway/models/qwen/qwen3.8-max"
+    },
+    {
+      "name": "qwen/qwen3.8-flash（OpenGateway）",
+      "action_url": "https://twigpine.com/opengateway/models/qwen/qwen3.8-flash"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "collected_at": "2026-11-11T05:05:00+08:00",
+  "expired": true,
+  "auto_claim": {
+    "status": "success",
+    "note": "已用 Google 注册并创建 key（控制台无额度上限和过期设置）",
+    "at": "2026-11-11T05:13:00+08:00"
+  }
+}

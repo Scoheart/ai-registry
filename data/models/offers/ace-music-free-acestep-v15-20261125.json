@@ -1,0 +1,60 @@
+{
+  "id": "ace-music-free-acestep-v15-20261125",
+  "title": "ACE Music 免费档：$0/月每天 4 首歌；ACE-Step v1.5 无限生成与 MP3 下载（注册是否免卡未写死）",
+  "platform": "ACE Music",
+  "product": "ACE Music Free",
+  "model": "ACE-Step v1.5",
+  "type": "音乐生成免费档",
+  "deadline": null,
+  "url": "https://acemusic.ai/pricing",
+  "source": "acemusic.ai/pricing 官方定价页（本轮核验）；线索据 X 上的报道",
+  "summary": "据 ACE Music 官方定价页：Free 档标价 $0/月，每天 4 首歌，共享队列，可上传最多 10 分钟音频。脚注写明 ACE-Step v1.5 没有次数限制，可无限生成并下载 MP3，且包含商用授权；其他模型的下载需要付费档。FAQ 也写 ACE-Step 的 MP3 下载免费，免费积分每日补充。注册页可见 Google、邮箱或手机验证码，但页面没有 “No credit card required” 原文，因此不能把注册流程写成已确认免卡。付费档 Creator 约 $7.90/月起。不要订阅付费档。未见该免费政策的取消日期。",
+  "claim_steps": [
+    "打开 https://acemusic.ai/pricing 确认 Free 档与 ACE-Step v1.5 脚注",
+    "从定价页进入注册或登录；若要求绑定支付方式就停止，不要订阅 Creator/Artist",
+    "在产品里选择 ACE-Step v1.5 生成并下载 MP3"
+  ],
+  "claim_guide": [
+    {
+      "step": "阅读定价页",
+      "detail": "确认 Free $0/月、每天 4 首歌，以及 ACE-Step v1.5 无限生成/MP3 下载的脚注。",
+      "url": "https://acemusic.ai/pricing"
+    },
+    {
+      "step": "注册或登录",
+      "detail": "按页上的 Google、邮箱或手机方式进入。若出现绑卡或订阅付费档的要求，立即停止。",
+      "note": "官网未写死免信用卡。"
+    },
+    {
+      "step": "使用 ACE-Step v1.5",
+      "detail": "在产品中选择 ACE-Step v1.5 生成；MP3 下载按官方说明免费。不要用需要付费档才能下载的其他模型来验证免费。"
+    }
+  ],
+  "providers": [
+    {
+      "name": "ACE Music",
+      "action_url": "https://acemusic.ai/pricing"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "ACE-Step v1.5",
+      "action_url": "https://acemusic.ai/pricing"
+    }
+  ],
+  "scenes": [
+    "audio"
+  ],
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "免费档标价 $0，但官网未写死注册免卡，不能自动领取。不要订阅付费档。",
+    "at": "2026-11-25T00:21:35+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-11-25T00:21:35+08:00"
+}

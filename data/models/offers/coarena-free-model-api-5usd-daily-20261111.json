@@ -1,0 +1,79 @@
+{
+  "id": "coarena-free-model-api-5usd-daily-20261111",
+  "title": "Coarena 免费模型 API：每天 $5 用量由平台买单，22 个模型（含 Gemini 4 Carbon、Claude Opus 5.5、GPT-6.1）",
+  "platform": "Coarena",
+  "product": "Coarena Model API（Coasty）",
+  "model": "Gemini 4 Carbon · Claude Opus 5.5 / Sonnet 5.5 / Fable 5.2 · GPT-6.1 Sol/Terra · Kimi K3.1 Pro 等 22 个",
+  "type": "API",
+  "deadline": null,
+  "url": "https://coarena.ai/docs",
+  "source": "X @coastyai（2026-11-11 03:57 北京）；coarena.ai/docs 官方文档；api/v1/models 公开列表",
+  "source_post_id": "2120244488937590796",
+  "post_time_bj": "2026-11-11T03:57:33+08:00",
+  "summary": "据 X 上的报道：Coarena（YC S26，Coasty 旗下的电脑操作 Agent 评测平台）宣布 Gemini 4 Carbon 在其平台 $0 输入/$0 输出、免绑卡。用满返回 429，可 POST /api/v1/limits/requests 申请 $10/天；OpenAI 兼容 base，Anthropic 兼容；可通过 API 申请升到每天 $10；公开 /api/v1/models 列表中各模型 pricing 均为 0。限额：每天 $5 模型用量免费（官方称 Coarena pays），30 RPM、2 并发，账号可能另有每日请求上限；coarena.ai 官方文档写明：免费 Model API 一个 Key 调用 22 个模型，每天 $5 的模型用量由 Coarena 支付，每分钟 30 次、并发 2。无需绑卡。截止：未写截止日。",
+  "claim_steps": [
+    "打开 coarena.ai/account/api，用 Google 登录",
+    "在 API 页面创建 Key",
+    "OpenAI SDK 设 base_url=https://coarena.ai/api/v1（Anthropic SDK 用 https://coarena.ai/api）",
+    "model 填列表里的 id，如 gemini-4-carbon、claude-opus-5-5",
+    "用 GET /api/v1/limits 查看当日用量"
+  ],
+  "claim_guide": [
+    {
+      "step": "登录",
+      "detail": "打开 Coarena 的 API 页面，点 Continue with Google 登录（页面只显示 Google 登录）",
+      "url": "https://coarena.ai/account/api"
+    },
+    {
+      "step": "创建 Key",
+      "detail": "登录后在 API 页面创建个人 API Key，文档写明免费、无需绑卡",
+      "url": "https://coarena.ai/docs",
+      "note": "Key 只在本地保存"
+    },
+    {
+      "step": "配置 base URL",
+      "detail": "OpenAI 兼容：https://coarena.ai/api/v1。Anthropic 兼容（Claude Code 等）：https://coarena.ai/api"
+    },
+    {
+      "step": "选择模型",
+      "detail": "GET https://coarena.ai/api/v1/models 免 Key 可看 22 个 id，例如 gemini-4-carbon、claude-opus-5-5、gpt-6-1-sol、kimi-k3-1-pro",
+      "url": "https://coarena.ai/api/v1/models"
+    },
+    {
+      "step": "注意限额",
+      "detail": "用满返回 429 insufficient_quota，可调用 /api/v1/limits/requests 申请 $10/天",
+      "note": "免费额度由第三方平台补贴，可能随时调整"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Coarena",
+      "action_url": "https://coarena.ai/account/api"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Gemini 4 Carbon（Coarena）",
+      "action_url": "https://coarena.ai/models/gemini-4-carbon"
+    },
+    {
+      "name": "Claude Opus 5.5（Coarena）",
+      "action_url": "https://coarena.ai/models/claude-opus-5-5"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "collected_at": "2026-11-11T05:05:00+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "已用 Google 登录，但建 key 前要同意 API 对话被永久保存并可能授权给他人做数据集，需你本人决定是否接受",
+    "at": "2026-11-11T05:13:00+08:00"
+  }
+}

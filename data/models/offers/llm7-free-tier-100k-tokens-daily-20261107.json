@@ -1,0 +1,60 @@
+{
+  "id": "llm7-free-tier-100k-tokens-daily-20261107",
+  "title": "LLM7.io：免费档每天 10 万 Token 的 OpenAI 兼容 API",
+  "model": "LLM7 聚合的数十个模型（如 gpt-oss:20b、codestral、nemotron-3-nano 等）",
+  "type": "API",
+  "deadline": null,
+  "url": "https://x.com/GouGeHSLU/status/2119084738292138407",
+  "summary": "LLM7.io 是 OpenAI 兼容的多模型聚合 API。帖主称免费档每天 10 万 token、每小时 250 次、每分钟 60 次，一个 key 可调几十个模型，无需先充值；官网写明免费额度可能随需求缩减且不另行通知。实测 api.llm7.io 的 chat/completions 端点可正常响应。官方可随时缩减免费额度，先测延迟别直接上生产。限额：每天约 10 万 token、250 次/小时、60 次/分钟。",
+  "source": "X @GouGeHSLU；官方 https://llm7.io",
+  "collected_at": "2026-11-07T23:50:00+08:00",
+  "expired": false,
+  "source_post_id": "2119084738292138407",
+  "providers": [
+    {
+      "name": "LLM7.io 控制台",
+      "action_url": "https://dash.llm7.io"
+    },
+    {
+      "name": "LLM7.io",
+      "action_url": "https://llm7.io"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "chat",
+    "coding"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "platform": "LLM7",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "打开该平台的官网、控制台或文档中给出的注册页。可用的官方入口包括：LLM7.io 控制台：https://dash.llm7.io。LLM7.io：https://llm7.io",
+      "url": "https://dash.llm7.io"
+    },
+    {
+      "step": "登录或注册",
+      "detail": "打开登录或注册页，优先点「Continue with Google / 使用 Google 登录」。没有谷歌按钮时，再用邮箱注册（推荐 Gmail），然后到邮箱查收验证邮件或验证码。不要勾选不必要的营销订阅。遇到手机验证、绑卡、实名或人机验证且无法继续时，请自行在该页完成，不要寻找绕过方法",
+      "url": "https://dash.llm7.io"
+    },
+    {
+      "step": "领取额度或创建 API Key",
+      "detail": "如何领取：打开 https://dash.llm7.io 登录并创建 API Key（免费档不用充值，付费档才需充值）→ 代码里把 base_url 设为 https://api.llm7.io/v1，填 Key 即可调用。官方可随时缩减免费额度，先测延迟别直接上生产。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+    },
+    {
+      "step": "建议的密钥设置",
+      "detail": "能设过期时间就选大约一周，能设额度上限就设较低上限。若页面只有「永久」或没有限额选项，按实际界面创建，并尽快把密钥放到安全的地方，而不是聊天记录里"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "回到控制台查看免费额度、余额、模型列表或订单/密钥列表，确认对应项目已经出现。如果是 API，把密钥放到环境变量里，按官方文档发一条最小请求。能正常返回即表示领取成功"
+    }
+  ],
+  "claim_steps": [
+    "打开 https://dash.llm7.io 登录并创建 API Key（免费档不用充值，付费档才需充值）→ 代码里把 base_url 设为 https://api.llm7.io/v1，填 Key 即可调用。"
+  ]
+}

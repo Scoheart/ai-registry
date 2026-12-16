@@ -1,0 +1,79 @@
+{
+  "id": "amd-radeon-token-factory-free-api-20261015",
+  "title": "AMD Radeon Cloud Token Factory：Public Free Model APIs（DeepSeek / Qwen / GLM 等）",
+  "model": "DeepSeek-V4-Flash / Qwen3.8-Flash-Next / GLM-5.3-Flash 等",
+  "type": "API",
+  "deadline": null,
+  "url": "https://x.com/SWlOyxeQgK62610/status/2110627177163309082",
+  "summary": "AMD 中国区 Radeon Cloud「Token Factory」提供常驻 Public Free Model APIs：OpenAI 兼容，登录后在控制台复制 Key 即可调用。属平台常驻免费档，非限时闪购。官方文档写明共享端点免费、按 Key/IP 限流并有每日用量上限；模型列表以控制台为准；当前文档/社区常见模型包括 DeepSeek-V4-Flash、DeepSeek-V4.1-Flash、Qwen3.8-Flash-Next、GLM-5.3-Flash、MiMo-V2.6-Flash 等（以控制台与 GET /v1/models 为准）。无需绑卡。",
+  "source": "社区汇总 + AMD Radeon Cloud Docs",
+  "collected_at": "2026-10-15T15:45:00+08:00",
+  "expired": false,
+  "source_post_id": "2110627177163309082",
+  "product": "AMD Radeon Cloud Token Factory",
+  "providers": [
+    {
+      "name": "AMD Token Factory 控制台",
+      "action_url": "https://developer.amd.com.cn/radeon/tokenfactory"
+    },
+    {
+      "name": "Model APIs 文档",
+      "action_url": "https://amd-aim.github.io/radeon-cloud-docs/guides/model-apis/"
+    }
+  ],
+  "agents": [
+    {
+      "name": "Cline",
+      "action_url": "https://marketplace.visualstudio.com/items?itemName=saoudrizwan.claude-dev"
+    },
+    {
+      "name": "OpenCode",
+      "action_url": "https://opencode.ai/"
+    }
+  ],
+  "models": [
+    {
+      "name": "模型总览文档",
+      "action_url": "https://amd-aim.github.io/radeon-cloud-docs/models/overview/"
+    },
+    {
+      "name": "Token Factory",
+      "action_url": "https://developer.amd.com.cn/radeon/tokenfactory"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key",
+    "cn_account"
+  ],
+  "platform": "AMD AIM",
+  "claim_guide": [
+    {
+      "step": "打开控制台",
+      "detail": "打开该国内平台的控制台或活动页。请使用官方域名，不要从来路不明的短链接登录。可用的官方入口包括：AMD Token Factory 控制台：https://developer.amd.com.cn/radeon/tokenfactory。Model APIs 文档：https://amd-aim.github.io/radeon-cloud-docs/guides/model-apis/。注册/登录入口：https://developer.amd.com.cn/",
+      "url": "https://developer.amd.com.cn/radeon/tokenfactory"
+    },
+    {
+      "step": "登录",
+      "detail": "按控制台提示填写本人信息，不要使用他人身份",
+      "url": "https://developer.amd.com.cn/radeon/tokenfactory",
+      "note": "通常需要国内手机号"
+    },
+    {
+      "step": "创建 API Key（若需要接口）",
+      "detail": "领取成功后，如果要走 API，到控制台的密钥/API Key 管理页创建。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "在费用中心或额度页看到赠送余额/免费额度，或在体验中心成功调用目标模型。再用官方示例发一条最小 API 请求（如已建 Key）"
+    }
+  ],
+  "claim_steps": [
+    "需登录拿 Key",
+    "AMD 中国区 Radeon Cloud「Token Factory」提供常驻 Public Free Model APIs：OpenAI 兼容，登录后在控制台复制 Key 即可调用",
+    "接口地址 https://developer.amd.com.cn/radeon/api/v1"
+  ]
+}

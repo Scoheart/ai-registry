@@ -1,0 +1,62 @@
+{
+  "id": "vmodel-10usd-signup-credit-no-card-20261201",
+  "title": "VModel：新用户注册送 $10 免费额度，官方写免绑卡（图/视频/文本模型通用）",
+  "platform": "VModel",
+  "product": "VModel API",
+  "model": "官方写 all models（image, video, text 等）",
+  "type": "注册赠金",
+  "deadline": null,
+  "url": "https://vmodel.ai/docs/api/pricing.html",
+  "source": "VModel 官方 Pricing & Billing 文档 https://vmodel.ai/docs/api/pricing.html（本轮 2026-12-01 21:00 核验）",
+  "summary": "据 VModel 官方定价文档本轮核验：新用户注册即获 $10 free credit，官方写 No credit card required，并写 Valid for all models (image, video, text, etc.)，网页与 API 统一计费。用尽后服务暂停，须在控制台手动充值才能继续。文档下文写 Manual top-ups via account dashboard after free credits expire，说明赠金会过期，但未写出天数。这是官网仍在展示的长期注册赠金，不是 12/01 才新宣布的限时活动。本轮未逐一核对模型目录，也未注册领取。不要打开自动充值或订阅。",
+  "claim_steps": [
+    "打开 https://vmodel.ai/docs/api/pricing.html 确认仍写新用户 $10、免绑卡、用尽即停",
+    "在 https://vmodel.ai/ 注册账号（优先用 Google 登录，否则用邮箱）",
+    "在控制台查看 $10 是否到账，再创建 API Key；能设额度上限就设较低上限",
+    "若注册或建 key 时弹出绑卡、自动充值或订阅，立即停止"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方定价页",
+      "detail": "确认仍写 $10 free credit for new users、No credit card required，以及用尽后服务暂停、须手动充值。",
+      "url": "https://vmodel.ai/docs/api/pricing.html"
+    },
+    {
+      "step": "注册账号",
+      "detail": "打开 https://vmodel.ai/ 注册。优先使用 Google 登录；不支持再用邮箱。不要勾选营销订阅。",
+      "url": "https://vmodel.ai/"
+    },
+    {
+      "step": "确认赠金到账",
+      "detail": "在账户或账单页查看是否显示 $10 免费额度。官方未写有效天数，到账后尽快在过期前使用。"
+    },
+    {
+      "step": "创建 API Key",
+      "detail": "在控制台创建 Key。能设额度上限就设较低上限，能设过期就设约 7 天。密钥不要发到聊天或网页里。",
+      "note": "若出现绑卡、自动充值或订阅，立即停止。"
+    }
+  ],
+  "providers": [
+    {
+      "name": "VModel",
+      "action_url": "https://vmodel.ai/docs/api/pricing.html"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "api"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方写免绑卡、用尽即停，但注册或 Google 登录需要本人在场，本轮不能安全代填凭据，未代注册。赠金有效天数官网未写清。不要打开自动充值。",
+    "at": "2026-12-01T21:12:20+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-01T21:12:20+08:00"
+}

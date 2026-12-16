@@ -1,0 +1,63 @@
+{
+  "id": "tencent-edgeone-makers-500k-tokens-monthly-20261107",
+  "title": "腾讯 EdgeOne Makers 免费版：每月 50 万内置模型 Token（限时扶持）",
+  "model": "DeepSeek V4 Pro / V4 Flash / V4.1 Flash、Kimi K2.6、MiniMax M3/M2.7、混元 Hy3",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://x.com/zrqgood9068/status/2119049201023611190",
+  "summary": "腾讯 EdgeOne Makers 免费版每个账号每月 50 万内置模型 Token，同账号所有项目共享，OpenAI/Anthropic 兼容网关 ai-gateway.edgeone.link/v1 可调 DeepSeek V4、Kimi K2.6、MiniMax M3、混元 Hy3 等。额度 50 万 token/月，同账号项目共享；请勿用于生产；官方称限时扶持、仅供原型验证；腾讯云预告 11/9–11/11 上线付费档，免费档保留但配额可能调整。",
+  "source": "X @zrqgood9068、@sleewppi；官方 pages.edgeone.ai 免费 LLM API 页与腾讯云限制与配额文档",
+  "collected_at": "2026-11-07T21:50:00+08:00",
+  "expired": false,
+  "source_post_id": "2119049201023611190",
+  "providers": [
+    {
+      "name": "EdgeOne Makers 免费 LLM API",
+      "action_url": "https://pages.edgeone.ai/zh/use-cases/free-llm-api"
+    },
+    {
+      "name": "Makers Models 集成文档",
+      "action_url": "https://makers.edgeone.link/document/makers-models-integration"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Makers 内置模型清单",
+      "action_url": "https://pages.edgeone.ai/zh/document/models-vendors-overview"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key",
+    "cn_account"
+  ],
+  "platform": "腾讯云",
+  "claim_guide": [
+    {
+      "step": "打开控制台",
+      "detail": "打开该国内平台的控制台或活动页。请使用官方域名，不要从来路不明的短链接登录。可用的官方入口包括：EdgeOne Makers 免费 LLM API：https://pages.edgeone.ai/zh/use-cases/free-llm-api。Makers Models 集成文档：https://makers.edgeone.link/document/makers-models-integration。注册/登录入口：https://cloud.tencent.com/",
+      "url": "https://pages.edgeone.ai/zh/use-cases/free-llm-api"
+    },
+    {
+      "step": "登录",
+      "detail": "按控制台提示填写本人信息，不要使用他人身份",
+      "url": "https://pages.edgeone.ai/zh/use-cases/free-llm-api",
+      "note": "通常需要国内手机号"
+    },
+    {
+      "step": "创建 API Key（若需要接口）",
+      "detail": "领取成功后，如果要走 API，到控制台的密钥/API Key 管理页创建。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "在费用中心或额度页看到赠送余额/免费额度，或在体验中心成功调用目标模型。再用官方示例发一条最小 API 请求（如已建 Key）"
+    }
+  ],
+  "claim_steps": [
+    "打开 Makers 控制台登录腾讯云账号并开通 Makers（免费版 $0，未见绑卡要求，以控制台为准）→ Makers / Models / API Key 创建密钥 → base URL 填 https://ai-gateway.edgeone.link/v1，model 填 @makers/deepseek-v4-flash 等。"
+  ]
+}

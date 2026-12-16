@@ -1,0 +1,72 @@
+{
+  "id": "vercel-ai-gateway-parallel-decisions-fast-free-nov23-20261115",
+  "title": "Vercel AI Gateway：Parallel Decisions Fast 联网决策模型免费到 11/23",
+  "platform": "Vercel AI Gateway",
+  "product": "Vercel AI Gateway",
+  "model": "parallel/parallel-decisions-fast",
+  "type": "限时",
+  "deadline": "2026-11-23T23:59:59+08:00",
+  "url": "https://vercel.com/changelog/parallel-decisions-now-available-on-ai-gateway-for-free",
+  "source": "Vercel 官方 Changelog（2026-11-13）",
+  "summary": "据 Vercel 官方 Changelog（11 月 13 日），Parallel 的联网决策模型 Parallel Decisions Fast 上线 Vercel AI Gateway，免费到 2026 年 11 月 23 日（官方未写时区，暂按北京时间当天结束）。不需要单独注册 Parallel 账号，用 AI Gateway 的 Key 即可。它不是聊天模型：会联网检索，回答关于公司、产品、政策等会变化的信息的结构化问题，返回是/否概率、多选项选择或量表评分，并附带引用出处；同一请求里的相关问题共享检索证据。要用 AI SDK 的 decide、TypeSafe 兼容接口或 Decisions 接口调用，不能用普通聊天补全。请求会计入 AI Gateway 的日志和预算。这与已收录的 OpenRouter 上同一模型的 7 天免费（已结束）是不同渠道。",
+  "claim_steps": [
+    "登录 Vercel，在 AI Gateway 页面创建或使用已有 API Key",
+    "按 Changelog 示例用 Decisions 接口或 AI SDK 的 decide 调用，模型名填 parallel/parallel-decisions-fast",
+    "在 AI Gateway 用量页确认这类请求没有扣费"
+  ],
+  "claim_guide": [
+    {
+      "step": "登录 Vercel",
+      "detail": "用已有 Vercel 账号登录控制台",
+      "url": "https://vercel.com/",
+      "note": "已有账号无需重新注册"
+    },
+    {
+      "step": "准备 AI Gateway Key",
+      "detail": "进入 AI Gateway 的 API Keys 页面创建或使用已有 Key",
+      "url": "https://vercel.com/dashboard/ai-gateway",
+      "note": "建议给团队设支出预算"
+    },
+    {
+      "step": "按示例调用",
+      "detail": "参照官方 Changelog 的 Decisions 接口或 AI SDK 示例，模型名填 parallel/parallel-decisions-fast，传入 state 和 questions",
+      "url": "https://vercel.com/changelog/parallel-decisions-now-available-on-ai-gateway-for-free",
+      "note": "普通聊天补全接口调不了"
+    },
+    {
+      "step": "核对用量",
+      "detail": "在 AI Gateway 的日志与用量页确认请求未计费",
+      "url": "https://vercel.com/dashboard/ai-gateway",
+      "note": "免费到 11/23"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Vercel AI Gateway",
+      "action_url": "https://vercel.com/dashboard/ai-gateway"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "parallel/parallel-decisions-fast",
+      "action_url": "https://vercel.com/changelog/parallel-decisions-now-available-on-ai-gateway-for-free"
+    }
+  ],
+  "scenes": [
+    "classification",
+    "search",
+    "api"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-15T00:15:00+08:00",
+  "expired": true,
+  "auto_claim": {
+    "status": "success",
+    "note": "你已有 Vercel 账号和 AI Gateway key，不用新领，按 Changelog 的 Decisions 接口用现有 key 调用即可；本轮未实测调用。",
+    "at": "2026-11-15T00:15:00+08:00"
+  }
+}

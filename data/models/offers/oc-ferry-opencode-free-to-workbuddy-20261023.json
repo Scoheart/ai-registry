@@ -1,0 +1,65 @@
+{
+  "id": "oc-ferry-opencode-free-to-workbuddy-20261023",
+  "title": "OC Ferry：把 OpenCode 免费模型摆渡进 WorkBuddy（免登录免 Key）",
+  "model": null,
+  "type": "API",
+  "deadline": null,
+  "url": "https://x.com/ChinaAIDaily/status/2113545761002856903",
+  "summary": "开源托盘工具 OC Ferry（MIT）在本机隔离跑 OpenCode，按价格筛出真正免费的模型并探测工具调用兼容性，一键写入 WorkBuddy 的 models.json，再起本机 OpenAI 兼容转发口。免登录/免 API Key；依赖 OpenCode 当前免费模型池可用性；需安装 WorkBuddy + OC Ferry 客户端；需先装 WorkBuddy，macOS/Windows 有安装包；退出时会摘掉自己导入的条目。",
+  "source": "ChinaAIDaily",
+  "collected_at": "2026-10-23T16:45:00+08:00",
+  "expired": false,
+  "source_post_id": "2113545761002856903",
+  "related_post_urls": [
+    "https://x.com/QingQ77/status/2110363745805385833"
+  ],
+  "product": "OC Ferry (RuiC-oc-ferry)",
+  "providers": [],
+  "agents": [
+    {
+      "name": "OC Ferry",
+      "action_url": "https://github.com/HRuiCcc/RuiC-oc-ferry"
+    },
+    {
+      "name": "WorkBuddy",
+      "action_url": "https://www.workbuddy.ai/"
+    },
+    {
+      "name": "OpenCode",
+      "action_url": "https://opencode.ai/"
+    }
+  ],
+  "models": [],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_client",
+    "zero_signup"
+  ],
+  "platform": "OpenCode",
+  "claim_guide": [
+    {
+      "step": "了解这条在做什么",
+      "detail": "OC Ferry 是把 OpenCode 当前的免费模型池接到 WorkBuddy 里用。条目写明免登录、免 API Key，但依赖 OpenCode 免费模型是否还在"
+    },
+    {
+      "step": "安装两个客户端",
+      "detail": "按各自官方来源安装 WorkBuddy 以及 OC Ferry，不要用第三方改装包。OpenCode 官网仅为上游模型池参考",
+      "url": "https://opencode.ai/"
+    },
+    {
+      "step": "按工具说明连接",
+      "detail": "打开 WorkBuddy，按 OC Ferry 的说明把免费模型通道接进去。既然条目写免登录免 Key，就不必再去注册或粘贴其他平台密钥"
+    },
+    {
+      "step": "在 WorkBuddy 里试用",
+      "detail": "在 WorkBuddy 中选用被摆渡过来的模型发一条短消息。若失败，多半是上游 OpenCode 免费池已变，而不是你少开了一把 Key"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "能在 WorkBuddy 里成功调用当时仍免费的模型，即表示通道可用"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "baidu-qianfan-newcustomer-20yuan-voucher-nov30-20261111",
+  "title": "已结束：百度千帆：双 11 新客送 20 元代金券（智聚 11.11 活动，需实名）",
+  "platform": "百度智能云",
+  "product": "千帆大模型平台 新客代金券",
+  "model": "千帆平台模型（以券适用范围为准）",
+  "type": "额度",
+  "deadline": "2026-11-30T23:59:59+08:00",
+  "url": "https://cloud.baidu.com/campaign/event/bigevent/index.html",
+  "source": "百度智能云「智聚 11.11 年终钜惠」官方活动页（11/11 21:00 北京抓取）；据 X 上的报道（@xiao_wang24004 11/11 羊毛日报）",
+  "summary": "百度智能云双 11 活动页「千帆大模型专场」写明：千帆平台新客送 20 元代金券（企业实名再得 1999 元津贴）。据 X 上的报道，这张券可在千帆全平台模型上无门槛使用，领取截止 11 月 30 日，券有效期 1 个月。门槛：首次开通千帆的新客，需注册百度智能云并完成实名认证（企业津贴要企业实名）。限制：券的适用范围和有效期以领取时控制台显示为准；活动页同时有大量充值返券，那些需要付费，和这条无关。和已收录的「新用户 17 个模型各 100 万 Token」是两项不同权益。 官方智聚 11.11 活动页本轮已 HTTP 404，截止 2026-11-30 23:59 北京已过，按结束处理。",
+  "claim_steps": [
+    "打开百度智能云智聚 11.11 活动页的千帆大模型专场",
+    "注册登录百度智能云并完成实名认证",
+    "在千帆新客专享处领取 20 元代金券",
+    "到千帆控制台创建 API Key 调用模型，费用自动用券抵扣"
+  ],
+  "claim_guide": [
+    {
+      "step": "打开活动页",
+      "detail": "进入百度智能云智聚 11.11 活动页，切到「千帆大模型专场」找到「千帆新客专享」",
+      "url": "https://cloud.baidu.com/campaign/event/bigevent/index.html",
+      "note": ""
+    },
+    {
+      "step": "注册并实名",
+      "detail": "注册或登录百度智能云账号，按提示完成实名认证",
+      "url": "https://console.bce.baidu.com/",
+      "note": "需国内手机号和实名"
+    },
+    {
+      "step": "领取代金券",
+      "detail": "回到活动页点击领取 20 元代金券，在费用中心 → 代金券里确认到账和有效期",
+      "url": "https://console.bce.baidu.com/billing/",
+      "note": "据 X 上的报道 11/30 前领取、有效 1 个月"
+    },
+    {
+      "step": "开通千帆并建 Key",
+      "detail": "进入千帆控制台开通服务，在 API Key 管理里新建 Key",
+      "url": "https://console.bce.baidu.com/qianfan/",
+      "note": ""
+    },
+    {
+      "step": "调用模型",
+      "detail": "按千帆 OpenAI 兼容文档调用模型，账单里确认由代金券抵扣",
+      "url": "https://cloud.baidu.com/doc/qianfan/index.html",
+      "note": ""
+    }
+  ],
+  "providers": [
+    {
+      "name": "百度千帆",
+      "action_url": "https://cloud.baidu.com/campaign/event/bigevent/index.html"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "chat",
+    "coding"
+  ],
+  "barriers": [
+    "need_realname",
+    "need_phone",
+    "new_user_only"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-11T21:20:00+08:00",
+  "expired": true,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "需要国内手机号注册并完成实名认证，需你本人操作",
+    "at": "2026-11-11 21:20 北京"
+  }
+}

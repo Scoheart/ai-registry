@@ -1,0 +1,84 @@
+{
+  "id": "nomask-minimax-m31-flash-free-plus-20261023",
+  "title": "NoMask：MiniMax M3.1 Flash 等 Free+ 模型 $0 调用（需 Key，预充值）",
+  "model": "MiniMax M3.1 Flash / Nemotron 3 Ultra Free / North Mini Code Free / Nemotron 3 Nano Omni",
+  "type": "模型",
+  "deadline": null,
+  "url": "https://x.com/tredzzbr/status/2113599448169504816",
+  "summary": "社区称 MiniMax M3.1 Flash 已在 NoMask 免费且标 private。模型页 Free+ 标价 $0；需 API Key；官方 Quickstart 要求预充 USD 余额（最低 $10，加密货币最低 $20）才走 API，免费模型是否允许 0 余额文档未写明；经 nomask.ai 模型目录核实：minimax-m3.1_flash 输入/输出均为 $0（1M 上下文），另有 Free+ 档 nemotron-3-ultra_free、north-mini-code-free、nemotron-3-nano-omni 同为 $0；OpenAI 兼容基址；OpenRouter 上同模型限免已结束，NoMask 仍标 $0。需注册并创建 nmk_live_… Key。官方未公布截止时间。",
+  "source": "X @tredzzbr；nomask.ai/api/doc/models 与 quickstart 已核实",
+  "collected_at": "2026-10-23T20:45:15+08:00",
+  "expired": false,
+  "source_post_id": "2113599448169504816",
+  "post_time_bj": "2026-10-23T19:52:31+08:00",
+  "product": "NoMask Free+ models",
+  "providers": [
+    {
+      "name": "NoMask 注册",
+      "action_url": "https://nomask.ai/register"
+    },
+    {
+      "name": "NoMask API Quickstart",
+      "action_url": "https://nomask.ai/api/doc/quickstart"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "MiniMax M3.1 Flash",
+      "action_url": "https://nomask.ai/api/doc/models"
+    },
+    {
+      "name": "Nemotron 3 Ultra Free",
+      "action_url": "https://nomask.ai/api/doc/models"
+    },
+    {
+      "name": "North Mini Code Free",
+      "action_url": "https://nomask.ai/api/doc/models"
+    },
+    {
+      "name": "Nemotron 3 Nano Omni",
+      "action_url": "https://nomask.ai/api/doc/models"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key",
+    "deposit_hold"
+  ],
+  "platform": "NoMask",
+  "claim_guide": [
+    {
+      "step": "先阅读风险说明",
+      "detail": "NoMask 被规划标记为需谨慎的第三方渠道（例如非常用域名、需先充值才能「免费」调用、或存在灰色中转风险）。是否继续完全由你自己判断。不要在不信任的网站绑定常用银行卡，也不要把其他平台的正式密钥粘贴进去。可用的官方入口包括：NoMask 注册：https://nomask.ai/register。NoMask API Quickstart：https://nomask.ai/api/doc/quickstart。注册/登录入口：https://nomask.ai/",
+      "url": "https://nomask.ai/register",
+      "note": "第三方中转/需充值渠道，请自行判断风险"
+    },
+    {
+      "step": "若仍决定注册",
+      "detail": "先完成注册（优先 Google，其次邮箱）。该优惠通常还要绑定付款方式才能激活免费额度或 API。是否绑卡请你自己决定。绑卡前看清是否会自动扣费。建议使用独立邮箱，不要复用重要账户的密码"
+    },
+    {
+      "step": "看清真正的付费门槛",
+      "detail": "可能会要求绑定付款方式、预充值或冻结一笔金额后，免费额度才可用。预充值门槛 + 无审查定位，跳过优先领取。模型页 Free+ 标价 $0。需 API Key。Quickstart 要求预充余额（最低 $10）"
+    },
+    {
+      "step": "创建密钥（仅在你接受条款后）",
+      "detail": "在其控制台创建 API Key，并只使用该站文档里写明的 Base URL 和模型名。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+    },
+    {
+      "step": "验证与止损",
+      "detail": "即便测试调用成功，也要立刻在账单页确认不会自动扣超出预期的费用。用完或决定不用时，删除密钥并退出登录"
+    },
+    {
+      "step": "注意事项",
+      "detail": "宣传中的无限免费、高额赠金可能随时失效"
+    }
+  ],
+  "claim_steps": [
+    "接口地址 https://nomask.ai/api/v1"
+  ]
+}

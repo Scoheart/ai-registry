@@ -1,0 +1,64 @@
+{
+  "id": "nvidia-nim-kimi-k3-free-endpoint-20261014",
+  "title": "NVIDIA NIM：Kimi K3 免费 API endpoint（OpenAI 兼容）",
+  "model": "Kimi K3",
+  "type": "API",
+  "deadline": null,
+  "url": "https://x.com/ji_she46383/status/2110052887544115666",
+  "summary": "社区教程指出 NVIDIA NIM（build.nvidia.com）提供 Moonshot AI 的 Kimi K3 免费推理 endpoint：注册拿 API Key（帖称手机验证、不绑卡），一个 key 可调目录内多模型。需 NVIDIA API Key；受 Trial 条款与限速约束；OpenAI 兼容调用，model 填 moonshotai/kimi-k3；官方模型页确认 Free Endpoint: Available，规格约 2.8T MoE / 104B 激活、1M 上下文、多模态。",
+  "source": "ji_she46383",
+  "collected_at": "2026-10-14T01:53:59+08:00",
+  "expired": false,
+  "source_post_id": "2110052887544115666",
+  "product": "NVIDIA NIM moonshotai/kimi-k3 free endpoint",
+  "providers": [
+    {
+      "name": "NVIDIA NIM",
+      "action_url": "https://build.nvidia.com/"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Kimi K3",
+      "action_url": "https://build.nvidia.com/moonshotai/kimi-k3"
+    },
+    {
+      "name": "Kimi-K3 (Hugging Face)",
+      "action_url": "https://huggingface.co/moonshotai/Kimi-K3"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat",
+    "image"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "platform": "NVIDIA NIM",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "打开该平台的官网、控制台或文档中给出的注册页。可用的官方入口包括：NVIDIA NIM：https://build.nvidia.com/。注册/登录入口：https://build.nvidia.com/settings/api-keys",
+      "url": "https://build.nvidia.com/"
+    },
+    {
+      "step": "登录或注册",
+      "detail": "该平台通常需要手机号接收短信验证码才能注册或继续。若同时提供 Google 登录，可先试谷歌。仍要验证手机时，请自行在页面完成，不要寻找绕过方法",
+      "url": "https://build.nvidia.com/"
+    },
+    {
+      "step": "领取额度或创建 API Key",
+      "detail": "build.nvidia.com 免费 endpoint。需 NVIDIA API Key。受 Trial 条款与限速约束。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+    },
+    {
+      "step": "建议的密钥设置",
+      "detail": "能设过期时间就选大约一周，能设额度上限就设较低上限。若页面只有「永久」或没有限额选项，按实际界面创建，并尽快把密钥放到安全的地方，而不是聊天记录里"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "回到控制台查看免费额度、余额、模型列表或订单/密钥列表，确认对应项目已经出现。如果是 API，把密钥放到环境变量里，按官方文档发一条最小请求。能正常返回即表示领取成功"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "opencode-zen-beam-free-20261202",
+  "title": "已结束：OpenCode Zen：官方文档已撤下 Beam Free（beam-free）",
+  "platform": "OpenCode",
+  "product": "Beam Free",
+  "model": "beam-free",
+  "type": "限时",
+  "deadline": null,
+  "url": "https://opencode.ai/docs/console/models/",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验 OpenCode 官方文档 https://opencode.ai/docs/console/models/（含 Free models 与 Privacy 两节）以及官方模型目录 https://opencode.ai/zen/v1/models 与 https://opencode.ai/inference/v1/models。文档写明 Beam Free 限时免费，提供方不把输入用于训练、数据为安全原因保留 30 天，并列出不可用地区；目录 API 中输入/输出/缓存读价格均为 0，上下文 1048576、最大输出 131072。此前有一条多平台限时活动已过期，本条只记录 OpenCode 官方目录当前仍在架的 beam-free。；2026-12-02 状态更新：官方 zen.md 已撤下 Beam Free（本轮 2026-12-02 09:10 核验）",
+  "summary": "本轮核验 https://opencode.ai/docs/zen.md 与 https://opencode.ai/docs/console/models.md ：官方已从模型表、定价表和说明中撤下 Beam Free / beam-free，没有另写 Ended 或下线公告，只是从名单消失。同页仍保留 Seaglass Alpha Free、Iceman Free、DeepSeek V4.1 Flash Free、Flint 40B Free、Hy4 flash Free、MiMo-V2.6-Flash Free 等免费模型。不要与 Vercel AI Gateway 上仍标价为 0 的 reflection/beam-free 混为同一入口。原条款回顾：Beam Free 曾为限时 $0、约 1M 上下文，免费档聊天模型须在 OpenCode 客户端内使用，并有地区限制（含中国大陆及港澳）。",
+  "free_terms": "入口：https://opencode.ai/docs/console/models/ 。安装官方 OpenCode 客户端并登录，在会话里用 /connect 选择 OpenCode，不要去加信用卡或充值；再用 /models 选 Beam Free（beam-free）。也可按文档使用 https://opencode.ai/inference/openai/v1/chat/completions ，但官方写明免费档聊天模型要求在 OpenCode 客户端内使用。限额：官方未公布每日次数；输入输出与缓存读均为 $0。门槛：OpenCode 账号，官方未要求为该免费模型绑卡；但官方写明若干国家/地区不可用（含中国大陆及港澳）。截止：官方只写 limited time，未给日期，可能随时下架。提供方不把输入用于训练，数据为安全原因保留 30 天。若出现绑卡或自动充值，请停止。",
+  "claim_steps": [
+    "打开 https://opencode.ai/docs/console/models/ 确认 Free models 一节仍列出 Beam Free，并阅读地区限制、数据保留 30 天以及「免费档聊天模型须在 OpenCode 客户端使用」",
+    "确认你的所在地区不在官方禁用名单中（名单含中国大陆及港澳）。从 https://opencode.ai/ 安装官方 OpenCode 客户端并登录。若控制台或 /connect 要求填写账单、绑卡或充值，先尝试只登录后在 /models 里选免费模型；仍被强制付费则停止",
+    "在客户端会话里运行 /models，选择 Beam Free（模型 ID beam-free，配置里可写 opencode/beam-free）",
+    "官方未公布截止日，下架以文档/目录为准。不要在其他 IDE 里把它当通用免费 API 用"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方文档、地区限制与目录",
+      "detail": "确认 Beam Free 仍在 Free models 名单，并先看官方禁用地区（含中国大陆及港澳）。",
+      "url": "https://opencode.ai/docs/console/models/"
+    },
+    {
+      "step": "安装并登录客户端",
+      "detail": "若不在禁用地区，从官网安装 OpenCode 并登录。先不要充值；若只为使用免费模型却被要求绑卡，请停止。",
+      "url": "https://opencode.ai/"
+    },
+    {
+      "step": "选用本模型",
+      "detail": "在客户端运行 /models，选择 Beam Free（beam-free）。配置格式为 opencode/beam-free。",
+      "url": "https://opencode.ai/docs/console/models/"
+    },
+    {
+      "step": "注意数据与范围",
+      "detail": "提供方不把输入用于训练，数据保留 30 天。官方未写截止日。免费档须在 OpenCode 客户端内使用。"
+    }
+  ],
+  "providers": [
+    {
+      "name": "OpenCode 官方模型文档",
+      "action_url": "https://opencode.ai/docs/console/models/"
+    },
+    {
+      "name": "OpenCode 控制台/下载",
+      "action_url": "https://opencode.ai/"
+    }
+  ],
+  "agents": [
+    {
+      "name": "OpenCode",
+      "action_url": "https://opencode.ai/"
+    }
+  ],
+  "models": [
+    {
+      "name": "Beam Free",
+      "action_url": "https://opencode.ai/docs/console/models/"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_client",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方文档已不再列出 Beam Free，不能再按该免费模型领取。本轮未登录客户端实测。",
+    "at": "2026-12-02T09:10:00+08:00"
+  },
+  "expired": true,
+  "collected_at": "2026-12-02T01:26:00+08:00"
+}

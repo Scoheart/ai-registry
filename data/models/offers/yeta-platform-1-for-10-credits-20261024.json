@@ -1,0 +1,67 @@
+{
+  "id": "yeta-platform-1-for-10-credits-20261024",
+  "title": "Yeta Platform：充 $1 送 $10 试用额度（OpenAI 兼容 API）",
+  "model": "Yeta Platform（含 DeepSeek V4.1 Flash 等）",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://x.com/pengsonal/status/2113879225644273717",
+  "summary": "Yeta Platform 为 OpenAI 兼容聚合 API（playground + key）。注册后需充值至少 $1，到账 $10 试用额度；$30 优惠券活动已暂停；条款以平台账单页为准；官网写明：充值 $1 即可获得 $10 免费试用额度（非零成本注册）；社区曾有 LINUXDO20 送 $30 活动，10/22 因算力满载已暂停；API 基址实测为。",
+  "source": "X @pengsonal；官网 platform.yeta.ai 核实",
+  "collected_at": "2026-10-24T14:50:00+08:00",
+  "expired": false,
+  "source_post_id": "2113879225644273717",
+  "post_time_bj": "2026-10-24T14:24:16+08:00",
+  "product": "Yeta Platform",
+  "providers": [
+    {
+      "name": "Yeta Platform",
+      "action_url": "https://platform.yeta.ai"
+    },
+    {
+      "name": "Yeta Labs",
+      "action_url": "https://yeta.ai"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key",
+    "deposit_hold"
+  ],
+  "platform": "Yeta",
+  "claim_guide": [
+    {
+      "step": "先阅读风险说明",
+      "detail": "Yeta 被规划标记为需谨慎的第三方渠道（例如非常用域名、需先充值才能「免费」调用、或存在灰色中转风险）。是否继续完全由你自己判断。不要在不信任的网站绑定常用银行卡，也不要把其他平台的正式密钥粘贴进去。可用的官方入口包括：Yeta Platform：https://platform.yeta.ai。Yeta Labs：https://yeta.ai。注册/登录入口：https://platform.yeta.ai/",
+      "url": "https://platform.yeta.ai",
+      "note": "第三方中转/需充值渠道，请自行判断风险"
+    },
+    {
+      "step": "若仍决定注册",
+      "detail": "先完成注册（优先 Google，其次邮箱）。该优惠通常还要绑定付款方式才能激活免费额度或 API。是否绑卡请你自己决定。绑卡前看清是否会自动扣费。建议使用独立邮箱，不要复用重要账户的密码"
+    },
+    {
+      "step": "看清真正的付费门槛",
+      "detail": "可能会要求绑定付款方式、预充值或冻结一笔金额后，免费额度才可用。先充值的第三方汇流，跳过。注册后需充值至少 $1，到账 $10 试用额度。$30 优惠券活动已暂停。条款以平台账单页为准"
+    },
+    {
+      "step": "创建密钥（仅在你接受条款后）",
+      "detail": "在其控制台创建 API Key，并只使用该站文档里写明的 Base URL 和模型名。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+    },
+    {
+      "step": "验证与止损",
+      "detail": "即便测试调用成功，也要立刻在账单页确认不会自动扣超出预期的费用。用完或决定不用时，删除密钥并退出登录"
+    },
+    {
+      "step": "注意事项",
+      "detail": "宣传中的无限免费、高额赠金可能随时失效"
+    }
+  ],
+  "claim_steps": [
+    "接口地址 https://platform.yeta.ai/v1"
+  ]
+}

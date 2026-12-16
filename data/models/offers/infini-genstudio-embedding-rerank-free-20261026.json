@@ -1,0 +1,69 @@
+{
+  "id": "infini-genstudio-embedding-rerank-free-20261026",
+  "title": "无问芯穹 GenStudio：Embedding / Rerank API 暂不收费（LLM 已按量）",
+  "model": "bge-m3 / bge-reranker-v2-m3",
+  "type": "API",
+  "deadline": null,
+  "url": "https://x.com/hodu382759/status/2114713154928132228",
+  "summary": "官方 FAQ 写明：自 2026-03-30 起预置 LLM API 按 Token 计费，但向量嵌入与重排序 API 仍暂不收费。适合做 RAG 缺向量/重排的场景。Embedding 调 /embeddings（模型 bge-m3），Rerank 调 /rerank（模型 bge-reranker-v2-m3）；无需为这两类接口充值；LLM 对话 API 已收费；网页体验中心也不计费。限额：单 Key 约 RPM 1000 / RPD 25万，超限 429；有 RPM/RPD/TPM 限频。",
+  "source": "X @hodu382759；官方 FAQ https://docs.infini-ai.com/support/faq.html ；Embeddings https://docs.infini-ai.com/gen-studio/api/retrieval/tutorial-embeddings.html",
+  "collected_at": "2026-10-26T21:46:20+08:00",
+  "expired": false,
+  "source_post_id": "2114713154928132228",
+  "post_time_bj": "2026-10-26T21:38:00+08:00",
+  "product": "无问芯穹 GenStudio Embedding/Rerank",
+  "providers": [
+    {
+      "name": "无问芯穹智算云",
+      "action_url": "https://cloud.infini-ai.com"
+    },
+    {
+      "name": "GenStudio FAQ",
+      "action_url": "https://docs.infini-ai.com/support/faq.html"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "bge-m3",
+      "action_url": "https://docs.infini-ai.com/gen-studio/api/retrieval/tutorial-embeddings.html"
+    },
+    {
+      "name": "bge-reranker-v2-m3",
+      "action_url": "https://docs.infini-ai.com/gen-studio/api/retrieval/tutorial-rerank.html"
+    }
+  ],
+  "scenes": [
+    "chat"
+  ],
+  "barriers": [
+    "need_key",
+    "cn_account"
+  ],
+  "platform": "无问芯穹",
+  "claim_guide": [
+    {
+      "step": "打开控制台",
+      "detail": "打开该国内平台的控制台或活动页。请使用官方域名，不要从来路不明的短链接登录。可用的官方入口包括：无问芯穹智算云：https://cloud.infini-ai.com。GenStudio FAQ：https://docs.infini-ai.com/support/faq.html。注册/登录入口：https://cloud.infini-ai.com/",
+      "url": "https://cloud.infini-ai.com"
+    },
+    {
+      "step": "登录",
+      "detail": "按控制台提示填写本人信息，不要使用他人身份",
+      "url": "https://cloud.infini-ai.com",
+      "note": "通常需要国内手机号"
+    },
+    {
+      "step": "创建 API Key（若需要接口）",
+      "detail": "领取成功后，如果要走 API，到控制台的密钥/API Key 管理页创建。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "在费用中心或额度页看到赠送余额/免费额度，或在体验中心成功调用目标模型。再用官方示例发一条最小 API 请求（如已建 Key）"
+    }
+  ],
+  "claim_steps": [
+    "打开 https://cloud.infini-ai.com 注册/登录智算云（需绑手机）→ 控制台创建 sk- 开头 API Key → Base URL 用 https://cloud.infini-ai.com/maas/v1",
+    "官方文档 政策以 https://docs.infini-ai.com/support/faq.html 为准"
+  ]
+}

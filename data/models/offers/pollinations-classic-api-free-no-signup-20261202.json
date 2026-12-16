@@ -1,0 +1,77 @@
+{
+  "id": "pollinations-classic-api-free-no-signup-20261202",
+  "title": "Pollinations Classic API：免注册免 Key 的限速免费文本与生图接口",
+  "platform": "Pollinations",
+  "product": "Pollinations Classic API",
+  "model": "GPT-6 Luna（text.pollinations.ai；文档与 /models 均写 openai-fast / 别名 openai）；生图为 Classic 单一模型（JPEG，带水印）",
+  "type": "API",
+  "deadline": null,
+  "url": "https://github.com/pollinations/pollinations/blob/master/APIDOCS.md",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验 Pollinations 官方 Classic API 文档 https://github.com/pollinations/pollinations/blob/master/APIDOCS.md （同步读取 https://raw.githubusercontent.com/pollinations/pollinations/master/APIDOCS.md ）、官方 FAQ https://raw.githubusercontent.com/pollinations/pollinations/main/enter.pollinations.ai/POLLEN_FAQ.md ，以及现场请求 https://text.pollinations.ai/models 与一条最短文本调用（均 HTTP 200）。FAQ 原文：Classic API also offers free, rate-limited text and image generation without an account。文档标题写 Free · no signup · rate-limited。",
+  "summary": "Pollinations 官方 Classic API 文档与 FAQ 本轮核验：这是仍在维护的免注册、免 API Key、按 IP 限速的托管接口，不是要自己部署的权重。文本入口为 https://text.pollinations.ai/{问题} ，也可用 POST https://text.pollinations.ai/ 或 OpenAI 兼容的 https://text.pollinations.ai/openai （或 /v1/chat/completions）。官方文档与本轮 /models 响应均写当前文本模型是 GPT-6 Luna（无推理；/models 中 name 为 openai-fast，描述为 GPT-6 Luna, no reasoning (Azure)，别名含 openai）。提示最多 16,000 字符（约 4,000 tokens），回复最多 1,500 tokens。生图入口为 https://image.pollinations.ai/prompt/{提示} ，最长边面积不超过 768×768，返回带 Pollinations 角标的 JPEG。限额：匿名按 IP；图片与文本都是同一时间只能有一个请求，且至少间隔 45 秒；文本每天最多 100 次回复，在 00:00 UTC 重置。超限返回 402 Payment Required（附 Retry-After）；文档还提供 enter.pollinations.ai 的 Key，以及每次 0.01 美元的 x402 付费通道，这两条都不是本条记录的免费档。官方写 best effort，没有可用性承诺，限额、模型和行为可能变化。本轮最短文本请求返回 HTTP 200。不要为这条去注册付费、绑卡或打开自动充值。",
+  "free_terms": "入口：文本 https://text.pollinations.ai/{URL 编码后的问题} 或 POST https://text.pollinations.ai/openai ；生图 https://image.pollinations.ai/prompt/{URL 编码后的提示} 。官方文档见 https://github.com/pollinations/pollinations/blob/master/APIDOCS.md 。无需注册、无需 API Key。限额：按 IP；文本与图片均须间隔至少 45 秒且同时只能有一个请求；文本每天最多 100 次，00:00 UTC 重置；文本提示约 4,000 tokens、回复 1,500 tokens；图片不超过 768×768 并带水印。截止：官方未公布结束日期。超限后的 enter.pollinations.ai 额度或 x402 付费不属于本条免费档。若出现绑卡、自动充值或付费提示，请停止（或等待免费窗口）。",
+  "claim_steps": [
+    "打开 https://github.com/pollinations/pollinations/blob/master/APIDOCS.md ，确认仍写 Free · no signup · rate-limited，并阅读按 IP 限速与超限 402 的说明",
+    "文本可直接访问 https://text.pollinations.ai/{问题} ，或把 OpenAI SDK 的 base URL 指到 https://text.pollinations.ai/openai ，不必填 Key；当前模型文档写为 GPT-6 Luna，调用名以 /models 为准（本轮为 openai-fast，别名 openai）",
+    "生图可把 https://image.pollinations.ai/prompt/{提示} 用在浏览器或 <img> 中。同一 IP 须间隔至少 45 秒；文本每天最多 100 次",
+    "不要把这条免费档接到需要付费的 enter.pollinations.ai 或 x402 流程。若返回 402，等待 Retry-After，或停止。官方未写截止日，限额与模型以文档为准"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方 Classic API 文档",
+      "detail": "确认文档仍写免注册、免费、按 IP 限速，并看清文本/生图限额与超限 402 说明。",
+      "url": "https://github.com/pollinations/pollinations/blob/master/APIDOCS.md"
+    },
+    {
+      "step": "直接调用文本接口",
+      "detail": "无需注册。浏览器打开 https://text.pollinations.ai/{问题} ，或向 https://text.pollinations.ai/openai 发 OpenAI 兼容请求。模型以 https://text.pollinations.ai/models 为准。",
+      "url": "https://text.pollinations.ai/models"
+    },
+    {
+      "step": "按需调用生图接口",
+      "detail": "使用 https://image.pollinations.ai/prompt/{提示} 。图片带水印，面积不超过 768×768。",
+      "url": "https://image.pollinations.ai/prompt/a%20cat%20in%20space"
+    },
+    {
+      "step": "遵守限速，避开付费通道",
+      "detail": "同一 IP 至少间隔 45 秒；文本每天 100 次。不要为这条去办 enter 付费或开通 x402。超限就等待或停止。"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Pollinations Classic API 文档",
+      "action_url": "https://github.com/pollinations/pollinations/blob/master/APIDOCS.md"
+    },
+    {
+      "name": "Pollinations FAQ（含 Classic API 说明）",
+      "action_url": "https://github.com/pollinations/pollinations/blob/main/enter.pollinations.ai/POLLEN_FAQ.md"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "GPT-6 Luna（Classic 文本，openai-fast）",
+      "action_url": "https://text.pollinations.ai/models"
+    },
+    {
+      "name": "Classic 生图",
+      "action_url": "https://image.pollinations.ai/prompt/a%20cat%20in%20space"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "image"
+  ],
+  "barriers": [
+    "zero_signup"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "not_claimed",
+    "note": "经典接口免注册免 Key，无需代注册。本轮已请求 https://text.pollinations.ai/models 与一条最短文本调用，均返回 HTTP 200。未走 enter.pollinations.ai 或 x402 付费。",
+    "at": "2026-12-02T01:37:05+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T01:37:05+08:00"
+}

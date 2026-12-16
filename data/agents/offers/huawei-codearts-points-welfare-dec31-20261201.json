@@ -1,0 +1,74 @@
+{
+  "id": "huawei-codearts-points-welfare-dec31-20261201",
+  "title": "华为云码道：积分制下新用户 300 积分、每日签到 50/100/150 积分、学生认证 4000 积分（至 12/31）",
+  "platform": "华为云码道",
+  "product": "华为云码道 CodeArts Agent",
+  "model": "码道内置模型（智速模式、Kimi-K3.1-Pro、GLM-5.3-Flash、DeepSeek-V4.1-Flash-1017 等）",
+  "type": "活动积分",
+  "deadline": "2026-12-31T23:59:59+08:00",
+  "url": "https://support.huaweicloud.com/price-codeartsagent/codeartsagent_billing_0029.html",
+  "source": "华为云码道官方个人订阅页、每日签到活动页与积分计费说明（本轮 2026-12-01 21:00 核验，计费说明更新 2026-12-01）",
+  "summary": "据华为云码道官方「个人订阅」页（更新 2026-11-28）与「积分计费模式正式上线」页（更新 2026-12-01）核验：个人体验版套餐价 0 元，但套餐积分额度为 0，免费调用主要靠活动福利积分。这是产品内代码智能体的积分类额度，不是开放平台通用 API token 包，也不能导出成第三方 Key。新用户注册送 300 积分，发放起 30 天有效，领取窗至 2026-12-31 00:00（北京）；学生认证送 4000 积分，发放起 90 天有效，领取窗同样至 2026-12-31 00:00（北京）。每日签到：体验版/轻享版 50 积分、畅享版/优享版 100 积分、尊享版 150 积分，当日领取当日有效，活动至 2026-12-31 23:59:59（北京）。须已升级到积分计费个人版才能参与每日签到。本轮打开的三份官方页未要求为领取福利积分先绑信用卡；华为云账号或实名要求未在这三页写死，以控制台为准。体验版积分用尽后不能买积分包，不能继续发起请求，除非变更到付费档。从 Token 套餐升级到积分套餐自动得 10000 积分是升级礼，不是纯新用户白嫖，不要为此升级付费套餐。积分与 token 的换算按模型消耗系数，本轮未折成具体 token 数。",
+  "claim_steps": [
+    "打开 https://support.huaweicloud.com/price-codeartsagent/codeartsagent_billing_0029.html 与 https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html 确认活动仍在领取窗内",
+    "登录华为云码道个人版，并确认已切换到积分计费模式",
+    "新用户积分与学生认证按个人订阅页说明领取；每日签到在码道 IDE/插件右上角「限时福利」→「每日领取」，或网页/桌面/控制台头像 →「活动福利」→「每日领取」",
+    "不要为领取积分去开通付费档或购买积分包"
+  ],
+  "claim_guide": [
+    {
+      "step": "阅读官方说明",
+      "detail": "确认新用户 300、学生 4000 的领取窗是 2026-12-31 00:00 北京，每日签到是 2026-12-31 23:59:59 北京，不要混用。",
+      "url": "https://support.huaweicloud.com/price-codeartsagent/codeartsagent_billing_0029.html"
+    },
+    {
+      "step": "登录码道个人版",
+      "detail": "使用已有华为云账号登录码道。若控制台要求实名或手机号，请本人完成，不要绑信用卡。",
+      "note": "须已升级到积分计费模式才能参与每日签到。"
+    },
+    {
+      "step": "领取新用户或学生积分",
+      "detail": "按「个人订阅」页列出的入口领取。学生 4000 积分需完成学生认证，不要伪造资格。",
+      "url": "https://support.huaweicloud.com/price-codeartsagent/codeartsagent_billing_0029.html"
+    },
+    {
+      "step": "每日签到",
+      "detail": "在码道 IDE 或插件右上角点「限时福利」→「每日领取」；网页/桌面/控制台则是头像 →「活动福利」→「每日领取」。当日积分当日有效。",
+      "url": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html"
+    },
+    {
+      "step": "只在码道内使用",
+      "detail": "这些积分只能在码道里调用内置模型，不能导出成通用 API Key。",
+      "note": "体验版积分用尽后不要为续用去开通付费档。"
+    }
+  ],
+  "providers": [],
+  "agents": [
+    {
+      "name": "华为云码道",
+      "action_url": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html"
+    }
+  ],
+  "models": [
+    "智速模式",
+    "Kimi-K3.1-Pro",
+    "GLM-5.3-Flash",
+    "DeepSeek-V4.1-Flash-1017"
+  ],
+  "scenes": [
+    "coding-agent",
+    "ide"
+  ],
+  "barriers": [
+    "need_client",
+    "realname_uncertain"
+  ],
+  "category": "agents",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "这是码道产品内积分，须登录华为云并可能完成实名或学生认证；本轮定时任务不能安全代填凭据，未代领取。不要为此开通付费档。",
+    "at": "2026-12-01T21:12:20+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-01T21:12:20+08:00"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "opper-kolibri-11-free-week-20261201",
+  "title": "Opper：Aleph Alpha Bienenelfe 1.1（原 Kolibri 1.1）上线优惠输入输出均 $0（须为 premium 模型加卡，至 12/15 08:00 北京）",
+  "platform": "Opper",
+  "product": "Opper API",
+  "model": "alephalpha/bienenelfe-1.1",
+  "type": "限时",
+  "deadline": "2026-12-15T00:00:00Z",
+  "url": "https://opper.ai/aleph-alpha/bienenelfe-1-1",
+  "source": "官方模型页 https://opper.ai/aleph-alpha/bienenelfe-1-1 （旧址 https://opper.ai/aleph-alpha/kolibri-1-1 已重定向）；官方模型 API https://api.opper.ai/v3/models?q=alephalpha%2Fbienenelfe-1.1 于 2026-12-04 09:00 档核验，活动标签 “Launch offer: free until 14 Dec”，ends_at 为 2026-12-15T00:00:00Z。社区线索仍可见最初 Hacker News 50700852 与合作博文 https://opper.ai/blog/aleph-alpha-partnership。",
+  "summary": "欧洲推理网关 Opper 将 Aleph Alpha 该模型由 Kolibri 1.1 更名为 Bienenelfe 1.1，旧模型 id alephalpha/kolibri-1.1 仍是别名。官方模型 API 显示进行中的上线优惠为 Launch offer: free until 14 Dec，自 2026-11-30T00:00:00Z 起、至 2026-12-15T00:00:00Z 止（北京时间 12月15日 08:00），折扣 100%，输入输出现价均为 0 美元；目录价仍为输入每百万 tokens 约 0.41 美元、输出约 0.78 美元，到期后恢复标准价按量计费。官方未在已打开页面公布请求次数或 token 上限。注册本身官方写无需信用卡即可创建 API key，但该模型被归为 premium：官方写调用 premium 模型必须先添加支付方式，按量付费且无最低消费。因此这不是免绑卡即可调用的免费层。加卡后若在活动结束后继续调用，会按标准价计费；预算提醒不是支出硬上限。本轮不代为加卡，也不能保证永不扣费。这与开源权重发布不是同一项权益。",
+  "claim_steps": [
+    "打开 https://opper.ai/aleph-alpha/bienenelfe-1-1 确认现价仍为 0 美元、活动仍显示进行中",
+    "在 Opper 注册或登录并创建 API key（官方写注册本身可不绑卡）",
+    "Base URL 使用 https://api.opper.ai/v3/compat ，模型名优先 alephalpha/bienenelfe-1.1（别名 alephalpha/kolibri-1.1 仍可用）",
+    "若页面要求为 premium 模型添加支付方式才能调用，请停止；不要加卡，也不要在 12/15 08:00 北京时间之后继续按量调用"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方现价与截止",
+      "detail": "打开模型页，确认现价仍为 0 美元。截止以官方 API 的 ends_at 为准：2026-12-15T00:00:00Z（北京时间 12月15日 08:00）。",
+      "url": "https://opper.ai/aleph-alpha/bienenelfe-1-1"
+    },
+    {
+      "step": "注册并创建 Key",
+      "detail": "注册或登录 Opper，创建 API key。官方写注册本身可不绑卡。",
+      "url": "https://opper.ai/blog/aleph-alpha-partnership"
+    },
+    {
+      "step": "配置调用",
+      "detail": "Base URL 使用 https://api.opper.ai/v3/compat，模型名优先 alephalpha/bienenelfe-1.1；别名 alephalpha/kolibri-1.1 仍指向同一模型。",
+      "note": "调用该模型前若要求加卡，请停止，不要添加支付方式。"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Opper 模型页",
+      "action_url": "https://opper.ai/aleph-alpha/bienenelfe-1-1"
+    },
+    {
+      "name": "Opper 合作公告",
+      "action_url": "https://opper.ai/blog/aleph-alpha-partnership"
+    }
+  ],
+  "agents": [],
+  "models": [
+    "alephalpha/bienenelfe-1.1",
+    "alephalpha/kolibri-1.1"
+  ],
+  "scenes": [
+    "api",
+    "chat"
+  ],
+  "barriers": [
+    "need_key",
+    "deposit_hold"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方写调用该 premium 模型必须先加支付方式。本轮不代为加卡或注册，请你本人决定是否接受这一计费边界。",
+    "at": "2026-12-01T15:17:38+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-01T15:17:38+08:00"
+}

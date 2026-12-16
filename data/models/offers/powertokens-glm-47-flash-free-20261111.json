@@ -1,0 +1,72 @@
+{
+  "id": "powertokens-glm-47-flash-free-20261111",
+  "title": "PowerTokens：GLM-4.7-Flash 输入输出 $0（OpenAI 兼容国产模型网关）",
+  "platform": "PowerTokens",
+  "product": "PowerTokens API",
+  "model": "glm-4.7-flash",
+  "type": "API",
+  "deadline": null,
+  "url": "https://powertokens.ai/models/glm-4.7-flash",
+  "source": "GitHub tashfeenahmed/freellmapi 11/10 合并的 PowerTokens 适配（#1659）；PowerTokens 官方模型页（2026-11-11 11:20 北京抓取）",
+  "summary": "PowerTokens 是聚合 DeepSeek、Qwen、GLM 等国产模型的 OpenAI 兼容网关，官方模型页把 glm-4.7-flash 标为输入、输出均 $0。来源：FreeLLMAPI 仓库 11/10 新增 PowerTokens，经 PowerTokens 官网模型页核实。glm-4.7-flash 输入、输出均 $0.000 / 百万 token（官方模型页）。需要注册 PowerTokens 账号并创建 API Key，是否要求绑卡官方未写明。官方未公布 RPM / RPD；据 FreeLLMAPI 仓库实测，上游高负载时返回 429（代码 1305），只授权了其他模型的 key 调它会被拒（403）；平台其余模型按量收费。",
+  "claim_steps": [
+    "打开 https://powertokens.ai，点 Get API Key 注册登录",
+    "进入控制台左侧 API Keys，新建一个 key（不要限制成别的模型）",
+    "base_url 填 https://api.powertokens.ai/v1",
+    "模型填 glm-4.7-flash"
+  ],
+  "claim_guide": [
+    {
+      "step": "注册",
+      "detail": "打开官网，点首页的 Get API Key 进入注册 / 登录",
+      "url": "https://powertokens.ai/",
+      "note": "支持哪些登录方式以页面为准"
+    },
+    {
+      "step": "创建 Key",
+      "detail": "登录后在控制台左侧菜单进入 API Keys，新建一个 key；如果有模型范围设置，确保包含 glm-4.7-flash",
+      "url": "https://powertokens.ai/",
+      "note": "菜单大致在左侧边栏"
+    },
+    {
+      "step": "确认免费模型",
+      "detail": "在 Models 页找到 glm-4.7-flash，确认输入、输出价格仍显示 $0.000",
+      "url": "https://powertokens.ai/models/glm-4.7-flash",
+      "note": ""
+    },
+    {
+      "step": "调用",
+      "detail": "任意 OpenAI SDK 或工具里 base_url 填 https://api.powertokens.ai/v1，模型填 glm-4.7-flash",
+      "url": "https://powertokens.ai/models/glm-4.7-flash",
+      "note": "遇到 429 稍后重试"
+    }
+  ],
+  "providers": [
+    {
+      "name": "PowerTokens",
+      "action_url": "https://powertokens.ai/"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "glm-4.7-flash",
+      "action_url": "https://powertokens.ai/models/glm-4.7-flash"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "coding"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-11T11:40:00+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "success",
+    "note": "已用 Google 注册并建 key（总额度上限 1 credit，11/17 过期），实测 glm-4.7-flash 可调用",
+    "at": "2026-11-11 11:17 北京"
+  }
+}

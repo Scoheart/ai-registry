@@ -1,0 +1,68 @@
+{
+  "id": "nvidia-nim-step5-preview-free-endpoint-20261016",
+  "title": "NVIDIA NIM：Step 5 Preview 免费 API endpoint（1M 上下文）",
+  "model": "阶跃 Step 5 Preview（stepfun-ai/step-5-preview）",
+  "type": "API",
+  "deadline": null,
+  "url": "https://x.com/AndarkFomo/status/2111057081729990684",
+  "summary": "社区指出阶跃 Step 5 Preview（约 600B MoE / 27B 激活、1M 上下文、图文多模态）已在 NVIDIA NIM（build.nvidia.com）提供 Free Endpoint。与此前 OpenRouter/OpenCode/Nous Portal 限免及开源权重是不同渠道。build.nvidia.com 免费 endpoint；需 NVIDIA API Key；受 Trial 条款与限速约束；官方模型页确认 Free Endpoint: Available，model id 为 stepfun-ai/step-5-preview，OpenAI。官方未公布截止时间。",
+  "source": "x.com/@AndarkFomo/status/2111057081729990684（build.nvidia.com/stepfun-ai/step-5-preview 核实）",
+  "collected_at": "2026-10-16T19:48:51+08:00",
+  "expired": false,
+  "source_post_id": "2111057081729990684",
+  "product": "NVIDIA NIM stepfun-ai/step-5-preview free endpoint",
+  "post_time_bj": "2026-10-16T19:30:04+08:00",
+  "providers": [
+    {
+      "name": "NVIDIA NIM",
+      "action_url": "https://build.nvidia.com/"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Step 5 Preview",
+      "action_url": "https://build.nvidia.com/stepfun-ai/step-5-preview"
+    },
+    {
+      "name": "Step-5-Preview (Hugging Face)",
+      "action_url": "https://huggingface.co/stepfun-ai/Step-5-Preview"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat",
+    "image"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "platform": "NVIDIA NIM",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "打开该平台的官网、控制台或文档中给出的注册页。可用的官方入口包括：NVIDIA NIM：https://build.nvidia.com/。注册/登录入口：https://build.nvidia.com/settings/api-keys",
+      "url": "https://build.nvidia.com/"
+    },
+    {
+      "step": "登录或注册",
+      "detail": "该平台通常需要手机号接收短信验证码才能注册或继续。若同时提供 Google 登录，可先试谷歌。仍要验证手机时，请自行在页面完成，不要寻找绕过方法",
+      "url": "https://build.nvidia.com/"
+    },
+    {
+      "step": "领取额度或创建 API Key",
+      "detail": "build.nvidia.com 免费 endpoint。需 NVIDIA API Key。受 Trial 条款与限速约束。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+    },
+    {
+      "step": "建议的密钥设置",
+      "detail": "能设过期时间就选大约一周，能设额度上限就设较低上限。若页面只有「永久」或没有限额选项，按实际界面创建，并尽快把密钥放到安全的地方，而不是聊天记录里"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "回到控制台查看免费额度、余额、模型列表或订单/密钥列表，确认对应项目已经出现。如果是 API，把密钥放到环境变量里，按官方文档发一条最小请求。能正常返回即表示领取成功"
+    }
+  ],
+  "claim_steps": [
+    "模型页 https://integrate.api.nvidia.com/v1/chat/completions"
+  ]
+}

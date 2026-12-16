@@ -1,0 +1,78 @@
+{
+  "id": "openrouter-ernie-55-flash-preview-free-20261111",
+  "title": "已结束：OpenRouter：百度 ERNIE 5.5 Flash Preview 免费上架（baidu/ernie-5.5-flash-preview:free，1M 上下文）",
+  "platform": "OpenRouter",
+  "provider_id": "openrouter",
+  "model_ids": [
+    "baidu/ernie-5.5-flash-preview:free"
+  ],
+  "product": "OpenRouter",
+  "model": "baidu/ernie-5.5-flash-preview:free",
+  "type": "API",
+  "deadline": null,
+  "url": "https://openrouter.ai/baidu/ernie-5.5-flash-preview:free",
+  "source": "OpenRouter 官方模型接口 /api/v1/models（2026-11-11 16:10 北京抓取）；百度 @Baidu_Inc 11/11 发布帖；IT之家、每经网 11/11 报道；2026-12-07 15:00 档再核 https://openrouter.ai/api/v1/models 与 :free endpoints，免费路由已下架。",
+  "summary": "百度 11 月 11 日发布文心 ERNIE 5.5 Flash Preview（据 IT之家、每经网报道：总参 280B、每 Token 激活 14B，1M 上下文，主打编程、3D 建模、知识工作和内容创作，是后训练中间版本，权重计划 11 月 25 日前开源）。OpenRouter 官方模型列表同时上架了免费版 baidu/ernie-5.5-flash-preview:free，输入、输出都是 $0，由百度千帆提供，上下文 1,024,000、最长输出 921,600 Token，只支持文本，强制开启推理（只有 high 一档），支持工具调用和结构化输出。限额按 OpenRouter 免费模型通用规则：每天免费请求次数有限，累计充值过 $10 的账号额度更高。门槛：只需 OpenRouter 账号，不用绑卡。官方没有公布免费截止时间，随时可能下架；付费版在千帆按量计费（输入 2 元/百万、输出 8 元/百万，限时五折）。",
+  "claim_steps": [
+    "登录 https://openrouter.ai，在 Keys 页面创建 API Key",
+    "OpenAI 兼容 base_url 填 https://openrouter.ai/api/v1",
+    "model 填 baidu/ernie-5.5-flash-preview:free"
+  ],
+  "claim_guide": [
+    {
+      "step": "登录 OpenRouter",
+      "detail": "打开 OpenRouter 官网，用已有账号登录（没有就用 Google 登录注册）",
+      "url": "https://openrouter.ai/",
+      "note": "已有账号无需重新注册"
+    },
+    {
+      "step": "创建 API Key",
+      "detail": "进入 Keys 页面点创建 Key，建议给 Key 设置一个很低的额度上限",
+      "url": "https://openrouter.ai/settings/keys",
+      "note": ""
+    },
+    {
+      "step": "确认模型",
+      "detail": "打开模型页确认免费版仍在线、价格显示 $0",
+      "url": "https://openrouter.ai/baidu/ernie-5.5-flash-preview:free",
+      "note": "免费版随时可能下架"
+    },
+    {
+      "step": "调用",
+      "detail": "OpenAI 客户端 base_url 设为 https://openrouter.ai/api/v1，model 填 baidu/ernie-5.5-flash-preview:free",
+      "url": "https://openrouter.ai/docs/quickstart",
+      "note": "模型强制推理，输出会带思考内容"
+    }
+  ],
+  "providers": [
+    {
+      "name": "OpenRouter",
+      "action_url": "https://openrouter.ai/settings/keys"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "baidu/ernie-5.5-flash-preview:free",
+      "action_url": "https://openrouter.ai/baidu/ernie-5.5-flash-preview:free"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "coding"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-11T16:30:00+08:00",
+  "expired": true,
+  "auto_claim": {
+    "status": "success",
+    "note": "已有 OpenRouter 账号，:free 模型无需另外领取，用现有账号的 key 直接调用即可",
+    "at": "2026-11-11 16:30 北京"
+  },
+  "updated_at": "2026-12-07T15:12:00+08:00",
+  "last_verified_at": "2026-12-07T15:12:00+08:00",
+  "update_note": "2026-12-07 15:00 档：OpenRouter 官方 /api/v1/models 零价目录由今早 16 个变为 15 个，baidu/ernie-5.5-flash-preview:free 已不在主目录，:free endpoints 为空；同模型付费 id baidu/ernie-5.5-flash-preview 仍在，约 $0.28/$1.13 per 1M tokens。:free 模型页提示可能已更名或移除。标为过期。"
+}

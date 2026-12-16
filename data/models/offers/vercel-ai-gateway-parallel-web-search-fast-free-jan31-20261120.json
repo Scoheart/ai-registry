@@ -1,0 +1,84 @@
+{
+  "id": "vercel-ai-gateway-parallel-web-search-fast-free-jan31-20261120",
+  "title": "Vercel AI Gateway：Parallel 网页搜索 fast 模式限免至 2027-01-31",
+  "platform": "Vercel AI Gateway",
+  "product": "AI Gateway Parallel web search",
+  "model": "Parallel web search（fast mode）",
+  "type": "限时免费",
+  "deadline": "2027-01-31T23:59:59+08:00",
+  "url": "https://vercel.com/changelog/parallel-web-search-is-free-on-ai-gateway-and-eve-through-january-31",
+  "source": "Vercel 官方 Changelog（Published: November 18, 2026）",
+  "summary": "Vercel 官方 Changelog（2026 年 11 月 18 日发布）宣布：AI Gateway 上 Parallel 网页搜索的 fast 模式免费至 2027 年 1 月 31 日，并成为 eve agent 的默认网页搜索。可与任一 AI Gateway 模型一起用，不必再申请单独的 Parallel API Key；返回链接和短摘录，可按网站或发布日期过滤。官方写明只覆盖 fast 模式，默认开启 Zero Data Retention；其他模式按标准定价计费。配套用法是显式设置 mode 为 fast，未设时文档写明默认 basic（付费）；eve 在走 AI Gateway 时未单独配置则默认 fast 并免费。限速和次数官方未给数字。是否必须绑卡，changelog 未写。截止日期官方只写 January 31, 2027，未标时区，本条按北京时间当天结束记，实际以官方为准。这与已收录的「Parallel Decisions Fast 联网决策模型免费到 11/23」不是同一产品。",
+  "claim_steps": [
+    "登录已有 Vercel 账号，打开 AI Gateway 使用已有 API Key",
+    "在 AI SDK 里把工具配成 gateway.tools.parallelSearch({ mode: 'fast' })",
+    "若用 eve 且模型走 AI Gateway，内置 web_search 默认即 fast 模式，不必再改"
+  ],
+  "claim_guide": [
+    {
+      "step": "打开官方说明",
+      "detail": "阅读 Vercel Changelog，确认是 Parallel 网页搜索的 fast 模式限免，而不是 Parallel Decisions 决策模型。",
+      "url": "https://vercel.com/changelog/parallel-web-search-is-free-on-ai-gateway-and-eve-through-january-31"
+    },
+    {
+      "step": "进入 AI Gateway",
+      "detail": "登录 Vercel 控制台，打开 AI Gateway，使用已有或新建的 Gateway API Key。",
+      "url": "https://vercel.com/dashboard/ai-gateway"
+    },
+    {
+      "step": "按文档接入网页搜索",
+      "detail": "打开 AI Gateway 的 Web Search 文档，按说明接入 Parallel 搜索工具。",
+      "url": "https://vercel.com/docs/ai-gateway/models-and-providers/web-search"
+    },
+    {
+      "step": "显式打开 fast 模式",
+      "detail": "在 AI SDK 中把工具写成 gateway.tools.parallelSearch({ mode: 'fast' })。官方示例还配了 generateText 与 stepCountIs。",
+      "url": "https://vercel.com/changelog/parallel-web-search-is-free-on-ai-gateway-and-eve-through-january-31",
+      "note": "必须带 mode: 'fast' 才走免费档"
+    },
+    {
+      "step": "用 eve 时的默认行为",
+      "detail": "若在 eve 里使用、且模型由 AI Gateway 提供，内置 web_search 会自动走 Parallel fast 模式。",
+      "url": "https://vercel.com/changelog/parallel-web-search-is-free-on-ai-gateway-and-eve-through-january-31"
+    },
+    {
+      "step": "核对用量",
+      "detail": "在 AI Gateway 日志和用量页确认该次搜索未按付费模式计费。",
+      "url": "https://vercel.com/dashboard/ai-gateway",
+      "note": "其他 mode 仍会按标准价计费"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Vercel AI Gateway",
+      "action_url": "https://vercel.com/dashboard/ai-gateway"
+    }
+  ],
+  "agents": [
+    {
+      "name": "eve",
+      "action_url": "https://vercel.com/changelog/parallel-web-search-is-free-on-ai-gateway-and-eve-through-january-31"
+    }
+  ],
+  "models": [
+    {
+      "name": "Parallel web search fast",
+      "action_url": "https://vercel.com/docs/ai-gateway/models-and-providers/web-search"
+    }
+  ],
+  "scenes": [
+    "search",
+    "api"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-20T00:21:30+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "success",
+    "note": "你已有 Vercel 账号和 AI Gateway key，不用新领；按 Changelog 把搜索工具设为 mode: 'fast' 即可。本轮未实测调用。",
+    "at": "2026-11-20T00:21:30+08:00"
+  }
+}

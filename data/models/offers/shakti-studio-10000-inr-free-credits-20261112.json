@@ -1,0 +1,76 @@
+{
+  "id": "shakti-studio-10000-inr-free-credits-20261112",
+  "title": "Shakti Studio（Yotta）：限时上线优惠，新客送 ₹10,000 免费额度（OpenAI 兼容推理 API + H100 无服务器 GPU，30 天有效）",
+  "platform": "Shakti Studio（Yotta Shakti Cloud）",
+  "product": "Shakti Studio",
+  "model": "DeepSeek R1/V3、Llama 3.3 70B、Qwen3 VL、GPT OSS 120B、Gemma 3 等开源模型",
+  "type": "新用户赠额",
+  "deadline": null,
+  "url": "https://shakticloud.ai/shakti-studio-free-ai-cloud-credits/",
+  "source": "Shakti Cloud 官方活动页《₹10,000 free credits on Shakti Studio》；Exa 搜索结果",
+  "summary": "印度数据中心公司 Yotta 旗下的 AI 开发与推理平台 Shakti Studio 推出限时上线优惠：新客户可领 ₹10,000 免费额度，按标准按量价格抵扣，可用于 OpenAI 兼容的开源模型推理接口（DeepSeek R1/V3、Llama 3.3 70B、Qwen3 VL、GPT OSS 120B、Gemma 3 等 16 个 LLM，另有语音、生图、TTS、OCR 模型）、按分钟计费的 H100 / L40S 无服务器 GPU 和微调。官方举例这笔额度约等于在 Gemma 3 4B 这类小模型上跑 25 亿 Tokens，或 7 天 1 张 H100。门槛：需用企业邮箱注册、填写领取表单、完成企业 KYC，并接受客服电话核实，审核通过后才到账；只限新客户；额度从激活起 30 天有效，用完不会自动扣费。数据全部在印度境内托管；活动页未写截止日期。",
+  "claim_steps": [
+    "在 shaktistudio.ai 用企业邮箱注册账号",
+    "在官方活动页底部填写 ₹10,000 额度领取表单",
+    "在账号内完成企业 KYC，接听客服核实电话",
+    "额度到账后在 Shakti Studio 控制台创建 API Key，把 OpenAI 客户端指向平台 base URL"
+  ],
+  "claim_guide": [
+    {
+      "step": "注册账号",
+      "detail": "打开 Shakti Studio，点 Sign Up，用企业邮箱注册",
+      "url": "https://shaktistudio.ai",
+      "note": "个人邮箱可能不符合条件"
+    },
+    {
+      "step": "提交领取表单",
+      "detail": "回到活动页，在页面底部的领取表单填写四项信息",
+      "url": "https://shakticloud.ai/shakti-studio-free-ai-cloud-credits/",
+      "note": ""
+    },
+    {
+      "step": "完成 KYC",
+      "detail": "在账号内完成一次性企业信息 KYC，官方代表会来电确认",
+      "url": "https://console.shakticloud.ai",
+      "note": "审核通过后额度才到账"
+    },
+    {
+      "step": "创建 API Key",
+      "detail": "在 Shakti Studio 控制台创建 API Key",
+      "url": "https://console.shakticloud.ai",
+      "note": ""
+    },
+    {
+      "step": "接入调用",
+      "detail": "把 OpenAI 兼容客户端的 base URL 换成控制台给出的地址，选择模型目录里的模型",
+      "url": "https://shakticloud.ai/shakti-studio/",
+      "note": "base URL 以控制台为准，活动页未写明"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Shakti Studio",
+      "action_url": "https://shaktistudio.ai"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "chat",
+    "gpu"
+  ],
+  "barriers": [
+    "need_key",
+    "new_user_only",
+    "need_review",
+    "need_email"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-12T08:05:00+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "需企业邮箱、企业 KYC 和客服电话核实，面向印度企业客户，无法代领；是否申请由你决定",
+    "at": "2026-11-12 08:05 北京"
+  }
+}

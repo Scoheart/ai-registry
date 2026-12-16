@@ -1,0 +1,89 @@
+{
+  "id": "blockrun-free-oss-models-no-key-20261120",
+  "title": "BlockRun：免 Key、免注册调用 9 个开源模型（每 IP 30 RPM / 300 RPH）",
+  "platform": "BlockRun",
+  "product": "BlockRun Free",
+  "model": "Muse Glimmer 30B / Nemotron 3.5 Lightning / Nemotron 3 Ultra / Nemotron 3 Nano Omni / GPT-OSS 20B 等",
+  "type": "免费层",
+  "deadline": null,
+  "url": "https://blockrun.ai/free",
+  "source": "BlockRun 官方免费页与速率文档；GitHub 合集 mvalentsev/awesome-free-ai-coding 于 2026-11-19 23:19 北京时间收录",
+  "summary": "BlockRun 官方免费页写明提供 9 个开源模型的免费调用，无需 API Key、无需钱包、无需注册。页面点名的模型包括 Meta Muse Glimmer 30B（131K 上下文）、Nemotron 3.5 Lightning（131K，思考模式）、Nemotron 3 Ultra 550B（550B 总参/55B 激活）、Nemotron 3 Nano Omni（31B/3.2B，256K，可图/视频/音频）、GPT-OSS 20B（128K）等；并称 nvidia/mistral-* 上游不可用时仍会返回 200，改由其他免费模型兜底。官方速率文档写明免费聊天模型按 IP 限制 30 次/分钟、300 次/小时，付费请求不计入该桶。官网提醒免费容量是借用而非预留，点名模型忙碌时可能改由其他免费模型应答，需看响应里的 model 字段；免费档条款可能允许上游用 prompt 改进服务，不要发送敏感数据。无公布截止日期。",
+  "claim_steps": [
+    "无需注册，直接向 https://blockrun.ai/api/v1/chat/completions 发送 Chat Completions 请求",
+    "在 JSON 里填写 model 与 messages，不要加 Authorization 头",
+    "注意每 IP 30 次/分钟、300 次/小时，并核对响应里实际返回的 model 字段"
+  ],
+  "claim_guide": [
+    {
+      "step": "打开免费页",
+      "detail": "打开 BlockRun 免费模型页，查看当前点名的免费模型与示例。",
+      "url": "https://blockrun.ai/free",
+      "note": "无需注册、无需 Key、无需钱包"
+    },
+    {
+      "step": "准备请求",
+      "detail": "向 OpenAI 兼容接口 https://blockrun.ai/api/v1/chat/completions 发送 POST，Header 只需 Content-Type: application/json，不要加 Authorization。",
+      "url": "https://blockrun.ai/free"
+    },
+    {
+      "step": "填写模型名",
+      "detail": "在 JSON 的 model 字段填官方示例或免费页给出的模型名，例如 nvidia/nemotron-3.5-lightning，messages 按普通聊天格式填写。",
+      "url": "https://blockrun.ai/free"
+    },
+    {
+      "step": "查看速率限制",
+      "detail": "免费聊天模型按 IP 限制 30 次/分钟、300 次/小时，详见速率文档。",
+      "url": "https://blockrun.ai/docs/api-reference/rate-limits"
+    },
+    {
+      "step": "核对实际模型",
+      "detail": "看响应里的 model 字段。官方写明点名模型忙碌或上游不可用时，可能由其他免费模型兜底，但仍返回 200。",
+      "url": "https://blockrun.ai/free",
+      "note": "不要在免费档发送敏感数据"
+    }
+  ],
+  "providers": [
+    {
+      "name": "BlockRun",
+      "action_url": "https://blockrun.ai/free"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "nvidia/nemotron-3.5-lightning",
+      "action_url": "https://blockrun.ai/free"
+    },
+    {
+      "name": "Muse Glimmer 30B",
+      "action_url": "https://blockrun.ai/free"
+    },
+    {
+      "name": "Nemotron 3 Ultra",
+      "action_url": "https://blockrun.ai/free"
+    },
+    {
+      "name": "Nemotron 3 Nano Omni",
+      "action_url": "https://blockrun.ai/free"
+    },
+    {
+      "name": "GPT-OSS 20B",
+      "action_url": "https://blockrun.ai/free"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "api",
+    "vision"
+  ],
+  "barriers": [],
+  "category": "providers",
+  "collected_at": "2026-11-20T00:21:30+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "success",
+    "note": "无需注册和 API Key，直接调用公开接口即可；没有 key 可保存。本轮未做完整调用实测。",
+    "at": "2026-11-20T00:21:30+08:00"
+  }
+}

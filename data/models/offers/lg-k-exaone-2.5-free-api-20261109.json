@@ -1,0 +1,65 @@
+{
+  "id": "lg-k-exaone-2.5-free-api-20261109",
+  "title": "LG K-EXAONE 2.5：免费非商用 API（Key 30 天有效，可退出训练）",
+  "model": "K-EXAONE 2.5（k-exaone_v2.5）",
+  "type": "API",
+  "deadline": null,
+  "url": "https://x.com/johnroodepic/status/2119630279967121432",
+  "summary": "LG AI 研究院的 EXAONE API 平台提供 K-EXAONE 2.5（750B 总参/31B 激活、512K 上下文），支持文本、工具调用与结构化输出。2026-11-12 复核：2026-11-09 版官方服务条款只允许非商用，禁止向第三方提供调用或把 API 集成到面向第三方的产品服务。API Key 签发后 30 天有效，到期自动停用；这不是免费活动统一截止日。输入输出可能用于训练，但可在平台退出训练，退出只对以后有效，已训练内容无法撤回。官方限流文档要求从响应头读取每秒/分钟/日限额，示例数值不是保证额度；服务改进分析授权可提高日额度，但完全自愿，不同意仍可使用。资格要求：年满 19 岁、注册时如实填写所在国家，不面向韩国、美国及相关制裁规定覆盖的国家/地区或个人。完整支持地区清单、绑卡要求、固定账号额度与免费活动总期限未获明确，保留未知。",
+  "source": "原线索：X @johnroodepic 与公开新闻；2026-11-12 复核 docs.exaone.ai 的 Models、K-EXAONE 2.5、Rate Limits、2026-11-09 Terms of Service",
+  "collected_at": "2026-11-09T11:40:00+08:00",
+  "expired": false,
+  "source_post_id": "2119630279967121432",
+  "post_time_bj": "2026-11-09T11:16:54+08:00",
+  "product": "EXAONE API Platform",
+  "providers": [
+    {
+      "name": "EXAONE API Platform",
+      "action_url": "https://docs.exaone.ai/"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "K-EXAONE 2.5 API 文档",
+      "action_url": "https://docs.exaone.ai/en/docs/k-exaone-2.5"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "terms_url": "https://docs.exaone.ai/en/terms/terms-of-service",
+  "platform": "LG EXAONE",
+  "claim_guide": [
+    {
+      "step": "先读使用条款",
+      "detail": "仅限非商用，不得转售、共享 Key，或让第三方通过你的产品服务调用 API。开放权重许可与托管 API 条款不是一回事。",
+      "url": "https://docs.exaone.ai/en/terms/terms-of-service"
+    },
+    {
+      "step": "确认账号与有效期",
+      "detail": "需年满 19 岁，如实填写国家，遵守制裁地区限制。使用平台账号和 API Key；Key 自签发起 30 天有效，到期自动停用。完整支持地区与绑卡要求未核实，不作免门槛承诺。",
+      "url": "https://docs.exaone.ai/en/docs/authentication"
+    },
+    {
+      "step": "设置数据使用偏好",
+      "detail": "条款允许平台使用输入输出训练，可在平台退出；退出不会撤回此前已进入模型训练的数据。不要提交敏感内容。",
+      "url": "https://docs.exaone.ai/en/terms/terms-of-service"
+    },
+    {
+      "step": "按实际限额使用",
+      "detail": "从响应头查看每秒、每分钟及每日限额，不把文档示例当作账号配额。服务改进分析授权为可选，拒绝仍能使用 API。",
+      "url": "https://docs.exaone.ai/en/docs/rate-limits"
+    }
+  ],
+  "claim_steps": [
+    "核对非商用条款及平台账号资格。",
+    "Key 30 天有效；可退出训练；按响应头读取实际限额。",
+    "OpenAI 兼容 base_url 为 https://api.exaone.ai/v1，模型为 k-exaone_v2.5。"
+  ],
+  "updated_at": "2026-11-12T09:00:00+08:00"
+}

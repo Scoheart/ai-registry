@@ -1,0 +1,56 @@
+{
+  "id": "cerebellum-labs-5usd-signup-credits-20261201",
+  "title": "Cerebellum Labs：新账号起步送 $5 免费 credits（官方写不过期；是否必须先绑卡未写死）",
+  "platform": "Cerebellum Labs",
+  "product": "Cerebellum Labs",
+  "model": "",
+  "type": "注册赠额",
+  "deadline": null,
+  "url": "https://www.cerebellumlabs.ai/",
+  "source": "www.cerebellumlabs.ai 官网首页",
+  "summary": "据 Cerebellum Labs 官网：这是把开源权重部署成 OpenAI 兼容推理端点、按 token 计费的服务。页面写 $5 in free credits to start. No expiry，以及 New accounts start with $5 in free credits。免费额度官方写不过期，空闲不收费。官网写可随时用卡加购额度，但未写领取这 $5 必须先绑卡。没有日历截止。用于导入或部署自定义开源模型，不是平台预置的通用旗舰聊天套餐。官方给出的基址为 https://api.cerebellumlabs.ai/v1。",
+  "claim_steps": [
+    "打开 https://www.cerebellumlabs.ai/ 核对仍写新账号 $5、不过期",
+    "注册新账号；若要求先绑卡才能领这 $5，请停止",
+    "部署或导入模型后，在控制台取得 API Key",
+    "将基址设为 https://api.cerebellumlabs.ai/v1（OpenAI 兼容）"
+  ],
+  "claim_guide": [
+    {
+      "step": "打开官网",
+      "detail": "确认新账号 $5 且官方仍写不过期。",
+      "url": "https://www.cerebellumlabs.ai/"
+    },
+    {
+      "step": "注册",
+      "detail": "创建账号。若弹出绑卡或自动扣费，请停止。"
+    },
+    {
+      "step": "取得密钥并配置基址",
+      "detail": "部署后获得 API key。基址为 https://api.cerebellumlabs.ai/v1。"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Cerebellum Labs",
+      "action_url": "https://www.cerebellumlabs.ai/"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "api"
+  ],
+  "barriers": [
+    "need_signup",
+    "maybe_card"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方写新账号 $5 且不过期，但未写死领取前是否必须绑卡。零费用边界未完全核实，本轮未代注册。",
+    "at": "2026-12-01T09:19:43+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-01T09:19:43+08:00"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "llmsrelay-1usd-email-plus-5usd-telegram-20261202",
+  "title": "LLMsRelay：确认邮箱送 1 美元用量，连接 Telegram 最多再加 5 美元，官方写免绑卡（用尽返回 HTTP 402）",
+  "platform": "LLMsRelay",
+  "product": "LLMsRelay API Gateway",
+  "model": "官方写 Basic key 可调用其目录中的 Claude 模型（Opus / Sonnet / Haiku 等）",
+  "type": "注册赠金",
+  "deadline": null,
+  "url": "https://llmsrelay.com/docs/learn/claude-api-free-trial",
+  "source": "LLMsRelay 官方试用页 https://llmsrelay.com/docs/learn/claude-api-free-trial 与 credits 说明 https://llmsrelay.com/docs/billing/credits/（本轮 2026-12-02 09:10 北京核验；试用页写 Last reviewed: December 1, 2026）",
+  "summary": "据 LLMsRelay 官方试用页与额度说明本轮核验：这是独立运营的 API 网关，官方写明与 Anthropic 无隶属关系。确认邮箱后账户自动获得 1 美元用量，用于 Basic key；再连接 Telegram 可加 2.50 美元，加入官方频道再加 2.50 美元，合计最多再加 5 美元。官方对照表写 Credit card required 为 No（for the free usage），并写 You can try the Claude API on LLMsRelay without paying。促销用量是请求余额，不能提现。额度说明写余额不过期，余额为空时返回 HTTP 402；试用页 FAQ 写用尽后 Nothing is charged automatically，付费是一次性用量包而不是订阅。可为单个 key 设置消费上限，到达上限后该 key 停止工作。这不是 Anthropic 官方免费层。本轮未代为注册。不要为赠额去购买用量包或打开自动充值。",
+  "claim_steps": [
+    "打开 https://llmsrelay.com/docs/learn/claude-api-free-trial 确认仍写确认邮箱送 1 美元、免绑卡",
+    "在 https://llmsrelay.com 注册并确认邮箱，等待 1 美元用量自动到账；若要求绑卡或付款，立即停止",
+    "可选：在控制台连接 Telegram 并加入官方频道以领取额外促销用量",
+    "在控制台创建 API key，能设额度上限就设较低上限；调用时使用官方文档中的基址 https://api.llmsrelay.com"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方试用说明",
+      "detail": "确认仍写确认邮箱送 1 美元、Telegram 最多再加 5 美元，以及免费用量免绑卡。",
+      "url": "https://llmsrelay.com/docs/learn/claude-api-free-trial"
+    },
+    {
+      "step": "注册并验证邮箱",
+      "detail": "在官网创建账号并确认邮箱。官方写 1 美元用量会自动到账。若出现绑卡或付款，立即停止。",
+      "url": "https://llmsrelay.com/"
+    },
+    {
+      "step": "可选领取 Telegram 促销用量",
+      "detail": "在控制台连接 Telegram（2.50 美元）并加入官方频道（2.50 美元）。这是绑定账号和频道，不是邀请他人注册。"
+    },
+    {
+      "step": "创建 Key 并填写基址",
+      "detail": "在控制台复制 API key，给 key 设置较低消费上限。OpenAI/Anthropic 兼容请求发到 https://api.llmsrelay.com。",
+      "url": "https://llmsrelay.com/docs/billing/credits/",
+      "note": "用尽官方写 HTTP 402 且不会自动扣费。不要购买用量包来“验证”赠额。"
+    }
+  ],
+  "providers": [
+    {
+      "name": "LLMsRelay 试用说明",
+      "action_url": "https://llmsrelay.com/docs/learn/claude-api-free-trial"
+    },
+    {
+      "name": "LLMsRelay 注册",
+      "action_url": "https://llmsrelay.com/"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "api"
+  ],
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方写确认邮箱后自动到账 1 美元且免费用量免绑卡、用尽返回 402 不自动扣费；本轮不能代填登录或邮箱验证，未代注册。",
+    "at": "2026-12-02T09:10:00+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T09:10:00+08:00"
+}

@@ -1,0 +1,72 @@
+{
+  "id": "kilo-auto-free-router-20261111",
+  "title": "Kilo Code「Auto Free」档：选 kilo-auto/free，自动路由到最好的免费模型，不扣 credits",
+  "platform": "Kilo Code",
+  "product": "Auto Model · Free 档",
+  "model": "kilo-auto/free",
+  "type": "免费层",
+  "deadline": null,
+  "url": "https://kilo.ai/docs/code-with-ai/agents/auto-model",
+  "source": "Kilo 官方文档 Auto Model 页；Kilo Gateway 模型列表 API（2026-11-11 10:05 北京抓取）",
+  "summary": "Kilo Code 的 Auto Model 有 frontier、efficient、free 三档，其中 kilo-auto/free 免费，按请求自动挑当前最好的免费模型。据 Kilo 官方文档与 Gateway 模型列表。kilo-auto/free 档免费、无需 credits，能力有限；10:05 抓取时 Gateway 显示路由池为 dots-3-note-preview:free、nemotron-3-ultra-550b-a55b:free、nemotron-3.5-super-vl:free、stealth/glyph-cluster，底层模型会随时调整；256K 上下文、最多 32K 输出，仅文本输入。需 Kilo 账号。上游可能记录提示词并用于改进服务，不适合生产或敏感数据。未公布截止日。",
+  "claim_steps": [
+    "安装 Kilo Code（VS Code/JetBrains 扩展、CLI 或 Kilo Desktop）",
+    "登录 Kilo 账号",
+    "在模型下拉里选 Auto Model 的 kilo-auto/free",
+    "照常在 Code/Architect/Debug 等模式里干活，展开模型选择器可看实际用到的底层模型"
+  ],
+  "claim_guide": [
+    {
+      "step": "安装 Kilo Code",
+      "detail": "从官网下载 Kilo Desktop，或在 VS Code / JetBrains 扩展市场搜 Kilo Code 安装，也可装 CLI",
+      "url": "https://kilo.ai/",
+      "note": ""
+    },
+    {
+      "step": "登录",
+      "detail": "首次打开时按提示登录 Kilo 账号（Sign in）",
+      "url": "https://kilo.ai/",
+      "note": "登录方式以页面为准"
+    },
+    {
+      "step": "选模型",
+      "detail": "打开模型下拉（Model Selection），选 Auto Model 下的 kilo-auto/free",
+      "url": "https://kilo.ai/docs/code-with-ai/agents/auto-model",
+      "note": ""
+    },
+    {
+      "step": "开始使用",
+      "detail": "在任意模式下发任务，系统自动把请求路由到合适的免费模型；展开模型选择器可看底层模型和费用",
+      "url": "https://kilo.ai/docs/code-with-ai/agents/auto-model",
+      "note": "底层模型映射也可在 Gateway 模型页查看"
+    }
+  ],
+  "providers": [],
+  "agents": [
+    {
+      "name": "Kilo Code",
+      "action_url": "https://kilo.ai/docs/code-with-ai/agents/auto-model"
+    }
+  ],
+  "models": [
+    {
+      "name": "kilo-auto/free",
+      "action_url": "https://kilo.ai/docs/code-with-ai/agents/auto-model"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "agent"
+  ],
+  "barriers": [
+    "need_client"
+  ],
+  "category": "agents",
+  "collected_at": "2026-11-11T10:20:00+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "success",
+    "note": "Google 注册成功，账号 API token 已存；余额 $0 下实测 kilo-auto/free 调用成功（base https://api.kilo.ai/api/gateway）；token 无法设额度上限和过期",
+    "at": "2026-11-11T10:14:00+08:00"
+  }
+}

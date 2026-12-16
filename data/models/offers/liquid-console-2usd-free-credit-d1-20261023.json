@@ -1,0 +1,67 @@
+{
+  "id": "liquid-console-2usd-free-credit-d1-20261023",
+  "title": "Liquid AI 控制台：新组织送 $2 免费 API 额度，可调 d1 / d1-ultra 决策模型",
+  "model": "d1 / d1-ultra / LFM2.5-24B-A2B",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://x.com/melvindvivas/status/2113459801984495728",
+  "summary": "在 Liquid Console 注册并加入组织即一次性获得 $2 免费额度，可通过 API 调用 d1、d1-ultra 决策模型（分类/路由/打分，只按输入计费、输出免费，d1 每百万输入 $0.02）以及 LFM2.5-24B-A2B。之后按量付费；按 d1 价格算 $2 能处理约 1 亿输入 token，做 agent 路由、审核、质检很够用。无截止时间。",
+  "source": "x @melvindvivas；Liquid AI 官方定价页与文档已核实",
+  "collected_at": "2026-10-23T10:50:00+08:00",
+  "expired": false,
+  "source_post_id": "2113459801984495728",
+  "post_time_bj": "2026-10-23T10:37:37+08:00",
+  "product": "Liquid AI API",
+  "providers": [
+    {
+      "name": "Liquid Console（创建 API Key）",
+      "action_url": "https://console.liquid.ai/"
+    },
+    {
+      "name": "Liquid AI 定价（$2 免费额度说明）",
+      "action_url": "https://www.liquid.ai/pricing"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "d1 文档",
+      "action_url": "https://docs.liquid.ai/lfm/models/d1"
+    },
+    {
+      "name": "Decision Models 总览",
+      "action_url": "https://docs.liquid.ai/lfm/models/decision-models"
+    }
+  ],
+  "scenes": [
+    "chat"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "platform": "Liquid AI",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "打开该平台的官网、控制台或文档中给出的注册页。可用的官方入口包括：Liquid Console（创建 API Key）：https://console.liquid.ai/。Liquid AI 定价（$2 免费额度说明）：https://www.liquid.ai/pricing",
+      "url": "https://console.liquid.ai/"
+    },
+    {
+      "step": "登录或注册",
+      "detail": "打开登录或注册页，优先点「Continue with Google / 使用 Google 登录」。没有谷歌按钮时，再用邮箱注册（推荐 Gmail），然后到邮箱查收验证邮件或验证码。不要勾选不必要的营销订阅。遇到手机验证、绑卡、实名或人机验证且无法继续时，请自行在该页完成，不要寻找绕过方法",
+      "url": "https://console.liquid.ai/"
+    },
+    {
+      "step": "领取额度或创建 API Key",
+      "detail": "每个新组织一次性 $2 免费额度。之后按量付费。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+    },
+    {
+      "step": "建议的密钥设置",
+      "detail": "能设过期时间就选大约一周，能设额度上限就设较低上限。若页面只有「永久」或没有限额选项，按实际界面创建，并尽快把密钥放到安全的地方，而不是聊天记录里"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "回到控制台查看免费额度、余额、模型列表或订单/密钥列表，确认对应项目已经出现。如果是 API，把密钥放到环境变量里，按官方文档发一条最小请求。能正常返回即表示领取成功"
+    }
+  ]
+}

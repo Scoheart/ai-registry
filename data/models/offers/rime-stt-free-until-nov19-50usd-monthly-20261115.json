@@ -1,0 +1,76 @@
+{
+  "id": "rime-stt-free-until-nov19-50usd-monthly-20261115",
+  "title": "Rime：语音转文字 Rime STT 全档免费到 11/19，另每月免费 $50 语音额度（免绑卡）",
+  "platform": "Rime",
+  "product": "Rime",
+  "model": "Rime STT",
+  "type": "限时",
+  "deadline": "2026-11-19T23:59:59+08:00",
+  "url": "https://www.rime.ai/pricing",
+  "source": "Rime 官方定价页（2026-11-15 核对）；据 X 上的报道（帖子 2121484973446480187）",
+  "summary": "据 Rime 官方定价页，语音转文字模型 Rime STT 在所有套餐上免费到 2026 年 11 月 19 日（官方未写时区，暂按北京时间当天结束），11 月 20 日起 Flex 档每分钟 0.002 美元；免费期内仍有并发限制。另外每个账号每月都有 50 美元免费用量，可用于 Prism 语音对语音、Mist v3 和 Coda v2 文本转语音及 Rime STT，每月重置、不累积，不用绑卡。Rime STT 支持英语和西班牙语，实时流式（WebSocket/gRPC）或文件转写。门槛：注册 Rime 账号拿 API Key；超出 50 美元要绑卡转 Flex 按量付费。面向语音 Agent 开发。",
+  "claim_steps": [
+    "打开 Rime 官网注册免费账号（不用绑卡）",
+    "在控制台创建 API Key",
+    "按文档调用 Rime STT（11/19 前免费）或用每月 $50 额度调 TTS / Prism"
+  ],
+  "claim_guide": [
+    {
+      "step": "查看定价与免费范围",
+      "detail": "打开 Rime 定价页，确认 STT 免费期和 Free 档每月 50 美元",
+      "url": "https://www.rime.ai/pricing",
+      "note": "STT 免费到 11/19"
+    },
+    {
+      "step": "注册免费账号",
+      "detail": "在 Rime 官网注册账号，选 Free 档",
+      "url": "https://www.rime.ai/",
+      "note": "不用绑卡"
+    },
+    {
+      "step": "创建 API Key",
+      "detail": "在 Rime 控制台生成 API Key",
+      "url": "https://www.rime.ai/",
+      "note": ""
+    },
+    {
+      "step": "调用模型",
+      "detail": "按官方文档用 WebSocket 或 gRPC 调 Rime STT，或调 Mist v3 / Coda v2 / Prism",
+      "url": "https://www.rime.ai/pricing",
+      "note": "超出 50 美元需绑卡转 Flex，别绑"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Rime",
+      "action_url": "https://www.rime.ai/pricing"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Rime STT",
+      "action_url": "https://www.rime.ai/pricing"
+    }
+  ],
+  "scenes": [
+    "speech",
+    "api"
+  ],
+  "barriers": [
+    "need_key",
+    "need_signup"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-15T00:15:00+08:00",
+  "expired": true,
+  "auto_claim": {
+    "status": "success",
+    "note": "已用 Google 账号注册 Rime 并建好 API key（已私存）；Rime 不支持给 key 设额度上限或过期时间，账号自带 $50 免费额度",
+    "at": "2026-11-15T00:16:00+08:00"
+  },
+  "updated_at": "2026-11-21T00:20:29+08:00",
+  "update_note": "官方定价页仍写 Rime STT Free until Nov 19，时区未写明。2026-11-20 00:16 北京时美东仍是 11/19，故暂不标过期；每月 $50 免绑卡额度另行有效。",
+  "expired_reason": "官方写明 Rime STT 全档免费到 2026-11-19，该限免已结束。",
+  "expired_at": "2026-11-21T00:20:29+08:00"
+}

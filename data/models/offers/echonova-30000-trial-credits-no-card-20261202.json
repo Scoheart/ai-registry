@@ -1,0 +1,91 @@
+{
+  "id": "echonova-30000-trial-credits-no-card-20261202",
+  "title": "EchoNova：新工作区 30,000 试用积分，官方免绑卡、无时间限制（按量扣费额度，不是单价免费）",
+  "platform": "EchoNova",
+  "product": "EchoNova Developer API",
+  "model": "以官方语音库为准（本轮官方 Quickstart 要求先 GET /v1/text-to-speech/voices，把返回的 voiceId 用于同步生成；同一试用余额覆盖官方 Developer API 的 TTS / STT / Sound Cleaning 等，不按音色或接口拆条）",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://echonova.ai/pricing",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验官方定价页 https://echonova.ai/pricing 、官方注册文档 https://echonova.ai/docs/get-started/sign-up-and-create-a-workspace 、官方 Billing FAQ https://echonova.ai/docs/help/faq-billing 、官方额度文档 https://echonova.ai/docs/account/credits-top-ups-rollover 、官方 Developer API 概览 / 基址 / 获取 Key / Credits / 限速页，以及官方 TTS Quickstart https://echonova.ai/docs/developers/tts-quickstart 与官方 API Reference https://echonova.ai/docs/reference 。不要把用尽后的 $19 起付费套餐、从 $3.50/100K 起的额外积分、自动充值或无账号网页试用写成新条。本轮未代注册或创建 Key。",
+  "summary": "EchoNova 提供官方托管的 Developer API（阿拉伯语优先的文本转语音、语音转文本、音频清理，以及智能体等），可直接调用，不必自行部署。官方定价页写：Free Trial Try every EchoNova product free, until you pick a plan；Free no time limit；No card needed to start；30K credits to start / 30,000 credits；以及试用档 2 API keys。官方 Billing FAQ 写：The trial has no time limit. It starts with 30,000 credits and up to $1 of AI model cost, and the top of the Subscription page reads Free trial in progress. It ends when you pay for a plan, and the unused trial credits end then。官方额度文档写：Trial credits A new workspace starts on a trial with 30,000 credits and no time limit. Trial credits do not roll over, and they end when you pay for a plan. AI model usage in the trial is limited to $1 of model cost。官方注册文档写：创建账号即创建工作区，并带 a trial subscription with the trial plan's credits and no time limit；The trial's credits are ready to spend。这是按量扣费额度，不是单价免费：官方定价为 TTS 每字符 1 积分（含空格）、文件 STT 每分钟 100 积分、实时 STT 每分钟 200 积分、Sound Cleaning 每分钟 1,000 积分等，从同一笔工作区试用余额扣除；试用期内 AI 模型费用上限为 $1。注册入口是 https://echonova.ai/auth/sign-up ，官方写可用邮箱密码、Google 或 Microsoft；官方注册文档同时写：While the portal is in private beta, the page reads Request Access instead, and the form ends with Request access ; your account is then approved before you can sign in。本轮登录/注册页为前端应用，未能在无脚本情况下核对当前表单是否仍要先申请开通，因此若页面显示 Request Access，请停止并等待官方批准，不要当成已即时开通。在门户 Developers › API Keys 创建 Key（官方写 Key 以 ek_ 开头），基址为 https://api.echonova.ai ，路径以 /v1 开头。官方 TTS Quickstart：先 GET https://api.echonova.ai/v1/text-to-speech/voices 取得 voiceId，再 POST https://api.echonova.ai/v1/text-to-speech/sync 。同一试用余额也覆盖官方 STT / Sound Cleaning 等 Developer API，本条为一条伞型，不按音色或接口拆条。不要把首页无账号的 “Try it for free, no account needed” 网页试用当成开发者 API 证据。余额不足官方返回 402，errorMessage 为 Insufficient subscription balance；超限返回 429 ThrottlerException: Too Many Requests（官方为每个 Key、每个接口每 60 秒 100 次）。官方写自动充值只在已付费绑卡套餐上出现，trial shows no row。不要为领取这 30,000 试用积分或提高限额去绑卡、购买 $19 起套餐、购买额外积分或打开自动充值。官方未公布这条试用本身的活动截止日；试用官方写无时间限制，付费后未用完的试用积分结束，以控制台余额为准。",
+  "free_terms": "入口：https://echonova.ai/pricing 。在 https://echonova.ai/auth/sign-up 用邮箱、Google 或 Microsoft 注册（官方写 No card needed to start）。若页面显示 Request Access（官方文档写门户处于 private beta 时需先申请并等待批准），请停止，不要继续。注册后工作区自动带试用订阅：官方写 30,000 积分、无时间限制，AI 模型费用上限 $1。在门户创建 API key，调用 https://api.echonova.ai/v1/text-to-speech/voices 与 POST https://api.echonova.ai/v1/text-to-speech/sync（voiceId 以官方目录为准）。这是按量扣费额度，不是单价免费。余额不足返回 402。若注册或创建 Key 时被要求绑卡、付款或打开自动充值，请停止。不要为领取这 30,000 积分去购买付费套餐或额外积分。官方未写活动截止日，试用在付费后结束，余额以控制台为准。",
+  "claim_steps": [
+    "打开 https://echonova.ai/pricing 与 https://echonova.ai/docs/help/faq-billing 、https://echonova.ai/docs/account/credits-top-ups-rollover ，确认仍写 No card needed to start、试用 30,000 credits、no time limit，以及 AI model cost 上限 $1",
+    "在 https://echonova.ai/auth/sign-up 用邮箱、Google 或 Microsoft 注册。官方写第一次注册即创建带试用订阅的工作区、免绑卡。若页面显示 Request Access 或要求先批准、绑卡、付款或打开自动充值，立即停止。不要为领取这 30,000 试用积分去购买 $19 起套餐或额外积分",
+    "在门户 /developers?tab=api-keys 创建 API key（官方写 Key 以 ek_ 开头），把请求发到 https://api.echonova.ai ；先 GET /v1/text-to-speech/voices 取得 voiceId，再 POST /v1/text-to-speech/sync 。这是按量扣费额度，不是单价免费。同一余额也覆盖官方 STT / Sound Cleaning 等，不要按音色拆条",
+    "余额不足官方返回 402 Insufficient subscription balance；超限返回 429（官方为每 Key 每接口每 60 秒 100 次）。不要为继续调用去充值、购买套餐或打开自动充值，除非你自己决定付费。试用官方写无时间限制，付费后未用完的试用积分结束，以控制台为准"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方定价与额度文档",
+      "detail": "确认仍写新工作区 30,000 试用积分、免绑卡、无时间限制，以及试用期内 AI 模型费用上限 $1。这是按量扣费额度，不是单价免费。",
+      "url": "https://echonova.ai/pricing"
+    },
+    {
+      "step": "注册并创建工作区",
+      "detail": "官方写可用邮箱、Google 或 Microsoft 注册，创建账号即获得带试用积分的工作区。若页面仍是 Request Access，需等待官方批准，不要继续。",
+      "url": "https://echonova.ai/auth/sign-up",
+      "note": "若出现绑卡、付款或自动充值，不要继续。本轮不能代注册。不要为领取这 30,000 积分去购买付费套餐或额外积分。"
+    },
+    {
+      "step": "创建 Key 并按官方接口调用",
+      "detail": "基址 https://api.echonova.ai ，路径以 /v1 开头。官方 Quickstart：GET /v1/text-to-speech/voices，再 POST /v1/text-to-speech/sync，voiceId 以官方目录为准。",
+      "url": "https://echonova.ai/docs/developers/tts-quickstart"
+    },
+    {
+      "step": "注意用尽行为与限速",
+      "detail": "余额不足返回 402 Insufficient subscription balance；超限返回 429。试用官方写无时间限制，付费后未用完的试用积分结束。不要为继续调用或提限去充值。",
+      "url": "https://echonova.ai/docs/developers/credits"
+    }
+  ],
+  "providers": [
+    {
+      "name": "EchoNova 定价",
+      "action_url": "https://echonova.ai/pricing"
+    },
+    {
+      "name": "EchoNova 注册",
+      "action_url": "https://echonova.ai/auth/sign-up"
+    },
+    {
+      "name": "EchoNova 登录",
+      "action_url": "https://echonova.ai/auth/sign-in"
+    },
+    {
+      "name": "EchoNova Billing FAQ",
+      "action_url": "https://echonova.ai/docs/help/faq-billing"
+    },
+    {
+      "name": "EchoNova 额度文档",
+      "action_url": "https://echonova.ai/docs/account/credits-top-ups-rollover"
+    },
+    {
+      "name": "EchoNova TTS Quickstart",
+      "action_url": "https://echonova.ai/docs/developers/tts-quickstart"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "官方语音库 voiceId（GET /v1/text-to-speech/voices）",
+      "action_url": "https://echonova.ai/docs/developers/tts-quickstart"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方写可用邮箱、Google 或 Microsoft 免绑卡注册，新工作区自动获得 30,000 试用积分（无时间限制，AI 模型费用上限 $1），然后自助创建 API key。官方文档仍写门户处于 private beta 时需先 Request Access 并等待批准。登录/注册需要本人在场，本轮不能代填凭据，也未代注册。不要为领取这 30,000 积分去绑卡、购买 $19 起套餐、购买额外积分或打开自动充值。",
+    "at": "2026-12-02T06:15:00+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T06:15:00+08:00"
+}

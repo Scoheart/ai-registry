@@ -1,0 +1,79 @@
+{
+  "id": "perplexity-api-10usd-signup-credit-60days-20261112",
+  "title": "Perplexity API：部分新 API 账号送 $10 一次性额度（60 天有效，可调 Sonar 联网搜索模型）",
+  "platform": "Perplexity",
+  "product": "Perplexity API（Sonar / Agent API）",
+  "model": "sonar 等",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://www.perplexity.ai/help-center/en/articles/10354847-api-payment-and-billing",
+  "source": "aiblogly.com《How to Get a Perplexity API Key for Free ($10 Credit, 2026)》（引用 Perplexity 帮助中心 API Payment and billing 一文），llmlatency.dev free-llm-api 清单；据 X 上的报道（@jhl880617 11/11 22:22 北京）",
+  "summary": "AI 搜索公司 Perplexity 的开发者 API，据第三方实测文章（引用 Perplexity 帮助中心的计费说明），部分新开通的 API 账号会得到一次性 $10 注册额度，不需要绑卡，到账起 60 天有效，过期未用完的部分会被清除。额度可用于 Agent API（/v1/responses）调用 Sonar 系列联网搜索问答模型，文章称同一接口下的 Claude Haiku 5.5 等第三方模型也能用；Orchestrator API 不在免费范围内。$10 按 Sonar 价格大约能跑几千次联网问答。限制：官方说法是「部分新账号」才有，不是人人都有，控制台没提示就是没拿到；用完后按量付费，想继续用需要绑卡充值。门槛：在独立的 Perplexity API 控制台登录即可（与 Perplexity App 账号分开），无需订阅 Pro。",
+  "claim_steps": [
+    "打开 Perplexity API 控制台 console.perplexity.ai 登录（与 App 分开，首次需登录一次）",
+    "首次进入时看账号设置页是否提示「You've received $10 of free credits」，或在 Home 页看 Credits 是否为 $10.00",
+    "点 Create API key，或在左侧 API keys 页复制 default Key",
+    "调用 https://api.perplexity.ai/v1/responses，model 填 sonar"
+  ],
+  "claim_guide": [
+    {
+      "step": "登录 API 控制台",
+      "detail": "打开 Perplexity API 控制台，用 Google 或邮箱登录",
+      "url": "https://console.perplexity.ai/",
+      "note": "API 控制台与 Perplexity App 是分开的"
+    },
+    {
+      "step": "确认赠送额度",
+      "detail": "首次进入的账号设置页若显示「You've received $10 of free credits」即已到账；跳过了就看 Home 页 Credits 是否为 $10.00",
+      "url": "https://console.perplexity.ai/",
+      "note": "没有显示说明该账号不在赠送范围"
+    },
+    {
+      "step": "创建 API Key",
+      "detail": "点 Create API key，或在左侧 API keys 页复制名为 default 的 Key，右上角 Generate API Key 可再建",
+      "url": "https://console.perplexity.ai/",
+      "note": "Key 只显示首尾字符，创建时立即保存"
+    },
+    {
+      "step": "发测试请求",
+      "detail": "POST https://api.perplexity.ai/v1/responses，Authorization 带 Bearer Key，body 里 model 填 sonar、input 填问题",
+      "url": "https://docs.perplexity.ai/",
+      "note": "免费额度走 Agent API，不覆盖 Orchestrator API"
+    },
+    {
+      "step": "不要绑卡",
+      "detail": "额度用完前不添加付款方式，避免自动扣费",
+      "url": "https://docs.perplexity.ai/docs/getting-started/projects",
+      "note": ""
+    }
+  ],
+  "providers": [
+    {
+      "name": "Perplexity API 控制台",
+      "action_url": "https://console.perplexity.ai/"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "sonar",
+      "action_url": "https://docs.perplexity.ai/"
+    }
+  ],
+  "scenes": [
+    "search",
+    "chat"
+  ],
+  "barriers": [
+    "need_key",
+    "new_user_only"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-12T00:15:00+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "已用 Google 登录新建 API 平台账号，但建项目这一步要求填写国家、邮编并同意 API 服务条款，需本人完成后才能看到是否有 $10 额度",
+    "at": "2026-11-12 00:16 北京"
+  }
+}

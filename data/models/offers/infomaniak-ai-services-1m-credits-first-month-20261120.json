@@ -1,0 +1,75 @@
+{
+  "id": "infomaniak-ai-services-1m-credits-first-month-20261120",
+  "title": "Infomaniak AI Services：首月 100 万免费 credits（开通 API 需绑卡）",
+  "platform": "Infomaniak",
+  "product": "AI Services",
+  "model": "开源模型（官方未在本页逐一枚举）",
+  "type": "新用户赠送",
+  "deadline": null,
+  "url": "https://www.infomaniak.com/en/support/faq/2845/getting-started-guide-ai-services-sovereign-ai-services",
+  "source": "Infomaniak 官方知识库「Getting Started Guide: AI Services」；产品页 https://www.infomaniak.com/en/hosting/ai-services",
+  "summary": "瑞士云厂商 Infomaniak 官方入门指南写明：AI Services 按用量计费，同时提供 100 万免费 credits，可在一个月内无承诺试用。API 按 credit 计费，每次请求消耗 1 个 credit 或 1 个 LLM token。开通 API 必须登记信用卡；未付账单会导致服务暂停。可在组织内为该产品设置消费上限。服务还提供网页应用，官方称开放 OpenAI 兼容接口，数据留在欧洲、不存储查询。官方未在该页写清 credits 与 token 的全部换算细节，也未写活动总截止日；免费额度为开通后一个月。本条为库存补录。",
+  "claim_steps": [
+    "打开 Infomaniak AI Services 产品页注册或登录",
+    "在 Manager 里开通 AI Services；按官方说明登记信用卡后才能用 API",
+    "创建 API token，再按 developer.infomaniak.com 文档调用"
+  ],
+  "claim_guide": [
+    {
+      "step": "阅读官方说明",
+      "detail": "打开入门指南，确认首月 100 万免费 credits，以及「A credit card is required to start using the API」。",
+      "url": "https://www.infomaniak.com/en/support/faq/2845/getting-started-guide-ai-services-sovereign-ai-services"
+    },
+    {
+      "step": "打开产品页",
+      "detail": "进入 AI Services 产品页，注册或登录 Infomaniak 账号。",
+      "url": "https://www.infomaniak.com/en/hosting/ai-services"
+    },
+    {
+      "step": "开通产品",
+      "detail": "在 Infomaniak Manager 中开通 AI Services。一个 Organization 只能有一个该产品，但可以有多把 API token。",
+      "url": "https://www.infomaniak.com/en/support/faq/2845/getting-started-guide-ai-services-sovereign-ai-services"
+    },
+    {
+      "step": "登记支付方式（需本人操作）",
+      "detail": "官方写明开通 API 必须绑信用卡。不想绑卡就停在这一步，不要继续。",
+      "url": "https://www.infomaniak.com/en/support/faq/2845/getting-started-guide-ai-services-sovereign-ai-services",
+      "note": "本轮不代绑卡"
+    },
+    {
+      "step": "创建 API token",
+      "detail": "在控制台创建 API token。文档在 https://developer.infomaniak.com/docs/api 。",
+      "url": "https://developer.infomaniak.com/docs/api"
+    },
+    {
+      "step": "设置消费上限",
+      "detail": "有账单权限的用户可在产品里设置 spending limit，避免超出免费额度后扣费。",
+      "url": "https://www.infomaniak.com/en/support/faq/2845/getting-started-guide-ai-services-sovereign-ai-services"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Infomaniak AI Services",
+      "action_url": "https://www.infomaniak.com/en/hosting/ai-services"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "chat",
+    "api"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key",
+    "need_card"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-20T00:21:30+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方要求登记信用卡才能开通 API，未代办、不绑卡。网页应用是否能免绑卡试用，本轮未登录核实。",
+    "at": "2026-11-20T00:21:30+08:00"
+  }
+}

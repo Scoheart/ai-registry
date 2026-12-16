@@ -1,0 +1,63 @@
+{
+  "agents": [],
+  "models": [],
+  "providers": [
+    {
+      "name": "OpenRouter 模型页",
+      "action_url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning:free"
+    }
+  ],
+  "scenes": [
+    "agent",
+    "chat"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "expired": false,
+  "collected_at": "2026-11-11T02:06:00+08:00",
+  "auto_claim": {
+    "status": "success",
+    "note": "已有 OpenRouter 账号和 key，直接调用 nvidia/nemotron-3.5-lightning:free 即可",
+    "at": "2026-11-11T02:22:00+08:00"
+  },
+  "id": "openrouter-nemotron-35-lightning-free-20261111",
+  "title": "OpenRouter：NVIDIA Nemotron 3.5 Lightning 免费版（nvidia/nemotron-3.5-lightning:free）",
+  "platform": "OpenRouter",
+  "product": "OpenRouter free models",
+  "model": "nvidia/nemotron-3.5-lightning:free",
+  "type": "API",
+  "deadline": "",
+  "url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning:free",
+  "source": "https://openrouter.ai/api/v1/models 官方接口实测（prompt=0 / completion=0）",
+  "summary": "据 OpenRouter 官方模型接口实测（2026-11-11 02。这是 NVIDIA 的开源 MoE 模型，总参 30B、激活 3B，适合高吞吐的 agent 任务。模型 ID nvidia/nemotron-3.5-lightning:free；站内已有 Vercel AI Gateway 的同模型免费条目，本条是 OpenRouter 渠道；账户累计充值满 $10 后每天 1000 次。限额：每分钟 20 次、每天 50 次。无截止，随时可能下架。",
+  "claim_steps": [
+    "登录 https://openrouter.ai（可用 Google 登录）",
+    "在 https://openrouter.ai/keys 创建 API Key，建议设消费上限",
+    "base_url 设为 https://openrouter.ai/api/v1，模型填 nvidia/nemotron-3.5-lightning:free",
+    "免费档每分钟 20 次、每天 50 次",
+    "模型页 https://openrouter.ai/nvidia/nemotron-3.5-lightning:free",
+    "登录 OpenRouter（支持 Google 登录）并在 https://openrouter.ai/keys 创建 Key"
+  ],
+  "claim_guide": [
+    {
+      "step": "打开模型页",
+      "detail": "打开 OpenRouter 上 Nemotron 3.5 Lightning 免费版页面，确认价格为 $0",
+      "url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning:free"
+    },
+    {
+      "step": "登录并创建 Key",
+      "detail": "用已有 OpenRouter 账号登录（支持 Google 登录），到 Keys 页面创建 API Key，并设置额度上限",
+      "url": "https://openrouter.ai/keys"
+    },
+    {
+      "step": "配置调用",
+      "detail": "OpenAI 兼容：base_url https://openrouter.ai/api/v1，model 填 nvidia/nemotron-3.5-lightning:free",
+      "url": "https://openrouter.ai/api/v1/models"
+    },
+    {
+      "step": "注意限额",
+      "detail": "账户累计充值满 $10 后，每天上限提到 1000 次。免费模型可能随时下架或改价，以模型页为准"
+    }
+  ]
+}

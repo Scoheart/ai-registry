@@ -1,0 +1,70 @@
+{
+  "id": "ecloud-moma-newuser-25m-tokens-30days-dec31-20261116",
+  "title": "移动云 MoMA 模型服务平台：新用户实名领 2500 万 Tokens（限自营模型，30 天有效，活动至 12/31）",
+  "platform": "移动云",
+  "product": "MoMA 大模型服务平台",
+  "model": null,
+  "type": "额度",
+  "deadline": "2026-12-31T23:59:59+08:00",
+  "url": "https://ecloud.10086.cn/op-help-center/doc/article/92837",
+  "source": "移动云帮助中心《2500万Tokens免费试用指南》（经 AI 羊毛情报站整理，2026-11-06 核对）；iGetoken；据 X 上的报道（@jhl880617）",
+  "summary": "据 AI 羊毛情报站转述的移动云帮助中心《2500万Tokens免费试用指南》，中国移动旗下移动云的 MoMA 大模型服务平台对新用户开放 2500 万 Tokens 免费体验：活动时间 2026-02-15 至 2026-12-31，政企与互联网用户均可参加，同一身份信息下所有账号合计只能领一次；自领取起 30 天有效，用量或有效期先到者为准。仅限部分自营模型（官方点名自营 Qwen3.5-35B-A3B 不支持），合作模型与机密模型不在范围；每用户限流 3000 tokens/分钟；接口 OpenAI 兼容，模型名需带厂商前缀（如 zhipu/glm-5.3-flash）。体验期间不计费，额度用完后未订购的模型服务自动暂停。门槛：需移动云账号并完成实名认证（国内手机号）。与已收录的移动云 MobileClaw 客户端双 11 活动是不同入口。",
+  "claim_steps": [
+    "注册移动云账号并完成实名认证",
+    "进入 MoMA 管理控制台的模型广场",
+    "点右上方「新用户2500wTokens免费体验」领取",
+    "创建 API Key，调用支持的自营模型"
+  ],
+  "claim_guide": [
+    {
+      "step": "注册实名",
+      "detail": "注册移动云账号并完成实名认证",
+      "url": "https://ecloud.10086.cn/",
+      "note": "需国内手机号与实名"
+    },
+    {
+      "step": "进入模型广场",
+      "detail": "打开 MoMA 管理控制台的模型广场",
+      "url": "https://ecloud.10086.cn/op-help-center/doc/article/92837",
+      "note": ""
+    },
+    {
+      "step": "领取额度",
+      "detail": "点页面右上方「新用户2500wTokens免费体验」确认领取",
+      "url": "https://ecloud.10086.cn/op-help-center/doc/article/92837",
+      "note": "自领取起 30 天有效；同一身份限领一次"
+    },
+    {
+      "step": "建 Key 调用",
+      "detail": "创建 API Key，选择支持的自营模型调用",
+      "url": "https://ecloud.10086.cn/op-help-center/doc/article/92837",
+      "note": "限流 3000 tokens/分钟"
+    }
+  ],
+  "providers": [
+    {
+      "name": "移动云 MoMA",
+      "action_url": "https://ecloud.10086.cn/op-help-center/doc/article/92837"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "chat",
+    "coding"
+  ],
+  "barriers": [
+    "cn_account",
+    "need_realname",
+    "need_phone",
+    "need_key"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-16T00:15:00+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "需你本人操作：移动云注册需国内手机号与实名认证，之后在 MoMA 模型广场手动点领取",
+    "at": "2026-11-16T00:15:00+08:00"
+  }
+}

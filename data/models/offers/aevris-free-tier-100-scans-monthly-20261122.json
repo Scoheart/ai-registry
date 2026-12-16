@@ -1,0 +1,56 @@
+{
+  "id": "aevris-free-tier-100-scans-monthly-20261122",
+  "title": "AEVRIS 免费档：每月 100 次 LLM 威胁检测扫描，免信用卡",
+  "platform": "AEVRIS",
+  "product": "免费档",
+  "model": null,
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://aevris.ai/",
+  "source": "AEVRIS 官网（aevris.ai）定价页与 API 文档核实",
+  "summary": "AEVRIS 是面向 LLM 部署的实时 AI 威胁检测 API：5 个检测 agent 并行扫描每条提示与模型输出，覆盖提示注入、越狱、MCP 工具投毒、输出对齐验证等。官网免费档 $0 永久：每月 100 次扫描，含全部 5 个检测 agent、输入/输出扫描与多轮分析，免信用卡，API Key 即时生成。注意 Product Hunt 页写的是 500 次/月，以官网定价页的 100 次为准；官网条款另写明超量按 $0.005/次计费，免费档不绑卡，实际执行以官网为准。适合给自己的 agent 或 LLM 应用加一层安全扫描。",
+  "claim_steps": [
+    "打开 https://aevris.ai/ 查看免费档条款（每月 100 次扫描、免信用卡）",
+    "在官网免费领取 API Key（即时生成，无需绑卡）",
+    "按 API 文档把扫描接入自己的 agent 或 LLM 调用链"
+  ],
+  "claim_guide": [
+    {
+      "step": "查看官方定价",
+      "detail": "打开官网首页，确认免费档 $0、每月 100 次扫描、免信用卡、含全部 5 个检测 agent。",
+      "url": "https://aevris.ai/"
+    },
+    {
+      "step": "领取免费 API Key",
+      "detail": "在官网领取免费 API Key，密钥即时生成并显示在页面上，妥善保存，不要发到聊天或截图里。本轮不代为注册。",
+      "url": "https://aevris.ai/"
+    },
+    {
+      "step": "按文档接入",
+      "detail": "按 aevris.ai/docs 的示例把扫描调用接入自己的 agent 或应用，先用免费额度跑一次确认返回正常。",
+      "url": "https://aevris.ai/docs"
+    }
+  ],
+  "providers": [
+    {
+      "name": "AEVRIS",
+      "action_url": "https://aevris.ai/"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "agent"
+  ],
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-22T15:57:54+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "需自行在 AEVRIS 官网领取免费 API Key；免费档免信用卡。本轮不代注册。",
+    "at": "2026-11-22T15:57:54+08:00"
+  }
+}

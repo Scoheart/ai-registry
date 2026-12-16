@@ -1,0 +1,75 @@
+{
+  "id": "qwen4-max-1m-free-tokens-qianwen-platform-20261117",
+  "title": "千问 AI 平台：Qwen4-Max 正式上线，按量付费调用送 100 万 Token 免费额度",
+  "platform": "千问AI平台",
+  "product": "千问AI平台",
+  "model": "qwen4-max",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://platform.qianwenai.com/docs/developer-guides/getting-started/latest-model",
+  "source": "千问AI平台官方文档「最新模型」与「免费额度」（2026-11-17 00:10 北京核对）",
+  "summary": "据千问 AI 平台官方文档，阿里 11 月 16 日正式发布旗舰模型 Qwen4-Max（Model ID qwen4-max），按量付费调用提供 100 万 Token 免费额度，与 Token Plan Credits 相互独立。这是该模型自己的免费推理额度，不能和其他模型合并，也不能抵扣批量调用、内置工具、微调或部署。官方写明：完成实名认证并开通平台后自动发放，无需购买；对已开通账号的用户，新发布模型的额度有效期从模型发布日起算，通常为 90 天，过期不补发、不延期。额度用尽后继续调用会按量计费，可在控制台权益页开启「免费额度用尽即停」。必须实名；同一认证主体重新注册不能再领新人额度。官方未写绑卡要求。Token Plan 专属 API Key 不会消耗这笔免费额度，要用通用 API Key。这与已收录的 Qwen Studio 预览版免费试用、以及阿里云百炼新用户通用额度不是同一条。",
+  "claim_steps": [
+    "登录千问 AI 平台并完成实名认证、开通平台",
+    "在控制台创建通用 API Key（不要用 Token Plan 专属 Key）",
+    "用兼容模式调用，模型名填 qwen4-max",
+    "建议在权益页打开「免费额度用尽即停」"
+  ],
+  "claim_guide": [
+    {
+      "step": "登录并开通平台",
+      "detail": "打开千问 AI 平台，登录或注册后完成实名认证并开通平台，免费额度会自动发放",
+      "url": "https://platform.qianwenai.com/",
+      "note": "必须实名，无需购买"
+    },
+    {
+      "step": "创建通用 API Key",
+      "detail": "按官方准备文档创建通用 API Key，不要用 Token Plan 专属 Key",
+      "url": "https://platform.qianwenai.com/docs/api-reference/preparation/api-key",
+      "note": "专属 Key 会直接按量付费，用不到这笔免费额度"
+    },
+    {
+      "step": "调用 Qwen4-Max",
+      "detail": "用 OpenAI 兼容接口调用，模型名填 qwen4-max，base_url 填官方文档给出的兼容模式地址",
+      "url": "https://platform.qianwenai.com/docs/developer-guides/getting-started/latest-model",
+      "note": "base_url 为 https://maas.qianwenaiapi.com/compatible-mode/v1"
+    },
+    {
+      "step": "打开用尽即停",
+      "detail": "在控制台免费额度页的操作列打开「免费额度用尽即停」，避免额度过后再扣费",
+      "url": "https://platform.qianwenai.com/docs/resources/free-quota",
+      "note": "官方文档有该开关说明"
+    }
+  ],
+  "providers": [
+    {
+      "name": "千问AI平台",
+      "action_url": "https://platform.qianwenai.com/"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "qwen4-max",
+      "action_url": "https://platform.qianwenai.com/docs/developer-guides/getting-started/latest-model"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "coding",
+    "vision"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_id",
+    "need_key"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-17T00:14:00+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "需要你本人在千问 AI 平台完成实名认证并开通后，用通用 API Key 调用 qwen4-max；本轮不能代做实名。",
+    "at": "2026-11-17T00:14:00+08:00"
+  }
+}

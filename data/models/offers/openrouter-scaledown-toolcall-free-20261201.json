@@ -1,0 +1,79 @@
+{
+  "id": "openrouter-scaledown-toolcall-free-20261201",
+  "title": "OpenRouter：ScaleDown Toolcall 免费上架（scaledown/toolcall:free，1M 上下文）",
+  "platform": "OpenRouter",
+  "product": "ScaleDown Toolcall (free)",
+  "model": "scaledown/toolcall:free",
+  "type": "API",
+  "deadline": null,
+  "url": "https://openrouter.ai/scaledown/toolcall:free",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验 OpenRouter 官方模型页 https://openrouter.ai/scaledown/toolcall:free 、官方模型目录 API https://openrouter.ai/api/v1/models 、免费模型说明 https://openrouter.ai/collections/free-models 与限速文档 https://openrouter.ai/docs/limits。据 X 上的报道（如 @lightstar119941、@panghuggggg）称该模型新上架、输入输出免费；其中「整个 12 月免费」是对 ScaleDown 自身文档的转述，OpenRouter 模型页未写截止日。",
+  "summary": "OpenRouter 官方模型页与模型目录 API 本轮核验：ScaleDown Toolcall 的免费变体 scaledown/toolcall:free 已上架，Released 标注 Dec 1, 2026，输入/输出均为 Free（目录 API 中 prompt 与 completion 均为 0），约 1M 上下文。这是约束解码模型，不是通用聊天模型：按你提供的 tools（及可选 tool_choice）只返回一条符合 JSON Schema 的 tool call（标准 OpenAI / OpenRouter tool_calls 格式），不会生成普通文本，也不会执行工具；不支持并行工具调用，也不支持 tool_choice 为 none。由 ScaleDown 一家托管，OpenRouter 转发。:free 变体官方写明不必先购买额度；免费模型默认限速为每分钟 20 次、每天 50 次，账户累计购买至少 10 credits 后每天提到 1,000 次（官方为吸收充值取整与手续费，更高档约从 9 credits 起生效）；失败请求也计入每日上限，余额为负时不能用免费模型。不要在 fallback 列表里混入付费模型，否则被限流后会改走计费通道。官方未在该模型页公布结束日期。ScaleDown 自家新账号 5000 万免费 token 是另一条已有记录，不要和本条 OpenRouter :free 入口混为一谈。",
+  "free_terms": "入口：https://openrouter.ai/scaledown/toolcall:free ；在 https://openrouter.ai/keys 注册并创建 API Key，不必为 :free 变体先充值或绑卡。调用时模型名填 scaledown/toolcall:free，走 OpenRouter 的 OpenAI 兼容 Chat Completions 接口。限额：:free 模型每分钟 20 次、每天 50 次；累计购买满 10 credits（官方写更高档约从 9 credits 起生效）后每天 1,000 次。只传工具定义，模型只返回一条 tool call，不会执行工具，也不适合当聊天模型。截止：官方未公布。若注册或创建 Key 时被要求绑卡、自动充值，请停止。",
+  "claim_steps": [
+    "打开 https://openrouter.ai/scaledown/toolcall:free 确认定价仍为 Free，并阅读该页对「只返回 tool call、不执行工具」的说明",
+    "在 https://openrouter.ai/keys 注册 OpenRouter 账号并创建 API Key；:free 变体官方写不必先购买额度，若流程要求绑卡或打开自动充值，立即停止",
+    "把请求发到 https://openrouter.ai/api/v1/chat/completions ，模型名必须是 scaledown/toolcall:free，请求里要带 tools；不要用去掉 :free 的付费 ID，也不要在 fallback 里加入付费模型",
+    "免费档默认每分钟 20 次、每天 50 次（失败也计数）。不要为提高每日上限去充值，除非你自己决定付费。官方未写截止日，下架或改价以模型页为准"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方模型页",
+      "detail": "确认 scaledown/toolcall:free 仍标价 Free，并看清它只返回一条合规 tool call，不会聊天或执行工具。",
+      "url": "https://openrouter.ai/scaledown/toolcall:free"
+    },
+    {
+      "step": "注册并创建 Key",
+      "detail": "在 OpenRouter 创建 API Key。官方写 :free 变体不必先购买额度。",
+      "url": "https://openrouter.ai/keys",
+      "note": "若出现绑卡或自动充值，不要继续。"
+    },
+    {
+      "step": "按官方接口调用",
+      "detail": "使用 OpenAI 兼容端点，模型字段填 scaledown/toolcall:free，并传入 tools。不要设置付费模型作为 fallback。",
+      "url": "https://openrouter.ai/docs/guides/routing/model-variants/free"
+    },
+    {
+      "step": "注意限速与边界",
+      "detail": "免费模型默认 20 RPM / 50 RPD，累计购买满约 10 credits 后每天 1,000 次。不要为提额去充值；用尽即停。",
+      "url": "https://openrouter.ai/docs/limits"
+    }
+  ],
+  "providers": [
+    {
+      "name": "OpenRouter 模型页",
+      "action_url": "https://openrouter.ai/scaledown/toolcall:free"
+    },
+    {
+      "name": "OpenRouter 创建 Key",
+      "action_url": "https://openrouter.ai/keys"
+    },
+    {
+      "name": "ScaleDown 文档",
+      "action_url": "https://docs.scaledown.ai/introduction"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "ScaleDown Toolcall (free)",
+      "action_url": "https://openrouter.ai/scaledown/toolcall:free"
+    }
+  ],
+  "scenes": [
+    "api",
+    "agent"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方 :free 入口可自助注册并创建 Key，不必先充值；登录/注册需要本人在场，本轮不能代填凭据，也未代注册。不要为提额去绑卡或打开自动充值。",
+    "at": "2026-12-02T00:15:23+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T00:15:23+08:00"
+}

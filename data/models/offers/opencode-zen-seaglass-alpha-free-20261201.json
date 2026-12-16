@@ -1,0 +1,79 @@
+{
+  "id": "opencode-zen-seaglass-alpha-free-20261201",
+  "title": "OpenCode Zen：匿名推理模型 Seaglass Alpha Free 限时 $0（1M 上下文）",
+  "platform": "OpenCode",
+  "product": "Seaglass Alpha Free",
+  "model": "seaglass-alpha-free",
+  "type": "限时",
+  "deadline": null,
+  "url": "https://opencode.ai/docs/console/models/",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验 OpenCode 官方文档 https://opencode.ai/docs/console/models/ 与官方模型目录 https://opencode.ai/zen/v1/models 。文档写明该模型限时免费、免费期内会保留数据并用于改进模型；目录 API 中输入/输出/缓存读价格均为 0，上下文 1048576、最大输出 131072，release_date 为 2026-11-26。",
+  "summary": "OpenCode 官方文档与 zen/v1/models 目录本轮核验：Seaglass Alpha Free（模型 ID seaglass-alpha-free，在客户端里也可写 opencode/seaglass-alpha-free）仍在免费名单，定价页输入/输出/缓存读均为 Free，目录 API 价格为 0。这是隐身推理模型，约 1M 上下文、单次最多约 131K 输出，支持工具调用，推理强度可选 minimal 到 max，仅文本输入输出。官方原文：限时免费，团队用这段时间收集反馈并改进模型；隐私条款写「During its free period, collected data is retained and used to improve the model」，不要提交机密代码或个人数据。官方同时写明免费档聊天模型须在 OpenCode 客户端内使用，其他客户端（即使有 Console API Key）应改用付费模型或 Go，否则可能 403。不要为这条免费模型去控制台加账单、充值或打开自动充值。官方未公布截止日期，也未在 Free models 一节公布每日请求上限。文档端点表里仍能看到 Tidepool Alpha Free，但本轮官方模型目录 API 已无该 ID，故不把 Tidepool 当作当前可调用的免费入口。",
+  "free_terms": "入口：https://opencode.ai/docs/console/models/ 。安装官方 OpenCode 客户端并登录，在会话里用 /connect 选择 OpenCode，不要去加信用卡或充值；再用 /models 选 Seaglass Alpha Free（seaglass-alpha-free）。也可按文档使用 https://opencode.ai/inference/openai/v1/chat/completions ，但官方写明免费档聊天模型要求在 OpenCode 客户端内使用。限额：官方未公布每日次数；输入输出缓存读均为 $0。门槛：OpenCode 账号，官方未要求为该免费模型绑卡。截止：官方只写 limited time，未给日期，可能随时下架。免费期内数据会保留并用于改进模型。",
+  "claim_steps": [
+    "打开 https://opencode.ai/docs/console/models/ 确认定价表里 Seaglass Alpha Free 仍为 Free，并阅读「免费期内会保留数据并用于改进模型」以及「免费档聊天模型须在 OpenCode 客户端使用」",
+    "从 https://opencode.ai/ 安装官方 OpenCode 客户端并登录。若控制台或 /connect 要求填写账单、绑卡或充值，先尝试只登录后在 /models 里选免费模型；仍被强制付费则停止，不要为这条免费模型去加卡或充值",
+    "在客户端会话里运行 /models，选择 Seaglass Alpha Free（模型 ID seaglass-alpha-free，配置里可写 opencode/seaglass-alpha-free）",
+    "不要把机密代码或个人数据发给该模型。官方未公布截止日，下架或以文档/目录为准；不要在其他 IDE 里把它当通用免费 API 用"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方文档与目录",
+      "detail": "确认 Seaglass Alpha Free 在定价表仍为 Free，并阅读限时、数据留存和「免费档须用 OpenCode 客户端」的说明。",
+      "url": "https://opencode.ai/docs/console/models/"
+    },
+    {
+      "step": "安装并登录客户端",
+      "detail": "从官网安装 OpenCode 并登录。先不要充值；若只为使用免费模型却被要求绑卡，请停止。",
+      "url": "https://opencode.ai/"
+    },
+    {
+      "step": "选用本模型",
+      "detail": "在客户端运行 /models，选择 Seaglass Alpha Free（seaglass-alpha-free）。配置格式为 opencode/seaglass-alpha-free。",
+      "url": "https://opencode.ai/docs/console/models/"
+    },
+    {
+      "step": "注意数据与范围",
+      "detail": "免费期内数据会保留并用于改进模型。不要提交机密内容。官方未写截止日，也不要把该模型接到其他客户端当通用 API。"
+    }
+  ],
+  "providers": [
+    {
+      "name": "OpenCode 官方模型文档",
+      "action_url": "https://opencode.ai/docs/console/models/"
+    },
+    {
+      "name": "OpenCode 控制台/下载",
+      "action_url": "https://opencode.ai/"
+    }
+  ],
+  "agents": [
+    {
+      "name": "OpenCode",
+      "action_url": "https://opencode.ai/"
+    }
+  ],
+  "models": [
+    {
+      "name": "Seaglass Alpha Free",
+      "action_url": "https://opencode.ai/docs/console/models/"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_client",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方免费档在 OpenCode 客户端内选用，登录需要本人在场，本轮不能代注册或代登录，也未要求绑卡或充值。",
+    "at": "2026-12-02T00:15:23+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T00:15:23+08:00"
+}

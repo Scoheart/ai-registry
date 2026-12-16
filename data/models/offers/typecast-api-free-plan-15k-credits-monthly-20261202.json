@@ -1,0 +1,87 @@
+{
+  "id": "typecast-api-free-plan-15k-credits-monthly-20261202",
+  "title": "Typecast API：Free 档每月 1.5 万 credits TTS，官方写无需支付信息",
+  "platform": "Typecast",
+  "product": "Typecast TTS API",
+  "model": "ssfm-v31 / ssfm-v30 / ssfm-v21（voice_id 以 GET /v3/voices 为准）",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://typecast.ai/pricing/api/",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验 Typecast 官方 API 定价页 https://typecast.ai/pricing/api/ 、官方文档 https://typecast.ai/docs/llms.txt 与快速入门 https://typecast.ai/docs/quickstart.md。API 套餐与 Studio 网页套餐分开订阅，不要把网页免费档当成 API 额度。",
+  "summary": "Typecast（Neosapience）官方 API 定价页列出独立于 Studio 网页的 API 套餐：Free 档 $0/月，每月 1.5 万 credits，并发 2。页脚写明「*No payment info required」。官方同时写明：免费档生成的音频不能商用，且必须按归因指南标注。官方计费为 1 credit 对应 1 个字符。可直接调用：在 https://studio.typecast.ai/developers/api 开通 Free API 计划并取得自动发放的 Key；GET https://api.typecast.ai/v3/voices?model=ssfm-v31 检索音色，POST https://api.typecast.ai/v1/text-to-speech 合成，请求头均为 X-API-KEY。官方模型 id 包括 ssfm-v31、ssfm-v30、ssfm-v21。付费档超额会按固定增量自动计费，本条不要去开通 Lite/Plus。官方未公布该免费档结束日期。",
+  "free_terms": "入口：https://typecast.ai/pricing/api/ 。官方 API Free 档 $0/月，每月 1.5 万 credits（1 credit=1 字符），并发 2，页脚写无需支付信息。免费档输出不能商用，必须按官方归因指南标注。调用 GET https://api.typecast.ai/v3/voices 与 POST https://api.typecast.ai/v1/text-to-speech ，请求头 X-API-KEY，模型如 ssfm-v31。这是 API 套餐，不是 Studio 网页套餐。截止：官方未公布。若开通时被要求绑卡或订阅付费 API 计划，请停止。",
+  "claim_steps": [
+    "打开 https://typecast.ai/pricing/api/ ，核对 API Free 档仍为 $0/月、每月 1.5 万 credits、并发 2，页脚仍写 No payment info required，并读清「不能商用、必须归因」",
+    "在 https://studio.typecast.ai/developers/api 开通 Free API 计划并确认自动发放的 API Key。官方写无需支付信息；若流程要求绑卡或订阅 Lite/Plus，立即停止",
+    "先 GET https://api.typecast.ai/v3/voices?model=ssfm-v31 取 voice_id，再 POST https://api.typecast.ai/v1/text-to-speech ，请求头 X-API-KEY，JSON 含 voice_id、text、model（如 ssfm-v31）。不要把 Studio 网页套餐的 Key 或已退役的 Starter Key 拿来用",
+    "免费额度用尽即停。免费档输出仅限非商用并须归因。不要为继续调用去开通会自动追加计费的付费 API 计划。改价以 API 定价页为准"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方 API 定价页",
+      "detail": "确认是 API 套餐而非 Studio 网页套餐；Free 仍为 $0、1.5 万 credits，无需支付信息，且免费档不能商用、必须归因。",
+      "url": "https://typecast.ai/pricing/api/"
+    },
+    {
+      "step": "开通 Free API 并取 Key",
+      "detail": "在 API 控制台开通 Free 计划，使用自动发放的 Key。若要求绑卡或付费订阅，不要继续。",
+      "url": "https://studio.typecast.ai/developers/api",
+      "note": "若出现绑卡或自动订阅，不要继续。"
+    },
+    {
+      "step": "按官方 TTS 接口调用",
+      "detail": "用 X-API-KEY 调用 GET /v3/voices 与 POST /v1/text-to-speech，模型如 ssfm-v31。",
+      "url": "https://typecast.ai/docs/quickstart.md"
+    },
+    {
+      "step": "遵守免费档边界",
+      "detail": "用尽即停；输出不能商用并须归因。不要为超额去开通会自动计费的付费计划。",
+      "url": "https://typecast.ai/pricing/api/"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Typecast API 定价页",
+      "action_url": "https://typecast.ai/pricing/api/"
+    },
+    {
+      "name": "Typecast API 控制台",
+      "action_url": "https://studio.typecast.ai/developers/api"
+    },
+    {
+      "name": "Typecast API 快速入门",
+      "action_url": "https://typecast.ai/docs/quickstart.md"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "ssfm-v31",
+      "action_url": "https://typecast.ai/docs/quickstart.md"
+    },
+    {
+      "name": "ssfm-v30",
+      "action_url": "https://typecast.ai/docs/llms.txt"
+    },
+    {
+      "name": "ssfm-v21",
+      "action_url": "https://typecast.ai/docs/llms.txt"
+    }
+  ],
+  "scenes": [
+    "chat"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方 API Free 档可自助开通，页脚写无需支付信息；登录/注册需要本人在场，本轮不能代填凭据，也未代注册。免费档不能商用并须归因。不要为超额去开通会自动计费的付费计划。",
+    "at": "2026-12-02T02:58:40+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T02:58:40+08:00"
+}

@@ -1,0 +1,79 @@
+{
+  "id": "openrouter-free-models-router-20261111",
+  "title": "OpenRouter「Free Models Router」：model 填 openrouter/free，自动随机路由到当前免费模型",
+  "platform": "OpenRouter",
+  "product": "Free Models Router",
+  "model": "openrouter/free",
+  "type": "免费层",
+  "deadline": null,
+  "url": "https://openrouter.ai/openrouter/free",
+  "source": "OpenRouter 官方模型页与 /api/v1/models（2026-11-11 10:05 北京抓取）；OpenRouter 文档 Limits 页",
+  "summary": "OpenRouter 官方的免费模型路由器：请求会被随机分配到站内当前免费的模型，并按请求需要（看图、工具调用、结构化输出等）自动筛选。据 OpenRouter 官方模型页与 models API。输入、输出均 $0；200K 上下文，支持文本+图片输入、工具调用、结构化输出；实际落到哪个免费模型随机且会变。限额：按免费模型规则限速（每分钟、每日请求数有上限，累计购买 credits 达到门槛后每日上限更高）；账户余额为负时免费模型也会报 402。免费模型提供方可能记录提示词；不支持 EU 区内路由。未公布截止日。",
+  "claim_steps": [
+    "登录 openrouter.ai（已有账号）",
+    "在 Settings → Keys 新建或沿用 API Key",
+    "base_url 填 https://openrouter.ai/api/v1，model 填 openrouter/free",
+    "发一次 chat/completions 请求，返回里的 model 字段可看到实际被路由到的模型"
+  ],
+  "claim_guide": [
+    {
+      "step": "打开模型页",
+      "detail": "进入 Free Models Router 页面，确认 model id 为 openrouter/free",
+      "url": "https://openrouter.ai/openrouter/free",
+      "note": "页面上方可点 Try this model 先在 Chat 里试"
+    },
+    {
+      "step": "登录账号",
+      "detail": "用已有 OpenRouter 账号登录（右上角 Sign in）",
+      "url": "https://openrouter.ai/",
+      "note": ""
+    },
+    {
+      "step": "准备 API Key",
+      "detail": "进入 Settings → Keys，点 Create Key 新建，或沿用现有 Key；可在 Key 上设消费上限和过期时间",
+      "url": "https://openrouter.ai/settings/keys",
+      "note": "免费路由不扣费，但上限可防误切到付费模型"
+    },
+    {
+      "step": "配置客户端",
+      "detail": "OpenAI 兼容客户端里 base_url 填 https://openrouter.ai/api/v1，model 填 openrouter/free",
+      "url": "https://openrouter.ai/docs",
+      "note": ""
+    },
+    {
+      "step": "发测试请求",
+      "detail": "调用 /api/v1/chat/completions，看响应里的 model 字段确认实际使用的免费模型",
+      "url": "https://openrouter.ai/docs/api/reference/limits",
+      "note": "Limits 页里有免费模型的每分钟/每日请求说明"
+    }
+  ],
+  "providers": [
+    {
+      "name": "OpenRouter",
+      "action_url": "https://openrouter.ai/openrouter/free"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "openrouter/free",
+      "action_url": "https://openrouter.ai/openrouter/free"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "coding",
+    "agent"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-11T10:20:00+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "success",
+    "note": "已有 OpenRouter 账号，model 填 openrouter/free 即可用账号现有 key 调用",
+    "at": "2026-11-11T10:12:00+08:00"
+  }
+}

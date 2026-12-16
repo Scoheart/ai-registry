@@ -1,0 +1,84 @@
+{
+  "id": "rightnowai-1usd-signup-credit-no-card-20261202",
+  "title": "RightNow AI：新账号 $1 免费额度，官方免绑卡，不过期（按量扣费额度，不是单价免费）",
+  "platform": "RightNow AI",
+  "product": "RightNow Open models API",
+  "model": "以官方目录为准（本轮官方 Quickstart 示例 id 为 glm-5-3；同一工作区余额覆盖官方 Open models 目录，不按模型拆条）",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://www.rightnowai.co/pricing",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验官方定价页 https://www.rightnowai.co/pricing 、官方 Open-model pricing and credits 文档 https://www.rightnowai.co/docs/open-models/pricing （Updated 2026-11-23）、官方 Quickstart https://www.rightnowai.co/docs/open-models/quickstart 、官方 Limits https://www.rightnowai.co/docs/open-models/rate-limits 、官方 Errors https://www.rightnowai.co/docs/open-models/errors 、官方登录页 https://www.rightnowai.co/auth/sign-in ，以及官方博客 https://www.rightnowai.co/blog/open-weight-models-one-api 。不要把用尽后的 $5 起充值、自动充值、按小时的 Reserved / Dedicated GPU 写成新条。本轮未代注册或创建 Key。",
+  "summary": "RightNow AI 提供官方托管的 Open models API，可直接调用，不必自行部署。官方定价页写：$1 free for a new account，以及 No subscription and no per-seat fees。官方文档 Open-model pricing and credits（Updated 2026-11-23）写：A workspace has one balance, and one credit is USD 1. Two things add to it: the free signup credit of USD 1, once per account, which never expires, and top-ups from USD 5, which last one year from purchase. Usage, priced per model, spends it. At zero balance, calls answer 402 and are not billed。同一页表格：Free on signup USD 1, once per account, never expires；No minimum spend: every account can call the open models API；How you pay Card, or USDC 仅适用于充值。官方博客 FAQ：Do I need a card to start? If you have no account yet, the first sign-in creates one, with no card required and $1 in credit。登录页 https://www.rightnowai.co/auth/sign-in 可用 Google、GitHub、passkey 或邮箱登录链接，注册即开户。这是按量扣费额度，不是单价免费：各模型按官方定价页每百万 token 计费（例如 DeepSeek V4.1 Flash 1017 输入 USD 0.15、输出 USD 0.60），从同一笔工作区余额扣除。基址为 https://api.rightnowai.co/v1 ，走 OpenAI 兼容 Chat Completions，也提供 Anthropic 风格 /v1/messages；官方 Quickstart 示例模型 id 为 glm-5-3，实际可用 id 以 GET /v1/models 与官方 Models 页为准，本条为一条伞型，不按模型拆条。请使用 workspace API key。余额用尽返回 402 Payment Required（Credits API 文档写 code: insufficient_credits，并带 topup_url）；单 Key 花费上限返回 402 spend_limit_reached。限速页写：the signup credit does not count 入提额购买；首次充值前每 Key 每分钟 10,000 次，429 带 Retry-After。不要为领取这 $1 或提高限速去绑卡、充值或打开自动充值。官方未公布这条注册赠额活动本身的结束日期；赠额官方写 never expires，以控制台余额为准。",
+  "free_terms": "入口：https://www.rightnowai.co/pricing 。在 https://www.rightnowai.co/auth/sign-in 用 Google、GitHub、passkey 或邮箱登录（官方写 first sign-in creates one, with no card required and $1 in credit），在控制台创建 workspace API key。调用 https://api.rightnowai.co/v1/chat/completions ，模型填官方目录中的 id（Quickstart 示例为 glm-5-3）。这是按量扣费额度，不是单价免费；官方写 $1 每账号一次、不过期。余额用尽返回 402。若注册或创建 Key 时被要求绑卡或打开自动充值，请停止。不要为领取这 $1 或提高限速去充值（官方写注册赠额不计入提额购买）。官方未写活动截止日，余额以控制台为准。",
+  "claim_steps": [
+    "打开 https://www.rightnowai.co/pricing 与 https://www.rightnowai.co/docs/open-models/pricing ，确认仍写 $1 free for a new account / Free on signup USD 1, once per account, never expires，以及官方博客仍写 no card required and $1 in credit",
+    "在 https://www.rightnowai.co/auth/sign-in 登录或注册（官方写第一次登录即开户、免绑卡并获 $1），然后在控制台创建 workspace API key。若流程要求绑卡、充值或打开自动充值，立即停止。不要为领取这 $1 去购买最低 $5 的充值",
+    "把请求发到 https://api.rightnowai.co/v1/chat/completions ，Authorization: Bearer，模型填官方 id（Quickstart 示例 glm-5-3，完整目录以 GET /v1/models 为准）。这是按量扣费额度，不是单价免费",
+    "余额用尽官方返回 402（insufficient_credits / Payment Required）；超限返回 429，按 Retry-After 再试。注册赠额不计入提额购买，首次充值前每 Key 每分钟 10,000 次。不要为继续调用或提高限速去充值或打开自动充值，除非你自己决定付费。赠额官方写不过期，以控制台余额为准"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方定价与额度文档",
+      "detail": "确认仍写新账号 $1 免费额度、每账号一次、不过期。这是按量扣费额度，不是单价免费。",
+      "url": "https://www.rightnowai.co/docs/open-models/pricing"
+    },
+    {
+      "step": "登录并创建 workspace Key",
+      "detail": "官方写第一次登录即开户、免绑卡并获 $1。使用 workspace API key 调用托管模型。",
+      "url": "https://www.rightnowai.co/auth/sign-in",
+      "note": "若出现绑卡或自动充值，不要继续。不要为领取这 $1 或提高限速去购买最低 $5 的充值。"
+    },
+    {
+      "step": "按官方接口调用",
+      "detail": "基址 https://api.rightnowai.co/v1 。Quickstart 示例模型 id 为 glm-5-3；实际 id 以 GET /v1/models 为准。",
+      "url": "https://www.rightnowai.co/docs/open-models/quickstart"
+    },
+    {
+      "step": "注意用尽行为与限速",
+      "detail": "余额为空返回 402；超限返回 429。注册赠额不计入提额购买，首次充值前每 Key 每分钟 10,000 次。不要为继续调用去打开自动充值。",
+      "url": "https://www.rightnowai.co/docs/open-models/errors"
+    }
+  ],
+  "providers": [
+    {
+      "name": "RightNow AI 定价",
+      "action_url": "https://www.rightnowai.co/pricing"
+    },
+    {
+      "name": "RightNow AI 登录/注册",
+      "action_url": "https://www.rightnowai.co/auth/sign-in"
+    },
+    {
+      "name": "RightNow AI 额度文档",
+      "action_url": "https://www.rightnowai.co/docs/open-models/pricing"
+    },
+    {
+      "name": "RightNow AI Quickstart",
+      "action_url": "https://www.rightnowai.co/docs/open-models/quickstart"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "glm-5-3（官方 Quickstart 示例）",
+      "action_url": "https://www.rightnowai.co/docs/open-models/quickstart"
+    }
+  ],
+  "scenes": [
+    "api",
+    "chat"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方写第一次登录即开户、免绑卡并获 $1（每账号一次、不过期），然后自助创建 workspace API key；登录/注册需要本人在场，本轮不能代填凭据，也未代注册。不要为领取这 $1 或提高限速去绑卡、购买最低 $5 的充值或打开自动充值。",
+    "at": "2026-12-02T06:07:00+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T06:07:00+08:00"
+}

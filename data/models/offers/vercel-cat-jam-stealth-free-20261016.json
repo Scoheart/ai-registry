@@ -1,0 +1,88 @@
+{
+  "id": "vercel-cat-jam-stealth-free-20261016",
+  "title": "Vercel AI Gateway：隐身模型 Cat Jam 隐身期免费（stealth/cat-jam，1M 上下文）",
+  "model": "Cat Jam（stealth/cat-jam，隐身推理模型）",
+  "type": "限时",
+  "deadline": null,
+  "url": "https://vercel.com/changelog/cat-jam-is-now-available-in-stealth-for-free-on-ai-gateway",
+  "summary": "Vercel 官方 Changelog（10/15）宣布：隐身编程/Agent 推理模型 Cat Jam 已上线 AI Gateway，隐身期内免费调用，模型名 stealth/cat-jam。模型 ID stealth/cat-jam；需 Vercel 账号与 AI Gateway API Key；无 ZDR；支持函数调用、JSON Schema 结构化输出，推理强度 low/medium/high/xhigh/max，仅文本输入，上下文约 1M；可走 AI SDK、Chat Completions/Responses、Anthropic Messages，或 npx vercel ai-gateway setup 接入 Claude Code、Codex、Cursor、fx 等；注意：无 Zero Data Retention，提示词可能因安全原因被保留；与此前 OpenCode Zen 上的 cat-jam-free 为不同接入渠道。截止：随隐身期结束，未公布具体日期，背后提供方未公开，隐身期结束即可能收费，截止未写死。",
+  "source": "vercel.com/changelog + x.com/@ygqz666/status/2110895508537385214",
+  "collected_at": "2026-10-16T09:45:00+08:00",
+  "expired": false,
+  "source_post_id": "2110895508537385214",
+  "related_post_urls": [
+    "https://x.com/ygqz666/status/2110895508537385214",
+    "https://x.com/KevinWwwrz/status/2110909494901502124"
+  ],
+  "product": "Vercel AI Gateway Cat Jam (stealth)",
+  "providers": [
+    {
+      "name": "Vercel AI Gateway",
+      "action_url": "https://vercel.com/docs/ai-gateway"
+    },
+    {
+      "name": "Changelog 原文",
+      "action_url": "https://vercel.com/changelog/cat-jam-is-now-available-in-stealth-for-free-on-ai-gateway"
+    }
+  ],
+  "agents": [
+    {
+      "name": "Claude Code（经 AI Gateway）",
+      "action_url": "https://vercel.com/docs/ai-gateway/coding-agents/claude-code"
+    },
+    {
+      "name": "fx",
+      "action_url": "https://fx.sh/docs/getting-started/authentication"
+    }
+  ],
+  "models": [
+    {
+      "name": "stealth/cat-jam",
+      "action_url": "https://vercel.com/changelog/cat-jam-is-now-available-in-stealth-for-free-on-ai-gateway"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "platform": "Vercel AI Gateway",
+  "claim_guide": [
+    {
+      "step": "打开注册或登录页",
+      "detail": "打开 Vercel 注册页。若已有 Vercel 账号，直接登录后去 AI Gateway",
+      "url": "https://vercel.com/signup"
+    },
+    {
+      "step": "登录或注册",
+      "detail": "若有 Google 登录可优先使用。2026-11-10 实测：注册/登录过程会发送邮箱验证码，需要到邮箱查收并填回页面后才能继续",
+      "note": "需要邮箱验证码"
+    },
+    {
+      "step": "打开 AI Gateway 密钥页",
+      "detail": "登录后进入 AI Gateway 的 API Keys 页面，点「Create key」或「Create API Key」。官方文档与 2026-11-10 实测一致：创建对话框可以设置过期时间和预算",
+      "url": "https://vercel.com/docs/ai-gateway/authentication-and-byok/api-keys"
+    },
+    {
+      "step": "设置过期与预算",
+      "detail": "过期时间可选 7d、30d、60d、90d、1y 或不过期。预算以美元计，最低 $1，还可选按日/周/月重置或累计不重置。建议选 7 天过期，并设较低预算（例如 $1）。团队还有每月赠送的 AI Gateway 免费额度（实测见到每月 $5，请以账单页当前显示为准）。密钥只显示一次，请立刻保存",
+      "note": "建议 7 天过期 + 较低预算（最低 $1）"
+    },
+    {
+      "step": "选用 Cat Jam",
+      "detail": "在 AI Gateway 确认 Cat Jam 隐身模型仍免费，再按 changelog 或模型页显示的 ID 调用",
+      "url": "https://vercel.com/changelog/cat-jam-is-now-available-in-stealth-for-free-on-ai-gateway"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "用环境变量 AI_GATEWAY_API_KEY（或官方文档指定的变量名）发一条最小请求。同时在密钥列表查看预算消耗是否开始计数"
+    }
+  ],
+  "auto_claim": {
+    "status": "success",
+    "note": "已创建 API key，有效期 7 天至 11/17 23:35，预算 $1，团队每月 $5 额度",
+    "at": "2026-11-10"
+  }
+}

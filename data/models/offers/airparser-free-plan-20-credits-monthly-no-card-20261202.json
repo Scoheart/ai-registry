@@ -1,0 +1,78 @@
+{
+  "id": "airparser-free-plan-20-credits-monthly-no-card-20261202",
+  "title": "Airparser：官方 Free 档每月 20 credits，免绑卡（按件额度，不是单价免费）",
+  "platform": "Airparser",
+  "product": "Airparser Document Parser API (Free plan)",
+  "model": "Airparser document extraction APIs",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://airparser.com/pricing/",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验 Airparser 官方定价页 https://airparser.com/pricing/ 、官方 Public API 文档 https://help.airparser.com/public-api/public-api ，以及官方注册页 https://app.airparser.com/signup 。",
+  "summary": "Airparser 官方定价页 FAQ 本轮核验：在 “Do you offer a free trial?” 下写 “Yes! The free plan includes 20 credits per month — no credit card required. You can test all features, including data export and third-party integrations.” 同一价格表另有一行标 “Trial 20 credits / month All features included 30 days documents retention”。这里的 30 days 是文档留存期，不是试用天数；Starter 付费档同样写 30 days documents retention。FAQ 把该档称为 free plan，并写每月 20 credits、免绑卡；注册页也写 “You'll start on the Free Plan — 20 pages/month, no credit card required.” 按常设月度额度理解。价格表用了 Trial 字样，不要把它写成限期试用结束后没有常设免费档。站点 llms.txt 仍写 “Free trial with 30 credits, no credit card required”；本条以定价页 FAQ 与注册页为准，不要把 30 credits 写成现行额度。官方写 “1 credit = 1 PDF page / 1 email / 1 image / 1 HTML document, etc.” 这是按件额度，不是单价免费。这是官方托管文档抽取 API：基址 https://api.airparser.com ，请求头 X-API-Key；官方示例包括 POST /inboxes/<inbox_id>/upload-sync 与异步 POST /inboxes/<inbox_id>/upload 。未通过鉴权时官方写返回 HTTP 401 Unauthorized。官方未公布额度用尽时的 HTTP 状态，不要臆造 402/429。同一 Free 额度覆盖官方文档解析 API，不要按发票、简历、邮件等类型拆成多条，也不要把 MCP 或 Starter（官方写 $33/month 起）等付费档写成新条。本轮未代注册。",
+  "free_terms": "入口：https://airparser.com/pricing/ 。在 https://app.airparser.com/signup 注册；官方 FAQ 写 The free plan includes 20 credits per month — no credit card required。到账户中取出 API key，把请求发到 https://api.airparser.com ，请求头带 X-API-Key，例如 POST /inboxes/<inbox_id>/upload-sync 。限额：每月 20 credits，1 credit 对应 1 个 PDF 页 / 邮件 / 图片 / HTML 等，按件额度，不是单价免费。官方未公布额度用尽 HTTP 码，用尽即停，不要臆造 402/429。若注册或创建 Key 时被要求绑卡或自动续费，请停止。不要为提额去开通 Starter / Growth / Business / Premium 付费计划，除非你自己决定付费。",
+  "claim_steps": [
+    "打开 https://airparser.com/pricing/ 确认 FAQ 仍写 free plan 每月 20 credits，且 no credit card required",
+    "在 https://app.airparser.com/signup 注册；官方写免绑卡。若流程要求绑卡或自动续费，立即停止",
+    "取出 API key，将文档发到 https://api.airparser.com ，例如 POST /inboxes/<inbox_id>/upload-sync ，请求头带 X-API-Key。不要按文档类型或 MCP 拆成多条",
+    "每月 20 credits 按件扣减，不是单价免费。额度用尽时官方未公布 HTTP 码，用尽即停。不要为提额去开通付费计划，除非你自己决定付费"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方定价页",
+      "detail": "确认 FAQ 仍写 The free plan includes 20 credits per month — no credit card required。价格表该行标为 Trial 20 credits / month，请对照 FAQ 的 free plan 月度额度表述。分清与 Starter $33 起的付费档。",
+      "url": "https://airparser.com/pricing/"
+    },
+    {
+      "step": "注册账户",
+      "detail": "官方写 no credit card required。若出现绑卡或自动续费，不要继续。",
+      "url": "https://app.airparser.com/signup"
+    },
+    {
+      "step": "按官方接口调用",
+      "detail": "基址 https://api.airparser.com 。请求头 X-API-Key。官方示例为 POST /inboxes/<inbox_id>/upload-sync ，也可使用异步 POST /inboxes/<inbox_id>/upload 。同一额度不要按文档类型拆条。",
+      "url": "https://help.airparser.com/public-api/public-api"
+    },
+    {
+      "step": "注意按件额度",
+      "detail": "每月 20 credits，1 credit = 1 PDF 页 / 邮件 / 图片 / HTML 等，按件额度，不是单价免费。未鉴权时官方返回 HTTP 401。额度用尽时官方未公布 HTTP 码，不要臆造 402/429。",
+      "url": "https://help.airparser.com/public-api/public-api"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Airparser 定价页",
+      "action_url": "https://airparser.com/pricing/"
+    },
+    {
+      "name": "Airparser 注册",
+      "action_url": "https://app.airparser.com/signup"
+    },
+    {
+      "name": "Airparser Public API 文档",
+      "action_url": "https://help.airparser.com/public-api/public-api"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Airparser upload-sync（官方 Free 档同一额度）",
+      "action_url": "https://help.airparser.com/public-api/public-api"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方 FAQ 写 free plan 每月 20 credits，且 no credit card required；登录/注册需要本人在场，本轮不能代填凭据，也未代注册。这是按件额度，不是单价免费。不要为提额去开通付费计划。",
+    "at": "2026-12-02T09:00:00+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T09:00:00+08:00"
+}

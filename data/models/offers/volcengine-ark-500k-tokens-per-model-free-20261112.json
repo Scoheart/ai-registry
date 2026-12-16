@@ -1,0 +1,88 @@
+{
+  "id": "volcengine-ark-500k-tokens-per-model-free-20261112",
+  "title": "火山方舟：新用户每个文本模型各送 50 万 Tokens 免费推理额度（可开「安心体验模式」用完即停）",
+  "platform": "火山方舟",
+  "product": "火山方舟 Ark 在线推理",
+  "model": "豆包系列及方舟上架的第三方文本模型（各 50 万 Tokens）",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://ark.volcengine.com/region:cn-beijing/docs/free-inference-quota",
+  "source": "火山方舟官方文档《免费推理额度》《安心体验模式细则说明》与火山引擎福利汇总文档（11/12 00:10 北京抓取）；据 X 上的报道（@jhl880617 11/11 22:21 北京）",
+  "summary": "字节跳动火山引擎旗下的大模型平台火山方舟，给新注册用户发放免费推理试用额度：官方福利文档写明文本模型每个模型各 50 万 Tokens（约 38 万字中文）、图像生成模型每个各 200 张、视频生成模型每个各 200 万 Tokens，不同模型分别计算，所以换一个模型就是另一份 50 万。额度只抵扣按 Token 后付费的在线推理，不能抵扣批量推理、插件、知识库和上下文缓存的存储费用；主账号与子账号共享，基础模型和它的精调模型共享一份。平台另有「安心体验模式」：开启后只消耗赠送额度，用完自动暂停（返回 429），不会产生费用；但该模式只对从未开通过模型服务的账号开放，一旦关闭就不能再开。门槛：需注册火山引擎账号（国内手机号），额度耗尽后继续用或开启安心体验模式都需要完成实名认证；无固定截止日期，以控制台显示为准。",
+  "claim_steps": [
+    "打开火山引擎官网注册并登录，进入火山方舟控制台",
+    "在左侧「开通管理」页面查看各模型的免费推理额度；在模型列表上方的「安心体验模式」横幅点开关开启（或开通模型时勾选）",
+    "在「API Key 管理」创建 API Key",
+    "OpenAI 兼容客户端 base_url 填 https://ark.cn-beijing.volces.com/api/v3，model 填控制台模型列表里的模型 ID（如豆包系列）"
+  ],
+  "claim_guide": [
+    {
+      "step": "注册火山引擎",
+      "detail": "打开火山引擎官网，点右上角注册，用手机号完成注册登录",
+      "url": "https://www.volcengine.com/",
+      "note": "需国内手机号"
+    },
+    {
+      "step": "完成实名认证",
+      "detail": "在账号中心按提示完成个人实名认证",
+      "url": "https://console.volcengine.com/",
+      "note": "开启安心体验模式与后续开通模型都需要"
+    },
+    {
+      "step": "进入方舟开通管理",
+      "detail": "打开火山方舟控制台，左侧菜单点「开通管理」，在模型列表的「免费推理额度」列查看每个模型的剩余额度",
+      "url": "https://console.volcengine.com/ark/",
+      "note": ""
+    },
+    {
+      "step": "开启安心体验模式",
+      "detail": "在开通管理页模型列表上方的「安心体验模式」横幅里点开关开启，或在开通模型时勾选",
+      "url": "https://ark.volcengine.com/region:cn-beijing/docs/free-tokens-only-mode",
+      "note": "只有从未开通过模型服务的账号能开，关闭后不能再开"
+    },
+    {
+      "step": "创建 API Key",
+      "detail": "左侧菜单进入「API Key 管理」，点创建 API Key 并保存",
+      "url": "https://console.volcengine.com/ark/",
+      "note": ""
+    },
+    {
+      "step": "配置客户端",
+      "detail": "OpenAI 兼容客户端 base_url 填 https://ark.cn-beijing.volces.com/api/v3，model 填开通管理里对应模型的 ID",
+      "url": "https://console.volcengine.com/ark/",
+      "note": "额度用完会返回 429 SetLimitExceeded"
+    }
+  ],
+  "providers": [
+    {
+      "name": "火山方舟",
+      "action_url": "https://console.volcengine.com/ark/"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "豆包系列等方舟文本模型",
+      "action_url": "https://console.volcengine.com/ark/"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "coding"
+  ],
+  "barriers": [
+    "need_key",
+    "new_user_only",
+    "need_phone",
+    "need_realname",
+    "cn_account"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-12T00:15:00+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "火山引擎注册需国内手机号短信验证，开启安心体验模式需实名认证，只能你本人操作",
+    "at": "2026-11-12 00:15 北京"
+  }
+}

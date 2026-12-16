@@ -1,0 +1,54 @@
+{
+  "collected_at": "2026-11-11T01:15:00+08:00",
+  "expired": false,
+  "auto_claim": null,
+  "agents": [],
+  "models": [],
+  "deadline": "",
+  "id": "bytez-free-plan-1usd-every-4weeks-20261111",
+  "title": "Bytez：免费计划每 4 周赠送 $1 额度（限 7B 及以下开源模型，同时 1 路请求）",
+  "url": "https://docs.bytez.com/model-api/docs/billing",
+  "summary": "据 Bytez 官方 Billing 文档核实：Free 计划为 $0/月，提供 $1 免费额度，每 4 周刷新，额度会在 4 周后过期。也提供统一接口访问闭源厂商，但会消耗额度；OpenAI 兼容地址为。限额：$1 额度每 4 周发放并在 4 周后过期，开源模型上限 7B、同时 1 路请求；免费计划可在其 Serverless GPU 上运行不超过 7B 参数的开源模型，开源模型同时只能 1 路请求。门槛：注册即可。截止：按滚动 4 周规则，无统一日历截止日。",
+  "claim_steps": [
+    "打开 https://bytez.com 注册并选择 Free 计划",
+    "在 API 控制台创建密钥，自行妥善保存",
+    "把客户端 base_url 设为 https://api.bytez.com/models/v2/openai/v1，只调用不超过 7B 的开源模型以免额外消耗",
+    "注意 $1 额度 4 周后过期，同时只能跑 1 个开源模型请求"
+  ],
+  "platform": "Bytez",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "阅读 https://docs.bytez.com/model-api/docs/billing，再从 https://bytez.com 注册 Free 计划",
+      "url": "https://docs.bytez.com/model-api/docs/billing"
+    },
+    {
+      "step": "创建 Key 并调用",
+      "detail": "OpenAI 兼容 base_url 为 https://api.bytez.com/models/v2/openai/v1。免费计划只能跑不超过 7B 的开源模型，同时 1 路请求"
+    },
+    {
+      "step": "确认额度",
+      "detail": "每 4 周 $1，额度 4 周后过期。闭源模型会按厂商价格加 2% 平台费扣额度，免费试用时建议只跑开源小模型"
+    }
+  ],
+  "model": "开源模型（≤7B，以目录为准）",
+  "type": "API",
+  "source": "https://docs.bytez.com/model-api/docs/billing",
+  "product": "Bytez Free plan $1 / 4 weeks",
+  "providers": [
+    {
+      "name": "Bytez Billing",
+      "action_url": "https://docs.bytez.com/model-api/docs/billing"
+    },
+    {
+      "name": "Bytez 官网",
+      "action_url": "https://bytez.com"
+    }
+  ],
+  "scenes": [
+    "chat"
+  ],
+  "barriers": [
+    "need_key"
+  ]
+}

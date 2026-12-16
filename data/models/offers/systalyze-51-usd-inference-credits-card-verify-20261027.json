@@ -1,0 +1,59 @@
+{
+  "id": "systalyze-51-usd-inference-credits-card-verify-20261027",
+  "title": "Systalyze 高速推理 API：注册验卡送 $51 额度（可跑 DeepSeek V4.1 Flash / Kimi-K3 / GLM-5.3）",
+  "model": "DeepSeek-V4.1-Flash、Kimi-K3、GLM-5.3",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://x.com/linkeverythingy/status/2114773769646694724",
+  "summary": "Systalyze 是做高速推理的平台，提供兼容 OpenAI 的托管 API。建议关掉 Auto top-up 自动充值、别改账户等级；官方未公布，以控制台为准；X 和 linux.do、NodeLoc 上多人反馈：邮箱注册并绑卡验证后余额到账约 $51，可调 DeepSeek V4.1 Flash、Kimi-K3、GLM-5.3；官网没写这笔额度，属于社区实测，可能随时收紧。",
+  "source": "X @linkeverythingy；社区 https://linux.do/t/topic/3078019 ；官网 https://www.systalyze.com/solution",
+  "collected_at": "2026-10-27T01:45:00+08:00",
+  "expired": false,
+  "source_post_id": "2114773769646694724",
+  "post_time_bj": "2026-10-27T01:38:51+08:00",
+  "product": "Systalyze",
+  "providers": [
+    {
+      "name": "Systalyze",
+      "action_url": "https://console.systalyze.com"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key",
+    "deposit_hold"
+  ],
+  "platform": "Systalyze",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "打开该平台的官网、控制台或文档中给出的注册页。可用的官方入口包括：Systalyze：https://console.systalyze.com。注册/登录入口：https://console.systalyze.com/",
+      "url": "https://console.systalyze.com"
+    },
+    {
+      "step": "登录或注册",
+      "detail": "先完成注册（优先 Google，其次邮箱）。该优惠通常还要绑定付款方式才能激活免费额度或 API。是否绑卡请你自己决定。绑卡前看清是否会自动扣费",
+      "url": "https://console.systalyze.com"
+    },
+    {
+      "step": "领取额度或创建 API Key",
+      "detail": "如何领取：打开 console.systalyze.com 用邮箱注册 → 按提示绑一张卡做验证（社区说不扣钱，0 余额卡也能过）→ 余额显示约 $51 → 在控制台建 API Key，按 OpenAI 兼容格式改 base URL 调用。建议关掉 Auto top-up 自动充值、别改账户等级。官方未公布，以控制台为准。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+    },
+    {
+      "step": "建议的密钥设置",
+      "detail": "能设过期时间就选大约一周，能设额度上限就设较低上限。若页面只有「永久」或没有限额选项，按实际界面创建，并尽快把密钥放到安全的地方，而不是聊天记录里"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "回到控制台查看免费额度、余额、模型列表或订单/密钥列表，确认对应项目已经出现。如果是 API，把密钥放到环境变量里，按官方文档发一条最小请求。能正常返回即表示领取成功"
+    }
+  ],
+  "claim_steps": [
+    "打开 console.systalyze.com 用邮箱注册 → 按提示绑一张卡做验证（社区说不扣钱，0 余额卡也能过）→ 余额显示约 $51 → 在控制台建 API Key，按 OpenAI 兼容格式改 base URL 调用。"
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "speechflow-asr-free-plan-monthly-20261202",
+  "title": "SpeechFlow：Free 档每月 0.5 小时 ASR API 转写，官方写免绑卡",
+  "platform": "SpeechFlow",
+  "product": "SpeechFlow ASR API",
+  "model": "SpeechFlow ASR（官方 14 种语言；文档示例 lang=en，完整语言代码见 https://docs.speechflow.io/#/?id=ap-lang-list）",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://speechflow.io/pricing",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验 SpeechFlow 官方定价页 https://speechflow.io/pricing 与官网 https://speechflow.io/ 上的调用示例。官方 Free 档写明「No credit card required to sign up」，API 转写额度为每月 0.5 小时；定价页页首另有「Get started with up to 5 free hours per month」，与 Free 档表格不一致，本条以表格为准，不按 5 小时收录。",
+  "summary": "SpeechFlow（Bluepulse Inc.）是托管语音转写 ASR API。官方定价页 Free 档写明：每月 10 分钟在线转写、每月 0.5 小时 API 转写，14 种语言全部可用，带时间轴对齐，并发 1 个音频文件，注册「No credit card required to sign up」。页首营销句是「Get started with up to 5 free hours per month / No credit card required」，与 Free 档表格的 0.5 小时 API + 10 分钟在线并不相符，本条只按表格收录，不要把 5 小时当成 API 额度。官网给出可直接调用的接口：先 POST https://api.speechflow.io/asr/file/v1/create（远程文件用 remotePath，本地文件用 multipart file），请求头 keyId 与 keySecret，查询参数或表单里带 lang；再 GET https://api.speechflow.io/asr/file/v1/query?taskId=… 取结果。语言代码以官方文档 https://docs.speechflow.io/#/?id=ap-lang-list 为准，官网示例为 en。付费 On Demand 档是每秒 $0.0002、并发 10，是另一条付费方案，不要为用完免费额度去开通。官方未写 Free 档用尽后的状态码；因官方写免绑卡，未绑卡时不应被扣费。官方未公布 Free 档结束日期。",
+  "free_terms": "入口：https://speechflow.io/pricing 。官方 Free 档：每月 0.5 小时 API 转写 + 每月 10 分钟在线转写，14 种语言，时间轴对齐，并发 1 个文件；注册「No credit card required to sign up」。调用 https://api.speechflow.io/asr/file/v1/create 与 /asr/file/v1/query，请求头 keyId、keySecret，语言代码按官方文档（示例 lang=en）。页首「up to 5 free hours per month」与表格不符，不要按 5 小时理解。On Demand 每秒 $0.0002 是付费档，不是本条免费条件。截止：官方未公布。若注册时被要求绑卡或开通 On Demand，请停止。",
+  "claim_steps": [
+    "打开 https://speechflow.io/pricing ，核对 Free 档仍为每月 0.5 小时 API 转写、10 分钟在线转写，并仍写「No credit card required to sign up」；不要把页首「up to 5 free hours」当成 API 额度",
+    "通过定价页或官网的 Try Free 注册 SpeechFlow 账号。官方写免绑卡；若流程要求绑卡、预授权或开通 On Demand，立即停止",
+    "在控制台复制 API KEY ID 和 API KEY SECRET。先 POST https://api.speechflow.io/asr/file/v1/create ，请求头带 keyId 与 keySecret，并按 https://docs.speechflow.io/#/?id=ap-lang-list 填写 lang（官网示例为 en）；再用返回的 taskId 调用 GET https://api.speechflow.io/asr/file/v1/query?taskId=… 取转写结果",
+    "免费额度用尽即停，不要为继续调用去开通每秒 $0.0002 的 On Demand。官方未写截止日，改价以定价页为准"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方定价页",
+      "detail": "确认 Free 档仍是每月 0.5 小时 API 转写、免绑卡。页首「最多 5 小时」与表格不符，以表格为准。",
+      "url": "https://speechflow.io/pricing"
+    },
+    {
+      "step": "免绑卡注册并取密钥",
+      "detail": "用 Try Free 注册后，在控制台复制 API KEY ID 与 API KEY SECRET。若要求绑卡或开通 On Demand，不要继续。",
+      "url": "https://speechflow.io/"
+    },
+    {
+      "step": "按官方 ASR 接口调用",
+      "detail": "POST /asr/file/v1/create 创建任务，GET /asr/file/v1/query 查询结果。语言代码以官方文档为准，示例为 en。",
+      "url": "https://docs.speechflow.io/#/?id=ap-lang-list"
+    },
+    {
+      "step": "用尽即停",
+      "detail": "Free 档每月 0.5 小时 API、并发 1。不要为超额去开通 On Demand。改价以定价页为准。",
+      "url": "https://speechflow.io/pricing"
+    }
+  ],
+  "providers": [
+    {
+      "name": "SpeechFlow 定价页",
+      "action_url": "https://speechflow.io/pricing"
+    },
+    {
+      "name": "SpeechFlow 官网",
+      "action_url": "https://speechflow.io/"
+    },
+    {
+      "name": "SpeechFlow 语言代码文档",
+      "action_url": "https://docs.speechflow.io/#/?id=ap-lang-list"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "SpeechFlow ASR",
+      "action_url": "https://speechflow.io/pricing"
+    }
+  ],
+  "scenes": [
+    "chat"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方 Free 档可自助注册，定价页写免绑卡；登录/注册需要本人在场，本轮不能代填凭据，也未代注册。不要为超额去开通 On Demand 或绑卡。",
+    "at": "2026-12-02T02:50:15+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T02:50:15+08:00"
+}

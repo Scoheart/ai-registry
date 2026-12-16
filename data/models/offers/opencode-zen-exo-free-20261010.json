@@ -1,0 +1,68 @@
+{
+  "id": "opencode-zen-exo-free-20261010",
+  "title": "OpenCode Zen：Exo Free 限时免费推理模型（约 1M 上下文，$0）",
+  "model": "Exo Free",
+  "type": "限时",
+  "deadline": null,
+  "url": "https://x.com/orangercat/status/2108685425040650278",
+  "summary": "OpenCode Zen 文档与模型列表已上架 Exo Free（model id。注意：免费期内请求可能被用于改进模型，不适合公司代码/客户数据。OpenCode Zen 限时免费；OpenCode Zen 文档与模型列表已上架 Exo Free（model id：exo-free）：输入/输出/缓存读均为 $0，约 100 万 token 上下文，支持图片与工具调用，推理力度固定为 high；社区帖称约 10 月 6 日上线，结束时间未公布；用法：登录 OpenCode Zen 拿 API Key，在 OpenCode 里 /models 选 Exo Free，或配置 opencode/exo-free；也可直调。截止：无公布截止日期。",
+  "source": "orangercat",
+  "collected_at": "2026-10-10T06:44:25+08:00",
+  "expired": false,
+  "source_post_id": "2108685425040650278",
+  "product": "OpenCode Zen · Exo Free (opencode/exo-free)",
+  "providers": [
+    {
+      "name": "OpenCode Zen",
+      "action_url": "https://opencode.ai/zen"
+    }
+  ],
+  "agents": [
+    {
+      "name": "OpenCode",
+      "action_url": "https://opencode.ai/"
+    }
+  ],
+  "models": [
+    {
+      "name": "Exo Free (exo-free)",
+      "action_url": "https://opencode.ai/docs/zen/"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key",
+    "need_client"
+  ],
+  "platform": "OpenCode",
+  "claim_guide": [
+    {
+      "step": "打开官方文档或下载页",
+      "detail": "这类免费模型主要在 OpenCode 客户端（含 Zen / 部分 Go）里使用，通常不能当成通用 API 接到任意其他工具。可用的官方入口包括：OpenCode Zen：https://opencode.ai/zen。注册/登录入口：https://opencode.ai/",
+      "url": "https://opencode.ai/zen"
+    },
+    {
+      "step": "安装并启动客户端",
+      "detail": "从官网安装 OpenCode，或按条目写明的方式安装（例如 npm i -g opencode-ai，或以官网安装脚本为准）。只使用官方来源。安装后在终端运行 opencode，或打开对应图形/桌面入口"
+    },
+    {
+      "step": "连接 Zen 或登录（按该模型要求）",
+      "detail": "若条目要求 /connect 并粘贴 Console API Key，再到 OpenCode 控制台查看如何取得 Key（有 Google 登录则优先）。若条目写明无需充值、在 /models 里直接选免费模型，就先尝试直接选择，不要额外充值。控制台 Key 的具体登录方式以官方 Zen 文档为准",
+      "url": "https://opencode.ai/docs/zen/"
+    },
+    {
+      "step": "选用本条目的免费模型",
+      "detail": "OpenCode Zen 限时免费"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "在 OpenCode 会话里对所选免费模型发一条短消息，能正常回复即成功。若只在别的 IDE 里填同一个名字，可能会无法使用（有的条目写明免费档只能在 OpenCode 客户端用）"
+    }
+  ],
+  "claim_steps": [
+    "接口地址 https://opencode.ai/zen/v1/chat/completions"
+  ]
+}

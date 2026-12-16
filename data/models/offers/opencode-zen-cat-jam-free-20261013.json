@@ -1,0 +1,69 @@
+{
+  "id": "opencode-zen-cat-jam-free-20261013",
+  "title": "OpenCode Zen：新隐身模型 Cat Jam Free（cat-jam-free）限时免费",
+  "model": "Cat Jam Free（cat-jam-free，隐身模型，提供方未公开）",
+  "type": "限时",
+  "deadline": null,
+  "url": "https://x.com/FOMAnews/status/2109894568548196781",
+  "summary": "OpenCode Zen 新上架隐身模型 Cat Jam Free（model id。用法：登录 OpenCode Zen 拿 API Key，在 OpenCode 里 /models 选 Cat Jam Free，或用 OpenAI 兼容端点 https://opencode.ai/inference/v1/chat/completions 调 cat-jam-free。OpenCode Zen 限时免费；OpenCode Zen 新上架隐身模型 Cat Jam Free（model id：cat-jam-free），已出现在公开的 /v1/models 列表和官方 Zen 文档里，输入/输出/缓存读均标为免费；官方说明：限时免费，团队借这段时间收集反馈改进模型，背后提供方未公开，结束时间未公布。注意：免费期内请求数据可能被用于改进模型，别喂公司代码或客户数据。官方未公布截止时间。",
+  "source": "x @FOMAnews",
+  "collected_at": "2026-10-13T14:55:00+08:00",
+  "expired": false,
+  "source_post_id": "2109894568548196781",
+  "product": "OpenCode Zen · Cat Jam Free (opencode/cat-jam-free)",
+  "providers": [
+    {
+      "name": "OpenCode Zen",
+      "action_url": "https://opencode.ai/zen"
+    }
+  ],
+  "agents": [
+    {
+      "name": "OpenCode",
+      "action_url": "https://opencode.ai/download"
+    }
+  ],
+  "models": [
+    {
+      "name": "Cat Jam Free 文档与定价（OpenCode Zen Docs）",
+      "action_url": "https://opencode.ai/docs/zen/"
+    },
+    {
+      "name": "Zen 公开模型列表（/v1/models）",
+      "action_url": "https://opencode.ai/zen/v1/models"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key",
+    "need_client"
+  ],
+  "platform": "OpenCode",
+  "claim_guide": [
+    {
+      "step": "打开官方文档或下载页",
+      "detail": "这类免费模型主要在 OpenCode 客户端（含 Zen / 部分 Go）里使用，通常不能当成通用 API 接到任意其他工具。可用的官方入口包括：OpenCode Zen：https://opencode.ai/zen。注册/登录入口：https://opencode.ai/",
+      "url": "https://opencode.ai/zen"
+    },
+    {
+      "step": "安装并启动客户端",
+      "detail": "从官网安装 OpenCode，或按条目写明的方式安装（例如 npm i -g opencode-ai，或以官网安装脚本为准）。只使用官方来源。安装后在终端运行 opencode，或打开对应图形/桌面入口"
+    },
+    {
+      "step": "连接 Zen 或登录（按该模型要求）",
+      "detail": "若条目要求 /connect 并粘贴 Console API Key，再到 OpenCode 控制台查看如何取得 Key（有 Google 登录则优先）。若条目写明无需充值、在 /models 里直接选免费模型，就先尝试直接选择，不要额外充值。控制台 Key 的具体登录方式以官方 Zen 文档为准",
+      "url": "https://opencode.ai/docs/zen/"
+    },
+    {
+      "step": "选用本条目的免费模型",
+      "detail": "OpenCode Zen 限时免费"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "在 OpenCode 会话里对所选免费模型发一条短消息，能正常回复即成功。若只在别的 IDE 里填同一个名字，可能会无法使用（有的条目写明免费档只能在 OpenCode 客户端用）"
+    }
+  ]
+}

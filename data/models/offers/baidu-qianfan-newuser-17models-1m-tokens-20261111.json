@@ -1,0 +1,62 @@
+{
+  "id": "baidu-qianfan-newuser-17models-1m-tokens-20261111",
+  "title": "百度千帆新用户：指定预置模型各 100 万 Token（3 个月，以控制台为准）",
+  "deadline": "",
+  "url": "https://cloud.baidu.com/doc/qianfan/s/Imi2rpirg",
+  "summary": "据百度智能云官方「新用户免费额度」文档核实（页面仍在线，标注更新时间 2025-11-17）：首次开通并同意用户协议后，系统自动发放指定预置模型各 100 万 Tokens，有效期 3 个月，仅抵扣在线推理。务必以控制台当前发放结果为准；文档当时列出 17 个服务；模型清单较旧，实际可领模型必须以 2026 年控制台显示为准。限额：文档口径为 17 个指定预置模型各 100 万 Tokens、3 个月有效，仅在线推理、各模型独立。门槛：百度智能云账号（国内通常需实名）。截止：官方未写领取截止日。",
+  "claim_steps": [
+    "打开官方文档 https://cloud.baidu.com/doc/qianfan/s/Imi2rpirg 了解规则",
+    "登录百度智能云千帆并同意用户协议，等待自动发放",
+    "在模型广场详情页核对仍显示「免费额度」的模型再调用",
+    "只用于在线推理；文档模型表更新于 2025-11-17，以控制台为准",
+    "登录百度智能云千帆大模型平台并同意用户协议，系统自动发放"
+  ],
+  "collected_at": "2026-11-11T00:40:00+08:00",
+  "expired": false,
+  "auto_claim": null,
+  "platform": "百度智能云",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "先打开百度智能云官方文档「新用户免费额度」核对最新规则与模型表：https://cloud.baidu.com/doc/qianfan/s/Imi2rpirg。该页标注更新时间为 2025-11-17，模型清单可能已变化，必须以控制台当时显示为准",
+      "url": "https://cloud.baidu.com/doc/qianfan/s/Imi2rpirg"
+    },
+    {
+      "step": "登录并开通千帆",
+      "detail": "使用百度智能云账号登录千帆大模型平台，阅读并同意用户协议。官方写明自 2025-10-24 0 点起，同意协议后系统将自动开通并发放新用户免费 Tokens",
+      "url": "https://console.bce.baidu.com/"
+    },
+    {
+      "step": "在模型广场核对到账",
+      "detail": "进入控制台模型广场，打开模型版本详情页，查看计费方式是否为「免费额度」，以及剩余量与剩余可用时间。不要把文档里的旧模型 ID 直接写进生产代码，只调用控制台仍显示免费额度的预置模型"
+    },
+    {
+      "step": "按官方 API 调用",
+      "detail": "仅用于预置模型的在线推理，不能抵扣批量推理。各模型额度独立，不能跨模型共用。创建 API Key 后按千帆当前文档调用。额度用尽后按账号已开通的付费规则计费，调用前确认不会意外转到后付费"
+    },
+    {
+      "step": "确认额度与有效期",
+      "detail": "官方表（2025-11-17）列出 17 个指定服务各 100 万 Tokens、有效期 3 个月，包括 ERNIE-4.5-Turbo 系列、ERNIE-X1-Turbo、DeepSeek-R1/V3.1、Kimi-K2-Instruct、Qwen3 与 Qwen3-Coder、bge-large 等。这是文档当时口径，2026 年控制台可能已替换更新版本，一切以控制台为准"
+    }
+  ],
+  "model": "千帆指定预置模型（文档曾列 17 个，以控制台为准）",
+  "type": "API",
+  "source": "https://cloud.baidu.com/doc/qianfan/s/Imi2rpirg",
+  "product": "百度千帆新用户免费 Tokens",
+  "providers": [
+    {
+      "name": "千帆新用户免费额度文档",
+      "action_url": "https://cloud.baidu.com/doc/qianfan/s/Imi2rpirg"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "chat",
+    "coding"
+  ],
+  "barriers": [
+    "need_key",
+    "cn_account"
+  ]
+}

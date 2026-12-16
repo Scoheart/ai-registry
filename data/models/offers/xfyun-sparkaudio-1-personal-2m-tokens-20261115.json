@@ -1,0 +1,74 @@
+{
+  "id": "xfyun-sparkaudio-1-personal-2m-tokens-20261115",
+  "title": "讯飞开放平台：SparkAudio 1.0 语音大模型 API，个人实名免费领 200 万 tokens（1 年有效）",
+  "platform": "讯飞",
+  "product": "讯飞开放平台 SparkAudio 1.0",
+  "model": "Spark-Audio-1.0",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://www.xfyun.cn/doc/spark/spark_audio.html",
+  "source": "涛哥 AI 工作站「免费 AI 额度日报 11/14」与 AI 潮汐（2026-11-12）转述讯飞官方价目页；官方 API 文档 xfyun.cn/doc/spark/spark_audio.html",
+  "summary": "据涛哥 AI 工作站与 AI 潮汐转述讯飞开放平台价目页，讯飞 11 月 12 日把语音基座大模型 SparkAudio 1.0 开放成 API：完成个人实名认证可免费领 200 万 tokens，1 路并发，领取起 1 年有效；企业认证可领 500 万 tokens。价目区写「限时特惠」但没给截止日。模型能做语音转写、多语言翻译（99 种语言、202 种方言）、环境音理解、说话人分离、情感分析和音频问答，输入语音或文本、只输出文本。限制：WebSocket 实时接口，不是 OpenAI 兼容格式；音频固定 16k、16bit、单声道 pcm/wav；单次会话累计最多 30 分钟音频、40 轮推理；没有自动断句；官方未公布音频时长与 token 的换算。门槛：讯飞开放平台账号（国内手机号）+ 个人实名认证。超出后要买预付费套餐（最低 2.5 亿 tokens 3000 元）。",
+  "claim_steps": [
+    "用国内手机号注册或登录讯飞开放平台，完成个人实名认证",
+    "进入 SparkAudio 1.0 购买页，选「个人认证免费包」免费领取 200 万 tokens",
+    "在控制台创建应用拿 APIKey，按官方 API 文档用 WebSocket 接口调用"
+  ],
+  "claim_guide": [
+    {
+      "step": "登录讯飞开放平台",
+      "detail": "用国内手机号注册或登录讯飞开放平台",
+      "url": "https://www.xfyun.cn/",
+      "note": "需国内手机号"
+    },
+    {
+      "step": "完成个人实名认证",
+      "detail": "在账号中心完成个人实名认证",
+      "url": "https://console.xfyun.cn/",
+      "note": "不实名领不到免费包"
+    },
+    {
+      "step": "领取个人认证免费包",
+      "detail": "打开 SparkAudio 1.0 购买页，选个人认证免费包（200 万 tokens、1 路并发、1 年）免费下单",
+      "url": "https://console.xfyun.cn/sale/buy?wareId=9318&packageId=9318001&serviceName=Spark-Audio-1.0&businessId=spark-audio",
+      "note": "价格为 0，别选付费档"
+    },
+    {
+      "step": "创建应用并调用",
+      "detail": "在控制台创建应用拿 APIKey，按官方 API 文档用 WebSocket 接口上传音频",
+      "url": "https://www.xfyun.cn/doc/spark/spark_audio.html",
+      "note": "只输出文本，需自行切段"
+    }
+  ],
+  "providers": [
+    {
+      "name": "讯飞开放平台",
+      "action_url": "https://console.xfyun.cn/sale/buy?wareId=9318&packageId=9318001&serviceName=Spark-Audio-1.0&businessId=spark-audio"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Spark-Audio-1.0",
+      "action_url": "https://www.xfyun.cn/doc/spark/spark_audio.html"
+    }
+  ],
+  "scenes": [
+    "speech",
+    "api"
+  ],
+  "barriers": [
+    "need_key",
+    "cn_account",
+    "need_phone",
+    "need_realname"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-15T00:15:00+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "需要你用国内手机号登录讯飞开放平台并完成个人实名认证后，再在购买页领取免费包；实名不代办。",
+    "at": "2026-11-15T00:15:00+08:00"
+  }
+}

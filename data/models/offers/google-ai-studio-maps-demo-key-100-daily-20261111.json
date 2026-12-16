@@ -1,0 +1,70 @@
+{
+  "agents": [],
+  "models": [],
+  "expired": false,
+  "collected_at": "2026-11-11T03:05:00+08:00",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "无需单独注册：在已有的 Google AI Studio 账号里直接使用内置 Maps Demo Key 即可。",
+    "at": "2026-11-11T03:28:00+08:00"
+  },
+  "id": "google-ai-studio-maps-demo-key-100-daily-20261111",
+  "providers": [
+    {
+      "name": "Google AI Studio",
+      "action_url": "https://aistudio.google.com"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "agent"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "title": "Google AI Studio 内置 Google Maps：免绑卡 Maps Demo Key，每个 API 每天 100 次",
+  "platform": "Google AI Studio",
+  "product": "Google Maps Platform in AI Studio（Maps Demo Key）",
+  "model": "",
+  "type": "额度",
+  "deadline": "",
+  "url": "https://developers.google.com/maps/ai/ai-studio",
+  "source": "Google for Developers 官方文档 developers.google.com/maps/ai/ai-studio；Google Developers Blog；X @EntrepreneursAI、@wcg8904 帖子",
+  "summary": "据 Google 官方文档和开发者博客：现在可在 Google AI Studio 里用 Gemini 直接生成带 Google 地图的应用。X 上也有多条帖子报道（据 X 上的报道）。在对话里描述含地图的应用，弹出「Set up Google Maps Platform」卡片后接受 Maps Demo Project 服务条款并点 Enable Google Maps；或在 Settings（齿轮）里主动启用；Key 自动存进应用 secrets（GOOGLE_MAPS_PLATFORM_KEY）；上生产需绑 Cloud 结算账户；AI Studio 会自动配一个 Maps Demo Key，不用信用卡，也不用开 Google Cloud 结算账户；沙盒额度为每个 API 每天 100 次，24 小时重置；已有 Cloud 账号的用户免费档只含常用原型 API。门槛：Google 账号即可，无需绑卡、免 Cloud 结算账户；新用户可用除 Route Optimization、Solar、Nav Connect 外的全部 Maps API（Maps JavaScript、Places、Routes、Geocoding、Weather、Air Quality、Street View 等）。无截止日。",
+  "claim_steps": [
+    "打开 https://aistudio.google.com 进入 Build 模式",
+    "用自然语言描述一个需要地图的应用（如门店查找、路线规划）",
+    "出现「Set up Google Maps Platform」卡片后接受条款并点 Enable Google Maps",
+    "AI Studio 自动生成 Maps Demo Key 并写入应用 secrets，每个 API 每天 100 次"
+  ],
+  "claim_guide": [
+    {
+      "step": "打开 AI Studio",
+      "detail": "用 Google 账号登录 Google AI Studio，进入 Build（应用生成）模式",
+      "url": "https://aistudio.google.com"
+    },
+    {
+      "step": "描述地图类应用",
+      "detail": "在对话里提出需要地图、地点、路线或天气的应用需求，AI Studio 会自动识别地理类意图并推荐 Google Maps Platform"
+    },
+    {
+      "step": "启用 Google Maps",
+      "detail": "对话中出现「Set up Google Maps Platform」卡片：阅读并接受 Maps Demo Project 服务条款（如有提示再接受 Starter Tier 附加条款），点 Enable Google Maps。也可在 Settings（齿轮图标）里主动启用",
+      "url": "https://codelabs.developers.google.com/codelabs/cloud-run/build-with-google-maps-platform-and-ai"
+    },
+    {
+      "step": "确认 Key 已注入",
+      "detail": "AI Studio 会在 Google 托管项目上生成 Maps Demo Key，存进应用 secrets，名称为 GOOGLE_MAPS_PLATFORM_KEY，预览区会直接出现可交互地图"
+    },
+    {
+      "step": "注意额度与范围",
+      "detail": "每个 API 每天 100 次，24 小时重置。新用户可用除 Route Optimization、Solar、Nav Connect 外的全部 Maps API。已有 Cloud 账号的用户免费档只含 Maps JavaScript、Places（不含照片和评论）、Routes、Geocoding、Weather 等常用 API",
+      "url": "https://developers.google.com/maps/ai/ai-studio"
+    },
+    {
+      "step": "需要更高额度时",
+      "detail": "绑定 Google Cloud 结算账户即可解除每日上限，按标准 Google Maps Platform 价格计费（含每月免费用量）",
+      "url": "https://developers.google.com/maps/ai/usage-and-billing"
+    }
+  ]
+}

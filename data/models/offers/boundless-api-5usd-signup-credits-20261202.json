@@ -1,0 +1,83 @@
+{
+  "id": "boundless-api-5usd-signup-credits-20261202",
+  "title": "Boundless API：官方 Free 档新账号送 $5 welcome credits，免绑卡",
+  "platform": "Boundless API",
+  "product": "Boundless API",
+  "model": "欢迎额度限官方 Starter 模型池（文档示例含 claude-sonnet-4-6、claude-haiku-4-5-20251001、gpt-6-luna 等；以 Dashboard / GET /v1/models 为准）。官方另有标注 :free 的模型，本轮目录页未列出具体 :free id",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://www.boundlessapi.com/en/pricing.html",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验 Boundless API 官方定价页 https://www.boundlessapi.com/en/pricing.html 、官方 Quickstart https://www.boundlessapi.com/en/quickstart.html 、官方 FAQ https://www.boundlessapi.com/en/faq.html 、官方限速页 https://www.boundlessapi.com/en/rate-limits.html 、官方计费说明 https://www.boundlessapi.com/en/how-billing-works.html 、官方账单政策 https://www.boundlessapi.com/en/billing-credits-policy.html ，以及官方错误码 https://www.boundlessapi.com/en/error-codes.html 。",
+  "summary": "Boundless API 提供官方托管的 OpenAI 兼容路由 API，可直接调用，不必自行部署。官方定价页 Free Tier 表写明：Welcome credits 为 $5 on signup (no card required)；Starter models 为 Limited model pool, 10 RPM。官方 Quickstart：点击 Start free 注册后 We add $5.00 to your account balance — no credit card required。官方 FAQ：Receive $5 signup bonus — no card required；Do I need a credit card to start? No。这 $5 是按量扣费注册额度，不是把模型单价标成免费。官方调用：POST https://api.boundlessapi.com/v1/chat/completions，Authorization: Bearer；FAQ / 错误码示例 Key 为 sk-...，营销示例也曾写 bai-xxxxxxxx。注册：https://boundlessapi.com ，控制台 https://oneapi.boundlessapi.com 。官方欢迎档限 Starter 模型池，10 RPM / 40,000 TPM。官方定价还写部分模型可标 :free、单价 $0，无购买时每天 10 次（购买后可更高）——本轮模型目录页未列出具体 :free id，请以官方标注为准，不要为提高 :free 每日上限去充值。官方错误：余额为 0 返回 402 Payment Required / insufficient_quota；超限 429 rate_limit_exceeded。官方账单政策补充：欢迎额度不可退、不可转让，且 May expire after 30 days if unused (if expiration is enabled)；政策也写 New accounts may receive $5 signup bonus (amount subject to change)，请以当时定价页与到账余额为准。官方 Full access 需首次购买 $10+，不要为此去充值，除非你自己决定付费。本条为一条伞型，不按 :free 模型拆条。不要把 Vercel AI Gateway 上已过期的 Laya 条目当成 Boundless 本家账号。",
+  "free_terms": "入口：https://www.boundlessapi.com/en/pricing.html 。在 https://boundlessapi.com 点 Start free 注册（官方写免绑卡、新账号加 $5.00 余额），到控制台创建 API Key。调用 POST https://api.boundlessapi.com/v1/chat/completions，Authorization: Bearer。限额：欢迎档官方为 Starter 模型池、10 RPM / 40,000 TPM；$5 按量扣费。余额为 0 返回 402 insufficient_quota。官方政策写欢迎额度在启用过期规则时，未使用可能 30 天后过期。若注册或创建 Key 时被要求绑卡或打开自动续费，请停止。",
+  "claim_steps": [
+    "打开 https://www.boundlessapi.com/en/pricing.html 确认 Free Tier 仍写 $5 on signup (no card required)，并仍写欢迎档限 Starter 模型池、10 RPM",
+    "在 https://boundlessapi.com 点 Start free，用邮箱、Google 或 GitHub 注册，到控制台创建 API Key；若流程要求绑卡或自动充值，立即停止",
+    "把请求发到 POST https://api.boundlessapi.com/v1/chat/completions，Authorization: Bearer。只用官方 live 模型 id（或 GET /v1/models / 控制台目录）。欢迎额度只覆盖官方 Starter 池；标注 :free 的模型请以官方目录为准，不要臆造 id",
+    "这 $5 是按量扣费注册额度，不是单价免费。余额为 0 会 402，超限 429。不要为解锁 Full access 或把 :free 提到每天 100 次去购买 $10，除非你自己决定付费。官方政策写欢迎额度在启用过期规则时，未使用可能 30 天后过期"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方定价与 FAQ",
+      "detail": "确认仍写新账号 $5 welcome credits、免绑卡。这是按量扣费额度，不是单价免费。欢迎档限 Starter 模型池。",
+      "url": "https://www.boundlessapi.com/en/pricing.html"
+    },
+    {
+      "step": "注册并创建 Key",
+      "detail": "在 boundlessapi.com 点 Start free 注册，到 oneapi.boundlessapi.com 控制台创建密钥。官方写不必绑卡即可开始。",
+      "url": "https://boundlessapi.com",
+      "note": "若出现绑卡或自动充值，不要继续。"
+    },
+    {
+      "step": "按官方接口调用",
+      "detail": "POST https://api.boundlessapi.com/v1/chat/completions，Authorization: Bearer。模型 id 必须与官方 live 目录完全一致。",
+      "url": "https://www.boundlessapi.com/en/quickstart.html"
+    },
+    {
+      "step": "注意额度与边界",
+      "detail": "余额为 0 返回 402 insufficient_quota；超限 429。不要为 Full access 或提高 :free 每日上限去充值，除非你自己决定付费。欢迎额度在官方启用过期规则时，未使用可能 30 天后过期。",
+      "url": "https://www.boundlessapi.com/en/billing-credits-policy.html"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Boundless API 定价",
+      "action_url": "https://www.boundlessapi.com/en/pricing.html"
+    },
+    {
+      "name": "Boundless API 注册",
+      "action_url": "https://boundlessapi.com"
+    },
+    {
+      "name": "Boundless API Quickstart",
+      "action_url": "https://www.boundlessapi.com/en/quickstart.html"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "claude-sonnet-4-6",
+      "action_url": "https://www.boundlessapi.com/en/quickstart.html"
+    },
+    {
+      "name": "GET /v1/models 官方 live 目录",
+      "action_url": "https://www.boundlessapi.com/en/models.html"
+    }
+  ],
+  "scenes": [
+    "chat"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方写新账号送 $5 welcome credits 且免绑卡；登录/注册需要本人在场，本轮不能代填凭据，也未代注册。不要为解锁 Full access 去充值。",
+    "at": "2026-12-02T04:39:20+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T04:39:20+08:00"
+}

@@ -1,0 +1,58 @@
+{
+  "agents": [],
+  "models": [],
+  "providers": [
+    {
+      "name": "Mixedbread 定价页",
+      "action_url": "https://www.mixedbread.com/pricing"
+    }
+  ],
+  "scenes": [
+    "rag",
+    "embedding"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "expired": false,
+  "collected_at": "2026-11-11T02:06:00+08:00",
+  "auto_claim": {
+    "status": "success",
+    "note": "Google 注册成功，已建 key（7 天过期，无额度上限选项），$5 额度到账",
+    "at": "2026-11-11T02:22:00+08:00"
+  },
+  "id": "mixedbread-starter-5usd-credits-no-card-20261111",
+  "title": "Mixedbread：免费 Starter 套餐送 $5 一次性额度（免绑卡，检索 / 嵌入 / Toast 1）",
+  "platform": "Mixedbread",
+  "product": "Mixedbread Starter",
+  "model": "Mixedbread 检索 / 嵌入 / 重排 + Toast 1",
+  "type": "API",
+  "deadline": "",
+  "url": "https://www.mixedbread.com/pricing",
+  "source": "https://www.mixedbread.com/pricing 官方定价页；perq.sh 11/10 收录",
+  "summary": "据 Mixedbread 官方定价页核实：免费 Starter 套餐面向 RAG 的托管检索、嵌入和存储服务。自家 LLM Toast 1 目前打 6 折（输入 $0.30 / 输出 $0.72 每百万 token）。Starter 套餐送 $5 一次性额度；含 3 个工作区成员、3 个 store、每分钟 100 次查询和 6,000 次上传。限额：额度用完需升级 Scale（$20/月）；另有面向已付费且拿过机构 VC 投资的初创公司最多 $250 额度。无需信用卡。",
+  "claim_steps": [
+    "打开 https://www.mixedbread.com/pricing 点「Get started」注册 Starter",
+    "优惠码可在 Billing 设置里兑换"
+  ],
+  "claim_guide": [
+    {
+      "step": "打开定价页",
+      "detail": "打开 Mixedbread 定价页，Starter 档写明「Try Mixedbread with $5 in one-time credits. No card required.」，点 Get started",
+      "url": "https://www.mixedbread.com/pricing"
+    },
+    {
+      "step": "注册账号",
+      "detail": "进入 Mixedbread 平台注册。登录页可见 GitHub 登录入口，其他方式以页面为准",
+      "url": "https://platform.mixedbread.com"
+    },
+    {
+      "step": "确认额度",
+      "detail": "在 Billing 设置查看余额，应有 $5 一次性额度。官方 FAQ：额度来自套餐、优惠码或官方直接发放，优惠码也在 Billing 设置兑换"
+    },
+    {
+      "step": "创建 Key 使用",
+      "detail": "创建 API Key 后可用托管检索（建索引、语义搜索、存储）、嵌入与 Toast 1 模型。Starter 限 3 个 store、每分钟 100 次查询"
+    }
+  ]
+}

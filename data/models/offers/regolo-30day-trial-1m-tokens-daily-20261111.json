@@ -1,0 +1,61 @@
+{
+  "id": "regolo-30day-trial-1m-tokens-daily-20261111",
+  "title": "Regolo.ai：新用户 30 天免费试用，每天 100 万 Token（免绑卡，欧盟）",
+  "deadline": "",
+  "url": "https://regolo.ai/pricing/",
+  "summary": "据 Regolo 官方定价页与 FAQ 核实，新用户可获 30 天免费试用，无需信用卡。模型以定价页 Core 列表为准；意大利 Seeweb 提供，宣传欧盟托管与零留存。限额：30 天内每天 100 万 tokens（Core 聊天模型，存在用量乘数，试用限流更严）。门槛：新用户，每账号一次。截止：自注册起 30 天，到期转按量且官方称不自动扣费。",
+  "claim_steps": [
+    "打开 https://regolo.ai/pricing/ 注册新账号（，每账号一次）",
+    "在控制台创建 API key",
+    "调用 Core 聊天模型，注意每天 100 万 tokens 上限",
+    "试用从注册起算 30 天，到期前确认不要转到付费调用"
+  ],
+  "collected_at": "2026-11-11T00:40:00+08:00",
+  "expired": false,
+  "auto_claim": null,
+  "platform": "Regolo",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "打开 Regolo 官方定价页确认 30 天免费试用条款：https://regolo.ai/pricing/。文档：https://docs.regolo.ai/",
+      "url": "https://regolo.ai/pricing/"
+    },
+    {
+      "step": "注册新账号",
+      "detail": "按页面注册新用户。官方定价页与 FAQ 写明：30 天免费试用，无需信用卡、无承诺。试用结束后转入按量付费，不会自动扣费，API Key 和项目会保留。条款写明 Freemium 每账号仅一次。不要勾选不必要的营销选项",
+      "url": "https://regolo.ai/pricing/"
+    },
+    {
+      "step": "创建 API Key 并调用",
+      "detail": "注册后在控制台创建 API Key，自行妥善保存。接口为 OpenAI 兼容（官方模型列表见 https://api.regolo.ai/v1/models ）。试用覆盖全部 Core 聊天模型，定价页当前列出的 Core 模型包括 qwen3.8-27b、gemma4-31b、glm5.2、gpt-oss-120b、gpt-oss-20b、mistral-small-4-119b、qwen3.5-122b、qwen3.5-9b、apertus-70b 等，以页面当时为准。嵌入、语音、图像、OCR、决策类模型在表中标为 Not included，不要假定也免费"
+    }
+  ],
+  "model": "Regolo Core 聊天模型（qwen3.8-27b、gemma4-31b、glm5.2 等，以定价页为准）",
+  "type": "限时",
+  "source": "https://regolo.ai/pricing/ ；https://regolo.ai/faq/ ；https://regolo.ai/terms-and-conditions/",
+  "product": "Regolo 30-day Free Trial",
+  "providers": [
+    {
+      "name": "Regolo Pricing",
+      "action_url": "https://regolo.ai/pricing/"
+    },
+    {
+      "name": "Regolo Docs",
+      "action_url": "https://docs.regolo.ai/"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Regolo 模型列表 API",
+      "action_url": "https://api.regolo.ai/v1/models"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "coding"
+  ],
+  "barriers": [
+    "need_key"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "hermes-desktop-free-trial-model-nous-welcome-20261017",
+  "title": "Hermes Desktop（Nous Research）：首次安装自带免费试用模型 nous/welcome，免 API Key",
+  "model": "nous/welcome",
+  "type": "模型",
+  "deadline": null,
+  "url": "https://x.com/witcheer/status/2111472304240886204",
+  "summary": "Nous Research 的开源 Agent Hermes Agent v0.22.0 起，新电脑首次打开 Hermes Desktop 桌面版会进入引导式设置对话，全程跑在免费试用模型 nous/welcome 上，不需要 API Key、Nous 账号或绑卡，装完就能直接聊、连 Gmail/Linear/Notion 等。桌面版首次安装一次性免费试用，每个系统用户一次；额度上限未公布；已安装的用户可在 Settings > Advanced > Desktop & startup > Run onboarding again 重跑引导；之后可一键切到本地模型（llama.cpp）继续免费用。限额：每个系统用户只有一次，只给桌面版首次安装（没配置过模型提供方），CLI、TUI、消息网关和远程后端拿不到。无需账号/Key。无截止时间。",
+  "source": "x.com/witcheer 帖；官方发布 x.com/NousResearch/status/2110385143643091204；GitHub PR NousResearch/hermes-agent#137807",
+  "collected_at": "2026-10-17T23:50:00+08:00",
+  "expired": false,
+  "source_post_id": "2111472304240886204",
+  "product": "Hermes Desktop",
+  "post_time_bj": "2026-10-17T23:00:01+08:00",
+  "providers": [],
+  "agents": [
+    {
+      "name": "Hermes Desktop",
+      "action_url": "https://hermes-agent.nousresearch.com/desktop"
+    }
+  ],
+  "models": [
+    {
+      "name": "nous/welcome 试用说明（GitHub PR）",
+      "action_url": "https://github.com/NousResearch/hermes-agent/pull/137807"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "coding"
+  ],
+  "barriers": [
+    "zero_signup",
+    "need_client"
+  ],
+  "platform": "Hermes Desktop",
+  "claim_guide": [
+    {
+      "step": "打开官方说明或下载页",
+      "detail": "这是本地软件、开源网关或目录站，通常不会发放可保存的云端 API Key。可用的官方入口包括：注册/登录入口：https://mac.install.guide/terminal/fm-command",
+      "url": "https://mac.install.guide/terminal/fm-command"
+    },
+    {
+      "step": "安装或启用",
+      "detail": "桌面版首次安装一次性免费试用，每个系统用户一次。无需账号/Key。额度上限未公布"
+    },
+    {
+      "step": "登录或上游密钥（仅当需要时）",
+      "detail": "若工具声明完全免 Key、免注册，就不要额外去注册。若它是聚合网关，需要你自行准备上游平台的已有密钥或本地模型，不要在不可信插件里粘贴重要密钥。安装前尽量审阅开源仓库"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "软件能启动，并且按文档完成一次本地对话或转发请求，即表示可用"
+    },
+    {
+      "step": "注意事项",
+      "detail": "本地工具的效果取决于你的硬件或上游额度"
+    }
+  ]
+}

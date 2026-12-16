@@ -1,0 +1,73 @@
+{
+  "id": "siliconflow-free-models-api-realname-20261027",
+  "title": "硅基流动 SiliconFlow：实名后可用官方「免费」模型 API（账单显示 0）",
+  "model": "价格页标「免费」的模型（如 tencent/Hunyuan-MT-7B、PaddleOCR-VL-1.5、BAAI/bge-m3 等；清单会变）",
+  "type": "API",
+  "deadline": null,
+  "url": "https://x.com/Daviswh/status/2114905008508637264",
+  "summary": "社区汇总并经官方文档/价格页核实：硅基流动对部分模型长期标价「免费」，实名认证后可在固定速率限制内调用，账单费用为 0。超限返回 429；同名模型常有 Pro/ 付费版，勿用错 ID；OpenAI 兼容；免费档限速固定，不随消费升级。无需绑卡调用免费模型。 另据硅基流动官方更新公告（条目日期 2026.11.23，本轮 2026-11-30 核验）：平台将于 2026-12-04（周五）下线 XingChenAGI/Xing4.0-29B，未写精确钟点或时区；本轮价目页该模型仍标输入/输出免费，正文无下线字样，截止以公告为准。这只是该免费模型下线，不是整份官方免费模型目录结束，也不涉及另条已入库的 Xing4.1-Preview 限时免费。",
+  "source": "X @Daviswh；docs.siliconflow.cn 限流文档与 siliconflow.cn/pricing 已核实",
+  "collected_at": "2026-10-27T10:51:28+08:00",
+  "expired": false,
+  "source_post_id": "2114905008508637264",
+  "post_time_bj": "2026-10-27T10:20:21+08:00",
+  "product": "SiliconFlow / 硅基流动 免费模型",
+  "providers": [
+    {
+      "name": "硅基流动 控制台",
+      "action_url": "https://cloud.siliconflow.cn/"
+    },
+    {
+      "name": "硅基流动 API Key",
+      "action_url": "https://cloud.siliconflow.cn/account/ak"
+    },
+    {
+      "name": "硅基流动 价格页",
+      "action_url": "https://siliconflow.cn/pricing"
+    },
+    {
+      "name": "硅基流动 实名认证",
+      "action_url": "https://cloud.siliconflow.cn/account/authentication"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "限流/免费模型说明",
+      "action_url": "https://docs.siliconflow.cn/cn/userguide/faqs/rate-limit-and-upgradation"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat",
+    "image"
+  ],
+  "barriers": [
+    "need_key",
+    "cn_account"
+  ],
+  "platform": "硅基流动",
+  "claim_guide": [
+    {
+      "step": "打开控制台",
+      "detail": "打开该国内平台的控制台或活动页。请使用官方域名，不要从来路不明的短链接登录。可用的官方入口包括：硅基流动 控制台：https://cloud.siliconflow.cn/。硅基流动 API Key：https://cloud.siliconflow.cn/account/ak。硅基流动 价格页：https://siliconflow.cn/pricing",
+      "url": "https://cloud.siliconflow.cn/"
+    },
+    {
+      "step": "登录",
+      "detail": "按控制台提示填写本人信息，不要使用他人身份",
+      "url": "https://cloud.siliconflow.cn/"
+    },
+    {
+      "step": "创建 API Key（若需要接口）",
+      "detail": "领取成功后，如果要走 API，到控制台的密钥/API Key 管理页创建。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "在费用中心或额度页看到赠送余额/免费额度，或在体验中心成功调用目标模型。再用官方示例发一条最小 API 请求（如已建 Key）"
+    }
+  ],
+  "claim_steps": [
+    "打开 cloud.siliconflow.cn 用手机/邮箱注册 → 用户中心完成实名认证（个人可用支付宝人脸）→ 在 API 密钥页创建 Key → 到 siliconflow.cn/pricing 选仍标「免费」的模型 ID（勿加 Pro/ 前缀）→ base URL 填 https://api.siliconflow.cn/v1。"
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "photoroom-api-sandbox-and-10-prod-calls-20261202",
+  "title": "Photoroom API：每月 1,000 次沙盒调用 + 新账号 10 次去背生产调用，官方写免绑卡",
+  "platform": "Photoroom",
+  "product": "Photoroom API（Image Editing / Remove Background）",
+  "model": "Image Editing API / Remove Background API（官方端点 POST /v2/edit 与 POST /v1/segment）",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://www.photoroom.com/api/pricing",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验 Photoroom 官方 API 定价页 FAQ https://www.photoroom.com/api/pricing ，以及官方文档 https://docs.photoroom.com/getting-started/pricing.md 、Image Editing / Remove Background 的 Quickstart 与 Sandbox Mode 页。",
+  "summary": "Photoroom 官方 API 定价 FAQ 写明：「Is the Photoroom API free to try? Yes, and you don't need a card。」官方给出两条免费路径：Image Editing API 每月 1,000 次沙盒调用（结果带水印，官方写 No card, no commitment）；创建账号后，Remove Background API 另送 10 次生产调用（无水印）。官方文档 Sandbox Mode 进一步写明：使用时在 API Key 前加 sandbox_ 前缀，沙盒每月最多 1,000 次、每天最多 100 次，用于测试和原型，输出带水印；文档也写沙盒模式可用于 Image Editing API 与 Remove Background API。可直接调用的官方端点：Image Editing 为 POST https://image-api.photoroom.com/v2/edit ，Remove Background 为 POST https://sdk.photoroom.com/v1/segment ，请求头均为 x-api-key。账户用量可查 GET https://image-api.photoroom.com/v2/account 。沙盒输出带水印，10 次生产去背是一次性赠送，不是每月刷新。Basic / Plus 等付费订阅不要为了继续调用去开通。官方未公布这些免费条件的结束日期。",
+  "free_terms": "入口：https://www.photoroom.com/api/pricing 。官方 FAQ：试用免费，且「you don't need a card」。每月 1,000 次 Image Editing API 沙盒调用（带水印，文档另写每天最多 100 次；Key 前加 sandbox_ 前缀）；创建账号另得 10 次 Remove Background API 生产调用（无水印，一次性）。调用 POST https://image-api.photoroom.com/v2/edit 或 POST https://sdk.photoroom.com/v1/segment ，请求头 x-api-key。截止：官方未公布。若注册或创建 Key 时被要求绑卡或开通付费订阅，请停止。",
+  "claim_steps": [
+    "打开 https://www.photoroom.com/api/pricing ，核对 FAQ 仍写「Yes, and you don't need a card」，以及每月 1,000 次沙盒（带水印）与新账号 10 次去背生产调用（无水印）",
+    "按官方文档创建 Photoroom API 账号与 API Key：https://docs.photoroom.com/getting-started/introduction.md#how-can-i-get-my-api-key 。官方写免绑卡；若流程要求绑卡或订阅 Basic / Plus，立即停止",
+    "测试请把 Key 写成 sandbox_你的密钥，调用 POST https://image-api.photoroom.com/v2/edit（Image Editing）或 POST https://sdk.photoroom.com/v1/segment（Remove Background），请求头 x-api-key。沙盒每月 1,000 次、每天最多 100 次，结果带水印。新账号 10 次无水印去背生产调用不要浪费在调试上",
+    "免费次数用尽即停，不要为继续调用去开通付费计划。可用 GET https://image-api.photoroom.com/v2/account 查看余量。官方未写截止日，改价以定价页与文档为准"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方定价 FAQ",
+      "detail": "确认仍写免绑卡，以及每月 1,000 次带水印沙盒和账号创建时 10 次无水印去背生产调用。",
+      "url": "https://www.photoroom.com/api/pricing"
+    },
+    {
+      "step": "创建 API Key",
+      "detail": "按官方文档创建 Key。若要求绑卡或开通付费订阅，不要继续。",
+      "url": "https://docs.photoroom.com/getting-started/introduction.md#how-can-i-get-my-api-key",
+      "note": "若出现绑卡或自动订阅，不要继续。"
+    },
+    {
+      "step": "用沙盒前缀调用官方端点",
+      "detail": "测试时在 Key 前加 sandbox_。Image Editing 用 POST https://image-api.photoroom.com/v2/edit ，去背用 POST https://sdk.photoroom.com/v1/segment 。沙盒结果带水印。",
+      "url": "https://docs.photoroom.com/image-editing-api-plus-plan/sandbox-mode.md"
+    },
+    {
+      "step": "用尽即停",
+      "detail": "沙盒每月 1,000 次、每天 100 次；10 次生产去背是一次性。不要为超额去开通付费计划。",
+      "url": "https://docs.photoroom.com/getting-started/pricing.md"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Photoroom API 定价页",
+      "action_url": "https://www.photoroom.com/api/pricing"
+    },
+    {
+      "name": "Photoroom API 文档定价",
+      "action_url": "https://docs.photoroom.com/getting-started/pricing.md"
+    },
+    {
+      "name": "获取 API Key",
+      "action_url": "https://docs.photoroom.com/getting-started/introduction.md#how-can-i-get-my-api-key"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Image Editing API",
+      "action_url": "https://docs.photoroom.com/image-editing-api-plus-plan/quickstart-guide.md"
+    },
+    {
+      "name": "Remove Background API",
+      "action_url": "https://docs.photoroom.com/remove-background-api-basic-plan/quickstart-guide.md"
+    }
+  ],
+  "scenes": [
+    "multimodal"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方定价 FAQ 写明试用免绑卡；登录/注册需要本人在场，本轮不能代填凭据，也未代注册。测试请使用 sandbox_ 前缀。不要为超额去开通付费订阅。",
+    "at": "2026-12-02T02:50:15+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T02:50:15+08:00"
+}

@@ -1,0 +1,73 @@
+{
+  "id": "gemini-api-free-tier-gemini-robotics-er-2-streaming-20261202",
+  "title": "Gemini API 免费档：gemini-robotics-er-2-streaming-preview 官方标输入/输出 Free of charge",
+  "platform": "Google AI Studio",
+  "product": "Gemini API",
+  "model": "gemini-robotics-er-2-streaming-preview",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://aistudio.google.com/docs/pricing#gemini-robotics-er-2-streaming",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验官方 Gemini Developer API 定价页 https://aistudio.google.com/docs/pricing#gemini-robotics-er-2-streaming 及官方模型页 https://aistudio.google.com/docs/models/gemini-robotics-er-2-streaming-preview 。官方模型代码为 gemini-robotics-er-2-streaming-preview。官方写它通过 Live API 做实时文本流式输出，接受文本/图片/视频/音频输入。标准接口表格将 Free Tier 的 Input price 与 Output price 写为 Free of charge；Grounding with Google Search 在免费档为 Not available。该模型标准表未列出分钟费、会话费或每次呼叫费。不要把同一页上 Native Audio / TTS 付费档的按秒或按段等价价，自动套到本模型的免费档。账本此前没有对应官方条目。",
+  "summary": "Google 官方 Gemini API 定价页与模型页本轮核验：gemini-robotics-er-2-streaming-preview 是官方托管的机器人视觉-语言模型流式接口，官方写它针对 Live API 实时文本流式输出，支持双向流式与函数调用。标准接口 Free Tier 将输入与输出标为 Free of charge；Google Search Grounding 在免费档为 Not available。本模型官方标准表只有输入价、输出价和 Grounding 三行，没有分钟费、会话费或每次呼叫费。免费档数据会被用于改进 Google 产品。在 Google AI Studio 创建 API Key，项目不开结算即为免费档。限额以官方 rate-limits 文档和 AI Studio 用量页为准。官方未为该免费档公布结束日期。需要能访问 Google 的网络。不要为使用这条免费档去开通 Paid 或绑卡。不要和非流式的 gemini-robotics-er-2-preview 混为一条，也不要把 Live/TTS 其他模型的按秒价套过来。",
+  "free_terms": "入口：https://aistudio.google.com/docs/pricing#gemini-robotics-er-2-streaming ；在 https://aistudio.google.com/apikey 用 Google 账号创建 Key，按官方模型页通过 Live API 调用，模型名必须是 gemini-robotics-er-2-streaming-preview。限额：官方标准接口 Free Tier 将输入、输出标为 Free of charge；Search Grounding 在免费档为 Not available。该模型官方标准表未列出分钟费或每次呼叫费。次数/速率以官方 rate-limits 与 AI Studio 用量页为准。门槛：Google 账号，项目不开结算即为免费档；免费档数据用于改进 Google 产品。截止：官方未公布结束日期。若申请 Key 时被要求绑卡、开通 Paid 或自动扣费，请停止。",
+  "claim_steps": [
+    "打开 https://aistudio.google.com/docs/pricing#gemini-robotics-er-2-streaming ，确认标准接口 Free Tier 的输入/输出仍写 Free of charge，并确认该表没有分钟费、会话费或每次呼叫费",
+    "用 Google 账号登录 https://aistudio.google.com/apikey 创建或复制 Key；所在项目不开结算即为免费档。若被要求绑卡或开通 Paid，立即停止",
+    "按官方模型页通过 Live API 调用，模型名必须是 gemini-robotics-er-2-streaming-preview，不要和非流式 preview 或 Native Audio/TTS 模型混淆",
+    "限额以 https://ai.google.dev/gemini-api/docs/rate-limits 和 AI Studio 用量页为准。官方未写免费档截止日，改价或下架以定价页为准"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方定价表",
+      "detail": "确认本模型标准接口 Free Tier 的输入/输出仍写 Free of charge，且该表没有分钟费或每次呼叫费。不要套用其他 Live/TTS 模型的付费档按秒价。",
+      "url": "https://aistudio.google.com/docs/pricing#gemini-robotics-er-2-streaming"
+    },
+    {
+      "step": "登录 AI Studio 并创建 Key",
+      "detail": "用 Google 账号登录 Google AI Studio，在 API Key 页面创建或复制 Key。所在项目不开结算账号即为免费档。若申请 Key 或开通项目时被要求绑卡、开通 Paid 或自动扣费，请停止。",
+      "url": "https://aistudio.google.com/apikey",
+      "note": "需要能访问 Google 的网络；免费档数据会被用于改进 Google 产品"
+    },
+    {
+      "step": "按官方模型名通过 Live API 调用",
+      "detail": "模型名填 gemini-robotics-er-2-streaming-preview，用法以官方模型页为准。",
+      "url": "https://aistudio.google.com/docs/models/gemini-robotics-er-2-streaming-preview"
+    },
+    {
+      "step": "查看限额",
+      "detail": "限额以官方 rate-limits 文档和 AI Studio 用量页为准，按项目计算，太平洋时间零点重置。",
+      "url": "https://ai.google.dev/gemini-api/docs/rate-limits"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Google AI Studio",
+      "action_url": "https://aistudio.google.com/apikey"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "gemini-robotics-er-2-streaming-preview",
+      "action_url": "https://aistudio.google.com/docs/models/gemini-robotics-er-2-streaming-preview"
+    }
+  ],
+  "scenes": [
+    "multimodal",
+    "agent"
+  ],
+  "barriers": [
+    "need_key",
+    "need_google",
+    "region_block"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "需要本人用 Google 账号登录 AI Studio 并创建免费档 API Key，本轮不能代注册。官方 Free 档不要求先开通 Paid；若被要求绑卡或自动扣费，请停止。",
+    "at": "2026-12-02T02:04:01+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T02:04:01+08:00"
+}

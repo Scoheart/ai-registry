@@ -1,0 +1,58 @@
+{
+  "id": "x-subscription-free-tier-grok-20261013",
+  "title": "The X Subscription 上线：含 $0 免费档（Grok Chat / Imagine / Build 有限额度）",
+  "model": "Grok",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://x.com/soloOS8/status/2109789963634032881",
+  "summary": "SpaceXSI 推出 The X Subscription，把 Grok、Grok Bot、Cursor 与 X Premium 合成一个订阅，共用一个 AI 用量池，额度每周刷新。分 Free $0 / Plus $8 / Premium $30 / Super $100 / Ultra $200 五档；Grok API 和 Cursor 需 Plus 起，Grok Bot、视频生成需 Premium 起；注意：免费档额度很小，主要价值在付费档打包降价（Premium $30 约等于原先 SuperGrok+Cursor Pro+X Premium+ 合计 $90）；第三方模型在 Cursor 中按 API 原价另计。限额：Free 档 $0/月：Chat、Agent、Imagine、Grok Build 均为有限额度，每周刷新；免费档：有限的 Grok Chat 与 Agent 请求，Imagine 生图与 Grok Build 也是有限额度。门槛：新用户今天起可用，全球几天内陆续开放。",
+  "source": "soloOS8",
+  "collected_at": "2026-10-13T07:50:00+08:00",
+  "expired": false,
+  "source_post_id": "2109789963634032881",
+  "product": "The X Subscription",
+  "providers": [
+    {
+      "name": "SpaceXSI（x.ai 定价页）",
+      "action_url": "https://x.ai/pricing"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Grok（grok.com）",
+      "action_url": "https://grok.com/"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "image",
+    "coding"
+  ],
+  "barriers": [],
+  "platform": "xAI",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "打开该平台的官网、控制台或文档中给出的注册页。可用的官方入口包括：SpaceXSI（x.ai 定价页）：https://x.ai/pricing",
+      "url": "https://x.ai/pricing"
+    },
+    {
+      "step": "登录或注册",
+      "detail": "打开登录页后，优先点「Continue with Google / 使用 Google 登录」。没有谷歌按钮时，再用邮箱注册（推荐 Gmail），然后到邮箱查收验证邮件或验证码。不要勾选不必要的营销订阅。遇到手机验证、绑卡、实名或人机验证且无法继续时，请自行在该页完成，不要寻找绕过方法",
+      "url": "https://x.ai/pricing"
+    },
+    {
+      "step": "领取额度或创建 API Key",
+      "detail": "若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+    },
+    {
+      "step": "建议的密钥设置",
+      "detail": "能设过期时间就选大约一周，能设额度上限就设较低上限。若页面只有「永久」或没有限额选项，按实际界面创建，并尽快把密钥放到安全的地方，而不是聊天记录里"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "回到控制台查看免费额度、余额、模型列表或订单/密钥列表，确认对应项目已经出现。如果是 API，把密钥放到环境变量里，按官方文档发一条最小请求。能正常返回即表示领取成功"
+    }
+  ]
+}

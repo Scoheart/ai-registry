@@ -1,0 +1,71 @@
+{
+  "id": "plamo-api-free-plan-31-prime-20261116",
+  "title": "PLaMo API Free 套餐：日本 PFN 的 PLaMo 3.1 Prime 输入输出 0 元（限额限速，数据会用于训练）",
+  "platform": "PLaMo（Preferred Networks）",
+  "product": "PLaMo API",
+  "model": "plamo-3.1-prime",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://plamo.preferredai.jp/api",
+  "source": "PLaMo 官方 API 页与文档 docs.plamo.preferredai.jp（2026-11-15 核对）；ainformation.jp；据 X 上的报道（@yedabinbinah）",
+  "summary": "据 PLaMo 官网与官方文档，日本 Preferred Networks（PFN）10 月底随 PLaMo 3.1 Prime 推出 PLaMo API 的 Free 套餐：注册后即可免费调用 plamo-3.1-prime 与 plamo-3.0-prime（每百万 tokens 输入、输出均 0 元），上下文 262,144 tokens、最大输出 20,480 tokens，支持推理模式与工具调用，接口为 OpenAI Chat Completions 兼容；金融试用模型 plamo-3.0-fin-beta 全套餐免费、每人 24 小时 50 次。Free 套餐另含 PLaMo Chat，Web 检索在 2026-11-30 前每天 60 次、每月 200 次免费（Deep Research 约每天 2 次）。限制：用量与速率有上限（具体数字官方未公开）；Free 套餐所有输入输出会被保存并用于模型训练，不可输入个人信息；plamo-3.0-prime 将于 2027-01-31 下线。主打日语，游戏/书籍翻译等场景常用。",
+  "claim_steps": [
+    "打开 PLaMo API 页选择 Free 套餐注册",
+    "登录控制台创建 API Key",
+    "按 OpenAI 兼容方式调用 plamo-3.1-prime"
+  ],
+  "claim_guide": [
+    {
+      "step": "选择 Free 套餐",
+      "detail": "在 PLaMo API 页面选择 Free 套餐并注册账号（可用 Google 账号）",
+      "url": "https://plamo.preferredai.jp/api",
+      "note": "免费套餐数据会用于训练"
+    },
+    {
+      "step": "创建 Key",
+      "detail": "登录控制台生成 API Key",
+      "url": "https://plamo.preferredai.jp/api",
+      "note": ""
+    },
+    {
+      "step": "调用",
+      "detail": "按 OpenAI Chat Completions 兼容格式调用，模型填 plamo-3.1-prime",
+      "url": "https://docs.plamo.preferredai.jp/ja/api",
+      "note": "不要输入个人信息或机密"
+    },
+    {
+      "step": "查看限额",
+      "detail": "在料金页查看 Free 套餐的检索次数与限制",
+      "url": "https://docs.plamo.preferredai.jp/ja/pricing",
+      "note": "检索免费额度至 11/30"
+    }
+  ],
+  "providers": [
+    {
+      "name": "PLaMo API",
+      "action_url": "https://plamo.preferredai.jp/api"
+    }
+  ],
+  "agents": [],
+  "models": [
+    "plamo-3.1-prime",
+    "plamo-3.0-prime",
+    "plamo-3.0-fin-beta"
+  ],
+  "scenes": [
+    "chat",
+    "translate"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-16T00:15:00+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "待浏览器领取：需在 PLaMo 平台注册（社区称支持 Google 注册）后建 Key；Gmail 未见 PLaMo 账号",
+    "at": "2026-11-16T00:15:00+08:00"
+  }
+}

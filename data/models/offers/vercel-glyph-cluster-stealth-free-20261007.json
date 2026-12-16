@@ -1,0 +1,79 @@
+{
+  "id": "vercel-glyph-cluster-stealth-free-20261007",
+  "title": "Vercel AI Gateway：stealth/glyph-cluster 隐身期限时免费",
+  "model": "Glyph Cluster (stealth/glyph-cluster)",
+  "type": "限时",
+  "deadline": null,
+  "url": "https://x.com/vercel_dev/status/2107892677887004845",
+  "summary": "Vercel 官方 Changelog（10/7）与 @vercel_dev 宣布：AI Gateway 上线隐身推理模型 Glyph Cluster（模型名 stealth/glyph-cluster），面向已购买 AI Gateway credits 的 Pro / Enterprise 团队，隐身期内调用免费。定位编码与长上下文分析，支持函数调用与流式；仅文本输入，无图像/文件，无结构化输出，无 ZDR，提示与回复可能用于模型改进；可通过 AI SDK / OpenAI 兼容 API，或 vercel ai-gateway setup 接入 Claude Code、Codex、Cursor 等；隐身结束时间未公布。",
+  "source": "vercel_dev",
+  "collected_at": "2026-10-10T00:07:34+08:00",
+  "expired": false,
+  "source_post_id": "2107892677887004845",
+  "providers": [
+    {
+      "name": "Vercel AI Gateway",
+      "action_url": "https://vercel.com/docs/ai-gateway"
+    }
+  ],
+  "agents": [
+    {
+      "name": "Claude Code",
+      "action_url": "https://vercel.com/docs/ai-gateway/coding-agents/claude-code"
+    },
+    {
+      "name": "Codex",
+      "action_url": "https://vercel.com/docs/ai-gateway/coding-agents/openai-codex"
+    }
+  ],
+  "models": [
+    {
+      "name": "Glyph Cluster",
+      "action_url": "https://vercel.com/changelog/glyph-cluster-is-now-available-in-stealth-for-free-on-ai-gateway"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "platform": "Vercel AI Gateway",
+  "claim_guide": [
+    {
+      "step": "打开注册或登录页",
+      "detail": "打开 Vercel 注册页。若已有 Vercel 账号，直接登录后去 AI Gateway",
+      "url": "https://vercel.com/signup"
+    },
+    {
+      "step": "登录或注册",
+      "detail": "若有 Google 登录可优先使用。2026-11-10 实测：注册/登录过程会发送邮箱验证码，需要到邮箱查收并填回页面后才能继续",
+      "note": "需要邮箱验证码"
+    },
+    {
+      "step": "打开 AI Gateway 密钥页",
+      "detail": "登录后进入 AI Gateway 的 API Keys 页面，点「Create key」或「Create API Key」。官方文档与 2026-11-10 实测一致：创建对话框可以设置过期时间和预算",
+      "url": "https://vercel.com/docs/ai-gateway/authentication-and-byok/api-keys"
+    },
+    {
+      "step": "设置过期与预算",
+      "detail": "过期时间可选 7d、30d、60d、90d、1y 或不过期。预算以美元计，最低 $1，还可选按日/周/月重置或累计不重置。建议选 7 天过期，并设较低预算（例如 $1）。团队还有每月赠送的 AI Gateway 免费额度（实测见到每月 $5，请以账单页当前显示为准）。密钥只显示一次，请立刻保存",
+      "note": "建议 7 天过期 + 较低预算（最低 $1）"
+    },
+    {
+      "step": "选用目标模型",
+      "detail": "在 AI Gateway 模型目录或 changelog 确认本条目提到的模型仍显示免费，再复制官方模型 ID 调用。免费状态会变化",
+      "url": "https://vercel.com/docs/ai-gateway"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "用环境变量 AI_GATEWAY_API_KEY（或官方文档指定的变量名）发一条最小请求。同时在密钥列表查看预算消耗是否开始计数"
+    }
+  ],
+  "auto_claim": {
+    "status": "success",
+    "note": "已创建 API key，有效期 7 天至 11/17 23:35，预算 $1，团队每月 $5 额度",
+    "at": "2026-11-10"
+  }
+}

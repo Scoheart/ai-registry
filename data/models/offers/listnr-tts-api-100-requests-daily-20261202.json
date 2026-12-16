@@ -1,0 +1,79 @@
+{
+  "id": "listnr-tts-api-100-requests-daily-20261202",
+  "title": "Listnr TTS API：每天 100 次免费请求，官方写免绑卡",
+  "platform": "Listnr",
+  "product": "Listnr Text-to-Speech API",
+  "model": "Listnr TTS（官方 1,000+ 音色，voice_id 以账号/目录为准；营销页示例为 voice_id=1）",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://listnr.ai/developer/ai-voice-api",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验 Listnr 官方开发者 API 页 https://listnr.ai/developer/ai-voice-api 、官方认证说明 https://listnr.ai/auth.md 、官方定价 Markdown https://listnr.ai/pricing.md 、官方开发者索引 https://listnr.ai/llms.txt 与 https://listnr.ai/text-to-speech-api 。",
+  "summary": "Listnr 官方开发者 API 页两次写明：每天 100 次免费请求，且「No credit card required」。官方 llms.txt 同样写 free tier 为每天 100 次请求、免绑卡。官方定价 Markdown 的 Free 档也写「Get started for free. No credit card required」，并列出起步 1,000 credits 与 Studio 权限；那是账户/Studio 起步额度，不要自动等同于 API 的每天 100 次请求，两条官方数字请分别按对应页面理解。可直接调用的官方接口有两处表述，本条一并如实记录、以认证说明为准：官方 auth.md 写明文档化的 TTS API 基址为 https://bff.listnr.tech/api/tts/v1/ ，请求头为 x-listnr-token；官方 text-to-speech-api 页示例为 POST https://api.listnr.com/v1/tts ，请求头 Authorization: Bearer，JSON 含 text、voice_id、output_format（示例 mp3、voice_id 为 1）。开发者页指向官方仓库 https://github.com/team-listnr/text-to-speech-api 与认证说明。请先按 auth.md 与官方仓库核对请求头和基址，不要混用两套头。在 https://voices.listnr.ai/signup 注册并在 Studio 创建 Key。不要为继续调用去开通付费计划。官方未公布该免费档结束日期。",
+  "free_terms": "入口：https://listnr.ai/developer/ai-voice-api 。官方写每天 100 次免费 API 请求，免绑卡。文档化基址与请求头以 https://listnr.ai/auth.md 为准（https://bff.listnr.tech/api/tts/v1/ ，头 x-listnr-token）。营销页另有 POST https://api.listnr.com/v1/tts 、Authorization: Bearer 的示例，调用前请与认证说明核对。定价 Markdown 中的 1,000 起步 credits 是 Free 账户/Studio 条件，不要直接当成 API 日限额。截止：官方未公布。若注册或创建 Key 时被要求绑卡或开通付费计划，请停止。",
+  "claim_steps": [
+    "打开 https://listnr.ai/developer/ai-voice-api ，核对仍写每天 100 次免费请求且免绑卡；同时阅读 https://listnr.ai/auth.md ，确认当前文档化的基址与请求头",
+    "在 https://voices.listnr.ai/signup 注册 Listnr 账号，并在 Studio 创建 API Key。官方写免绑卡；若流程要求绑卡或开通付费计划，立即停止",
+    "按官方认证说明调用：文档化基址为 https://bff.listnr.tech/api/tts/v1/ ，请求头 x-listnr-token。若你核对仓库后确认应使用营销页示例，则是 POST https://api.listnr.com/v1/tts ，Authorization: Bearer，JSON 含 text、voice_id、output_format。不要同时混用两套请求头。voice_id 从官方目录或账号复制，不要随意编造",
+    "每天 100 次免费请求用尽即停。不要把定价页的 1,000 起步 credits 自动当成 API 日限额。不要为继续调用去开通付费计划。改价以官方开发者页与定价页为准"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方免费条件",
+      "detail": "开发者 API 页写每天 100 次免费请求、免绑卡。先读认证说明再调用。",
+      "url": "https://listnr.ai/developer/ai-voice-api"
+    },
+    {
+      "step": "注册并创建 Key",
+      "detail": "在 Listnr Studio 注册并创建 Key。若要求绑卡或付费订阅，不要继续。",
+      "url": "https://voices.listnr.ai/signup",
+      "note": "若出现绑卡或自动扣费，不要继续。"
+    },
+    {
+      "step": "按官方认证说明调用",
+      "detail": "文档化基址为 https://bff.listnr.tech/api/tts/v1/ ，头 x-listnr-token。营销页另有 api.listnr.com 的 Bearer 示例，不要混用两套头。",
+      "url": "https://listnr.ai/auth.md"
+    },
+    {
+      "step": "用尽即停",
+      "detail": "每天 100 次免费请求用尽即停。不要为超额去开通付费计划。",
+      "url": "https://listnr.ai/pricing.md"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Listnr 开发者 API 页",
+      "action_url": "https://listnr.ai/developer/ai-voice-api"
+    },
+    {
+      "name": "Listnr 认证说明",
+      "action_url": "https://listnr.ai/auth.md"
+    },
+    {
+      "name": "注册 / Studio",
+      "action_url": "https://voices.listnr.ai/signup"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Listnr TTS API",
+      "action_url": "https://listnr.ai/text-to-speech-api"
+    }
+  ],
+  "scenes": [
+    "chat"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方开发者页写明免绑卡；登录/注册需要本人在场，本轮不能代填凭据，也未代注册。请按官方认证说明核对请求头与基址。不要为超额去开通付费计划。",
+    "at": "2026-12-02T03:10:20+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T03:10:20+08:00"
+}

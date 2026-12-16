@@ -1,0 +1,80 @@
+{
+  "id": "numes-free-kimi-k31-glm53-deepseek-v41-flash-20261113",
+  "title": "Numes：推理市场免费模型 Kimi K3.1 Pro / GLM 5.3 / DeepSeek V4.1 Flash（免绑卡、无需个人信息）",
+  "platform": "Numes",
+  "product": "Numes API",
+  "model": "Kimi K3.1 Pro / GLM 5.3 / DeepSeek V4.1 Flash",
+  "type": "API",
+  "deadline": null,
+  "url": "https://x.com/Numes_ai/status/2120930301509550206",
+  "source": "据 X 上的报道（Numes 官方账号 @Numes_ai，2026-11-12 17:22 UTC，即北京 11/13 01:22）；Numes 官网与文档 FAQ（numes.ai）",
+  "summary": "Numes 是美国公司 Floating Point Systems, Inc. 运营的 AI 推理市场：独立算力提供方上架模型，用户通过一个兼容 OpenAI（请求格式仿 OpenRouter）的接口调用，按实时价格、速度和可用性自动路由。据 X 上的报道（Numes 官方账号），平台目前提供 Kimi K3.1 Pro、GLM 5.3、DeepSeek V4.1 Flash 三个免费模型，注册并创建 API Key 即可使用，不用绑卡也不用填个人信息，官方称已累计送出 2000 亿免费 Token。官方没有公布免费模型的速率或每日限额，也没有截止时间，免费名单随时可能变化；付费模型需用银行卡（Stripe）或比特币充值。算力来自第三方提供方，敏感数据请谨慎使用。",
+  "claim_steps": [
+    "打开 numes.ai 点 Sign in 注册账号",
+    "在控制台的 API Keys 页面创建 Key",
+    "在模型目录里找标为免费的 Kimi K3.1 Pro / GLM 5.3 / DeepSeek V4.1 Flash，复制模型 ID 调用"
+  ],
+  "claim_guide": [
+    {
+      "step": "注册账号",
+      "detail": "打开 Numes 官网，右上角 Sign in 注册登录",
+      "url": "https://numes.ai/",
+      "note": "官方称不需要银行卡和个人信息"
+    },
+    {
+      "step": "创建 API Key",
+      "detail": "登录后进入控制台（Dashboard），在 API Keys 相关页面新建 Key",
+      "url": "https://numes.ai/dashboard",
+      "note": "按钮具体位置以控制台为准"
+    },
+    {
+      "step": "找免费模型",
+      "detail": "在模型目录里找 Kimi K3.1 Pro、GLM 5.3、DeepSeek V4.1 Flash，确认价格为 0 后复制模型 ID",
+      "url": "https://numes.ai/models",
+      "note": "免费名单随时可能变化"
+    },
+    {
+      "step": "接入客户端",
+      "detail": "按官方快速上手文档，在 OpenAI 兼容客户端或 OpenCode 里配置 Numes 并选免费模型",
+      "url": "https://numes.ai/docs/quickstart",
+      "note": "算力来自第三方提供方，别传敏感数据"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Numes",
+      "action_url": "https://numes.ai/dashboard"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Kimi K3.1 Pro",
+      "action_url": "https://numes.ai/models"
+    },
+    {
+      "name": "GLM 5.3",
+      "action_url": "https://numes.ai/models"
+    },
+    {
+      "name": "DeepSeek V4.1 Flash",
+      "action_url": "https://numes.ai/models"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "coding"
+  ],
+  "barriers": [
+    "need_key",
+    "third_party"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-13T04:30:00+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "已用 Google 登录走到 Google 授权确认页「Sign in to numes.ai」，按规则不代你确认；请你本人在 https://numes.ai/ 用 Google 登录并点允许，然后到控制台建 API Key。",
+    "at": "2026-11-13T04:20:00+08:00"
+  }
+}

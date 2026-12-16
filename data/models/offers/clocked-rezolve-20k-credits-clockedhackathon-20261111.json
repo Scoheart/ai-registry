@@ -1,0 +1,68 @@
+{
+  "agents": [],
+  "models": [],
+  "providers": [
+    {
+      "name": "Clocked 挑战页",
+      "action_url": "https://clocked.rezolve.ai/challenge"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "expired": true,
+  "collected_at": "2026-11-11T02:06:00+08:00",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "本轮未申请：是结构化决策 API 挑战赛，需本人在 clocked.rezolve.ai/challenge 注册并输入码 CLOCKEDHACKATHON",
+    "at": "2026-11-11T02:22:00+08:00"
+  },
+  "id": "clocked-rezolve-20k-credits-clockedhackathon-20261111",
+  "title": "Clocked（Rezolve.ai）：免费账号 4,000 积分 + 兑换码 CLOCKEDHACKATHON 再送 16,000（合计 20,000 API 积分）",
+  "platform": "Clocked (Rezolve.ai)",
+  "product": "Clocked API",
+  "model": "Clocked 决策/抽取/填表/校验 API",
+  "type": "API",
+  "deadline": "2026-11-20T07:59:59+08:00",
+  "url": "https://clocked.rezolve.ai/challenge",
+  "source": "https://clocked.rezolve.ai/build-challenge/rules（官方规则第 10 节）；allhackathons.com、llmbytes.dev 交叉",
+  "summary": "据 Clocked 官方挑战页与官方规则核实：新建免费 Clocked 账号自带 4,000 积分，在账号页兑换码 CLOCKEDHACKATHON 再加 16,000 积分，合计 20,000，并把并发从 1 提到 4。每账号限兑一次，禁止多号；规则写明兑换码每账号限一次、有效期至 2026-11-19（UTC），即北京时间 11/20 07:59；积分仅限 Clocked 服务使用、无现金价值；参赛需 18+，部分地区除外；Clocked 是 LLM 驱动的决策、抽取、填表、PII 脱敏、提示注入检测、事实校验、重排等 API，不是通用聊天模型。截止：黑客松作品提交截止为美东 11/10 23:59（北京 11/11 12:59），但领积分不需要参赛，北京时间 2026-11-20 07:59。",
+  "claim_steps": [
+    "打开 https://clocked.rezolve.ai/challenge，注册免费 Clocked 账号（自带 4,000 积分）",
+    "进入账号页（account page），输入兑换码 CLOCKEDHACKATHON，再得 16,000 积分（合计 20,000，并发提到 4）",
+    "兑换码每账号限一次，有效期至 2026-11-19 UTC（北京 11/20 07:59）",
+    "按 https://clocked.rezolve.ai/docs 创建 API Key 并调用；参赛与否不影响领积分"
+  ],
+  "claim_guide": [
+    {
+      "step": "打开官方挑战页",
+      "detail": "打开 Clocked Build Challenge 官方页，点注册/登录创建免费 Clocked 账号。新账号自带 4,000 积分",
+      "url": "https://clocked.rezolve.ai/challenge"
+    },
+    {
+      "step": "兑换黑客松码",
+      "detail": "登录后进入账号页（account page），输入兑换码 CLOCKEDHACKATHON，官方规则写明会再加 16,000 积分，合计 20,000，并把并发上限从 1 提到 4",
+      "note": "每个账号只能兑一次，多开账号重复兑换会被取消资格"
+    },
+    {
+      "step": "确认有效期",
+      "detail": "官方规则第 10 节：兑换码有效至 2026-11-19（UTC），也就是北京时间 11 月 20 日 07:59 前",
+      "url": "https://clocked.rezolve.ai/build-challenge/rules"
+    },
+    {
+      "step": "创建 API Key 调用",
+      "detail": "按官方文档创建 Key，调用 Decide / Extract / Fill / Protect / Guard / Inspect / Verify / Compare / Rerank 等端点",
+      "url": "https://clocked.rezolve.ai/docs"
+    },
+    {
+      "step": "注意事项",
+      "detail": "Clocked 不是通用聊天模型，而是返回决策、证据位置和置信度的结构化 API。参赛需年满 18 岁，古巴、伊朗、朝鲜、叙利亚、俄罗斯、白俄罗斯、魁北克等地区不能参赛"
+    }
+  ],
+  "expired_reason": "活动兑换截止为 2026-11-20 07:59:59 北京时间，现已过点。",
+  "expired_at": "2026-11-21T00:20:29+08:00",
+  "updated_at": "2026-11-21T00:20:29+08:00"
+}

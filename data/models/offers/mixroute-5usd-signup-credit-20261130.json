@@ -1,0 +1,53 @@
+{
+  "id": "mixroute-5usd-signup-credit-20261130",
+  "title": "MixRoute：新用户注册送 $5 试用额度（官方写免绑卡，先用于热门模型）",
+  "platform": "MixRoute",
+  "product": "MixRoute API",
+  "model": "热门模型（官方未在快速入门页逐一列出；$5 用尽或要调用全部 250+ 需充值）",
+  "type": "新账号赠额",
+  "deadline": null,
+  "url": "https://mixroute.ai/docs/quickstart",
+  "source": "官方快速入门 https://mixroute.ai/docs/quickstart 、FAQ https://mixroute.ai/faq/ 、定价页 https://mixroute.ai/pricing/ ，本轮 2026-11-30 抓取核验。",
+  "summary": "据 MixRoute 官方文档本轮核验：快速入门写新用户注册即得 $5 免费试用额度，无需先充值即可发请求；FAQ 与首页写注册不必绑信用卡。定价页写「Start free with $5 credit on popular models. Top up to unlock all 250+。」FAQ 另有「Free models right away, no card needed. Top up to unlock all 250+ models, and the credit works on all of them too。」因此起步可免费用热门/免费模型，要调用全部 250+ 模型需充值；不要为解锁模型去充值。API 为 OpenAI 兼容，基址 https://api.mixroute.ai/v1，注册时会自动创建第一把 Key。FAQ 称充值额度永不过期，但未单独写清这 $5 试用额是否同样永不过期。新账号 50 RPM，首次充值后提到 100 RPM。用尽后是按量付费，不要走充值路径。这是 ELITE CLOUD PTE. LTD. 运营的聚合网关（自称 0 加价、AWS/GCP/Azure 合作伙伴），不是模型官方直连。",
+  "claim_steps": [
+    "打开 https://mixroute.ai/docs/quickstart 与 https://mixroute.ai/faq/ 确认仍写新用户 $5、注册免绑卡",
+    "由本人在 MixRoute 控制台注册并登录，复制自动创建的 API Key",
+    "Base URL 使用 https://api.mixroute.ai/v1 ，先只用免费或热门模型消耗这 $5",
+    "不要充值、不要绑卡；用尽后停用，不要为解锁 250+ 模型去 Top up"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方说明",
+      "detail": "确认 $5 试用与免绑卡文案仍在。",
+      "url": "https://mixroute.ai/docs/quickstart"
+    },
+    {
+      "step": "本人注册并复制 Key",
+      "detail": "注册后在 API Keys 复制自动创建的密钥。",
+      "url": "https://mixroute.ai/docs/quickstart",
+      "note": "不要充值。用尽即停。"
+    }
+  ],
+  "providers": [
+    {
+      "name": "MixRoute",
+      "action_url": "https://mixroute.ai/docs/quickstart"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "api"
+  ],
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "须本人注册。官方写免绑卡并送 $5，但解锁全部模型需充值，本轮未代注册，也不要去充值。",
+    "at": "2026-11-30T23:59:57+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-11-30T23:59:57+08:00"
+}

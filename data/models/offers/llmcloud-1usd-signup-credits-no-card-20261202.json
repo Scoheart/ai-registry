@@ -1,0 +1,84 @@
+{
+  "id": "llmcloud-1usd-signup-credits-no-card-20261202",
+  "title": "LLMCloud：新账号 $1 免费额度，官方免绑卡（按量扣费额度，不是单价免费）",
+  "platform": "LLMCloud",
+  "product": "LLMCloud API",
+  "model": "以官方目录与路由策略为准（文档示例 auto:quality；托管目录另有 llmcloud/gemma-3-4b 等）",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://llmcloud.ai/signup",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验 LLMCloud 官方注册页 https://llmcloud.ai/signup 、登录页 https://llmcloud.ai/signin 、官方定价页 https://llmcloud.ai/pricing 、官方文档 Quickstart https://llmcloud.ai/docs ，以及服务条款 https://llmcloud.ai/terms 。官方机器索引 https://llmcloud.ai/llms-full.txt 的赠额数字与注册页不一致，已在条目中如实记录，核验以面向人类的注册/登录页为准。不要把 $5 起的 Unlimited 月费套餐或 Team 席位写成新条。",
+  "summary": "LLMCloud（llmcloud.ai，HyperSynapses Inc.）提供官方托管的 OpenAI 兼容推理 API，可直接调用，不必自行部署。官方注册页写：$1 in free credits — no card required，以及 Free $1 in credits · no credit card。登录页 https://llmcloud.ai/signin 同样写 Free $1 in credits · no credit card（/login 本轮返回 404）。这是按量扣费额度，不是单价免费：请求按官方或上游目录的 token 单价从余额扣除。OpenAI 兼容基址为 https://api.llmcloud.ai/v1（POST /chat/completions），文档示例模型为 auto:quality，也可用官方托管 id（如 llmcloud/gemma-3-4b）。Key 以 lc_live_（生产）或 lc_test_（测试）开头。注册可用工作邮箱、GitHub、Google 或 SSO。必须如实记录冲突：官方定价页一面写 Developer $0 forever · tokens at cost，The whole catalog, no fee, no seat, no credit card，并在 FAQ 写 Why no prepaid credits? You pay in arrears for tokens you actually consumed；另一面注册/登录页明确赠 $1 免绑卡额度。官方写给助手的 https://llmcloud.ai/llms-full.txt 还写 $5 free credits on signup, no card required，与面向人类的注册页 $1 不一致。请以控制台实际到账为准，不要按 $5 规划。本轮未钉住这笔 $1 赠额的过期日；服务条款写 Prepaid credits are non-refundable except where required by law and expire 12 months after purchase，是否适用于注册赠额请以控制台为准。官方错误表：Key 达到其配置的月度上限返回 402 budget_exceeded；容量饱和返回 429 rate_limited 并带 Retry-After。本轮未单独钉住 $1 赠额用尽时是否也走 402，还是转为欠费按量账单，请以实际响应和控制台为准。不要为领取这 $1 去购买 $5 起 Unlimited 套餐或打开自动扣款。官方未公布这条注册赠额活动本身的结束日期。",
+  "free_terms": "入口：https://llmcloud.ai/signup 。用工作邮箱、GitHub 或 Google 注册（官方写 $1 in free credits — no card required），到控制台创建以 lc_live_ 或 lc_test_ 开头的 API Key。调用 https://api.llmcloud.ai/v1/chat/completions ，模型填官方路由策略（如 auto:quality）或托管目录中的 id。这是按量扣费额度，不是单价免费。若注册或创建 Key 时被要求绑卡或打开自动续费，请停止。请在控制台核对实际到账金额（注册页写 $1，机器索引写 $5）。不要为领取这 $1 去购买 Unlimited 套餐。",
+  "claim_steps": [
+    "打开 https://llmcloud.ai/signup 与 https://llmcloud.ai/pricing ，确认注册页仍写 $1 in free credits — no card required",
+    "用工作邮箱、GitHub 或 Google 注册，并在控制台创建 API Key（以 lc_live_ 或 lc_test_ 开头）。官方写不必绑卡。若流程要求绑卡或打开自动续费，立即停止。注册后请核对控制台实际到账，不要按机器索引里的 $5 规划",
+    "把请求发到 https://api.llmcloud.ai/v1/chat/completions ，Authorization: Bearer，模型可用 auto:quality 或官方托管 id。这是按量扣费额度，不是单价免费",
+    "Key 的月度上限用尽官方返回 402 budget_exceeded；容量饱和返回 429 rate_limited，按 Retry-After 再试。不要为继续调用去购买 $5 起 Unlimited 套餐，除非你自己决定付费。赠额过期以控制台为准"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方注册页",
+      "detail": "确认仍写 $1 in free credits — no card required。这是按量扣费额度，不是单价免费。定价页 FAQ 另写不提供预付积分、按实际用量后付，请以控制台实际到账为准。",
+      "url": "https://llmcloud.ai/signup"
+    },
+    {
+      "step": "注册并创建 Key",
+      "detail": "可用工作邮箱、GitHub 或 Google。Key 以 lc_live_ 或 lc_test_ 开头。注册后请核对实际到账金额。",
+      "url": "https://llmcloud.ai/signup",
+      "note": "若出现绑卡或自动续费，不要继续。不要按 llms-full.txt 里的 $5 规划，也不要为领取这 $1 去买 Unlimited 套餐。"
+    },
+    {
+      "step": "按官方接口调用",
+      "detail": "基址 https://api.llmcloud.ai/v1 ，文档示例模型 auto:quality。",
+      "url": "https://llmcloud.ai/docs"
+    },
+    {
+      "step": "注意用尽行为与文档冲突",
+      "detail": "官方写 Key 月度上限返回 402 budget_exceeded，容量饱和返回 429。$1 赠额用尽时的精确 HTTP 本轮未单独钉住。控制台到账以实际为准。",
+      "url": "https://llmcloud.ai/docs"
+    }
+  ],
+  "providers": [
+    {
+      "name": "LLMCloud 注册",
+      "action_url": "https://llmcloud.ai/signup"
+    },
+    {
+      "name": "LLMCloud 定价",
+      "action_url": "https://llmcloud.ai/pricing"
+    },
+    {
+      "name": "LLMCloud 文档",
+      "action_url": "https://llmcloud.ai/docs"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "auto:quality",
+      "action_url": "https://llmcloud.ai/docs"
+    },
+    {
+      "name": "llmcloud/gemma-3-4b",
+      "action_url": "https://llmcloud.ai/pricing"
+    }
+  ],
+  "scenes": [
+    "api",
+    "chat"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方注册页写免绑卡可得 $1 免费额度并自助创建 Key；登录/注册需要本人在场，本轮不能代填凭据，也未代注册。请在控制台核对实际到账（注册页写 $1，机器索引写 $5）。不要为领取这 $1 去绑卡或购买 Unlimited 套餐。",
+    "at": "2026-12-02T05:44:00+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T05:44:00+08:00"
+}

@@ -1,0 +1,70 @@
+{
+  "id": "inception-mercury-100m-free-tokens-20261017",
+  "title": "Inception Mercury：新 API Key 免费额度从 1000 万涨到 1 亿 Tokens，免费层限速提高 10 倍（官方宣布 2026-12-28 之后停服）",
+  "model": "Mercury 2.5（Mercury 2 系列扩散大模型）",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://x.com/mollicksoif9/status/2111370773126316277",
+  "summary": "扩散语言模型 Mercury 的厂商 Inception 官方博客宣布：每个新 API Key 送 1 亿免费 Tokens（原来 1000 万），免费层速率限制提高 10 倍。新账号一次性 1 亿 Tokens，全模型共用，不补充；无需付款信息；官方文档写明是新账号一次性赠送、所有模型共用、不自动补充，注册不用填付款信息；接口兼容 OpenAI（，模型名 mercury-2.5）。截止：未写截止时间。 另据 X 上的报道并回官方文档 https://docs.inceptionlabs.ai/support/wind-down 核验：Mercury API 与 Inception Platform 控制台在 2026-12-28（含）之前仍按现有方式可用；该日之后不再服务 API 请求，也无法再访问平台和已提交数据。官方未给时刻与时区。请在停服前自行导出日志和账单，并把调用从 api.inceptionlabs.ai 迁走。这是关停通知，不改变原先「新 API Key 送 1 亿 Tokens」的额度表述。",
+  "source": "x.com/mollicksoif9（转述 Inception 官方博客）",
+  "collected_at": "2026-10-17T16:50:00+08:00",
+  "expired": false,
+  "source_post_id": "2111370773126316277",
+  "product": "Inception Platform",
+  "post_time_bj": "2026-10-17T16:16:34+08:00",
+  "providers": [
+    {
+      "name": "Inception",
+      "action_url": "https://platform.inceptionlabs.ai/dashboard/api-keys"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Mercury 2.5",
+      "action_url": "https://www.inceptionlabs.ai/blog/mercury-2-10x-free-tokens"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "platform": "Inception",
+  "claim_guide": [
+    {
+      "step": "先确认是否还开放注册",
+      "detail": "打开 Inception Platform。条目写的是新账号创建 API Key 可获一次性 1 亿免费 Tokens（全模型共用、不自动补充），注册无需付款信息。但 2026-11-10 23:47（北京时间）实测：官方已关闭新注册，只有老用户能登录。若你以前没有账号，这条目前无法领取",
+      "url": "https://platform.inceptionlabs.ai/",
+      "note": "2026-11-10 实测官方已关闭新注册"
+    },
+    {
+      "step": "若仍允许登录或你已有账号",
+      "detail": "已有账号时，用原方式登录（有 Google 则优先）。在控制台的 API Keys 页面创建密钥。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里",
+      "url": "https://platform.inceptionlabs.ai/dashboard/api-keys"
+    },
+    {
+      "step": "接口说明（仅在仍可用时）",
+      "detail": "条目写明接口兼容 OpenAI，base URL 为 https://api.inceptionlabs.ai/v1。模型名需以控制台或文档当前列表为准（条目曾提到 mercury-2.5 等）。网页聊天也可试用"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "若成功建出 Key，查看额度页是否显示免费 Tokens 余额，再发一条最小请求。若注册入口已关闭，到此停止并等待官方重新开放，不要寻找非官方邀请渠道"
+    },
+    {
+      "step": "注意事项",
+      "detail": "免费 Tokens 是一次性、不补充的。关闭注册后，页面宣传数字可能仍在，不以旧博客为准"
+    }
+  ],
+  "auto_claim": {
+    "status": "failed",
+    "note": "官方已关闭新注册（11/10 23:47）",
+    "at": "2026-11-10T23:47+08:00"
+  },
+  "claim_steps": [
+    "接口地址 https://api.inceptionlabs.ai/v1"
+  ],
+  "updated_at": "2026-11-30T15:15:09+08:00"
+}

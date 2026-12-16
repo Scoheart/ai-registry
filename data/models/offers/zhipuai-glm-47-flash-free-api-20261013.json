@@ -1,0 +1,68 @@
+{
+  "id": "zhipuai-glm-47-flash-free-api-20261013",
+  "title": "智谱 GLM-4.7-Flash：开放平台长期免费 API（限并发不限总量）",
+  "model": "glm-4.7-flash",
+  "type": "API",
+  "deadline": null,
+  "url": "https://x.com/bb833dong/status/2109972481184546871",
+  "summary": "社区 10 月清单再次核对：智谱开放平台把 GLM-4.7-Flash（30B-A3B 混合思考）标在官方免费模型文档页，属长期免费档而非新用户试用包。长期免费 API；需 API Key；具体限流以控制台为准；上下文约 200K、最大输出约 128K；模型名 glm-4.7-flash；旧版 glm-4.5-flash 已于 2026-01-30 下线并自动路由到本模型；权重亦已开源（Hugging Face / ModelScope）。限额：限并发/速率，不限总量。",
+  "source": "x @bb833dong + docs.bigmodel.cn",
+  "collected_at": "2026-10-13T19:45:31+08:00",
+  "expired": false,
+  "source_post_id": "2109972481184546871",
+  "product": "Zhipu GLM-4.7-Flash free API",
+  "providers": [
+    {
+      "name": "智谱开放平台",
+      "action_url": "https://open.bigmodel.cn/"
+    },
+    {
+      "name": "免费模型文档",
+      "action_url": "https://docs.bigmodel.cn/cn/guide/models/free/glm-4.7-flash"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "GLM-4.7-Flash（HF）",
+      "action_url": "https://huggingface.co/zai-org/GLM-4.7-Flash"
+    },
+    {
+      "name": "GLM-4.7-Flash（ModelScope）",
+      "action_url": "https://modelscope.cn/models/ZhipuAI/GLM-4.7-Flash"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key",
+    "cn_account"
+  ],
+  "platform": "智谱开放平台",
+  "claim_guide": [
+    {
+      "step": "打开控制台",
+      "detail": "打开该国内平台的控制台或活动页。请使用官方域名，不要从来路不明的短链接登录。可用的官方入口包括：智谱开放平台：https://open.bigmodel.cn/。免费模型文档：https://docs.bigmodel.cn/cn/guide/models/free/glm-4.7-flash",
+      "url": "https://open.bigmodel.cn/"
+    },
+    {
+      "step": "登录",
+      "detail": "按控制台提示填写本人信息，不要使用他人身份",
+      "url": "https://open.bigmodel.cn/",
+      "note": "通常需要国内手机号"
+    },
+    {
+      "step": "创建 API Key（若需要接口）",
+      "detail": "领取成功后，如果要走 API，到控制台的密钥/API Key 管理页创建。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "在费用中心或额度页看到赠送余额/免费额度，或在体验中心成功调用目标模型。再用官方示例发一条最小 API 请求（如已建 Key）"
+    }
+  ],
+  "claim_steps": [
+    "接口地址 https://open.bigmodel.cn/api/paas/v4"
+  ]
+}

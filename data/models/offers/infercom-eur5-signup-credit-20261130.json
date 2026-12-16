@@ -1,0 +1,53 @@
+{
+  "id": "infercom-eur5-signup-credit-20261130",
+  "title": "Infercom：新开发者账号送 €5 API 额度（官方写免绑卡；有效期官网计划页与条款不一致）",
+  "platform": "Infercom",
+  "product": "Infercom Inference Service（SambaNova Cloud）",
+  "model": "Production 模型（官方未在计划页逐一列出）",
+  "type": "新账号赠额",
+  "deadline": null,
+  "url": "https://cloud.infercom.ai/plans",
+  "source": "官方计划页 https://cloud.infercom.ai/plans（本轮 2026-11-30 抓取）；条款页 https://infercom.ai/termsconditions/ 对有效期表述不同。",
+  "summary": "据 Infercom 官方计划页本轮核验：Free 档写明「€5 in free API credits」「No credit card required」，并写 All Developers will get €5 of Free Credit，初始额度将在 90 天后过期，可调用 Production 模型。Infercom 提供的是 SambaNova Cloud 推理服务。同一官方来源存在冲突：条款页（Last Updated: March 9, 2026，Version 2.1）写新账号赠额为 EUR 5.00，在开户后 30 天过期且不可转让、不可退款。在官方自行统一之前，领取后请按较短的 30 天来规划，不要默认 90 天。额度用完后若要继续用，需走按量付费并添加支付方式（条款写通过 Stripe 刷卡）。不要为领取赠额去绑卡或充值。免费档在未绑定支付方式时另有速率限制。",
+  "claim_steps": [
+    "打开 https://cloud.infercom.ai/plans 确认 Free 档仍写 €5 与 No credit card required",
+    "对照 https://infercom.ai/termsconditions/ 中 Free Tier 对 30 天有效期的表述，按较短期限规划",
+    "由本人在 cloud.infercom.ai 注册开发者账号并创建 API Key，不要添加支付方式",
+    "用尽后不要绑卡开通按量付费；等额度过期或停用即可"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对计划页与条款",
+      "detail": "计划页写 90 天，条款写 30 天，先按 30 天理解。",
+      "url": "https://cloud.infercom.ai/plans"
+    },
+    {
+      "step": "本人注册并建 Key",
+      "detail": "在 cloud.infercom.ai 注册，不要绑定信用卡。",
+      "url": "https://cloud.infercom.ai/plans",
+      "note": "用尽后的按量付费需要加卡，不要走。"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Infercom",
+      "action_url": "https://cloud.infercom.ai/plans"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "api"
+  ],
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "须本人注册。官方写起步免绑卡，但计划页与条款对赠额有效期（90 天 vs 30 天）不一致。本轮未代注册。不要为继续使用去加卡。",
+    "at": "2026-11-30T23:59:57+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-11-30T23:59:57+08:00"
+}

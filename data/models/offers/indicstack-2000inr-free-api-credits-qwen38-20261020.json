@@ -1,0 +1,62 @@
+{
+  "id": "indicstack-2000inr-free-api-credits-qwen38-20261020",
+  "title": "IndicStack：注册送 ₹2,000 免费 API 额度，可调 Qwen3.8 27B（OpenAI 兼容）",
+  "model": "Qwen3.8 27B（qwen38-27b）",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://x.com/IndicStack/status/2112514928452227088",
+  "summary": "印度推理平台 IndicStack 官方号宣布：新用户注册即送 ₹2,000（约 24 美元）免费 API 额度，可用于 Qwen3.8 27B 跑编码 Agent。官网显示接口为 OpenAI 兼容，推理在印度本地机房，按 INR 计费。需注册新账户。截止：官方未写截止时间。",
+  "source": "x @IndicStack 官方；indicstack.ai 官网（OpenAI 兼容接口、qwen38-27b 模型）已核实，额度数额来自官方帖",
+  "collected_at": "2026-10-20T20:52:00+08:00",
+  "expired": false,
+  "source_post_id": "2112514928452227088",
+  "post_time_bj": "2026-10-20T20:03:02+08:00",
+  "product": "IndicStack",
+  "providers": [
+    {
+      "name": "IndicStack 控制台注册",
+      "action_url": "https://console.indicstack.ai/signup"
+    },
+    {
+      "name": "IndicStack 官网",
+      "action_url": "https://indicstack.ai"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "platform": "IndicStack",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "打开该平台的官网、控制台或文档中给出的注册页。可用的官方入口包括：IndicStack 控制台注册：https://console.indicstack.ai/signup。IndicStack 官网：https://indicstack.ai。注册/登录入口：https://console.indicstack.ai/",
+      "url": "https://console.indicstack.ai/signup"
+    },
+    {
+      "step": "登录或注册",
+      "detail": "打开登录或注册页，优先点「Continue with Google / 使用 Google 登录」。没有谷歌按钮时，再用邮箱注册（推荐 Gmail），然后到邮箱查收验证邮件或验证码。不要勾选不必要的营销订阅。遇到手机验证、绑卡、实名或人机验证且无法继续时，请自行在该页完成，不要寻找绕过方法",
+      "url": "https://console.indicstack.ai/signup"
+    },
+    {
+      "step": "领取额度或创建 API Key",
+      "detail": "若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+    },
+    {
+      "step": "建议的密钥设置",
+      "detail": "能设过期时间就选大约一周，能设额度上限就设较低上限。若页面只有「永久」或没有限额选项，按实际界面创建，并尽快把密钥放到安全的地方，而不是聊天记录里"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "回到控制台查看免费额度、余额、模型列表或订单/密钥列表，确认对应项目已经出现。如果是 API，把密钥放到环境变量里，按官方文档发一条最小请求。能正常返回即表示领取成功"
+    }
+  ],
+  "claim_steps": [
+    "将 base_url 设为 https://api.indicstack.ai/v1"
+  ]
+}

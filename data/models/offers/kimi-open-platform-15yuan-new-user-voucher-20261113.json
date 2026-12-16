@@ -1,0 +1,77 @@
+{
+  "id": "kimi-open-platform-15yuan-new-user-voucher-20261113",
+  "title": "Kimi 开放平台：国内新用户实名认证后送 15 元 API 代金券（3 个月有效）",
+  "platform": "Kimi 开放平台",
+  "product": "Kimi 开放平台",
+  "model": "Kimi K3.1 Pro / Kimi K3 等",
+  "type": "注册赠金",
+  "deadline": null,
+  "url": "https://www.kimi.com/help/kimi-api/api-free-trial",
+  "source": "Kimi 帮助中心《免费测试权益》《账号注册与认证指南》、Kimi 开放平台文档《账户与充值》；据 X 上的报道（@niumage888，2026-11-13）",
+  "summary": "月之暗面 Kimi 开放平台给国内手机号注册的新用户送 15 元代金券，完成实名认证后发放，发放之日起 3 个月有效，过期作废；代金券自动抵扣 API 调用，优先于充值余额扣。门槛：必须国内手机号注册并完成个人或企业实名认证。可用模型两处官方页说法不一：帮助中心说不能用于 Kimi K3，开放平台文档说可用于 Kimi K3.1 Pro 和 Kimi K3、但不能用于高速版 K3.1 Pro Highspeed，以控制台实际为准。用完后从充值余额扣，余额为零时请求返回 403。没有截止时间。",
+  "claim_steps": [
+    "打开 platform.kimi.com 用国内手机号注册或登录",
+    "进用户中心完成个人实名认证，认证后代金券自动到账",
+    "左栏「API Key 管理」点「新建」创建 Key",
+    "base_url 填 https://api.moonshot.cn/v1，按控制台可用模型调用"
+  ],
+  "claim_guide": [
+    {
+      "step": "注册登录",
+      "detail": "打开 Kimi 开放平台，用国内手机号注册或登录",
+      "url": "https://platform.kimi.com/",
+      "note": "只有国内手机号注册的新用户才有"
+    },
+    {
+      "step": "实名认证",
+      "detail": "进入用户中心做个人实名认证（或企业认证）",
+      "url": "https://www.kimi.com/help/kimi-api/api-account-and-auth",
+      "note": "认证通过后才发放代金券"
+    },
+    {
+      "step": "确认到账",
+      "detail": "左栏「账户总览」或「费用明细」查看 15 元代金券",
+      "note": "3 个月内有效"
+    },
+    {
+      "step": "创建 Key",
+      "detail": "左栏「API Key 管理」点「新建」，复制保存 Key",
+      "note": "Key 只显示一次"
+    },
+    {
+      "step": "调用",
+      "detail": "OpenAI 兼容客户端 base_url 填 https://api.moonshot.cn/v1，模型按控制台显示可用的填写",
+      "url": "https://platform.kimi.com/docs/guide/account-and-payments",
+      "note": "高速版不能用代金券"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Kimi 开放平台",
+      "action_url": "https://platform.kimi.com/"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Kimi K3.1 Pro",
+      "action_url": "https://platform.kimi.com/"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "coding"
+  ],
+  "barriers": [
+    "need_cn_phone",
+    "need_realname"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-13T08:20:00+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "需要你本人用国内手机号注册并做实名认证才会发券，按规则不代办；Gmail 只见 Kimi 国际版通知邮件，未见开放平台注册邮件。",
+    "at": "2026-11-13T08:20:00+08:00"
+  }
+}

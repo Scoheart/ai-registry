@@ -1,0 +1,71 @@
+{
+  "id": "hiapi-black-friday-deepseek-v41-flash-10m-daily-20261111",
+  "title": "已结束：HiAPI 黑五每天 1000 万 DeepSeek V4.1 Flash Token（窗口至北京 12/01 15:59）",
+  "platform": "HiAPI",
+  "product": "HiAPI",
+  "model": "DeepSeek V4.1 Flash（deepseek-v4.1-flash）",
+  "type": "限时",
+  "deadline": "2026-12-01T15:59:00+08:00",
+  "url": "https://hiapi.ai/en/blog/free-deepseek-api-black-friday-2026",
+  "source": "HiAPI 官方活动页 https://hiapi.ai/zh/promotions/black-friday-2026 与英文页（本轮 2026-12-01 21:00 核验）",
+  "summary": "据 HiAPI 中英文官方活动页本轮核验：黑五活动已结束，标题现标「（已结束）」/「(Ended)」，并写看看正在进行的活动。官方窗口为北京时间 11 月 24 日 16:00 至 12 月 1 日 15:59（对应 Nov 24–30 PT）。此前凡至少成功充值过一次的账号，每天可免费用 1000 万 DeepSeek V4.1 Flash Token，每天 00:00 PT 重置、不结转。每天 1000 万 Token 与充值加赠已随活动结束。消费返还官方写 12 月 3 日发到余额，这是已结束活动的兑付，不是新优惠。不要为已结束的免费档再去充值。",
+  "claim_steps": [
+    "在 hiapi.ai 注册账号并创建 API Key",
+    "活动开始前完成一次任意金额充值（这是领取门槛）",
+    "11/24 起把 base_url 设为 https://api.hiapi.ai/v1",
+    "model 填 deepseek-v4.1-flash，每天用完 1000 万 Token 内的额度"
+  ],
+  "claim_guide": [
+    {
+      "step": "阅读活动说明",
+      "detail": "看官方博客中的规则表：额度、资格、限速和起止时间",
+      "url": "https://hiapi.ai/zh/blog/free-deepseek-api-black-friday-2026"
+    },
+    {
+      "step": "注册并建 Key",
+      "detail": "在 hiapi.ai 右上角 Get Started 注册，进入控制台创建 API Key",
+      "url": "https://hiapi.ai/"
+    },
+    {
+      "step": "完成一次充值",
+      "detail": "资格是至少成功充值过一次，金额不限。这一步需要付款方式",
+      "note": "需付费门槛，不适合纯白嫖"
+    },
+    {
+      "step": "调用",
+      "detail": "活动期间（北京时间 11/24 16:00 – 12/01 15:59）用 OpenAI 兼容接口 https://api.hiapi.ai/v1，model=deepseek-v4.1-flash"
+    },
+    {
+      "step": "控制用量",
+      "detail": "每天 1000 万 Token、00:00 PT 重置、不结转。超出部分按正常价 $0.44/$1.32 每百万计费"
+    }
+  ],
+  "providers": [
+    {
+      "name": "HiAPI",
+      "action_url": "https://hiapi.ai/"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "DeepSeek V4.1 Flash（HiAPI）",
+      "action_url": "https://hiapi.ai/en/blog/free-deepseek-api-black-friday-2026"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key",
+    "deposit_hold"
+  ],
+  "collected_at": "2026-11-11T05:05:00+08:00",
+  "expired": true,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "需要先在 HiAPI 充值过一次才能参加黑五免费额度，不花钱所以没领；活动北京 11/24 16:00 开始",
+    "at": "2026-11-11T05:10:00+08:00"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "fikra-api-free-deepseek-v4-flash-20261018",
+  "title": "Fikra API 上线 fikra-free-deepseek：DeepSeek V4 Flash 1M 上下文 $0 调用",
+  "model": "fikra-free-deepseek（deepseek-v4-flash-0731）",
+  "type": "模型",
+  "deadline": null,
+  "url": "https://x.com/jamesmian0/status/2111766471646806475",
+  "summary": "肯尼亚的 OpenAI 兼容聚合平台 Fikra API 把 fikra-free-deepseek 设为免费层主力模型，底层跑 deepseek-v4-flash-0731，1M 上下文，输入输出都按 $0 计费。需要注册拿 Fikra Key，接口地址 https://api.fikraapi.co.ke/v1。模型单价 $0（输入/输出），需 Fikra 账号与 API Key；平台最低充值 $1，免费模型是否需先充值未说明；免费上游额度用完会自动切到其他供应商；平台支持 M-Pesa/银行卡、最低充值 $1，免费模型是否必须先充值官网没写明；小平台，量大或敏感数据慎用。",
+  "source": "x @jamesmian0；Fikra API 模型页 fikraapi.co.ke/models/fikra-free-deepseek",
+  "collected_at": "2026-10-18T18:45:00+08:00",
+  "expired": false,
+  "source_post_id": "2111766471646806475",
+  "product": "Fikra API",
+  "post_time_bj": "2026-10-18T18:28:56+08:00",
+  "providers": [
+    {
+      "name": "Fikra API",
+      "action_url": "https://fikraapi.co.ke/"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "fikra-free-deepseek",
+      "action_url": "https://fikraapi.co.ke/models/fikra-free-deepseek"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "coding"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "platform": "Fikra API",
+  "claim_guide": [
+    {
+      "step": "先阅读风险说明",
+      "detail": "Fikra API 被规划标记为需谨慎的第三方渠道（例如非常用域名、需先充值才能「免费」调用、或存在灰色中转风险）。是否继续完全由你自己判断。不要在不信任的网站绑定常用银行卡，也不要把其他平台的正式密钥粘贴进去。可用的官方入口包括：Fikra API：https://fikraapi.co.ke/",
+      "url": "https://fikraapi.co.ke/",
+      "note": "第三方中转/需充值渠道，请自行判断风险"
+    },
+    {
+      "step": "若仍决定注册",
+      "detail": "先完成注册（优先 Google，其次邮箱）。该优惠通常还要绑定付款方式才能激活免费额度或 API。是否绑卡请你自己决定。绑卡前看清是否会自动扣费。建议使用独立邮箱，不要复用重要账户的密码"
+    },
+    {
+      "step": "看清真正的付费门槛",
+      "detail": "可能会要求绑定付款方式、预充值或冻结一笔金额后，免费额度才可用。不明站点且要先充值，跳过。模型单价 $0（输入/输出），需 Fikra 账号与 API Key。平台最低充值 $1，免费模型是否需先充值未说明"
+    },
+    {
+      "step": "创建密钥（仅在你接受条款后）",
+      "detail": "在其控制台创建 API Key，并只使用该站文档里写明的 Base URL 和模型名。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+    },
+    {
+      "step": "验证与止损",
+      "detail": "即便测试调用成功，也要立刻在账单页确认不会自动扣超出预期的费用。用完或决定不用时，删除密钥并退出登录"
+    },
+    {
+      "step": "注意事项",
+      "detail": "宣传中的无限免费、高额赠金可能随时失效"
+    }
+  ],
+  "claim_steps": [
+    "模型页 https://api.fikraapi.co.ke/v1"
+  ]
+}

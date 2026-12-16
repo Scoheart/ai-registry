@@ -1,0 +1,68 @@
+{
+  "id": "esa-eve-instruct-free-api-blablador-20261027",
+  "title": "ESA EVE 地球观测大模型：免费账号可用网页与 API，JSC Blablador 也免费托管，权重开源",
+  "model": "EVE-Instruct（24B，基于 Mistral-Small-3.2 微调）",
+  "type": "模型",
+  "deadline": null,
+  "url": "https://x.com/fzj_jsc/status/2115107763533570321",
+  "summary": "欧空局 Φ-lab 资助、Pi School 开发的地球观测/地球科学领域大模型 EVE 已对所有人开放。开发者可在账号里生成 eve_ 开头的 API Key 调官方 API；token 最长一年有效；欧空局 Φ-lab 资助、Pi School 开发的地球观测/地球科学领域大模型 EVE 已对所有人开放：注册免费账号即可在网页问答（带 RAG 和文献出处），也有公开 API；于利希超算中心（JSC）的 Helmholtz Blablador 现也免费托管 EVE，提供 OpenAI 兼容接口；模型权重、代码和数据集在 Hugging Face/GitHub 以 Apache-2.0 开源。门槛：都无需绑卡。",
+  "source": "X @fzj_jsc（于利希研究中心 JSC）；ESA 官网、EVE 官网、Hugging Face 模型卡与 JSC Blablador API 文档已核实",
+  "collected_at": "2026-10-27T23:50:00+08:00",
+  "expired": false,
+  "source_post_id": "2115107763533570321",
+  "post_time_bj": "2026-10-27T23:46:02+08:00",
+  "product": "ESA EVE · Helmholtz Blablador",
+  "providers": [
+    {
+      "name": "EVE 官网注册（网页 + API）",
+      "action_url": "https://eve.philab.esa.int/"
+    },
+    {
+      "name": "Blablador API Key 获取指南",
+      "action_url": "https://sdlaml.pages.jsc.fz-juelich.de/ai/guides/blablador_api_access/"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "eve-esa/EVE-Instruct（Hugging Face 权重）",
+      "action_url": "https://huggingface.co/eve-esa/EVE-Instruct"
+    }
+  ],
+  "scenes": [
+    "chat"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "platform": "ESA",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "打开该平台的官网、控制台或文档中给出的注册页。可用的官方入口包括：EVE 官网注册（网页 + API）：https://eve.philab.esa.int/。Blablador API Key 获取指南：https://sdlaml.pages.jsc.fz-juelich.de/ai/guides/blablador_api_access/",
+      "url": "https://eve.philab.esa.int/"
+    },
+    {
+      "step": "登录或注册",
+      "detail": "打开登录或注册页，优先点「Continue with Google / 使用 Google 登录」。没有谷歌按钮时，再用邮箱注册（推荐 Gmail），然后到邮箱查收验证邮件或验证码。不要勾选不必要的营销订阅。遇到手机验证、绑卡、实名或人机验证且无法继续时，请自行在该页完成，不要寻找绕过方法",
+      "url": "https://eve.philab.esa.int/"
+    },
+    {
+      "step": "领取额度或创建 API Key",
+      "detail": "如何领取：①网页：打开 eve.philab.esa.int 点注册建免费账号即可提问。开发者可在账号里生成 eve_ 开头的 API Key 调官方 API。②Blablador：用大学 EduGAIN 账号登录 Helmholtz Codebase（GitLab）→ Preferences→Access Tokens 新建 read_user 权限的 token 当 API Key，base URL 填 api.blablador.fz-juelich.de/v1。都不用绑卡。token 最长一年有效。③自部署：HF 下载 eve-esa/EVE-Instruct，约需 55GB 显存。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+    },
+    {
+      "step": "建议的密钥设置",
+      "detail": "能设过期时间就选大约一周，能设额度上限就设较低上限。若页面只有「永久」或没有限额选项，按实际界面创建，并尽快把密钥放到安全的地方，而不是聊天记录里"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "回到控制台查看免费额度、余额、模型列表或订单/密钥列表，确认对应项目已经出现。如果是 API，把密钥放到环境变量里，按官方文档发一条最小请求。能正常返回即表示领取成功"
+    }
+  ],
+  "claim_steps": [
+    "①网页：打开 eve.philab.esa.int 点注册建免费账号即可提问",
+    "②Blablador：用大学 EduGAIN 账号登录 Helmholtz Codebase（GitLab）→ Preferences→Access Tokens 新建 read_user 权限的 token 当 API Key，base URL 填 api.blablador.fz-juelich.de/v1",
+    "③自部署：HF 下载 eve-esa/EVE-Instruct，约需 55GB 显存"
+  ]
+}

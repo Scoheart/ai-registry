@@ -1,0 +1,68 @@
+{
+  "id": "opencode-go-iceman-contributor-free-20261025",
+  "title": "OpenCode Go 上新匿名模型 Iceman Contributor Free：限时免费、不限次数",
+  "model": "iceman-contributor-free",
+  "type": "限时",
+  "deadline": null,
+  "url": "https://x.com/FOMAnews/status/2114101335846981744",
+  "summary": "OpenCode 在 Go 订阅的模型清单里加入未署名厂商的 Iceman Contributor Free（iceman-contributor-free），限时免费、不限请求次数，纯文本，支持工具调用和推理，262K 上下文 / 131K 输出。OpenCode Go 订阅内限时免费、不限次数、不占额度；需要 OpenCode Go 订阅（$10/月起）才能用；已在 Go 的 /v1/models 接口里出现。免费期内提示词可能被用于训练（非零数据保留），截止时间未公布。",
+  "source": "FOMAnews",
+  "collected_at": "2026-10-25T05:45:00+08:00",
+  "expired": false,
+  "source_post_id": "2114101335846981744",
+  "related_post_urls": [
+    "https://x.com/FOMAnews/status/2114101338309005337",
+    "https://x.com/dsoch8c/status/2114102553764049100"
+  ],
+  "product": "OpenCode Go",
+  "providers": [
+    {
+      "name": "OpenCode Go",
+      "action_url": "https://opencode.ai/docs/go/"
+    }
+  ],
+  "agents": [
+    {
+      "name": "OpenCode",
+      "action_url": "https://opencode.ai/"
+    }
+  ],
+  "models": [
+    {
+      "name": "Iceman Contributor Free",
+      "action_url": "https://opencode.ai/inference/go/v1/models"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "platform": "OpenCode",
+  "claim_guide": [
+    {
+      "step": "打开官方文档或下载页",
+      "detail": "这类免费模型主要在 OpenCode 客户端（含 Zen / 部分 Go）里使用，通常不能当成通用 API 接到任意其他工具。可用的官方入口包括：OpenCode Go：https://opencode.ai/docs/go/。注册/登录入口：https://opencode.ai/",
+      "url": "https://opencode.ai/docs/go/"
+    },
+    {
+      "step": "安装并启动客户端",
+      "detail": "本条目面向 OpenCode Go。从官方说明安装对应客户端（与普通 OpenCode / Zen 可能不是同一个入口），安装后打开。安装后在终端运行 opencode，或打开对应图形/桌面入口"
+    },
+    {
+      "step": "连接 Zen 或登录（按该模型要求）",
+      "detail": "若条目要求 /connect 并粘贴 Console API Key，再到 OpenCode 控制台查看如何取得 Key（有 Google 登录则优先）。若条目写明无需充值、在 /models 里直接选免费模型，就先尝试直接选择，不要额外充值。控制台 Key 的具体登录方式以官方 Zen 文档为准",
+      "url": "https://opencode.ai/docs/zen/"
+    },
+    {
+      "step": "选用本条目的免费模型",
+      "detail": "OpenCode Go 订阅内限时免费、不限次数、不占额度。需 Go 订阅"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "在 OpenCode 会话里对所选免费模型发一条短消息，能正常回复即成功。若只在别的 IDE 里填同一个名字，可能会无法使用（有的条目写明免费档只能在 OpenCode 客户端用）"
+    }
+  ]
+}

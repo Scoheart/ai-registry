@@ -1,0 +1,71 @@
+{
+  "id": "opencode-zen-tinsel-alpha-free-20261205",
+  "title": "OpenCode Zen：隐身模型 Tinsel Alpha Free 限时免费（tinsel-alpha-free，仅部分地区）",
+  "deadline": null,
+  "url": "https://opencode.ai/docs/console/models/",
+  "summary": "据 OpenCode 官方模型文档本轮核验，目录中仍列出隐身模型 Tinsel Alpha Free，模型 id 为 tinsel-alpha-free，输入、输出和缓存读均标 Free。官方写这是限时免费，用于收集反馈并改进；仅在部分地区可用；数据不用于模型训练，保留 30 天。调用接口列为 /v1/responses。文档写明免费聊天模型需使用 OpenCode。据 X 上的报道，@opencode 于北京时间 2026-12-05 11:53 发帖称还将免费数日（free for the next few days），并提到约 1M 上下文、多模态、不用于训练、仅部分地区可用；官方仍未公布具体结束日和可用地区名单，本条不据此臆造截止日期。社区另有说法称上线约 19 分钟后曾被撤下，但文档本轮仍在目录中，可用性可能不稳定。同一隐身模型另有 OpenRouter 与 Vercel AI Gateway 入口，见本轮新条，不是同一接入渠道。",
+  "claim_steps": [
+    "打开 https://opencode.ai/docs/console/models/ 确认 tinsel-alpha-free 仍在免费表中",
+    "在 OpenCode 客户端登录已有账号，于模型列表选择 tinsel-alpha-free",
+    "若列表中看不到或调用失败，可能是地区限制或限时目录变化，不要为此去充值"
+  ],
+  "collected_at": "2026-12-05T09:12:48+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "免费聊天模型需在 OpenCode 客户端选用 tinsel-alpha-free；仅部分地区可用，官方未公布结束日。本轮无法代为登录客户端。不要为此充值或绑卡。",
+    "at": "2026-12-05T09:12:48+08:00"
+  },
+  "platform": "OpenCode Zen",
+  "category": "providers",
+  "claim_guide": [
+    {
+      "step": "确认文档仍列出该模型",
+      "detail": "打开 OpenCode Console 模型文档，确认 Tinsel Alpha Free / tinsel-alpha-free 仍标 Free。",
+      "url": "https://opencode.ai/docs/console/models/"
+    },
+    {
+      "step": "在 OpenCode 中登录并选用",
+      "detail": "在 OpenCode 客户端登录已有账号，于模型列表选择 tinsel-alpha-free。官方接口列为 https://opencode.ai/inference/openai/v1/responses 。",
+      "note": "仅部分地区可用；官方写免费聊天模型需使用 OpenCode"
+    },
+    {
+      "step": "不要为此付费",
+      "detail": "若看不到该模型或调用失败，请稍后重试或换地区，不要为此添加积分或绑卡。"
+    }
+  ],
+  "product": "OpenCode Zen Tinsel Alpha Free",
+  "model": "tinsel-alpha-free",
+  "type": "限时免费",
+  "source": "OpenCode 官方模型文档 https://opencode.ai/docs/console/models/（本轮 2026-12-05 15:00 档核验仍列出）；据 X 上的报道 https://x.com/opencode/status/2129061559817076877（@opencode，北京时间 2026-12-05 11:53）",
+  "providers": [
+    {
+      "name": "OpenCode Zen",
+      "action_url": "https://opencode.ai/docs/console/models/"
+    }
+  ],
+  "agents": [
+    {
+      "name": "OpenCode",
+      "action_url": "https://opencode.ai/docs/zen/"
+    }
+  ],
+  "models": [
+    {
+      "name": "Tinsel Alpha Free",
+      "action_url": "https://opencode.ai/docs/console/models/"
+    }
+  ],
+  "scenes": [
+    "api",
+    "ide",
+    "agent"
+  ],
+  "barriers": [
+    "region_restricted",
+    "need_app"
+  ],
+  "updated_at": "2026-12-05T15:10:35+08:00",
+  "update_note": "补充官方账号帖文：还将免费数日，未公布具体结束日",
+  "last_verified_at": "2026-12-05T15:10:35+08:00"
+}

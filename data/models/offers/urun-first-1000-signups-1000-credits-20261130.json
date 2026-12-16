@@ -1,0 +1,78 @@
+{
+  "id": "urun-first-1000-signups-1000-credits-20261130",
+  "title": "uRun：前 1000 名注册送 1000 credits（限时；推荐双方再各得 1000）",
+  "platform": "uRun",
+  "product": "uRun",
+  "model": "Whisper / LTX 2.5 / Kokoro / Qwen3.8-27B / Sense",
+  "type": "注册赠额",
+  "deadline": null,
+  "url": "https://urun.sh/pricing",
+  "source": "uRun 官方定价页与账单文档",
+  "summary": "据 uRun 官方定价页与账单文档核实：前 1000 名注册可获 1000 免费 credits，限时；推荐朋友后双方再各得 1000。这是实时推理云（定价页与首页提到 Whisper、LTX 2.5、Kokoro、Qwen3.8-27B 以及 Sense 等），credits 从同一余额扣减。账单文档写免费档注册赠额和推荐赠额 1 年后过期。没有日历截止日，只有 limited time 和名前 1000 名上限，名额是否已经满员需在注册时以控制台为准。领取是否必须绑卡，这两页都没写清。付费订阅的 automatic refill 默认开启，且可能产生 overages；余额用尽后实时会话会很快停止、新会话会被拒绝。不要打开自动充值，也不要在绑卡或付费条款不清时继续。未找到首次公布日期，不能写成今天下午之后才上线。",
+  "claim_steps": [
+    "打开 https://urun.sh/pricing 确认「first 1,000 sign-ups get 1,000 free credits」仍在",
+    "需要时再看 https://docs.urun.sh/docs/console/billing-usage 中赠额有效期",
+    "从官网注册；若要求绑卡、开通付费订阅或自动充值，请停止",
+    "注册后在控制台确认 1000 credits 是否到账，以及到期时间",
+    "不要打开 auto top-up 或付费订阅"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对定价页",
+      "detail": "确认前 1000 名注册赠额和推荐赠额的文案仍在。",
+      "url": "https://urun.sh/pricing"
+    },
+    {
+      "step": "核对账单文档",
+      "detail": "查看免费档注册赠额与推荐赠额的过期规则，以及自动充值说明。",
+      "url": "https://docs.urun.sh/docs/console/billing-usage"
+    },
+    {
+      "step": "注册账号",
+      "detail": "从官网注册。若页面要求添加支付方式、开通付费计划或打开自动充值，请停止。",
+      "url": "https://urun.sh/"
+    },
+    {
+      "step": "确认到账",
+      "detail": "在控制台查看 credits 余额和到期时间。账单文档写免费档注册赠额与推荐赠额 1 年有效。",
+      "note": "名额只有前 1000 名，若已满员则不会到账。"
+    },
+    {
+      "step": "关闭自动充值",
+      "detail": "不要打开 auto top-up。付费订阅的自动 refill 默认开启且可能产生超额，不要为领赠额去开付费订阅。"
+    }
+  ],
+  "providers": [
+    {
+      "name": "uRun",
+      "action_url": "https://urun.sh/pricing"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Qwen3.8-27B",
+      "action_url": "https://urun.sh/"
+    },
+    {
+      "name": "Whisper large-v3",
+      "action_url": "https://urun.sh/"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "barriers": [
+    "need_signup",
+    "card_unclear",
+    "limited_slots"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官网确认前 1000 名注册赠额，但这两页未写清是否必须绑卡；付费订阅默认自动 refill 且可能超额。本轮未代为注册。不要打开自动充值。",
+    "at": "2026-11-30T21:28:10+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-11-30T21:28:10+08:00"
+}

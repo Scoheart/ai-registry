@@ -1,0 +1,57 @@
+{
+  "id": "crawl4ai-cloud-free-1000-credits-monthly-20261123",
+  "title": "Crawl4AI Cloud：免费档每月 1,000 credits（免绑卡，约最多 1 万页）",
+  "platform": "Crawl4AI Cloud",
+  "product": "Crawl4AI Cloud",
+  "model": "",
+  "type": "爬取 API 免费档",
+  "deadline": null,
+  "url": "https://crawl4ai.com/pricing",
+  "source": "Crawl4AI Cloud 官方定价页与 FAQ（本轮核验）",
+  "summary": "据 Crawl4AI Cloud 官方定价页和 FAQ：免费档 $0，无需信用卡，每月 1,000 credits，大约相当于最多 1 万个普通页面（普通页 0.1 credit，真实浏览器页 0.5，难站 2；失败不扣分）。速率 10 次/分钟、同时 2 个请求，超速率返回 429。未注册也可先试 20 credits；验证邮箱后获得每月 1,000 credits。这是官方托管的爬取/抽取/搜索 API，不是聊天模型。FAQ 未逐字写明月度额度用尽后是硬停还是提示升级，但免费档明确不要求绑卡；不要添加支付方式，以免付费升级。官方未写活动截止日。",
+  "claim_steps": [
+    "打开 https://crawl4ai.com/pricing 确认免费档条款",
+    "在定价页点 Get a free key / 打开控制台，验证邮箱后领取每月 1,000 credits",
+    "不要添加支付方式；用控制台给出的 API key 按文档调用"
+  ],
+  "claim_guide": [
+    {
+      "step": "阅读定价与 FAQ",
+      "detail": "确认免费档 $0、免绑卡、每月 1,000 credits 和速率限制。",
+      "url": "https://crawl4ai.com/pricing"
+    },
+    {
+      "step": "领取免费 key",
+      "detail": "在定价页或控制台走 Get a free API key / Sign in，按页面验证邮箱。",
+      "url": "https://crawl4ai.com/pricing"
+    },
+    {
+      "step": "不要绑卡或升级",
+      "detail": "停留在 Free 档，不要添加支付方式，不要点付费套餐。"
+    },
+    {
+      "step": "按文档调用",
+      "detail": "用控制台里的 key 调用 scrape/extract/search 等接口；超速率会 429。"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Crawl4AI Cloud",
+      "action_url": "https://crawl4ai.com/pricing"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "search"
+  ],
+  "barriers": [],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "免费档免绑卡，但本轮定时任务无法代填登录凭据；请本人打开 https://crawl4ai.com/pricing 领取免费 key，验证邮箱后不要添加支付方式。",
+    "at": "2026-11-23T00:25:01+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-11-23T00:25:01+08:00"
+}

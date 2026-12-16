@@ -1,0 +1,80 @@
+{
+  "id": "orkas-desktop-500-lifetime-credits-20261112",
+  "title": "Orkas：开源多 Agent 桌面应用，新用户在桌面端登录送 500 永久积分（可用 Claude Opus 5.5 / GPT-6.1 Sol / Kimi K3）",
+  "platform": "Orkas",
+  "product": "Orkas 桌面应用（Mac / Windows）",
+  "model": "Claude Opus 5.5 / GPT-6.1 Sol / Kimi K3 等内置模型",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://orkas.ai/pricing/",
+  "source": "Orkas 官网定价页（11/12 00:10 北京抓取）、that.promo 11/11 核实条目、GitHub Orkas-AI/Orkas",
+  "summary": "Orkas 是一款免费开源（MIT）、本地优先的多 Agent 桌面应用（Mac 和 Windows），由一个「指挥官」协调多个专职 Agent，可接入本地的 Claude Code、Codex、OpenCode 等。官方定价页写明 Free 档送 500 永久积分（lifetime credits，不过期），可用于 Orkas 内置模型（含 Claude Opus 5.5、GPT-6.1 Sol、Kimi K3 等）、联网搜索、生图、生视频、语音和连接器；官方估算 1000 积分约等于 70–350 次任务对话或 2000 次搜索，500 积分大约是其一半。定价页还提到积分也可通过 API Key 在外部产品里使用。Free 档另含最多 5 个共享项目、100MB 云存储。限制：积分只在桌面端登录时发放，网页登录不送；一次性赠送，用完需订阅或买积分包。门槛：下载桌面客户端并注册登录，官方未要求绑卡。",
+  "claim_steps": [
+    "打开 Orkas 下载页，下载 Mac 或 Windows 桌面客户端",
+    "安装后在桌面客户端里注册并登录（必须在桌面端登录才发积分）",
+    "在账户 / 积分页面确认 500 永久积分到账",
+    "在客户端里选择内置模型开始使用"
+  ],
+  "claim_guide": [
+    {
+      "step": "下载客户端",
+      "detail": "打开 Orkas 下载页，选择 Mac 或 Windows 版本下载安装",
+      "url": "https://orkas.ai/download/",
+      "note": "开源仓库 GitHub Orkas-AI/Orkas"
+    },
+    {
+      "step": "桌面端登录",
+      "detail": "打开客户端，按提示注册并登录账号",
+      "url": "https://orkas.ai/",
+      "note": "网页登录不发放欢迎积分"
+    },
+    {
+      "step": "确认积分",
+      "detail": "在客户端账户或积分页面查看 500 lifetime credits 是否到账",
+      "url": "https://orkas.ai/pricing/",
+      "note": ""
+    },
+    {
+      "step": "选择模型",
+      "detail": "在客户端里选择 Orkas 内置模型（如 Claude Opus 5.5、GPT-6.1 Sol、Kimi K3）",
+      "url": "https://orkas.ai/pricing/",
+      "note": "也可接入你自己的 API Key，不扣 Orkas 积分"
+    },
+    {
+      "step": "开始任务",
+      "detail": "在对话中给「指挥官」下达任务，由它分派给专职 Agent 执行",
+      "url": "https://orkas.ai/",
+      "note": ""
+    }
+  ],
+  "providers": [],
+  "agents": [
+    {
+      "name": "Orkas",
+      "action_url": "https://orkas.ai/download/"
+    }
+  ],
+  "models": [
+    {
+      "name": "Claude Opus 5.5（Orkas 内置）",
+      "action_url": "https://orkas.ai/pricing/"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "agent",
+    "chat"
+  ],
+  "barriers": [
+    "need_client",
+    "new_user_only"
+  ],
+  "category": "agents",
+  "collected_at": "2026-11-12T00:15:00+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "积分只在 Mac / Windows 桌面客户端登录时发放，网页登录不送，无法在云端浏览器代领",
+    "at": "2026-11-12 00:15 北京"
+  }
+}

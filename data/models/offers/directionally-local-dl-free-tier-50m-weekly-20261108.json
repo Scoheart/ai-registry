@@ -1,0 +1,68 @@
+{
+  "id": "directionally-local-dl-free-tier-50m-weekly-20261108",
+  "title": "Directionally Local（dl）：GitHub 登录每周最多 5000 万免费 Token（GPT-6 Luna / DeepSeek）",
+  "model": "GPT-6 Luna、DeepSeek V4.1 Flash（完整档另有 GPT-6.1 Sol、GPT-6 Astra）",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://x.com/27_bishal/status/2119371491422921000",
+  "summary": "开源终端编码 Agent Directionally Local（命令 dl）官网确认有免费档：GitHub 登录、不用绑卡，完整档每周 GPT-6 Luna 与 DeepSeek V4.1 Flash 共享 5000 万 Token，另有 Sol 1000 万、Astra 300 万，且每周上限约 20 美元。新号或低活跃 GitHub 账号走 Starter，只能用 DeepSeek、每周 500 万。免费凭据仅限本机 dl，高峰可能排队。完整档需 GitHub 满 90 天且有 3 个公开仓库或近一年 50 次贡献：每周 Luna 与 DeepSeek 共享 5000 万 Token，Sol 1000 万、Astra 300 万，另有约 20 美元周上限（先到先停）；不符条件走 Starter：仅 DeepSeek、每周 500 万；使用邀请码也可升完整档；会话里 /invite 邀请好友，双方当周都用满 3 天则各加 1000 万，最多每周加 5000 万；高峰期可能排队或暂停；免费凭据只许用在本机 dl，拿到其他工具可能封号，后台任务需自带 Key；测试阶段可能随时调整。门槛：首次选 Free，用 GitHub 设备码在浏览器授权（会读取账号年龄、公开仓库与贡献数，并要联系邮箱），无需绑卡。",
+  "source": "X @27_bishal / @pengsonal；官网 https://dl.new/ 、安装文档 https://directionallylocal.com/docs/install/ 、模型说明 https://directionallylocal.com/docs/autopilot/models-and-providers/ 与条款 https://directionallylocal.com/terms/ 核实",
+  "collected_at": "2026-11-08T18:45:00+08:00",
+  "expired": false,
+  "providers": [
+    {
+      "name": "Directionally Local 安装",
+      "action_url": "https://dl.new/"
+    },
+    {
+      "name": "Directionally Local 文档",
+      "action_url": "https://directionallylocal.com/docs/install/"
+    }
+  ],
+  "agents": [
+    {
+      "name": "Directionally Local (dl)",
+      "action_url": "https://dl.new/"
+    }
+  ],
+  "models": [
+    {
+      "name": "GPT-6 Luna / DeepSeek V4.1 Flash（免费档）",
+      "action_url": "https://directionallylocal.com/docs/autopilot/models-and-providers/"
+    }
+  ],
+  "scenes": [
+    "coding"
+  ],
+  "barriers": [
+    "need_client"
+  ],
+  "platform": "Directionally Local",
+  "claim_guide": [
+    {
+      "step": "打开官方站点或下载页",
+      "detail": "这一条主要在客户端、IDE 或插件内领取，而不是只在网页开 Key。可用的官方入口包括：Directionally Local 安装：https://dl.new/。Directionally Local 文档：https://directionallylocal.com/docs/install/。注册/登录入口：https://alysiscode.com",
+      "url": "https://dl.new/"
+    },
+    {
+      "step": "安装应用",
+      "detail": "只从官方站点或条目给出的官方地址安装，避免第三方改装包。安装后打开应用"
+    },
+    {
+      "step": "在应用内登录",
+      "detail": "需要先安装对应的客户端、插件或 IDE。安装后在应用内登录：若有 Google 登录请优先使用，否则按应用支持的 GitHub / 邮箱方式登录",
+      "url": "https://dl.new/"
+    },
+    {
+      "step": "领取或启用免费额度",
+      "detail": "主要在客户端、IDE 或插件里领取，不只是网页开一个 Key。都要装客户端/插件，或 GitHub 登录，或候补邀请。不适合批量自动网页申请。如何领取：在 macOS/Linux（Windows 用 WSL）的项目目录执行 curl -fsSL https://dl.new | sh（或 npm install -g directionallylocal 再运行 dl）。首次选 Free，用 GitHub 设备码在浏览器授权（会读取账号年龄、公开仓库与贡献数，并要联系邮箱），不用绑卡。完整档需 GitHub 满 90 天且有 3 个公开仓库或近一年 50 次贡献：每周 Luna 与 DeepSeek 共享 5000 万 Token，Sol 1000 万、Astra 300 万，另有约 20 美元周上限（先到先停）。不符条件走 Starter：仅 DeepSeek、每周 500 万。使用邀请码也可升完整档。会话里 /invite 邀请好友，双方当周都用满 3 天则各加 1000 万，最多每周加 5000 万。高峰期可能排队或暂停。免费凭据只许用在本机 dl，拿到其他工具可能封号，后台任务需自带 Key。测试阶段可能随时调整"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "在应用内对目标模型发一条短消息，或查看用量页出现了免费额度/次数，即表示领取成功。若完全没有 API Key 入口，就不必强行去找"
+    }
+  ],
+  "claim_steps": [
+    "在 macOS/Linux（Windows 用 WSL）的项目目录执行 curl -fsSL https://dl.new | sh（或 npm install -g directionallylocal 再运行 dl）。"
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "llminferenceapi-050usd-trial-credit-7days-no-card-20261202",
+  "title": "LLM Inference API：新账号 $0.50 试用额度，官方免绑卡，7 天有效（按量扣费额度，不是单价免费）",
+  "platform": "LLM Inference API",
+  "product": "LLM Inference API",
+  "model": "uncensored",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://llminferenceapi.com/",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验官方首页 https://llminferenceapi.com/ 、官方定价页 https://llminferenceapi.com/pricing 、官方文档 https://llminferenceapi.com/docs 与官方获取 Key 页 https://llminferenceapi.com/get-api-key 。不要把 $20 起的加密货币充值、充值加成或用尽后的付费余额写成新条。官方要求注册后在 Key 页一键领取试用额度，本轮未代注册、也未代领取。",
+  "summary": "LLM Inference API（llminferenceapi.com）提供官方托管的 OpenAI 兼容推理 API，可直接调用，不必自行部署。官方获取 Key 页写：No card needed. After sign-up, claim $0.50 of free test credit with one click (once per person)；同一页写 Instant Access：No phone number or credit card is required to start with your trial credit；Billing and trial details：New users get $0.50 of trial credit valid for 7 days, one per person, requiring no credit card or phone number. Claim this credit with one click on your API key page。FAQ：Do I need a credit card to sign up? No, you do not need a credit card or phone number to create an account and receive your trial credit. You only need to provide an email address and create a password. A payment method is only required when you choose to top up your prepaid balance。官方定价页写：Trial credit $0.50 of credit valid 7 days, no card needed · Trial key: 2 parallel requests, 60 req/min; full limits (8 and 300) after first top-up。官方首页亦写 New accounts start with $0.50 in trial credit valid for 7 days, requiring no credit card，以及 You can start using the free $0.50 trial credit without adding a credit card，并再次要求在 API key 页一键领取。这是按量扣费额度，不是单价免费：官方定价为每百万输入 token $0.15、输出 $0.50，在试用余额上按量扣除。注册入口是 https://llminferenceapi.com/get-api-key ，可用 Google 或邮箱密码（至少 8 位），注册后立刻显示 Key；基址为 https://api.llminferenceapi.com/v1 ，模型 id 必须填 uncensored，走 OpenAI 兼容 /v1/chat/completions，支持 SSE 流式与 tool/function calling。官方文档写：A 402 error means your prepaid credits are exhausted；错误表 402 no_credit out of credit; add credit and retry；超限返回 429 rate_limited 或 concurrency。FAQ 写余额到零后 Key 仍有效，但会停止收到响应。试用 Key 官方限额为同时 2 路、每分钟 60 次；首次充值后才升到同时 8 路、每分钟 300 次——不要为提高限额去充值。用尽后的 $20 起加密货币充值（USDT TRC20 / USDC Base）及大额加成不要写成新条。官方未公布这条试用赠额活动本身的结束日期。官方获取 Key 页与定价页写试用额度 valid for 7 days，但同一获取 Key 页 FAQ 又写 Any remaining prepaid credits, whether from the trial or top-ups, never expire。请以控制台实际余额和过期提示为准，规划时按 7 天有效。",
+  "free_terms": "入口：https://llminferenceapi.com/get-api-key 。用 Google 或邮箱密码注册（官方写 No card needed，亦不必留电话）。注册后必须在同一 Key 页一键领取 $0.50 免费试用额度（官方写 once per person，valid for 7 days）。调用 https://api.llminferenceapi.com/v1/chat/completions ，模型填 uncensored。这是按量扣费额度，不是单价免费。试用 Key 官方限额为同时 2 路、每分钟 60 次。余额用尽返回 402 no_credit。若注册或领取时被要求绑卡、付款或打开自动充值，请停止。不要为领取这 $0.50 或提高限额去充值。官方未写活动截止日，赠额过期以控制台为准。",
+  "claim_steps": [
+    "打开 https://llminferenceapi.com/get-api-key 、https://llminferenceapi.com/pricing 与 https://llminferenceapi.com/docs ，确认仍写 $0.50 trial credit valid 7 days、no card needed，以及需在 Key 页一键领取",
+    "在 https://llminferenceapi.com/get-api-key 用 Google 或邮箱密码注册，复制立刻显示的 API Key，并按官方说明在同一页一键领取 $0.50 试用额度（每人一次、7 天有效）。官方写不必绑卡、不必留电话。若流程要求绑卡、付款或打开自动充值，立即停止。不要为领取这 $0.50 去充值",
+    "把请求发到 https://api.llminferenceapi.com/v1/chat/completions ，Authorization: Bearer，模型名必须是 uncensored。这是按量扣费额度，不是单价免费",
+    "余额用尽官方返回 402 no_credit；超限返回 429。试用档官方为同时 2 路、每分钟 60 次。不要为继续调用或提高限额去充值，除非你自己决定付费。赠额从领取起 7 天有效，以控制台余额为准"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方获取 Key 页与定价页",
+      "detail": "确认仍写新用户 $0.50 试用额度、免绑卡、7 天有效，且需在 Key 页一键领取。这是按量扣费额度，不是单价免费。",
+      "url": "https://llminferenceapi.com/get-api-key"
+    },
+    {
+      "step": "注册并领取试用额度",
+      "detail": "用 Google 或邮箱密码注册，Key 注册后立刻显示。官方写 No card needed. After sign-up, claim $0.50 of free test credit with one click (once per person)。",
+      "url": "https://llminferenceapi.com/get-api-key",
+      "note": "若出现绑卡、付款或自动充值，不要继续。本轮不能代注册或代领取。不要为领取这 $0.50 去充值。"
+    },
+    {
+      "step": "按官方接口调用",
+      "detail": "基址 https://api.llminferenceapi.com/v1 ，模型字段必须填 uncensored，走 /v1/chat/completions。",
+      "url": "https://llminferenceapi.com/docs"
+    },
+    {
+      "step": "注意用尽行为、限速与有效期",
+      "detail": "余额为空返回 402 no_credit；超限返回 429。试用 Key 同时 2 路、每分钟 60 次。赠额从领取起 7 天有效。不要为继续调用或提限去充值。",
+      "url": "https://llminferenceapi.com/docs"
+    }
+  ],
+  "providers": [
+    {
+      "name": "LLM Inference API 首页",
+      "action_url": "https://llminferenceapi.com/"
+    },
+    {
+      "name": "LLM Inference API 获取 Key / 注册",
+      "action_url": "https://llminferenceapi.com/get-api-key"
+    },
+    {
+      "name": "LLM Inference API 文档",
+      "action_url": "https://llminferenceapi.com/docs"
+    },
+    {
+      "name": "LLM Inference API 定价",
+      "action_url": "https://llminferenceapi.com/pricing"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "uncensored",
+      "action_url": "https://llminferenceapi.com/docs"
+    }
+  ],
+  "scenes": [
+    "api",
+    "chat"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方写可用 Google 或邮箱免绑卡注册，并在 Key 页一键领取 $0.50、7 天有效的试用额度（每人一次）；登录/注册和领取需要本人在场，本轮不能代填凭据，也未代注册或代领取。不要为领取这 $0.50 或提高试用限额去绑卡、充值或打开自动充值。",
+    "at": "2026-12-02T05:54:00+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T05:54:00+08:00"
+}

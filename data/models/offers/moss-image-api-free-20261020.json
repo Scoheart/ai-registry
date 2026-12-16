@@ -1,0 +1,59 @@
+{
+  "id": "moss-image-api-free-20261020",
+  "title": "MOSS-Image API 上线，官方宣布免费调用",
+  "model": "MOSS-Image",
+  "type": "API",
+  "deadline": "2026-11-11T12:00:00+08:00",
+  "url": "https://x.com/MOSS_Global/status/2112553676439163165",
+  "summary": "OpenMOSS / 模思（MOSI）官方宣布 MOSS-Image 图像生成 API 上线并免费开放，在 Moss 开放平台控制台创建 API Key 即可调用。平台同时提供 MOSS-TTS、MOSS-VL 等多模态模型 API。限额：未说明期限与限额。截止：官方未写免费截止时间和用量上限。",
+  "source": "x @MOSS_Global（官方）；platform.mosi.cn 控制台可访问",
+  "collected_at": "2026-10-20T22:50:00+08:00",
+  "expired": true,
+  "source_post_id": "2112553676439163165",
+  "post_time_bj": "2026-10-20T22:37:00+08:00",
+  "product": "Moss 开放平台",
+  "providers": [
+    {
+      "name": "Moss 开放平台（API Key 控制台）",
+      "action_url": "https://platform.mosi.cn/"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "MOSS-Image",
+      "action_url": "https://platform.mosi.cn/"
+    }
+  ],
+  "scenes": [
+    "image"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "platform": "Moss 开放平台",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "打开该平台的官网、控制台或文档中给出的注册页。可用的官方入口包括：Moss 开放平台（API Key 控制台）：https://platform.mosi.cn/",
+      "url": "https://platform.mosi.cn/"
+    },
+    {
+      "step": "登录或注册",
+      "detail": "打开登录或注册页，优先点「Continue with Google / 使用 Google 登录」。没有谷歌按钮时，再用邮箱注册（推荐 Gmail），然后到邮箱查收验证邮件或验证码。不要勾选不必要的营销订阅。遇到手机验证、绑卡、实名或人机验证且无法继续时，请自行在该页完成，不要寻找绕过方法",
+      "url": "https://platform.mosi.cn/"
+    },
+    {
+      "step": "领取额度或创建 API Key",
+      "detail": "官方称 MOSS-Image API 免费。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+    },
+    {
+      "step": "建议的密钥设置",
+      "detail": "能设过期时间就选大约一周，能设额度上限就设较低上限。若页面只有「永久」或没有限额选项，按实际界面创建，并尽快把密钥放到安全的地方，而不是聊天记录里"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "回到控制台查看免费额度、余额、模型列表或订单/密钥列表，确认对应项目已经出现。如果是 API，把密钥放到环境变量里，按官方文档发一条最小请求。能正常返回即表示领取成功"
+    }
+  ]
+}

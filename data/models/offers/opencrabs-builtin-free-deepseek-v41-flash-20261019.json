@@ -1,0 +1,55 @@
+{
+  "id": "opencrabs-builtin-free-deepseek-v41-flash-20261019",
+  "title": "OpenCrabs 内置免费 DeepSeek V4.1 Flash：免注册、免 API Key",
+  "model": "DeepSeek V4.1 Flash（200k 上下文，文本+识图）",
+  "type": "模型",
+  "deadline": null,
+  "url": "https://x.com/opencrabs/status/2111043576419295287",
+  "summary": "开源终端 AI Agent OpenCrabs 从 v0.5.10 起在程序里自带一个免费 provider，下载二进制即可直接用 DeepSeek V4.1 Flash（200k 上下文，支持文本和图片附件），不用注册账号、不用填 API Key。内置 provider 免费；需安装 OpenCrabs 客户端；官方 Release 说明写明默认开启识图与生图；目前最新版为 v0.5.11。无需账号与 API Key。未公布额度上限或截止时间，适合零门槛试用 Agent。",
+  "source": "x @opencrabs 官方帖；GitHub opencrabs/opencrabs v0.5.10 Release 说明核实",
+  "collected_at": "2026-10-19T07:48:00+08:00",
+  "expired": false,
+  "source_post_id": "2111043576419295287",
+  "post_time_bj": "2026-10-16T18:36:24+08:00",
+  "product": "OpenCrabs built-in provider",
+  "providers": [],
+  "agents": [
+    {
+      "name": "OpenCrabs",
+      "action_url": "https://github.com/opencrabs/opencrabs/releases/latest"
+    }
+  ],
+  "models": [],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "zero_signup",
+    "need_client"
+  ],
+  "platform": "OpenCrabs",
+  "claim_guide": [
+    {
+      "step": "打开官方说明或下载页",
+      "detail": "这是本地软件、开源网关或目录站，通常不会发放可保存的云端 API Key。可用的官方入口包括：注册/登录入口：https://mac.install.guide/terminal/fm-command",
+      "url": "https://mac.install.guide/terminal/fm-command"
+    },
+    {
+      "step": "安装或启用",
+      "detail": "内置 provider 免费。无需账号与 API Key。需安装 OpenCrabs 客户端"
+    },
+    {
+      "step": "登录或上游密钥（仅当需要时）",
+      "detail": "若工具声明完全免 Key、免注册，就不要额外去注册。若它是聚合网关，需要你自行准备上游平台的已有密钥或本地模型，不要在不可信插件里粘贴重要密钥。安装前尽量审阅开源仓库"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "软件能启动，并且按文档完成一次本地对话或转发请求，即表示可用"
+    },
+    {
+      "step": "注意事项",
+      "detail": "本地工具的效果取决于你的硬件或上游额度"
+    }
+  ]
+}

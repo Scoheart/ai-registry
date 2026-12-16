@@ -1,0 +1,74 @@
+{
+  "id": "aliyun-university-student-300-coupon-20261111",
+  "title": "阿里云云工开物：高校学生认证领 300 元抵扣券（可抵部分云产品含大模型）",
+  "platform": "阿里云",
+  "product": "云工开物学生权益",
+  "model": "阿里云部分公共云产品",
+  "type": "代金券",
+  "deadline": null,
+  "url": "https://university.aliyun.com/",
+  "source": "X @eallon81287（2026-11-11 12:52 北京）；阿里云云工开物活动页规则（2026-11-11 14:12 北京抓取）",
+  "summary": "据 X 上的报道并经阿里云「云工开物」活动页核实，通过阿里云官网学生认证的中国高校在校生（专科、本科、硕士、博士、在职研究生等）每 12 个月可领一张 300 元学生专属优惠券，券有效期 1 年。适用范围是阿里云部分公共云产品，以学生权益专区列出的规格为准，X 帖称页面写明包括计算、存储、网络、数据库、大模型等。同一商品只能抵扣一次，不与其他折扣和优惠券叠加，不能提现；每日数量有限、先到先得，结束时间以官网通知为准。门槛：阿里云账号实名加学生认证，仅限国内高校学生，国际站不适用。",
+  "claim_steps": [
+    "登录阿里云账号，打开 university.aliyun.com",
+    "进入「学生权益」，点「立即申请」完成学生身份认证",
+    "认证通过后在同一页面领取 300 元抵扣券",
+    "在学生权益专区选择适用产品下单时选用该券"
+  ],
+  "claim_guide": [
+    {
+      "step": "登录阿里云",
+      "detail": "用已有阿里云账号登录（需已完成个人实名）",
+      "url": "https://www.aliyun.com/",
+      "note": ""
+    },
+    {
+      "step": "打开云工开物",
+      "detail": "打开云工开物页面，切到顶部「学生权益」，在「我是学生」区域点立即申请",
+      "url": "https://university.aliyun.com/",
+      "note": "每日数量有限"
+    },
+    {
+      "step": "学生认证",
+      "detail": "按页面提示完成学生身份认证",
+      "url": "https://university.aliyun.com/",
+      "note": "必须本人操作，仅国内高校在校生"
+    },
+    {
+      "step": "领取抵扣券",
+      "detail": "认证通过后回到学生权益页领取 300 元云工开物学生专属优惠券",
+      "url": "https://university.aliyun.com/",
+      "note": "券有效期 1 年"
+    },
+    {
+      "step": "下单使用",
+      "detail": "在学生权益专区挑选适用产品下单，结算页选用该券",
+      "url": "https://university.aliyun.com/",
+      "note": "同一商品只抵一次"
+    }
+  ],
+  "providers": [
+    {
+      "name": "阿里云云工开物",
+      "action_url": "https://university.aliyun.com/"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "chat"
+  ],
+  "barriers": [
+    "cn_account",
+    "need_realname",
+    "student"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-11T14:25:00+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "需要国内高校学生身份认证和阿里云实名，必须本人在 university.aliyun.com 学生权益页申请；不是在校生则无法领取",
+    "at": "2026-11-11 14:25 北京"
+  }
+}

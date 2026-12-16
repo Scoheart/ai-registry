@@ -1,0 +1,64 @@
+{
+  "id": "constellation-gate-free-glm53-flash-qwen38-flash-1m-20261020",
+  "title": "Constellation Gate：GLM-5.3-Flash / Qwen3.8 Flash 免费调用（1M 上下文，Free 计划 $0）",
+  "model": "GLM-5.3-Flash、Qwen3.8 Flash",
+  "type": "API",
+  "deadline": null,
+  "url": "https://x.com/codebrandes/status/2111075066025033792",
+  "summary": "AI 网关 Constellation Gate 的模型页把 Z.ai GLM-5.3-Flash 和 Qwen3.8 Flash 列为“Free models”，输入输出都免费。注册 Constellation Gate Free 计划（$0，每月 2 万次记录请求）即可免费调用 GLM-5.3-Flash 与 Qwen3.8 Flash；网关本身有 $0 永久 Free 计划（每月 2 万次记录请求），注册后拿 Key 用一个 OpenAI 兼容地址调用，其他模型按量付费或自带 Key；发帖人（似为 Gate 团队成员）称不拿用户数据训练；免费期限未公布；AI 网关 Constellation Gate 的模型页把 Z.ai GLM-5.3-Flash 和 Qwen3.8 Flash 列为“Free models”，输入输出都免费、上下文 1M，支持工具调用与推理。截止：无公布截止时间。",
+  "source": "x @codebrandes 回帖；constellationgate.ai/models 与 /pricing 已核实（Free models 区块列出两款 $0 模型，Free 计划 $0）",
+  "collected_at": "2026-10-20T01:05:00+08:00",
+  "expired": false,
+  "source_post_id": "2111075066025033792",
+  "post_time_bj": "2026-10-16T20:41:32+08:00",
+  "product": "Constellation Gate",
+  "providers": [
+    {
+      "name": "Constellation Gate（注册拿 Key）",
+      "action_url": "https://app.constellationgate.ai/sign-up"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Gate 模型目录（Free models）",
+      "action_url": "https://constellationgate.ai/models"
+    },
+    {
+      "name": "价格与 Free 计划",
+      "action_url": "https://constellationgate.ai/pricing"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "platform": "Constellation Gate",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "打开该平台的官网、控制台或文档中给出的注册页。可用的官方入口包括：Constellation Gate（注册拿 Key）：https://app.constellationgate.ai/sign-up。注册/登录入口：https://app.constellationgate.ai/",
+      "url": "https://app.constellationgate.ai/sign-up"
+    },
+    {
+      "step": "登录或注册",
+      "detail": "打开登录或注册页，优先点「Continue with Google / 使用 Google 登录」。没有谷歌按钮时，再用邮箱注册（推荐 Gmail），然后到邮箱查收验证邮件或验证码。不要勾选不必要的营销订阅。遇到手机验证、绑卡、实名或人机验证且无法继续时，请自行在该页完成，不要寻找绕过方法",
+      "url": "https://app.constellationgate.ai/sign-up"
+    },
+    {
+      "step": "领取额度或创建 API Key",
+      "detail": "注册 Constellation Gate Free 计划（$0，每月 2 万次记录请求）即可免费调用 GLM-5.3-Flash 与 Qwen3.8 Flash。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+    },
+    {
+      "step": "建议的密钥设置",
+      "detail": "能设过期时间就选大约一周，能设额度上限就设较低上限。若页面只有「永久」或没有限额选项，按实际界面创建，并尽快把密钥放到安全的地方，而不是聊天记录里"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "回到控制台查看免费额度、余额、模型列表或订单/密钥列表，确认对应项目已经出现。如果是 API，把密钥放到环境变量里，按官方文档发一条最小请求。能正常返回即表示领取成功"
+    }
+  ]
+}

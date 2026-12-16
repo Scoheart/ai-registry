@@ -1,0 +1,57 @@
+{
+  "id": "isaacus-100usd-new-user-credits-20261201",
+  "title": "Isaacus：新用户添加支付方式后获 $100 API 额度（须两个月内用完；必须绑卡）",
+  "platform": "Isaacus",
+  "product": "Isaacus API",
+  "model": "",
+  "type": "注册赠额",
+  "deadline": null,
+  "url": "https://isaacus.com/pricing",
+  "source": "isaacus.com 官方定价页与官方博文",
+  "summary": "据 Isaacus 官方定价页：这是面向法律场景的 AI API（嵌入、重排、分类、抽取、富化）。页面写 All new users to the Isaacus API receive $100 in free credits immediately upon adding a payment method，且须在两个月内使用。必须先添加支付方式才能得到这 $100，不能写成免绑卡。用尽后按量计费，存在自动扣费风险。没有单独的活动日历截止；两个月时限从添加支付方式起算，时区未写。官方另有 Startup Program（前四个月 5,000 美元额度加首年五折）须另申请。官方博文日期为 2025-04-03，属于长期新用户政策，不是过去 24 小时新宣布，库存此前未收录。按输入 token 计费，含 boilerplate 和 chunking，实际消耗可能高于原始输入。",
+  "claim_steps": [
+    "打开 https://isaacus.com/pricing 和 https://isaacus.com/docs/quickstart 阅读条款",
+    "若你接受必须添加支付方式、用尽后按量计费，再在 Isaacus Platform 添加支付方式并查看 $100 是否到账",
+    "不要在未确认计费硬停的情况下打开自动扣费",
+    "到账后按 Quickstart 创建 API Key"
+  ],
+  "claim_guide": [
+    {
+      "step": "阅读官方条款",
+      "detail": "确认必须先加支付方式，以及两个月使用期限。",
+      "url": "https://isaacus.com/pricing"
+    },
+    {
+      "step": "自行决定是否绑卡",
+      "detail": "本优惠必须添加支付方式。用尽后按量计费，有自动扣费风险。不接受就不要领取。",
+      "url": "https://isaacus.com/docs/quickstart"
+    },
+    {
+      "step": "建 key",
+      "detail": "额度到账后再在平台创建 API Key。"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Isaacus",
+      "action_url": "https://isaacus.com/pricing"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "api",
+    "legal"
+  ],
+  "barriers": [
+    "need_card"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方明确须添加支付方式才能得到 $100，用尽后按量计费。按零费用门槛不能自动领取，请你本人决定是否绑卡。",
+    "at": "2026-12-01T09:19:43+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-01T09:19:43+08:00"
+}

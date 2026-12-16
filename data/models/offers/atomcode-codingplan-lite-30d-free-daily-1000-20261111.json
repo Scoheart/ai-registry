@@ -1,0 +1,66 @@
+{
+  "agents": [],
+  "models": [],
+  "expired": false,
+  "collected_at": "2026-11-11T03:05:00+08:00",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "需在 AtomCode 客户端内执行 /login 领取（每日限量），需你本人操作。",
+    "at": "2026-11-11T03:28:00+08:00"
+  },
+  "id": "atomcode-codingplan-lite-30d-free-daily-1000-20261111",
+  "providers": [
+    {
+      "name": "AtomCode（AtomGit CodingPlan）",
+      "action_url": "https://atomcode.atomgit.com/docs/zh/login.html"
+    }
+  ],
+  "scenes": [
+    "coding"
+  ],
+  "barriers": [
+    "need_client",
+    "cn_account"
+  ],
+  "title": "AtomGit AtomCode：/login 免费领 CodingPlan Lite 30 天（每日限量 1000 人），Pro 体验版 7 天（每日 10:00 限量 100 人）",
+  "platform": "AtomGit",
+  "product": "AtomCode CodingPlan",
+  "model": "",
+  "type": "额度",
+  "deadline": "",
+  "url": "https://atomcode.atomgit.com/docs/zh/login.html",
+  "source": "AtomCode 官方文档 atomcode.atomgit.com（登录方式）；火花工坊「今日 AI 免费额度」；AtomCode 仓库 PR #1151",
+  "summary": "据 AtomCode 官方文档：AtomCode 是 AtomGit（CSDN / 开放原子开源基金会旗下代码托管平台）的终端编程 Agent。只能在 AtomCode 客户端里用。Lite 30 天，每日限量 1000 人；Pro 体验版 7 天，每日 10:00 起限量 100 人；Pro 30 天需在活动仓库合入 PR；额度按 5 小时滚动窗口计；需 AtomGit 账号；只能在 AtomCode 客户端内使用；名额每天领完即止，atomcode status 可查用量和到期时间；在 AtomCode 里执行 /login 完成 AtomGit 授权，就会自动申领 CodingPlan 免费额度并配好模型；文档列的 Lite 模型是 deepseek-v4-flash 和 Qwen3-VL-8B，但仓库 PR #1151 指出这份列表已过时，实际模型以 /status 为准。",
+  "claim_steps": [
+    "安装 AtomCode 并启动 atomcode",
+    "执行 /login（或 atomcode login），在浏览器里完成 AtomGit 授权",
+    "系统自动申领当前能领的最高档 CodingPlan 并写好模型配置",
+    "执行 /status 查看额度和到期时间",
+    "安装 AtomCode 后在 TUI 执行 /login（或命令行 atomcode login），浏览器完成 AtomGit 授权后自动申领"
+  ],
+  "claim_guide": [
+    {
+      "step": "安装并启动 AtomCode",
+      "detail": "按官方文档安装 AtomCode，首次启动会弹出 3 步向导，第 3 步选「用 AtomGit CodingPlan 一键接入」",
+      "url": "https://atomcode.atomgit.com/docs/zh/login.html"
+    },
+    {
+      "step": "执行 /login",
+      "detail": "已在 TUI 里时随时执行 /login。脚本或服务器场景用 atomcode login。浏览器会打开 AtomGit 授权页，点允许"
+    },
+    {
+      "step": "自动申领",
+      "detail": "授权后系统自动发放当前能领的最高档：Lite 30 天（每日限量 1000 人）、Pro 体验版 7 天（每日 10:00 限量 100 人）。Pro 30 天需在活动仓库合入 PR",
+      "note": "名额每天领完即止，想领 Pro 体验版要赶北京时间 10:00"
+    },
+    {
+      "step": "确认模型",
+      "detail": "文档列的 Lite 模型是 deepseek-v4-flash 和 Qwen3-VL-8B，但仓库 PR 指出这份列表已过时，实际模型以 /status 和 /model 显示为准",
+      "url": "https://gitcode.com/atomgit_atomcode/atomcode/pull/1151"
+    },
+    {
+      "step": "查看用量",
+      "detail": "atomcode status（或 TUI 内 /status）可查看 CodingPlan 用量和到期时间。额度按 5 小时滚动窗口计"
+    }
+  ]
+}

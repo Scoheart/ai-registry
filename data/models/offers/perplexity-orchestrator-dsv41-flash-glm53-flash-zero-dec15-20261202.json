@@ -1,0 +1,83 @@
+{
+  "id": "perplexity-orchestrator-dsv41-flash-glm53-flash-zero-dec15-20261202",
+  "title": "Perplexity Orchestrator：DeepSeek V4.1 Flash 与 GLM 5.3 Flash 按 $0.00/百万 Token 计费至 2026-12-15（须另购 API credits 才能解锁）",
+  "platform": "Perplexity",
+  "product": "Perplexity Orchestrator API",
+  "model": "perplexity/deepseek-v4.1-flash / perplexity/glm-5.3-flash",
+  "type": "API 限时 $0 费率",
+  "deadline": "2026-12-15T23:59:59Z",
+  "url": "https://docs.perplexity.ai/docs/resources/changelog",
+  "source": "Perplexity 官方 Changelog（December 2026：$0.00 rates for DeepSeek V4.1 Flash and GLM 5.3 Flash on the Orchestrator API，https://docs.perplexity.ai/docs/resources/changelog）、Orchestrator 模型与定价页 https://docs.perplexity.ai/docs/orchestrator/models、限速页 https://docs.perplexity.ai/docs/admin/rate-limits-usage-tiers、Projects & Billing https://docs.perplexity.ai/docs/getting-started/projects（本轮 2026-12-02 约 21:30 北京核验）",
+  "summary": "据 Perplexity 官方 Changelog 与 Orchestrator 模型表核验：促销期内 Orchestrator API 对 perplexity/deepseek-v4.1-flash（262,144 上下文，最多 65,536 输出）和 perplexity/glm-5.3-flash（1,000,000 上下文，最多 131,072 输出）按每百万 input、cached input、output Token 均为 $0.00 计费，两款均为 Usage tier 0。官方写费率适用 through December 15, 2026，且 The $0.00 rates for both models end after December 15, 2026；未公布时区，本条截止暂记 2026-12-15T23:59:59Z。促销期内每个 API 组织、每个模型限额 1,000,000 TPM、5,000,000 TPH（cached input 计入；glm-5.3-flash 的该限额也适用于 Agent API 请求），超限返回 429 且官方写这些请求不计费。官方还写：注册赠金单独不能解锁 Agent API、Orchestrator API 或 batch creation，须向余额添加（购买）API credits 才能使用 Orchestrator；未写最低购买金额。Projects & Billing 要求准备信用卡做支付设置，并写添加支付方式当下不扣款；可开启 Auto reload，额度用尽后 key 会被挡住直到补余额。glm-5.3-flash 在该日期之后恢复 $0.15 / $0.50 / $0.03 每百万 input/output/cache-read；deepseek-v4.1-flash 促销后标价本轮模型表未列出。这与已有的新账号 $10 注册赠金不是同一项，且该赠金不能单独解锁 Orchestrator。不要为了这条去加卡、开启自动充值或购买额度。",
+  "claim_steps": [
+    "打开 https://docs.perplexity.ai/docs/resources/changelog 与 https://docs.perplexity.ai/docs/orchestrator/models，确认 $0.00 费率与截止日仍在",
+    "仅当 API 组织里已经有可用的已购 API credits、并且不需要为此新购或加卡时再继续；不要为了这条去添加支付方式、开启 Auto reload 或购买额度",
+    "在 https://console.perplexity.ai 为已有组织创建 API key，能设限额或过期时尽量收紧",
+    "调用 Orchestrator API，模型名使用 perplexity/deepseek-v4.1-flash 或 perplexity/glm-5.3-flash"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方条款",
+      "detail": "阅读 Changelog 与 Orchestrator 模型表，确认这两款模型仍按 $0.00 计费，以及截止仍写 December 15, 2026。",
+      "url": "https://docs.perplexity.ai/docs/orchestrator/models",
+      "note": "Changelog：https://docs.perplexity.ai/docs/resources/changelog；限速：https://docs.perplexity.ai/docs/admin/rate-limits-usage-tiers"
+    },
+    {
+      "step": "确认自己是否已符合门槛",
+      "detail": "官方写注册赠金单独不能解锁 Orchestrator API，须向余额添加 API credits。仅当账号里已经有可用的已购 credits、且不必为此新购或加卡时再继续。不要为了这条去添加支付方式、开启 Auto reload 或购买额度。",
+      "url": "https://docs.perplexity.ai/docs/getting-started/projects"
+    },
+    {
+      "step": "创建 API key",
+      "detail": "登录 https://console.perplexity.ai，在已有组织里创建 API key。能设置额度上限或过期时间时尽量设小、短期。不要把密钥写到聊天或网页。",
+      "url": "https://console.perplexity.ai"
+    },
+    {
+      "step": "配置调用",
+      "detail": "按 Orchestrator 文档调用，模型名为 perplexity/deepseek-v4.1-flash 或 perplexity/glm-5.3-flash。可用官方模型列表接口核对当前名单。",
+      "url": "https://docs.perplexity.ai/docs/orchestrator/models",
+      "note": "模型列表：https://api.perplexity.ai/orchestrator/v1/models"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Perplexity Changelog",
+      "action_url": "https://docs.perplexity.ai/docs/resources/changelog"
+    },
+    {
+      "name": "Orchestrator 模型与定价",
+      "action_url": "https://docs.perplexity.ai/docs/orchestrator/models"
+    },
+    {
+      "name": "API Console",
+      "action_url": "https://console.perplexity.ai"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "perplexity/deepseek-v4.1-flash",
+      "action_url": "https://docs.perplexity.ai/docs/orchestrator/models"
+    },
+    {
+      "name": "perplexity/glm-5.3-flash",
+      "action_url": "https://docs.perplexity.ai/docs/orchestrator/models"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_paid",
+    "need_card"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方写注册赠金单独不能解锁 Orchestrator API，须向余额添加（购买）API credits；支付设置还要求准备信用卡。本轮未代为加卡、未开启 Auto reload、未购买额度。不要为了这条去绑卡、开启自动充值或充值。",
+    "at": "2026-12-02T21:15:46+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T21:15:46+08:00"
+}

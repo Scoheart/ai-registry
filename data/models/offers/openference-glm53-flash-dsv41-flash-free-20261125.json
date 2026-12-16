@@ -1,0 +1,80 @@
+{
+  "id": "openference-glm53-flash-dsv41-flash-free-20261125",
+  "title": "Openference：GLM-5.3-Flash、DeepSeek-V4.1-Flash-1017 与 Inkling-2-Mini-Uncensored 限免；Free 档现需至少 $1 余额（免费调用不扣）",
+  "platform": "Openference",
+  "product": "Openference Free",
+  "model": "GLM-5.3-Flash-Free / DeepSeek-V4.1-Flash-1017-Free / Inkling-2-Mini-Uncensored-Free",
+  "type": "API 限时免费模型",
+  "deadline": "2026-12-05T07:59:59+08:00",
+  "url": "https://www.openference.com/free-ai-api",
+  "source": "Openference 官方免费 API 页 https://www.openference.com/free-ai-api（本轮 2026-12-02 约 21:30 北京核验）",
+  "summary": "据 Openference 官方免费 API 页 2026-12-03 核验：现有 3 个限时免费模型，调用不占用套餐额度、也不扣除 credit 余额。GLM-5.3-Flash-Free 免费至 2026-12-04 UTC（约北京时间 12/05 07:59），DeepSeek-V4.1-Flash-1017-Free 与重新列出的 Inkling-2-Mini-Uncensored-Free 免费至 2026-12-31 UTC inclusive（约北京时间 2027-01-01 07:59），到期后下线。未订阅的 Free 账号必须先有至少 $1 credit 余额，余额只是门槛、免费调用不会扣掉；余额不足时免费模型返回 HTTP 402（free_model_requires_credits）。已订阅 Minion / Boss / Teams 的账号调用免费模型不需要这笔余额。必须开启流式（stream=true），否则返回 400。当日额度用尽时返回 429 并给出重置时间。本项零费用路径仅适用于已经订阅或账户里已经有至少 $1 余额的用户；不要为了用免费模型去充值或订阅。",
+  "claim_steps": [
+    "打开 https://www.openference.com/free-ai-api 与 https://docs.openference.com/billing/plans ，确认限免模型、截止日和 $1 余额门槛",
+    "仅当账号已订阅 Minion/Boss/Teams，或账户里已经有至少 $1 余额时再继续；不要为了这条去充值或订阅",
+    "在控制台创建 API key，能限制模型时只放行免费模型",
+    "调用 base URL https://api.openference.com/v1 ，模型名 GLM-5.3-Flash-Free 、DeepSeek-V4.1-Flash-1017-Free 或 Inkling-2-Mini-Uncensored-Free，必须设置 stream=true"
+  ],
+  "claim_guide": [
+    {
+      "step": "阅读官方说明",
+      "detail": "先看免费 API 页和 Plans & Usage，确认当前限免模型、截止日，以及 Free 档需至少 $1 余额、已订阅套餐则不需要。",
+      "url": "https://www.openference.com/free-ai-api",
+      "note": "计费文档：https://docs.openference.com/billing/plans"
+    },
+    {
+      "step": "确认自己是否已符合门槛",
+      "detail": "已订阅 Minion、Boss 或 Teams，或账户里已经有至少 $1 余额，才可以按零费用调用。不要为了这条去添加支付方式、购买套餐或充值。"
+    },
+    {
+      "step": "创建 API key",
+      "detail": "登录控制台进入 API Keys，点击 Create API Key。密钥只显示一次。如可限制模型，只放行免费模型。",
+      "url": "https://openference.com"
+    },
+    {
+      "step": "配置调用",
+      "detail": "Base URL 为 https://api.openference.com/v1 ，使用 Bearer 鉴权。免费模型名为 GLM-5.3-Flash-Free、DeepSeek-V4.1-Flash-1017-Free。请求必须带 stream=true，否则返回 400。",
+      "url": "https://www.openference.com/free-ai-api"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Openference",
+      "action_url": "https://openference.com/register"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "GLM-5.3-Flash-Free",
+      "action_url": "https://www.openference.com/free-ai-api"
+    },
+    {
+      "name": "DeepSeek-V4.1-Flash-1017-Free",
+      "action_url": "https://www.openference.com/free-ai-api"
+    },
+    {
+      "name": "Inkling-2-Mini-Uncensored-Free",
+      "action_url": "https://www.openference.com/free-ai-api"
+    }
+  ],
+  "scenes": [
+    "api",
+    "coding"
+  ],
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "Google 登录停在授权确认页，需用户本人确认；未进入控制台或创建 API key。",
+    "at": "2026-11-25T00:26:59+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-11-25T00:21:35+08:00",
+  "updated_at": "2026-12-03T09:25:00+08:00",
+  "update_note": "2026-12-03 核验官方免费 API 页：现写 3 models are free to call right now。Inkling-2-Mini-Uncensored-Free 重新列出（至 31 December 2026 UTC inclusive）；GLM-5.3-Flash-Free 仍至 4 December 2026 UTC；DeepSeek-V4.1-Flash-1017-Free 仍至 31 December 2026 UTC。须 stream；无套餐至少 $1 余额且免费调用不扣该余额。页末 Verified 日期仍是 2026-11-18，以当前表格为准。",
+  "last_verified_at": "2026-12-03T09:25:00+08:00",
+  "update_source": "https://www.openference.com/free-ai-api"
+}

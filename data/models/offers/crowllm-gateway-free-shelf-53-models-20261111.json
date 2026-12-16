@@ -1,0 +1,73 @@
+{
+  "id": "crowllm-gateway-free-shelf-53-models-20261111",
+  "title": "CrowLLM：新 API 网关「免费货架」53 个 :free 模型 $0 调用（免绑卡，OpenAI / Anthropic / Gemini 兼容）",
+  "platform": "CrowLLM",
+  "product": "CrowLLM API 网关",
+  "model": "53 个 :free 模型（如 qwen-3.8-27b:free、deepseek-v4.1-flash:free、longcat-2.5:free、gemma-4-31b-it:free）",
+  "type": "API",
+  "deadline": null,
+  "url": "https://crowllm.com/",
+  "source": "X @crowllmapi 帖（2026-11-11 05:36 北京）；官网 crowllm.com/llms.txt；公开模型目录 crowllm.com/v1/models（2026-11-11 06:15 北京抓取）",
+  "summary": "据 X 上的报道（@crowllmapi）及官网 llms.txt：CrowLLM 是个人开发者做的托管 API 网关，一个 Key 调 200+ 模型，其中一批模型定价为 0 且长期保留，不用绑卡、没有试用倒计时。OpenAI 兼容 base 为 https://crowllm.com/v1，Anthropic 客户端用 https://crowllm.com，Gemini 客户端用 https://crowllm.com/v1beta。免费模型 id 以 :free 结尾（53 个）；有每分钟请求上限（官方未写具体数）；余额为 0 时也能调免费模型；我们匿名抓取 /v1/models 共 180 个模型，其中 53 个以 :free 结尾；新站、上游来源未公开，勿传敏感数据。无需绑卡。无截止。",
+  "claim_steps": [
+    "打开 crowllm.com 注册账号",
+    "创建 API Key，可设模型范围、IP 白名单、消费上限和过期时间",
+    "OpenAI SDK 的 base_url 设为 https://crowllm.com/v1",
+    "GET https://crowllm.com/v1/models 选 :free 结尾的模型调用",
+    "接口地址 https://crowllm.com/v1beta"
+  ],
+  "claim_guide": [
+    {
+      "step": "注册",
+      "detail": "在 CrowLLM 官网注册账号，免绑卡",
+      "url": "https://crowllm.com/"
+    },
+    {
+      "step": "建 Key",
+      "detail": "Key 可限定模型列表、IP 白名单、消费上限和过期时间（据 llms.txt）",
+      "url": "https://crowllm.com/docs/authentication"
+    },
+    {
+      "step": "配置接口",
+      "detail": "OpenAI 类客户端 https://crowllm.com/v1。Anthropic 类 https://crowllm.com（不要加 /v1）。Gemini 类 https://crowllm.com/v1beta",
+      "url": "https://crowllm.com/llms.txt"
+    },
+    {
+      "step": "找免费模型",
+      "detail": "匿名 GET /v1/models 可看目录，id 以 :free 结尾的是 $0 模型（抓取时 53 个）",
+      "url": "https://crowllm.com/v1/models"
+    },
+    {
+      "step": "注意风险",
+      "detail": "新上线的单人项目网关，上游来源未公开，有模型名含 uncensored。只作备用，勿传机密",
+      "note": "第三方网关"
+    }
+  ],
+  "providers": [
+    {
+      "name": "CrowLLM",
+      "action_url": "https://crowllm.com/"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "CrowLLM :free 模型目录",
+      "action_url": "https://crowllm.com/v1/models"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "coding"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "collected_at": "2026-11-11T06:05:00+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "success",
+    "note": "已用 Google 注册并建 Key（额度 $1，11/18 过期）",
+    "at": "2026-11-11T06:20:00+08:00"
+  }
+}

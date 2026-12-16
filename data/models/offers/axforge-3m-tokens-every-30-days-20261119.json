@@ -1,0 +1,88 @@
+{
+  "id": "axforge-3m-tokens-every-30-days-20261119",
+  "title": "AxForge：新账号每 30 天 300 万 serverless Token（须验卡，官方写不扣费）",
+  "platform": "AxForge",
+  "product": "AxForge Serverless API",
+  "model": "qwen3.8-27b / glm-5.3-flash / mimo-v2.6-flash 等",
+  "type": "免费层",
+  "deadline": null,
+  "url": "https://axforge.ai/pricing/",
+  "source": "AxForge 官方定价页与 quickstart 文档（awesome-free-llm-apis 11/17 收录后核到）",
+  "summary": "据 AxForge 官方定价页和条款本轮核实：每个新账号仍包含每 30 天 300 万免费 serverless tokens，但这与目录原先写的「免绑卡」已不一致。定价页现写 after a card check (nothing charged)；条款补充须在 Stripe 页面完成验卡后解锁、不扣费，每张卡 12 个月内只能解锁一次，预付卡不行。该津贴是 launch offer，若有变更会在定价页通知。额度用完后请求会被拒绝，直到主动充值；本轮未见自动转订阅。可调用的是开源或开放权重模型，如 Qwen3.8 27B、GLM-5.3-Flash、MiMo-V2.6-Flash 等，推理在瑞典斯德哥尔摩机房。不是转售官方闭源模型名。官方未写这次改条款的精确时刻。因为必须验卡，不能按零费用硬门槛自动领取。",
+  "claim_steps": [
+    "打开 https://axforge.ai/pricing/ 确认免费档与验卡说明仍在",
+    "打开 https://console.axforge.ai/ 注册账号",
+    "按官方提示在 Stripe 完成验卡（官方写不扣费）；若不愿绑卡或出现扣款，请停止",
+    "在控制台左侧 API Keys 创建 Key",
+    "将基址设为 https://api.axforge.ai/v1，调用官方模型名",
+    "不要充值或开通付费 Coder 计划来领这笔免费津贴"
+  ],
+  "claim_guide": [
+    {
+      "step": "打开控制台注册",
+      "detail": "打开 AxForge 控制台注册账号。官方现写新账号的每 30 天免费额度须先完成验卡（nothing charged）才会解锁。",
+      "url": "https://console.axforge.ai/",
+      "note": "条款写每张卡 12 个月内只能解锁一次，预付卡不行。若不愿绑卡或出现扣款，请停止。"
+    },
+    {
+      "step": "创建 API Key",
+      "detail": "在控制台左侧打开 API Keys，再点 + New key，命名后创建。完整密钥只显示一次，请自行保存，不要发给任何人。",
+      "url": "https://dev.axforge.ai/docs/connect/api-key/"
+    },
+    {
+      "step": "设置接口地址",
+      "detail": "官方文档给出的 OpenAI 兼容基址是 https://api.axforge.ai/v1。密钥前缀官方写为 orx_live_。",
+      "url": "https://dev.axforge.ai/docs/quickstart/"
+    },
+    {
+      "step": "选择模型",
+      "detail": "文档示例和常用模型名为 qwen3.8-27b、glm-5.3-flash、mimo-v2.6-flash。也可用官方定价页列出的其他 serverless 模型。",
+      "url": "https://axforge.ai/pricing/"
+    },
+    {
+      "step": "发送测试请求",
+      "detail": "用 OpenAI SDK 或 curl 调用 /v1/chat/completions，看到正常回复即表示 Key 可用。"
+    }
+  ],
+  "providers": [
+    {
+      "name": "AxForge 定价页",
+      "action_url": "https://axforge.ai/pricing/"
+    },
+    {
+      "name": "AxForge 控制台",
+      "action_url": "https://console.axforge.ai/"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "qwen3.8-27b",
+      "action_url": "https://dev.axforge.ai/docs/connect/api-key/"
+    },
+    {
+      "name": "glm-5.3-flash",
+      "action_url": "https://dev.axforge.ai/docs/connect/api-key/"
+    },
+    {
+      "name": "mimo-v2.6-flash",
+      "action_url": "https://dev.axforge.ai/docs/connect/api-key/"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "coding"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-19T00:16:12+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方现要求 Stripe 验卡后才能解锁免费额度（写明不扣费），这已超出零费用自动领取门槛。本轮未代为注册或验卡。",
+    "at": "2026-11-30T21:28:10+08:00"
+  }
+}

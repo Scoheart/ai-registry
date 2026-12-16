@@ -1,0 +1,76 @@
+{
+  "id": "novita-apodex-11-mini-free-api-20261111",
+  "title": "Novita AI：Apodex 1.1 Mini 推理模型 API 免费（输入/输出 $0，256K 上下文）",
+  "platform": "Novita",
+  "product": "Novita AI Model APIs",
+  "model": "apodex/apodex-1.1-mini",
+  "type": "API",
+  "deadline": null,
+  "url": "https://novita.ai/models/model-detail/apodex-apodex-1.1-mini",
+  "source": "Novita AI 官方模型页 novita.ai/models/model-detail/apodex-apodex-1.1-mini（2026-11-11 09:10 北京抓取，Input/Output $0）；Novita 博客 blogs.novita.ai（称上线促销）；apipriceindex.com/deals 11/10 核对",
+  "summary": "据 Novita AI 官方模型页，Apodex 1.1 Mini（主打长程研究与预测的推理模型，256K 上下文）。输入/输出 $0；余额为 0 时能否调用官方未写（文档称余额和模型权限可能影响请求）；OpenRouter 上的 :free 版本已下架。截止：促销性质、无公布截止日，Novita 博客称这是上线促销、非永久免费，官方未写截止日。",
+  "claim_steps": [
+    "登录 novita.ai（已有账号）",
+    "在 Key Management 新建或复用 API Key",
+    "base URL 设为 https://api.novita.ai/openai",
+    "model 填 apodex/apodex-1.1-mini 测一次调用",
+    "以模型页实时价格为准",
+    "登录 Novita AI → Key Management 建 Key → 调用 model=apodex/apodex-1.1-mini（base https://api.novita.ai/openai）"
+  ],
+  "claim_guide": [
+    {
+      "step": "登录账号",
+      "detail": "打开 Novita AI 并登录（你已有 Novita 账号，不用重新注册）",
+      "url": "https://novita.ai/"
+    },
+    {
+      "step": "建 API Key",
+      "detail": "进入 Key Management 新建 Key，或复用已有 Key。Key 只通过环境变量 NOVITA_API_KEY 使用",
+      "url": "https://docs.novita.ai/guides/quickstart"
+    },
+    {
+      "step": "确认价格",
+      "detail": "打开 Apodex 1.1 Mini 模型页，确认 Input/Output 仍是 $0",
+      "url": "https://novita.ai/models/model-detail/apodex-apodex-1.1-mini"
+    },
+    {
+      "step": "配置接口",
+      "detail": "OpenAI 兼容 base https://api.novita.ai/openai（博客写法 https://api.novita.ai/v3/openai），Anthropic 兼容 https://api.novita.ai/anthropic。model 填 apodex/apodex-1.1-mini",
+      "url": "https://blogs.novita.ai/apodex-1-1-mini-on-novita-ai-api-quickstart-pricing/"
+    },
+    {
+      "step": "检查余额影响",
+      "detail": "官方快速开始提示可用余额和模型权限可能影响请求是否成功。若余额为 0 报错，以控制台提示为准",
+      "url": "https://docs.novita.ai/guides/quickstart",
+      "note": "上线促销，随时可能恢复收费"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Novita AI",
+      "action_url": "https://novita.ai/models/model-detail/apodex-apodex-1.1-mini"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Apodex 1.1 Mini",
+      "action_url": "https://novita.ai/models/model-detail/apodex-apodex-1.1-mini"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "coding",
+    "forecasting"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "collected_at": "2026-11-11T09:05:00+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "已有 Novita 账号和 key，但调用 apodex-1.1-mini 返回余额不足（NOT_ENOUGH_BALANCE），$0 余额无法免费调用。",
+    "at": "2026-11-11T09:15:00+08:00"
+  }
+}

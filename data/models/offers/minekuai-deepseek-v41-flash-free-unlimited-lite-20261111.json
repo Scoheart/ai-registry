@@ -1,0 +1,75 @@
+{
+  "id": "minekuai-deepseek-v41-flash-free-unlimited-lite-20261111",
+  "title": "麦块云：Lite 免费档 DeepSeek V4.1 Flash 等免费模型不限量（排队通道），实名再送 5000 万 Token（仅中国大陆）",
+  "platform": "麦块云",
+  "product": "麦块云 模型 API Lite 档",
+  "model": "DeepSeek V4.1 Flash 1017 等（以模型广场为准）",
+  "type": "API",
+  "deadline": null,
+  "url": "https://minekuai.cn/llm",
+  "source": "FreeEgg 赛博鸡蛋（freeegg.top）11/11 收录；麦块云官网前端说明（11/11 21:05 北京抓取）",
+  "summary": "麦块云是国内一家卖云服务器、算力和模型 API 的第三方平台。官网前端写明 Lite 档「注册即是，一个会话，免费模型不限量」，免费额度用完会自动切到「不限量通道」，不消耗额度但高峰期要排队；做新手任务（实名认证、首次调用等）可得永久额度。据 FreeEgg 整理：免费模型是自部署的 DeepSeek V4.1 Flash 1017（256K 上下文），实名送 5000 万永久 Token，首次调用再送 1000 万，签到攒鱼币可兑 1 亿 Token；支持 Claude Code、Codex 直连。门槛：手机号验证码注册，奖励要实名；一人一号；只服务中国大陆，海外 IP 会被拒。风险：第三方平台，官方自称「临时部署测试」，没有截止日也不保证稳定，敏感数据别走这里。",
+  "claim_steps": [
+    "打开麦块云模型广场确认免费模型清单",
+    "用手机号验证码注册登录",
+    "完成实名认证领取奖励额度",
+    "控制台创建 API 密钥，OpenAI 兼容客户端端点填 https://minekuai.cn/v1，模型填 deepseek-v4.1-flash-1017"
+  ],
+  "claim_guide": [
+    {
+      "step": "查看免费模型",
+      "detail": "打开麦块云模型广场，确认当前免费模型和通道规则",
+      "url": "https://minekuai.cn/llm",
+      "note": ""
+    },
+    {
+      "step": "注册登录",
+      "detail": "用国内手机号验证码注册登录",
+      "url": "https://minekuai.cn/",
+      "note": "仅中国大陆网络可用"
+    },
+    {
+      "step": "实名认证",
+      "detail": "在账户设置 → 实名认证完成认证，领取新手奖励额度",
+      "url": "https://minekuai.cn/",
+      "note": "需实名（支付宝授权）"
+    },
+    {
+      "step": "创建密钥",
+      "detail": "在控制台 API 密钥页新建密钥",
+      "url": "https://minekuai.cn/",
+      "note": ""
+    },
+    {
+      "step": "配置客户端",
+      "detail": "据 FreeEgg，端点填 https://minekuai.cn/v1，模型填 deepseek-v4.1-flash-1017；通道选「自动」可先用额度再走不限量排队",
+      "url": "https://minekuai.cn/llm",
+      "note": "第三方平台，敏感数据别走"
+    }
+  ],
+  "providers": [
+    {
+      "name": "麦块云",
+      "action_url": "https://minekuai.cn/llm"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_phone",
+    "need_realname",
+    "third_party"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-11T21:20:00+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "需要国内手机号注册、实名认证，且只允许中国大陆 IP，需你本人操作",
+    "at": "2026-11-11 21:20 北京"
+  }
+}

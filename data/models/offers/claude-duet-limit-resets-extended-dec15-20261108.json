@@ -1,0 +1,67 @@
+{
+  "id": "claude-duet-limit-resets-extended-dec15-20261108",
+  "title": "Claude Duet 预览额度重置：Pro 三次 / Max·Ultra 一次，未用截止延至 12/15",
+  "model": "Claude（Pro/Max/Ultra 订阅额度，Duet 基于 Opus 5.5）",
+  "type": "额度",
+  "deadline": "2026-12-15T23:59:59+08:00",
+  "url": "https://x.com/zhongwei1988/status/2119331132390912113",
+  "summary": "Anthropic 官方帮助页已更新 Claude Duet 研究预览的赠送重置：获准的美国用户里，Pro 可获得 3 次完整额度重置，Max 和 Ultra 各 1 次。获邀后按邮件装 App 登录，再到网页或桌面端「设置 → 用量」点 Reset for free；Pro 可重置 3 次，Max 和 Ultra 各 1 次，每次补满 5 小时+周额度；未用截至 2026-12-15 失效；手机端和 Claude Code 无此按钮；Duet 后台任务也扣同一套餐额度；未使用的重置于 2026-12-15 失效（官方只写日期、未标时区，按当天北京时间 23:59 记）；原先卡片写的是「一次重置、11/30 前用」。",
+  "source": "X @zhongwei1988；官方 https://support.claude.com/en/articles/17631495-get-started-with-claude-duet 核实（Pro: three limit resets；Max and Ultra: one；Unused limit resets expire on December 15, 2026）",
+  "collected_at": "2026-11-08T15:45:00+08:00",
+  "expired": false,
+  "source_post_id": "2119331132390912113",
+  "post_time_bj": "2026-11-08T15:28:11+08:00",
+  "product": "Claude Duet preview bonus limit resets",
+  "providers": [
+    {
+      "name": "Claude Duet 产品页",
+      "action_url": "https://claude.com/product/claude-duet"
+    },
+    {
+      "name": "Claude 用量设置",
+      "action_url": "https://claude.ai/settings/usage"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Get started with Claude Duet",
+      "action_url": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "coding"
+  ],
+  "barriers": [
+    "need_client"
+  ],
+  "platform": "Anthropic",
+  "claim_guide": [
+    {
+      "step": "打开 Claude Duet 产品页",
+      "detail": "这是已有付费订阅用户的预览与用量重置，不是普通新号可领的 API Key。打开产品页",
+      "url": "https://claude.com/product/claude-duet"
+    },
+    {
+      "step": "确认资格并加入候补",
+      "detail": "条目写明面向美国区的 Pro / Max / Ultra 用户。点击 Join the waitlist，填写与 Claude 账号一致的邮箱。不符合地区或套餐则无法领取"
+    },
+    {
+      "step": "获邀后安装并登录",
+      "detail": "收到邀请邮件后，按邮件说明安装 App 并用同一账号登录。不要把邀请转给无关账号"
+    },
+    {
+      "step": "在用量页点重置",
+      "detail": "到网页或桌面端「设置 → 用量」查看是否出现「Reset for free」。条目写明 Pro 可重置 3 次，Max 和 Ultra 各 1 次。具体次数和补满内容以用量页当时显示为准",
+      "url": "https://claude.ai/settings/usage"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "点击重置后，用量页显示额度已补满或剩余重置次数减少，即成功。不要到 Console 去找一笔新的 API 赠金，除非页面明确把两者连在一起"
+    }
+  ],
+  "claim_steps": [
+    "美国 Pro/Max/Ultra 用户打开 https://claude.com/product/claude-duet 点 Join the waitlist，填与 Claude 账号一致的邮箱。"
+  ]
+}

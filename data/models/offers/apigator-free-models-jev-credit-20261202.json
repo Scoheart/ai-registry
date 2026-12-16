@@ -1,0 +1,74 @@
+{
+  "id": "apigator-free-models-jev-credit-20261202",
+  "title": "Apigator：官方免绑卡可调用 free/ 模型，新账号另送约 1M Jev tokens",
+  "platform": "Apigator",
+  "product": "Apigator API",
+  "model": "free/nemotron-nano-30b / free/gemma-4-31b 等官方 free/ 模型（以目录为准）；typesafe/jev-latest（注册赠额）",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://apigator.ai/",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验官方首页 https://apigator.ai/ 与官方文档 https://apigator.ai/docs 。官方写 Sign in with MixerBox ID. No card required to create a key；Set base_url to https://api.apigator.ai/v1 and try a free model right away — no card needed；No card required — free models run on a brand-new key；Right after you sign in, your key can already call our free models — they bill $0, so you don't need to top up；Every new account also gets a $0.042 credit — about 1M tokens of the Jev decision model。文档 Free quickstart 同样写 No card needed、free model bills $0, so no top-up required。官方文档列出的 free/ 示例 id 为 free/nemotron-nano-30b、free/nemotron-super-120b、free/gemma-4-31b。本轮调用官方目录 GET https://api.apigator.ai/v1/models ，当前返回 free/nemotron-nano-30b 与 free/gemma-4-31b，未见 free/nemotron-super-120b，完整清单以官方 /models 与目录 API 为准，不要自行给付费 id 加 free/ 前缀。Jev 决策模型官方代码 typesafe/jev-latest，走 POST /v1/decisions，注册赠额约 1M tokens，本身按 $0.042/1M input 从这笔赠额扣。付费模型需先充值才解锁。账本此前没有 Apigator 条目。这是聚合网关的免费模型伞型，不要拆成几乎相同的单模型行。",
+  "summary": "Apigator 是 MixerBox 提供的托管聚合网关，OpenAI 兼容，可直接调用，不必自行部署。官方首页与文档本轮核验：用 MixerBox ID 登录即可免费创建 API Key，官方写不需要信用卡；新 Key 可立刻调用官方 free/ 模型，这些模型按官方说明计价为 $0，不必先充值。官方文档示例模型包括 free/nemotron-nano-30b、free/gemma-4-31b 与 free/nemotron-super-120b；本轮官方目录 API 确认前两个仍在目录中，第三个本轮未出现在 /v1/models 响应里，调用前请从官方目录复制当前 id。base URL 为 https://api.apigator.ai/v1 ，聊天走 /v1/chat/completions 。每个新账号另有 $0.042 赠额，约合 Jev 决策模型 100 万 tokens，模型名 typesafe/jev-latest，走 /v1/decisions 。450+ 付费模型要先在 Stripe 充值才能用，不要把它们当成免费。官方提供可选的余额自动充值，不要为使用 free/ 模型或领取 Jev 赠额去绑卡或打开自动充值。官方未为该免费档公布结束日期。",
+  "free_terms": "入口：https://apigator.ai/ 与 https://apigator.ai/docs ；用 MixerBox ID 登录并在控制台创建 API Key，调用 https://api.apigator.ai/v1 ，聊天模型名必须是官方目录中的 free/ id（例如 free/nemotron-nano-30b、free/gemma-4-31b）；Jev 用 typesafe/jev-latest 调用 /v1/decisions 。限额：官方写 free/ 模型计价 $0，无需充值；新账号另有 $0.042 Jev 赠额（约 1M tokens）。本轮官方未公布 free/ 模型的 RPM/RPD。门槛：MixerBox ID 注册/登录，官方写创建 Key 与调用 free/ 模型不需要信用卡。截止：官方未公布结束日期。若申请 Key 或调用 free/ 模型时被要求绑卡、充值或打开自动充值，请停止。",
+  "claim_steps": [
+    "打开 https://apigator.ai/ 与 https://apigator.ai/docs ，确认仍写 No card required / free models bill $0 / 新账号 $0.042 Jev 赠额",
+    "用 MixerBox ID 按官方说明登录并在 Dashboard 创建 API Key。若被要求绑卡、先充值或打开自动充值才能调用 free/ 模型，立即停止",
+    "在官方 Models 页或 GET https://api.apigator.ai/v1/models 核对当前 free/ 模型 id，调用 https://api.apigator.ai/v1/chat/completions ；不要给付费模型名自行加 free/ 前缀。Jev 用 typesafe/jev-latest 请求 /v1/decisions",
+    "不要为这条免费档去充值或打开 Auto top-up。付费模型解锁与 free/ 模型无关。官方未写免费档截止日，改价与目录以官网为准"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方免费说明",
+      "detail": "确认仍写创建 Key 免绑卡、free/ 模型计价 $0 且不必充值，以及新账号 $0.042 Jev 赠额。",
+      "url": "https://apigator.ai/"
+    },
+    {
+      "step": "登录并创建 Key",
+      "detail": "用 MixerBox ID 登录 Dashboard 创建 API Key。不要为调用 free/ 模型去充值或打开自动充值。",
+      "url": "https://apigator.ai/docs"
+    },
+    {
+      "step": "按官方 free/ 模型名调用",
+      "detail": "base URL 为 https://api.apigator.ai/v1 。聊天模型名从官方目录复制，例如 free/nemotron-nano-30b 或 free/gemma-4-31b。Jev 用 typesafe/jev-latest 调用 /v1/decisions。",
+      "url": "https://apigator.ai/docs"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Apigator",
+      "action_url": "https://apigator.ai/"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "free/nemotron-nano-30b",
+      "action_url": "https://apigator.ai/docs"
+    },
+    {
+      "name": "free/gemma-4-31b",
+      "action_url": "https://apigator.ai/docs"
+    },
+    {
+      "name": "typesafe/jev-latest",
+      "action_url": "https://apigator.ai/docs"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "agent"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "需要本人用 MixerBox ID 在 Apigator 注册/登录并创建 API Key，本轮不能代注册。官方写创建 Key 与调用 free/ 模型免绑卡；若被要求绑卡、充值或自动扣费，请停止。",
+    "at": "2026-12-02T02:30:12+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T02:30:12+08:00"
+}

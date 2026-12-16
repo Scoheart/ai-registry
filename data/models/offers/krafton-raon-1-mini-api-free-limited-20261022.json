@@ -1,0 +1,67 @@
+{
+  "id": "krafton-raon-1-mini-api-free-limited-20261022",
+  "title": "KRAFTON Raon-1 mini API 限时免费（填表领 Console 邀请，OpenAI/Anthropic 兼容）",
+  "model": "Raon-1 mini preview (raon-1-mini-preview)",
+  "type": "限时",
+  "deadline": null,
+  "url": "https://x.com/Kangwook_Lee/status/2113060181429178873",
+  "summary": "KRAFTON 为庆祝 Raon-1 mini 发布，托管 API 限时免费：在官网填姓名、邮箱、单位、角色和用途后会立即收到 Raon Console 邀请，验证邮箱设密码即可创建 API Key、试 Playground。预览期模型价格为 0，但有按用户的 token 和请求数限额；接口地址 https://raon-api.krafton.ai/v1，兼容 OpenAI Chat Completions，也接受 Anthropic SDK 鉴权。之后是否收费另行公告，截止时间未公布。预览期 API 免费（价格为 0），有每用户 token/请求数限制；需填申请表获取 Console 邀请。",
+  "source": "X @Kangwook_Lee 帖；官网 https://raon-mini.krafton.ai/en FAQ 与 /en/docs",
+  "collected_at": "2026-10-22T08:55:00+08:00",
+  "expired": false,
+  "source_post_id": "2113060181429178873",
+  "post_time_bj": "2026-10-22T08:09:40+08:00",
+  "product": "Raon Console",
+  "providers": [
+    {
+      "name": "Raon Console（申请/创建 API Key）",
+      "action_url": "https://raon-mini.krafton.ai/en#apply"
+    },
+    {
+      "name": "Raon Console API Keys",
+      "action_url": "https://raon-console.krafton.ai/api-keys"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Raon-1-mini-preview",
+      "action_url": "https://huggingface.co/KRAFTON/Raon-1-mini-preview"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "coding"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "platform": "KRAFTON Raon",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "打开该平台的官网、控制台或文档中给出的注册页。可用的官方入口包括：Raon Console（申请/创建 API Key）：https://raon-mini.krafton.ai/en#apply。Raon Console API Keys：https://raon-console.krafton.ai/api-keys。注册/登录入口：https://raon-console.krafton.ai/",
+      "url": "https://raon-mini.krafton.ai/en#apply"
+    },
+    {
+      "step": "登录或注册",
+      "detail": "打开登录或注册页，优先点「Continue with Google / 使用 Google 登录」。没有谷歌按钮时，再用邮箱注册（推荐 Gmail），然后到邮箱查收验证邮件或验证码。不要勾选不必要的营销订阅。遇到手机验证、绑卡、实名或人机验证且无法继续时，请自行在该页完成，不要寻找绕过方法",
+      "url": "https://raon-mini.krafton.ai/en#apply"
+    },
+    {
+      "step": "领取额度或创建 API Key",
+      "detail": "预览期 API 免费（价格为 0），有每用户 token/请求数限制。需填申请表获取 Console 邀请。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+    },
+    {
+      "step": "建议的密钥设置",
+      "detail": "能设过期时间就选大约一周，能设额度上限就设较低上限。若页面只有「永久」或没有限额选项，按实际界面创建，并尽快把密钥放到安全的地方，而不是聊天记录里"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "回到控制台查看免费额度、余额、模型列表或订单/密钥列表，确认对应项目已经出现。如果是 API，把密钥放到环境变量里，按官方文档发一条最小请求。能正常返回即表示领取成功"
+    }
+  ],
+  "claim_steps": [
+    "模型页 https://raon-api.krafton.ai/v1"
+  ]
+}

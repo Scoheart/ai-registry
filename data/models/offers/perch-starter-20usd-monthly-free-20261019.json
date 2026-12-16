@@ -1,0 +1,76 @@
+{
+  "id": "perch-starter-20usd-monthly-free-20261019",
+  "title": "Perch AI Starter：免绑卡每月约 $20 用量（含 DeepSeek/GLM/Laguna；Beam 1.0 限时至 10/23）",
+  "model": "Laguna S 2.1、DeepSeek V4.1 Flash、GLM 5.3 Flash、Beam 1.0（至 10/23）等轮换前沿模型",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://x.com/xin5651/status/2112181698872140102",
+  "summary": "Perch AI 免费 Starter 计划无需绑卡，每月约 20000 PT（约 $20）托管模型用量，月初重置。每月最多约 $20 / 20000 PT，月初重置；Beam 1.0 限时至 2026-10-23；默认数据训练可关；仅 Web/Desktop/CLI，无公开 API；当前池含 Laguna S 2.1、DeepSeek V4.1 Flash、GLM 5.3 Flash，Beam 1.0 免费至 10/23；经 Web/Desktop/CLI 使用，非公开 API；免费档默认可用于去标识化训练，需在设置关闭；官网定价页已核实。",
+  "source": "x @xin5651 福利快报；perchai.app/pricing 官网已核实 Starter Free、$20/月、Beam 至 Oct 23",
+  "collected_at": "2026-10-19T22:52:00+08:00",
+  "expired": false,
+  "source_post_id": "2112181698872140102",
+  "post_time_bj": "2026-10-19T21:58:54+08:00",
+  "product": "Perch AI Starter",
+  "providers": [
+    {
+      "name": "Perch AI 定价页",
+      "action_url": "https://www.perchai.app/pricing"
+    },
+    {
+      "name": "Perch AI 官网",
+      "action_url": "https://www.perchai.app/"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Perch Models / Roost 说明（定价页）",
+      "action_url": "https://www.perchai.app/pricing"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "zero_signup",
+    "need_client"
+  ],
+  "platform": "Perch AI",
+  "claim_guide": [
+    {
+      "step": "打开官网",
+      "detail": "打开 Perch AI 官网或定价页。免费档是 Starter，免绑卡，每月约 20,000 PT（条目写约合 $20），月初重置。没有公开 API Key，只能在 Web / Desktop / CLI 里用",
+      "url": "https://www.perchai.app/"
+    },
+    {
+      "step": "注册并开通 Starter",
+      "detail": "注册账号（优先 Google，其次邮箱）。2026-11-10 实测：可以开通免费 Starter 档，每月 20,000 PT 约 $20 额度，且没有 API key",
+      "url": "https://www.perchai.app/pricing"
+    },
+    {
+      "step": "注意数据计划",
+      "detail": "条目写明免费档默认可用于去标识化训练，需在设置中关闭。2026-11-10 实测时，Starter 数据计划默认开着，设置里没有找到关闭开关。请你打开设置再找一遍。若仍没有开关，使用时按默认条款自行判断是否继续",
+      "note": "默认可能开启数据计划。实测未必找得到关闭开关"
+    },
+    {
+      "step": "在应用内选用模型",
+      "detail": "在 Desktop/Web 的模型选择器里挑选目标模型，或在 CLI 里用官方命令（例如条目写的 /model qwen-3.8-max）切换。用量会计入每月 PT"
+    },
+    {
+      "step": "确认当前免费阵容",
+      "detail": "Starter 模型名单会变。打开定价页或模型宣传文档，确认 DeepSeek V4.1 Flash、GLM 5.3 Flash、Laguna S 2.1 等是否仍在。已过期的限时项（如曾经的 Beam 1.0 至 10/23）不要再按免费理解",
+      "url": "https://www.perchai.app/docs/plans/starter"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "登录后在模型选择器里能看到免费模型，发一条短消息且扣除的是 Starter PT（而不是要求升级），即表示开通成功"
+    }
+  ],
+  "auto_claim": {
+    "status": "success",
+    "note": "已激活 Starter 免费档，该档没有 API key",
+    "at": "2026-11-10"
+  }
+}

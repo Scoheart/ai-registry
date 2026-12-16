@@ -4,7 +4,7 @@ import { join, resolve } from 'node:path';
 import { parseArgs } from 'node:util';
 import { lintModelOverlay } from '../src/model-lint.ts';
 import { checkSnapshot, compilePublicCatalog } from '../src/public-catalog.ts';
-import { writeMcpSnapshots, writeSnapshot } from './snapshots.ts';
+import { writeMcpSnapshots, writeOfferSnapshots, writeSnapshot } from './snapshots.ts';
 import { iconsDir, overlayPath, root } from './paths.ts';
 
 const modelsDev = 'https://models.dev/api.json?type=all';
@@ -51,6 +51,7 @@ if (destination === snapshot) {
   for (const warning of warnings) console.warn('Catalog change warning:', warning);
 }
 if (!output) {
+  await writeOfferSnapshots(root);
   await writeMcpSnapshots(root);
   const publishedIcons = join(modelDist, 'icons');
   const icons = new Set(providers.flatMap(provider => provider.icon ? [provider.icon] : []));

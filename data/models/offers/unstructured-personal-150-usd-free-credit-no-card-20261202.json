@@ -1,0 +1,78 @@
+{
+  "id": "unstructured-personal-150-usd-free-credit-no-card-20261202",
+  "title": "Unstructured：官方 Personal 档一次性 150 美元免费额度，免绑卡（按量额度，不是单价免费）",
+  "platform": "Unstructured",
+  "product": "Unstructured Transform API (Personal)",
+  "model": "Unstructured Transform parse/extract APIs",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://unstructured.io/pricing",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验 Unstructured 官方定价页 https://unstructured.io/pricing 、官方 Transform 文档 https://docs.unstructured.io/transform/first-request 、官方鉴权文档 https://docs.unstructured.io/transform/authentication 、官方故障恢复文档 https://docs.unstructured.io/transform/recovery ，以及官方计费文档 https://docs.unstructured.io/transform/billing 。",
+  "summary": "Unstructured 官方定价页本轮核验：标题写 “Unstructured Pricing: Free Tier, Pay-As-You-Go and Enterprise Plans”，正文写 “Free to start. Pay only for what you process.” Personal 档写 “$150 / free credit”、“Includes $150 in credit, one time. No card required.” 这是一次性注册赠金，按官方单价从余额扣减，不是按页单价免费，也不是每月自动重置的常设免费件数。用尽后同页写 “Add balance any time, from $50.” 不要为提额去充值，除非你自己决定付费。这是官方托管文档解析 / 抽取 API（Transform）：生产示例为 POST https://transform.unstructured.io/api/v2/parse ，请求头 unstructured-api-key；在 https://transform.unstructured.io 登录后于 Transform 管理 API key。官方文档写 HTTP 200 直接返回 Parse 结果，HTTP 202 表示任务仍在进行，需按 Location 查询进度。官方计费与恢复文档写余额不足以覆盖预估费用时请求失败并返回 HTTP 402、code 为 insufficient_balance，且不会创建 job；另写 HTTP 403 与 quota_exceeded。官方还写 API 参考里保留了 rate_limited 码，但 “Transform does not currently return this code”，不要臆造 429。同一 Personal 余额覆盖官方 Parse / Extract 等 Transform 接口，不要按接口或文件类型拆成多条。不要把 Team（官方写 Add a card and balance from $50. No free credit.）或 Business，以及需自行部署的 Open Source，写成新条。定价页可见文案是 Personal 一次性 $150 credit、No card required；同页 meta 仍写 “Start free with 10,000 fee pages, then pay $0.015 per page”，页内旧结构化数据仍写每月 15,000 free pages，站点 llms.txt 仍写 “Free tier: 10,000 pages; then $0.015 per page”。本条以定价页可见的 Personal 档为准，不要把 10,000/15,000 页月额度写成现行条件。计费文档写充值会把整笔余额有效期延长到付款日起十二个月，这是付费充值条款，不能据此把 $150 赠金写成 12 个月到期，也不要覆盖 Personal 的 No card required。文档登录步骤另写 “If you do not have access, contact your account team.”，但定价页 Personal 是自助 Get Started。本轮未代注册。",
+  "free_terms": "入口：https://unstructured.io/pricing 。在 https://transform.unstructured.io 注册或登录；官方 Personal 档写一次性 $150 free credit，且 No card required。到 Transform 的 API keys 取出密钥，把文档发到 POST https://transform.unstructured.io/api/v2/parse ，请求头带 unstructured-api-key。限额：一次性 150 美元免费额度，按官方费率从余额扣减（定价页例如 Balanced $0.010/page、Best $0.015/page，音频 $0.015/min、视频 $0.045/min），按量额度，不是单价免费，也不是每月重置。余额不足以覆盖预估费用时，官方写返回 HTTP 402、insufficient_balance，且不创建 job；另有官方 HTTP 403 / quota_exceeded。不要臆造 429。若注册或创建 Key 时被要求绑卡或自动续费，请停止。不要为提额去开通 Team / Business 或充值（官方充值起 $50），除非你自己决定付费。",
+  "claim_steps": [
+    "打开 https://unstructured.io/pricing 确认 Personal 档仍写一次性 $150 free credit，且 No card required",
+    "在 https://transform.unstructured.io 注册或登录；官方写免绑卡。若流程要求绑卡或自动续费，立即停止",
+    "在 Transform 的 API keys 取出密钥，将文档发到 POST https://transform.unstructured.io/api/v2/parse ，请求头带 unstructured-api-key。不要按 Parse/Extract 或文件类型拆成多条",
+    "一次性 150 美元是按量扣减的赠金，不是单价免费，也不是每月重置。余额不足时官方返回 HTTP 402 insufficient_balance。不要为提额去充值或开通付费计划，除非你自己决定付费"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方定价页",
+      "detail": "确认 Personal 档仍写 Includes $150 in credit, one time. No card required。分清与 Team（需绑卡、无免费额度）和 Business 付费档的区别。这是一次性赠金，不是每月重置。",
+      "url": "https://unstructured.io/pricing"
+    },
+    {
+      "step": "注册或登录 Transform",
+      "detail": "官方 Personal 档写 No card required。若出现绑卡或自动续费，不要继续。",
+      "url": "https://transform.unstructured.io/"
+    },
+    {
+      "step": "按官方接口调用",
+      "detail": "官方示例为 POST https://transform.unstructured.io/api/v2/parse ，请求头 unstructured-api-key。HTTP 200 直接返回结果，HTTP 202 表示需按 Location 查询进度。同一余额不要按 Parse/Extract 或文件类型拆条。",
+      "url": "https://docs.unstructured.io/transform/first-request"
+    },
+    {
+      "step": "注意按量额度与官方错误码",
+      "detail": "一次性 150 美元按官方费率扣减，不是单价免费。余额不足时官方返回 HTTP 402、insufficient_balance，且不创建 job。另有官方 HTTP 403 / quota_exceeded。官方写 rate_limited 目前不会返回，不要臆造 429。",
+      "url": "https://docs.unstructured.io/transform/recovery"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Unstructured 定价页",
+      "action_url": "https://unstructured.io/pricing"
+    },
+    {
+      "name": "Unstructured Transform 登录",
+      "action_url": "https://transform.unstructured.io/"
+    },
+    {
+      "name": "Unstructured 鉴权文档",
+      "action_url": "https://docs.unstructured.io/transform/authentication"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Unstructured Transform Parse（官方 Personal 档同一额度）",
+      "action_url": "https://docs.unstructured.io/transform/first-request"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方 Personal 档写一次性 $150 free credit，且 No card required；登录/注册需要本人在场，本轮不能代填凭据，也未代注册。这是按量额度，不是单价免费，也不是每月重置。不要为提额去充值或开通付费计划。",
+    "at": "2026-12-02T08:52:00+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T08:52:00+08:00"
+}

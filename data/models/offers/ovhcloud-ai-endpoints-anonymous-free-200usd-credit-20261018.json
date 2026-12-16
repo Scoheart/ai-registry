@@ -1,0 +1,65 @@
+{
+  "id": "ovhcloud-ai-endpoints-anonymous-free-200usd-credit-20261018",
+  "title": "OVHcloud AI Endpoints：不注册不填 Key 也能直接调 gpt-oss-120b、Qwen3.5-397B 等，新账号另送 $200 公有云额度",
+  "model": "gpt-oss-120b、gpt-oss-20b、Qwen3.5-397B-A17B、Qwen3.8-27B、Llama 3.3 70B、Mistral Small 3.2、Qwen2.5-VL-72B、Whisper 等 22 个",
+  "type": "API",
+  "deadline": null,
+  "url": "https://x.com/mollicksoif9/status/2111674424818864318",
+  "summary": "欧洲云厂商 OVHcloud 的 AI Endpoints 提供 OpenAI 兼容接口，匿名模式不用注册也不用 API Key，按 IP、按模型限流，只适合原型测试。匿名调用免费、免注册免 Key，按 IP 限流；实测 不带 Key 调 gpt-oss-120b 能正常返回，/v1/models 列出 22 个模型（LLM、视觉、语音、向量、SDXL）；正式用（带 Key）是按 token 计费。门槛：新账号 $200 公有云额度一次性、一个月有效，需绑卡/PayPal 验证；另外新账号在第一个 Public Cloud 项目可领 $200 一次性额度，有效期一个月，需要绑卡或 PayPal 验证身份。数据在欧盟托管、不用于训练。",
+  "source": "x @mollicksoif9；OVHcloud 官网 AI Endpoints 与 Public Cloud 免费试用页（已实测匿名调用）",
+  "collected_at": "2026-10-18T12:50:00+08:00",
+  "expired": false,
+  "source_post_id": "2111674424818864318",
+  "product": "OVHcloud AI Endpoints",
+  "post_time_bj": "2026-10-18T12:23:10+08:00",
+  "providers": [
+    {
+      "name": "OVHcloud AI Endpoints 模型目录 / Playground",
+      "action_url": "https://endpoints.ai.cloud.ovh.net/catalog"
+    },
+    {
+      "name": "OVHcloud Public Cloud $200 免费试用",
+      "action_url": "https://www.ovhcloud.com/en/public-cloud/free-trial/"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "AI Endpoints 产品页（模型与用法）",
+      "action_url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat",
+    "image"
+  ],
+  "barriers": [
+    "zero_signup"
+  ],
+  "platform": "OVHcloud",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "这一条通常免注册、免 API Key，打开即可用。不要被社交媒体链接带到仿冒站，优先用下面的官方地址。可用的官方入口包括：OVHcloud AI Endpoints 模型目录 / Playground：https://endpoints.ai.cloud.ovh.net/catalog。OVHcloud Public Cloud $200 免费试用：https://www.ovhcloud.com/en/public-cloud/free-trial/。注册/登录入口：https://duck.ai/",
+      "url": "https://endpoints.ai.cloud.ovh.net/catalog"
+    },
+    {
+      "step": "直接使用",
+      "detail": "匿名调用免费、免注册免 Key，按 IP 限流。新账号 $200 公有云额度一次性、一个月有效，需绑卡/PayPal 验证"
+    },
+    {
+      "step": "如需接入工具",
+      "detail": "若要把公开端点接到本地工具，只填写条目或官方文档里已经写明的 URL、请求头或模型名。不要把其他平台的密钥填进去。免 Key 的公共接口往往有排队、限流，且不稳定"
+    },
+    {
+      "step": "把两种「免费」分开",
+      "detail": "匿名调用免费（免注册免 Key，按 IP 限流）是一回事。新账号 $200 公有云试用是另一回事，条目写明需要绑卡或 PayPal 验证、一次性且约一个月有效。不自动申请绑卡额度",
+      "url": "https://www.ovhcloud.com/en/public-cloud/free-trial/",
+      "note": "匿名调用不必注册。$200 试用要绑卡"
+    }
+  ],
+  "claim_steps": [
+    "接口地址 https://oai.endpoints.kepler.ai.cloud.ovh.net/v1/chat/completions"
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "speka-1usd-lifetime-credit-free-plan-20261202",
+  "title": "Speka：官方 Free 档 $0，每账号终身 $1 额度，免绑卡",
+  "platform": "Speka",
+  "product": "Speka API",
+  "model": "官方写 Free 档可用单价不超过 $1/1M tokens 的在线模型（首页示例含 nvidia/nemotron-3.5-lightning-30b-a3b）",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://speka.me/",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验 Speka 官方首页 https://speka.me/，以及官方文档 https://speka.me/docs 。",
+  "summary": "Speka 提供官方托管的 OpenAI 兼容网关 API，可直接调用，不必自行部署。官方首页写明：Free to start — $1 lifetime credit on every account. No credit card required；并单独列出 Free 套餐：$0 to start. $1 lifetime credit. No card。官方 FAQ：Free includes a one-time $1 lifetime usage credit (no card)。这 $1 是按量扣费终身额度，不是把模型单价标成免费。官方限制：2 requests / minute、1 API key，以及 Every live model up to $1 / 1M tokens。官方调用：POST https://speka.me/v1/chat/completions，Authorization: Bearer，Key 示例前缀 sk-speka-live-；OpenAI SDK 基址 https://speka.me/v1。注册：https://speka.me/signup 。Starter 的 $8 预付额度是付费包，不要与这条 Free 档混用。官方 API 文档写明额度用尽返回 402 Usage allowance exhausted（“upgrade or add credits”）。不要为续用去购买预付额度，除非你自己决定付费。",
+  "free_terms": "入口：https://speka.me/ 。在 https://speka.me/signup 注册（官方写 Free 档不必绑卡、每账号终身 $1 usage credit），创建 API Key。调用 POST https://speka.me/v1/chat/completions，Authorization: Bearer。限额：$1 按量扣费终身额度；2 次/分钟；官方写仅含单价不超过 $1/1M tokens 的在线模型。用尽官方返回 402 Usage allowance exhausted。若注册或创建 Key 时被要求绑卡或打开自动续费，请停止。",
+  "claim_steps": [
+    "打开 https://speka.me/ 确认仍写 $1 lifetime credit on every account，并且仍写 No credit card required / Free $0 to start",
+    "在 https://speka.me/signup 注册并创建 API Key；若流程要求绑卡或自动充值，立即停止",
+    "把请求发到 POST https://speka.me/v1/chat/completions，Authorization: Bearer。官方示例模型为 nvidia/nemotron-3.5-lightning-30b-a3b；Free 档官方只覆盖单价不超过 $1/1M tokens 的在线模型",
+    "这是按量扣费终身额度（$1），不是单价免费。官方限 2 RPM。用尽官方返回 402 Usage allowance exhausted。不要把 $8 Starter 预付包当成这条 Free 档。不要为续用去充值，除非你自己决定付费"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方首页套餐",
+      "detail": "确认仍写 Free 档 $0、每账号终身 $1 usage credit、免绑卡。这是按量扣费额度，不是单价免费。",
+      "url": "https://speka.me/"
+    },
+    {
+      "step": "注册并创建 Key",
+      "detail": "在 speka.me/signup 注册并创建密钥。官方写不必绑卡。",
+      "url": "https://speka.me/signup",
+      "note": "若出现绑卡或自动充值，不要继续。"
+    },
+    {
+      "step": "按官方接口调用",
+      "detail": "POST https://speka.me/v1/chat/completions，Authorization: Bearer。Free 档仅覆盖官方所说单价不超过 $1/1M 的在线模型。",
+      "url": "https://speka.me/"
+    },
+    {
+      "step": "注意额度与边界",
+      "detail": "官方限 2 RPM、1 把 Key。官方文档写明用尽返回 402 Usage allowance exhausted。不要把 $8 Starter 预付包当成这条 Free 档。",
+      "url": "https://speka.me/docs"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Speka 首页",
+      "action_url": "https://speka.me/"
+    },
+    {
+      "name": "Speka 注册",
+      "action_url": "https://speka.me/signup"
+    },
+    {
+      "name": "Speka 文档",
+      "action_url": "https://speka.me/docs"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "action_url": "https://speka.me/"
+    }
+  ],
+  "scenes": [
+    "chat"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方 Free 档可自助注册并创建 Key，写明不必绑卡、每账号终身 $1 额度；登录/注册需要本人在场，本轮不能代填凭据，也未代注册。不要为续用去购买预付包。",
+    "at": "2026-12-02T04:31:20+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T04:31:20+08:00"
+}

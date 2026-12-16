@@ -1,0 +1,54 @@
+{
+  "collected_at": "2026-11-11T01:15:00+08:00",
+  "expired": false,
+  "auto_claim": null,
+  "agents": [],
+  "models": [],
+  "deadline": "",
+  "id": "simplellm-eu-zero-price-free-models-20261111",
+  "title": "SimpleLLM（欧盟）：零价格免费模型，每账号同时只能跑 1 个免费请求",
+  "url": "https://simplellm.eu/docs/limits.html",
+  "summary": "据 SimpleLLM 官方限额与模型文档核实：平台提供价格为 0 的免费模型（公开目录的静态备份曾将 gemma-4-E4B 标为。模型以公开目录中价格为 0 的条目为准；输入/输出均为 0；当前 ID 以 或 GET /v1/models 为准）；OpenAI 兼容地址为。限额：免费模型同时只能 1 路请求，小时/日请求与 Token 上限以 GET /v1/rate-limit 为准；每个账号在所有免费模型和所有 Key 上同时只能运行 1 个免费请求，再发会返回 429（free_model_concurrency_limit）。官方未公布截止时间。",
+  "claim_steps": [
+    "打开 https://simplellm.eu 或 https://app.simplellm.eu 注册并创建 API Key",
+    "用 GET https://simplellm.eu/api/models 或 /v1/models 确认当前价格为 0 的免费模型 ID",
+    "把客户端 base_url 设为 https://api.simplellm.eu/v1，每次只发 1 个免费模型请求",
+    "需要精确配额时调用 GET https://api.simplellm.eu/v1/rate-limit"
+  ],
+  "platform": "SimpleLLM",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "打开 https://simplellm.eu 注册，并阅读 https://simplellm.eu/docs/limits.html 与 https://simplellm.eu/docs/models.html",
+      "url": "https://simplellm.eu/docs/limits.html"
+    },
+    {
+      "step": "确认免费模型 ID",
+      "detail": "不要抄过期的模型名。用公开目录 https://simplellm.eu/api/models 或带 Key 的 GET https://api.simplellm.eu/v1/models，只选价格为 0 且可用的条目"
+    },
+    {
+      "step": "调用与并发",
+      "detail": "base_url 为 https://api.simplellm.eu/v1。付费模型不占用这个槽位。试用时不要去充值"
+    }
+  ],
+  "model": "目录中价格为 0 的免费模型（以实时目录为准）",
+  "type": "API",
+  "source": "https://simplellm.eu/docs/limits.html ；https://simplellm.eu/docs/models.html",
+  "product": "SimpleLLM zero-price free models",
+  "providers": [
+    {
+      "name": "SimpleLLM 限额文档",
+      "action_url": "https://simplellm.eu/docs/limits.html"
+    },
+    {
+      "name": "模型与定价",
+      "action_url": "https://simplellm.eu/docs/models.html"
+    }
+  ],
+  "scenes": [
+    "chat"
+  ],
+  "barriers": [
+    "need_key"
+  ]
+}

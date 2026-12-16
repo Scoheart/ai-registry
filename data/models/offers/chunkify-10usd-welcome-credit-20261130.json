@@ -1,0 +1,51 @@
+{
+  "id": "chunkify-10usd-welcome-credit-20261130",
+  "title": "Chunkify：Pay as you go 新账号送 $10 欢迎额度（官方写免绑卡、不过期；视频转码/流媒体 API，不是大模型）",
+  "platform": "Chunkify",
+  "product": "Chunkify",
+  "model": null,
+  "type": "新账号赠额",
+  "deadline": null,
+  "url": "https://chunkify.dev/pricing",
+  "source": "官方定价页 https://chunkify.dev/pricing 与文档 https://chunkify.dev/docs/pricing ，本轮 2026-11-30 抓取核验。",
+  "summary": "据 Chunkify 官方定价页与文档本轮核验：Pay as you go 档月费 $0，无需信用卡即可开始；新账号在完成入职并创建 team 后获得 $10 欢迎额度，工作邮箱按公司域名限领一次，个人邮箱按账号限领一次，不支持一次性邮箱。欢迎额度和自行充值的钱包资金官方写明不过期；Team 档的每月额度会在账期结束作废且不结转。这是视频准备、转码、静态成片、缩略图、字幕和出站流量的美元额度，不是大模型 API。用尽后需向钱包加资金才能继续处理；请求会在开始前预扣足够额度。不要为继续使用去充值或升级 $50/月的 Team 档。",
+  "claim_steps": [
+    "打开 https://chunkify.dev/pricing 确认仍写 Start without a card 以及新账号 $10 welcome credit",
+    "由本人用常用邮箱注册并完成 onboarding、创建 team，不要添加支付方式",
+    "只在欢迎额度内使用视频处理功能；用尽后停止，不要向钱包加资金或升级 Team"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对定价页",
+      "detail": "确认免绑卡与 $10 欢迎额度仍在。",
+      "url": "https://chunkify.dev/pricing"
+    },
+    {
+      "step": "本人注册领取",
+      "detail": "用常用邮箱完成注册和创建 team，不要加卡。",
+      "note": "这是视频处理额度，不是 LLM。用尽即停。"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Chunkify",
+      "action_url": "https://chunkify.dev/pricing"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "api"
+  ],
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "须本人注册并创建 team。官方写免绑卡、欢迎额度不过期。本轮未代注册。用尽后不要充值。站点含写给助手的 SKILL 说明，未执行。",
+    "at": "2026-11-30T23:59:57+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-11-30T23:59:57+08:00"
+}

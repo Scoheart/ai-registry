@@ -1,0 +1,77 @@
+{
+  "id": "opencode-zen-iceman-free-20261107",
+  "title": "OpenCode Zen：匿名模型 Iceman Free 限时 $0（全员可用）",
+  "model": "iceman-free",
+  "type": "限时",
+  "deadline": null,
+  "url": "https://x.com/aitrackerbot/status/2118855760763318584",
+  "summary": "OpenCode Zen 上架匿名模型 Iceman Free（id: iceman-free），输入/输出/缓存读均为 $0，约 262K 上下文、131K 输出，支持推理与工具调用。与此前仅 Go 订阅可用的 iceman-contributor-free 不同，现对 Zen 用户全员限时免费。社区指纹指向 Microsoft MAI-Thinking-1；官方称免费期内数据会保留并用于改进模型。无需绑卡。免费期提示词可能被保留并用于训练。官方未公布截止日。",
+  "source": "X @aitrackerbot + opencode.ai/docs/zen 核实",
+  "collected_at": "2026-11-07T18:47:32+08:00",
+  "expired": false,
+  "source_post_id": "2118855760763318584",
+  "related_post_urls": [
+    "https://x.com/mspd4100/status/2119016408860229864",
+    "https://x.com/dsoch8c/status/2118862128195190829",
+    "https://x.com/HenyJone/status/2118961709473763462"
+  ],
+  "providers": [
+    {
+      "name": "OpenCode Zen",
+      "action_url": "https://opencode.ai/zen"
+    }
+  ],
+  "agents": [
+    {
+      "name": "OpenCode",
+      "action_url": "https://opencode.ai/"
+    }
+  ],
+  "models": [
+    {
+      "name": "Iceman Free",
+      "action_url": "https://opencode.ai/docs/zen/"
+    },
+    {
+      "name": "Zen 模型列表",
+      "action_url": "https://opencode.ai/inference/v1/models"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_client",
+    "need_key"
+  ],
+  "platform": "OpenCode",
+  "claim_guide": [
+    {
+      "step": "打开官方文档或下载页",
+      "detail": "这类免费模型主要在 OpenCode 客户端（含 Zen / 部分 Go）里使用，通常不能当成通用 API 接到任意其他工具。可用的官方入口包括：OpenCode Zen：https://opencode.ai/zen。注册/登录入口：https://opencode.ai/",
+      "url": "https://opencode.ai/zen"
+    },
+    {
+      "step": "安装并启动客户端",
+      "detail": "从官网安装 OpenCode，或按条目写明的方式安装（例如 npm i -g opencode-ai，或以官网安装脚本为准）。只使用官方来源。安装后在终端运行 opencode，或打开对应图形/桌面入口"
+    },
+    {
+      "step": "连接 Zen 或登录（按该模型要求）",
+      "detail": "若条目要求 /connect 并粘贴 Console API Key，再到 OpenCode 控制台查看如何取得 Key（有 Google 登录则优先）。若条目写明无需充值、在 /models 里直接选免费模型，就先尝试直接选择，不要额外充值。控制台 Key 的具体登录方式以官方 Zen 文档为准",
+      "url": "https://opencode.ai/docs/zen/"
+    },
+    {
+      "step": "选用本条目的免费模型",
+      "detail": "如何领取：打开 opencode.ai 客户端 → /connect 选 OpenCode Zen，粘贴 Console API Key（opencode.ai 控制台登录拿 Key，一般免绑卡）→ /models 选 Iceman Free（iceman-free）。也可直接调 https://opencode.ai/inference/openai/v1。限时 $0"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "在 OpenCode 会话里对所选免费模型发一条短消息，能正常回复即成功。若只在别的 IDE 里填同一个名字，可能会无法使用（有的条目写明免费档只能在 OpenCode 客户端用）"
+    }
+  ],
+  "claim_steps": [
+    "打开 opencode.ai 客户端 → /connect 选 OpenCode Zen，粘贴 Console API Key（opencode.ai 控制台登录拿 Key，一般）→ /models 选 Iceman Free（iceman-free）。",
+    "接口地址 https://opencode.ai/inference/openai/v1"
+  ]
+}

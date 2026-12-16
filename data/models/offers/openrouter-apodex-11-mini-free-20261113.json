@@ -1,0 +1,72 @@
+{
+  "id": "openrouter-apodex-11-mini-free-20261113",
+  "title": "OpenRouter：Apodex 1.1 Mini 免费上架（apodex/apodex-1.1-mini:free，256K 上下文）",
+  "platform": "OpenRouter",
+  "product": "OpenRouter",
+  "model": "apodex/apodex-1.1-mini:free",
+  "type": "API",
+  "deadline": null,
+  "url": "https://openrouter.ai/apodex/apodex-1.1-mini:free",
+  "source": "OpenRouter 官方模型接口 /api/v1/models 与该模型 endpoints 接口（2026-11-13 04:10 北京抓取，00:10 那轮还没有）",
+  "summary": "据 OpenRouter 官方模型接口，本轮新出现免费线路 Apodex 1.1 Mini (free)，输入、输出价格都是 0，由 Novita 提供，上下文 262,144 Token、最长输出约 23.6 万 Token。Apodex 1.1 Mini 是以推理为主的模型，面向长链路的研究和预测任务，可处理文件、数据、代码并调用工具，支持工具调用、结构化输出和推理开关。限额按 OpenRouter 免费模型通用规则：每分钟和每天的免费请求次数有限，累计充值过 10 美元的账号每日额度更高。门槛：只需 OpenRouter 账号，不用绑卡。官方没有公布免费截止时间，随时可能下架。本站此前已收录 Novita 自家平台上的同款免费 API，这次是 OpenRouter 上的新入口。",
+  "claim_steps": [
+    "登录 OpenRouter，在 Keys 页面创建 API Key（建议设低额度上限）",
+    "在模型页确认 apodex/apodex-1.1-mini:free 价格仍为 $0",
+    "OpenAI 兼容客户端里模型名填 apodex/apodex-1.1-mini:free 调用"
+  ],
+  "claim_guide": [
+    {
+      "step": "登录 OpenRouter",
+      "detail": "用已有账号登录 OpenRouter，没有就用 Google 账号注册",
+      "url": "https://openrouter.ai/",
+      "note": "已有账号无需重新注册"
+    },
+    {
+      "step": "创建 API Key",
+      "detail": "进入 Keys 页面创建 Key，并给 Key 设一个很低的额度上限",
+      "url": "https://openrouter.ai/settings/keys",
+      "note": ""
+    },
+    {
+      "step": "确认模型在线",
+      "detail": "打开模型页确认免费版仍在、价格显示 $0",
+      "url": "https://openrouter.ai/apodex/apodex-1.1-mini:free",
+      "note": "免费版随时可能下架"
+    },
+    {
+      "step": "调用",
+      "detail": "OpenAI 兼容客户端选 OpenRouter，模型名填 apodex/apodex-1.1-mini:free",
+      "url": "https://openrouter.ai/docs/quickstart",
+      "note": ""
+    }
+  ],
+  "providers": [
+    {
+      "name": "OpenRouter",
+      "action_url": "https://openrouter.ai/settings/keys"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "apodex/apodex-1.1-mini:free",
+      "action_url": "https://openrouter.ai/apodex/apodex-1.1-mini:free"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "coding",
+    "forecasting"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-13T04:30:00+08:00",
+  "expired": true,
+  "auto_claim": {
+    "status": "success",
+    "note": "你已有 OpenRouter 账号和 key，不用新领，现有 key 直接调用 apodex/apodex-1.1-mini:free 即可。",
+    "at": "2026-11-13T04:20:00+08:00"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "jetbrains-junie-lite-free-coding-agent-20261112",
+  "title": "JetBrains Junie Lite：每个 JetBrains 账号免费的编程 Agent 档（当前底层为 GPT-6 Luna，可更换；至 12/31）",
+  "platform": "JetBrains Junie",
+  "product": "Junie（JetBrains Air / Junie CLI）",
+  "model": "当前为 OpenAI GPT-6 Luna（可更换）",
+  "type": "免费档",
+  "deadline": "2026-12-31T23:59:59+08:00",
+  "url": "https://junie.jetbrains.com/docs/junie-lite.html",
+  "source": "Junie Lite 官方文档 https://junie.jetbrains.com/docs/junie-lite.html（本轮 2026-11-30 抓取核验）；官方博客脚注与文档均写有效期至 2026-12-31。文档现写底层模型为 OpenAI GPT-6 Luna，可随时更换、不另行通知。",
+  "summary": "据 Junie Lite 官方文档本轮核验：这是 Junie 的免费基线档，官方称不是试用、不会倒计时，同时又写明提供至 2026 年 12 月 31 日。所有 JetBrains 账号都包含（免费账号以及有效的 AI Pro / AI Ultimate），登录即可，无需另开活动、无需绑卡。文档现写当前底层模型是 OpenAI GPT-6 Luna；这只是实现细节，JetBrains 可在不提前通知的情况下更换模型，档位名称不变。不要按具体模型名做工作流。官方不公布配额数字，称日常使用几乎不限量，但底层模型有容量上限，触顶后请求会停止、不会自动换成其他模型。只在 JetBrains Air（IDE）或用 JetBrains 账号登录的 Junie CLI 中可用；API Key 登录、旧版 AI Enterprise 配置、Central CLI、AI Seats，以及旧的 AI Assistant 插件都不可用。此前条目曾写底层为 Qwen 3.6 27B，已按本轮官方文档更正。",
+  "claim_steps": [
+    "把 JetBrains IDE 升级到 2026.3 并打开 JetBrains Air，或安装 Junie CLI",
+    "用 JetBrains 账号登录 Junie，首次请求即自动获得 Junie Lite",
+    "Junie CLI 里运行 /model 选择 Junie Lite；Air 里用模型选择器切换"
+  ],
+  "claim_guide": [
+    {
+      "step": "准备客户端",
+      "detail": "把 JetBrains IDE 升级到 2026.3 并打开内置的 JetBrains Air；或安装 Junie CLI",
+      "url": "https://junie.jetbrains.com/docs/junie-lite.html",
+      "note": "旧版 AI Assistant 插件不支持"
+    },
+    {
+      "step": "登录 JetBrains 账号",
+      "detail": "在 Air 或 Junie CLI 里用 JetBrains 账号登录，无需订阅、无需绑卡",
+      "url": "https://account.jetbrains.com/",
+      "note": ""
+    },
+    {
+      "step": "选择 Junie Lite",
+      "detail": "Junie CLI 里运行 /model 选 Junie Lite；Air 里在模型选择器中切换",
+      "url": "https://junie.jetbrains.com/blog/junie-lite/",
+      "note": "首次请求即可用，无需另外开通"
+    },
+    {
+      "step": "分配任务",
+      "detail": "把改名、补测试、升级依赖等日常任务交给 Junie Lite，复杂任务再切回付费模型",
+      "url": "https://junie.jetbrains.com/docs/junie-lite.html",
+      "note": "容量满时请求会暂停，不会自动降级"
+    }
+  ],
+  "providers": [],
+  "agents": [
+    {
+      "name": "Junie",
+      "action_url": "https://junie.jetbrains.com/docs/junie-lite.html"
+    }
+  ],
+  "models": [
+    {
+      "name": "Junie Lite（当前为 OpenAI GPT-6 Luna，可更换）",
+      "action_url": "https://junie.jetbrains.com/docs/junie-lite.html"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "agent"
+  ],
+  "barriers": [
+    "need_client"
+  ],
+  "category": "agents",
+  "collected_at": "2026-11-12T04:35:00+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "只能在本机 JetBrains IDE 2026.3（Air）或 Junie CLI 里登录使用，云端浏览器无法代领；你已有 JetBrains 账号，登录即可",
+    "at": "2026-11-12 04:35 北京"
+  }
+}

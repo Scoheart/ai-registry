@@ -1,0 +1,70 @@
+{
+  "id": "tokenrouter-dsv41-flash-1017-free-20261201",
+  "title": "TokenRouter：deepseek/deepseek-v4.1-flash-1017-free 官方标价输入输出均为 $0（未公布截止日）",
+  "platform": "TokenRouter",
+  "product": "TokenRouter 免费自托管推理",
+  "model": "deepseek/deepseek-v4.1-flash-1017-free",
+  "type": "限时免费",
+  "deadline": null,
+  "url": "https://www.tokenrouter.com/models/deepseek/deepseek-v4.1-flash-1017-free/",
+  "source": "本轮 2026-12-01 核验 TokenRouter 官方模型页、功能指南、服务条款（Last Updated: Nov 25, 2026）与官方博客/文档中的 Base URL；第三方汇总称感恩节特别活动且免绑卡，官方页未写截止日，也未明确宣布免绑卡。",
+  "summary": "据 TokenRouter 官方模型页本轮核验：模型 ID deepseek/deepseek-v4.1-flash-1017-free 的 Input Price 与 Output Price 均为 $0.0000，页面标注 Free Self-hosted Inference，并写明免费算力有限、稳定性和并发不做保证。必须使用带 -free 后缀的模型名；同页的 deepseek/deepseek-v4.1-flash-1017 仍是付费价（本轮显示有折扣价），不要用错 ID。官方博客与 Codex 接入文档把 OpenAI 兼容 Base URL 写成 https://api.tokenrouter.com/v1。官方未在模型页公布截止日期或免费额度上限；第三方（如 aifree.dev 11/25 文）把它写成感恩节特别活动、结束日未知，不能当成官方截止。服务条款写注册 ATR ID 时可能需要提供 billing information，官方并未清楚写免绑卡，第三方「无需绑卡」不能直接当作官方承诺。功能指南的个人版提到要在 Balance 页保持余额充足，那是针对付费模型；调用本条 $0 模型前不要去充值或绑卡。这是聚合网关，不是 DeepSeek 官方接口。",
+  "claim_steps": [
+    "打开 https://www.tokenrouter.com/models/deepseek/deepseek-v4.1-flash-1017-free/ 确认输入输出仍为 $0.0000",
+    "注册 TokenRouter 账号并在控制台创建 API Key；若注册流程要求填写支付/绑卡信息，立即停止，不要为这条免费模型去加卡或充值",
+    "使用 Base URL https://api.tokenrouter.com/v1 ，模型名必须是 deepseek/deepseek-v4.1-flash-1017-free，不要用去掉 -free 的付费 ID",
+    "官方写免费算力有限、稳定性和并发不保证；不要把该网关的其他模型当成免费"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方模型页",
+      "detail": "确认 deepseek/deepseek-v4.1-flash-1017-free 的输入与输出仍是 $0.0000，并阅读 Free compute capacity is limited 的提示。",
+      "url": "https://www.tokenrouter.com/models/deepseek/deepseek-v4.1-flash-1017-free/"
+    },
+    {
+      "step": "注册并创建 Key",
+      "detail": "在 TokenRouter 注册个人账号后到 API Keys 创建密钥。服务条款写注册时可能要求 billing information。",
+      "url": "https://www.tokenrouter.com/",
+      "note": "若出现绑卡、充值或强制账单信息，不要继续。本条官方未写必须绑卡才能调用 $0 模型。"
+    },
+    {
+      "step": "按官方文档调用",
+      "detail": "OpenAI 兼容 Base URL 为 https://api.tokenrouter.com/v1，模型字段填 deepseek/deepseek-v4.1-flash-1017-free。",
+      "url": "https://www.tokenrouter.com/blog/is-there-an-openai-compatible-api-gateway/"
+    },
+    {
+      "step": "不要充值或调用付费模型",
+      "detail": "同页的非 -free 模型按标价收费。不要为保持 Balance 去充值。"
+    }
+  ],
+  "providers": [
+    {
+      "name": "TokenRouter 模型页",
+      "action_url": "https://www.tokenrouter.com/models/deepseek/deepseek-v4.1-flash-1017-free/"
+    },
+    {
+      "name": "TokenRouter 文档",
+      "action_url": "https://www.tokenrouter.com/docs/tokenrouter-feature-guide/"
+    }
+  ],
+  "agents": [],
+  "models": [
+    "deepseek/deepseek-v4.1-flash-1017-free"
+  ],
+  "scenes": [
+    "api"
+  ],
+  "barriers": [
+    "need_key",
+    "card_unclear",
+    "third_party"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "需要注册并创建 API Key。官方条款可能要求 billing information，绑卡条件未写清，按零费用门槛不能代为注册或填支付信息。",
+    "at": "2026-12-01T22:20:00+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-01T22:20:00+08:00"
+}

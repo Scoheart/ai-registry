@@ -1,0 +1,84 @@
+{
+  "id": "anonrouter-free-models-zero-balance-20261202",
+  "title": "AnonRouter：官方 :free 模型与 anonrouter/free 路由单价 $0，已验证邮箱即可零余额调用",
+  "platform": "AnonRouter",
+  "product": "AnonRouter API",
+  "model": "以官方免费目录为准（本轮 https://anonrouter.ai/collections/free 可见 anonrouter/free，以及 google/gemma-4-26b-a4b-it:free、meta/llama-3.1-8b-instruct:free、mistralai/mistral-small-3.1-24b-instruct:free、openai/gpt-oss-120b:free、openai/gpt-oss-20b:free、qwen/qwen3-30b-a3b:free、reflection/beam:free、z-ai/glm-4.5-flash:free）",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://docs.anonrouter.ai/free-models",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验 AnonRouter 官方免费模型文档 https://docs.anonrouter.ai/free-models 、官方定价页 https://anonrouter.ai/pricing 、官方免费目录 https://anonrouter.ai/collections/free 、官方 Quickstart https://docs.anonrouter.ai/quickstart 、官方 API 参考 https://docs.anonrouter.ai/api-reference ，以及注册页 https://anonrouter.ai/sign-up 。公开目录接口 GET https://control.anonrouter.ai/v1/catalog/models 本轮返回 stale=true（last_success_at 为 2026-10-27T06:28:39.625Z），本条模型 id 以当时仍在线的官方免费目录页为准，不以该过期快照为唯一依据。",
+  "summary": "AnonRouter 提供官方托管的 OpenAI 兼容 API，可直接调用，不必自行部署。官方免费模型文档写明：Free models cost $0, including inference fees；可用 anonrouter/free 让网关选择可用的免费模型，或从模型目录复制精确的 <creator>/<model>:free id；An eligible account can use them with an empty credit balance。官方定价页 Free 档为 $0/month，列出 Free models in Chat and the API，并写 Free models need a verified email or a credited purchase。官方免费模型文档把资格表述为：Eligibility normally requires a verified, non-disposable email on the eligible account for that inbox, or a credited purchase；未使用「no credit card required」原句，但资格路径是已验证、非一次性邮箱，充值购买只是备选，不要为取得资格去充值。免费模型使用 Anonymous 路由，上游可以看到并可能保留提示与回复，且不提供 Private / TEE / E2EE 保证；账号需在控制台先开启免费模型（Anonymous 同意），否则返回 403 free_models_not_enabled。调用示例为 POST https://api.anonrouter.ai/v1/chat/completions ，Authorization: Bearer，Key 以 ar_ 开头，须开启 compatibility 模式（官方写新 Key 默认开启）。本轮官方免费目录页列出 9 个免费入口（1 个路由 + 8 个 :free id），标价均为 $0.00/M input 与 $0.00/M output。标准账号额度是 20 requests per minute、100,000 reserved tokens per minute、2 concurrent free requests，跨 Key 与免费模型共享；容量用尽返回 429（free_capacity_exhausted / free_account_capacity_exhausted / free_daily_capacity_exhausted），没有付费回退。FAQ 写 we do not grant free spendable credits at signup，说的是付费推理没有注册赠金，与这条单价 $0 的 :free 目录不是同一回事。不要把 Chat $8 / Plus $20 / Max $100 或预付积分写成新条。本条为一条伞型，不按 :free 模型拆条。注册：https://anonrouter.ai/sign-up （邮箱+密码，注册页未要求绑卡）；创建 Key：https://anonrouter.ai/home/api-keys 。官方未公布这条免费目录的结束日期，共享容量与上游促销可能变化。",
+  "free_terms": "入口：https://docs.anonrouter.ai/free-models 。在 https://anonrouter.ai/sign-up 注册（官方资格为已验证、非一次性邮箱，或已发生过记名充值；注册页只需邮箱和密码，未要求绑卡），到 https://anonrouter.ai/home/api-keys 创建以 ar_ 开头、已开启 compatibility 的 Inference Key，并在控制台开启免费模型。调用 https://api.anonrouter.ai/v1 （OpenAI 兼容），模型填 anonrouter/free，或填官方免费目录中的精确 :free id。限额：官方标准账号 20 次/分钟、每分钟 100,000 reserved tokens、2 路并发免费请求；用尽返回 429。:free 与 anonrouter/free 官方单价 $0，可在空余额下调用，不是按量扣费额度。若注册、验证邮箱或创建 Key 时被要求绑卡或打开自动续费，请停止。不要为取得资格或提高限额去充值，除非你自己决定付费。",
+  "claim_steps": [
+    "打开 https://docs.anonrouter.ai/free-models 与 https://anonrouter.ai/collections/free ，确认官方仍写 Free models cost $0，且目录中的 :free id / anonrouter/free 仍标价 $0",
+    "在 https://anonrouter.ai/sign-up 用可验证的非一次性邮箱注册，到 https://anonrouter.ai/home/api-keys 创建 compatibility 已开启的 Inference Key，并在控制台开启免费模型；官方写资格通常是已验证邮箱，不要为取得资格去充值。若流程要求绑卡或打开自动续费，立即停止",
+    "把请求发到 https://api.anonrouter.ai/v1/chat/completions ，Authorization: Bearer，模型名填 anonrouter/free 或官方目录里的精确 :free id；不要给任意付费 id 自行加 :free，也不要把付费路由当作免费回退",
+    "免费档标准限额为 20 次/分钟、每分钟 100,000 reserved tokens、2 路并发；用尽返回 429。不要为提高限额去订阅或充值，除非你自己决定付费。官方未写截止日，下架或改价以官方免费目录与文档为准"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方免费文档与目录",
+      "detail": "确认仍写 Free models cost $0, including inference fees，并且官方免费目录中的模型仍标价 $0.00/M。",
+      "url": "https://docs.anonrouter.ai/free-models"
+    },
+    {
+      "step": "注册、验证邮箱并创建 Key",
+      "detail": "用可验证的非一次性邮箱注册，创建 compatibility 已开启的 Inference Key，并在控制台开启免费模型。官方写空余额即可调用免费模型。",
+      "url": "https://anonrouter.ai/sign-up",
+      "note": "若出现绑卡或自动充值，不要继续。不要为取得资格去充值。"
+    },
+    {
+      "step": "按官方接口调用",
+      "detail": "使用 OpenAI 兼容端点 https://api.anonrouter.ai/v1 ，模型填 anonrouter/free 或官方目录中的精确 :free id。",
+      "url": "https://docs.anonrouter.ai/api-reference"
+    },
+    {
+      "step": "注意限速、隐私与用尽行为",
+      "detail": "标准限额 20 RPM / 100,000 reserved TPM / 2 路并发；用尽返回 429。免费请求走 Anonymous 路由，上游可能看到并保留内容。",
+      "url": "https://docs.anonrouter.ai/free-models"
+    }
+  ],
+  "providers": [
+    {
+      "name": "AnonRouter 免费模型文档",
+      "action_url": "https://docs.anonrouter.ai/free-models"
+    },
+    {
+      "name": "AnonRouter 注册",
+      "action_url": "https://anonrouter.ai/sign-up"
+    },
+    {
+      "name": "AnonRouter 创建 Key",
+      "action_url": "https://anonrouter.ai/home/api-keys"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "anonrouter/free",
+      "action_url": "https://anonrouter.ai/collections/free"
+    },
+    {
+      "name": "官方 :free 目录（本轮可见 8 个精确 id）",
+      "action_url": "https://anonrouter.ai/collections/free"
+    }
+  ],
+  "scenes": [
+    "api",
+    "chat"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方写已验证邮箱的合格账号可在空余额下调用单价 $0 的 :free 模型与 anonrouter/free；登录/注册与邮箱验证需要本人在场，本轮不能代填凭据，也未代注册。不要为取得资格或提高限额去充值。",
+    "at": "2026-12-02T04:51:30+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T04:51:30+08:00"
+}

@@ -1,0 +1,74 @@
+{
+  "id": "google-cloud-300-trial-gemini-platform-cutoff-nov16-20261111",
+  "title": "Google Cloud $300 试用额度：11/16 起新开通的试用不能再抵 Gemini 平台（Vertex AI），想用要在 11/15 前开通",
+  "platform": "Google Cloud",
+  "product": "Google Cloud Free Trial $300",
+  "model": "Gemini 平台（原 Vertex AI）上的 Gemini 模型",
+  "type": "额度",
+  "deadline": "2026-11-16T00:00:00-08:00",
+  "url": "https://cloud.google.com/free/docs/free-cloud-features",
+  "source": "Google Cloud 官方文档《Free cloud features and trial offer》（页面标注 2026-11-10 UTC 更新，11/11 21:00 北京抓取）；据 X 上的报道（@20060702zyl 11/11 羊毛日报）",
+  "summary": "Google Cloud 新客户免费试用送 $300、90 天有效，可用于大多数云服务。官方文档 11 月 10 日新增限制：2026 年 11 月 16 日及之后开通免费试用、或在这天及之后升级为付费账号的，$300 都不能再支付 Gemini 平台（原 Vertex AI）费用；AI Studio 里的 Gemini API 本来就不能用这笔钱，也不能用于以 API 形式提供的第三方合作模型（MaaS）。所以想用这 $300 在 Vertex 上跑 Gemini，要在 11 月 16 日（官方按太平洋时间计，约北京时间 11 月 16 日 16:00）之前开通试用。门槛：仅限从未付费用过 Google Cloud / Maps / Firebase、也没开过试用的新客户，每人一次；开通需绑定信用卡等付款方式做验证（官方说会预授权 0–1 美元，试用期不扣费，需手动升级才计费）；国内银行卡可能过不了。限制：90 天有效，试用账号有配额与 GPU 等限制。",
+  "claim_steps": [
+    "打开 Google Cloud 免费试用页，点 Get started for free",
+    "用 Google 账号登录，填写国家和账号类型",
+    "添加信用卡等付款方式完成验证",
+    "在 11/16 前完成开通后，到 Vertex AI / Gemini 平台启用 API 使用 Gemini"
+  ],
+  "claim_guide": [
+    {
+      "step": "确认资格",
+      "detail": "先确认这个 Google 账号从没付费用过 Google Cloud、Maps、Firebase，也没开过试用",
+      "url": "https://cloud.google.com/free/docs/free-cloud-features",
+      "note": "每人一次"
+    },
+    {
+      "step": "开通试用",
+      "detail": "打开 Google Cloud 免费页，点 Get started for free，用 Google 账号登录并填写资料",
+      "url": "https://cloud.google.com/free",
+      "note": ""
+    },
+    {
+      "step": "绑定付款方式",
+      "detail": "填写信用卡或借记卡做身份验证，可能有 0–1 美元预授权，试用期不扣费",
+      "url": "https://cloud.google.com/free",
+      "note": "需绑卡；必须在 2026-11-16（太平洋时间）之前完成"
+    },
+    {
+      "step": "启用 Gemini 平台",
+      "detail": "在控制台新建项目，启用 Vertex AI（Gemini 平台）API",
+      "url": "https://console.cloud.google.com/vertex-ai",
+      "note": ""
+    },
+    {
+      "step": "调用 Gemini",
+      "detail": "按 Vertex AI 文档用服务账号或 gcloud 凭据调用 Gemini 模型，在账单页确认费用从 $300 抵扣",
+      "url": "https://console.cloud.google.com/billing",
+      "note": "AI Studio 的 Gemini API Key 不走这笔额度"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Google Cloud",
+      "action_url": "https://cloud.google.com/free"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "chat",
+    "coding"
+  ],
+  "barriers": [
+    "need_card",
+    "new_user_only"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-11T21:20:00+08:00",
+  "expired": true,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "开通要绑信用卡，且你的 Google 账号此前已用过 Google Cloud，大概率不符合新客户条件，需你本人判断",
+    "at": "2026-11-11 21:20 北京"
+  }
+}

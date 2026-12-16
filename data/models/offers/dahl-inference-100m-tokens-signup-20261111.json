@@ -1,0 +1,59 @@
+{
+  "collected_at": "2026-11-11T01:15:00+08:00",
+  "expired": false,
+  "auto_claim": null,
+  "agents": [],
+  "models": [],
+  "deadline": "",
+  "id": "dahl-inference-100m-tokens-signup-20261111",
+  "title": "Dahl Inference：新用户注册送 1 亿 Token（连续 7 天无请求会过期）",
+  "url": "https://inference.dahl.global/docs/tokens/",
+  "summary": "据 Dahl Inference 官方文档与定价页核实：新账号注册即在账户池中获得 1 亿 Token 赠送额度。需要先把额度从账户池分配到 API Key，新 Key 在分配前余额为 0，调用会返回 402；免费赠送额度若连续 7 天没有任何请求就会过期；已充值过的账号会保留这些赠送额度；OpenAI 兼容地址为；平台无订阅、无定期扣费。门槛：注册即可，免费额度无需预充值。未公布统一日历日，按闲置规则失效。",
+  "claim_steps": [
+    "打开 https://inference.dahl.global/ 注册账号",
+    "在账户页创建 API Key（新 Key 初始额度为 0）",
+    "把账户池里的赠送 Token 分配到该 Key 后再调用，base_url 填 https://inference.dahl.global/v1",
+    "免费额度连续 7 天不请求会过期；不要把密钥发到聊天里"
+  ],
+  "platform": "Dahl Inference",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "打开 https://inference.dahl.global/ 注册，并阅读 https://inference.dahl.global/docs/tokens/ 与 https://inference.dahl.global/pricing/",
+      "url": "https://inference.dahl.global/docs/tokens/"
+    },
+    {
+      "step": "创建 Key 并分配额度",
+      "detail": "官方写明新 Key 在分配前是 0，直接调用会 402。必须先把账户池里的赠送 Token 分配到 Key。创建多个 Key 不会增加赠送总量"
+    },
+    {
+      "step": "调用",
+      "detail": "OpenAI 兼容 base_url 为 https://inference.dahl.global/v1。模型名单以控制台或文档为准，社区曾用于 MiniMax、DeepSeek Flash、GLM 5.3 Flash 等开源模型"
+    },
+    {
+      "step": "注意有效期",
+      "detail": "赠送额度连续 7 天无请求会过期。已充值账号会保留赠送额度。官方定价页写明没有订阅或定期扣费。不要为了保留额度去充值，除非你自己决定"
+    }
+  ],
+  "model": "平台目录内开源模型（以控制台为准）",
+  "type": "API",
+  "source": "https://inference.dahl.global/docs/tokens/ ；https://inference.dahl.global/pricing/",
+  "product": "Dahl Inference 100M signup tokens",
+  "providers": [
+    {
+      "name": "Dahl Tokens 文档",
+      "action_url": "https://inference.dahl.global/docs/tokens/"
+    },
+    {
+      "name": "定价页",
+      "action_url": "https://inference.dahl.global/pricing/"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "coding"
+  ],
+  "barriers": [
+    "need_key"
+  ]
+}

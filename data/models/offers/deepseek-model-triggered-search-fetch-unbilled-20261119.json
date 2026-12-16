@@ -1,0 +1,82 @@
+{
+  "id": "deepseek-model-triggered-search-fetch-unbilled-20261119",
+  "title": "DeepSeek：自 11/18 12:00 起，调用模型时触发的服务端搜索/网页抓取不再计费",
+  "platform": "DeepSeek API",
+  "product": "DeepSeek API · 联网工具 / web_search",
+  "model": "deepseek-flash / deepseek-v4-pro（经 web tools / web_search 触发）",
+  "type": "免费层",
+  "deadline": null,
+  "url": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
+  "source": "DeepSeek 官方中文定价页（2026-11-19 00:15 北京核对；英文定价页同步）",
+  "summary": "据 DeepSeek 官方定价页，自北京时间 2026 年 11 月 18 日 12:00 起，在调用模型时通过联网工具、Anthropic API 的 web_search 工具或 Responses API 的 web_search 工具触发的服务端搜索和网页抓取不再单独计费，只收模型 Token 费用。独立的 Search API 与 Fetch API 仍按次收费，每 1,000 次成功请求 5 元（英文页为 0.75 美元）。官方未公布这项免计费的结束日，并保留调价权。这不是新的 Token 赠额，也不是此前已于 11 月 1 日结束的 Harness / Claude Code / Codex 限免续期。使用已有 DeepSeek API 账号即可，无需另领券；模型调用本身仍按量从余额扣费。",
+  "claim_steps": [
+    "打开 DeepSeek 开放平台，使用已有 API Key（没有则先创建）",
+    "按官方文档用 OpenAI 或 Anthropic 兼容接口调用模型",
+    "在请求里启用联网工具，或使用 Anthropic / Responses 的 web_search 工具"
+  ],
+  "claim_guide": [
+    {
+      "step": "打开开放平台",
+      "detail": "登录 DeepSeek 开放平台。已有账号直接使用，不必重新注册。",
+      "url": "https://platform.deepseek.com/api_keys",
+      "note": "用户已有 DeepSeek 账号"
+    },
+    {
+      "step": "准备 API Key",
+      "detail": "在 API Keys 页面使用已有 Key，或新建一把。不必另领优惠券。",
+      "url": "https://platform.deepseek.com/api_keys"
+    },
+    {
+      "step": "设置接口地址",
+      "detail": "OpenAI 兼容基址为 https://api.deepseek.com；Anthropic 兼容基址为 https://api.deepseek.com/anthropic。模型名可用 deepseek-flash 或 deepseek-v4-pro。",
+      "url": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/"
+    },
+    {
+      "step": "启用联网搜索",
+      "detail": "在模型调用中启用联网工具，或走 Anthropic API / Responses API 的 web_search 工具，这样触发的服务端搜索和抓取按官方定价不再单独计费。",
+      "url": "https://api-docs.deepseek.com/guides/search/",
+      "note": "不要把这条理解成直接调用独立 Search/Fetch API 也免费"
+    },
+    {
+      "step": "注意独立接口仍计费",
+      "detail": "自己直接调用 Search API 或 Fetch API 仍按次收费。以官方定价页为准。",
+      "url": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/"
+    }
+  ],
+  "providers": [
+    {
+      "name": "DeepSeek 开放平台",
+      "action_url": "https://platform.deepseek.com/api_keys"
+    },
+    {
+      "name": "DeepSeek 定价页",
+      "action_url": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "deepseek-flash",
+      "action_url": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/"
+    },
+    {
+      "name": "deepseek-v4-pro",
+      "action_url": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "coding"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-19T00:16:12+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "success",
+    "note": "已有 DeepSeek 账号，无需另领；在模型调用里启用 web tools 或 web_search 即可，独立 Search/Fetch API 仍按次收费。",
+    "at": "2026-11-19T00:16:12+08:00"
+  }
+}

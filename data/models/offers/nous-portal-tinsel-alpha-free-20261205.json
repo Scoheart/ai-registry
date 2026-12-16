@@ -1,0 +1,67 @@
+{
+  "id": "nous-portal-tinsel-alpha-free-20261205",
+  "title": "Nous Portal：隐身模型 Tinsel Alpha 列入官方 Free Models（stealth/tinsel-alpha，标 FREE / $0）",
+  "deadline": null,
+  "url": "https://portal.nousresearch.com/models",
+  "summary": "据 Nous Portal 官方模型目录本轮核验：Free Models 分区当前有三张带 FREE 徽章的卡片，其中新见于本账本 Nous 入口的是隐身模型 Tinsel Alpha，模型 ID 为 stealth/tinsel-alpha，表字段 isFree 为 true，输入与输出均为 $0 / 1M，modality 为 text，providerLabel 为 Stealth，isNousHosted 为 false。同区另外两款 Step 3.7 Flash (free) 与 Solar Mini 4.5 (free) 已有账本条目，不是新优惠。官方该页未公布上下文长度、日请求上限或结束日，名单可能随时调整。需 Nous Portal 账号。此前实测免费档账户余额为 $0 时不能创建 API Key，免费模型可在 Portal 网页或 Hermes Agent 里用；想走 API 可能需先自行充值，未充值请只用网页或 Hermes。不要为了调用这条免费模型去绑卡或充值。这与已入库的 OpenRouter、Vercel AI Gateway、OpenCode Zen 以及本轮同时记录的 Kilo Code 入口，不是同一接入渠道。",
+  "claim_steps": [
+    "打开 https://portal.nousresearch.com/models 并登录已有 Nous Portal 账号",
+    "只选用仍标 FREE / $0 的 stealth/tinsel-alpha",
+    "可在 Portal 网页对话或 Hermes Agent 中使用；免费档余额为 $0 时可能无法创建 API Key，不要为此充值"
+  ],
+  "collected_at": "2026-12-05T21:10:27+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "已有 Nous Portal 账号。此前免费档余额为 $0 时不能创建 API Key，免费模型可在网页或 Hermes 使用。本轮自动化无法代填登录去复核。不要为这条去充值或绑卡。",
+    "at": "2026-12-05T21:10:27+08:00"
+  },
+  "platform": "Nous Portal",
+  "category": "providers",
+  "claim_guide": [
+    {
+      "step": "打开模型目录并登录",
+      "detail": "打开 Nous Portal 模型列表，使用已有账号登录。有 Google 登录时优先使用。",
+      "url": "https://portal.nousresearch.com/models"
+    },
+    {
+      "step": "选用免费模型 ID",
+      "detail": "在 Free Models 分区只挑选仍标 FREE 或 $0 的 stealth/tinsel-alpha。",
+      "url": "https://portal.nousresearch.com/models"
+    },
+    {
+      "step": "在网页或 Hermes 中使用",
+      "detail": "可在 Portal 对话或 Hermes Agent 里对该模型发一条短消息做验证。若账户余额为 $0 仍不能创建 API Key，请继续只用网页或 Hermes，不要为此充值或绑卡。",
+      "note": "免费档余额 $0 时可能没有 API 权限"
+    }
+  ],
+  "product": "Nous Portal Tinsel Alpha free",
+  "model": "stealth/tinsel-alpha",
+  "type": "限时免费",
+  "source": "Nous Portal 官方模型目录 https://portal.nousresearch.com/models（2026-12-05 21:00 档抓取，Free Models 卡片与表字段均标 FREE / $0）",
+  "providers": [
+    {
+      "name": "Nous Portal",
+      "action_url": "https://portal.nousresearch.com/models"
+    }
+  ],
+  "agents": [
+    {
+      "name": "Hermes Agent",
+      "action_url": "https://hermes-agent.nousresearch.com/"
+    }
+  ],
+  "models": [
+    {
+      "name": "stealth/tinsel-alpha",
+      "action_url": "https://portal.nousresearch.com/models"
+    }
+  ],
+  "scenes": [
+    "api",
+    "chat"
+  ],
+  "barriers": [
+    "need_account"
+  ]
+}

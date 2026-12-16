@@ -1,0 +1,68 @@
+{
+  "id": "mara-inference-5usd-free-credit-30days-20261116",
+  "title": "MARA Inference 新开发者送 $5 免费 API 额度（免绑卡，30 天有效）",
+  "platform": "MARA",
+  "product": "MARA Inference",
+  "model": null,
+  "type": "额度",
+  "deadline": null,
+  "url": "https://cloud.mara.com/plans",
+  "source": "MARA Inference 官方 Plans 页 cloud.mara.com（2026-11-15 核对）；据 X 上的报道（@MuseQiao）",
+  "summary": "据 MARA 官方 Plans 页，MARA（比特币矿企 MARA Holdings 旗下）推出的推理云 MARA Inference 的 Free 套餐给所有开发者 $5 免费 API 额度，可调用生产档开源模型，无需绑卡即可开始；初始额度 30 天后过期。官方页面免费档文案写的是“基于 SambaNova Cloud”；赛博鸡蛋整理称当前在售模型有 MiniMax-M2.7、MiniMax-M3、gpt-oss-120b、gemma-4-31B-it（以控制台为准）。接口为 OpenAI 兼容。限制：$5 一次性、30 天内用完；用完后需绑卡升级 Developer 按量付费；免费档无生产级限流。",
+  "claim_steps": [
+    "打开 MARA Inference Plans 页，在 Free 套餐点 Get Started",
+    "注册账号（无需信用卡），$5 自动到账",
+    "在控制台 API Keys 页创建 Key",
+    "在 30 天内通过 Playground 或 OpenAI 兼容 API 使用额度"
+  ],
+  "claim_guide": [
+    {
+      "step": "打开套餐页",
+      "detail": "在 Free 套餐点 Get Started",
+      "url": "https://cloud.mara.com/plans",
+      "note": "无需信用卡"
+    },
+    {
+      "step": "注册",
+      "detail": "完成账号注册，$5 免费额度自动到账",
+      "url": "https://cloud.mara.com/plans",
+      "note": "额度 30 天有效"
+    },
+    {
+      "step": "创建 Key",
+      "detail": "进入控制台 API Keys 页生成 Key 并立即保存",
+      "url": "https://cloud.mara.com/plans",
+      "note": "Key 只显示一次"
+    },
+    {
+      "step": "调用",
+      "detail": "按 OpenAI 兼容方式调用，模型以控制台列表为准",
+      "url": "https://cloud.mara.com/plans",
+      "note": ""
+    }
+  ],
+  "providers": [
+    {
+      "name": "MARA Inference",
+      "action_url": "https://cloud.mara.com/plans"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-16T00:15:00+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "待浏览器领取：需在 cloud.mara.com 注册账号后于控制台建 Key；Gmail 未见 MARA 账号",
+    "at": "2026-11-16T00:15:00+08:00"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "stepfun-stepaudio3-preview-free-until-nov17-20261108",
+  "title": "阶跃星辰 StepAudio 3：官方将限免截止延至 11/23 11:59 北京时间",
+  "model": "stepaudio-3-realtime-preview / stepaudio-3-chat-preview / stepaudio-3-gen-preview / stepaudio-3-music-preview",
+  "type": "限时",
+  "deadline": "2026-11-23T11:59:59+08:00",
+  "url": "https://x.com/FAatc168/status/2119127822723920367",
+  "summary": "阶跃星辰开放平台官方 API 定价页（2026-11-20 核验）写明：适用限时免费政策的模型限免至北京时间 2026 年 11 月 23 日上午 11:59:59；自当天中午 12:00:00 起按新价格计费，已收费的模型及服务在生效前继续按原标准计费。原先目录里的截止是 11/17 11:59:59，现已按官方页延期。本轮定价页列出了 12:00 起的新价（如 stepaudio-3-realtime、tts、gen、music、asr-max 等），但没有再点名 stepaudio-3-*-preview 这些预览接口 ID，仍在限免的具体模型以官方页面当时标注为准。TTS/ASR 等已收费项不在免费范围内。使用需注册开放平台并完成个人实名、创建 API Key。受速率限制。",
+  "source": "X @FAatc168 / @GouGeHSLU；官方定价 https://platform.stepfun.com/docs/zh/guides/pricing/details 核实",
+  "collected_at": "2026-11-08T02:45:00+08:00",
+  "expired": true,
+  "source_post_id": "2119127822723920367",
+  "related_post_urls": [
+    "https://x.com/GouGeHSLU/status/2119130220578103495"
+  ],
+  "providers": [
+    {
+      "name": "阶跃星辰开放平台",
+      "action_url": "https://platform.stepfun.com/interface-key"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "StepAudio 3 模型列表",
+      "action_url": "https://platform.stepfun.com/docs/zh/guides/models/audio"
+    },
+    {
+      "name": "StepAudio 3 Realtime/Chat",
+      "action_url": "https://platform.stepfun.com/docs/zh/guides/models/stepaudio-3-realtime"
+    },
+    {
+      "name": "StepAudio 3 Music",
+      "action_url": "https://platform.stepfun.com/docs/zh/guides/models/stepaudio-3-music"
+    }
+  ],
+  "scenes": [
+    "chat"
+  ],
+  "barriers": [
+    "need_key",
+    "cn_account"
+  ],
+  "platform": "阶跃星辰开放平台",
+  "claim_guide": [
+    {
+      "step": "打开控制台",
+      "detail": "打开该国内平台的控制台或活动页。请使用官方域名，不要从来路不明的短链接登录。可用的官方入口包括：阶跃星辰开放平台：https://platform.stepfun.com/interface-key。注册/登录入口：https://platform.stepfun.com/",
+      "url": "https://platform.stepfun.com/interface-key"
+    },
+    {
+      "step": "登录",
+      "detail": "该平台通常需要手机号接收短信验证码才能注册或继续。若同时提供 Google 登录，可先试谷歌。仍要验证手机时，请自行在页面完成，不要寻找绕过方法",
+      "url": "https://platform.stepfun.com/interface-key",
+      "note": "通常需要国内手机号"
+    },
+    {
+      "step": "创建 API Key（若需要接口）",
+      "detail": "领取成功后，如果要走 API，到控制台的密钥/API Key 管理页创建。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "在费用中心或额度页看到赠送余额/免费额度，或在体验中心成功调用目标模型。再用官方示例发一条最小 API 请求（如已建 Key）"
+    }
+  ],
+  "claim_steps": [
+    "打开 https://platform.stepfun.com 注册/登录（手机号）→「API Key」页 https://platform.stepfun.com/interface-key 新建 Key → 调用时模型名填 stepaudio-3-realtime-preview / stepaudio-3-chat-preview / stepaudio-3-gen-preview / stepaudio-3-music-preview（base https://api.stepfun.com/v1），不用兑换码，官网没说要绑卡。"
+  ],
+  "official_url": "https://platform.stepfun.com/docs/zh/guides/pricing/details",
+  "updated_at": "2026-11-20T00:21:30+08:00",
+  "update_note": "2026-11-20 官方定价页将「适用限时免费政策的模型」截止改为北京时间 2026-11-23 11:59:59，新价自当天 12:00:00 起生效。本轮定价页未再列出 realtime/chat/gen/music 的 preview 模型 ID。"
+}

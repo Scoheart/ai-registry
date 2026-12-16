@@ -1,0 +1,58 @@
+{
+  "id": "omi-cli-free-plan-5h-weekly-20261123",
+  "title": "Omi CLI：免费档免绑卡，按 5 小时和每周上限重置（约 1 个/3 个典型任务）",
+  "platform": "Omi CLI",
+  "product": "Omi CLI",
+  "model": "",
+  "type": "编程 Agent 免费档",
+  "deadline": null,
+  "url": "https://cli.builditomi.com/pricing",
+  "source": "Omi CLI 官方定价页（本轮核验）；Product Hunt 当日上线宣传",
+  "summary": "据 Omi CLI 官方定价页：Free 档 $0/月，无需绑卡。用量按 5 小时窗口和每周上限重置，可用 omi usage 查看剩余和重置时间；官方估算免费档大约每 5 小时 1 个、每周 3 个「典型任务」（以他们的基准任务中档为准）。免费档含 DeepSeek V4.1 Flash、Gemini 4 Hydrogen、Gemini 3.5 Flash、gpt-oss 120B、GLM 5.2、Gemma 4 26B 等共 13 个模型，最多 2 台已登录设备、每分钟 10 个 agent turns。这是终端编程 Agent 的免费档，与 BuildItOmi App、Bolts 和 BuildItOmi API 的套餐分开。付费档才按月/年计费并可随时取消；停留在 Free 即可，不要升级。官方未写活动截止日。",
+  "claim_steps": [
+    "打开 https://cli.builditomi.com/pricing 确认免费档条款",
+    "按官方文档安装 Omi CLI，用免费档登录（不要选 Pro/Pro+/Max，不要绑卡）",
+    "运行 omi usage 查看 5 小时和每周剩余用量，再在项目里使用"
+  ],
+  "claim_guide": [
+    {
+      "step": "阅读定价页",
+      "detail": "确认 Free 档 $0、免绑卡，以及 5 小时/每周用量上限。",
+      "url": "https://cli.builditomi.com/pricing"
+    },
+    {
+      "step": "打开账户或开始免费使用",
+      "detail": "在定价页点 Start free，或进入账户页注册/登录。",
+      "url": "https://cli.builditomi.com/pricing"
+    },
+    {
+      "step": "安装 CLI",
+      "detail": "按官方文档或定价页给出的方式安装 Omi CLI，不要升级到付费档。"
+    },
+    {
+      "step": "查看用量后再用",
+      "detail": "在终端运行 omi usage（或 /usage）查看剩余额度与重置时间。",
+      "note": "Omi CLI 与 BuildItOmi API 的免费额度互不通用。"
+    }
+  ],
+  "providers": [],
+  "agents": [
+    {
+      "name": "Omi CLI",
+      "action_url": "https://cli.builditomi.com/pricing"
+    }
+  ],
+  "models": [],
+  "scenes": [
+    "coding"
+  ],
+  "barriers": [],
+  "category": "agents",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "免费档免绑卡，但需要本人安装 CLI 并登录；本轮定时任务无法代填登录凭据。请在 https://cli.builditomi.com/pricing 选 Start free，不要升级付费档。",
+    "at": "2026-11-23T00:25:01+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-11-23T00:25:01+08:00"
+}

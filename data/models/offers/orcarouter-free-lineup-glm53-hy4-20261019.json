@@ -1,0 +1,92 @@
+{
+  "id": "orcarouter-free-lineup-glm53-hy4-20261019",
+  "provider_id": "orcarouter",
+  "model_ids": [
+    "z-ai/glm-5.3-flash-free",
+    "tencent/hy4-preview-free",
+    "tencent/hy3-free",
+    "deepseek/deepseek-v4-flash-free",
+    "orca/orcaverify-text1.0-free",
+    "orcarouter/free"
+  ],
+  "title": "OrcaRouter 免费模型扩到 6 个：GLM 5.3 Flash、腾讯 Hy4 preview 等 $0 调用",
+  "model": "GLM 5.3 Flash（z-ai/glm-5.3-flash-free）、Tencent Hy4 preview / Hy3、DeepSeek V4 Flash、OrcaVerify Text 1.0、orcarouter/free",
+  "type": "API",
+  "deadline": null,
+  "url": "https://x.com/autoro_tech/status/2111962908594753843",
+  "summary": "OrcaRouter 免费层除已收录的 DeepSeek V4.1 Flash 外，又可免费调 GLM 5.3 Flash（320B/18B 激活、1M 上下文、图像视频输入）、腾讯 Hy4 preview（770B MoE、1M 上下文）和 Hy3、DeepSeek V4 Flash、AI 文本检测模型 OrcaVerify，以及按难度自动分流的 orcarouter/free。$0 调用不扣余额；免费档限速（Free rate-limited）；已核实公开 /v1/models 列表含这些 -free 模型，模型页标注 Free rate-limited、$0 用量。需 OrcaRouter API Key，无需绑卡。官方未公布截止时间。",
+  "source": "x @autoro_tech；api.orcarouter.ai/v1/models 与 orcarouter.ai 模型页核实",
+  "collected_at": "2026-10-19T07:48:00+08:00",
+  "expired": false,
+  "source_post_id": "2111962908594753843",
+  "post_time_bj": "2026-10-19T07:29:30+08:00",
+  "product": "OrcaRouter free models",
+  "providers": [
+    {
+      "name": "OrcaRouter",
+      "action_url": "https://www.orcarouter.ai/offers"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "GLM 5.3 Flash (Free) · OrcaRouter",
+      "action_url": "https://www.orcarouter.ai/models/z-ai/glm-5.3-flash-free"
+    },
+    {
+      "name": "Hy4 preview (Free) · OrcaRouter",
+      "action_url": "https://www.orcarouter.ai/models/tencent/hy4-preview-free"
+    },
+    {
+      "name": "Hy3 (Free) · OrcaRouter",
+      "action_url": "https://www.orcarouter.ai/models/tencent/hy3-free"
+    },
+    {
+      "name": "DeepSeek V4 Flash (Free) · OrcaRouter",
+      "action_url": "https://www.orcarouter.ai/models/deepseek/deepseek-v4-flash-free"
+    },
+    {
+      "name": "OrcaVerify Text 1.0 (Free)",
+      "action_url": "https://www.orcarouter.ai/models/orca/orcaverify-text1.0-free"
+    },
+    {
+      "name": "OrcaRouter Free（自动分流）",
+      "action_url": "https://www.orcarouter.ai/models/orcarouter/free"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "platform": "OrcaRouter",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "打开该平台的官网、控制台或文档中给出的注册页。可用的官方入口包括：OrcaRouter：https://www.orcarouter.ai/offers",
+      "url": "https://www.orcarouter.ai/offers"
+    },
+    {
+      "step": "登录或注册",
+      "detail": "打开登录或注册页，优先点「Continue with Google / 使用 Google 登录」。没有谷歌按钮时，再用邮箱注册（推荐 Gmail），然后到邮箱查收验证邮件或验证码。不要勾选不必要的营销订阅。遇到手机验证、绑卡、实名或人机验证且无法继续时，请自行在该页完成，不要寻找绕过方法",
+      "url": "https://www.orcarouter.ai/offers"
+    },
+    {
+      "step": "领取额度或创建 API Key",
+      "detail": "$0 调用不扣余额。免费档限速（Free rate-limited）。需 OrcaRouter API Key，无需绑卡。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+    },
+    {
+      "step": "建议的密钥设置",
+      "detail": "能设过期时间就选大约一周，能设额度上限就设较低上限。若页面只有「永久」或没有限额选项，按实际界面创建，并尽快把密钥放到安全的地方，而不是聊天记录里"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "回到控制台查看免费额度、余额、模型列表或订单/密钥列表，确认对应项目已经出现。如果是 API，把密钥放到环境变量里，按官方文档发一条最小请求。能正常返回即表示领取成功"
+    }
+  ],
+  "claim_steps": [
+    "模型页 https://api.orcarouter.ai/v1"
+  ]
+}

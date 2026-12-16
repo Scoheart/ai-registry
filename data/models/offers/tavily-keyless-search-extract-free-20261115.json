@@ -1,0 +1,67 @@
+{
+  "id": "tavily-keyless-search-extract-free-20261115",
+  "title": "Tavily：免注册、免 Key 的搜索 / 抽取接口（keyless 模式，限速免费）",
+  "platform": "Tavily",
+  "product": "Tavily API",
+  "model": null,
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://docs.tavily.com/documentation/keyless",
+  "source": "Tavily 官方文档 Keyless 页（2026-11-15 核对）；据 X 上的报道（帖子 2121630233640276131）",
+  "summary": "据 Tavily 官方文档，Tavily 的 Search（联网搜索）和 Extract（网页正文抽取）接口提供 keyless 免费模式：不用注册、不用 API Key，只需在请求头里声明 keyless 访问即可，返回结果和带 Key 时完全相同。官方远程 MCP 服务器也支持这种模式，可直接给 Claude Code、Cursor 等加 tavily-search 和 tavily-extract 工具。限制：免费但限速，官方没公布具体次数；只开放 Search 和 Extract，Crawl、Map、Research 仍需 API Key；只能填 URL、不能加请求头的客户端用不了。限额用完后可注册免费账号拿 API Key（每月 1000 credits，不用绑卡）。没有账号，你就没有接受任何条款，也就没有合同约束；官方博客也提醒，敏感或私有数据别走 keyless。适合 Agent 冷启动和轻量试用。据 X 上的报道，有网友已实测能用；2026-11-15 本轮实测一次搜索请求返回正常。",
+  "claim_steps": [
+    "调用 Search 或 Extract 接口时，在请求头里加 X-Tavily-Access-Mode: keyless，不带 Authorization",
+    "或在 MCP 客户端里添加 Tavily 远程 MCP，并配上同样的请求头",
+    "超限后到 app.tavily.com 注册免费账号拿 API Key 继续用"
+  ],
+  "claim_guide": [
+    {
+      "step": "阅读 keyless 说明",
+      "detail": "打开官方 Keyless 文档，确认支持的接口和限制",
+      "url": "https://docs.tavily.com/documentation/keyless",
+      "note": "只支持 Search 和 Extract"
+    },
+    {
+      "step": "直接调用接口",
+      "detail": "向 Search 或 Extract 接口发请求，请求头加 X-Tavily-Access-Mode: keyless，不带 Key",
+      "url": "https://docs.tavily.com/documentation/keyless",
+      "note": "免费但限速"
+    },
+    {
+      "step": "接入 MCP（可选）",
+      "detail": "在支持自定义请求头的 MCP 客户端里添加 Tavily 远程 MCP，并加上同样的请求头",
+      "url": "https://docs.tavily.com/documentation/keyless",
+      "note": "只能填 URL 的客户端用不了"
+    },
+    {
+      "step": "超限后换成 Key",
+      "detail": "到 Tavily 控制台注册免费账号，生成 API Key 后以 Bearer 方式传入",
+      "url": "https://app.tavily.com/",
+      "note": "免费账号每月 1000 credits，不用绑卡"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Tavily",
+      "action_url": "https://docs.tavily.com/documentation/keyless"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "search",
+    "agent",
+    "api"
+  ],
+  "barriers": [
+    "zero_signup"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-15T00:15:00+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "success",
+    "note": "无需账号和 key；本轮用 keyless 请求头实测一次搜索返回正常。你另有 Tavily 账号，超限后可用自己的 key。",
+    "at": "2026-11-15T00:15:00+08:00"
+  }
+}

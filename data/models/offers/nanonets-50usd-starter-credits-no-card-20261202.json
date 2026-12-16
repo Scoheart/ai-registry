@@ -1,0 +1,79 @@
+{
+  "id": "nanonets-50usd-starter-credits-no-card-20261202",
+  "title": "Nanonets：Starter Free 起步送 $50 credits，官方写免绑卡，含 API access",
+  "platform": "Nanonets",
+  "product": "Nanonets API",
+  "model": "以控制台 My Models 的 model_id 为准（官方有发票等预置模型，也可自建）",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://nanonets.com/pricing",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验 Nanonets 官方定价页 https://nanonets.com/pricing 、官方 API 参考 https://docs.nanonets.com/reference/overview 与 https://docs.nanonets.com/reference/ocrmodellabelfilebymodelidpost-1.md ，以及官方账号与 Key 说明 https://docs.nanonets.com/docs/create-account.md 、https://docs.nanonets.com/docs/generate-api-key.md 。",
+  "summary": "Nanonets 提供官方托管的文档抽取 / OCR API，可直接调用，不必自行部署。官方定价页 Starter Free 写明：Start automating with $50 in free credits, no card required；套餐能力包含 Data extraction AI 与 API access。官方 FAQ：every account starts with $50 in free credits, no card required。这是按量扣费起步额度，不是把调用单价标成免费。官方 API 基址为 https://app.nanonets.com ；预测示例为 POST https://app.nanonets.com/api/v2/OCR/Model/{model_id}/LabelFile/ ，使用 HTTP Basic（API Key 作为用户名，密码留空）。model_id 从控制台 My Models 复制。注册：https://accounts.nanonets.com/signup 或 https://app.nanonets.com/ 。Key 在 app.nanonets.com/#keys 创建。定价页里随后的 $100/month for 100 credits 是付费档，不要与这条起步赠额混为一谈。官方错误码文档写明额度用尽返回 402 Exhausted Free API Calls（“You have exhausted your free API calls please change your plan.”）。不要为此去开通付费档，除非你自己决定付费。",
+  "free_terms": "入口：https://nanonets.com/pricing 。在 https://accounts.nanonets.com/signup 注册（官方写 $50 起步额度、免绑卡），到 https://app.nanonets.com/#keys 创建 API Key。调用基址 https://app.nanonets.com ，例如 POST /api/v2/OCR/Model/{model_id}/LabelFile/ ，HTTP Basic（Key 为用户名，密码留空）。限额：官方写起步 $50 credits；用尽官方返回 402 Exhausted Free API Calls。这是按量扣费额度，不是单价免费。若注册或创建 Key 时被要求绑卡或打开自动续费，请停止。",
+  "claim_steps": [
+    "打开 https://nanonets.com/pricing 确认 Starter Free 仍写 $50 in free credits, no card required，并仍列出 API access",
+    "在 https://accounts.nanonets.com/signup 注册，到 https://app.nanonets.com/#keys 创建 API Key；若流程要求绑卡或自动充值，立即停止",
+    "把请求发到 https://app.nanonets.com ，例如 POST /api/v2/OCR/Model/{model_id}/LabelFile/ ，使用 HTTP Basic（API Key 作用户名，密码留空）。model_id 从控制台 My Models 复制，不要臆造",
+    "这是按量扣费起步额度（$50），不是单价免费。官方随后的 $100/月套餐不是这条免费起步额。用尽官方返回 402 Exhausted Free API Calls。不要为续用去开通付费档，除非你自己决定付费"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方定价页",
+      "detail": "确认仍写起步 $50 credits、免绑卡，并包含 API access。这是按量扣费额度，不是单价免费。",
+      "url": "https://nanonets.com/pricing"
+    },
+    {
+      "step": "注册并创建 Key",
+      "detail": "注册后到 API Keys 页创建密钥。官方写不必绑卡即可开始。",
+      "url": "https://accounts.nanonets.com/signup",
+      "note": "若出现绑卡或自动充值，不要继续。"
+    },
+    {
+      "step": "按官方接口调用",
+      "detail": "基址 https://app.nanonets.com ，POST /api/v2/OCR/Model/{model_id}/LabelFile/ ，HTTP Basic（Key 为用户名，密码留空）。",
+      "url": "https://docs.nanonets.com/reference/ocrmodellabelfilebymodelidpost-1"
+    },
+    {
+      "step": "注意额度边界",
+      "detail": "$50 按量扣减。用尽官方返回 402 Exhausted Free API Calls。不要把 $100/月套餐当成这条起步赠额。",
+      "url": "https://docs.nanonets.com/reference/response-code-error"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Nanonets 定价",
+      "action_url": "https://nanonets.com/pricing"
+    },
+    {
+      "name": "Nanonets 注册",
+      "action_url": "https://accounts.nanonets.com/signup"
+    },
+    {
+      "name": "Nanonets API 参考",
+      "action_url": "https://docs.nanonets.com/reference/overview"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "控制台 My Models 的 model_id",
+      "action_url": "https://docs.nanonets.com/docs/integrate-via-api.md"
+    }
+  ],
+  "scenes": [
+    "ocr"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方写新账号送 $50 credits、不必绑卡；登录/注册需要本人在场，本轮不能代填凭据，也未代注册。不要为续用去开通付费档。",
+    "at": "2026-12-02T04:21:20+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T04:21:20+08:00"
+}

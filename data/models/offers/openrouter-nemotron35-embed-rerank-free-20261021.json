@@ -1,0 +1,74 @@
+{
+  "id": "openrouter-nemotron35-embed-rerank-free-20261021",
+  "title": "OpenRouter：英伟达 Nemotron 3.5 检索模型免费上架（embed-1b / embed-8b / rerank-8b）",
+  "model": "NVIDIA Nemotron 3.5 Embed 1B、Embed 8B、Rerank 8B（:free）",
+  "type": "API",
+  "deadline": null,
+  "url": "https://x.com/dsoch8c/status/2112940864830148771",
+  "summary": "OpenRouter 于北京时间 10/21 22:07 上线英伟达 nemotron-3.5 系列三款检索模型的免费版：nvidia/nemotron-3.5-embed-1b:free、nemotron-3.5-embed-8b:free 两个嵌入模型和 nemotron-3.5-rerank-8b:free 重排模型，上下文均约 33K，输入输出均 $0（已在 OpenRouter 模型列表核实）。嵌入模型支持文本和图表截图混合检索，适合做 RAG。OpenRouter 注册拿 API Key 即可免费调用；免费档数据可能被提供方记录，别传敏感内容。官方未公布截止时间，速率按 OpenRouter 免费模型规则（不充值每天 50 次），无截止日期公布，免费模型有每日次数限制。",
+  "source": "X @dsoch8c；OpenRouter 模型 API 核实",
+  "collected_at": "2026-10-22T00:55:00+08:00",
+  "expired": false,
+  "source_post_id": "2112940864830148771",
+  "post_time_bj": "2026-10-22T00:15:00+08:00",
+  "product": "OpenRouter",
+  "providers": [
+    {
+      "name": "OpenRouter 创建 API Key",
+      "action_url": "https://openrouter.ai/settings/keys"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "nemotron-3.5-embed-1b:free",
+      "action_url": "https://openrouter.ai/nvidia/nemotron-3.5-embed-1b:free"
+    },
+    {
+      "name": "nemotron-3.5-embed-8b:free",
+      "action_url": "https://openrouter.ai/nvidia/nemotron-3.5-embed-8b:free"
+    },
+    {
+      "name": "nemotron-3.5-rerank-8b:free",
+      "action_url": "https://openrouter.ai/nvidia/nemotron-3.5-rerank-8b:free"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "platform": "OpenRouter",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "打开 OpenRouter 登录页。一个账号可以调用当前所有 :free 或标价 $0 的端点，不必按模型重复注册",
+      "url": "https://openrouter.ai/sign-in"
+    },
+    {
+      "step": "登录或注册",
+      "detail": "打开登录页后，优先点「Continue with Google / 使用 Google 登录」。没有谷歌按钮时，再用邮箱注册（推荐 Gmail），然后到邮箱查收验证邮件或验证码。不要勾选不必要的营销订阅。遇到手机验证、绑卡、实名或人机验证且无法继续时，请自行在该页完成，不要寻找绕过方法。OpenRouter 支持 Google、GitHub 和邮箱登录",
+      "url": "https://openrouter.ai/sign-in"
+    },
+    {
+      "step": "创建 API Key",
+      "detail": "登录后打开 Keys 页面，创建一把 API Key。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里。Base URL 一般为 https://openrouter.ai/api/v1",
+      "url": "https://openrouter.ai/keys"
+    },
+    {
+      "step": "确认免费模型",
+      "detail": "在免费模型合集或模型页确认该模型仍标为 :free 或 $0。未充值时，社区与条目里常见的免费档限制大约是每天 50 次请求、每分钟 20 次。累计充值约 $10 后可能提升。具体以 OpenRouter 限额说明为准。名单会变",
+      "url": "https://openrouter.ai/collections/free-models"
+    },
+    {
+      "step": "调用检索模型",
+      "detail": "按需选用 nvidia/nemotron-3.5-embed-1b:free、nvidia/nemotron-3.5-embed-8b:free 或 nvidia/nemotron-3.5-rerank-8b:free。条目提醒免费档数据可能被提供方记录，不要传敏感内容"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "用环境变量里的 Key 调一次目标模型。若返回正常内容或明确的限流错误（而不是 401/模型不存在），说明账号和 Key 可用。免费名单变化很快，失败时先回模型页看是否还是 $0"
+    }
+  ]
+}

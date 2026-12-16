@@ -1,0 +1,67 @@
+{
+  "id": "meoo-daily-login-2000-points-newuser-5000-20261111",
+  "title": "秒悟 Meoo：每天首次登录送 2000 积分，免费版新人首月再送 5000（应用内可调 DeepSeek / Qwen / GLM 等）",
+  "platform": "秒悟 Meoo",
+  "product": "秒悟 Meoo 免费版",
+  "model": "DeepSeek V4.1 Flash / Qwen3.8 / GLM-5.3 / Kimi K3 等（以产品内为准）",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://docs.meoo.com/pricing",
+  "source": "秒悟 Meoo 官方文档《订阅套餐&积分说明》（11/11 21:00 北京抓取）；FreeEgg 赛博鸡蛋收录；据 X 上的报道（@xiao_wang24004 11/11 羊毛日报）",
+  "summary": "秒悟 Meoo 是用一句话生成可上线 AI 应用的平台。官方积分说明写明：所有用户每天首次登录免费获赠 2000 积分；个人免费版每月套餐积分为 0，但新人首月送 5000；免费版还有 1 个云服务、1GB 存储和「应用内调用大模型」限时免费。积分用于平台内调用语言模型对话、图像 / 视频 / 语音 / 音乐生成，据 X 上的报道 DeepSeek V4.1 Flash 每千输入扣 2 积分、每千输出扣 8 积分，每日积分 7 天有效。限制：只能在秒悟产品里用，不是可导出的 API Key；免费版不能单独买积分包、不能导出代码。门槛：据 FreeEgg 用手机号登录。付费档默认连续包月，开通前看清。",
+  "claim_steps": [
+    "打开秒悟 Meoo 官网登录",
+    "每天首次进入控制台自动到账 2000 积分",
+    "在应用里调用模型或生成图片视频时扣积分"
+  ],
+  "claim_guide": [
+    {
+      "step": "打开官网",
+      "detail": "访问秒悟 Meoo 官网点登录",
+      "url": "https://meoo.com/",
+      "note": "据 FreeEgg 用手机号登录"
+    },
+    {
+      "step": "每日领积分",
+      "detail": "每天首次登录自动到账 2000 积分，不用手动点",
+      "url": "https://docs.meoo.com/pricing",
+      "note": "每日积分 7 天有效"
+    },
+    {
+      "step": "新人首月积分",
+      "detail": "新注册的免费版账户首月另送 5000 积分，在积分页确认",
+      "url": "https://docs.meoo.com/pricing",
+      "note": ""
+    },
+    {
+      "step": "开始使用",
+      "detail": "用一句话描述想做的应用，生成后在应用内调用模型时扣积分",
+      "url": "https://meoo.com/",
+      "note": "只能在产品内用"
+    }
+  ],
+  "providers": [],
+  "agents": [
+    {
+      "name": "秒悟 Meoo",
+      "action_url": "https://meoo.com/"
+    }
+  ],
+  "models": [],
+  "scenes": [
+    "coding",
+    "image",
+    "video"
+  ],
+  "barriers": [
+    "need_phone"
+  ],
+  "category": "agents",
+  "collected_at": "2026-11-11T21:20:00+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "需要国内手机号登录，积分只能在秒悟产品内使用，需你本人每天登录领取",
+    "at": "2026-11-11 21:20 北京"
+  }
+}

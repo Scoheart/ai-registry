@@ -1,0 +1,83 @@
+{
+  "id": "silvr-ai-daily-35-allowance-no-card-20261202",
+  "title": "SilvR AI：官方免绑卡免费档，每日 3.5 美元额度可花在托管 API 目录中的任意模型上（按量扣费额度，不是单价免费）",
+  "platform": "SilvR AI",
+  "product": "SilvR AI gateway",
+  "model": "以官方目录为准（本轮官方免费档页写额度可花在所列全部模型上，不是白名单，并点名 Claude 与 GPT；官方模型列表为 GET https://api.silvrai.net/v1/models 与 https://silvrai.net/models。同一每日额度覆盖官方托管目录，不要按模型拆条）",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://silvrai.net/free",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验官方免费档页 https://silvrai.net/free 、官方首页 https://silvrai.net/ 、官方控制台 https://dashboard.silvrai.net/ ，以及官方模型列表 https://silvrai.net/models 与 GET https://api.silvrai.net/v1/models 。不要把用尽后的充值、Lite $10 / Regular $25 / Cuties $40 月付套餐，或把官方自称的 gateway / reverse proxy 写成 Anthropic、OpenAI 等上游官方接口。本轮未代注册或创建 Key。",
+  "summary": "SilvR AI 提供官方托管的 OpenAI 兼容网关（官方首页写 Base URL 为 https://api.silvrai.net/v1），可直接调用，不必自行部署。官方免费档页写：Every account starts on the free plan: a $3.5 allowance every day, spendable on any model. No card, no time limit。官方 FAQ 写：The free plan renews a $3.5 allowance every day and works like balance. No card, no time limit；Which models does the allowance cover? All of them. It isn't a whitelist. Spend it on any model we list, Claude and GPT included；What happens when the allowance runs out? Requests are refused until it resets, you top up, or you buy a plan. Nothing is charged behind your back；Do I need a payment method to sign up? No. Sign in, take a key, start calling. Top-ups are optional。这是按量扣费额度，不是单价免费：官方写额度像余额一样按模型当前价计量，页上列出的「一天约 1.9M 输出 token / 88 张图」等是按中位价换算的示例，不是固定条数上限。官方模型目录以 https://silvrai.net/models 与 GET https://api.silvrai.net/v1/models 为准，本轮该列表可匿名读取。在 https://dashboard.silvrai.net 登录并获取 API key（官方写 Sign in, take a key）。本轮控制台是前端应用，未能在无脚本情况下核对具体登录方式，因此不要编造 Google 或邮箱等入口。同一免费档覆盖官方目录中的托管模型，本条为一条伞型，不要按模型拆条。不要把官方自称的 gateway / reverse proxy 当成 Anthropic 或 OpenAI 的第一方接口。官方本轮未公布额度用尽时的 HTTP 状态码，只写请求会被拒绝，直到当日额度重置、你自行充值或购买套餐；不要臆造 402 或 429。官方也未写每日额度的具体重置时刻，以控制台为准。不要为领取这每日 3.5 美元额度去绑卡、充值或购买 Lite / Regular / Cuties。官方写免费档无时间限制，未公布这条免费档本身的活动截止日。",
+  "free_terms": "入口：https://silvrai.net/free 。官方写无需付款方式即可注册：Sign in, take a key, start calling。在 https://dashboard.silvrai.net 获取 API key，调用 https://api.silvrai.net/v1 。官方免费档为每日 3.5 美元额度，可花在官方目录中的任意模型上，按量扣费，不是单价免费。额度用尽后官方写请求会被拒绝，直到重置、充值或购买套餐。若注册或创建 Key 时被要求绑卡、付款或打开自动续费，请停止。不要为领取这每日额度去购买付费套餐。官方未写活动截止日，余量与重置时刻以控制台为准。",
+  "claim_steps": [
+    "打开 https://silvrai.net/free ，确认仍写 Every account starts on the free plan: a $3.5 allowance every day、No card, no time limit，以及注册无需付款方式、额度可花在官方目录任意模型上",
+    "在 https://dashboard.silvrai.net 登录并创建 API key（官方写 Sign in, take a key, start calling）。官方控制台本轮是前端应用，登录方式以页面为准，不要假定特定第三方登录。若流程要求绑卡、付款或打开自动续费，立即停止。不要为领取这每日 3.5 美元额度去购买 Lite / Regular / Cuties 或充值",
+    "把请求发到 https://api.silvrai.net/v1 （例如官方首页示例 POST /v1/chat/completions）。模型 id 以官方目录 https://silvrai.net/models 或 GET https://api.silvrai.net/v1/models 为准。这是按量扣费额度，不是单价免费。不要按模型拆条，也不要把该网关写成上游官方第一方接口",
+    "额度用尽后官方写请求会被拒绝，直到当日额度重置、你自行充值或购买套餐；官方本轮未公布对应 HTTP 状态码，也不要臆造。不要为继续调用去充值或购买套餐，除非你自己决定付费。余量与重置时刻以控制台为准"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方免费档文档",
+      "detail": "确认仍写新账户进入免费档、每日 3.5 美元额度、免绑卡、无时间限制，以及额度可花在官方目录任意模型上。这是按量扣费额度，不是单价免费。",
+      "url": "https://silvrai.net/free"
+    },
+    {
+      "step": "登录并创建 API key",
+      "detail": "官方写无需付款方式：Sign in, take a key, start calling。控制台为 https://dashboard.silvrai.net 。",
+      "url": "https://dashboard.silvrai.net",
+      "note": "若出现绑卡、付款或自动续费，不要继续。本轮不能代注册。不要为领取这每日额度去购买付费套餐。"
+    },
+    {
+      "step": "按官方接口调用",
+      "detail": "基址 https://api.silvrai.net/v1 。官方示例为 OpenAI 兼容的 POST /v1/chat/completions。模型 id 以官方目录为准。同一免费档不要按模型拆条。",
+      "url": "https://silvrai.net/"
+    },
+    {
+      "step": "注意用尽行为",
+      "detail": "官方写额度用尽后请求会被拒绝，直到重置、充值或购买套餐；本轮未公布 HTTP 状态码。不要为继续调用去充值或购买套餐。",
+      "url": "https://silvrai.net/free"
+    }
+  ],
+  "providers": [
+    {
+      "name": "SilvR AI 免费档",
+      "action_url": "https://silvrai.net/free"
+    },
+    {
+      "name": "SilvR AI 首页",
+      "action_url": "https://silvrai.net/"
+    },
+    {
+      "name": "SilvR AI 控制台",
+      "action_url": "https://dashboard.silvrai.net"
+    },
+    {
+      "name": "SilvR AI 模型目录",
+      "action_url": "https://silvrai.net/models"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "官方目录任意模型（官方写不是白名单；GET /v1/models）",
+      "action_url": "https://silvrai.net/models"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方写无需付款方式即可登录并创建 API key（Sign in, take a key, start calling），免费档每日自动续给 3.5 美元额度。登录/注册需要本人在场，本轮不能代填凭据，也未代注册；控制台本轮是前端应用，未能在无脚本情况下核对具体登录方式。不要为领取这每日额度去绑卡、充值或购买付费套餐。",
+    "at": "2026-12-02T06:50:00+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T06:50:00+08:00"
+}

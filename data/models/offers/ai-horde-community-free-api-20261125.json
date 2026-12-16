@@ -1,0 +1,68 @@
+{
+  "id": "ai-horde-community-free-api-20261125",
+  "title": "AI Horde：社区众包免费图像/文本 API（可匿名；注册免费 key 可提高队列优先级）",
+  "platform": "AI Horde",
+  "product": "AI Horde",
+  "model": "开源图像与文本模型（ volunteer workers ）",
+  "type": "社区免费 API",
+  "deadline": null,
+  "url": "https://aihorde.net/",
+  "source": "aihorde.net 官网与 GitHub Haidra-Org/AI-Horde README（本轮核验）",
+  "summary": "据 AI Horde 官网与官方 README：这是由卢森堡非营利组织 Haidra 运营的社区算力众包服务，可免费生成图像和文本，无广告、不出售数据，靠捐赠和志愿者 GPU 维持。任何人都可以免费使用，也可以匿名使用，不必须注册。注册后可领取免费 API key，注册用户队列优先级高于匿名用户。优先级由 kudos 决定，志愿者完成任务获得 kudos；kudos 不可购买或出售，交易违反服务条款。官方提供 REST API 以及 OpenAI 兼容聊天接口。请求取决于是否有匹配的 volunteer worker，可能排队或过期未完成，没有商业 SLA。未见信用卡要求。不要把捐赠或第三方付费界面当成使用前提。这是长期社区服务，没有营销截止日期。",
+  "claim_steps": [
+    "打开 https://aihorde.net/ 或 https://github.com/Haidra-Org/AI-Horde 阅读说明与服务条款",
+    "可选：到 https://aihorde.net/register 注册领取免费 API key（匿名也可用官方文档中的匿名 key）",
+    "文本聊天可将 base URL 设为 https://oai.aihorde.net/v1 ，用 Horde API key 作为 Bearer；模型名以 GET /v1/models 为准",
+    "图像生成可走 https://aihorde.net/generate/image 或 https://aihorde.net/api/ ，不要购买或交易 kudos"
+  ],
+  "claim_guide": [
+    {
+      "step": "阅读官方说明",
+      "detail": "先看官网或 GitHub README，确认可匿名免费使用、kudos 不可买卖，以及队列取决于志愿者节点。",
+      "url": "https://aihorde.net/"
+    },
+    {
+      "step": "注册免费 key（可选）",
+      "detail": "打开注册页领取免费 API key。注册用户优先级高于匿名。按官方 README，匿名也可使用文档中的匿名 key。",
+      "url": "https://aihorde.net/register"
+    },
+    {
+      "step": "调用聊天接口",
+      "detail": "OpenAI 兼容端点为 https://oai.aihorde.net/v1 ，支持 POST /v1/chat/completions 与 GET /v1/models。用 Horde API key 做 Bearer。模型 id 以 /v1/models 现场列表为准，不要随意填写。",
+      "url": "https://oai.aihorde.net/docs"
+    },
+    {
+      "step": "图像或其他原生接口",
+      "detail": "可在网页生成图像，或使用 REST API。",
+      "url": "https://aihorde.net/api/",
+      "note": "不要购买、出售或交易 kudos，也不要把捐赠当成使用门槛。"
+    }
+  ],
+  "providers": [
+    {
+      "name": "AI Horde",
+      "action_url": "https://aihorde.net/register"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "见 GET https://oai.aihorde.net/v1/models",
+      "action_url": "https://oai.aihorde.net/v1/models"
+    }
+  ],
+  "scenes": [
+    "api",
+    "image",
+    "chat"
+  ],
+  "barriers": [],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "Google 登录要求用户本人确认授权，按要求停止；未注册或领取 API key。",
+    "at": "2026-11-25T00:26:59+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-11-25T00:21:35+08:00"
+}

@@ -1,0 +1,72 @@
+{
+  "id": "zapier-mcp-tool-calls-free-until-20270105",
+  "title": "Zapier MCP：工具调用限时免费至 2027-01-05 12:00 ET（免费/试用档每天 250 次）",
+  "platform": "Zapier",
+  "product": "Zapier MCP",
+  "model": null,
+  "type": "限时",
+  "deadline": "2027-01-05T17:00:00Z",
+  "url": "https://zapier.com/mcp",
+  "source": "Hacker News item 50643836（2026-11-25T16:07:19Z，作者自称 Zapier 员工）；Zapier 产品页与官方用量文档（本轮核验）",
+  "summary": "据 Hacker News 线索并回官网核验：Zapier MCP 可让 Claude、ChatGPT、Cursor 等客户端调用已连接的应用。产品页写明 MCP tool calls are free through noon Eastern time on Jan. 5, 2027；用量文档写 From November 23, 2026, at 12 pm ET until January 5, 2027, at 12 pm ET, successful tool calls through your MCP server use no tasks，失败调用不消耗任务。Zapier MCP 跑在现有套餐上，没有单独的 MCP 账单。免费档为 $0/月；新账号会自动进入 14 天 Professional 试用，定价 FAQ 写不需要信用卡。官方社区条款还写：限免期间免费档和试用档每天每账号 250 次，超限会拦到 midnight UTC 重置；并称若提前结束或缩减会至少提前 7 天发邮件。限免结束后按 1 还是 2 个 task 计费，社区条款与官方费率页（写 normally 2）不一致，当前不能写死，应以届时费率页与文档为准。若开启 pay-per-task billing，达到套餐 task 额度后仍可能继续调用并就额外 tasks 收费；关闭或不含该选项则调用停止直到账期重置、升级或打开按次计费。产品页另写 Next Gen Zaps 在 Early Access 期间运行免费，至 2026-12-01 开始计费，与 MCP 工具调用限免不是同一件事。不要打开按次计费或升级付费套餐来验证这次限免。",
+  "claim_steps": [
+    "打开 https://zapier.com/mcp 与 https://docs.zapier.com/mcp/overview/usage 确认限免文案仍在",
+    "用已有 Zapier 账号登录，或注册免费档 / 不绑卡的试用；若要求绑卡、打开 pay-per-task 或升级付费套餐请停止",
+    "在 Zapier MCP 控制台创建或打开 MCP server，按文档把 server URL 加到 Claude、ChatGPT、Cursor 或其他 MCP 客户端",
+    "连接需要用的应用后即可发起工具调用；免费/试用档注意每天 250 次上限，不要打开 pay-per-task"
+  ],
+  "claim_guide": [
+    {
+      "step": "阅读产品页",
+      "detail": "确认仍写 MCP 工具调用限免至 2027 年 1 月 5 日中午美东时间。",
+      "url": "https://zapier.com/mcp"
+    },
+    {
+      "step": "阅读用量文档",
+      "detail": "核对立项时间、成功调用在限免期内不占 task，以及用尽套餐 task 后是否硬停取决于是否开启 pay-per-task。",
+      "url": "https://docs.zapier.com/mcp/overview/usage"
+    },
+    {
+      "step": "登录或注册",
+      "detail": "已有账号直接登录。新账号可走免费档；若进入 14 天 Professional 试用，确认不要求信用卡。不要打开 pay-per-task，也不要升级付费套餐。",
+      "note": "试用结束后应回到 $0 免费档，不要为了续用去加卡。"
+    },
+    {
+      "step": "创建 MCP server",
+      "detail": "打开 Zapier MCP 控制台，创建或进入已有 server，复制接入地址。",
+      "url": "https://zapier.com/mcp"
+    },
+    {
+      "step": "接到客户端",
+      "detail": "按文档把 MCP server 加到 Claude、ChatGPT、Cursor 或其他支持的客户端，并连接要用的应用。"
+    },
+    {
+      "step": "使用时注意上限",
+      "detail": "免费档和试用档在限免期间可能有每天 250 次上限。不要打开按次计费。限免结束后的 task 消耗以当时官方费率页为准。"
+    }
+  ],
+  "providers": [],
+  "agents": [
+    {
+      "name": "Zapier MCP",
+      "action_url": "https://zapier.com/mcp"
+    }
+  ],
+  "models": [],
+  "scenes": [
+    "agent",
+    "automation"
+  ],
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "agents",
+  "auto_claim": {
+    "status": "needs_user",
+    "at": "2026-11-27T00:30:57+08:00",
+    "note": "登录或注册 Zapier 并创建 MCP server 需你本人操作；本轮未注册。不要打开 pay-per-task 或绑卡。若已有 Zapier 账号，限免会作用在现有套餐上，登录后即可在 MCP 控制台查看。"
+  },
+  "expired": false,
+  "collected_at": "2026-11-27T00:30:57+08:00",
+  "section": "agent"
+}

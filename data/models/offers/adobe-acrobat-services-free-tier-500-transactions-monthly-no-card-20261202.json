@@ -1,0 +1,78 @@
+{
+  "id": "adobe-acrobat-services-free-tier-500-transactions-monthly-no-card-20261202",
+  "title": "Adobe Acrobat Services：官方 Free Tier 每月 500 Document Transactions，免绑卡（按量额度，不是单价免费）",
+  "platform": "Adobe Acrobat Services",
+  "product": "Adobe PDF Services API (Free Tier)",
+  "model": "Adobe PDF Services / PDF Extract (Sensei AI) APIs",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://developer.adobe.com/document-services/pricing/",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验 Adobe 官方定价页 https://developer.adobe.com/document-services/pricing/ 、官方概述 https://developer.adobe.com/document-services/docs/overview/ 、官方用量限制文档 https://developer.adobe.com/document-services/docs/overview/limits/ 、官方入门文档 https://developer.adobe.com/document-services/docs/overview/pdf-services-api/gettingstarted/ ，以及官方 PDF Extract 说明 https://developer.adobe.com/document-services/docs/overview/pdf-extract-api/ 。",
+  "summary": "Adobe 官方定价页本轮核验：Adobe Acrobat Services API Free Tier 写 “500 free Document Transactions per month”、“Access to all 15+ PDF Services including PDF Extract, PDF Accessibility Auto-Tag API, and Document Generation”，以及 “No credit card or commitment required”。官方用量限制文档写 “The PDF Services API has a Free Tier so that you can take a deep dive into its cool features at zero cost. Free Tier users get free credentials that enable the processing of 500 Document Transactions per month.” 并以每月 1 日配额重置为例。这是按 Document Transaction 扣减的月度额度，不是按次单价免费；不同操作消耗不同：例如 Extract / PDF To Markdown 每 5 页计 1 笔，Accessibility Auto-Tag 每页计 10 笔，多数其他操作为每 50 页计 1 笔。PDF Extract 官方写使用 Adobe Sensei AI，从原生或扫描 PDF 抽取结构化内容。生产基址默认 https://pdf-services.adobe.io （另有 pdf-services-ue1.adobe.io 与欧洲 pdf-services-ew1.adobe.io）。先用 client_id / client_secret 调用 POST https://pdf-services.adobe.io/token 取 access token，再以 Authorization: Bearer 与 X-API-Key（client_id）调用业务接口，例如 POST /assets。在官方凭证页创建 credentials。同一 Free Tier 的 500 笔月额度覆盖官方 PDF Services（含 Extract、Auto-Tag、OCR 等），不要按接口或操作拆成多条。不要把需付费协议的 Paid Plans / ETLA 写成新条。也不要把免费的 PDF Embed 前端嵌入 API 写成另一条模型接口。官方 Free Tier 限速为 25 RPM。官方用量限制写超出限制会失败并返回错误信息，但未公布额度用尽时的 HTTP 状态，不要臆造 402/429。概述页仍有一句把 PDF Extract 与 Auto-Tag 写成 “bundled into Adobe PDF Services API as part of a paid offering”；现行定价页与用量文档已把它们算进 Free Tier，本条以定价页和 limits 为准。定价页 meta 仍写 “a free tier of 500 Document Transactions for 6 months”；可见正文与用量文档写的是每月 500 Document Transactions，并在每月 1 日重置，不要把 6 个月写成现行期限。本轮未代注册。",
+  "free_terms": "入口：https://developer.adobe.com/document-services/pricing/ 。在 https://acrobatservices.adobe.com/dc-integration-creation-app-cdn/main.html?api=pdf-services-api 创建 Free Tier 凭证；官方写 No credit card or commitment required。保存 client_id 与 client_secret，向 POST https://pdf-services.adobe.io/token 换取 access token，再把请求发到 https://pdf-services.adobe.io ，请求头带 Authorization: Bearer 与 X-API-Key。限额：每月 500 Document Transactions，按量扣减，不是单价免费；官方示例写配额在每月 1 日重置。Extract 每 5 页计 1 笔，Auto-Tag 每页计 10 笔。官方 Free Tier 为 25 RPM。额度用尽时官方未公布 HTTP 码，用尽即停，不要臆造 402/429。若创建凭证时被要求绑卡或自动续费，请停止。不要为提额去签订付费协议，除非你自己决定付费。",
+  "claim_steps": [
+    "打开 https://developer.adobe.com/document-services/pricing/ 确认仍有 Free Tier：每月 500 free Document Transactions，且仍写 No credit card or commitment required",
+    "在官方凭证页创建 PDF Services credentials；官方写免绑卡。若流程要求绑卡或自动续费，立即停止",
+    "用 client_id / client_secret 向 POST https://pdf-services.adobe.io/token 取 token，再调用 https://pdf-services.adobe.io 上的接口，请求头带 Authorization: Bearer 与 X-API-Key。不要按 Extract/Auto-Tag/OCR 等操作拆成多条",
+    "每月 500 Document Transactions 按量扣减，不是单价免费。官方 Free Tier 为 25 RPM。额度用尽时官方未公布 HTTP 码，用尽即停。不要为提额去开通付费计划，除非你自己决定付费"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方定价页",
+      "detail": "确认 Adobe Acrobat Services API Free Tier 仍写每月 500 free Document Transactions，且 No credit card or commitment required。分清与 Paid Plans / ETLA，以及免费但非本条的 PDF Embed 前端嵌入 API。",
+      "url": "https://developer.adobe.com/document-services/pricing/"
+    },
+    {
+      "step": "创建 Free Tier 凭证",
+      "detail": "官方写 No credit card or commitment required。保存 client_id 与 client_secret。若出现绑卡或自动续费，不要继续。",
+      "url": "https://acrobatservices.adobe.com/dc-integration-creation-app-cdn/main.html?api=pdf-services-api"
+    },
+    {
+      "step": "按官方接口调用",
+      "detail": "默认基址 https://pdf-services.adobe.io 。先 POST /token 取 access token，再以 Authorization: Bearer 与 X-API-Key 调用业务接口。同一 Free Tier 额度不要按 Extract、Auto-Tag、OCR 等操作拆条。",
+      "url": "https://developer.adobe.com/document-services/docs/overview/pdf-services-api/gettingstarted/"
+    },
+    {
+      "step": "注意按量额度与限速",
+      "detail": "每月 500 Document Transactions 按官方计量扣减，不是单价免费；配额按月重置。Free Tier 官方限速 25 RPM。额度用尽时官方未公布 HTTP 码，用尽即停，不要臆造 402/429。",
+      "url": "https://developer.adobe.com/document-services/docs/overview/limits/"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Adobe Acrobat Services 定价页",
+      "action_url": "https://developer.adobe.com/document-services/pricing/"
+    },
+    {
+      "name": "Adobe PDF Services 凭证页",
+      "action_url": "https://acrobatservices.adobe.com/dc-integration-creation-app-cdn/main.html?api=pdf-services-api"
+    },
+    {
+      "name": "Adobe PDF Services 入门文档",
+      "action_url": "https://developer.adobe.com/document-services/docs/overview/pdf-services-api/gettingstarted/"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Adobe PDF Extract（官方 Free Tier 同一额度）",
+      "action_url": "https://developer.adobe.com/document-services/docs/overview/pdf-extract-api/"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方 Free Tier 写每月 500 Document Transactions，且 No credit card or commitment required；创建凭证需要本人在场，本轮不能代填凭据，也未代注册。这是按量额度，不是单价免费。不要为提额去开通付费计划。",
+    "at": "2026-12-02T09:00:00+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T09:00:00+08:00"
+}

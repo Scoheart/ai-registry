@@ -1,0 +1,56 @@
+{
+  "id": "creao-free-plan-30-plus-5-daily-20261125",
+  "title": "CREAO 免费档：$0/月、免信用卡；一次性 30 credits + 每天 5 credits（用尽后是否硬停未写清）",
+  "platform": "CREAO",
+  "product": "CREAO Free",
+  "model": "Standard models",
+  "type": "Agent 免费档",
+  "deadline": null,
+  "url": "https://creao.ai/pricing",
+  "source": "creao.ai/pricing 官方定价页（本轮核验）；线索据 X 上的报道",
+  "summary": "据 CREAO 官方定价页：Free 档为 $0/月，页面写明 No credit card required、Start free。包含 1 名成员、一次性 30 credits，以及每个团队每天 5 daily credits；另有 Super agent、自定义 agent 与 skills、标准模型和 1 次视频生成等。页底写所有套餐都含每天 5 积分，额外积分可随时以 $0.15/credit 购买。公开页未见 HTTP 402 或“用尽即停”的硬边界原文，FAQ 答案未展开，因此用尽后是请求失败还是引导付费仍不确定。没有公布一次性 30 积分的有效期，也没有公布免费档取消日期。不要添加支付方式或购买额外积分。",
+  "claim_steps": [
+    "打开 https://creao.ai/pricing 确认 Free 档条款",
+    "从定价页 Start free 注册或登录，不要添加支付方式、不要购买额外 credits",
+    "在产品里查看 credits 余额后再使用"
+  ],
+  "claim_guide": [
+    {
+      "step": "阅读定价页",
+      "detail": "确认 $0/月、免信用卡、30 一次性积分和每天 5 积分。",
+      "url": "https://creao.ai/pricing"
+    },
+    {
+      "step": "开始免费档",
+      "detail": "使用页上的 Start free 注册或登录。",
+      "url": "https://creao.ai/pricing"
+    },
+    {
+      "step": "不要添加支付方式",
+      "detail": "不要绑卡，也不要购买 $0.15/credit 的额外积分。",
+      "note": "用尽后是否硬停官方尚未写清，请本人决定是否试用。"
+    }
+  ],
+  "providers": [],
+  "agents": [
+    {
+      "name": "CREAO",
+      "action_url": "https://creao.ai/pricing"
+    }
+  ],
+  "models": [],
+  "scenes": [
+    "agent"
+  ],
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "agents",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官网写明免信用卡，但用尽后是否硬停未写清，不能自动领取。不要添加支付方式或购买积分。",
+    "at": "2026-11-25T00:21:35+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-11-25T00:21:35+08:00"
+}

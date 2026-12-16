@@ -1,0 +1,83 @@
+{
+  "id": "kenari-free-models-zero-balance-20261202",
+  "title": "Kenari：:free 模型 Rp 0，新账号零余额即可调用，充值官方写免信用卡",
+  "platform": "Kenari",
+  "product": "Kenari API",
+  "model": "以 GET /v1/models 中 pricing.free 为准（也可走 kenari-free 路由；本轮公开目录含 beam-1-0:free、glm-4-7-flash:free 等）",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://kenari.id/docs/free-models",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验 Kenari 官方免费模型文档 https://kenari.id/docs/free-models （及同页 .md）、官方 Quickstart https://kenari.id/docs/quickstart 、官方鉴权 https://kenari.id/docs/authentication 、官方计费 https://kenari.id/docs/billing 、官方首页 https://kenari.id/ ，以及公开接口 GET https://kenari.id/v1/models 与 GET https://kenari.id/api/public/pricing。",
+  "summary": "Kenari 是官方托管的 AI 模型网关，提供 OpenAI 兼容 Chat Completions（基址 https://kenari.id/v1 ）及 Anthropic Messages（基址 https://kenari.id ），可直接调用，不必自行部署。官方免费模型文档写明：id 以 :free 结尾的模型费用为 Rp 0，新账号在零余额下即可调用，且「Free models work from the first request。」官方 Quickstart 同样写 :free 请求 costs nothing and works with a zero balance。官方首页写充值走 QRIS，「tanpa kartu kredit」（免信用卡）。本条收录的是官方 :free 免费档与 kenari-free 路由，不是付费 PAYG 模型，也不要把消费级 Studio「Mulai gratis」单独当成开发者 API。调用示例为 POST https://kenari.id/v1/chat/completions ，Authorization: Bearer，Key 以 kn- 开头，在控制台 API Keys 创建。文档示例曾用 hy4-flash:free，但本轮公开目录中 hy4-flash 为付费（pricing.free=false），且没有 hy4-flash:free 这条 id；请以 GET /v1/models 里 pricing.free 为真的 id 为准，或把 model 设为 kenari-free 让网关在免费模型中轮询。官方还写：目录里的 :free 模型即使列出标价也不扣费。免费模型超限返回 429；对付费模型余额不足才是 402 insufficient_balance。本轮公开定价接口 free_tier 快照为新账号 5 RPM / 每天 50 次成功请求，累计充值或套餐付款满 Rp 10.000 后提高到 10 RPM / 每天 1.000 次；官方写这些数字可能变化，以 GET https://kenari.id/api/public/pricing 的 free_tier 为准。不要为提高免费限速去充值，除非你自己决定付费。也不要把 Kenari 文档中的 System One 与已上线的 System One Models 条目混为一谈。",
+  "free_terms": "入口：https://kenari.id/docs/free-models 。在 https://kenari.id/login?daftar=1 注册，到控制台 API Keys 创建以 kn- 开头的 Key。官方写 :free 模型新账号零余额即可调用；充值走 QRIS，官方首页写免信用卡。调用 https://kenari.id/v1 （OpenAI 兼容），模型填 GET /v1/models 中 pricing.free 的 id，或填 kenari-free。限额：以公开接口 GET /api/public/pricing 的 free_tier 为准（本轮新账号 5 RPM / 每天 50 次）；超限返回 429。:free 为 Rp 0，不是按量扣费额度。若注册或创建 Key 时被要求绑卡或打开自动续费，请停止。",
+  "claim_steps": [
+    "打开 https://kenari.id/docs/free-models 确认仍写 :free 模型 Rp 0、新账号零余额即可调用，并用 GET https://kenari.id/v1/models 核对应填的免费模型 id",
+    "在 https://kenari.id/login?daftar=1 注册，到控制台 API Keys 创建以 kn- 开头的 Key（完整密钥只显示一次）；若流程要求绑卡或自动充值，立即停止",
+    "把 OpenAI 兼容请求发到 https://kenari.id/v1 ，例如 POST /chat/completions，Authorization: Bearer。模型必须用公开目录里 pricing.free 的 id，或 kenari-free。不要用去掉 :free 的付费 id（例如本轮的 hy4-flash 是付费）",
+    "免费模型超限返回 429。官方限速以 GET https://kenari.id/api/public/pricing 的 free_tier 为准，本轮新账号为 5 RPM / 每天 50 次。不要为提高限速去充值 Rp 10.000，除非你自己决定付费。付费模型余额不足会 402，与本条 :free 档不是同一回事"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方免费模型说明与目录",
+      "detail": "确认 :free 仍是 Rp 0，新账号零余额可调。模型 id 以 GET /v1/models 中 pricing.free 为准，不要照抄可能过时的文档示例。",
+      "url": "https://kenari.id/docs/free-models"
+    },
+    {
+      "step": "注册并创建 Key",
+      "detail": "注册后到 API Keys 创建以 kn- 开头的密钥。官方写 :free 请求零余额即可成功。充值官方写走 QRIS、免信用卡，但本条不必为使用 :free 去充值。",
+      "url": "https://kenari.id/login?daftar=1",
+      "note": "若出现绑卡或自动充值，不要继续。"
+    },
+    {
+      "step": "按官方接口调用 :free 模型",
+      "detail": "OpenAI 兼容基址 https://kenari.id/v1 ，Authorization: Bearer。可把 model 设为 kenari-free，或使用公开目录中的 :free id。",
+      "url": "https://kenari.id/docs/quickstart"
+    },
+    {
+      "step": "注意限速与边界",
+      "detail": "免费模型超限返回 429，不是付费模型的 402。限速数字以 GET /api/public/pricing 的 free_tier 为准。不要为提额去充值，除非你自己决定付费。",
+      "url": "https://kenari.id/api/public/pricing"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Kenari 免费模型文档",
+      "action_url": "https://kenari.id/docs/free-models"
+    },
+    {
+      "name": "Kenari 注册",
+      "action_url": "https://kenari.id/login?daftar=1"
+    },
+    {
+      "name": "Kenari Quickstart",
+      "action_url": "https://kenari.id/docs/quickstart"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "kenari-free",
+      "action_url": "https://kenari.id/docs/free-models"
+    },
+    {
+      "name": "GET /v1/models（pricing.free）",
+      "action_url": "https://kenari.id/v1/models"
+    }
+  ],
+  "scenes": [
+    "chat"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方写 :free 模型新账号零余额即可调用，充值官方写免信用卡；登录/注册需要本人在场，本轮不能代填凭据，也未代注册。不要为提高免费限速去充值。",
+    "at": "2026-12-02T04:13:00+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T04:13:00+08:00"
+}

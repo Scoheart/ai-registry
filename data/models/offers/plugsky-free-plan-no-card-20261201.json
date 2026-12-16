@@ -1,0 +1,71 @@
+{
+  "id": "plugsky-free-plan-no-card-20261201",
+  "title": "Plugsky Free：免绑卡免费档，新账号每天 100 次请求 / 5 万 tokens",
+  "platform": "Plugsky",
+  "product": "Plugsky API",
+  "model": "plugsky-micro / plugsky-lite",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://plugsky.com/pricing",
+  "source": "官方定价页 https://plugsky.com/pricing 与免费 Key 页 https://plugsky.com/free-api-key 本轮 2026-12-01 核验。",
+  "summary": "据 Plugsky 官方定价页与免费 Key 页本轮核验：Free 档价格为 0 美元，官方写不要求信用卡，并提供 OpenAI 兼容接口。2026-11-02 起创建的新账号限额为每天 100 次请求、5 万 tokens、并发 1、每分钟 30 次，单次最大输入 32K、输出 2K；更早账号在迁移完成前仍为每天 500 次请求、25 万 tokens。每日限额按 00:00 UTC 重置，触达上限返回 429 并带升级链接，官方把 Free 写成长期档而非倒计时试用，并写不会因不活跃删除账号。免费档只能用自有模型 plugsky-micro 与 plugsky-lite（lite 可接受图像），完整模型目录仅付费档提供。须注册并验证邮箱后才能创建 Key，每账号最多 2 个 Key。定价页另有付费档首月 3 折（上限 20 美元）至 2026-12-31，那是付费折扣，不要为此升级或绑卡。官方写触达上限后停止在免费档并返回 429，但不要打开付费升级。",
+  "claim_steps": [
+    "打开 https://plugsky.com/free-api-key 或 https://plugsky.com/pricing 确认 Free 档仍写 0 美元、免绑卡",
+    "注册账号（可用 Google 或邮箱），验证邮箱后进入 Dashboard → API Keys 创建 Key",
+    "Base URL 使用 https://api.plugsky.com/v1 ，模型名只用 plugsky-micro 或 plugsky-lite",
+    "不要升级 Hobby / Starter，也不要绑卡或开通付费档"
+  ],
+  "claim_guide": [
+    {
+      "step": "打开官方免费 Key 页",
+      "detail": "确认 Free 档仍为 0 美元、无需信用卡。",
+      "url": "https://plugsky.com/free-api-key"
+    },
+    {
+      "step": "注册并验证邮箱",
+      "detail": "用注册表单创建账号。官方写不要求信用卡。提交后输入邮箱里的 6 位验证码。未验证前不能创建 Key。",
+      "url": "https://plugsky.com/free-api-key"
+    },
+    {
+      "step": "创建 API Key",
+      "detail": "在 Dashboard → API Keys → New key 创建。密钥形如 sk-live-…，通常只显示一次，自行妥善保存，不要发到聊天或网页里。每账号最多 2 个 Key。",
+      "note": "能设额度上限就设较低上限。"
+    },
+    {
+      "step": "配置调用",
+      "detail": "Base URL 使用 https://api.plugsky.com/v1，模型只用 plugsky-micro 或 plugsky-lite。测试时建议把 max_tokens 设在 512 或更低，免费档输出上限为 2000。",
+      "url": "https://plugsky.com/free-api-key",
+      "note": "触达每日上限会返回 429。不要点升级链接，也不要绑卡。"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Plugsky 定价页",
+      "action_url": "https://plugsky.com/pricing"
+    },
+    {
+      "name": "Plugsky 免费 Key 页",
+      "action_url": "https://plugsky.com/free-api-key"
+    }
+  ],
+  "agents": [],
+  "models": [
+    "plugsky-micro",
+    "plugsky-lite"
+  ],
+  "scenes": [
+    "api",
+    "chat"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方写 Free 档免绑卡，但注册、邮箱验证或 Google 登录需要本人在场，本轮不能安全代填凭据。不要升级付费档。",
+    "at": "2026-12-01T15:17:38+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-01T15:17:38+08:00"
+}

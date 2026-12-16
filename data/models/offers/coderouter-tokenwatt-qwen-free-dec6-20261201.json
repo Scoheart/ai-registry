@@ -1,0 +1,77 @@
+{
+  "id": "coderouter-tokenwatt-qwen-free-dec6-20261201",
+  "title": "CodeRouter × TokenWatt：Qwen3.8-27B / Qwen3.6 / pi、OpenCode、Hermes LoRA 限时免费至 2027-01-06 00:00 UTC；现每天 100 次",
+  "platform": "CodeRouter / TokenWatt",
+  "provider_id": "tokenwatt",
+  "product": "TokenWatt",
+  "model": "tokenwatt-qwen3.8-27b / tokenwatt-qwen3.6-35b-a3b / tokenwatt-qwen3.8-27b-pi / tokenwatt-qwen3.8-27b-opencode / tokenwatt-qwen3.8-27b-hermes",
+  "type": "限时免费",
+  "deadline": "2027-01-06T00:00:00Z",
+  "url": "https://www.coderouter.io/blog/free-open-models-qwen38-qwen36-pi-claude-code",
+  "source": "CodeRouter 官方 changelog https://www.coderouter.io/changelog（本轮 2026-12-07 09:00 档核验 December 2026 条）；原博文 https://www.coderouter.io/blog/free-open-models-qwen38-qwen36-pi-claude-code 12/1 更新段仍只列举原来三款，新增两款以 changelog 为准。",
+  "summary": "据 CodeRouter 官方 changelog 本轮核验：原免费促销中的 tokenwatt-qwen3.8-27b、tokenwatt-qwen3.6-35b-a3b、tokenwatt-qwen3.8-27b-pi 仍然有效，并新增 tokenwatt-qwen3.8-27b-opencode 与 tokenwatt-qwen3.8-27b-hermes（均为 Qwen3.8 27B 的 Apache-2.0 LoRA），与同一促销共用截止时间 2027-01-06 00:00 UTC（北京时间 1 月 6 日 08:00），每日免费次数在全部 TokenWatt 模型间共享。自 2026-12-07 00:00 UTC 起，限额已按此前公告降为每账号每天 100 次、同时 1 路。点名调用在免费次数内为 $0；智能路由不会选用这些模型。Direct 模式若已预存余额，超出当天 100 次后会按标价计费（响应头 X-CodeRouter-Promo: tokenwatt-daily-free-used）；免费试用或没有余额时超限仍返回 HTTP 429。官方免费文案未要求为领取去绑卡。changelog 另提到付费侧有自动充值，不要打开自动充值。自 11/20 起新账号试用须一次人机验证，自 11/21 起同一收件箱只给一次试用。官方博文 12/1 更新段仍只列举原来三款，本轮以 changelog 为准。",
+  "claim_steps": [
+    "打开 https://www.coderouter.io/changelog 核对仍写免费到 2027-01-06 00:00 UTC",
+    "注册或登录 CodeRouter，完成新人机验证（若出现）后进入控制台创建 API Key",
+    "不要打开自动充值，也不要绑卡",
+    "将 OpenAI 兼容基址设为 https://www.coderouter.io/api/v1（Anthropic 形态基址为 https://www.coderouter.io）",
+    "必须点名调用 tokenwatt-qwen3.8-27b、tokenwatt-qwen3.6-35b-a3b、tokenwatt-qwen3.8-27b-pi、tokenwatt-qwen3.8-27b-opencode 或 tokenwatt-qwen3.8-27b-hermes，不要用 auto 路由"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官网",
+      "detail": "看 changelog，确认仍写免费到 2027-01-06 00:00 UTC，并包含新增的 opencode / hermes 两款模型。",
+      "url": "https://www.coderouter.io/changelog"
+    },
+    {
+      "step": "注册或登录",
+      "detail": "使用 CodeRouter 账号。新试用可能要过 Cloudflare 人机验证；同一邮箱只给一次试用。",
+      "url": "https://www.coderouter.io/",
+      "note": "不要打开自动充值，不要绑卡。"
+    },
+    {
+      "step": "创建 API Key",
+      "detail": "在 CodeRouter 控制台创建 key，完整密钥只显示一次，请自行保存。"
+    },
+    {
+      "step": "配置接口",
+      "detail": "OpenAI 兼容基址为 https://www.coderouter.io/api/v1。必须点名下面的模型，auto 路由不会选用它们。"
+    },
+    {
+      "step": "填写模型名",
+      "detail": "使用 tokenwatt-qwen3.8-27b、tokenwatt-qwen3.6-35b-a3b、tokenwatt-qwen3.8-27b-pi、tokenwatt-qwen3.8-27b-opencode 或 tokenwatt-qwen3.8-27b-hermes。"
+    }
+  ],
+  "providers": [
+    {
+      "name": "CodeRouter / TokenWatt",
+      "action_url": "https://www.coderouter.io/changelog"
+    }
+  ],
+  "agents": [],
+  "models": [
+    "tokenwatt-qwen3.8-27b",
+    "tokenwatt-qwen3.6-35b-a3b",
+    "tokenwatt-qwen3.8-27b-pi",
+    "tokenwatt-qwen3.8-27b-opencode",
+    "tokenwatt-qwen3.8-27b-hermes"
+  ],
+  "scenes": [
+    "api"
+  ],
+  "barriers": [
+    "need_signup",
+    "captcha_possible"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方免费试用未要求绑卡，但新账号要人机验证，且本轮定时任务不能安全代填登录凭据，未代注册或建 key。请勿打开自动充值。截止后若已加卡会按量计费。",
+    "at": "2026-12-01T09:19:43+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-01T09:19:43+08:00",
+  "updated_at": "2026-12-07T09:14:00+08:00",
+  "last_verified_at": "2026-12-07T09:14:00+08:00",
+  "update_note": "2026-12-07 09:00 档：官方 changelog 将 tokenwatt-qwen3.8-27b-opencode 与 tokenwatt-qwen3.8-27b-hermes 纳入同一免费促销；12/7 起每天 100 次已按期生效。"
+}

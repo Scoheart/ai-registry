@@ -1,0 +1,81 @@
+{
+  "id": "fortytwo-deepseek-v41-flash-1017-free-20261207",
+  "title": "Fortytwo：DeepSeek V4.1 Flash 1017 免费路由（deepseek/deepseek-v4.1-flash-1017:free）官方标价 $0",
+  "deadline": null,
+  "url": "https://docs.fortytwo.network/docs/models",
+  "summary": "据 Fortytwo 官方模型目录、定价页和限额页本轮核验：模型 ID deepseek/deepseek-v4.1-flash-1017:free 在定价表中输入、缓存输入和输出均为 $0；以 :free 结尾的模型按免费档计。免费档限额为每分钟 10 次、每小时 250 次，未缓存输入每小时 50 万、每天 300 万 tokens，输出每小时 10 万、每天 100 万 tokens；同一账户所有 Key 共用限额，按模型分别计数，超限返回 429。官方未公布这条免费路由的结束日期，并写明条款可以调整。不要漏掉 :free 后缀：不含后缀的 deepseek/deepseek-v4.1-flash-1017 是付费价（输入 $0.30 / 输出 $1.20，每百万 tokens）。平台请求从预付 credits 扣费，没有订阅，自动充值默认关闭；快速入门把「购买 credits」写在创建 API key 之前，并写余额不足时请求会返回 402 insufficient_quota，该错误说明未把 :free 模型列为例外。因此零余额是否一定能调用这条免费路由，本轮未能从公开文档完全确认。不要为了验证去充值、绑卡或打开自动充值。这与已过期的 Fortytwo Engine Qwen3.8-27B 24 小时免费不是同一项活动。",
+  "claim_steps": [
+    "打开 https://docs.fortytwo.network/docs/models 与 https://docs.fortytwo.network/docs/pricing ，确认 deepseek/deepseek-v4.1-flash-1017:free 仍标价 $0",
+    "使用已有 Fortytwo 账号登录 https://platform.fortytwo.network",
+    "在 API keys 中创建 Key；能设额度就设尽量小，能设过期就约 7 天",
+    "不要点击 Buy credits，也不要打开 Auto-reload 或添加支付方式",
+    "将 OpenAI 兼容基址设为 https://api.fortytwo.network/v1 ，模型名必须写成 deepseek/deepseek-v4.1-flash-1017:free"
+  ],
+  "collected_at": "2026-12-07T09:14:00+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "你已有 Fortytwo 账号（2026-11-11 用 Google 注册过）。本轮定时任务不能安全代填登录。请本人打开 https://platform.fortytwo.network ，在不购买 credits、不打开 Auto-reload、不添加支付方式的前提下查看能否创建或使用 API key，并调用 deepseek/deepseek-v4.1-flash-1017:free。官方快速入门把买 credits 写在建 key 之前，余额为 0 时一般会 402；这条 :free 路由是否例外请你在控制台自行确认。先前那把 key 曾设约 7 天过期，可能已经失效。",
+    "at": "2026-12-07T09:14:00+08:00"
+  },
+  "platform": "Fortytwo",
+  "provider_id": "fortytwo",
+  "category": "providers",
+  "claim_guide": [
+    {
+      "step": "核对官网",
+      "detail": "先看模型目录和定价页，确认 deepseek/deepseek-v4.1-flash-1017:free 仍在且标价为 $0。",
+      "url": "https://docs.fortytwo.network/docs/models"
+    },
+    {
+      "step": "登录已有账号",
+      "detail": "打开 Fortytwo 控制台，用已有账号登录。",
+      "url": "https://platform.fortytwo.network",
+      "note": "不要新开收费资源来验证免费路由。"
+    },
+    {
+      "step": "创建 API Key",
+      "detail": "在 API keys 里创建一把新 key。能设额度就设尽量小，能设过期就约 7 天。完整密钥只显示一次，请自行保存。",
+      "note": "不要点 Buy credits，不要打开 Auto-reload。"
+    },
+    {
+      "step": "配置接口",
+      "detail": "OpenAI 兼容基址为 https://api.fortytwo.network/v1 。"
+    },
+    {
+      "step": "填写模型名",
+      "detail": "必须使用 deepseek/deepseek-v4.1-flash-1017:free 。漏掉 :free 会落到付费模型。"
+    }
+  ],
+  "product": "Fortytwo API",
+  "model": "deepseek/deepseek-v4.1-flash-1017:free",
+  "type": "免费路由",
+  "source": "本轮 2026-12-07 09:00 档核验官方文档 https://docs.fortytwo.network/docs/models 、https://docs.fortytwo.network/docs/pricing 、https://docs.fortytwo.network/docs/limits 与 https://docs.fortytwo.network/docs/quickstart。网页/社区扫描作线索后回官方核验。",
+  "providers": [
+    {
+      "name": "Fortytwo",
+      "action_url": "https://fortytwo.network/"
+    },
+    {
+      "name": "Fortytwo 文档",
+      "action_url": "https://docs.fortytwo.network/docs/models"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "deepseek/deepseek-v4.1-flash-1017:free",
+      "action_url": "https://docs.fortytwo.network/docs/models"
+    }
+  ],
+  "scenes": [
+    "api",
+    "chat",
+    "coding"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "section": "provider",
+  "last_verified_at": "2026-12-07T09:14:00+08:00"
+}

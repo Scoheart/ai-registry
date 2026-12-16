@@ -1,0 +1,68 @@
+{
+  "id": "openrouter-dots3-note-preview-free-dec31-20261022",
+  "title": "OpenRouter：Dots3-Note Preview（280B MoE，512K 上下文）免费到 12/31",
+  "model": "Dots3-Note Preview",
+  "type": "限时",
+  "deadline": "2026-11-24T16:10:38.657Z",
+  "url": "https://x.com/Xyz_Tox/status/2113257033554071588",
+  "summary": "Dots Studio 的开源权重 MoE 模型 Dots3-Note Preview（总参 280B、激活 16B，512K 上下文）曾在 OpenRouter 以 :free 线路 0 元提供。本轮核验官方模型页与 /api/v1/models：主列表已无 dots-studio/dots-3-note-preview:free，endpoints 为空，页面写明自 2026-11-24 起没有供应商再提供该模型（unavailable_since=2026-11-24T16:10:38.657Z，约北京 11/25 00:10）。页上仍可能标 Price Free，但不能再当作可调用的免费线路。原宣传截止 2026-12-31 已不再适用，属于提前下线。",
+  "source": "X @Xyz_Tox；OpenRouter 模型接口（expiration_date 2026-12-31）",
+  "collected_at": "2026-10-22T21:50:00+08:00",
+  "expired": true,
+  "source_post_id": "2113257033554071588",
+  "post_time_bj": "2026-10-22T21:11:53+08:00",
+  "product": "OpenRouter",
+  "providers": [
+    {
+      "name": "OpenRouter",
+      "action_url": "https://openrouter.ai/settings/keys"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Dots3-Note Preview (free)",
+      "action_url": "https://openrouter.ai/dots-studio/dots-3-note-preview:free"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "coding"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "platform": "OpenRouter",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "打开 OpenRouter 登录页。一个账号可以调用当前所有 :free 或标价 $0 的端点，不必按模型重复注册",
+      "url": "https://openrouter.ai/sign-in"
+    },
+    {
+      "step": "登录或注册",
+      "detail": "打开登录页后，优先点「Continue with Google / 使用 Google 登录」。没有谷歌按钮时，再用邮箱注册（推荐 Gmail），然后到邮箱查收验证邮件或验证码。不要勾选不必要的营销订阅。遇到手机验证、绑卡、实名或人机验证且无法继续时，请自行在该页完成，不要寻找绕过方法。OpenRouter 支持 Google、GitHub 和邮箱登录",
+      "url": "https://openrouter.ai/sign-in"
+    },
+    {
+      "step": "创建 API Key",
+      "detail": "登录后打开 Keys 页面，创建一把 API Key。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里。Base URL 一般为 https://openrouter.ai/api/v1",
+      "url": "https://openrouter.ai/keys"
+    },
+    {
+      "step": "确认免费模型",
+      "detail": "在免费模型合集或模型页确认该模型仍标为 :free 或 $0。未充值时，社区与条目里常见的免费档限制大约是每天 50 次请求、每分钟 20 次。累计充值约 $10 后可能提升。具体以 OpenRouter 限额说明为准。名单会变",
+      "url": "https://openrouter.ai/collections/free-models"
+    },
+    {
+      "step": "调用 Dots3-Note Preview",
+      "detail": "请求时把 model 设为 dots-studio/dots-3-note-preview:free。条目写明免费到 2026-12-31（按 UTC 日期，北京时间约为 2027-01-01 早上前后），并有频率限制",
+      "note": "免费版到期日 2026-12-31，请以模型页为准"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "用环境变量里的 Key 调一次目标模型。若返回正常内容或明确的限流错误（而不是 401/模型不存在），说明账号和 Key 可用。免费名单变化很快，失败时先回模型页看是否还是 $0"
+    }
+  ],
+  "last_verified_at": "2026-11-26T00:27:20+08:00"
+}

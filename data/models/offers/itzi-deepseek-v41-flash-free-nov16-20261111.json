@@ -1,0 +1,64 @@
+{
+  "id": "itzi-deepseek-v41-flash-free-nov16-20261111",
+  "title": "Itzi：DeepSeek V4.1 Flash 限时免费（每天 20 次，至 11/17 08:00 北京时间）",
+  "deadline": "2026-11-17T08:00:00+08:00",
+  "url": "https://itzi.app/free-deepseek",
+  "summary": "据 Itzi 官方活动页核实，2026-11-02 00:00 UTC 至 2026-11-17 00:00 UTC，可用 Chat 或 API 免费调用 DeepSeek V4.1 Flash，无需付费套餐或充值。基础每天 20 次请求，00:00 UTC 重置；模型 ID 为 special-free/deepseek-v4.1-flash。单次最多 64K 输入、12K 输出。单次 64K 输入 / 12K 总输出。限额：每天 20 次（可用活动码提高到最高 150，含基础 20），00:00 UTC 重置不结转。无需付费套餐或充值，账号须处于正常状态。截止：2026-11-17 00:00 UTC（北京时间 11/17 08:00）。",
+  "claim_steps": [
+    "打开 https://itzi.app/free-deepseek 登录并进入免费活动仪表盘",
+    "使用 Itzi API key，model 填 special-free/deepseek-v4.1-flash",
+    "按仪表盘查看当日剩余次数，基础每天 20 次，00:00 UTC 重置"
+  ],
+  "collected_at": "2026-11-11T00:40:00+08:00",
+  "expired": true,
+  "auto_claim": null,
+  "platform": "Itzi",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "打开 Itzi 官方活动页：https://itzi.app/free-deepseek，先看清活动时间和仪表盘状态",
+      "url": "https://itzi.app/free-deepseek"
+    },
+    {
+      "step": "登录账号",
+      "detail": "点击进入免费活动仪表盘并登录/注册。官方写明无需付费套餐或充值。不要勾选不必要的营销选项",
+      "url": "https://itzi.app/free-deepseek"
+    },
+    {
+      "step": "在控制台查看额度并准备 API Key",
+      "detail": "登录后在免费活动仪表盘查看当日剩余次数和活动状态。使用已有或新建的 Itzi API Key。Chat 与 API 共用同一日请求额度"
+    },
+    {
+      "step": "按官方说明调用",
+      "detail": "API 模型 ID 为 special-free/deepseek-v4.1-flash。具体 base_url 以活动页「API setup」和 Itzi 文档为准，调用前先打开该说明核对。单次请求上限：输入 64,000 tokens，输出合计 12,000 tokens（含推理和全部工具步骤）。支持自定义 API 工具。Web Search、Python Studio 和 prompt caching 不在此活动内"
+    },
+    {
+      "step": "确认限额与时间",
+      "detail": "基础每天 20 次免费请求，每天 00:00 UTC 重置，未用完不结转。活动页另有通过活动码提高上限、最高到每天 150 次的说明（含基础 20 次），不参与互助码也可以只用基础 20 次。活动时间：2026-11-02 00:00 UTC 至 2026-11-17 00:00 UTC（北京时间 11/02 08:00 至 11/17 08:00）。被审核或封禁的账号不可用"
+    }
+  ],
+  "model": "special-free/deepseek-v4.1-flash",
+  "type": "限时",
+  "source": "https://itzi.app/free-deepseek",
+  "product": "Itzi DeepSeek V4.1 Flash Free Offer",
+  "providers": [
+    {
+      "name": "Itzi 活动页",
+      "action_url": "https://itzi.app/free-deepseek"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "DeepSeek V4.1 Flash（活动）",
+      "action_url": "https://itzi.app/free-deepseek"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "coding"
+  ],
+  "barriers": [
+    "need_key"
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "id": "longcat-api-newuser-10m-tokens-realname-20261111",
+  "title": "美团 LongCat API 开放平台：LongCat-2.5 上线，新用户实名送 1000 万 Token（老用户 500 万）",
+  "platform": "美团 LongCat",
+  "product": "LongCat API 开放平台",
+  "model": "LongCat-2.5",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://www.aipromonow.com/promos/meituan-longcat-25-launch-free-tokens-nov2026",
+  "source": "AI 优惠雷达 aipromonow.com（据 LongCat 平台 11/2 上线公告整理）；LongCat 官方文档 longcat.chat/platform/docs",
+  "summary": "据 AI 优惠雷达（aipromonow.com）：美团 LongCat API 开放平台 11 月 2 日上线正式版 LongCat-2.5，新用户可得 1000 万免费 Token、老用户 500 万，完成个人实名认证后自动到账，命中缓存的请求不扣赠送额度。新用户 1000 万 Token / 老用户 500 万，到账后在「用量管理」查看；官方文档确认 LongCat-2.5 提供 OpenAI / Anthropic 兼容接口（1M 上下文、最大输出 256K），但我们抓到的官方更新日志与 FAQ 未写赠送数额，以控制台为准。门槛：完成个人实名认证（大陆身份证）。官方未公布截止日。",
+  "claim_steps": [
+    "打开 LongCat API 开放平台，用手机号登录",
+    "在「账号信息及配置」完成个人实名认证",
+    "到「用量管理」确认赠送 Token 到账",
+    "在 API Keys 页面创建 Key",
+    "按文档用 OpenAI 或 Anthropic 兼容接口调用 LongCat-2.5",
+    "接口地址 https://api.longcat.chat/openai",
+    "接口地址 https://api.longcat.chat/anthropic"
+  ],
+  "claim_guide": [
+    {
+      "step": "登录平台",
+      "detail": "访问 LongCat API 开放平台，用手机号验证码登录。非大陆用户可切换邮箱登录",
+      "url": "https://longcat.chat/platform/"
+    },
+    {
+      "step": "实名认证",
+      "detail": "进入「账号信息及配置」→「实名认证」→「个人认证」，填写真实姓名和证件号码",
+      "url": "https://longcat.chat/platform/docs/zh/faq",
+      "note": "需中国大陆身份信息"
+    },
+    {
+      "step": "确认额度",
+      "detail": "官方文档未写数额，以控制台为准",
+      "url": "https://www.aipromonow.com/promos/meituan-longcat-25-launch-free-tokens-nov2026"
+    },
+    {
+      "step": "创建 Key",
+      "detail": "在 API Keys 页面点「创建 API Key」，Key 只显示一次，立即保存",
+      "url": "https://longcat.chat/platform/docs/zh/"
+    },
+    {
+      "step": "调用",
+      "detail": "OpenAI 格式 https://api.longcat.chat/openai（/v1/chat/completions），Anthropic 格式 https://api.longcat.chat/anthropic，模型 LongCat-2.5"
+    }
+  ],
+  "providers": [
+    {
+      "name": "美团 LongCat",
+      "action_url": "https://longcat.chat/platform/"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "LongCat-2.5（LongCat API）",
+      "action_url": "https://longcat.chat/platform/docs/zh/"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key",
+    "cn_account",
+    "need_phone"
+  ],
+  "collected_at": "2026-11-11T05:05:00+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "需要手机号和大陆实名认证，需你本人在 LongCat 开放平台完成",
+    "at": "2026-11-11T05:10:00+08:00"
+  }
+}

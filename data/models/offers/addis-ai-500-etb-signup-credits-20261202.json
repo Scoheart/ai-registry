@@ -1,0 +1,73 @@
+{
+  "id": "addis-ai-500-etb-signup-credits-20261202",
+  "title": "Addis AI：官方新账号送 500 ETB 起步额度，免绑卡",
+  "platform": "Addis AI",
+  "product": "Addis AI API",
+  "model": "Addis-፩-አሌፍ / Addis Voices 2 / Addis Scribe",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://addisassistant.com/pricing",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验官方定价页 https://addisassistant.com/pricing 、官方 FAQ https://docs.addisassistant.com/docs/platform/faq（源文 https://raw.githubusercontent.com/Addis-AI-Org/addis-ai-docs/main/content/docs/platform/faq.mdx ）、官方定价文档 https://docs.addisassistant.com/docs/platform/pricing 、限速页 https://docs.addisassistant.com/docs/platform/limits 、API 概览 https://docs.addisassistant.com/docs/get-started/api-overview 与快速开始 https://docs.addisassistant.com/docs/get-started/quickstart 。官方 FAQ 写 Is there a Free Tier? Yes. Every new account receives 500 ETB free starter credits. Once these are consumed, you can upgrade to a Pay-As-You-Go plan。官方营销定价页写 free credit when you sign up、Enough to ship and test across every model、No card required；同页金额以 ETB 计费，USD/EUR 为按汇率换算的示意（本轮页面显示约 $3.17）。用量从 ETB 钱包按官方单价扣；钱包不足返回 402，需在控制台充值后才能继续，不要为领取这 500 ETB 去开通 PAYG 或绑卡。官方旗舰文本模型在文档中写 Addis-፩-አሌፍ（营销页亦作 Addis-Aleph-1 / Addis-Aleph），文本生成走 POST https://api.addisassistant.com/api/v1/chat_generate ；语音为 Addis Voices 2（POST /api/v1/voice/generations），转写为 Addis Scribe（POST /api/v2/stt），另有翻译与 Realtime。鉴权头为 x-api-key，注册与创建 Key 在 https://addisassistant.com/apikeys 。账本此前没有 Addis AI 条目。文档里截至 2026-11-12 的 Voices 2 / Scribe 五折促销本轮已过期，不要当成当前免费条件。",
+  "summary": "Addis AI 是官方托管的非洲语言模型 API，可直接调用文本、语音合成与转写，不是要自行部署的开源权重。官方 FAQ 本轮核验：每个新账号获得 500 ETB 起步赠额；用尽后需自行升级到按量付费。官方定价页同时写注册即送额度、可用于全部模型试运行，并且不需要信用卡；页面上的美元/欧元数字只是 ETB 的汇率换算，会随汇率变动，以 500 ETB 为准。调用 https://api.addisassistant.com ，请求头使用 x-api-key。文本与多模态走 POST /api/v1/chat_generate ，由官方旗舰模型 Addis-፩-አሌፍ 驱动（营销页也写作 Addis-Aleph-1）；语音合成走 POST /api/v1/voice/generations（Addis Voices 2）；转写走 POST /api/v2/stt（Addis Scribe）；翻译走 POST /api/v1/translate 。官方按 ETB 钱包扣费，余额不足返回 402。不要为领取这 500 ETB 去充值或绑卡。官方未为该注册赠额公布领取截止日。",
+  "free_terms": "入口：https://addisassistant.com/pricing 与 https://docs.addisassistant.com/docs/platform/faq ；在 https://addisassistant.com/apikeys 注册并创建 API Key，调用 https://api.addisassistant.com ，请求头用 x-api-key。限额：官方每个新账号 500 ETB 起步赠额，用尽后需自行按量付费；余额不足返回 402。门槛：注册账号，官方定价页写不需要信用卡。截止：该注册赠额官方未写领取截止日。若申请 Key 时被要求绑卡或先充值才能获得这 500 ETB，请停止。",
+  "claim_steps": [
+    "打开 https://addisassistant.com/pricing 与 https://docs.addisassistant.com/docs/platform/faq ，确认新账号仍送 500 ETB 起步额度，且定价页仍写 No card required",
+    "在 https://addisassistant.com/apikeys 注册并创建 API Key。若被要求绑卡或先充值才能获得这 500 ETB，立即停止",
+    "按官方文档调用 https://api.addisassistant.com ：文本用 POST /api/v1/chat_generate（旗舰模型为 Addis-፩-አሌፍ）；语音用 POST /api/v1/voice/generations（Addis Voices 2）；转写用 POST /api/v2/stt（Addis Scribe）。请求头必须是 x-api-key。各能力按官方 ETB 单价从赠额里扣，不是单价免费的永久模型",
+    "额度用尽后若不想付费，请停止调用。不要为领取这条赠额去开通 PAYG 或绑卡。改价与汇率换算以官方定价页和 FAQ 为准"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方额度说明",
+      "detail": "确认每个新账号仍送 500 ETB 起步额度，且定价页仍写不需要信用卡。页面上的美元数字只是 ETB 的汇率示意，以 500 ETB 为准。",
+      "url": "https://addisassistant.com/pricing"
+    },
+    {
+      "step": "注册并创建 Key",
+      "detail": "在 Addis AI 平台注册并创建 API Key，请求头使用 x-api-key。不要为领取赠额去充值。",
+      "url": "https://addisassistant.com/apikeys"
+    },
+    {
+      "step": "按官方端点调用",
+      "detail": "base URL 为 https://api.addisassistant.com 。文本：POST /api/v1/chat_generate（Addis-፩-አሌፍ）。语音：POST /api/v1/voice/generations（Addis Voices 2）。转写：POST /api/v2/stt（Addis Scribe）。",
+      "url": "https://docs.addisassistant.com/docs/get-started/api-overview"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Addis AI",
+      "action_url": "https://addisassistant.com/pricing"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Addis-፩-አሌፍ",
+      "action_url": "https://docs.addisassistant.com/docs/capabilities/text-generation"
+    },
+    {
+      "name": "Addis Voices 2",
+      "action_url": "https://docs.addisassistant.com/docs/capabilities/text-to-speech"
+    },
+    {
+      "name": "Addis Scribe",
+      "action_url": "https://docs.addisassistant.com/docs/capabilities/speech-to-text"
+    }
+  ],
+  "scenes": [
+    "chat"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "需要本人在 Addis AI 平台注册并创建 API Key，本轮不能代注册。官方定价页写领取起步额度不需要信用卡；若被要求绑卡或自动扣费，请停止。",
+    "at": "2026-12-02T02:37:20+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T02:37:20+08:00"
+}

@@ -1,0 +1,84 @@
+{
+  "id": "inferall-nim-free-models-no-card-20261202",
+  "title": "InferAll：官方 Free 档 $0，NVIDIA NIM 开源模型输入输出 $0，免绑卡每天 25 次",
+  "platform": "InferAll",
+  "product": "InferAll API",
+  "model": "以官方免费目录为准（本轮 https://inferall.ai/models 列出 14 个 NVIDIA NIM 开源模型，输入/输出均为 $0，例如 nvidia/nemotron-3-ultra-550b-a55b、z-ai/glm-5.3-flash）",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://inferall.ai/pricing",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验 InferAll 官方定价页 https://inferall.ai/pricing 、官方文档 https://inferall.ai/docs 、官方限速页 https://inferall.ai/docs/rate-limits 、官方模型目录 https://inferall.ai/models ，以及官方首页 https://inferall.ai/ 。创建 Key 入口为 https://inferall.ai/keys （本轮重定向到 https://inferall.ai/auth?next=%2Fkeys ）。",
+  "summary": "InferAll 提供官方托管的 OpenAI 兼容与 Anthropic 兼容 API，可直接调用，不必自行部署。官方定价页写明：Start free. Pay only for what you use；10+ open-source models are $0 input/output, capped only by the free-plan daily request limit；Free 套餐为 $0/month。同一页写：Open models stay free at 25 calls a day with no card (reset 00:00 UTC)；the $5 activation raises that to 50 chat calls a day and becomes spendable balance。官方限速页把未付费账号写得更具体：New accounts start with 25 free open-model calls. After that trial, unpaid accounts get 25 successful free open-model calls per UTC day, shared across their keys and models；When today's free allowance is used, requests return HTTP 402。官方文档同样写 402 — billing required，以及试用 Key 前缀 ifu_，OpenAI 兼容基址 https://api.inferall.ai/v1 。官方模型目录本轮列出 14 个 Free open models，输入/输出均为 $0，并写 A new trial key can call these without a card。目录还提醒：若这里返回 402，可能是账号已经开始过结账，需要完成付款后免费调用才会恢复——不要为继续使用去走 $5 checkout，除非你自己决定付费。文档示例模型为 nvidia/nemotron-3-ultra-550b-a55b；超负荷时网关可能改走另一个 $0 模型，请核对响应里的 model 字段。$5 Activation、$9 Starter、$29 Pro 以及标价付费的 inferall-uncensored 都不是这条免费档，不要写成新条，也不要为把每日 25 次提到 50 次去充值。本条为一条伞型，不按这 14 个免费 id 拆条。官方未公布这条免费档的结束日期，目录以模型页为准。",
+  "free_terms": "入口：https://inferall.ai/pricing 。在 https://inferall.ai/keys 注册并创建以 ifu_ 开头的 Key（官方写 NIM 开源模型免绑卡）。调用 https://api.inferall.ai/v1 （OpenAI 兼容），模型填官方免费目录中输入/输出均为 $0 的 id。限额：未付费账号先有 25 次试用，随后每天 25 次成功的免费开源模型调用（00:00 UTC 重置，跨 Key 共享）；当日额度用尽返回 402。官方单价 $0，不是按量扣费额度。若注册或创建 Key 时被要求绑卡或打开自动续费，请停止。不要为把每日上限从 25 次提到 50 次去支付 $5 Activation，除非你自己决定付费。",
+  "claim_steps": [
+    "打开 https://inferall.ai/pricing 与 https://inferall.ai/models ，确认官方仍写 Free $0/month、开源模型输入输出 $0，以及免绑卡每天 25 次，并核对本轮目录中的免费 id 是否仍标价 $0",
+    "在 https://inferall.ai/keys 注册并创建以 ifu_ 开头的 API Key；官方写新试用 Key 无需绑卡即可调用这些 $0 模型。若流程要求绑卡、开始 $5 checkout 或打开自动续费，立即停止",
+    "把请求发到 https://api.inferall.ai/v1/chat/completions ，Authorization: Bearer，模型名必须是官方免费目录里的精确 id（例如 nvidia/nemotron-3-ultra-550b-a55b）；不要把付费或 uncensored id 当成免费，并核对响应中的 model 字段",
+    "未付费账号先有 25 次试用，随后每天 25 次（00:00 UTC 重置）；当日额度用尽返回 402。不要为把每日上限提到 50 次去支付 $5 Activation，除非你自己决定付费。官方未写截止日，下架或改价以模型目录与定价页为准"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方定价与免费目录",
+      "detail": "确认仍写 Free $0/month、开源模型 $0 input/output，以及免绑卡每天 25 次；并以模型页上当前标价 $0 的 id 为准。",
+      "url": "https://inferall.ai/pricing"
+    },
+    {
+      "step": "注册并创建 Key",
+      "detail": "在官方 Keys 入口创建 ifu_ Key。官方写新试用 Key 无需绑卡即可调用免费 NIM 模型。",
+      "url": "https://inferall.ai/keys",
+      "note": "若出现绑卡、$5 checkout 或自动续费，不要继续。"
+    },
+    {
+      "step": "按官方接口调用",
+      "detail": "使用 OpenAI 兼容端点 https://api.inferall.ai/v1 ，模型填官方免费目录中的精确 id。",
+      "url": "https://inferall.ai/docs"
+    },
+    {
+      "step": "注意每日限额与用尽行为",
+      "detail": "未付费账号每天 25 次成功调用（含当日已用的试用次数），00:00 UTC 重置；用尽返回 402。不要为提限去支付 $5。",
+      "url": "https://inferall.ai/docs/rate-limits"
+    }
+  ],
+  "providers": [
+    {
+      "name": "InferAll 定价页",
+      "action_url": "https://inferall.ai/pricing"
+    },
+    {
+      "name": "InferAll 创建 Key",
+      "action_url": "https://inferall.ai/keys"
+    },
+    {
+      "name": "InferAll 免费模型目录",
+      "action_url": "https://inferall.ai/models"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "nvidia/nemotron-3-ultra-550b-a55b",
+      "action_url": "https://inferall.ai/models"
+    },
+    {
+      "name": "官方 Free open models 目录（本轮 14 个 $0 id）",
+      "action_url": "https://inferall.ai/models"
+    }
+  ],
+  "scenes": [
+    "api",
+    "chat"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方写 NIM 开源模型免绑卡，未付费账号每天 25 次、$0 单价；登录/注册需要本人在场，本轮不能代填凭据，也未代注册。不要为把每日上限提到 50 次去支付 $5 Activation。",
+    "at": "2026-12-02T04:58:00+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T04:58:00+08:00"
+}

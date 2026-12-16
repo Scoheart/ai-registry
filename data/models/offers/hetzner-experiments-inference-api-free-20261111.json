@@ -1,0 +1,87 @@
+{
+  "id": "hetzner-experiments-inference-api-free-20261111",
+  "title": "Hetzner Inference API：正式产品于 2026-12-01 上线，官方 FAQ 写无免费试用；实验档文档仍写免费至 12/8",
+  "platform": "Hetzner",
+  "product": "Hetzner Experiments Inference API",
+  "model": "Qwen/Qwen3.6-35B-A3B-FP8 等开源模型",
+  "type": "API",
+  "deadline": "2026-12-08T23:59:59+01:00",
+  "url": "https://experiments.hetzner.com/docs/inference",
+  "source": "Hetzner 官方产品页 https://www.hetzner.com/ai/inference-api/ 、2026-12-01 官方博客、产品 FAQ 与实验档文档；Hacker News 50712416",
+  "summary": "据 Hetzner 官方产品页、2026-12-01 官方博客与 FAQ 核验：8 月的免费推理实验已做成正式产品 Hetzner Inference API，于 2026-12-01 上线。官方 FAQ 原文写 “Is there a free trial? No.”，并建议为测试单独创建 Inference Token、设约 €1 的 spending cap。首发模型为 GLM 5.3、GLM 5.3 Flash、Kolibri 1、BGE M3；欧洲机房、按实际用量计费、无基础费用，兼容 OpenAI 与 Anthropic，base URL 为 https://inference.hetzner.com/v1。BGE M3 输出标为 free 是嵌入模型的计价方式，不是聊天模型免费。与此同时，实验档文档仍写 This Experiment will end on 8 December 2026，以及只要仍处于 experimental status 就免费、状态变化会提前邮件通知；实验档示例模型仍是 Qwen3.6-35B-A3B-FP8 与 Qwen3.8-27B，与正式产品名单不同。两套文档目前并立。本轮未登录控制台，不能断言旧实验 token 此刻是否仍免费用，也不要把「正式产品无试用」自动理解成实验档已提前关闭。不要为验证免费去创建付费资源或调高消费上限。",
+  "claim_steps": [
+    "用 Hetzner 账号登录 experiments.hetzner.com",
+    "左侧 APPS 选 Inference，点 Create API Token",
+    "base URL 设为 https://inference.hetzner.com/api/v1",
+    "GET /models 看可用模型，再调 /chat/completions",
+    "超限返回 429，勿用于生产",
+    "登录 experiments.hetzner.com（Hetzner 账号）→ 左侧 APPS 选 Inference → 右上 Create API Token → base https://inference.hetzner.com/api/v1、Bearer Token 调用"
+  ],
+  "claim_guide": [
+    {
+      "step": "登录 Experiments",
+      "detail": "用 Hetzner 账号登录 Hetzner Experiments 平台",
+      "url": "https://experiments.hetzner.com"
+    },
+    {
+      "step": "创建 Token",
+      "detail": "左侧 APPS 下选 Inference，点右上角 Create API Token 并保存",
+      "url": "https://community.hetzner.com/tutorials/opencode-with-hetzner-inference-api-systemd-sandbox/"
+    },
+    {
+      "step": "配置接口",
+      "detail": "OpenAI 兼容 base URL https://inference.hetzner.com/api/v1，Authorization: Bearer <Token>。支持 /models、/completions、/chat/completions",
+      "url": "https://github.com/stdevMac/hetzner-inference"
+    },
+    {
+      "step": "选模型",
+      "detail": "官方教程示例 model 为 Qwen/Qwen3.6-35B-A3B-FP8。先 GET /models 看当前列表（社区称还有 DeepSeek-V4-Flash、GLM-5.2、Kimi-K2.7-Code）",
+      "url": "https://community.hetzner.com/tutorials/opencode-with-hetzner-inference-api-systemd-sandbox/"
+    },
+    {
+      "step": "接入编码工具",
+      "detail": "官方教程给出 OpenCode 配置（provider 用 @ai-sdk/openai-compatible）。社区工具包另有 Aider、LiteLLM、Continue、Open WebUI 配置模板",
+      "url": "https://github.com/stdevMac/hetzner-inference",
+      "note": "工具包非 Hetzner 官方"
+    },
+    {
+      "step": "注意风险",
+      "detail": "实验性服务：免费但无 SLA，模型和可用性随时变，可能无预警关停",
+      "url": "https://www.jxxy.net/ai/articles/a-gh-2026-11-09-90111-hetzner-inference-toolkit/"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Hetzner Experiments",
+      "action_url": "https://experiments.hetzner.com"
+    }
+  ],
+  "agents": [
+    {
+      "name": "OpenCode",
+      "action_url": "https://community.hetzner.com/tutorials/opencode-with-hetzner-inference-api-systemd-sandbox/"
+    }
+  ],
+  "models": [
+    {
+      "name": "Qwen3.6-35B-A3B-FP8",
+      "action_url": "https://community.hetzner.com/tutorials/opencode-with-hetzner-inference-api-systemd-sandbox/"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "coding"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "collected_at": "2026-11-11T09:05:00+08:00",
+  "expired": true,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "Hetzner 账号不支持 Google 登录，需你本人用邮箱密码注册（可能还要身份或付款验证）后在 Experiments → Inference 建 token。",
+    "at": "2026-11-11T09:15:00+08:00"
+  },
+  "expired_reason": "Hetzner 11/4 邮件通知：实验版不再发放新 Token，旧 Base URL 11/10 停用，实验 12/8 结束并转正式付费产品（LINUX DO 转载原文、EMIT Solution 更新说明，2026-11-11 13:15 北京核对）；新用户已无法领取",
+  "expired_at": "2026-11-11T13:10:00+08:00"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "google-cloud-300-credit-vertex-openrouter-byok-20261018",
+  "title": "Google Cloud 新账号 $300 试用额度：经 Vertex AI + OpenRouter BYOK 在任意工具里用 Gemini 4 Argon",
+  "model": "Gemini 4 Argon / Gemini 3.8 Flash（Vertex AI）",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://x.com/gregcodesstuff/status/2111562417117553131",
+  "summary": "Google Cloud 新账号送 $300、90 天有效的试用额度，但 AI Studio 的 Gemini API 不扣这笔钱，只有走 Vertex AI 才能用上。Google Cloud 新客户 $300 试用额度，90 天内有效；需信用卡/借记卡验证身份，到期不自动转付费；帖内教程：建项目、启用 Vertex AI API、建服务账号导出 JSON 密钥，填到 OpenRouter 的 BYOK（自带密钥）里，再用 OpenRouter 的 OpenAI 兼容接口在 OpenCode、Hermes 等工具里调用 Gemini 4 Argon，费用从 $300 里扣；建议给 OpenRouter Key 设额度上限、在 GCP 设预算告警。门槛：注册需绑卡验证，到期不会自动扣费。",
+  "source": "x.com/gregcodesstuff 帖（X 长文），额度规则见 cloud.google.com/free",
+  "collected_at": "2026-10-18T05:50:00+08:00",
+  "expired": false,
+  "source_post_id": "2111562417117553131",
+  "product": "Google Cloud Vertex AI + OpenRouter BYOK",
+  "post_time_bj": "2026-10-18T04:58:00+08:00",
+  "providers": [
+    {
+      "name": "Google Cloud（$300 试用）",
+      "action_url": "https://cloud.google.com/free"
+    },
+    {
+      "name": "OpenRouter BYOK",
+      "action_url": "https://openrouter.ai/settings/integrations"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key",
+    "deposit_hold"
+  ],
+  "platform": "Google Cloud",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "打开该平台的官网、控制台或文档中给出的注册页。可用的官方入口包括：Google Cloud（$300 试用）：https://cloud.google.com/free。OpenRouter BYOK：https://openrouter.ai/settings/integrations",
+      "url": "https://cloud.google.com/free"
+    },
+    {
+      "step": "登录或注册",
+      "detail": "先完成注册（优先 Google，其次邮箱）。该优惠通常还要绑定付款方式才能激活免费额度或 API。是否绑卡请你自己决定。绑卡前看清是否会自动扣费",
+      "url": "https://cloud.google.com/free"
+    },
+    {
+      "step": "领取额度或创建 API Key",
+      "detail": "Google Cloud 新客户 $300 试用额度，90 天内有效。需信用卡/借记卡验证身份，到期不自动转付费。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+    },
+    {
+      "step": "建议的密钥设置",
+      "detail": "能设过期时间就选大约一周，能设额度上限就设较低上限。若页面只有「永久」或没有限额选项，按实际界面创建，并尽快把密钥放到安全的地方，而不是聊天记录里"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "回到控制台查看免费额度、余额、模型列表或订单/密钥列表，确认对应项目已经出现。如果是 API，把密钥放到环境变量里，按官方文档发一条最小请求。能正常返回即表示领取成功"
+    }
+  ]
+}

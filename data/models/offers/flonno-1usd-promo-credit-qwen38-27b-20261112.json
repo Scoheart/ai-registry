@@ -1,0 +1,73 @@
+{
+  "id": "flonno-1usd-promo-credit-qwen38-27b-20261112",
+  "title": "Flonno：注册并验证邮箱后送 $1 API 额度（免绑卡，调用 Qwen3.8 Flash 27B，官方写明不过期）",
+  "platform": "Flonno",
+  "product": "Flonno API",
+  "model": "qwen3.8-27b",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://www.flonno.com/docs",
+  "source": "Flonno",
+  "summary": "据 Flonno 官方文档和条款（文档标注更新于 2026-11-11，条款标注 2026-11-10），这是瑞士自建 GPU 上的 OpenAI 兼容推理接口，模型为 qwen3.8-27b（Qwen3.8 Flash 27B，官方说明是对 Qwen3.8-27B 的量化优化版本，不转售其他厂商 API）。注册并验证主邮箱、打开控制台后会自动到账 1 美元一次性促销额度，官方写明不需要信用卡或订阅，每人一份（含此前试点额度），不可转让、无现金价值、不过期；用尽后需自行充值，不会自动扣款。注册页还写这笔额度大约相当于 2000 万输入 tokens，或 125 万输出 tokens。临时邮箱或一次性邮箱拿不到这笔额度。新账号标价为每百万 tokens 输入 0.05 美元、输出 0.80 美元（含 billed reasoning）。限速为生成接口每分钟 60 次、最多 10 路并发，模型发现每分钟 120 次；上下文 131,072、最大输出 32,768 tokens。重复账号、重复领取和滥用会被排除。",
+  "claim_steps": [
+    "打开 https://www.flonno.com/sign-up ，用 Google 登录，或用常用邮箱（不要用临时邮箱）加密码注册",
+    "到邮箱完成验证，再打开控制台，1 美元额度会自动到账",
+    "在控制台创建 API Key；能设过期和模型/IP 限制时，过期约设 7 天，并加上较低限额",
+    "调用时 base_url 填 https://www.flonno.com/v1 ，model 填 qwen3.8-27b，Authorization 用 Bearer"
+  ],
+  "claim_guide": [
+    {
+      "step": "打开注册页",
+      "detail": "访问 Flonno 注册页，也可从首页点 Get $1 free 或 Sign in 旁的 Create account",
+      "url": "https://www.flonno.com/sign-up"
+    },
+    {
+      "step": "注册账号",
+      "detail": "优先点 Continue with Google。若用邮箱，填写常用邮箱并设置密码后点 Continue。不要用临时或一次性邮箱，也不要勾选营销订阅",
+      "url": "https://www.flonno.com/sign-up",
+      "note": "已有账号则打开 https://www.flonno.com/sign-in 登录"
+    },
+    {
+      "step": "验证邮箱并打开控制台",
+      "detail": "到注册邮箱查收验证邮件并完成验证，再进入控制台。官方写明验证后打开控制台会自动到账 1 美元额度，无需绑卡"
+    },
+    {
+      "step": "创建 API Key",
+      "detail": "在控制台创建密钥。页面文案写明密钥可按模型、地址和过期时间限制；能设过期就选大约一周，能设额度上限就设较低上限。密钥通常只显示一次，立刻复制并自行保存，不要发到聊天或网页里"
+    },
+    {
+      "step": "配置调用",
+      "detail": "OpenAI 兼容 base URL 为 https://www.flonno.com/v1 ，模型名为 qwen3.8-27b。用 Authorization: Bearer 携带密钥，可走 /v1/chat/completions；另有 Anthropic Messages 子集走同一把密钥，但并不提供 Claude",
+      "url": "https://www.flonno.com/docs"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Flonno",
+      "action_url": "https://www.flonno.com/sign-up"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "qwen3.8-27b",
+      "action_url": "https://www.flonno.com/docs"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "coding"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_email_verify"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-12T20:17:00+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "注册页支持 Google 或邮箱密码。本轮无法代填密码或完成需本人确认的 Google 授权，请你打开 https://www.flonno.com/sign-up 自行注册并验证常用邮箱（不要用临时邮箱），到控制台建 Key；能设过期就设约 7 天。",
+    "at": "2026-11-12T20:17:00+08:00"
+  }
+}

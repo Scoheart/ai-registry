@@ -1,0 +1,66 @@
+{
+  "id": "kyrune-mini-free-tier-20261122",
+  "title": "Kyrune Mini：Roleplay API 免费档自研模型，免绑卡",
+  "platform": "Kyrune",
+  "product": "Kyrune Mini / Roleplay API",
+  "model": "kyrune-mini-1.0-free",
+  "type": "免费层",
+  "deadline": null,
+  "url": "https://kyrune.com/pricing",
+  "source": "Kyrune 官方定价页与新闻（kyrune-mini-a-free-model-on-the-roleplay-api、new-free-limits-and-a-simpler-pricing-page）",
+  "summary": "Kyrune 官方定价页写明可以免费开始，无需银行卡。Free 档 Roleplay API 提供自研模型 Kyrune Mini：每天 100 次请求、28K 上下文；另可每天调用其他模型 10 次；K Agent 试用 3 条消息；图片积分先给 10，随后每天 3；每天 20 次免费 batch。11/1 新闻中的模型 ID 为 kyrune-mini-1.0-free，面向 JanitorAI / SillyTavern / Chub 等角色扮演场景，不是通用编码平台。今日定价页数字已覆盖 11/13 新闻里的部分旧数据（例如图片积分曾写起步 50、每天 5；11/1 新闻曾写 Mini 300 次/天）。付费档 Mini 限额更高。免费档一次只能一条回复。未公布免费档结束日期；11/1 新闻写 Mini 每天次数在 00:00 UTC 重置，今日定价页未再次写重置时刻。",
+  "claim_steps": [
+    "打开 https://kyrune.com/pricing，选择 Free，点 Start free 注册或登录",
+    "在 Developers / Roleplay API 或控制台 API 页取得 API key",
+    "调用时使用模型 ID kyrune-mini-1.0-free"
+  ],
+  "claim_guide": [
+    {
+      "step": "打开定价页",
+      "detail": "先看官方定价，确认 Free 档（$0，页面写免绑卡）和当前限额。",
+      "url": "https://kyrune.com/pricing"
+    },
+    {
+      "step": "注册或登录",
+      "detail": "在定价页选择 Free，点 Start free 注册或登录。优先用已有方式登录；不要勾选营销订阅。",
+      "url": "https://kyrune.com/pricing"
+    },
+    {
+      "step": "创建 API Key",
+      "detail": "登录后到 Developers / Roleplay API 或控制台 API 页创建 key。能设过期就选大约一周，能设额度上限就设较低上限。密钥通常只显示一次，请自行妥善保存，不要发到聊天或网页里。",
+      "url": "https://kyrune.com/api/"
+    },
+    {
+      "step": "按模型名调用",
+      "detail": "调用时使用模型 ID kyrune-mini-1.0-free（见官方新闻页）。",
+      "url": "https://kyrune.com/news/kyrune-mini-a-free-model-on-the-roleplay-api",
+      "note": "面向角色扮演场景；接口说明以控制台和文档为准。"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Kyrune",
+      "action_url": "https://kyrune.com/pricing"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "kyrune-mini-1.0-free",
+      "action_url": "https://kyrune.com/news/kyrune-mini-a-free-model-on-the-roleplay-api"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "roleplay"
+  ],
+  "barriers": [],
+  "category": "providers",
+  "collected_at": "2026-11-22T00:24:27+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "账号已用 bot inbox 注册并完成 onboarding；控制台当时显示 Free、API 每日 10 次（与定价页 Mini 100 次/天不一致，以控制台为准）。尚未创建 API key，需你在 https://kyrune.com/api/ 自行创建。",
+    "at": "2026-11-22T00:24:27+08:00"
+  }
+}

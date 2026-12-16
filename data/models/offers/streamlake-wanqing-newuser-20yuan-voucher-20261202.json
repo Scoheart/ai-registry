@@ -1,0 +1,63 @@
+{
+  "id": "streamlake-wanqing-newuser-20yuan-voucher-20261202",
+  "title": "快手万擎（StreamLake）：新户实名开通后自动发放 20 元体验券，可用于 API（活动至 2026-12-31）",
+  "platform": "快手万擎",
+  "product": "万擎在线推理 / API",
+  "model": "万擎在线推理模型（以活动页为准）",
+  "type": "新户体验券",
+  "deadline": "2026-12-31T23:59:59+08:00",
+  "url": "https://www.streamlake.com/marketing/wanqing-privilege",
+  "source": "快手万擎官方活动页 https://www.streamlake.com/marketing/wanqing-privilege（本轮 2026-12-02 09:10 北京核验）",
+  "summary": "据快手万擎官方「万擎四重礼遇」活动页本轮核验：活动期为 2026 年 9 月 7 日至 12 月 31 日。活动期间完成注册、实名认证并首次开通万擎的用户，资格确认后自动发放 20 元代金券，无需手动领取，可用于模型广场体验和 API 在线推理。代金券自发放起 30 个自然日有效，逾期未使用自动作废。为保障上线前已开通用户的权益，2026 年 8 月 6 日 00:00 至 9 月 6 日 23:59 开通万擎的用户视同新户；官方另写 2026 年 8 月 6 日 23:59 及以前已开通的用户不适用上述过渡安排。同一实名身份只能领一次，不可提现、转让或开票。抵扣顺序为适用资源包优先，剩余费用再按赠送代金券、充值本金的顺序抵扣。官方未写必须绑卡，也未写账户没有本金时券用尽是否硬停止；若账户已有充值本金，券用尽后可能继续扣本金。同页的限时秒杀资源包、新户首充翻倍和每周 95 折都涉及付费或先充值，不计入本条，也不要为领券去充值。",
+  "claim_steps": [
+    "打开 https://www.streamlake.com/marketing/wanqing-privilege 确认新户 20 元体验券仍在、活动仍到 12 月 31 日",
+    "注册快手万擎账号并完成实名认证，然后开通万擎推理服务；若要求绑卡、充值或购买资源包，立即停止",
+    "资格确认后在账户查看 20 元代金券是否自动入账，再在控制台创建 API key 用于在线推理",
+    "不要参加需付费的秒杀包或首充翻倍，也不要为用券先充本金"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方活动页",
+      "detail": "确认新户 20 元体验券仍展示，活动期至 2026-12-31，券到账后 30 个自然日有效。",
+      "url": "https://www.streamlake.com/marketing/wanqing-privilege"
+    },
+    {
+      "step": "注册、实名并开通万擎",
+      "detail": "按页面「注册并开通万擎」完成账号、实名认证和开通。若出现绑卡、充值或购买资源包，立即停止。",
+      "url": "https://www.streamlake.com/marketing/wanqing-privilege",
+      "note": "需要本人完成实名认证。"
+    },
+    {
+      "step": "确认代金券自动入账",
+      "detail": "官方写资格确认后自动发放，无需手动领取。在账户查看 20 元代金券是否到账。"
+    },
+    {
+      "step": "创建 API key",
+      "detail": "在万擎控制台创建用于在线推理的 API key。能设额度上限就设较低上限。",
+      "note": "不要为用券去充值或购买秒杀包、首充翻倍。"
+    }
+  ],
+  "providers": [
+    {
+      "name": "快手万擎活动页",
+      "action_url": "https://www.streamlake.com/marketing/wanqing-privilege"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "api"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_realname"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "须本人完成实名认证并开通万擎后才会自动入账；官方未写死是否必须绑卡，以及无本金时券用尽是否硬停止。本轮未代注册。不要为用券充值。",
+    "at": "2026-12-02T09:10:00+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T09:10:00+08:00"
+}

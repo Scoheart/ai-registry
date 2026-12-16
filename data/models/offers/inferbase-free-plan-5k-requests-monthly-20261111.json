@@ -1,0 +1,66 @@
+{
+  "id": "inferbase-free-plan-5k-requests-monthly-20261111",
+  "title": "Inferbase 免费档：每月 5,000 次请求 + 每天 $0.50 托管推理（免绑卡）",
+  "deadline": "",
+  "url": "https://inferbase.ai/pricing",
+  "summary": "据 Inferbase 官方定价页核实，Free 计划为 $0、无时间限制、无需信用卡。对输出价不超过 $2/百万 tokens 的托管聊天/嵌入/重排模型，每天另有 100 次请求和 $0.50 用量免费；接口兼容 OpenAI 与 Anthropic。限额：5,000 成功请求/月（每月 1 日 00:00 UTC 重置），托管合格模型每天 100 次 + $0.50，约 60 RPM/Key、组织级托管 10 RPM，单次约 8,192 输入/1,024 输出。无需绑卡或信用卡。",
+  "claim_steps": [
+    "打开 https://inferbase.ai/pricing 确认 Free 档后注册",
+    "在 Gateway › API keys 创建 inf_ 开头的 API key",
+    "base_url 填 https://api.inferbase.ai/v1，model 可填 auto",
+    "注意每月 5000 次与每天 $0.50/100 次的托管限额"
+  ],
+  "collected_at": "2026-11-11T00:40:00+08:00",
+  "expired": false,
+  "auto_claim": null,
+  "platform": "Inferbase",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "打开 Inferbase 官方定价页确认 Free 档条款：https://inferbase.ai/pricing。文档与 API 说明见 https://inferbase.ai/docs 与 https://inferbase.ai/docs/api",
+      "url": "https://inferbase.ai/pricing"
+    },
+    {
+      "step": "注册并进入控制台",
+      "detail": "在官网注册/登录账号。官方定价页写明 Free 档 $0、无时间限制、无需信用卡。不要主动去绑卡或开通付费。遇到人机验证请自行完成，不要寻找绕过方法",
+      "url": "https://inferbase.ai/"
+    },
+    {
+      "step": "在 Gateway 创建 API Key",
+      "detail": "进入 Gateway › API keys 创建密钥（密钥前缀一般为 inf_）。能设过期时间和额度上限就设大约一周和较低上限。密钥请自行妥善保存，不要发到聊天或仓库。文档写明创建/吊销 Key 需要登录会话，泄露的 Key 不能再签发新 Key",
+      "url": "https://inferbase.ai/docs/api"
+    },
+    {
+      "step": "按官方兼容接口调用",
+      "detail": "OpenAI SDK 可将 base_url 设为 https://api.inferbase.ai/v1 或 https://api.inferbase.ai/api/v1/inference，Authorization: Bearer inf_...。model 可填 auto（由路由策略选择），或填写控制台允许的托管模型 ID。也兼容 Anthropic Messages（base 用 https://api.inferbase.ai ）"
+    }
+  ],
+  "model": "Inferbase 托管合格模型（输出价 ≤ $2/MTok，清单以控制台为准）",
+  "type": "API",
+  "source": "https://inferbase.ai/pricing ；https://inferbase.ai/docs/api",
+  "product": "Inferbase Free plan",
+  "providers": [
+    {
+      "name": "Inferbase Pricing",
+      "action_url": "https://inferbase.ai/pricing"
+    },
+    {
+      "name": "Inferbase Docs",
+      "action_url": "https://inferbase.ai/docs/api"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Inferbase 模型目录",
+      "action_url": "https://inferbase.ai/"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "coding"
+  ],
+  "barriers": [
+    "need_key"
+  ]
+}

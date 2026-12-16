@@ -1,0 +1,79 @@
+{
+  "id": "hcompany-holo3-1-free-tier-20261202",
+  "title": "H Company Models API：Holo3.1 35B-A3B 官方 Free 档 $0，10 RPM，免绑卡",
+  "platform": "H Company",
+  "product": "H Company Models API",
+  "model": "holo3-1-35b-a3b",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://hcompany.ai/models-api",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验 H Company 官方 Models API 页 https://hcompany.ai/models-api 、官方定价页 https://hcompany.ai/pricing ，以及官方文档 https://hub.hcompany.ai/models-api/overview 。",
+  "summary": "H Company Models API 提供官方托管的 OpenAI 兼容接口，可直接调用，不必自行部署。官方 Models API 页写明 Rate-limited free access to Holo3.1 35B-A3B. No credit card required，并把 Free tier 标为 $0、Free tier (10 RPM)。官方定价页同样写：Free tier with rate-limited access to Holo3.1 35B-A3B, no credit card；Holo3.1 35B-A3B 一行写 Free tier (10 RPM) and paid tier。官方文档把 holo3-1-35b-a3b 标为 Free or paid / Trying Holo at no cost，并写 Free tier: $0, 10 requests per minute。官方调用：POST https://api.hcompany.ai/v1/chat/completions，Authorization: Bearer；注册 https://platform.hcompany.ai/auth/signup 。官方错误：超出免费限速返回 429（含 retry-after）；调用不在当前档的模型返回 402。本条只收 Models API 对 holo3-1-35b-a3b 的官方免费档，不要把 Holo4（官方标 Paid）或开源权重/自托管当成这条免费档，也不要把 Agents API 的会话套餐写成这条。不要为提高限速去充值，除非你自己决定付费。",
+  "free_terms": "入口：https://hcompany.ai/models-api 与 https://hcompany.ai/pricing 。在 https://platform.hcompany.ai/auth/signup 注册并创建 API Key，官方写 Free 档不必绑卡。调用 POST https://api.hcompany.ai/v1/chat/completions，Authorization: Bearer，模型必须是 holo3-1-35b-a3b。限额：官方 Free 档 $0、10 次/分钟；超限 429，调用不在免费档的模型 402。若注册或创建 Key 时被要求绑卡或打开自动续费，请停止。",
+  "claim_steps": [
+    "打开 https://hcompany.ai/models-api 与 https://hcompany.ai/pricing 确认仍写 Holo3.1 35B-A3B 的 rate-limited free access / Free tier (10 RPM)，并且仍写 no credit card",
+    "在 https://platform.hcompany.ai/auth/signup 注册并创建 API Key；若流程要求绑卡或自动充值，立即停止",
+    "把 OpenAI 兼容请求发到 POST https://api.hcompany.ai/v1/chat/completions，Authorization: Bearer，模型填 holo3-1-35b-a3b。不要把官方标为 Paid 的 holo4-27b / holo4-35b-a3b 或开源自托管说明当成这条免费档",
+    "官方写超限 429，调用不在当前档的模型 402。不要为提高限速去充值，除非你自己决定付费。本条不含 Agents API 会话套餐"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方 Models API 与定价页",
+      "detail": "确认仍写 Holo3.1 35B-A3B 的 Free 档 $0、10 RPM，并且仍写免绑卡。Holo4 为付费档，不要混入。",
+      "url": "https://hcompany.ai/pricing"
+    },
+    {
+      "step": "注册并创建 Key",
+      "detail": "在 platform.hcompany.ai 注册并创建密钥。官方写 Free 档不必绑卡。",
+      "url": "https://platform.hcompany.ai/auth/signup",
+      "note": "若出现绑卡或自动充值，不要继续。"
+    },
+    {
+      "step": "按官方托管接口调用",
+      "detail": "POST https://api.hcompany.ai/v1/chat/completions，Authorization: Bearer，模型填 holo3-1-35b-a3b。不要按开源自托管说明自行部署。",
+      "url": "https://hub.hcompany.ai/models-api/overview"
+    },
+    {
+      "step": "注意限速与边界",
+      "detail": "官方写超限 429（含 retry-after），调用不在当前档的模型 402。不要为提高限速去充值，除非你自己决定付费。",
+      "url": "https://hub.hcompany.ai/models-api/overview"
+    }
+  ],
+  "providers": [
+    {
+      "name": "H Company Models API",
+      "action_url": "https://hcompany.ai/models-api"
+    },
+    {
+      "name": "H Company 定价",
+      "action_url": "https://hcompany.ai/pricing"
+    },
+    {
+      "name": "H Company 注册",
+      "action_url": "https://platform.hcompany.ai/auth/signup"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "holo3-1-35b-a3b",
+      "action_url": "https://hub.hcompany.ai/models-api/overview"
+    }
+  ],
+  "scenes": [
+    "chat"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方 Models API Free 档可自助注册并创建 Key，写明不必绑卡；登录/注册需要本人在场，本轮不能代填凭据，也未代注册。不要为提高限速去充值。",
+    "at": "2026-12-02T04:31:20+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T04:31:20+08:00"
+}

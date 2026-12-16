@@ -1,0 +1,84 @@
+{
+  "id": "modelseed-1-2-usd-welcome-credits-20261202",
+  "title": "Modelseed：新验证账号随机送 $1–$2 欢迎额度，官方写免绑卡",
+  "platform": "Modelseed",
+  "product": "Modelseed API",
+  "model": "以官方目录为准（文档示例含 deepseek-v4-1-flash；定价页还可选 glm-5.3-flash、qwen3.8-flash、gpt-6.2-sol 等按量模型）",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://en.modelseed.dev/pricing/",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验 Modelseed 官方英文定价页 https://en.modelseed.dev/pricing/ 、官方 Key 文档 https://en.modelseed.dev/docs/api-key/ 、官方计费文档 https://en.modelseed.dev/docs/billing/ 、官方错误码文档 https://en.modelseed.dev/docs/errors/ 、官方支付说明 https://en.modelseed.dev/docs/pay-ai-api-with-usdt-binance-pay/ ，以及注册入口 https://console.modelseed.dev/sign-up?lng=en 。俄文站 https://modelseed.dev/pricing/ 为同一产品的本地化定价页，本条以英文官方页为准。",
+  "summary": "Modelseed 是官方托管的第三方 API 网关，提供 OpenAI 兼容（基址 https://api.modelseed.dev/v1 ）与 Anthropic Messages（基址 https://api.modelseed.dev ）接口，可直接调用，不必自行部署；官方页写 Independent API gateway，与所转模型厂商无隶属关系。官方英文定价页写明：Start with a $1–$2 welcome bonus, no card required；New accounts receive a random $1–$2 welcome bonus (1,000–2,000 credits) to test requests；以及 No card required to start。官方 Key 文档标题为 Get an AI API Key (No Card · $1–$2 Free Test)，并写 New verified accounts receive a random $1–$2 welcome bonus (1,000–2,000 credits) to test requests before topping up。官方支付说明：Create an account with Google, GitHub, Telegram, or email — no billing card is requested；1,000 Modelseed credits equal $1.00 USD。这 $1–$2 是按量扣费注册额度，不是把模型单价标成免费；具体到账金额官方写是随机的。调用示例为 POST https://api.modelseed.dev/v1/chat/completions ，模型示例 deepseek-v4-1-flash。官方计费文档：Paid requests stop when no credits are available。官方错误码文档把 402 概括为 402 insufficient balance，并写 For 402 or 403, check available balance, credit expiry, key budget。预付充值官方写有效 365 天；欢迎额度被写成 prepaid test balance，计费页没有单独再给一个欢迎额度到期日，站点页头同时写 Credits last 365 days。不要把 30 天的 Pro $20 / Max $100 / Ultra $200 预付套餐写成新条，也不要为续用去充值，除非你自己决定付费。注册：https://console.modelseed.dev/sign-up?lng=en 。活动本身官方未写总截止日。",
+  "free_terms": "入口：https://en.modelseed.dev/pricing/ 。在 https://console.modelseed.dev/sign-up?lng=en 注册（官方写免绑卡，新验证账号随机到账 $1–$2 / 1,000–2,000 credits），在控制台创建 API Key。调用 POST https://api.modelseed.dev/v1/chat/completions，Authorization: Bearer，模型填官方目录中的精确 id（文档示例 deepseek-v4-1-flash）。限额：随机 $1–$2 按量扣费欢迎额度（官方 1,000 credits = $1）。额度用尽时官方写请求停止，错误码文档概括为 402 insufficient balance。这是按量扣费额度，不是单价免费。若注册或创建 Key 时被要求绑卡或打开自动续费，请停止。",
+  "claim_steps": [
+    "打开 https://en.modelseed.dev/pricing/ 与 https://en.modelseed.dev/docs/api-key/ ，确认官方仍写新验证账号随机送 $1–$2 welcome bonus、no card required，以及基址仍为 https://api.modelseed.dev/v1",
+    "在 https://console.modelseed.dev/sign-up?lng=en 用 Google、GitHub、Telegram 或邮箱注册并创建 API Key；官方写不必提交账单卡。若流程要求绑卡或打开自动续费，立即停止",
+    "把请求发到 https://api.modelseed.dev/v1/chat/completions ，Authorization: Bearer，模型名使用官方目录中的精确 id（文档示例 deepseek-v4-1-flash）；不要把 30 天付费套餐当成这条欢迎额度",
+    "这是按量扣费的随机 $1–$2 额度，不是单价免费。官方写没有额度时请求会停止，错误码文档概括为 402 insufficient balance。不要为续用去充值或购买 Pro/Max/Ultra，除非你自己决定付费"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方定价与 Key 文档",
+      "detail": "确认仍写 $1–$2 welcome bonus、no card required，以及 1,000 credits = $1。",
+      "url": "https://en.modelseed.dev/pricing/"
+    },
+    {
+      "step": "注册并创建 Key",
+      "detail": "在官方控制台注册（Google、GitHub、Telegram 或邮箱）。官方写新验证账号自动到账随机欢迎额度，不必提交账单卡。",
+      "url": "https://console.modelseed.dev/sign-up?lng=en",
+      "note": "若出现绑卡或自动续费，不要继续。"
+    },
+    {
+      "step": "按官方接口调用",
+      "detail": "使用 OpenAI 兼容端点 https://api.modelseed.dev/v1 ，模型填官方目录中的精确 id。",
+      "url": "https://en.modelseed.dev/docs/api-key/"
+    },
+    {
+      "step": "注意额度与用尽行为",
+      "detail": "这是按量扣费额度，不是单价免费。官方写没有额度时请求停止；错误码文档概括为 402 insufficient balance。不要为续用去充值。",
+      "url": "https://en.modelseed.dev/docs/errors/"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Modelseed 英文定价页",
+      "action_url": "https://en.modelseed.dev/pricing/"
+    },
+    {
+      "name": "Modelseed 注册",
+      "action_url": "https://console.modelseed.dev/sign-up?lng=en"
+    },
+    {
+      "name": "Modelseed Key 文档",
+      "action_url": "https://en.modelseed.dev/docs/api-key/"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "deepseek-v4-1-flash",
+      "action_url": "https://en.modelseed.dev/docs/api-key/"
+    },
+    {
+      "name": "官方按量目录（欢迎额度可测）",
+      "action_url": "https://en.modelseed.dev/pricing/"
+    }
+  ],
+  "scenes": [
+    "api",
+    "chat"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方写新验证账号随机送 $1–$2 欢迎额度且免绑卡；登录/注册需要本人在场，本轮不能代填凭据，也未代注册。不要为续用去充值或购买 30 天套餐。",
+    "at": "2026-12-02T04:58:00+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T04:58:00+08:00"
+}

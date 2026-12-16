@@ -1,0 +1,87 @@
+{
+  "id": "system-one-models-free-cpu-500-daily-20261202",
+  "title": "System One Models：Free 档每天 500 次 CPU 决策 API，官方写免绑卡",
+  "platform": "System One Models",
+  "product": "System One API",
+  "model": "supersonic-labs/julia-1 / convai-innovations/laya / mapika/decider 等官方标 Free on CPU 的模型（以定价页为准）",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://systemonemodels.ai/pricing",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验 System One Models 官方定价页 https://systemonemodels.ai/pricing 、官方模型页 https://systemonemodels.ai/supersonic-labs/julia-1 及其 Markdown https://systemonemodels.ai/supersonic-labs/julia-1.md 。这是 systemonemodels.ai 的官方托管决策 API，不要与 Nutrient AI Gateway 中的 nutrient-systemone、或 OpenCode 上的 System One/Jev 入口混为一谈；也不要把开源权重自行部署当成托管免费 API。",
+  "summary": "System One Models（systemonemodels.ai）官方定价页写明：Free 档「$0 no card needed」。CPU 服务器上的模型每天 500 次决策免费；验证邮箱后可在 Settings → Billing 一次性领取 $5 GPU 额度（有效 90 天）。定价表本轮列出 Free on CPU 的模型包括 supersonic-labs/julia-1、convai-innovations/laya、mapika/decider；convai-innovations/laya-noulxp-gpu 官方标 Free on CPU 为 No，不要按免费 CPU 调用。这些是返回结构化决策、不生成普通文本的决策模型。官方模型页给出可直接调用的接口：POST https://api.systemonemodels.ai/v1/systemone ，请求头 Authorization: Bearer $SYSTEMONE_TOKEN，JSON 含 model（如 supersonic-labs/julia-1）以及 state、questions。julia-1 页写明：「Without credit, our CPU servers answer it free, within your plan's decisions。」GPU 推理按每百万输入 tokens 计价（julia-1 为 $0.01），从计划额度或 $5 免费 GPU 额度扣除，输出 tokens 官方为 Free。不要为继续调用去开通需团队审批的付费计划。官方未公布该 Free 档结束日期。",
+  "free_terms": "入口：https://systemonemodels.ai/pricing 。官方 Free 档 $0，免绑卡；CPU 每天 500 次决策免费。验证邮箱后可一次性领取 $5 GPU 额度（90 天）。只调用官方标 Free on CPU 的模型（如 supersonic-labs/julia-1、convai-innovations/laya、mapika/decider）。POST https://api.systemonemodels.ai/v1/systemone ，Authorization: Bearer。截止：官方未公布。若注册时被要求绑卡或开通付费计划，请停止。",
+  "claim_steps": [
+    "打开 https://systemonemodels.ai/pricing ，核对 Free 档仍为 $0 no card needed、每天 500 次 CPU 决策免费，并确认目标模型仍标 Free on CPU",
+    "在 https://systemonemodels.ai/ 注册并验证邮箱、创建 API token。官方写免绑卡；若流程要求绑卡或开通付费计划，立即停止。可选：在 Settings → Billing 领取一次性 $5 GPU 额度（90 天），不领也不影响 CPU 免费档",
+    "把请求发到 POST https://api.systemonemodels.ai/v1/systemone ，请求头 Authorization: Bearer，JSON 的 model 填官方 id（文档示例 supersonic-labs/julia-1），并按官方示例提供 state 与 questions。这是决策模型，不会生成普通文本。不要调用官方标 Free on CPU 为 No 的 GPU-only 模型充免费次数",
+    "每天 500 次 CPU 额度用尽即停。不要为继续调用去申请付费计划或把流量切到 GPU 扣费。改价以定价页与模型页为准"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方定价页",
+      "detail": "确认 Free 档仍是 $0、免绑卡、每天 500 次 CPU 决策，且目标模型仍标 Free on CPU。",
+      "url": "https://systemonemodels.ai/pricing"
+    },
+    {
+      "step": "注册并创建 token",
+      "detail": "注册、验证邮箱并创建 API token。若要求绑卡或付费计划，不要继续。",
+      "url": "https://systemonemodels.ai/",
+      "note": "若出现绑卡或自动扣费，不要继续。"
+    },
+    {
+      "step": "按官方决策接口调用",
+      "detail": "POST https://api.systemonemodels.ai/v1/systemone ，Bearer 认证，模型例如 supersonic-labs/julia-1。这是决策模型，不是聊天模型。",
+      "url": "https://systemonemodels.ai/supersonic-labs/julia-1"
+    },
+    {
+      "step": "用尽即停",
+      "detail": "CPU 每天 500 次用尽即停。可选的 $5 GPU 额度是一次性、90 天，用完不要再充。",
+      "url": "https://systemonemodels.ai/pricing"
+    }
+  ],
+  "providers": [
+    {
+      "name": "System One Models 定价页",
+      "action_url": "https://systemonemodels.ai/pricing"
+    },
+    {
+      "name": "julia-1 官方模型页",
+      "action_url": "https://systemonemodels.ai/supersonic-labs/julia-1"
+    },
+    {
+      "name": "注册",
+      "action_url": "https://systemonemodels.ai/"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "supersonic-labs/julia-1",
+      "action_url": "https://systemonemodels.ai/supersonic-labs/julia-1"
+    },
+    {
+      "name": "convai-innovations/laya",
+      "action_url": "https://systemonemodels.ai/pricing"
+    },
+    {
+      "name": "mapika/decider",
+      "action_url": "https://systemonemodels.ai/pricing"
+    }
+  ],
+  "scenes": [
+    "agent"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方 Free 档可自助注册，定价页写免绑卡；登录/注册需要本人在场，本轮不能代填凭据，也未代注册。不要为超额去开通付费计划。不要与 Nutrient 或 OpenCode 上的 System One 入口混淆。",
+    "at": "2026-12-02T02:58:40+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T02:58:40+08:00"
+}

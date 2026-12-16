@@ -1,0 +1,69 @@
+{
+  "id": "aipass-th-developer-route-50k-apikeys-apr2027-20261205",
+  "title": "泰国 AiPASS 3.0 Developer Route：5 万个免费 API Key（每日最多 1,000 万 token，用至 2027-04-30；报名自 2027-01-04 开始）",
+  "deadline": "2027-04-30T23:59:59+07:00",
+  "url": "https://aipass.go.th/api-key",
+  "summary": "据泰国 TH-AI Passport / AiPASS 官方页及 FAQ 核验，并有 Bangkok Post 于 2026-12-05 05:03 泰国时间（北京 06:03）报道：Developer Route 将发放 5 万个免费 API Key，可调用托管在泰国境内的 DeepSeek Flash 与 NVIDIA Nemotron，数据处理在泰国、官方写数据不出境，每天最多 1,000 万 token，免费使用 3 个月，Key 用至 2027-04-30。报名从 2027-01-04 开始，须在 2027-01-31 前学完标有 Developer Route 的课程并填表；Key 从 2027-02-01 起可用。仅限泰国公民、年满 15 岁，须通过「他哦拉」或 ThaID 实名，外国籍明确不能参加。FAQ 写报名与平台使用无费用。连续 14 天不使用会被取消并转给候补名单。一账号一 Key，名额有限。现在还不能领取，不能当成已经开放的公开赠额。",
+  "claim_steps": [
+    "打开 https://aipass.go.th/api-key 与 https://www.aipass.go.th/faq 确认报名是否已开始、资格是否仍仅限泰国公民",
+    "2027-01-04 起在 AiPASS 注册，用 ThaID 或「他哦拉」完成实名，并学完标有 Developer Route 的课程",
+    "2027-01-31 前在 AiPASS 填写领 Key 表（将 Key 用于做什么、是否高中生）",
+    "2027-02-01 起使用官方发放的 API Key 调用页面列出的模型"
+  ],
+  "collected_at": "2026-12-05T09:12:48+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "仅限泰国公民并须 ThaID 实名，报名 2027-01-04 才开始，现在不能领。用户不符合该国籍资格，本轮未申请。",
+    "at": "2026-12-05T09:12:48+08:00"
+  },
+  "platform": "TH-AI Passport / AiPASS",
+  "category": "providers",
+  "claim_guide": [
+    {
+      "step": "先看官方资格与时间",
+      "detail": "打开官方领 Key 页和常见问题，确认仍仅限泰国公民，以及报名是否已经开放。现在（2026-12-05）报名尚未开始。",
+      "url": "https://aipass.go.th/api-key",
+      "note": "FAQ：https://www.aipass.go.th/faq"
+    },
+    {
+      "step": "注册并完成实名与课程",
+      "detail": "从 2027-01-04 起在 AiPASS 注册，用 ThaID 或「他哦拉」完成身份验证，并学完带有 Developer Route 标记的课程。其他课程不计资格。",
+      "url": "https://aipass.go.th/"
+    },
+    {
+      "step": "在截止日期前填表领 Key",
+      "detail": "2027-01-31 前在 AiPASS 填写领 Key 短表。Key 从 2027-02-01 起可用。",
+      "url": "https://aipass.go.th/api-key"
+    }
+  ],
+  "product": "AiPASS Developer Route API Key",
+  "model": "DeepSeek Flash、NVIDIA Nemotron",
+  "type": "申请制额度",
+  "source": "AiPASS 官方领 Key 页 https://aipass.go.th/api-key 与 FAQ https://www.aipass.go.th/faq（本轮核验）；Bangkok Post 2026-12-05 05:03 ICT 报道",
+  "providers": [
+    {
+      "name": "TH-AI Passport / AiPASS",
+      "action_url": "https://aipass.go.th/api-key"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "DeepSeek Flash",
+      "action_url": "https://aipass.go.th/api-key"
+    },
+    {
+      "name": "NVIDIA Nemotron",
+      "action_url": "https://aipass.go.th/api-key"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "barriers": [
+    "need_eligibility",
+    "not_yet_open",
+    "need_id_verification"
+  ]
+}

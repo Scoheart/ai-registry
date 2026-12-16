@@ -1,0 +1,76 @@
+{
+  "id": "vercel-ai-gateway-fish-audio-s3-pro-transcribe-2-pro-free-dec31-20261202",
+  "title": "Vercel AI Gateway：Fish Audio S3 Pro 与 Transcribe 2 Pro 限时免费至 2026-12-31",
+  "platform": "Vercel AI Gateway",
+  "product": "Vercel AI Gateway",
+  "model": "fish-audio/s3-pro / fish-audio/transcribe-2-pro / fish-audio/s3-pro-free",
+  "type": "限时免费",
+  "deadline": "2026-12-31",
+  "url": "https://vercel.com/changelog/fish-audio-s3-pro-and-transcribe-2-pro-now-available-on-ai-gateway-for-free",
+  "source": "Vercel 官方 Changelog（Published: December 2, 2026）https://vercel.com/changelog/fish-audio-s3-pro-and-transcribe-2-pro-now-available-on-ai-gateway-for-free（本轮 2026-12-03 核验）",
+  "summary": "据 Vercel 官方 Changelog（2026-12-02）核验：Fish Audio 的 S3 Pro（TTS，模型名 fish-audio/s3-pro）与 Transcribe 2 Pro（STT，fish-audio/transcribe-2-pro）已在 AI Gateway 上线，文案为 Both models are free through December 31。官方未写截止时区，本条截止暂记 2026-12-31。另有 fish-audio/s3-pro-free，同一模型走免费端点，更慢且无延迟或可用性保证，适合批处理。S3 Pro 文本按 UTF-8 字节计。可用同一把 AI Gateway API key 调用，不必另开 Fish Audio 账号。官方未在该 Changelog 公布公平使用限额，也未写使用这两款 $0 模型是否必须绑定支付方式；文档里「使用免费 AI Gateway Credits 需为团队添加有效支付方式」是另一套额度说明，不能直接等同于这两款模型的计费边界。不要为了这条去新加支付方式或打开自动充值。这与 Fish Audio 自家官网的 s3-pro-free 不是同一条入口。",
+  "claim_steps": [
+    "打开 https://vercel.com/changelog/fish-audio-s3-pro-and-transcribe-2-pro-now-available-on-ai-gateway-for-free 确认仍写免费至 December 31",
+    "用已有 Vercel 账号登录，在 AI Gateway 创建或续建 API Key（能设额度就设小，能设过期就约 7 天）；不要为了这条去新加支付方式",
+    "调用时使用模型名 fish-audio/s3-pro、fish-audio/transcribe-2-pro，或批处理用 fish-audio/s3-pro-free"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方 Changelog",
+      "detail": "打开该条 Changelog，确认 S3 Pro 与 Transcribe 2 Pro 仍写 free through December 31。",
+      "url": "https://vercel.com/changelog/fish-audio-s3-pro-and-transcribe-2-pro-now-available-on-ai-gateway-for-free"
+    },
+    {
+      "step": "登录已有 Vercel 账号",
+      "detail": "打开 AI Gateway 控制台，用已有账号登录。不要为此新开团队，也不要为了这条去添加支付方式或打开自动充值。",
+      "url": "https://vercel.com/dashboard/ai-gateway"
+    },
+    {
+      "step": "创建或续建 API Key",
+      "detail": "若现有 AI Gateway key 已过期，就新建一把。能设额度上限就尽量设小，能设过期时间就设约 7 天。密钥请自行保存，不要写到聊天或网页。",
+      "url": "https://vercel.com/dashboard/ai-gateway"
+    },
+    {
+      "step": "按模型名调用",
+      "detail": "TTS 用 generateSpeech，模型 fish-audio/s3-pro；转写用 transcribe，模型 fish-audio/transcribe-2-pro。批处理或不要求时延时可用 fish-audio/s3-pro-free。也可在模型页 Playground 先试。",
+      "url": "https://vercel.com/changelog/fish-audio-s3-pro-and-transcribe-2-pro-now-available-on-ai-gateway-for-free"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Vercel AI Gateway",
+      "action_url": "https://vercel.com/dashboard/ai-gateway"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "fish-audio/s3-pro",
+      "action_url": "https://vercel.com/changelog/fish-audio-s3-pro-and-transcribe-2-pro-now-available-on-ai-gateway-for-free"
+    },
+    {
+      "name": "fish-audio/transcribe-2-pro",
+      "action_url": "https://vercel.com/changelog/fish-audio-s3-pro-and-transcribe-2-pro-now-available-on-ai-gateway-for-free"
+    },
+    {
+      "name": "fish-audio/s3-pro-free",
+      "action_url": "https://vercel.com/changelog/fish-audio-s3-pro-and-transcribe-2-pro-now-available-on-ai-gateway-for-free"
+    }
+  ],
+  "scenes": [
+    "tts",
+    "stt",
+    "api"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "已有 Vercel 账号和团队；先前 AI Gateway key 记录的过期时间是 2026-11-17 23:35，现已过期。本轮自动化无法代填登录来续建 key。请在 https://vercel.com/dashboard/ai-gateway 新建一把（能设额度就设小、能设过期就约 7 天），不要为了这条去新加支付方式。",
+    "at": "2026-12-03T09:25:00+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-03T09:25:00+08:00"
+}

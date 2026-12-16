@@ -1,0 +1,54 @@
+{
+  "id": "aliyun-bailian-free-trial-20261009",
+  "title": "阿里云百炼 / 通义：新用户大额免费 tokens 与算力试用",
+  "model": "阿里云百炼 / 通义",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://x.com/JMkernt/status/2108471014870970586",
+  "summary": "社区整理的阿里云 AI 免费试用。属平台常规新用户试用，非限时闪购，具体以阿里云控制台为准。开通百炼可领约 1 亿+ 大模型 tokens；通义千问 3 各模型另送约 100 万 tokens；千问 Image 约 100 张图、视频创作免费体验；PAI 含约 500 元推理抵扣与交互建模每月约 250 计算时（送 3 个月）；NLP/OCR 等多款亦有百万级免费额度。需阿里云账号，额度规则以官网为准。 另据阿里云百炼官方「新人免费额度」文档 FAQ 本轮核验：OAuth 认证另有独立免费额度，每天 2000 次调用，与控制台 API Key 的 Token 免费额度体系相互独立；控制台「免费额度」页不展示 OAuth 消耗，官方说没记录不代表失效，可在运维管理 > 模型监控查看调用记录。开通百炼通常需实名。文档建议额度用尽后可开「用完即停」，避免转按量计费。FAQ 未写清适用哪些模型，也不能确认这是近 24 小时才新加的说明。 另据阿里云百炼官方定价页（页面更新时间 2026-12-04）核验：新模型 qwen4-35b-a3b 已列入价目表，华北 2（北京）地域标有新人免费额度 100 万 Token，有效期为自开通百炼/模型发布/申请通过之日起 90 天内（以较晚者为准），输入 0.4 元/百万 Token、输出 2.4 元/百万 Token（免费额度用尽后按此原价，且文档写免费额度仅适用于华北 2（北京））。美国（弗吉尼亚）、新加坡、德国、日本、中国香港等其他地域的该模型价目表未见免费额度列。这是既有新人额度机制套到新 SKU，不是单独的限时活动。",
+  "source": "JMkernt；并回官方文档 help.aliyun.com/zh/model-studio/new-free-quota 核验 OAuth 独立额度",
+  "collected_at": "2026-10-09T16:39:33+08:00",
+  "expired": false,
+  "source_post_id": "2108471014870970586",
+  "product": "阿里云百炼 / 通义千问 / PAI",
+  "providers": [
+    {
+      "name": "百炼",
+      "action_url": "https://bailian.console.aliyun.com/"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "chat",
+    "coding",
+    "image"
+  ],
+  "barriers": [
+    "need_key",
+    "cn_account"
+  ],
+  "platform": "阿里云百炼",
+  "claim_guide": [
+    {
+      "step": "打开控制台",
+      "detail": "打开该国内平台的控制台或活动页。请使用官方域名，不要从来路不明的短链接登录。可用的官方入口包括：百炼：https://bailian.console.aliyun.com/",
+      "url": "https://bailian.console.aliyun.com/"
+    },
+    {
+      "step": "登录",
+      "detail": "按控制台提示填写本人信息，不要使用他人身份",
+      "url": "https://bailian.console.aliyun.com/",
+      "note": "通常需要国内手机号"
+    },
+    {
+      "step": "创建 API Key（若需要接口）",
+      "detail": "领取成功后，如果要走 API，到控制台的密钥/API Key 管理页创建。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "在费用中心或额度页看到赠送余额/免费额度，或在体验中心成功调用目标模型。再用官方示例发一条最小 API 请求（如已建 Key）"
+    }
+  ],
+  "section": "provider"
+}

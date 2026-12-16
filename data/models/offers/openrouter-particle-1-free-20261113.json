@@ -1,0 +1,75 @@
+{
+  "id": "openrouter-particle-1-free-20261113",
+  "title": "OpenRouter：Particle-1 免费线路（particle-ai/particle-1:free）重新上架",
+  "platform": "OpenRouter",
+  "product": "OpenRouter",
+  "model": "particle-ai/particle-1:free",
+  "type": "API",
+  "deadline": null,
+  "url": "https://openrouter.ai/particle-ai/particle-1:free",
+  "source": "OpenRouter 官方模型接口 /api/v1/models（2026-11-13 08:10 北京抓取，04:10 那轮还没有）；2026-12-02 状态更新：官方 /api/v1/models 已无 :free 变体（本轮 2026-12-02 09:10 核验）",
+  "summary": "据 OpenRouter 官方 GET https://openrouter.ai/api/v1/models 核验：2026-12-03 15:00 档起，先前下架的 particle-ai/particle-1:free 已重新出现在零价目录；21:00 档再次抓取仍在名单中，端点接口仍返回 1 条零价端点。输入输出均为 $0。门槛只需 OpenRouter 账号与 API Key，不用绑卡，受免费模型限速约束。官方未另发重新上架公告，也未公布新的免费截止时间。这是托管推理接口，不是开源权重。",
+  "claim_steps": [
+    "登录 OpenRouter，在 Keys 页面创建 API Key（建议设低额度上限）",
+    "在模型页确认 particle-ai/particle-1:free 价格仍为 $0",
+    "OpenAI 兼容客户端里 base_url 填 https://openrouter.ai/api/v1，模型名填 particle-ai/particle-1:free"
+  ],
+  "claim_guide": [
+    {
+      "step": "登录 OpenRouter",
+      "detail": "用已有账号登录 OpenRouter，没有就用 Google 账号注册",
+      "url": "https://openrouter.ai/",
+      "note": "已有账号无需重新注册"
+    },
+    {
+      "step": "创建 API Key",
+      "detail": "进入 Keys 页面创建 Key，并给 Key 设一个很低的额度上限",
+      "url": "https://openrouter.ai/settings/keys",
+      "note": ""
+    },
+    {
+      "step": "确认模型在线",
+      "detail": "打开模型页确认免费版仍在、价格显示 $0",
+      "url": "https://openrouter.ai/particle-ai/particle-1:free",
+      "note": "免费版随时可能下架"
+    },
+    {
+      "step": "调用",
+      "detail": "OpenAI 兼容客户端 base_url 填 https://openrouter.ai/api/v1，模型名填 particle-ai/particle-1:free",
+      "url": "https://openrouter.ai/docs/quickstart",
+      "note": "也可在支持 OpenRouter 的编程 agent 里直接选这个模型"
+    }
+  ],
+  "providers": [
+    {
+      "name": "OpenRouter",
+      "action_url": "https://openrouter.ai/settings/keys"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "particle-ai/particle-1:free",
+      "action_url": "https://openrouter.ai/particle-ai/particle-1:free"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "agent"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-13T08:20:00+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方目录已无 particle-ai/particle-1:free 可用端点，不能再按免费线路调用。未实际发推理请求。",
+    "at": "2026-12-02T09:10:00+08:00"
+  },
+  "update_note": "2026-12-03 15:00 档起官方零价目录重新出现 particle-ai/particle-1:free；21:00 档再次抓取仍在零价名单，endpoints 仍返回 1 条零价端点。取消过期标记。",
+  "updated_at": "2026-12-03T21:16:53+08:00",
+  "last_verified_at": "2026-12-03T21:16:53+08:00",
+  "section": "provider"
+}

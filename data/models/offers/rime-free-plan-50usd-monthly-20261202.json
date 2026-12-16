@@ -1,0 +1,91 @@
+{
+  "id": "rime-free-plan-50usd-monthly-20261202",
+  "title": "Rime：Free 档每月 $50 语音 API 用量，官方写免绑卡（STT 限时促销已结束）",
+  "platform": "Rime",
+  "product": "Rime Voice API",
+  "model": "Prism / Mist v3 / Coda v2 / Rime STT",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://www.rime.ai/pricing",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验 Rime 官方定价页 https://www.rime.ai/pricing 与官方文档 https://docs.rime.ai/ 。账本中已有过期条目 rime-stt-free-until-nov19-50usd-monthly-20261115（截止 2026-11-19 的 STT 全档免费促销）；本条不重写该过期条目，只记录官方此刻仍在提供的、不绑卡的每月 $50 Free 档。不要再把「Rime STT Free until Nov 19」当成当前免费条件。",
+  "summary": "Rime 官方定价页本轮仍写：Free 档 $0/月，「No card required」，每月 $50 用量并按月刷新、不结转，覆盖 Prism（语音对语音）、Mist v3 与 Coda v2（文本转语音）以及 Rime STT。这是仍在进行的免费档，不是已结束的 STT 限时促销。官方 Flex/Scale 价目上仍残留「Rime STT Free until Nov 19」字样，但该日期已过（2026-11-19）；STT 现按 Flex $0.002/分钟等标价计费，仍可从每月 $50 免费额度里扣，不要再宣传 STT 全档免费。官方文档给出可直接调用的 Coda TTS 示例：POST https://coda.api.rime.ai/ ，请求头 Authorization: Bearer，示例 speaker=astra、lang=en。在 https://app.rime.ai/tokens 创建 API token。超出 $50 需转到 Flex 并绑卡按量付费，本条不要去开通。官方未为该每月 $50 Free 档公布结束日期。",
+  "free_terms": "入口：https://www.rime.ai/pricing 。官方 Free 档 $0/月，免绑卡，每月 $50 用量（按月刷新、不结转），可用于 Prism、Mist v3、Coda v2 和 Rime STT。STT「Free until Nov 19」促销已结束，STT 现从这 $50 里按标价扣除，不再全档免费。调用示例：POST https://coda.api.rime.ai/ ，Authorization: Bearer。截止：官方未公布该每月额度的结束日。若注册时被要求绑卡或开通 Flex，请停止。",
+  "claim_steps": [
+    "打开 https://www.rime.ai/pricing ，核对 Free 档仍为 $0/月、每月 $50、No card required；不要把价目表上残留的「STT Free until Nov 19」当成当前全档免费",
+    "在 https://app.rime.ai/tokens 注册并创建 API token。官方写免绑卡；若流程要求绑卡或开通 Flex/Scale，立即停止",
+    "按官方文档调用，例如 Coda TTS：POST https://coda.api.rime.ai/ ，请求头 Authorization: Bearer，文档示例 speaker=astra、text 与 lang=en。Prism / Mist / STT 的其他官方端点以 https://docs.rime.ai/ 为准，不要混用付费 Flex 的自动扣款",
+    "每月 $50 用尽即停，等到下月刷新（官方写不结转）。不要为继续调用去绑卡开通 Flex。改价以定价页为准"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方定价页",
+      "detail": "确认 Free 档仍是每月 $50、免绑卡。STT 限时促销已于 2026-11-19 结束，不要再按全档免费理解。",
+      "url": "https://www.rime.ai/pricing"
+    },
+    {
+      "step": "创建 API token",
+      "detail": "在 Rime 控制台创建 token。若要求绑卡或开通 Flex，不要继续。",
+      "url": "https://app.rime.ai/tokens",
+      "note": "若出现绑卡或自动扣费，不要继续。"
+    },
+    {
+      "step": "按官方接口调用",
+      "detail": "Coda TTS 示例为 POST https://coda.api.rime.ai/ ，Bearer 认证。其他模型端点以官方文档为准。",
+      "url": "https://docs.rime.ai/"
+    },
+    {
+      "step": "用尽即停",
+      "detail": "每月 $50 不结转。不要为超额去开通 Flex。",
+      "url": "https://www.rime.ai/pricing"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Rime 定价页",
+      "action_url": "https://www.rime.ai/pricing"
+    },
+    {
+      "name": "创建 API token",
+      "action_url": "https://app.rime.ai/tokens"
+    },
+    {
+      "name": "Rime 文档",
+      "action_url": "https://docs.rime.ai/"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Coda v2",
+      "action_url": "https://docs.rime.ai/"
+    },
+    {
+      "name": "Mist v3",
+      "action_url": "https://www.rime.ai/pricing"
+    },
+    {
+      "name": "Prism",
+      "action_url": "https://www.rime.ai/pricing"
+    },
+    {
+      "name": "Rime STT",
+      "action_url": "https://www.rime.ai/pricing"
+    }
+  ],
+  "scenes": [
+    "chat"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方 Free 档可自助注册，定价页写免绑卡；登录/注册需要本人在场，本轮不能代填凭据，也未代注册。不要为超额去开通 Flex 或绑卡。不要把已结束的 STT 限时促销当成当前条件。",
+    "at": "2026-12-02T02:58:40+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T02:58:40+08:00"
+}

@@ -1,0 +1,62 @@
+{
+  "id": "smallest-ai-payg-10usd-free-credits-20261122",
+  "title": "Smallest.ai：Pay As You Go 注册起步送 $10 免费 credits",
+  "platform": "Smallest.ai",
+  "product": "Pay As You Go",
+  "model": null,
+  "type": "新用户赠送",
+  "deadline": null,
+  "url": "https://www.smallest.ai/pricing",
+  "source": "Smallest.ai 官方定价页与文档 Subscription & Plans、API Keys",
+  "summary": "Smallest.ai 是语音 Agent 与语音模型平台（Lightning TTS、Pulse STT、Hydra 语音到语音等）。官方定价页和文档都写明 Pay As You Go 起步送 $10 免费 credits，并可使用其 API 和模型；文档还写无月度承诺。官方页未写这 $10 是否会过期，也未写领取时是否必须先绑信用卡；文档把支付方式放在 Billing 里，用于额外扣费和自动充值。同一把 API key 可用于语音 Agent 平台以及 TTS/STT/S2S 等模型接口。文档中的自研 LLM Electron 在 Pay As You Go 表里标为不可用，仅 Enterprise 可访问，因此这 $10 不能当成通用对话大模型额度。未公布该赠额政策的下线日期。",
+  "claim_steps": [
+    "打开 https://www.smallest.ai/pricing 后注册登录控制台",
+    "在 app.smallest.ai/dashboard/api-keys 创建 API Key",
+    "用 Authorization: Bearer 调用 https://api.smallest.ai/ 下的接口"
+  ],
+  "claim_guide": [
+    {
+      "step": "查看官方定价",
+      "detail": "打开定价页，确认 Pay As You Go 写明起步 $10 免费 credits。",
+      "url": "https://www.smallest.ai/pricing"
+    },
+    {
+      "step": "注册或登录",
+      "detail": "按官网入口注册或登录控制台（文档指向 app.smallest.ai/dashboard）。优先用「使用 Google 登录」；不支持再用邮箱。不要勾选营销订阅，遇到绑卡或付款就停下。",
+      "url": "https://app.smallest.ai/dashboard"
+    },
+    {
+      "step": "创建 API Key",
+      "detail": "在控制台左侧 Developer 中打开 API Keys，或直接打开 https://app.smallest.ai/dashboard/api-keys ，点 Create an API key / Create API Key，起名后创建。密钥以 sk_ 开头，只显示一次，请自行保存，不要发到聊天或网页里。",
+      "url": "https://app.smallest.ai/dashboard/api-keys",
+      "note": "文档写只有 Owner 和 Admin 能创建或删除 key。"
+    },
+    {
+      "step": "按文档调用",
+      "detail": "请求头使用 Authorization: Bearer $SMALLEST_API_KEY。文档示例：语音 Agent 为 https://api.smallest.ai/atoms/v1/agent ；TTS 为 POST https://api.smallest.ai/waves/v1/tts 。",
+      "url": "https://docs.smallest.ai/overview/administration/api-keys"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Smallest.ai",
+      "action_url": "https://www.smallest.ai/pricing"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "tts",
+    "stt",
+    "voice"
+  ],
+  "barriers": [],
+  "category": "providers",
+  "collected_at": "2026-11-22T00:24:27+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "未注册该平台；本轮自动化不能代填登录或保存新密码。需你在 app.smallest.ai 注册并创建 API Key。官方未写清是否必须绑卡。",
+    "at": "2026-11-22T00:24:27+08:00"
+  }
+}

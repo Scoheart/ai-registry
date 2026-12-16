@@ -1,0 +1,71 @@
+{
+  "id": "openrouter-stealth-crouton-alpha-free-20261107",
+  "title": "OpenRouter：隐身模型 Crouton Alpha 限时 $0（1M 多模态上下文）",
+  "model": "stealth/crouton-alpha",
+  "type": "限时",
+  "deadline": "2026-11-11T04:37:00+08:00",
+  "url": "https://x.com/okeyccronald/status/2118869736800874674",
+  "summary": "OpenRouter 于 11/3 上架隐身模型 stealth/crouton-alpha。受免费模型速率限制；结束日以 OpenRouter 定价页变为非 $0 为准（社区估约 11/11）；OpenRouter 于 11/3 上架隐身模型 stealth/crouton-alpha：输入/输出均 $0，1M 上下文，支持文本/图/音/视频与工具调用；社区据 OpenCode 一周窗估算约用到 11/11，以 OpenRouter 页面为准。无需绑卡。隐身期提供方匿名，提示词/回复可能被提供方保留但不用于训练。截止北京时间 2026-11-11 04:37。",
+  "source": "X @okeyccronald + openrouter.ai/stealth/crouton-alpha",
+  "collected_at": "2026-11-07T17:45:05+08:00",
+  "expired": true,
+  "providers": [
+    {
+      "name": "OpenRouter",
+      "action_url": "https://openrouter.ai/"
+    },
+    {
+      "name": "创建 API Key",
+      "action_url": "https://openrouter.ai/keys"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Crouton Alpha",
+      "action_url": "https://openrouter.ai/stealth/crouton-alpha"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "platform": "OpenRouter",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "打开 OpenRouter 登录页。一个账号可以调用当前所有 :free 或标价 $0 的端点，不必按模型重复注册",
+      "url": "https://openrouter.ai/sign-in"
+    },
+    {
+      "step": "登录或注册",
+      "detail": "打开登录页后，优先点「Continue with Google / 使用 Google 登录」。没有谷歌按钮时，再用邮箱注册（推荐 Gmail），然后到邮箱查收验证邮件或验证码。不要勾选不必要的营销订阅。遇到手机验证、绑卡、实名或人机验证且无法继续时，请自行在该页完成，不要寻找绕过方法。OpenRouter 支持 Google、GitHub 和邮箱登录",
+      "url": "https://openrouter.ai/sign-in"
+    },
+    {
+      "step": "创建 API Key",
+      "detail": "登录后打开 Keys 页面，创建一把 API Key。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里。Base URL 一般为 https://openrouter.ai/api/v1",
+      "url": "https://openrouter.ai/keys"
+    },
+    {
+      "step": "确认免费模型",
+      "detail": "在免费模型合集或模型页确认该模型仍标为 :free 或 $0。未充值时，社区与条目里常见的免费档限制大约是每天 50 次请求、每分钟 20 次。累计充值约 $10 后可能提升。名单会变",
+      "url": "https://openrouter.ai/collections/free-models"
+    },
+    {
+      "step": "调用隐身模型",
+      "detail": "请求时把 model 设为 stealth/crouton-alpha。条目写明输入/输出均为 $0，约 1M 多模态上下文。隐身期提供方匿名",
+      "note": "限时优惠，社区估计约到 2026-11-11 04:37（北京时间）。以定价页不再为 $0 为准。非常紧"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "用环境变量里的 Key 调一次目标模型。若返回正常内容或明确的限流错误（而不是 401/模型不存在），说明账号和 Key 可用。免费名单变化很快，失败时先回模型页看是否还是 $0"
+    }
+  ],
+  "claim_steps": [
+    "打开 openrouter.ai 注册账号 → Keys 页创建 API Key（需登录，一般）→ 请求 model=stealth/crouton-alpha，base https://openrouter.ai/api/v1。"
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "doubao-desktop-newuser-30day-trial-checkin-8800-20261112",
+  "title": "豆包电脑版：新用户首次登录领 30 天免费体验套餐，所有用户每日签到领额度（30 天累计 8800）",
+  "platform": "豆包",
+  "product": "豆包电脑版 / 豆包工作电脑版",
+  "model": "豆包（除 Pro 模型外）",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://www.ithome.com/1/020/224.htm",
+  "source": "IT之家《豆包再次面向用户推出免费额度活动》（10/30）、每经 AI 快讯（10/31）、豆包官方下载页；据 X 上的报道（@jhl880617 11/12 00:22 北京）",
+  "summary": "字节跳动的豆包在电脑端推出免费额度活动：首次登录豆包电脑版或豆包工作电脑版的新用户，可直接领取 30 天免费体验套餐，每个账号限领一次，额度可用于除生成视频、Pro 模型以外的所有能力。所有新老用户每日签到可得 200 额度，周一翻倍，累计签到 30 天可得 8800 额度，超过一个月标准套餐（约 8400）；做整理文档、操作浏览器、做表格等体验任务还能另领额度。赠送额度有效期 30 天，优先于付费额度消耗。豆包工作是可在本地电脑上写文档、做表格、做 PPT、操作浏览器的桌面 AI 助手。门槛：需下载 Windows / macOS 桌面客户端并登录豆包账号（国内手机号）；活动为限时，未公布截止日期。",
+  "claim_steps": [
+    "从豆包官网下载豆包电脑版或豆包工作电脑版并安装",
+    "首次登录自动领取 30 天免费体验套餐，在订阅页查看是否生效",
+    "每天点左下角签到弹窗，或点头像在侧边栏选「免费用豆包」签到领 200 额度",
+    "完成体验任务后手动点领取额外额度"
+  ],
+  "claim_guide": [
+    {
+      "step": "下载客户端",
+      "detail": "打开豆包下载页，下载豆包电脑版或豆包工作电脑版并安装",
+      "url": "https://www.doubao.com/download",
+      "note": "只有电脑版有新用户 30 天套餐"
+    },
+    {
+      "step": "首次登录领套餐",
+      "detail": "用手机号登录，新用户首次登录即领 30 天免费体验套餐；到订阅页确认权益已生效",
+      "url": "https://www.doubao.com/download",
+      "note": "每个账号限领一次，不含生视频和 Pro 模型"
+    },
+    {
+      "step": "每日签到",
+      "detail": "点左下角签到弹窗，或点头像在侧边栏选「免费用豆包」，每天签到领 200 额度，周一翻倍",
+      "url": "https://www.ithome.com/1/020/224.htm",
+      "note": "累计 30 天最高 8800 额度"
+    },
+    {
+      "step": "做任务领额度",
+      "detail": "在活动页完成整理文档、操作浏览器、做表格等体验任务，再点「去领取」",
+      "url": "https://www.ithome.com/1/020/224.htm",
+      "note": "赠送额度 30 天有效"
+    }
+  ],
+  "providers": [],
+  "agents": [
+    {
+      "name": "豆包电脑版",
+      "action_url": "https://www.doubao.com/download"
+    }
+  ],
+  "models": [
+    {
+      "name": "豆包",
+      "action_url": "https://www.doubao.com/download"
+    }
+  ],
+  "scenes": [
+    "office",
+    "agent",
+    "chat"
+  ],
+  "barriers": [
+    "need_client",
+    "need_phone",
+    "new_user_only",
+    "cn_account"
+  ],
+  "category": "agents",
+  "collected_at": "2026-11-12T04:35:00+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "需在本机安装豆包桌面客户端并用国内手机号登录，云端浏览器无法代领",
+    "at": "2026-11-12 04:35 北京"
+  }
+}

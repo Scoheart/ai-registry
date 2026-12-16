@@ -1,0 +1,55 @@
+{
+  "id": "fish-audio-s21-pro-free-20261009",
+  "title": "Fish Audio：s2.1-pro-free 免费 TTS API（公平使用，官方定价仍为 $0）",
+  "model": "s2.1-pro-free",
+  "type": "限时",
+  "deadline": null,
+  "url": "https://x.com/Tao_Builds/status/2108369592829739167",
+  "summary": "Fish Audio 官方此前将 s2.1-pro-free 标为 $0/百万 UTF-8 字节的免费 TTS 模型，需账号和 API Key，公开定价文档的按量付费（$0 月费）档并发上限为 5，受公平使用政策约束，无 SLA、TTFA 或 DPA 保证。2026-12-03 核验官方 Changelog（2026-12-02）：s3-pro-free 已取代 s2.1-pro-free；旧模型 ID 的请求仍会路由到新免费档并保持免费。建议改用新模型 ID，详见同期新条目。年经常性收入超过 100 万美元的产品应先联系 Fish Audio 确认免费商用资格。地区资格以官方为准。",
+  "source": "原线索：X @Tao_Builds；2026-11-12 复核 Fish Audio 官方免费 API 公告、模型目录、定价及限流文档",
+  "collected_at": "2026-10-09T20:56:59+08:00",
+  "expired": false,
+  "source_post_id": "2108369592829739167",
+  "providers": [
+    {
+      "name": "Fish Audio",
+      "action_url": "https://fish.audio/"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "s2.1-pro-free",
+      "action_url": "https://docs.fish.audio/developer-guide/models-pricing/models-overview"
+    }
+  ],
+  "scenes": [
+    "chat"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "platform": "Fish Audio",
+  "claim_guide": [
+    {
+      "step": "核对免费窗口",
+      "detail": "官方公告目前写明免费至 2026-11-30，未标具体时刻与时区。调用前再次检查是否延期或改价。",
+      "url": "https://fish.audio/blog/s2-1-pro-free-api/"
+    },
+    {
+      "step": "确认账号与模型",
+      "detail": "需 Fish Audio 账号和 API Key；官方称不需绑卡或预存额度。仅 s2.1-pro-free 为本条免费模型，不要误用 s2.1-pro、Drama 3 或 ASR 付费端点。",
+      "url": "https://docs.fish.audio/developer-guide/models-pricing/models-overview"
+    },
+    {
+      "step": "核对限流与使用范围",
+      "detail": "Starter 档为 5 个并发请求；公平使用不等于无限并发。免费 API 无 SLA、TTFA 或 DPA 保证，商业使用及数据政策请先读官方说明。",
+      "url": "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits"
+    }
+  ],
+  "updated_at": "2026-12-03T09:25:00+08:00",
+  "official_url": "https://fish.audio/blog/s2-1-pro-free-api/",
+  "last_verified_at": "2026-12-03T09:25:00+08:00",
+  "update_source": "https://docs.fish.audio/developer-guide/getting-started/changelog",
+  "update_note": "2026-12-03 核验官方 Changelog（2026-12-02）：s3-pro-free 取代 s2.1-pro-free；仍发送 model: s2.1-pro-free 的请求会路由到 s3-pro-free 并保持免费。模型总览已改推 s3-pro-free。本条不标完全不可调用。"
+}

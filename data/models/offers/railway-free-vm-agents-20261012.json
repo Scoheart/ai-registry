@@ -1,0 +1,59 @@
+{
+  "id": "railway-free-vm-agents-20261012",
+  "title": "Railway：免注册免费 VM + 内置编码 Agent 与 AI 额度（ssh railway.new）",
+  "model": null,
+  "type": "额度",
+  "deadline": null,
+  "url": "https://x.com/hiwise_aigc/status/2109547944152289659",
+  "summary": "Railway 提供免账号免绑卡试用：终端执行 ssh railway.new 约 1.4 秒得到 2 核 2G Linux VM，预装 Railway Agent、Claude Code、Codex、OpenCode、Cursor CLI、Grok、pi 等，并附带起步 AI 预算。免费构建窗口约 60 分钟，之后 24 小时内可认领保留，否则自动删除；每 IP 每日约 3 台、共享 AI 预算有限。适合一次性沙盒/原型，不当长期服务器。条件：需本机 SSH 密钥；高峰可能暂时关闭匿名试用。免注册免费 VM（约 60 分钟构建）+ 预装编码 Agent 与共享 AI 预算。",
+  "source": "hiwise_aigc",
+  "collected_at": "2026-10-12T15:45:39+08:00",
+  "expired": false,
+  "source_post_id": "2109547944152289659",
+  "product": "Railway Free VM",
+  "providers": [
+    {
+      "name": "Railway Free VM",
+      "action_url": "https://railway.com/free-vm"
+    }
+  ],
+  "agents": [
+    {
+      "name": "OpenCode",
+      "action_url": "https://opencode.ai/"
+    }
+  ],
+  "models": [],
+  "scenes": [
+    "coding"
+  ],
+  "barriers": [
+    "zero_signup",
+    "need_client"
+  ],
+  "platform": "Railway",
+  "claim_guide": [
+    {
+      "step": "打开官方站点或下载页",
+      "detail": "这一条主要在客户端、IDE 或插件内领取，而不是只在网页开 Key。可用的官方入口包括：Railway Free VM：https://railway.com/free-vm",
+      "url": "https://railway.com/free-vm"
+    },
+    {
+      "step": "安装应用",
+      "detail": "只从官方站点或条目给出的官方地址安装，避免第三方改装包。安装后打开应用"
+    },
+    {
+      "step": "在应用内登录",
+      "detail": "打开登录或注册页，优先点「Continue with Google / 使用 Google 登录」。没有谷歌按钮时，再用邮箱注册（推荐 Gmail），然后到邮箱查收验证邮件或验证码。不要勾选不必要的营销订阅。遇到手机验证、绑卡、实名或人机验证且无法继续时，请自行在该页完成，不要寻找绕过方法",
+      "url": "https://railway.com/free-vm"
+    },
+    {
+      "step": "领取或启用免费额度",
+      "detail": "主要在客户端、IDE 或插件里领取，不只是网页开一个 Key。免注册免费 VM（约 60 分钟构建）+ 预装编码 Agent 与共享 AI 预算。认领需注册"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "在应用内对目标模型发一条短消息，或查看用量页出现了免费额度/次数，即表示领取成功。若完全没有 API Key 入口，就不必强行去找"
+    }
+  ]
+}

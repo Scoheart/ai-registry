@@ -1,0 +1,59 @@
+{
+  "id": "experiential-labs-gemini-4-argon-free-20261014",
+  "title": "Experiential Labs：Gemini 4 Argon 限时免费额度（第三方 OpenAI 兼容网关，需验证手机号）",
+  "model": "Gemini 4 Argon（gemini-4-argon）",
+  "type": "限时",
+  "deadline": null,
+  "url": "https://x.com/devloperhs/status/2110119516466487648",
+  "summary": "第三方 AI 网关 Experiential Labs 的模型页把 Gemini 4 Argon 标为 Free。注册并验证手机号后在控制台创建 API Key，用 OpenAI 兼容接口 https://api.experientiallabs.ai/v1、模型 id gemini-4-argon 调用，可接入 Codex、Claude Code、OpenCode 等 harness。超出按 $2 输入 / $10 输出每百万 token；第三方 AI 网关 Experiential Labs 的模型页把 Gemini 4 Argon 标为 Free：符合条件的账号可获得免费额度（页面原文 Free allowance available to eligible accounts，需先核对资格）；页面列出上下文约 1.05M、最大输出 33K，免费额度用完后按 $2/$10 每百万 token 计费；注意：官方 Gemini API 目前只开放付费层；这是第三方转发网关，请求会经过其服务器。截止：符合条件账号的免费额度（需验证手机号），额度与截止未公布，X 上多条同文推广帖疑似营销活动，截止时间未公布。",
+  "source": "X @devloperhs 等（多条推广帖）+ Experiential Labs 模型页",
+  "collected_at": "2026-10-14T08:52:00+08:00",
+  "expired": false,
+  "source_post_id": "2110119516466487648",
+  "product": "Experiential Labs 网关 · Gemini 4 Argon",
+  "providers": [
+    {
+      "name": "Experiential Labs（创建 API Key）",
+      "action_url": "https://platform.experientiallabs.ai/api-keys"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Gemini 4 Argon（Experiential 模型页）",
+      "action_url": "https://platform.experientiallabs.ai/models/gemini-4-argon"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "platform": "Experiential Labs",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "打开该平台的官网、控制台或文档中给出的注册页。可用的官方入口包括：Experiential Labs（创建 API Key）：https://platform.experientiallabs.ai/api-keys。注册/登录入口：https://platform.experientiallabs.ai/",
+      "url": "https://platform.experientiallabs.ai/api-keys"
+    },
+    {
+      "step": "登录或注册",
+      "detail": "该平台通常需要手机号接收短信验证码才能注册或继续。若同时提供 Google 登录，可先试谷歌。仍要验证手机时，请自行在页面完成，不要寻找绕过方法",
+      "url": "https://platform.experientiallabs.ai/api-keys"
+    },
+    {
+      "step": "领取额度或创建 API Key",
+      "detail": "超出按 $2 输入 / $10 输出每百万 token。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+    },
+    {
+      "step": "建议的密钥设置",
+      "detail": "能设过期时间就选大约一周，能设额度上限就设较低上限。若页面只有「永久」或没有限额选项，按实际界面创建，并尽快把密钥放到安全的地方，而不是聊天记录里"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "回到控制台查看免费额度、余额、模型列表或订单/密钥列表，确认对应项目已经出现。如果是 API，把密钥放到环境变量里，按官方文档发一条最小请求。能正常返回即表示领取成功"
+    }
+  ]
+}

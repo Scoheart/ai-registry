@@ -1,0 +1,80 @@
+{
+  "id": "decuff-abliterated-api-free-1m-tokens-20261027",
+  "title": "decuff 无审查开源模型 API：Google/手机登录每月送 100 万 tokens",
+  "model": "decuffed-flash（Qwen3.8 27B abliterated）/ decuffed-flagship（DeepSeek V4.1 Flash abliterated）",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://x.com/decuffai/status/2114077560867115191",
+  "summary": "新上线的 decuff 提供去拒答（abliterated）版开源权重模型的 OpenAI/Anthropic 兼容 API，可接 Claude Code、Codex。只用匿名账号则为 Flash 每月 50 万 tokens 试用）；免费额度限 20 次/分钟、每天最多 20 万 tokens、单次输出 4096 tokens，容量用完即止；每个账号先送免费试用；用 Google 或手机号登录每月额外送 100 万免费 tokens；官网定价页与文档已核实。无需绑卡。",
+  "source": "X @decuffai；转述 @guxiaochun888；官网 https://decuff.ai/models 与 https://decuff.ai/docs",
+  "collected_at": "2026-10-27T09:45:00+08:00",
+  "expired": false,
+  "source_post_id": "2114077560867115191",
+  "post_time_bj": "2026-10-25T03:32:00+08:00",
+  "product": "decuff",
+  "providers": [
+    {
+      "name": "decuff 账号/API Key",
+      "action_url": "https://decuff.ai/account"
+    },
+    {
+      "name": "decuff 定价页",
+      "action_url": "https://decuff.ai/models"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "decuff 文档",
+      "action_url": "https://decuff.ai/docs"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "coding"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "platform": "decuff",
+  "claim_guide": [
+    {
+      "step": "打开账号页",
+      "detail": "打开 decuff 的账号/密钥页面",
+      "url": "https://decuff.ai/account"
+    },
+    {
+      "step": "注册或登录",
+      "detail": "条目写明：用 Google 或手机号登录，每月可得 100 万免费 tokens（任意在线模型）。若只用匿名/邮箱，则为 Flash 每月 50 万试用。无需绑卡。2026-11-10 实测：当时 Google 登录不可用，改用邮箱注册成功，并获得每月 50 万免费 token（重置日当时显示为 11/30）。若你打开时谷歌按钮可用，优先用 Google 以尝试 100 万档",
+      "note": "实测谷歌登录可能不可用。邮箱注册为 50 万/月，Google 或手机登录条目称为 100 万/月"
+    },
+    {
+      "step": "创建 API Key",
+      "detail": "进入 API keys 创建密钥。条目写明密钥以 dc_sk_ 开头。2026-11-10 实测：密钥不能设置过期时间。当时账户余额为 $0，因此不会花到真钱。创建后如页面提供恢复码，请一并自行保存。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里",
+      "note": "实测 Key 不能设过期"
+    },
+    {
+      "step": "配置调用",
+      "detail": "Base URL 填 https://api.decuff.ai/v1，模型按控制台或文档填写（条目提到 decuffed-flash）"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "在账号页确认每月免费 token 余额与重置时间，再发一条最小请求"
+    },
+    {
+      "step": "注意事项",
+      "detail": "这是去拒答（abliterated）模型的托管 API，请自行遵守当地法律法规和网站条款。不要把密钥或恢复码发到公开场合。也可对照定价页核对当前档位",
+      "url": "https://decuff.ai/models"
+    }
+  ],
+  "auto_claim": {
+    "status": "success",
+    "note": "已用邮箱注册，每月 50 万免费 token，key 无过期，余额 $0",
+    "at": "2026-11-10"
+  },
+  "claim_steps": [
+    "打开 decuff.ai/account，用 Google 或手机号登录（可得每月 100 万免费 tokens，任意在线模型可用",
+    "接口地址 https://api.decuff.ai/v1",
+    "进 API keys 创建 dc_sk_ 开头的 Key，base URL 填，模型 decuffed-flash"
+  ]
+}

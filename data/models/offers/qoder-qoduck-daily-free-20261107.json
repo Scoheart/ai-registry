@@ -1,0 +1,64 @@
+{
+  "id": "qoder-qoduck-daily-free-20261107",
+  "title": "Qoder 国际版：匿名模型 Qoduck 个人用户每日免费额度（11/7 起，结束日待官宣）",
+  "model": "Qoduck（stealth）",
+  "type": "限时",
+  "deadline": "2026-11-11T10:00:00+08:00",
+  "url": "https://x.com/alibaba_cloud/status/2118992047613080032",
+  "summary": "阿里云官号确认：Qoder 国际版上线匿名模型 Qoduck，自 2026-11-07 起个人用户每天有免费额度，额度内 0.0× Credits（含最高思考强度）。Teams/Enterprise 不可）→ 下载并更新桌面端到最新版 → 模型列表选 Qoduck，无需兑换码；每日免费次数有限（付费用户更多），用完可次日重置或按 0.5× 扣 Credits；高峰可能排队；活动结束日待官方提前公告；Teams/Enterprise 不可见，IDE/插件/CLI 暂不支持。",
+  "source": "X @alibaba_cloud + docs.qoder.com/events/qoduck-free",
+  "collected_at": "2026-11-07T17:45:05+08:00",
+  "expired": true,
+  "providers": [],
+  "agents": [
+    {
+      "name": "Qoder 下载",
+      "action_url": "https://qoder.com/download"
+    },
+    {
+      "name": "Qoduck 活动说明",
+      "action_url": "https://docs.qoder.com/events/qoduck-free"
+    }
+  ],
+  "models": [
+    {
+      "name": "Qoduck",
+      "action_url": "https://docs.qoder.com/events/qoduck-free"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_client"
+  ],
+  "platform": "Qoder",
+  "claim_guide": [
+    {
+      "step": "打开官方站点或下载页",
+      "detail": "这一条主要在客户端、IDE 或插件内领取，而不是只在网页开 Key。可用的官方入口包括：注册/登录入口：https://qoder.com/",
+      "url": "https://qoder.com/"
+    },
+    {
+      "step": "安装应用",
+      "detail": "只从官方站点或条目给出的官方地址安装，避免第三方改装包。安装后打开应用"
+    },
+    {
+      "step": "在应用内登录",
+      "detail": "需要先安装对应的客户端、插件或 IDE。安装后在应用内登录：若有 Google 登录请优先使用，否则按应用支持的 GitHub / 邮箱方式登录",
+      "url": "https://qoder.com/"
+    },
+    {
+      "step": "领取或启用免费额度",
+      "detail": "主要在客户端、IDE 或插件里领取，不只是网页开一个 Key。必须用 Qoder 桌面客户端领取/使用，无法只在网页完成后台申请。如何领取：打开 qoder.com 注册/登录国际版个人账号（Free/Pro Trial/Lite/Pro/Pro+/Ultra 均可。Teams/Enterprise 不可）→ 下载并更新桌面端到最新版 → 模型列表选 Qoduck，无需兑换码。每日免费次数有限（付费用户更多），用完可次日重置或按 0.5× 扣 Credits。高峰可能排队。活动结束日待官方提前公告"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "在应用内对目标模型发一条短消息，或查看用量页出现了免费额度/次数，即表示领取成功。若完全没有 API Key 入口，就不必强行去找"
+    }
+  ],
+  "claim_steps": [
+    "打开 qoder.com 注册/登录国际版个人账号（Free/Pro Trial/Lite/Pro/Pro+/Ultra 均可"
+  ]
+}

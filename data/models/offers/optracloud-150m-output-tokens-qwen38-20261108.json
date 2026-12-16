@@ -1,0 +1,81 @@
+{
+  "id": "optracloud-150m-output-tokens-qwen38-20261108",
+  "title": "OptraCloud：新账号免绑卡送 1.5 亿输出 Token（Qwen3.8-27B / optra-coder）",
+  "model": "optra-coder（Qwen3.8-27B；别名 qwen3-coder、qwen3-coder-30b）",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://x.com/0xFaysalAI/status/2119387957799055564",
+  "summary": "印度自建推理商 OptraCloud 官网确认，可通过 OpenAI/Anthropic 兼容接口调用自托管的 Qwen3.8-27B（模型 ID optra-coder）。新账号赠送 1.5 亿输出 Token，只扣输出、输入不计入额度；模型 optra-coder（别名 qwen3-coder、qwen3-coder-30b）。限额：每人限领一次（靠手机号防重复领取）；免费档约 60 token/秒，共享档单次最多 128K；额度用完邀请双方再各得 1.5 亿（对方实际生成满 10 万 Token 后）。门槛：无需绑卡，无试用倒计时；当前注册页可选 Google 登录或手机号验证码，没有单独邮箱验证项；邀请码须在注册前填入。截止：官网未公布截止日期。",
+  "source": "X @0xFaysalAI；官网 https://optracloud.com/free.html 、注册页 https://optracloud.com/portal/join 、文档 https://optracloud.com/docs.html 与 /v1/models 核实",
+  "collected_at": "2026-11-08T19:42:00+08:00",
+  "expired": false,
+  "providers": [
+    {
+      "name": "OptraCloud 领取",
+      "action_url": "https://optracloud.com/portal/join"
+    },
+    {
+      "name": "OptraCloud 文档",
+      "action_url": "https://optracloud.com/docs.html"
+    },
+    {
+      "name": "OptraCloud API Keys",
+      "action_url": "https://optracloud.com/portal/apikeys"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "optra-coder（Qwen3.8-27B）",
+      "action_url": "https://api.optracloud.com/v1/models"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "platform": "OptraCloud",
+  "claim_guide": [
+    {
+      "step": "打开领取页",
+      "detail": "打开 OptraCloud 注册/领取页。也可先阅读活动说明页",
+      "url": "https://optracloud.com/portal/join"
+    },
+    {
+      "step": "选择登录方式",
+      "detail": "注册页可选 Google 登录或手机号加验证码，条目写明没有单独的邮箱验证项。优先试 Google。若有朋友邀请码，必须在注册前填入",
+      "url": "https://optracloud.com/portal/join"
+    },
+    {
+      "step": "完成手机验证",
+      "detail": "2026-11-10 23:48（北京时间）实测：谷歌账号可以选好，但发放 token 之前仍要验证手机号，未完成验证就无法继续。请自行在页面填写手机号并接收验证码，不要寻找绕过方法",
+      "note": "发 token 前要手机号验证。每人一次"
+    },
+    {
+      "step": "创建 API Key",
+      "detail": "通过后打开 API Keys 页创建密钥。条目写明密钥以 sk-optra- 开头，只显示一次。OpenAI 兼容 base 为 https://api.optracloud.com/v1，Anthropic 兼容 base 为 https://api.optracloud.com。模型填 optra-coder（条目称 /v1/models 已核实，别名可能有 qwen3-coder 等，以当时模型列表为准）",
+      "url": "https://optracloud.com/portal/apikeys"
+    },
+    {
+      "step": "确认赠送额度",
+      "detail": "条目写明新账号免绑卡送 1.5 亿输出 Token，输入不扣额度。官网称没有试用倒计时。额度用完可通过邀请：对方实际生成满 10 万 Token 后双方再各得 1.5 亿（以官网规则为准）"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "在控制台看到赠送的输出 Token 余额，并用环境变量中的 Key 成功调用 optra-coder，即领取完成"
+    }
+  ],
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "发放 token 前需要手机号验证",
+    "at": "2026-11-10T23:48+08:00"
+  },
+  "claim_steps": [
+    "打开 https://optracloud.com/portal/join 注册（也可先看活动页 https://optracloud.com/free.html）",
+    "通过后到 https://optracloud.com/portal/apikeys 创建 API Key（sk-optra-…，只显示一次）",
+    "OpenAI 兼容 base 填 https://api.optracloud.com/v1，Anthropic 兼容 base 填 https://api.optracloud.com，模型填 optra-coder（/v1/models 已核实）"
+  ]
+}

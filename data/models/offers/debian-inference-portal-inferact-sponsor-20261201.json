@@ -1,0 +1,81 @@
+{
+  "id": "debian-inference-portal-inferact-sponsor-20261201",
+  "title": "Debian Inference Portal：Inferact 成为第二赞助方，DD/DM 可免配额调用三款模型",
+  "platform": "Debian Inference Portal",
+  "product": "Debian Inference Portal",
+  "model": "inferact/Kimi-K3.1、inferact/MiniMax-M3.1-Flash、inferact/deepseek-v4.1-flash-1017",
+  "type": "赞助托管推理",
+  "deadline": null,
+  "url": "https://inference.debian.net",
+  "source": "Debian 官方邮件列表 debian-devel-announce（Lucas Nussbaum，2026-12-01 20:14 UTC / 北京 2026-12-02 04:14，https://lists.debian.org/debian-devel-announce/2026/12/msg00000.html）；门户 https://inference.debian.net 与文档 https://inference.debian.net/doc（本轮 2026-12-02 15:40 北京核验）",
+  "summary": "据 Debian 官方开发者公告并经门户与文档核验：Debian Inference Portal 新增第二赞助方 Inferact，向 Debian Developers 和 Debian Maintainers 提供 Kimi K3.1、MiniMax M3.1 Flash、DeepSeek V4.1 Flash 的托管推理。官方写这些 Inferact 模型没有月度配额、只有限速，且不消耗门户的每周预算；用途限于有益于 Debian 项目的工作。Inferact 为美国公司，官方称 API 提供零数据保留（不保留输入输出，只留查询统计）。仅上述两类 Debian 身份可用，须用 Salsa 账号登录。未公布这三款模型的截止日期，名单可能调整。门户里另有 Scaleway 赞助模型，走每周预算，不是本条重点。",
+  "claim_steps": [
+    "打开 https://inference.debian.net 与 https://inference.debian.net/doc，确认仍仅限 Debian Developers / Debian Maintainers，且 Inferact 模型仍在名单中",
+    "若你具备 DD 或 DM 身份，点击 Login，用本人 Salsa 账号登录；不具备该身份则不要申请或冒用",
+    "在控制台创建 API key（官方写密钥只显示一次）",
+    "把客户端指向 https://inference.debian.net/v1，模型名使用 inferact/Kimi-K3.1、inferact/MiniMax-M3.1-Flash 或 inferact/deepseek-v4.1-flash-1017；也可用 /v1/models 查看当前名单"
+  ],
+  "claim_guide": [
+    {
+      "step": "阅读官方公告和文档",
+      "detail": "确认准入仍是 Debian Developers / Debian Maintainers，以及 Inferact 模型仍写免月度配额、不消耗每周预算。",
+      "url": "https://inference.debian.net/doc",
+      "note": "公告：https://lists.debian.org/debian-devel-announce/2026/12/msg00000.html"
+    },
+    {
+      "step": "用 Salsa 登录",
+      "detail": "打开门户右上角 Login，使用本人 Salsa 账号。只有 DD 或 DM 会被授予访问权限，不要冒用他人身份。",
+      "url": "https://inference.debian.net"
+    },
+    {
+      "step": "创建 API key",
+      "detail": "在登录后的控制台创建 key，并只复制一次显示的密钥。不要把密钥写到聊天或网页。"
+    },
+    {
+      "step": "配置兼容接口",
+      "detail": "Base URL 为 https://inference.debian.net/v1。Inferact 模型 ID：inferact/Kimi-K3.1、inferact/MiniMax-M3.1-Flash、inferact/deepseek-v4.1-flash-1017。可用 /v1/models 核对最新名单。",
+      "url": "https://inference.debian.net/doc"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Debian Inference Portal",
+      "action_url": "https://inference.debian.net"
+    },
+    {
+      "name": "文档",
+      "action_url": "https://inference.debian.net/doc"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "inferact/Kimi-K3.1",
+      "action_url": "https://inference.debian.net/doc"
+    },
+    {
+      "name": "inferact/MiniMax-M3.1-Flash",
+      "action_url": "https://inference.debian.net/doc"
+    },
+    {
+      "name": "inferact/deepseek-v4.1-flash-1017",
+      "action_url": "https://inference.debian.net/doc"
+    }
+  ],
+  "scenes": [
+    "api",
+    "coding"
+  ],
+  "barriers": [
+    "need_eligibility",
+    "need_signup"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "仅限 Debian Developers / Debian Maintainers，须用本人 Salsa 账号登录。本轮不能代填登录，未代申请或建 key。",
+    "at": "2026-12-02T15:40:00+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T15:40:00+08:00"
+}

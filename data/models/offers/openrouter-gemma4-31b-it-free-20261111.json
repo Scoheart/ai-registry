@@ -1,0 +1,63 @@
+{
+  "id": "openrouter-gemma4-31b-it-free-20261111",
+  "title": "OpenRouter：Google Gemma 4 31B IT 免费上架（google/gemma-4-31b-it:free）",
+  "deadline": "",
+  "url": "https://openrouter.ai/google/gemma-4-31b-it:free",
+  "summary": "据 OpenRouter 官方模型列表核实，google/gemma-4-31b-it:free。模型 ID google/gemma-4-31b-it:free；输入/输出均为 $0；与已有的 Eden AI 官方免费端点是不同调用渠道；这是 Gemma 4 31B 稠密多模态指令版，上下文 262K。限额：按 OpenRouter 免费模型通用限额。门槛：OpenRouter 账号 + API key，无需绑卡。官方未公布。",
+  "claim_steps": [
+    "登录 https://openrouter.ai 并在 Keys 页创建 API key",
+    "调用时 model 填 google/gemma-4-31b-it:free",
+    "OpenAI 兼容 base_url：https://openrouter.ai/api/v1",
+    "模型页 https://openrouter.ai/google/gemma-4-31b-it:free"
+  ],
+  "collected_at": "2026-11-11T00:40:00+08:00",
+  "expired": false,
+  "auto_claim": null,
+  "platform": "OpenRouter",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "打开 OpenRouter 对应模型页或控制台。免费模型用带 :free 后缀的模型 ID。Keys 页：https://openrouter.ai/keys",
+      "url": "https://openrouter.ai/keys"
+    },
+    {
+      "step": "登录或注册",
+      "detail": "打开 https://openrouter.ai 登录已有账号。没有账号时优先用 Google 登录。否则用邮箱注册并完成验证。不要勾选不必要的营销订阅。遇到手机验证、绑卡、人机验证且无法继续时，请自行在该页完成，不要寻找绕过方法",
+      "url": "https://openrouter.ai"
+    },
+    {
+      "step": "创建 API Key",
+      "detail": "进入 https://openrouter.ai/keys 创建 Key。若提供额度上限或预算，设一个较低上限。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里。免费 :free 模型一般无需绑卡",
+      "url": "https://openrouter.ai/keys"
+    },
+    {
+      "step": "调用模型",
+      "detail": "调用时 model 填 google/gemma-4-31b-it:free。Gemma 4 31B Instruct 是约 30.7B 的稠密多模态模型，支持文本和图像输入、可配置思考模式与函数调用，上下文 262,144，最大输出约 32,768。这与已收录的 Eden AI 官方 $0 端点是不同渠道，可并行使用",
+      "url": "https://openrouter.ai/google/gemma-4-31b-it:free"
+    }
+  ],
+  "model": "Google Gemma 4 31B IT (google/gemma-4-31b-it:free)",
+  "type": "API",
+  "source": "openrouter.ai/api/v1/models",
+  "product": "google/gemma-4-31b-it:free",
+  "providers": [
+    {
+      "name": "OpenRouter",
+      "action_url": "https://openrouter.ai/keys"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Gemma 4 31B IT (free)",
+      "action_url": "https://openrouter.ai/google/gemma-4-31b-it:free"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "multimodal"
+  ],
+  "barriers": [
+    "need_key"
+  ]
+}

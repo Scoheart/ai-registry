@@ -1,0 +1,68 @@
+{
+  "id": "ahanow-signup-100k-credits-20261126",
+  "title": "AhaNow：新用户注册送 1,500 credits（已从 100,000 下调；$0 免费档；是否免卡与截止未写清）",
+  "platform": "AhaNow",
+  "product": "AhaNow Free",
+  "model": null,
+  "type": "应用免费档",
+  "deadline": null,
+  "url": "https://app.ahanow.ai/",
+  "source": "AhaNow 官方 app 页与定价页（本轮核验）",
+  "summary": "本轮核验 AhaNow 官网首页文案已由 “New here? Sign up and get 100,000 free credits” 改为 “New here? Sign up and get 1,500 free credits”，页面数据 welcomeCredits 同步由 100000 改为 1500；定价页字段一致。这是面向视频/音频生成应用的注册赠额，不是开放的模型 API，并标不可商用、含水印。官网仍未写出这 1,500 积分的书面截止时间，也未写清是否必须绑定信用卡。页顶倒计时属于 Personal 50% OFF 付费折扣，不要和注册赠额混为一谈。不要为验证免费档去开通付费计划。若注册时要求绑卡或付费请停止。",
+  "claim_steps": [
+    "打开 https://app.ahanow.ai/ 或 https://ahanow.ai/pricing，确认注册赠额文案仍在",
+    "在 app 页选择 Sign up / Sign in 注册或登录；若要求绑定支付方式或开通付费档，立即停止",
+    "登录后查看 credits 余额；不要把页顶 Personal 50% OFF 倒计时当成赠额截止"
+  ],
+  "claim_guide": [
+    {
+      "step": "查看官方文案",
+      "detail": "打开 app 页，确认仍有 “Sign up and get 100,000 free credits”。也可对照定价页的 Free 档。",
+      "url": "https://app.ahanow.ai/"
+    },
+    {
+      "step": "打开定价页",
+      "detail": "核对免费档与付费档的区别。页顶限时折扣是 Personal 付费档促销，不是注册赠额的截止。",
+      "url": "https://ahanow.ai/pricing"
+    },
+    {
+      "step": "注册或登录",
+      "detail": "在 https://app.ahanow.ai/ 使用 Sign up / Sign in。若出现绑卡、Stripe 付款或必须升级付费档，立即停止。",
+      "url": "https://app.ahanow.ai/",
+      "note": "官网未写死是否免信用卡。"
+    },
+    {
+      "step": "确认余额",
+      "detail": "登录后在产品里查看 100,000 credits 是否到账。该赠额不结转（rolloverMonths=0），官方未写书面过期日。"
+    },
+    {
+      "step": "使用限制",
+      "detail": "按官方说明，免费档成片可能含水印且不可商用。不要用付费模型或付费档去验证免费赠额。"
+    }
+  ],
+  "providers": [],
+  "agents": [
+    {
+      "name": "AhaNow",
+      "action_url": "https://app.ahanow.ai/"
+    }
+  ],
+  "models": [],
+  "scenes": [
+    "video",
+    "audio"
+  ],
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "agents",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官网赠额已从 100,000 下调为 1,500 credits，且仍未写清是否必须绑卡或书面截止。本轮未代为注册。请本人打开 https://app.ahanow.ai/ 查看当前文案后再决定；若要求绑卡或开通付费档请停止。",
+    "at": "2026-11-28T00:25:01+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-11-26T00:27:20+08:00",
+  "updated_at": "2026-11-28T00:25:01+08:00",
+  "last_verified_at": "2026-11-28T00:25:01+08:00"
+}

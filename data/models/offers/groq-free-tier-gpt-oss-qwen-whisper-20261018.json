@@ -1,0 +1,68 @@
+{
+  "id": "groq-free-tier-gpt-oss-qwen-whisper-20261018",
+  "title": "Groq 免费层：gpt-oss-120b / Qwen3.8-27B / Whisper 免费调用，速度极快",
+  "model": "openai/gpt-oss-120b、openai/gpt-oss-20b、qwen/qwen3.8-27b、whisper-large-v3(-turbo)",
+  "type": "API",
+  "deadline": null,
+  "url": "https://x.com/hodu382759/status/2111755643308966194",
+  "summary": "Groq 云推理有长期 Free tier，注册拿 API Key 即可免费调用，不用绑卡。帖子夸它延迟极低、适合跑开源模型。升级 Developer 层才需绑定付款方式；官方限速页显示 gpt-oss-120b、gpt-oss-20b、qwen3.8-27b 每个模型约 30 RPM、每天 1K 次请求、每分钟 8K / 每天 200K token，另有 Whisper 语音转写；想要更高额度可升级按量付费的 Developer 层。限额：Free tier 长期免费，按模型限速（如 gpt-oss-120b：30 RPM / 1K RPD / 8K TPM / 200K TPD）。",
+  "source": "x @hodu382759；Groq 官方文档 console.groq.com/docs/rate-limits、billing-faqs",
+  "collected_at": "2026-10-18T18:45:00+08:00",
+  "expired": false,
+  "source_post_id": "2111755643308966194",
+  "product": "GroqCloud",
+  "post_time_bj": "2026-10-18T17:45:54+08:00",
+  "providers": [
+    {
+      "name": "Groq",
+      "action_url": "https://console.groq.com/keys"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Groq 免费层限速表",
+      "action_url": "https://console.groq.com/docs/rate-limits"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "coding"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "platform": "Groq",
+  "claim_guide": [
+    {
+      "step": "打开控制台",
+      "detail": "打开 GroqCloud 控制台。免费层可调用条目中提到的 gpt-oss-120b、Qwen3.8-27B、Whisper 等，有按模型限速",
+      "url": "https://console.groq.com/"
+    },
+    {
+      "step": "登录或注册",
+      "detail": "支持 Google、GitHub、SSO 或邮箱。优先用 Google 登录",
+      "url": "https://console.groq.com/"
+    },
+    {
+      "step": "进入 API Keys",
+      "detail": "登录后在左上角下拉框选好项目（密钥属于当前项目），再点顶部导航的「API Keys」",
+      "url": "https://console.groq.com/keys"
+    },
+    {
+      "step": "创建密钥并设置过期",
+      "detail": "点「Create API Key」，填写 Display Name，在 Expiration 里选择过期时间后点「Submit」。建议选 7 天。2026-11-10 实测：界面提供约 7 天过期选项，但没有按 Key 设置额度上限的开关。密钥只显示一次，点 Copy 后自行保存",
+      "url": "https://console.groq.com/keys",
+      "note": "无按 Key 额度上限。不要把密钥发到公开场合"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "在密钥列表能看到刚创建的 Key。把密钥放到环境变量 GROQ_API_KEY，按官方 Quickstart 发一条最小请求，能返回内容即成功。也可在控制台查看用量"
+    }
+  ],
+  "auto_claim": {
+    "status": "success",
+    "note": "已注册并创建 API key，有效期 7 天至 11/17，无按 key 额度上限",
+    "at": "2026-11-10"
+  }
+}

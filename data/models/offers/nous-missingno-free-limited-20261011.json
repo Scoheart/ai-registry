@@ -1,0 +1,72 @@
+{
+  "id": "nous-missingno-free-limited-20261011",
+  "title": "Nous Research MISSINGNO：Nous Portal 限时免费（Hermes Agent 可直接用）",
+  "model": "MISSINGNO",
+  "type": "限时",
+  "deadline": null,
+  "url": "https://x.com/NousResearch/status/2109012611555840069",
+  "summary": "Nous Research 官方宣布神秘编码/Agent 推理模型 MISSINGNO（宝可梦乱码梗）限时在 Nous Portal 免费：Portal 模型列表标价 $0.00/1M，面向写代码与 agentic reasoning，主打省 token。Hermes Agent /model stealth/missingno；社区指引：Hermes 中 hermes setup --portal 登录后执行 /model stealth/missingno（可加 --global）；约 262K 上下文并支持工具调用；条件：需 Nous Portal 账号；经 Hermes Agent 或 Portal 免费档调用。官方未公布截止日。",
+  "source": "NousResearch",
+  "collected_at": "2026-10-11T04:49:01+08:00",
+  "expired": false,
+  "source_post_id": "2109012611555840069",
+  "product": "Nous Research MISSINGNO (stealth/missingno)",
+  "providers": [
+    {
+      "name": "Nous Portal",
+      "action_url": "https://portal.nousresearch.com/"
+    }
+  ],
+  "agents": [
+    {
+      "name": "Hermes Agent",
+      "action_url": "https://hermes-agent.nousresearch.com/"
+    }
+  ],
+  "models": [
+    {
+      "name": "MISSINGNO",
+      "action_url": "https://portal.nousresearch.com/"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key",
+    "need_client"
+  ],
+  "platform": "Nous Portal",
+  "claim_guide": [
+    {
+      "step": "打开 Portal",
+      "detail": "打开 Nous Portal。免费档可以免绑卡使用页面上标为 FREE / $0 的模型",
+      "url": "https://portal.nousresearch.com"
+    },
+    {
+      "step": "登录或注册",
+      "detail": "按页面注册或登录免费账号。有 Google 登录时优先使用，否则用邮箱",
+      "url": "https://portal.nousresearch.com"
+    },
+    {
+      "step": "在网页中选用免费模型",
+      "detail": "打开模型列表 https://portal.nousresearch.com/models，只挑选仍标 FREE 或 $0 的模型。2026-11-10 实测：免费模型在网页上能看到也能在 Portal 界面里用。但免费档账户余额为 $0 时，不能创建 API Key。想走 API 需先自行充值，未充值请只用网页或 Hermes Agent",
+      "url": "https://portal.nousresearch.com/models",
+      "note": "免费档余额 $0 时不能建 API Key。免费模型仅网页（及 Hermes）可用"
+    },
+    {
+      "step": "选用 MISSINGNO",
+      "detail": "在 Portal 或 Hermes Agent 中选用 stealth/missingno。社区指引：Hermes 中执行 hermes setup --portal 登录后，再用 /model stealth/missingno"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "在 Portal 对话里对所选 :Free 模型发一条短消息，能正常回复即成功。不要因为建不了 Key 就反复刷新账单。免费档本来就可能没有 API 权限"
+    }
+  ],
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "账户余额为 $0，无法创建 API key；免费模型只能在网页使用",
+    "at": "2026-11-10"
+  }
+}

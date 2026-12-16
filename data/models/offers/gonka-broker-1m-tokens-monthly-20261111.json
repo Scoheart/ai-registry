@@ -1,0 +1,61 @@
+{
+  "id": "gonka-broker-1m-tokens-monthly-20261111",
+  "title": "Gonka Broker：每月至少 100 万 Token 免费档（需短信验证手机号）",
+  "deadline": "",
+  "url": "https://gonkabroker.com/free-llm-api/",
+  "summary": "据 Gonka Broker 官网与官方账单文档核实，每个账号可获每月免费额度：至少 100 万 tokens（按最贵模型计价，更便宜模型数量更多），每个日历月 1 日续发，未用完不结转，无需信用卡。免费档需用真实手机号接收短信验证，不接受 VoIP/座机；OpenAI 兼容地址为。限额：每月至少 100 万 tokens（精确数量以控制台为准），每月 1 日续发、未用过期，免费优先消耗，免费-only 会限速。门槛：邮箱或 Google 注册，无需绑卡，但免费档必须验证真实手机号（一号一份）。官方未公布截止时间。",
+  "claim_steps": [
+    "打开 https://gonkabroker.com/free-llm-api/ 用邮箱或 Google 注册",
+    "按官方说明用真实手机号完成短信验证以开通免费档",
+    "创建 gnk-prx- API key，base_url 填 https://proxy.gonkabroker.com/v1",
+    "在控制台查看当月免费余额；每月 1 日续发，未用完不结转"
+  ],
+  "collected_at": "2026-11-11T00:40:00+08:00",
+  "expired": false,
+  "auto_claim": null,
+  "platform": "Gonka Broker",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "打开官方免费档说明 https://gonkabroker.com/free-llm-api/，并阅读账单文档中的免费档细则 https://docs.gonkabroker.com/guides/billing-and-deposits/",
+      "url": "https://gonkabroker.com/free-llm-api/"
+    },
+    {
+      "step": "注册账号",
+      "detail": "可用邮箱或 Google 注册，营销页写明创建账号和 API Key 无需信用卡。先完成注册，不要主动去绑卡或充值",
+      "url": "https://gonkabroker.com/free-llm-api/"
+    },
+    {
+      "step": "完成手机号验证以开通免费档",
+      "detail": "官方账单文档写明：免费档绑定已验证的真实手机号，需通过一次性短信验证码确认（首次登录、免费档横幅或 Settings → Free Tier）。一个号码只能对应一份免费档。不接受 VoIP 和座机。请在官方页面自行完成短信验证，不要寻找绕过方法。验证通过后会立即发放当月额度，之后在每个日历月 1 日续发"
+    },
+    {
+      "step": "创建 API Key 并调用",
+      "detail": "在控制台创建 gnk-prx- 前缀的 API Key，自行妥善保存。OpenAI 兼容 base_url 为 https://proxy.gonkabroker.com/v1。也可把 Anthropic SDK / Claude Code 指向 https://proxy.gonkabroker.com（官方说明提供的是开源模型的 Anthropic 兼容协议，不是 Claude 本身）。模型 ID 以控制台或 GET /v1/models 为准，文档示例曾用 MiniMaxAI/MiniMax-M2.7"
+    }
+  ],
+  "model": "目录内任意模型（发放量以控制台为准）",
+  "type": "API",
+  "source": "https://gonkabroker.com/free-llm-api/ ；https://docs.gonkabroker.com/guides/billing-and-deposits/",
+  "product": "Gonka Broker monthly free tier",
+  "providers": [
+    {
+      "name": "Gonka Broker 免费档说明",
+      "action_url": "https://gonkabroker.com/free-llm-api/"
+    },
+    {
+      "name": "Billing 文档",
+      "action_url": "https://docs.gonkabroker.com/guides/billing-and-deposits/"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "chat",
+    "coding"
+  ],
+  "barriers": [
+    "need_key",
+    "need_phone"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "fal-seedance-25-new-account-5-free-videos-20261126",
+  "title": "fal Seedance 2.5：产品页已不再展示「新账号最多 5 条免费视频」细则（11/25 指南仍写 web app 可免费生成）",
+  "platform": "fal",
+  "product": "Seedance 2.5 新账号免费视频",
+  "model": "Seedance 2.5",
+  "type": "新用户免费",
+  "deadline": null,
+  "url": "https://fal.ai/seedance-2.5",
+  "source": "fal.ai Seedance 2.5 产品页本轮核验",
+  "summary": "fal Seedance 2.5 产品页本轮仍不再展示「新账号最多 5 条免费视频」细则。11/25 指南仍写 web app 可免费生成，但本轮页顶已改成订阅向宣传 “Up to 250 free videos when you subscribe”。这是订阅宣传，不是原新账号活动恢复，也未核到 250 条的完整条款、是否必须付费订阅或绑卡。不要为这条去开订阅。未见结束声明，暂不把原条目改成已过期，但也不能再按「新账号必送 5 条」来领。",
+  "claim_steps": [
+    "打开 https://fal.ai/seedance-2.5 确认「New fal accounts get up to 5 free Seedance 2.5 videos」文案仍在",
+    "若还没有创建不超过 7 天的 fal 账号，在官网注册或登录；若要求添加支付方式，先停在已登录状态，不要为核验绑卡",
+    "进入 Seedance 2.5 的 playground、sandbox 或 fal Agent 使用登录赠送的 2 条免费视频（10 秒 / 480p）",
+    "不要走 Workflows 或 API 来使用免费条数；也不要添加支付方式去解锁另外 3 条"
+  ],
+  "claim_guide": [
+    {
+      "step": "阅读官方活动说明",
+      "detail": "确认仍是近 7 天新账号、登录 2 条、添加支付方式核验再 3 条，且仅限 playground / sandbox / Agent。",
+      "url": "https://fal.ai/seedance-2.5"
+    },
+    {
+      "step": "注册或登录",
+      "detail": "使用创建不超过 7 天的 fal 账号登录。若没有新账号再注册。若注册过程要求立刻添加支付方式，可以先尝试只完成登录；不要为了后 3 条去绑卡。",
+      "note": "后 3 条必须添加支付方式，不要自动领取。"
+    },
+    {
+      "step": "在网页里生成",
+      "detail": "打开 Seedance 2.5 playground，或 fal sandbox / fal Agent，使用登录赠送的 2 条免费视频。",
+      "url": "https://fal.ai/seedance-2.5"
+    },
+    {
+      "step": "避开按量入口",
+      "detail": "不要在 Workflows 或 API（例如 queue.fal.run / fal.subscribe）上使用这些免费条数。API 请求一律计费。"
+    }
+  ],
+  "providers": [
+    {
+      "name": "fal Seedance 2.5",
+      "action_url": "https://fal.ai/seedance-2.5"
+    }
+  ],
+  "agents": [
+    {
+      "name": "fal Agent",
+      "action_url": "https://fal.ai/seedance-2.5"
+    }
+  ],
+  "models": [
+    {
+      "name": "Seedance 2.5",
+      "action_url": "https://fal.ai/seedance-2.5"
+    }
+  ],
+  "scenes": [
+    "video"
+  ],
+  "barriers": [
+    "need_signup",
+    "new_account"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "产品页本轮已不再展示 5 条免费视频细则；11/25 指南仍写 web app 可免费生成。后 3 条先前须加支付方式，本轮未登录代领，也不要为领取去绑卡。",
+    "at": "2026-11-30T21:28:10+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-11-27T00:30:57+08:00",
+  "updated_at": "2026-11-28T00:25:01+08:00",
+  "last_verified_at": "2026-11-28T00:25:01+08:00"
+}

@@ -1,0 +1,75 @@
+{
+  "id": "openrouter-ling-32-flash-free-2weeks-20261115",
+  "title": "OpenRouter：蚂蚁百灵 Ling 3.2 Flash 免费线路上线（inclusionai/ling-3.2-flash:free，据报约两周）",
+  "platform": "OpenRouter",
+  "product": "OpenRouter",
+  "model": "inclusionai/ling-3.2-flash:free",
+  "type": "限免",
+  "deadline": "2026-11-28T00:08:30+08:00",
+  "url": "https://openrouter.ai/inclusionai/ling-3.2-flash:free",
+  "source": "OpenRouter 模型接口与模型页（2026-11-15 00:05 北京核对，标 Free，上线日期 11/13）；据 X 上的报道（OpenRouter 模型上新账号 @ModelsOnOR，帖子 2121324171099799604，2026-11-13 19:27 UTC）称免费两周",
+  "summary": "据 OpenRouter 官方 API 本轮核验（2026-11-28 00:08 北京）：免费线路 inclusionai/ling-3.2-flash:free 已从主列表移除，其 /endpoints 返回空数组，仅剩付费 inclusionai/ling-3.2-flash（约 $0.30 / $0.90 / $0.06 per 1M tokens）。模型 HTML 页仍可能标 Price Free，与 API 不一致，以 API 为准。该免费线路的退出早于原先按「约两周」估计的 2026-11-28T03:27+08。这与蚂蚁百灵官方平台 Ling-3.2-flash 免费期（仍至北京时间 2026-11-28 10:00）不是同一条线路。",
+  "claim_steps": [
+    "登录 OpenRouter，在 Keys 页面创建或使用已有 API Key（建议设低额度上限）",
+    "打开模型页确认 inclusionai/ling-3.2-flash:free 仍标 Free",
+    "用 OpenAI 兼容的 chat completions 调用，模型名填 inclusionai/ling-3.2-flash:free"
+  ],
+  "claim_guide": [
+    {
+      "step": "登录 OpenRouter",
+      "detail": "用已有账号登录 OpenRouter，没有就用 Google 账号注册",
+      "url": "https://openrouter.ai/",
+      "note": "已有账号无需重新注册"
+    },
+    {
+      "step": "创建或使用 API Key",
+      "detail": "进入 Keys 页面创建 Key，并给 Key 设一个很低的额度上限；已有 Key 也可直接用",
+      "url": "https://openrouter.ai/settings/keys",
+      "note": ""
+    },
+    {
+      "step": "确认免费线路仍在",
+      "detail": "打开 Ling 3.2 Flash (free) 模型页，确认价格仍显示 Free",
+      "url": "https://openrouter.ai/inclusionai/ling-3.2-flash:free",
+      "note": "据报约免费两周，结束日为推算"
+    },
+    {
+      "step": "调用模型",
+      "detail": "在任意 OpenAI 兼容客户端里选 OpenRouter，模型名填 inclusionai/ling-3.2-flash:free",
+      "url": "https://openrouter.ai/inclusionai/ling-3.2-flash:free",
+      "note": "免费线路有每分钟和每日次数限制"
+    }
+  ],
+  "providers": [
+    {
+      "name": "OpenRouter",
+      "action_url": "https://openrouter.ai/settings/keys"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "inclusionai/ling-3.2-flash:free",
+      "action_url": "https://openrouter.ai/inclusionai/ling-3.2-flash:free"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "coding",
+    "vision"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-15T00:15:00+08:00",
+  "expired": true,
+  "auto_claim": {
+    "status": "success",
+    "note": "你已有 OpenRouter 账号和 key，不用新领，现有 key 直接把模型名换成 inclusionai/ling-3.2-flash:free 即可。",
+    "at": "2026-11-15T00:15:00+08:00"
+  },
+  "expired_at": "2026-11-28T00:25:01+08:00",
+  "expired_reason": "2026-11-28 00:08 北京核验：OpenRouter 主列表已无 inclusionai/ling-3.2-flash:free，且 /endpoints 为空，仅剩付费 inclusionai/ling-3.2-flash（约 $0.30/$0.90/$0.06 per 1M tokens）。残留 HTML 仍可能标 Price Free，以 API 为准。早于原估计的 2026-11-28T03:27+08。与蚂蚁官方平台免费期（至 11/28 10:00 北京）不是同一条。",
+  "last_verified_at": "2026-11-28T00:25:01+08:00"
+}

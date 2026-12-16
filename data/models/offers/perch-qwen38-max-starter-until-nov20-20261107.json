@@ -1,0 +1,85 @@
+{
+  "id": "perch-qwen38-max-starter-until-nov20-20261107",
+  "title": "Perch AI Starter：Qwen 3.8 Max 限时免费至 11/20 美东中午",
+  "model": "Qwen 3.8 Max（另含 Laguna S 2.1 / DeepSeek V4.1 Flash / GLM 5.3 Flash）",
+  "type": "限时",
+  "deadline": "2026-11-21T01:00:00+08:00",
+  "url": "https://x.com/anya_yfa7/status/2119007163159138502",
+  "summary": "Perch 官方文档：免费 Starter（免绑卡，每月约 20000 PT≈$20）自 10/25 起将 Qwen 3.8 Max 纳入可选模型，至 2026-11-20 美东中午（北京约 11/21 01:00）。Desktop/Web 模型选择器选 Qwen 3.8 Max，或 CLI 执行 /model qwen-3.8-max；用量计入每月约 20000 PT；Pro/Ultra 另有 DeepSeek V4.1 Flash 周末不限量（付费档，不计入本卡）；用量计入 Starter 月额度；同期 Starter 阵容还有 Laguna S 2.1、DeepSeek V4.1 Flash、GLM 5.3 Flash；非公开 API。截止：美东 11/20 12:00，到期移出 Starter，北京时间 2026-11-21 01:00。",
+  "source": "X @anya_yfa7；官方 docs perchai.app/docs/plans/model-promotions 与 Starter/Models",
+  "collected_at": "2026-11-07T20:45:00+08:00",
+  "expired": true,
+  "source_post_id": "2119007163159138502",
+  "providers": [
+    {
+      "name": "Perch AI",
+      "action_url": "https://perchai.app"
+    },
+    {
+      "name": "Perch Model promotions",
+      "action_url": "https://www.perchai.app/docs/plans/model-promotions"
+    },
+    {
+      "name": "Perch Starter",
+      "action_url": "https://www.perchai.app/docs/plans/starter"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Qwen 3.8 Max",
+      "action_url": "https://www.perchai.app/docs/concepts/models"
+    },
+    {
+      "name": "DeepSeek V4.1 Flash",
+      "action_url": "https://www.perchai.app/docs/concepts/models"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat",
+    "image"
+  ],
+  "barriers": [
+    "need_client"
+  ],
+  "platform": "Perch AI",
+  "claim_guide": [
+    {
+      "step": "打开官网",
+      "detail": "打开 Perch AI 官网或定价页。免费档是 Starter，免绑卡，每月约 20,000 PT（条目写约合 $20），月初重置。没有公开 API Key，只能在 Web / Desktop / CLI 里用",
+      "url": "https://www.perchai.app/"
+    },
+    {
+      "step": "注册并开通 Starter",
+      "detail": "注册账号（优先 Google，其次邮箱）。2026-11-10 实测：可以开通免费 Starter 档，每月 20,000 PT 约 $20 额度，且没有 API key",
+      "url": "https://www.perchai.app/pricing"
+    },
+    {
+      "step": "注意数据计划",
+      "detail": "条目写明免费档默认可用于去标识化训练，需在设置中关闭。2026-11-10 实测时，Starter 数据计划默认开着，设置里没有找到关闭开关。请你打开设置再找一遍。若仍没有开关，使用时按默认条款自行判断是否继续",
+      "note": "默认可能开启数据计划。实测未必找得到关闭开关"
+    },
+    {
+      "step": "在应用内选用模型",
+      "detail": "在 Desktop/Web 的模型选择器里挑选目标模型，或在 CLI 里用官方命令（例如条目写的 /model qwen-3.8-max）切换。用量会计入每月 PT"
+    },
+    {
+      "step": "确认 Qwen 3.8 Max 限时窗口",
+      "detail": "官方文档曾写 Qwen 3.8 Max 纳入 Starter，至 2026-11-20 美东中午（约北京时间 2026-11-21 01:00），到期后会移出 Starter。请以 https://www.perchai.app/docs/plans/model-promotions 当前文本为准",
+      "url": "https://www.perchai.app/docs/plans/model-promotions"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "登录后在模型选择器里能看到免费模型，发一条短消息且扣除的是 Starter PT（而不是要求升级），即表示开通成功"
+    }
+  ],
+  "auto_claim": {
+    "status": "success",
+    "note": "已激活 Starter 免费档，该档没有 API key",
+    "at": "2026-11-10"
+  },
+  "claim_steps": [
+    "打开 https://perchai.app 注册 Starter。"
+  ]
+}

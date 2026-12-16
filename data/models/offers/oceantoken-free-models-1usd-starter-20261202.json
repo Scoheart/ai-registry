@@ -1,0 +1,70 @@
+{
+  "id": "oceantoken-free-models-1usd-starter-20261202",
+  "title": "OceanToken：官方 :free 模型可在 $0 余额调用，个人账号另送 $1 起步额度（免绑卡）",
+  "platform": "OceanToken",
+  "product": "OceanToken API",
+  "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free / nvidia/nemotron-3-embed-1b:free 等官方 :free 模型（以目录为准）",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://docs.oceantoken.ai/get-started/add-credits",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验官方文档 https://docs.oceantoken.ai/get-started/add-credits 、快速开始 https://docs.oceantoken.ai/get-started/first-request 、模型目录 https://docs.oceantoken.ai/models 与 https://oceantoken.ai/models 、限速页 https://docs.oceantoken.ai/limits 、完整文档 https://docs.oceantoken.ai/llms-full.txt 与官网 https://oceantoken.ai/ 。官方写 Models whose ID ends in :free cost nothing and work even at a $0 balance；IDs ending in :free are free, rate-limited versions；文档与营销目录本轮确认的 :free id 为 nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free 与 nvidia/nemotron-3-embed-1b:free，标价 Free · rate-limited，完整清单以官方目录为准，不要自行给付费 id 加 :free。另：Personal accounts usually start with $1 of starter credit, valid for 14 days and given once per person, with no card needed；官网 FAQ 写 $1 when you sign up with a common email (Gmail, Outlook, …) or Google/GitHub, no card。组织账号没有这 $1。官方写邮箱活动赠额在充值前不能用来解锁 :free，与 $0 余额仍可调用 :free 不是同一回事。付费模型在余额为 0 时返回 402。base URL 为 https://api.oceantoken.ai/v1 。账本此前没有 OceanToken 条目。这是聚合网关的免费模型伞型，不要拆成几乎相同的单模型行。不要为调用 :free 或领取这 $1 去充值；官网另写首次充值加 10%，那是付费动作，不是这条免费档的条件。",
+  "summary": "OceanToken 是官方提供的托管聚合网关，OpenAI 兼容，可直接调用，不必自行部署。官方文档本轮核验：模型 id 以 :free 结尾的为免费、限速版本，计价为 $0，即使账户余额为 0 也可以调用。本轮官方目录确认的 :free 模型包括 nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free（文本）与 nvidia/nemotron-3-embed-1b:free（嵌入）；调用前请从 https://oceantoken.ai/models 或文档目录复制当前 id，不要给付费模型名自行加 :free。base URL 为 https://api.oceantoken.ai/v1 ，聊天走 /v1/chat/completions ，嵌入走 /v1/embeddings 。此外，用 Google、GitHub 或常见个人邮箱（如 Gmail、Outlook、iCloud、Yahoo、Proton）注册的个人账号通常会获得一次性 $1 起步额度，有效期 14 天，官方写不需要信用卡；组织账号没有这笔赠额。这 $1 可试付费模型，但须能覆盖请求的预估费用，用尽或过期后付费模型会 402。不要把首次充值 10% 赠送理解成领取免费档的前提。官方写 :free 吞吐受限且不保证；具体每分钟请求/token 上限按账户在响应头下发，本轮官方未公布一个固定的 :free RPM 数字。官方未为 :free 档公布结束日期。",
+  "free_terms": "入口：https://docs.oceantoken.ai/get-started/add-credits 与 https://app.oceantoken.ai/ui/signup ；注册后在控制台创建 API Key，调用 https://api.oceantoken.ai/v1 ，模型名必须是官方目录中的 :free id（例如 nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free、nvidia/nemotron-3-embed-1b:free）。限额：官方写 :free 模型不收费、限速、吞吐不保证，余额为 $0 仍可调用；符合条件的个人账号另有一次性 $1 起步额度，有效期 14 天。门槛：注册账号；官方写领取 $1 与调用 :free 不需要信用卡。截止：:free 档官方未公布结束日期；$1 起步额度为 14 天。若申请 Key 或调用 :free 时被要求绑卡或先充值，请停止。",
+  "claim_steps": [
+    "打开 https://docs.oceantoken.ai/get-started/add-credits 与 https://oceantoken.ai/models ，确认 :free 模型仍写免费且可在 $0 余额调用，个人账号 $1 起步额度仍写 no card / 14 天",
+    "在 https://app.oceantoken.ai/ui/signup 按官方说明注册（个人账号用 Google、GitHub 或常见个人邮箱才可能拿到 $1），并在控制台创建 API Key。若被要求绑卡或先充值才能调用 :free 模型，立即停止",
+    "从官方目录复制当前 :free 模型 id，调用 https://api.oceantoken.ai/v1/chat/completions 或 /v1/embeddings ，不要给付费模型名自行加 :free",
+    "不要为这条免费档去充值或领取首次充值 10% 奖励。组织账号没有 $1 赠额，但仍可走 :free。官方未写 :free 截止日，目录与改价以官网为准"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方免费说明",
+      "detail": "确认 :free 模型仍是 $0、可在余额为 0 时调用；个人账号 $1 起步额度仍写免绑卡、14 天有效、只发一次。",
+      "url": "https://docs.oceantoken.ai/get-started/add-credits"
+    },
+    {
+      "step": "注册并创建 Key",
+      "detail": "按官网注册并在控制台创建 API Key。不要为调用 :free 或领取 $1 去充值。组织账号没有这 $1。",
+      "url": "https://app.oceantoken.ai/ui/signup"
+    },
+    {
+      "step": "按官方 :free 模型名调用",
+      "detail": "base URL 为 https://api.oceantoken.ai/v1 。模型名从官方目录复制，例如 nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free 或 nvidia/nemotron-3-embed-1b:free。",
+      "url": "https://oceantoken.ai/models"
+    }
+  ],
+  "providers": [
+    {
+      "name": "OceanToken",
+      "action_url": "https://docs.oceantoken.ai/get-started/add-credits"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "action_url": "https://oceantoken.ai/models"
+    },
+    {
+      "name": "nvidia/nemotron-3-embed-1b:free",
+      "action_url": "https://oceantoken.ai/models"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "embedding"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "需要本人在 OceanToken 注册并创建 API Key，本轮不能代注册。官方写调用 :free 与领取个人账号 $1 起步额度免绑卡；若被要求绑卡或自动扣费，请停止。",
+    "at": "2026-12-02T02:42:10+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T02:42:10+08:00"
+}

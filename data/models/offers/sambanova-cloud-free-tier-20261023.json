@@ -1,0 +1,65 @@
+{
+  "id": "sambanova-cloud-free-tier-20261023",
+  "title": "SambaNova Cloud Free Tier：免绑卡，每模型每天 20 次请求 / 20 万 tokens",
+  "model": "DeepSeek-V3.1 / Llama-3.3-70B / gpt-oss-120b 等",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://x.com/hodu382759/status/2113571589279089058",
+  "summary": "社区汇总并经 SambaNova 官方限速文档核实：未绑定支付方式即进入 Free Tier。OpenAI 兼容接口（api.sambanova.ai/v1），适合当 Groq 等限流时的备用。生产模型 DeepSeek-V3.1、Meta-Llama-3.3-70B-Instruct、gpt-oss-120b 以及预览模型 DeepSeek-V3.。限额：每模型约 20 RPM / 20 RPD / 200k TPD，按天重置；生产模型 DeepSeek-V3.1、Meta-Llama-3.3-70B-Instruct、gpt-oss-120b 以及预览模型 DeepSeek-V3.2、gemma-4-31B-it 等，每模型约 20 RPM、20 RPD、200,000 TPD，按天重置。无需绑卡 Free Tier。截止：长期政策无截止。",
+  "source": "X @hodu382759；docs.sambanova.ai rate-limits 已核实",
+  "collected_at": "2026-10-23T18:43:15+08:00",
+  "expired": false,
+  "source_post_id": "2113571589279089058",
+  "post_time_bj": "2026-10-23T18:01:49+08:00",
+  "product": "SambaNova Cloud Free Tier",
+  "providers": [
+    {
+      "name": "SambaNova Cloud",
+      "action_url": "https://cloud.sambanova.ai/"
+    },
+    {
+      "name": "SambaNova 限速文档（Free Tier）",
+      "action_url": "https://docs.sambanova.ai/docs/en/models/rate-limits"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "platform": "SambaNova",
+  "claim_guide": [
+    {
+      "step": "打开控制台",
+      "detail": "打开 SambaNova Cloud",
+      "url": "https://cloud.sambanova.ai/"
+    },
+    {
+      "step": "登录或注册",
+      "detail": "优先用 Google 登录",
+      "url": "https://cloud.sambanova.ai/"
+    },
+    {
+      "step": "注意实际门槛",
+      "detail": "但 2026-11-10 实测：登录后需要填写公司名才能继续，控制台提示要先绑定付款方式、购买额度才能调用，当时看不到可直接使用的免费额度。不要编造公司名凑过去。若页面仍要求公司名或付款方式，请自行决定是否继续",
+      "note": "实测需公司名且未见可用免费额度。与文档中的 Free Tier 描述可能不一致，以控制台实际为准"
+    },
+    {
+      "step": "若账号已显示免费额度，再创建 Key",
+      "detail": "只有在控制台明确出现 Free Tier 或可用额度时，再到 API Keys 页面创建密钥。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里。条目写明接口兼容 OpenAI（api.sambanova.ai/v1）"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "先看账单/额度页是否真有免费剩余，再发最小请求。若仍要先付费，到此停止即可"
+    }
+  ],
+  "auto_claim": {
+    "status": "failed",
+    "note": "注册需填写公司名，且没有免费额度",
+    "at": "2026-11-10"
+  }
+}

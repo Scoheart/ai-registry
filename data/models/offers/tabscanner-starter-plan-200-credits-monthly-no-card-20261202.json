@@ -1,0 +1,78 @@
+{
+  "id": "tabscanner-starter-plan-200-credits-monthly-no-card-20261202",
+  "title": "Tabscanner：官方 Starter 档每月 200 credits，免绑卡（按件额度，不是单价免费）",
+  "platform": "Tabscanner",
+  "product": "Tabscanner Receipt OCR API (Starter plan)",
+  "model": "Tabscanner receipt OCR APIs",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://tabscanner.com/pricing/",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验 Tabscanner 官方定价页 https://tabscanner.com/pricing/ 、官方首页 https://tabscanner.com/ 、官方 API 文档 https://docs.tabscanner.com/ ，以及官方注册页 https://dashboard.tabscanner.com/register 。",
+  "summary": "Tabscanner 官方定价页与首页本轮核验：价格表写 “1 credit = 1 receipt scan. No credit card required for starter plan.” Starter 档标 “integrate and test $0 FREE” 与 “200 credits per month”。同页还写 “Free to use now Start extracting receipt data from day 1. No credit card required for the starter plan.” 首页 FAQ 写 “you can sign up to the free plan (no credit card required)”。官方文档写 “The Starter plan includes free monthly credits, and each processed image uses one credit.” 这是官方托管收据 OCR API：生产基址 https://api.tabscanner.com ，仅 HTTPS；官方示例将图片发到 POST https://api.tabscanner.com/api/2/process （multipart 字段 file），响应里拿到 token 后再轮询 GET https://api.tabscanner.com/api/result/{token} ，直到 JSON body 的 code 为 202；查询剩余额度用 GET https://api.tabscanner.com/api/credit 。鉴权是请求头 apikey，官方写没有其他鉴权方案、也没有 query-string 替代。Starter 每月 200 credits、1 credit 对应一次被接受的扫描，是按件额度，不是按张单价免费。同一 Starter 额度覆盖官方收据 OCR API，不要按地区或 documentType 拆成多条。不要把 Per Credit（官方写 $24 / 300 monthly credits）、Business、Enterprise 或 Pro Service 付费档写成新条。官方写所有接口的 HTTP 状态都是 200，结果看 JSON body 的 code；body code 401 表示 Not enough credit，body code 402 官方明确写 “Token not found”，并写明 “402 means the token was not found, not payment required.” 不要把 body 402 写成付款失败，也不要臆造 HTTP 402/429。官方限速写 “Depend on your plan. Contact support before sending sustained bursts of more than a few requests per second.” 本轮未代注册。",
+  "free_terms": "入口：https://tabscanner.com/pricing/ 。在 https://dashboard.tabscanner.com/register 注册；官方写 No credit card required for starter plan。到 dashboard 的 API details 取出 API key，把 JPG/PNG 收据发到 POST https://api.tabscanner.com/api/2/process ，请求头带 apikey；用返回的 token 轮询 GET https://api.tabscanner.com/api/result/{token} ，查额度用 GET https://api.tabscanner.com/api/credit 。限额：Starter 每月 200 credits，1 credit = 1 次被接受的扫描（官方 codes 200 与 300 扣减；result 与 credit 查询不扣减；被拒绝的 4xx 上传不扣减），按件额度，不是单价免费。官方所有响应 HTTP 均为 200，读 body code；额度用尽时官方 body code 为 401 Not enough credit。不要臆造 HTTP 402/429。若注册或创建 Key 时被要求绑卡或自动续费，请停止。不要为提额去开通 Per Credit / Business / Enterprise / Pro Service 等付费计划，除非你自己决定付费。",
+  "claim_steps": [
+    "打开 https://tabscanner.com/pricing/ 确认仍有 Starter 档：$0 FREE、每月 200 credits，且仍写 No credit card required for starter plan",
+    "在 https://dashboard.tabscanner.com/register 注册；官方写免绑卡。若流程要求绑卡或自动续费，立即停止",
+    "在 dashboard 的 API details 取出 API key，将收据发到 POST https://api.tabscanner.com/api/2/process ，请求头带 apikey，再轮询 GET /api/result/{token}。不要按地区或文档类型拆成多条",
+    "Starter 每月 200 credits，1 credit 对应一次被接受的扫描，按件额度，不是单价免费。官方 HTTP 均为 200，额度用尽时 body code 为 401。不要为提额去开通付费计划，除非你自己决定付费"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方定价页",
+      "detail": "确认 Starter 仍标 $0 FREE、每月 200 credits，且仍写 No credit card required for starter plan。分清与 Per Credit / Business / Enterprise / Pro Service 付费档的区别。",
+      "url": "https://tabscanner.com/pricing/"
+    },
+    {
+      "step": "注册账户",
+      "detail": "官方写 No credit card required for starter plan。若出现绑卡或自动续费，不要继续。",
+      "url": "https://dashboard.tabscanner.com/register"
+    },
+    {
+      "step": "按官方接口调用",
+      "detail": "基址 https://api.tabscanner.com ，仅 HTTPS。官方上传接口为 POST /api/2/process ，请求头 apikey，multipart 字段 file。用 token 轮询 GET /api/result/{token} ，查额度 GET /api/credit 。同一 Starter 额度不要按地区或 documentType 拆条。",
+      "url": "https://docs.tabscanner.com/"
+    },
+    {
+      "step": "注意件数额度与返回码",
+      "detail": "每月 200 credits 按件扣减，不是单价免费。官方所有响应 HTTP 均为 200，读 JSON body 的 code。额度用尽时官方 body code 是 401 Not enough credit；body 402 官方写是 Token not found，不是付款失败。不要臆造 HTTP 402/429。",
+      "url": "https://docs.tabscanner.com/#conventions"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Tabscanner 定价页",
+      "action_url": "https://tabscanner.com/pricing/"
+    },
+    {
+      "name": "Tabscanner 注册",
+      "action_url": "https://dashboard.tabscanner.com/register"
+    },
+    {
+      "name": "Tabscanner API 文档",
+      "action_url": "https://docs.tabscanner.com/"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Tabscanner POST /api/2/process（官方 Starter 档同一额度）",
+      "action_url": "https://docs.tabscanner.com/#process"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方写 Starter 档 $0 FREE、每月 200 credits，且 No credit card required for starter plan；登录/注册需要本人在场，本轮不能代填凭据，也未代注册。这是按件额度，不是单价免费。不要为提额去开通付费计划。",
+    "at": "2026-12-02T08:42:00+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T08:42:00+08:00"
+}

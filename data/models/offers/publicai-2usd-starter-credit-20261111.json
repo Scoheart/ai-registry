@@ -1,0 +1,55 @@
+{
+  "collected_at": "2026-11-11T01:15:00+08:00",
+  "expired": false,
+  "auto_claim": null,
+  "agents": [],
+  "models": [],
+  "deadline": "",
+  "id": "publicai-2usd-starter-credit-20261111",
+  "title": "Public AI（Metagov）：新账号 $2 启动额度，可调用 Apertus / SEA-LION / Olmo 等开源模型",
+  "url": "https://platform.publicai.co/docs",
+  "summary": "据 Public AI Inference Utility 官方开发者文档核实：每个新用户账号会获得 $2 免费启动额度，按目录标明的 Token 价格扣减。注册后到 Account → API Keys 创建密钥；OpenAI 兼容地址为，请求还需带 User-Agent；托管模型包括 Swiss AI Apertus、AI Singapore SEA-LION、Allen AI Olmo 等；文档示例模型为 swiss-ai/apertus-v1.5-8b。限额：新账号 $2 启动额度，用尽后需自行充值钱包。门槛：注册即可（官方要求用户年满 18 岁）。截止：一次性启动额度，无统一日历截止日。",
+  "claim_steps": [
+    "打开 https://platform.publicai.co/docs 按说明注册并登录",
+    "到 Account → API Keys 创建密钥，自行妥善保存",
+    "把客户端 base_url 设为 https://api.publicai.co/v1，并设置 User-Agent，模型例如 swiss-ai/apertus-v1.5-8b",
+    "注意这是一次性 $2 启动额度，用完不会自动扣费，不要主动充值",
+    "base_url https://api.publicai.co/v1，请求需带 User-Agent"
+  ],
+  "platform": "Public AI",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "打开 https://platform.publicai.co/docs 注册登录",
+      "url": "https://platform.publicai.co/docs"
+    },
+    {
+      "step": "创建 Key",
+      "detail": "到 Account 标签的 API Keys 创建密钥，可设置过期时间。请自行保存，不要发到聊天里"
+    },
+    {
+      "step": "调用",
+      "detail": "base_url 为 https://api.publicai.co/v1。官方要求请求带 User-Agent。可用 GET /v1/models 查看目录，示例模型 swiss-ai/apertus-v1.5-8b"
+    },
+    {
+      "step": "额度",
+      "detail": "新账号 $2 启动额度，按模型标价扣减。用尽后需自行给钱包充值，试用阶段不要主动充值"
+    }
+  ],
+  "model": "Apertus / SEA-LION / Olmo 等（以 /v1/models 为准）",
+  "type": "API",
+  "source": "https://platform.publicai.co/docs",
+  "product": "Public AI $2 starter credit",
+  "providers": [
+    {
+      "name": "Public AI 开发者文档",
+      "action_url": "https://platform.publicai.co/docs"
+    }
+  ],
+  "scenes": [
+    "chat"
+  ],
+  "barriers": [
+    "need_key"
+  ]
+}

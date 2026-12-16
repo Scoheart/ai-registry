@@ -1,0 +1,54 @@
+{
+  "id": "dsh-our-free-model-plugin-20261009",
+  "title": "dsh 插件 our-free-model：免 Key 试用 DeepSeek / Kimi 等（需自审源码）",
+  "model": "DeepSeek V4.1 Flash / Kimi K3 等",
+  "type": "API",
+  "deadline": null,
+  "url": "https://x.com/Marco_Ramilli/status/2108470215759536509",
+  "summary": "DeepSeek Harness（dsh）社区插件声称安装后无需登录/API Key 即可调用 DeepSeek V4.1 Flash、Kimi K3 等。宣称 zero_signup；可用性与隐私取决于上游；带 OpenAI 兼容本地转发；上游可能记录提示词，安装前请自审 GitHub 源码与许可，勿传敏感数据。",
+  "source": "Marco_Ramilli",
+  "collected_at": "2026-10-09T17:23:25+08:00",
+  "expired": false,
+  "source_post_id": "2108470215759536509",
+  "product": "dsh-our-free-model",
+  "providers": [],
+  "agents": [
+    {
+      "name": "dsh-our-free-model",
+      "action_url": "https://github.com/Ebony-Vinyl/dsh-our-free-model"
+    }
+  ],
+  "models": [],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_client",
+    "zero_signup"
+  ],
+  "platform": "dsh",
+  "claim_guide": [
+    {
+      "step": "打开官方说明或下载页",
+      "detail": "这是本地软件、开源网关或目录站，通常不会发放可保存的云端 API Key。可用的官方入口包括：注册/登录入口：https://mac.install.guide/terminal/fm-command",
+      "url": "https://mac.install.guide/terminal/fm-command"
+    },
+    {
+      "step": "安装或启用",
+      "detail": "dsh 插件。宣称 zero_signup。可用性与隐私取决于上游"
+    },
+    {
+      "step": "登录或上游密钥（仅当需要时）",
+      "detail": "若工具声明完全免 Key、免注册，就不要额外去注册。若它是聚合网关，需要你自行准备上游平台的已有密钥或本地模型，不要在不可信插件里粘贴重要密钥。安装前尽量审阅开源仓库"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "软件能启动，并且按文档完成一次本地对话或转发请求，即表示可用"
+    },
+    {
+      "step": "注意事项",
+      "detail": "本地工具的效果取决于你的硬件或上游额度"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": "apinex-free-models-3m-daily-20261024",
+  "title": "APInex：免费档模型每天 3M tokens（免绑卡）",
+  "model": "free/gpt-6-luna · free/deepseek-v4.1-flash · free/gemini-3.8-flash 等",
+  "type": "API",
+  "deadline": null,
+  "url": "https://x.com/punchw45k/status/2113867979326926971",
+  "summary": "第三方 OpenAI 兼容聚合站 APInex（apinex.bond）对 free/* 免费档模型提供每账号每天 3M tokens，官网写明免订阅即可用。属第三方代理，勿传敏感数据，免费额度与机型名单可能随时变。免费档模型共享每天 3M tokens；首页列出的免费模型包括 free/gpt-6-luna、free/deepseek-v4.1-flash、free/gemini-3.8-flash；控制台创建 sk-apx… Key。限额：官推曾限时把默认免费 RPM 从 5 提到 15。门槛：注册拿 API Key，无需绑卡。截止：未定。",
+  "source": "X @punchw45k / @Rivonn；官网 apinex.bond；官推 @APInex_ai（RPM 15）",
+  "collected_at": "2026-10-24T13:47:44+08:00",
+  "expired": false,
+  "source_post_id": "2113867979326926971",
+  "post_time_bj": "2026-10-24T13:39:34+08:00",
+  "product": "APInex",
+  "providers": [
+    {
+      "name": "APInex",
+      "action_url": "https://apinex.bond/"
+    },
+    {
+      "name": "APInex 文档",
+      "action_url": "https://apinex.bond/docs"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Models & Pricing",
+      "action_url": "https://apinex.bond/models"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "platform": "APInex",
+  "claim_guide": [
+    {
+      "step": "先阅读风险说明",
+      "detail": "APInex 被规划标记为需谨慎的第三方渠道（例如非常用域名、需先充值才能「免费」调用、或存在灰色中转风险）。是否继续完全由你自己判断。不要在不信任的网站绑定常用银行卡，也不要把其他平台的正式密钥粘贴进去。可用的官方入口包括：APInex：https://apinex.bond/。APInex 文档：https://apinex.bond/docs",
+      "url": "https://apinex.bond/",
+      "note": "第三方中转/需充值渠道，请自行判断风险"
+    },
+    {
+      "step": "若仍决定注册",
+      "detail": "打开登录或注册页，优先点「Continue with Google / 使用 Google 登录」。没有谷歌按钮时，再用邮箱注册（推荐 Gmail），然后到邮箱查收验证邮件或验证码。不要勾选不必要的营销订阅。遇到手机验证、绑卡、实名或人机验证且无法继续时，请自行在该页完成，不要寻找绕过方法。建议使用独立邮箱，不要复用重要账户的密码"
+    },
+    {
+      "step": "看清真正的付费门槛",
+      "detail": "注册前先看清是否仅限新用户、是否要学生认证、是否要绑卡或手机号。能免绑卡就不要主动去绑。营销选项保持不勾选。注册拿 API Key，无需绑卡。免费档模型共享每天 3M tokens"
+    },
+    {
+      "step": "创建密钥（仅在你接受条款后）",
+      "detail": "在其控制台创建 API Key，并只使用该站文档里写明的 Base URL 和模型名。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+    },
+    {
+      "step": "验证与止损",
+      "detail": "即便测试调用成功，也要立刻在账单页确认不会自动扣超出预期的费用。用完或决定不用时，删除密钥并退出登录"
+    }
+  ],
+  "claim_steps": [
+    "模型页 https://api.apinex.bond/v1"
+  ]
+}

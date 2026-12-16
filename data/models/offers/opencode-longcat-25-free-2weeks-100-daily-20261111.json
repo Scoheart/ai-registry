@@ -1,0 +1,64 @@
+{
+  "agents": [
+    {
+      "name": "OpenCode",
+      "action_url": "https://opencode.ai/"
+    }
+  ],
+  "models": [
+    {
+      "name": "OpenCode Zen 模型列表",
+      "action_url": "https://opencode.ai/docs/zen/"
+    }
+  ],
+  "providers": [],
+  "scenes": [
+    "coding"
+  ],
+  "barriers": [
+    "need_client"
+  ],
+  "expired": true,
+  "collected_at": "2026-11-11T02:06:00+08:00",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "仅在 OpenCode 客户端内可用，需本人安装 OpenCode 后选 longcat-2.5-free",
+    "at": "2026-11-11T02:22:00+08:00"
+  },
+  "id": "opencode-longcat-25-free-2weeks-100-daily-20261111",
+  "title": "OpenCode：LongCat 2.5 限免两周（11/9 起，每人每天 100 次请求）",
+  "platform": "OpenCode",
+  "product": "OpenCode Zen",
+  "model": "LongCat 2.5 Free（longcat-2.5-free）",
+  "type": "限时",
+  "deadline": "2026-11-23T23:59:59+08:00",
+  "url": "https://opencode.ai/docs/zen/",
+  "source": "模真真 11/10 报道（截图自 OpenCode 官方 X）；opencode.ai/zen/v1/models 与 models.dev 实测 longcat-2.5-free 成本 0",
+  "summary": "据模真真 11/10 报道（截图来自 OpenCode 官方 X 公告）：OpenCode 从 11/9 晚起限免 LongCat 2.5 两周，每人每天 100 次请求，输入、输出、缓存读取全部免费，1M 上下文、多模态，托管在国内，官方标明零数据留存、不用于训练。免费模型只能在 OpenCode 客户端里用。输入 /models 选 LongCat 2.5 Free（longcat-2.5-free）；仅限 OpenCode 客户端内使用；高峰可能限流；实测 OpenCode Zen 模型列表（opencode.ai/zen/v1/models）里有 longcat-2.5-free，models.dev 注册表成本为 0。截止：两周从 11/9 起算，截止时间按约 11/23 估算，官方未给精确时刻，北京时间 2026-11-23 23:59。",
+  "claim_steps": [
+    "从 https://opencode.ai 安装 OpenCode（如 npm i -g opencode-ai）",
+    "运行 opencode，输入 /models",
+    "在 OpenCode Zen 下选 LongCat 2.5 Free（longcat-2.5-free）",
+    "每天最多 100 次请求；从 11/9 起两周（约 11/23）结束"
+  ],
+  "claim_guide": [
+    {
+      "step": "安装 OpenCode",
+      "detail": "从官网安装 OpenCode 客户端（例如 npm i -g opencode-ai，或以官网安装脚本为准）",
+      "url": "https://opencode.ai/"
+    },
+    {
+      "step": "打开模型列表",
+      "detail": "在终端运行 opencode，进入会话后输入 /models 打开模型选择"
+    },
+    {
+      "step": "选择 LongCat 2.5 Free",
+      "detail": "在 OpenCode Zen 分组里选 LongCat 2.5 Free，模型 ID 为 longcat-2.5-free。实测 Zen 模型接口当前列有此 ID，models.dev 成本为 0",
+      "url": "https://opencode.ai/docs/zen/"
+    },
+    {
+      "step": "注意额度",
+      "detail": "据模真真报道（截图自 OpenCode 官方 X），每人每天 100 次请求，输入、输出、缓存读取全免。两周从 11/9 晚官方公告起算，约到 11/23"
+    }
+  ]
+}

@@ -122,12 +122,14 @@ test('publishes models_url, api_key_url, doc, and icon metadata', () => {
 
 test('source data and public artifacts have separate, canonical locations', () => {
   const files = (path: string) => readdirSync(join(repoRoot, path)).filter(name => !name.startsWith('.')).sort();
-  assert.deepEqual(files('data'), ['mcps', 'models']);
-  assert.deepEqual(files('data/mcps'), ['servers.json']);
-  assert.deepEqual(files('data/models'), ['icons', 'overlay-providers.json']);
-  assert.deepEqual(files('dist'), ['mcps', 'models']);
-  assert.deepEqual(files('dist/mcps'), ['servers.json', 'servers.json.sha256']);
-  assert.deepEqual(files('dist/models'), ['icons', 'icons.sha256', 'model-providers.json', 'model-providers.json.sha256']);
+  assert.deepEqual(files('data'), ['agents', 'mcps', 'models']);
+  assert.deepEqual(files('data/agents'), ['offers']);
+  assert.deepEqual(files('data/mcps'), ['offers', 'servers.json']);
+  assert.deepEqual(files('data/models'), ['icons', 'offers', 'overlay-providers.json']);
+  assert.deepEqual(files('dist'), ['agents', 'mcps', 'models']);
+  assert.deepEqual(files('dist/agents'), ['offers.json', 'offers.json.sha256']);
+  assert.deepEqual(files('dist/mcps'), ['offers.json', 'offers.json.sha256', 'servers.json', 'servers.json.sha256']);
+  assert.deepEqual(files('dist/models'), ['icons', 'icons.sha256', 'model-providers.json', 'model-providers.json.sha256', 'offers.json', 'offers.json.sha256']);
   assert(!files('.').includes('icons'));
   assert(!files('.').includes('overlay-providers.json'));
 });

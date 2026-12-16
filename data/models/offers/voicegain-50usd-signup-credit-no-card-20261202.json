@@ -1,0 +1,77 @@
+{
+  "id": "voicegain-50usd-signup-credit-no-card-20261202",
+  "title": "Voicegain：官方注册赠 $50 平台额度（免绑卡，按量扣费，不是单价免费）",
+  "platform": "Voicegain",
+  "product": "Voicegain Cloud APIs",
+  "model": "Omega / Kappa / Voicegain-Whisper",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://www.voicegain.ai/developers",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验官方开发者/定价页 https://www.voicegain.ai/developers ，以及官方 Python SDK 中的 Voicegain API v1 说明与默认基址。不要把 Cloud 按秒单价、Edge 按端口授权、用量承诺折扣或企业专有云写成新条。官方支持中心本轮 HTTP 403，portal.voicegain.ai 会跳到控制台 SPA。不要采用官方 SDK README 里可能过时的「每月 600 分钟 Free Tier」表述，以当前开发者页的 $50 平台额度为准。本轮未代注册或创建 Key。",
+  "summary": "Voicegain 提供官方托管的语音识别与相关云 API，可直接调用，不必自行部署。官方开发者页写：Sign up free with $50 of credit — no credit card, no demo call.；Create a free account. Email and password, or sign in with Google. No credit card required. You get $50 of platform credit on signup.；定价区标题为 Free to start. Pay only for what you use.；Free 卡片标题为 Free to start，标额为 $50 Credit，并写 Enough to evaluate, build, and ship a real integration — no credit card required，以及 All Cloud APIs included。官方 FAQ：Is there a free tier? Yes — every account starts with $50 of platform credit, no credit card required。额度用尽后按量计费（官方 Cloud $0.00020 / sec，每请求最少 6 秒），这是按量扣费额度，不是单价免费。官方同一套额度覆盖全部 Cloud API，不要按 Speech-to-text、Telephony Bot、Speech Analytics 或 MRCP ASR 拆条。官方模型：Batch 的 Omega、Streaming 的 Kappa、多语的 Voicegain-Whisper（Hosted Whisper-Large-V3 plus Voicegain fine-tunes）。官方开发者控制台为 https://console.voicegain.ai/ （官方 portal.voicegain.ai 现已跳转到此）；营销站另有 https://app.voicegain.ai/（Voicegain Apps），注册与创建 Key 以开发者控制台为准。官方 FAQ 写 Every request uses a bearer token generated from your project-scoped API key in the console。官方 Python SDK 默认基址为 https://api.voicegain.ai/v1 ，示例路径 https://api.voicegain.ai/v1/asr/transcribe/async ，并把该 token 写作 JWT。不要采用同一份 SDK README 里可能过时的「每月 600 分钟 Free Tier」或按分钟单价，以当前开发者页的 $50 平台额度和 Cloud $0.00020 / sec 为准。官方未在本轮可读页面公布用尽时的 HTTP 状态码，不要臆造 402 或 429。本轮未代注册或创建 Key。",
+  "free_terms": "入口：https://www.voicegain.ai/developers 。官方写免绑卡注册即获 $50 平台额度，可用全部 Cloud API。用邮箱密码或 Google 在 https://console.voicegain.ai/ 注册并创建 Key（官方 portal 现已跳转到此控制台）。调用基址以官方 Python SDK 默认为准：https://api.voicegain.ai/v1 ，例如 POST https://api.voicegain.ai/v1/asr/transcribe/async ；官方 FAQ 写使用从控制台项目密钥生成的 bearer token。官方模型名包括 omega、kappa 与 Voicegain-Whisper。这是按量扣费额度，不是单价免费；额度用尽后按官方 Cloud 单价继续计费，不要为继续调用去购买 Edge 授权或签署用量承诺。官方未公布用尽 HTTP 状态码。截止：官方未公布。若注册或创建 Key 时被要求绑卡或付款，请停止。",
+  "claim_steps": [
+    "打开 https://www.voicegain.ai/developers ，确认仍写 Sign up free with $50 of credit、No credit card required，以及 Free to start / All Cloud APIs included",
+    "在 https://console.voicegain.ai/ 用邮箱密码或 Google 注册登录；官方写免绑卡。若流程要求绑卡或付款，立即停止。本轮不能代注册",
+    "在 https://console.voicegain.ai/ 创建 Key，把请求发到官方 SDK 默认基址 https://api.voicegain.ai/v1 （例如 /asr/transcribe/async），使用从控制台项目密钥生成的 bearer token；模型名按官方文档填写 omega、kappa 或 Voicegain-Whisper。不要按单个 API 产品拆成新条，也不要把 Cloud 按秒单价或 Edge 按端口授权写成新条",
+    "官方 $50 是按量扣费额度，不是单价免费。用尽后按官方 Cloud 单价计费。官方未写用尽 HTTP 状态码，也不要臆造。官方未写截止日，改价以开发者页为准"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方开发者与定价说明",
+      "detail": "确认仍写免绑卡注册赠 $50 平台额度，且全部 Cloud API 可用。这是按量扣费额度，不是单价免费。",
+      "url": "https://www.voicegain.ai/developers"
+    },
+    {
+      "step": "注册并创建 Key",
+      "detail": "在 Voicegain Developer Console 用邮箱密码或 Google 注册登录后创建密钥。官方写免绑卡。若出现绑卡或付款，不要继续。",
+      "url": "https://console.voicegain.ai/"
+    },
+    {
+      "step": "按官方接口调用并注意这是按量额度",
+      "detail": "基址以官方 Python SDK 默认为准：https://api.voicegain.ai/v1 。官方 FAQ 写使用从控制台项目密钥生成的 bearer token。额度用尽后按官方 Cloud 单价计费。不要为提限去购买 Edge 授权。官方未公布用尽 HTTP 状态码。不要采用 SDK README 里可能过时的每月 600 分钟 Free Tier。",
+      "url": "https://www.voicegain.ai/developers"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Voicegain 开发者与定价",
+      "action_url": "https://www.voicegain.ai/developers"
+    },
+    {
+      "name": "Voicegain Developer Console",
+      "action_url": "https://console.voicegain.ai/"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Omega",
+      "action_url": "https://www.voicegain.ai/developers"
+    },
+    {
+      "name": "Kappa",
+      "action_url": "https://www.voicegain.ai/developers"
+    },
+    {
+      "name": "Voicegain-Whisper",
+      "action_url": "https://www.voicegain.ai/developers"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方写免绑卡注册后获 $50 平台额度，可在控制台创建密钥并调用全部 Cloud API。这是按量扣费额度，不是单价免费。登录/注册需要本人在场，本轮不能代填凭据，也未代注册。不要为领取或提高该额度去购买付费承诺或 Edge 授权。",
+    "at": "2026-12-02T07:39:00+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T07:39:00+08:00"
+}

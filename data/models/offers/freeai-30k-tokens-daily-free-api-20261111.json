@@ -1,0 +1,80 @@
+{
+  "id": "freeai-30k-tokens-daily-free-api-20261111",
+  "title": "Free.ai：注册确认邮箱后每天 3 万免费 Token，附 OpenAI 兼容 API（每月 1000 次请求）",
+  "platform": "Free.ai",
+  "product": "Free.ai API",
+  "model": "qwen7b 等自托管模型",
+  "type": "API",
+  "deadline": null,
+  "url": "https://free.ai/api",
+  "source": "X @jhl880617（2026-11-11 12:20 北京）；free.ai 首页、定价页、API 文档（2026-11-11 13:25 北京抓取）",
+  "source_post_id": "2120371168779645198",
+  "summary": "据 X 上的报道并经 Free.ai 官网核实，Free.ai 是聚合 400 多个 AI 工具的平台，自己在 GPU 上跑 Qwen、FLUX、Kokoro、Whisper 等开源模型，也转接 GPT、Claude、Gemini 等外部模型。注册并确认邮箱后每天发 30,000 Token 免费额度，24 小时重置，不累积；未注册的匿名用户每天只有 6,000。免费额度可用于聊天、生图、语音、转写等，生成视频每两天限 1 条。免费档的 API 每月 1,000 次请求、每分钟 60 次，免费池主要覆盖自托管模型，调用 GPT、Claude 等外部模型会按 1.5 倍成本折算成 Token，很快耗尽。不用绑卡，官方写明可商用，没有公布截止日期。",
+  "claim_steps": [
+    "打开 free.ai/signup，用 Google、Microsoft 或邮箱注册",
+    "到邮箱点确认链接，解锁每天 30,000 Token",
+    "进入 API 页面生成 sk-free- 开头的 Key",
+    "按 API 文档调用 api.free.ai 的 /v1/chat/，模型选自托管模型（如 qwen7b）最省额度"
+  ],
+  "claim_guide": [
+    {
+      "step": "注册账号",
+      "detail": "打开注册页，选 Continue with Google、Continue with Microsoft，或填邮箱和密码注册",
+      "url": "https://free.ai/signup/",
+      "note": "不需要信用卡"
+    },
+    {
+      "step": "确认邮箱",
+      "detail": "到注册邮箱里点 Free.ai 发来的确认链接，确认后每天 30,000 Token 才会生效",
+      "url": "https://free.ai/signup/",
+      "note": "未确认邮箱只有匿名额度 6,000/天"
+    },
+    {
+      "step": "生成 API Key",
+      "detail": "登录后进入 API 页面，生成 sk-free- 开头的 Key",
+      "url": "https://free.ai/api",
+      "note": "免费档每月 1,000 次 API 请求、每分钟 60 次"
+    },
+    {
+      "step": "调用自托管模型",
+      "detail": "按 API 文档向 api.free.ai 的 /v1/chat/ 发请求，model 填 qwen7b 等自托管模型；生图等接口也在同一文档里",
+      "url": "https://free.ai/api",
+      "note": "外部模型（GPT、Claude 等）按 1.5 倍成本扣 Token，免费额度很快用完"
+    },
+    {
+      "step": "查看额度",
+      "detail": "在定价页可对照每种工具的 Token 消耗，每日免费额度 24 小时重置",
+      "url": "https://free.ai/pricing",
+      "note": ""
+    }
+  ],
+  "providers": [
+    {
+      "name": "Free.ai",
+      "action_url": "https://free.ai/signup/"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Free.ai 自托管模型（Qwen / FLUX / Whisper 等）",
+      "action_url": "https://free.ai/api"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "image",
+    "audio"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-11T13:10:00+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "success",
+    "note": "已用 Google 账号注册并创建 API key（平台不支持设额度上限和过期时间）",
+    "at": "2026-11-11 13:19 北京"
+  }
+}

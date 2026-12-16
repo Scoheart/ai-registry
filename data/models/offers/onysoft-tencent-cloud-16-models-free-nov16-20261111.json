@@ -1,0 +1,81 @@
+{
+  "id": "onysoft-tencent-cloud-16-models-free-nov16-20261111",
+  "title": "Onysoft × 腾讯云：Hy4 / DeepSeek V4 / GLM-5.3 / Kimi K3 / MiniMax M3 等 16 个模型加 :tencent 后缀免费（至 11/16 23:59 UTC+3）",
+  "platform": "Onysoft",
+  "product": "Onysoft API",
+  "model": "tencent/hy4:tencent 等 16 个",
+  "type": "限时",
+  "deadline": "2026-11-17T04:59:00+08:00",
+  "url": "https://api.onysoft.com/blog/onysoft-tencent-cloud-is-ortakligi",
+  "source": "Onysoft 官方博客 api.onysoft.com（2026-11-10）",
+  "summary": "据 Onysoft 官方博客（11/10）：Onysoft 成为腾讯云合作伙伴，腾讯云版本的 Hy、DeepSeek、GLM、Kimi、MiniMax 共 16 个模型 ID 在模型名后加 :tencent 即免费调用，不扣余额，至 2026-11-16 23:59（UTC+3，即北京时间 11/17 04:59）。至 11/16 23:59 UTC+3；端点 兼容），Key 以 sk-ony- 开头；限验证账户（用 Google 或 GitHub 登录，或至少真实充值过一次）；每账号每日有用量上限，单请求 64K 输入 / 16K 输出，仅文本和工具调用；总容量有限，用完当天可能停；请求在腾讯云新加坡区处理。截止北京时间 2026-11-17 04:59。",
+  "claim_steps": [
+    "打开 api.onysoft.com，用 Google 或 GitHub 登录（满足「验证账户」条件）",
+    "在控制台创建 API Key（sk-ony- 开头）",
+    "OpenAI SDK 的 base_url 设为 https://api.onysoft.com/v1",
+    "model 填带 :tencent 后缀的 ID，例如 tencent/hy4:tencent、deepseek/deepseek-v4.1-flash:tencent、z-ai/glm-5.3:tencent、moonshotai/kimi-k3:tencent、minimax/minimax-m3:tencent",
+    "注意每日用量上限、单请求 64K 输入 / 16K 输出",
+    "base_url https://api.onysoft.com/v1，模型名加 :tencent（如 tencent/hy4:tencent、z-ai/glm-5.3:tencent、moonshotai/kimi-k3:tencent）",
+    "接口地址 https://api.onysoft.com/v1（OpenAI"
+  ],
+  "claim_guide": [
+    {
+      "step": "登录 Onysoft",
+      "detail": "打开 Onysoft，用 Google 或 GitHub 登录。博客写明免费模型只对验证账户开放：用 Google/GitHub 登录，或至少真实充值过一次",
+      "url": "https://api.onysoft.com/"
+    },
+    {
+      "step": "创建 API Key",
+      "detail": "在控制台的 API Key 区域新建 Key（前缀 sk-ony-），按钮位置以控制台为准",
+      "note": "建议给 Key 设消费上限"
+    },
+    {
+      "step": "配置端点",
+      "detail": "OpenAI 兼容端点 https://api.onysoft.com/v1，Authorization: Bearer sk-ony-…。不需要腾讯云账号"
+    },
+    {
+      "step": "选免费模型",
+      "detail": "模型 ID 末尾加 :tencent 即免费且不扣余额，共 16 个：tencent/hy4、hy4-preview、hy3。deepseek-v4.1-flash、v4-flash-202605、v4-pro-202606、v4-pro-0813。glm-5.3、glm-5.3-flash、glm-5.3-flashx、glm-5.2。kimi-k3、kimi-k2.7-code、kimi-k2.7-code-highspeed。minimax-m3、minimax-m3.1-flash",
+      "url": "https://api.onysoft.com/blog/onysoft-tencent-cloud-is-ortakligi"
+    },
+    {
+      "step": "注意限制",
+      "detail": "每账号每日用量上限。单请求 64K 输入 / 16K 输出。只支持文本和函数调用。总容量用完当天可能停"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Onysoft",
+      "action_url": "https://api.onysoft.com/"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "tencent/hy4:tencent",
+      "action_url": "https://api.onysoft.com/blog/onysoft-tencent-cloud-is-ortakligi"
+    },
+    {
+      "name": "moonshotai/kimi-k3:tencent",
+      "action_url": "https://api.onysoft.com/blog/onysoft-tencent-cloud-is-ortakligi"
+    },
+    {
+      "name": "z-ai/glm-5.3:tencent",
+      "action_url": "https://api.onysoft.com/blog/onysoft-tencent-cloud-is-ortakligi"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "coding"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "collected_at": "2026-11-11T04:05:00+08:00",
+  "expired": true,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "已用 Google 登录建好账号，但进控制台前必须填手机号，需你本人在 api.onysoft.com/complete-profile 填手机号后再建 key",
+    "at": "2026-11-11T04:14:00+08:00"
+  }
+}

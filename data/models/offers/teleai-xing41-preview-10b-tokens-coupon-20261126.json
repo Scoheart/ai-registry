@@ -1,0 +1,69 @@
+{
+  "id": "teleai-xing41-preview-10b-tokens-coupon-20261126",
+  "title": "天翼 AI：Xing4.1-Preview 10 亿 Token 抵扣券（领取后 10 天内可用；领取窗官网数据至 12/27，横幅写 12/15）",
+  "platform": "天翼AI",
+  "product": "天翼AI开放平台",
+  "model": "Xing4.1-Preview",
+  "type": "赠额",
+  "deadline": "2026-12-27T23:59:59+08:00",
+  "url": "https://www.teleai.com.cn/",
+  "source": "天翼AI开放平台官网首页公开数据（本轮核验）；据 X 上的报道 @jhl880617、@kfi1443281 为线索后回官网",
+  "summary": "天翼AI开放平台官网首页现展示「10亿 Tokens 免费领」。本轮在首页公开数据中核到活动名称「Xing4.1-Preview 10亿 Token 抵扣券」，指定商品「Xing4.1-PreviewAPI-资源包-1000百万Tokens」，使用说明为「领取后10天内可用」，soldOut 为 false。同一页存在两套日期：横幅写限时福利 2026/11/27–2026/12/15；领取窗口字段为 2026-11-26 00:00:00 至 2026-12-27 23:59:59（未标时区，按北京时间理解）。本站把领取截止记为 12/27 23:59 北京，但横幅 12/15 也是官方展示，券本身是领取后 10 天内可用，请以登录后控制台为准。是否必须实名、每账号是否限领一次、开通时是否出现按量后付费开关，未登录的官网正文没有写死，不能当成已确认的零费用边界。这与硅基流动、TokenPlus 的免费线路以及开源权重不是同一条。社区所说「截止 12 月 15 日」与领取窗数据不一致，不能单独采用。",
+  "claim_steps": [
+    "打开 https://www.teleai.com.cn/ 确认首页仍展示该券，并阅读当前横幅与说明",
+    "登录或注册天翼AI开放平台，进入领券控制台 https://console.teleai.com.cn/model-service-web/coupon",
+    "在控制台核验实名、限领、后付费或自动开通按量计费等选项；若要求绑卡、充值、实名人脸或打开后付费，请停止并自行决定",
+    "领取成功后，按官方文档使用模型 Xing4.1-Preview，Base URL 为 https://api-maas.teleai.com.cn/v1",
+    "注意券是领取后 10 天内可用，不要只看横幅日期"
+  ],
+  "claim_guide": [
+    {
+      "step": "先看官网首页",
+      "detail": "确认「10亿 Tokens 免费领」仍在，并同时留意横幅日期和领取说明。",
+      "url": "https://www.teleai.com.cn/"
+    },
+    {
+      "step": "登录领券页",
+      "detail": "打开控制台领券页面，用已有天翼账号登录；没有账号再注册。",
+      "url": "https://console.teleai.com.cn/model-service-web/coupon"
+    },
+    {
+      "step": "核验开通条件",
+      "detail": "看清是否要实名、是否限领一次、有没有按量后付费或绑卡开关。遇到这些就停止，不要为了领券打开后付费。",
+      "note": "未登录页没有写死这些条件，必须以控制台为准。"
+    },
+    {
+      "step": "按官方接入来用",
+      "detail": "模型名 Xing4.1-Preview，Base URL 为 https://api-maas.teleai.com.cn/v1。券领取后 10 天内可用。",
+      "url": "https://www.teleai.com.cn/"
+    }
+  ],
+  "providers": [
+    {
+      "name": "天翼AI开放平台",
+      "action_url": "https://console.teleai.com.cn/model-service-web/coupon"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Xing4.1-Preview",
+      "action_url": "https://www.teleai.com.cn/"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "barriers": [
+    "need_signup",
+    "terms_unclear"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "需登录天翼控制台领券；未登录页未写清实名、限领和按量后付费，零费用边界不能确认，本轮未代为注册或领取。若控制台出现绑卡、充值或后付费开关请停止。",
+    "at": "2026-11-30T09:17:00+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-11-30T09:17:00+08:00"
+}

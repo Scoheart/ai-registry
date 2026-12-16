@@ -1,0 +1,66 @@
+{
+  "id": "qiniu-kimi-k3-free-api-20261026",
+  "title": "七牛云上架 Kimi-K3 Free：API 调用 0 元（moonshotai/kimi-k3-free，1M 上下文）",
+  "model": "Kimi K3（moonshotai/kimi-k3-free）",
+  "type": "API",
+  "deadline": null,
+  "url": "https://x.com/Dazzle_sys/status/2114529965643366827",
+  "summary": "七牛云 AI 大模型广场新增 Kimi-K3 Free 免费版，模型广场标注「免费调用，不计费」，公开模型列表已能查到 moonshotai/kimi-k3-free。限速/每日上限官方未公布，免费期可能随时调整；1M 上下文，支持视觉理解、工具调用和深度思考；与 Conatus Free 是两个不同的免费模型。限额：时间和限速官方未写明。需国内实名。",
+  "source": "X @Dazzle_sys；七牛云模型广场 qiniu.com/ai/models、api.qnaigc.com/v1/models 已核实",
+  "collected_at": "2026-10-26T09:40:00+08:00",
+  "expired": false,
+  "source_post_id": "2114529965643366827",
+  "post_time_bj": "2026-10-26T09:30:04+08:00",
+  "product": "七牛云 AI 大模型推理",
+  "providers": [
+    {
+      "name": "七牛云 API Key",
+      "action_url": "https://portal.qiniu.com/developer/user/key"
+    },
+    {
+      "name": "七牛云模型广场",
+      "action_url": "https://www.qiniu.com/ai/models"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Kimi-K3 Free（七牛云模型广场）",
+      "action_url": "https://www.qiniu.com/ai/models"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat",
+    "image"
+  ],
+  "barriers": [
+    "need_key",
+    "cn_account"
+  ],
+  "platform": "七牛云",
+  "claim_guide": [
+    {
+      "step": "打开控制台",
+      "detail": "打开该国内平台的控制台或活动页。请使用官方域名，不要从来路不明的短链接登录。可用的官方入口包括：七牛云 API Key：https://portal.qiniu.com/developer/user/key。七牛云模型广场：https://www.qiniu.com/ai/models。注册/登录入口：https://portal.qiniu.com/",
+      "url": "https://portal.qiniu.com/developer/user/key"
+    },
+    {
+      "step": "登录",
+      "detail": "按控制台提示填写本人信息，不要使用他人身份",
+      "url": "https://portal.qiniu.com/developer/user/key"
+    },
+    {
+      "step": "创建 API Key（若需要接口）",
+      "detail": "领取成功后，如果要走 API，到控制台的密钥/API Key 管理页创建。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "在费用中心或额度页看到赠送余额/免费额度，或在体验中心成功调用目标模型。再用官方示例发一条最小 API 请求（如已建 Key）"
+    }
+  ],
+  "claim_steps": [
+    "模型页 https://api.qnaigc.com/v1",
+    "在 qiniu.com 注册并完成实名认证 → 控制台「API Key」页新建密钥 → Base URL 填 https://api.qnaigc.com/v1（OpenAI 兼容），模型 ID 填 moonshotai/kimi-k3-free 即可调用，不计费、不需绑卡。"
+  ]
+}

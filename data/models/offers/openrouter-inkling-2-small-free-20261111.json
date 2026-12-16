@@ -1,0 +1,24 @@
+{
+  "id": "openrouter-inkling-2-small-free-20261111",
+  "title": "OpenRouter 上线免费 Inkling 2 Small（Thinking Machines，1M 上下文）",
+  "deadline": "",
+  "url": "https://x.com/sleewppi/status/2120183335192350832",
+  "summary": "据 X 上的报道，Thinking Machines 的 Inkling 2 Small（594B MoE，面向长程 agent 编程）在 OpenRouter 免费开放。模型 id thinkingmachines/inkling-2-small:free，价格 $0，上下文 1,048,576。限额：按 OpenRouter 免费模型通用限额（每日免费请求数有限，充值过 $10 的账号额度更高）。门槛：OpenRouter 账号 + API key，无需绑卡。未公布，免费期随时可能结束。",
+  "claim_steps": [
+    "登录 https://openrouter.ai 并在 Keys 页创建 API key",
+    "调用时 model 填 thinkingmachines/inkling-2-small:free",
+    "OpenAI 兼容 base_url：https://openrouter.ai/api/v1",
+    "模型页 https://openrouter.ai/thinkingmachines/inkling-2-small:free"
+  ],
+  "collected_at": "2026-11-11T00:10:00+08:00",
+  "expired": true,
+  "auto_claim": {
+    "status": "success",
+    "note": "已有 OpenRouter 账号，:free 模型无需另外领取，用现有账号的 key 直接调用即可",
+    "at": "2026-11-11T00:10:00+08:00"
+  },
+  "platform": "OpenRouter",
+  "expired_at": "2026-11-20T00:21:30+08:00",
+  "expired_reason": "2026-11-20 OpenRouter 官方 GET /api/v1/models 中 thinkingmachines/inkling-2-small:free 已不在免费列表，同名付费线路仍在且 prompt 单价非 0；endpoints 已空。",
+  "updated_at": "2026-11-20T00:21:30+08:00"
+}

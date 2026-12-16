@@ -1,0 +1,66 @@
+{
+  "id": "openrouter-parallel-decisions-fast-free-7days-20261111",
+  "title": "OpenRouter：Parallel Decisions Fast 联网决策模型免费 7 天（parallel/decisions-fast:free，约至 11/14）",
+  "platform": "OpenRouter",
+  "product": "Parallel Decisions Fast",
+  "model": "parallel/decisions-fast:free",
+  "type": "限时",
+  "deadline": "2026-11-14T05:32:00+08:00",
+  "url": "https://openrouter.ai/parallel/decisions-fast:free",
+  "source": "Parallel 官方博客 parallel.ai/blog/decisions-openrouter（11/6）；OpenRouter 模型页；线索来自火花工坊「今日 AI 免费额度」",
+  "summary": "据 Parallel 官方博客（11/6）与 OpenRouter 模型页：Parallel 的联网决策模型 Decisions Fast 上线 OpenRouter，免费试用 7 天，模型 ID parallel/decisions-fast:free，用现有 OpenRouter Key 即可，无需单独注册 Parallel。它不生成文本：读取 state（文本或 JSON），联网检索后对最多 100 个问题返回带概率的结构化答案和引用，32K 上下文。走 OpenRouter alpha Decisions 接口（POST /api/alpha/decisions），不是普通 chat completions。免费期从 11/6 约 21:32 UTC 起算 7 天，官方未写精确结束时刻，截止为推算（约北京时间 11/14 05:32）；之后官方价 $1 / 1000 次请求。用现有 OpenRouter API Key，model 填 parallel/decisions-fast:free，接口 POST；免费端点限速。",
+  "claim_steps": [
+    "登录 OpenRouter（已有账号），在 Keys 页准备 API Key",
+    "打开 openrouter.ai/parallel/decisions-fast:free 查看用法",
+    "调用 POST https://openrouter.ai/api/alpha/decisions，model 填 parallel/decisions-fast:free，传 state 和最多 100 个问题",
+    "免费 7 天从 11/6 起算，约"
+  ],
+  "claim_guide": [
+    {
+      "step": "准备 OpenRouter Key",
+      "detail": "登录 OpenRouter，在 Keys 页面使用或新建 API Key（建议设消费上限）",
+      "url": "https://openrouter.ai/settings/keys"
+    },
+    {
+      "step": "查看模型页",
+      "detail": "打开 Parallel: Decisions Fast (free) 页面，价格显示为 Free，32K 上下文",
+      "url": "https://openrouter.ai/parallel/decisions-fast:free"
+    },
+    {
+      "step": "调用 Decisions 接口",
+      "detail": "它不走 chat completions，而是 OpenRouter alpha Decisions 接口 POST /api/alpha/decisions。model 填 parallel/decisions-fast:free，传 state（文本/JSON）和问题列表（是否题 / 选择题 / 评分题）",
+      "url": "https://parallel.ai/blog/decisions-openrouter"
+    },
+    {
+      "step": "注意截止",
+      "detail": "官方写的是免费 7 天（11/6 上线），没给精确结束时刻。本站按约北京时间 11/14 05:32 推算。免费端点受 OpenRouter 免费限速"
+    }
+  ],
+  "providers": [
+    {
+      "name": "OpenRouter",
+      "action_url": "https://openrouter.ai/parallel/decisions-fast:free"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "parallel/decisions-fast:free",
+      "action_url": "https://openrouter.ai/parallel/decisions-fast:free"
+    }
+  ],
+  "scenes": [
+    "search",
+    "agent"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "collected_at": "2026-11-11T04:05:00+08:00",
+  "expired": true,
+  "auto_claim": {
+    "status": "success",
+    "note": "OpenRouter 已有账号和 key，直接用现有 key 调 parallel/decisions-fast:free 即可，无需新领",
+    "at": "2026-11-11T04:14:00+08:00"
+  }
+}

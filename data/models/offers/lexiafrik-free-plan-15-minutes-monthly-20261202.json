@@ -1,0 +1,79 @@
+{
+  "id": "lexiafrik-free-plan-15-minutes-monthly-20261202",
+  "title": "LexiAfrik：Free 档 $0，每月 15 分钟转写，官方写免支付方式，含完整 REST API",
+  "platform": "LexiAfrik",
+  "product": "LexiAfrik API",
+  "model": "托管语音转写（语言以 GET /v1/languages 为准，默认 wo-SN）",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://lexiafrik.com/pricing",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验 LexiAfrik 官方定价页 https://lexiafrik.com/pricing 、官方文档 https://docs.lexiafrik.com/ 、https://docs.lexiafrik.com/quickstart 、https://docs.lexiafrik.com/authentication 、https://docs.lexiafrik.com/limits 、https://docs.lexiafrik.com/errors 与 https://docs.lexiafrik.com/languages。",
+  "summary": "LexiAfrik 提供官方托管的语音转写 REST API，面向沃洛夫等非洲语言，可直接调用，不必自行部署。官方定价页 Free 档为 Gratuit 0 $，每月 15 minutes，并勾选「API REST complète」；实时转写与高级导出（JSON/CSV）不在 Free 档。页脚 CTA 写明：「Créez votre compte gratuitement : 15 minutes offertes chaque mois, sans moyen de paiement。」「sans moyen de paiement」为官方等效的免绑卡/免支付方式表述。调用基址 https://api.lexiafrik.com ，例如 POST /v1/transcribe，请求头必须是 X-API-Key（Key 以 lx_ 开头）；官方写该域不接受 Authorization: Bearer，否则 401。语言列表以公开接口 GET /v1/languages 为准，默认 wo-SN。官方配额文档：按账户计费而非按 Key；每月分钟配额先扣，配额用尽后才扣预付 credit；配额与 credit 都没有时，新转写在处理前以 402 拒绝且不扣减。配额按月更新。不要把消费级 Playground/Dashboard 当成唯一入口，本条收录的是官方写明包含在 Free 档里的开发者 REST API。不要为续用去充值或改走付费档，除非你自己决定付费。",
+  "free_terms": "入口：https://lexiafrik.com/pricing 。在 https://lexiafrik.com/register 注册（官方写每月赠 15 分钟、无需支付方式），到官网「Clés API」页创建以 lx_ 开头的 Key。调用 https://api.lexiafrik.com ，例如 POST /v1/transcribe，请求头 X-API-Key。限额：Free 档每月 15 分钟转写配额，按月刷新；用尽且无预付 credit 时返回 402。Free 不含实时转写与高级导出。语言以 GET /v1/languages 为准。若注册或创建 Key 时被要求绑卡或打开自动续费，请停止。",
+  "claim_steps": [
+    "打开 https://lexiafrik.com/pricing 确认 Gratuit 档仍为 0 $、每月 15 分钟，并仍勾选 API REST complète，且仍写 sans moyen de paiement",
+    "在 https://lexiafrik.com/register 注册，到官网 Clés API 页创建以 lx_ 开头的 Key（完整密钥只显示一次）；若流程要求绑卡或自动充值，立即停止",
+    "把请求发到 https://api.lexiafrik.com ，例如 POST /v1/transcribe，请求头必须是 X-API-Key，不要用 Authorization: Bearer（官方写该域会 401）。language 以 GET /v1/languages 为准，默认可试 wo-SN",
+    "配额按账户共享，用尽且无 credit 时返回 402，不会先处理再扣费。Free 不含实时转写。不要为续用去充值或升级 Standard/Pro，除非你自己决定付费。改价以官方定价页与 GET /v1/billing/plans 为准"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方定价页",
+      "detail": "确认 Gratuit 仍是 0 $，每月 15 分钟，勾选完整 REST API，并且仍写无需支付方式。实时转写不在 Free 档。",
+      "url": "https://lexiafrik.com/pricing"
+    },
+    {
+      "step": "注册并创建 Key",
+      "detail": "注册后到 Clés API 页创建以 lx_ 开头的密钥。官方写每月 15 分钟、不必提供支付方式。",
+      "url": "https://lexiafrik.com/register",
+      "note": "若出现绑卡或自动充值，不要继续。"
+    },
+    {
+      "step": "按官方接口调用",
+      "detail": "基址 https://api.lexiafrik.com ，POST /v1/transcribe，请求头 X-API-Key。不要对该域使用 Bearer。语言列表见 GET /v1/languages。",
+      "url": "https://docs.lexiafrik.com/quickstart"
+    },
+    {
+      "step": "注意配额与边界",
+      "detail": "配额用尽且无 credit 时返回 402。配额按月刷新。Free 不含实时转写与高级导出。不要为续用去充值，除非你自己决定付费。",
+      "url": "https://docs.lexiafrik.com/limits"
+    }
+  ],
+  "providers": [
+    {
+      "name": "LexiAfrik 定价",
+      "action_url": "https://lexiafrik.com/pricing"
+    },
+    {
+      "name": "LexiAfrik 注册",
+      "action_url": "https://lexiafrik.com/register"
+    },
+    {
+      "name": "LexiAfrik 文档",
+      "action_url": "https://docs.lexiafrik.com/quickstart"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "GET /v1/languages（默认 wo-SN）",
+      "action_url": "https://docs.lexiafrik.com/languages"
+    }
+  ],
+  "scenes": [
+    "speech"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方 Free 档可自助注册并创建 Key，官方写不必提供支付方式；登录/注册需要本人在场，本轮不能代填凭据，也未代注册。不要为续用去绑卡或充值。",
+    "at": "2026-12-02T04:04:00+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T04:04:00+08:00"
+}

@@ -1,0 +1,85 @@
+{
+  "id": "upstage-console-10usd-signup-credit-20261111",
+  "title": "Upstage Console：注册送 $10 免费额度，可调旗舰 Solar Pro 4（512K 上下文，免绑卡）",
+  "platform": "Upstage",
+  "product": "Upstage Console API",
+  "model": "solar-pro4 / solar-mini4",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://console.upstage.ai/docs/getting-started",
+  "source": "Upstage 官方 Getting Started 文档（标题「Sign up to receive $10 in free credit」，11/11 22:10 北京抓取）、Upstage 官方博客；awesome-free-ai-coding 11/9 探测核实；据 X 上的报道（@jhl880617 11/11 20:21 北京）",
+  "summary": "韩国大模型公司 Upstage 的开发者平台 Upstage Console，官方入门文档写明注册即可获得 $10 免费额度（Sign up to receive $10 in free credit），可用于平台上的所有 API，包括 8 月发布的旗舰模型 Solar Pro 4（512K 上下文、最长 128K 输出，支持推理、工具调用和结构化输出，擅长文档类任务、编程和商务场景）和 Solar Mini 4，以及文档解析、信息抽取等接口。据第三方清单 awesome-free-ai-coding 11 月 9 日探测，这笔额度每个账号限一次，注册不需要绑卡。Solar Pro 4 当前按促销价约 $0.30 / 百万输入、$1.20 / 百万输出计费，$10 大约能跑数千万 Token。限制：只送一次，额度有效期以控制台显示为准，用完后需充值或绑卡按量付费；官方称不会存储或用 API 数据训练模型。门槛：海外平台，邮箱或第三方账号注册即可，官方未要求手机号或实名。",
+  "claim_steps": [
+    "打开 Upstage Console，点右上角 Log in 注册登录",
+    "注册后控制台会自动生成一个默认 API Key（也可在 Dashboard → API Keys 新建）",
+    "OpenAI 兼容客户端 base_url 填 https://api.upstage.ai/v1，model 填 solar-pro4",
+    "发一条测试请求，在用量 / 账单页确认从免费额度扣费"
+  ],
+  "claim_guide": [
+    {
+      "step": "打开控制台",
+      "detail": "访问 Upstage Console 入门页，点右上角 Log in 按提示注册",
+      "url": "https://console.upstage.ai/docs/getting-started",
+      "note": "登录方式以页面为准"
+    },
+    {
+      "step": "确认额度",
+      "detail": "登录后在账单 / Billing 页查看 $10 免费额度是否到账",
+      "url": "https://console.upstage.ai/",
+      "note": "不需要先绑卡"
+    },
+    {
+      "step": "获取 API Key",
+      "detail": "在 Dashboard → API Keys 复制默认 Key 或点 Create new key 新建",
+      "url": "https://console.upstage.ai/api-keys",
+      "note": "Key 只显示一次，立即保存"
+    },
+    {
+      "step": "配置客户端",
+      "detail": "OpenAI SDK 里 base_url 填 https://api.upstage.ai/v1，model 填 solar-pro4（轻量用 solar-mini4），可加 reasoning_effort=medium/high",
+      "url": "https://console.upstage.ai/docs/models/solar-pro-4.md",
+      "note": ""
+    },
+    {
+      "step": "测试调用",
+      "detail": "按入门页的 cURL / Python 示例发一条请求，确认正常返回",
+      "url": "https://console.upstage.ai/docs/getting-started",
+      "note": ""
+    },
+    {
+      "step": "留意余额",
+      "detail": "在 Billing 页关注剩余额度，用完前决定是否绑卡",
+      "url": "https://console.upstage.ai/",
+      "note": "额度用完后会按绑定的付款方式按量扣费"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Upstage Console",
+      "action_url": "https://console.upstage.ai/"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "solar-pro4",
+      "action_url": "https://console.upstage.ai/docs/models/solar-pro-4.md"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "coding"
+  ],
+  "barriers": [
+    "need_key",
+    "new_user_only"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-11T22:20:00+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "success",
+    "note": "Google 注册，$10 欢迎券已到账（有效至 2027-02-09），key 存入 .keys.json（控制台无法设单 key 额度上限和过期时间）。",
+    "at": "2026-11-11 22:15 北京"
+  }
+}

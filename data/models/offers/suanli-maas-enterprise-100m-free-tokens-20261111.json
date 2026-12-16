@@ -1,0 +1,68 @@
+{
+  "id": "suanli-maas-enterprise-100m-free-tokens-20261111",
+  "title": "共绩算力大模型云服务（MaaS）上线：首批企业用户可申请最高 1 亿免费 Tokens",
+  "platform": "共绩算力",
+  "product": "共绩算力 MaaS",
+  "model": "GLM、DeepSeek、MiniMax、Moonshot、Qwen 等",
+  "type": "API",
+  "deadline": null,
+  "url": "http://m.nshx.cn/news/229",
+  "source": "m.nshx.cn 转载的共绩算力上线公告（2026-11-11 12:29 北京发布）",
+  "summary": "据 m.nshx.cn 转载的共绩科技公告，共绩算力 11 月 11 日正式推出大模型云服务 MaaS，已面向全量用户开放，统一 OpenAI 兼容接口，支持 GLM、DeepSeek、MiniMax、Moonshot、Qwen 等国产模型，按 Token 计费。同时邀请首批企业用户深度试用，入选企业可申请最高 1 亿免费 Tokens 体验额度，用于模型测试、产品验证和应用开发。门槛：面向企业用户、需申请并经入选，个人用户无免费额度说明；申请方式、截止时间和额度有效期公告均未写明。",
+  "claim_steps": [
+    "打开 maas.suanli.cn/api-keys 注册并获取 API Key",
+    "按 suanli.cn/docs/large-model-cloud-service 文档把 base_url 和 api_key 换成共绩的",
+    "以企业身份联系共绩申请首批免费 Tokens 体验额度"
+  ],
+  "claim_guide": [
+    {
+      "step": "注册账号",
+      "detail": "打开共绩算力 MaaS 控制台的 API Keys 页面，按提示注册登录",
+      "url": "https://maas.suanli.cn/api-keys",
+      "note": "国内平台，注册方式以页面为准"
+    },
+    {
+      "step": "获取密钥",
+      "detail": "在 API Keys 页面新建密钥并保存",
+      "url": "https://maas.suanli.cn/api-keys",
+      "note": ""
+    },
+    {
+      "step": "阅读接入文档",
+      "detail": "按官方教程文档修改 api_key 和 base_url，支持 Python SDK 和 cURL，流式、非流式都可",
+      "url": "https://www.suanli.cn/docs/large-model-cloud-service",
+      "note": "base_url 以文档为准"
+    },
+    {
+      "step": "申请企业额度",
+      "detail": "以企业身份通过官网联系共绩，申请首批企业用户免费 Tokens 体验额度",
+      "url": "https://www.suanli.cn/",
+      "note": "需人工审核入选"
+    }
+  ],
+  "providers": [
+    {
+      "name": "共绩算力 MaaS",
+      "action_url": "https://maas.suanli.cn/api-keys"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "chat",
+    "coding"
+  ],
+  "barriers": [
+    "need_key",
+    "cn_account",
+    "need_review"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-11T14:25:00+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "仅首批企业用户可申请、需人工审核入选；需你以企业身份联系共绩申请，个人账号没有免费额度",
+    "at": "2026-11-11 14:25 北京"
+  }
+}

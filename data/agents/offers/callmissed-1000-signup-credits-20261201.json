@@ -1,0 +1,58 @@
+{
+  "id": "callmissed-1000-signup-credits-20261201",
+  "title": "CallMissed：新账号送 1,000 credits（官方写不过期）；Free 档另有月调用上限",
+  "platform": "CallMissed",
+  "product": "CallMissed",
+  "model": "",
+  "type": "注册赠额",
+  "deadline": null,
+  "url": "https://www.callmissed.com/pricing",
+  "source": "www.callmissed.com 官方定价页",
+  "summary": "据 CallMissed 官方定价页：这是语音和消息 Agent 平台，按预付 credits 计费（1 credit=₹1，页上写 US$1=₹96）。页面写 New accounts start with 1,000 credits. Credits do not expire。Free 档另有限额：60 RPM、同时 1 路电话、每月 LLM 调用 100 次、STT 50、TTS 50、生图 50、2 名成员、100 MB 存储。付费档是月费订阅，不要为领注册赠金去开付费。Free 档定价页未写必须绑卡。没有日历截止。页上提到 OpenAI 兼容 REST 与 Anthropic Messages 形态，但未给出 base_url 或建 key 路径，也未列出具体免费模型名单。第三方所说的模型数量不以第三方为准。",
+  "claim_steps": [
+    "打开 https://www.callmissed.com/pricing 核对仍写新账号 1,000 credits、不过期",
+    "点 Start free 注册 Free 档；不要去开通付费月费",
+    "若要求绑卡或自动续费，请停止",
+    "登录后在控制台查看是否提供 API Key 与基址（定价页未写路径）"
+  ],
+  "claim_guide": [
+    {
+      "step": "打开定价页",
+      "detail": "确认新账号 1,000 credits 和 Free 档月限额。",
+      "url": "https://www.callmissed.com/pricing"
+    },
+    {
+      "step": "开始免费档",
+      "detail": "点 Start free 注册。不要开通付费订阅。",
+      "note": "若要求绑卡或自动续费，请停止。"
+    },
+    {
+      "step": "查找接口",
+      "detail": "定价页提到 OpenAI 兼容与 Anthropic Messages，但未写 base_url 和建 key 入口，需在登录后的控制台里找。"
+    }
+  ],
+  "providers": [],
+  "agents": [
+    {
+      "name": "CallMissed",
+      "action_url": "https://www.callmissed.com/pricing"
+    }
+  ],
+  "models": [],
+  "scenes": [
+    "voice-agent",
+    "api"
+  ],
+  "barriers": [
+    "need_signup",
+    "maybe_card"
+  ],
+  "category": "agents",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方写新账号送 1,000 credits 且不过期，Free 档未写必须绑卡，但领取是否要卡仍未写清，本轮未代注册。不要为赠金开通付费月费。",
+    "at": "2026-12-01T09:19:43+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-01T09:19:43+08:00"
+}

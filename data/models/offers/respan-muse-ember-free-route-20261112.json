@@ -1,0 +1,74 @@
+{
+  "id": "respan-muse-ember-free-route-20261112",
+  "title": "Respan：Meta 新模型 Muse Ember 免费线路 meta/muse-ember:free（每天 1000 次请求 / 1500 万 Tokens，免绑卡）",
+  "platform": "Respan",
+  "product": "Respan LLM Gateway",
+  "model": "Muse Ember（meta/muse-ember:free）",
+  "type": "限免",
+  "deadline": null,
+  "url": "https://www.respan.ai/models/muse-ember",
+  "source": "Respan 模型页 Muse Ember（respan.ai，11/12 04:25 北京抓取）、Respan 2026-11-04 changelog「Free model promotions」、赛博鸡蛋 jidan.si（11/11 更新）",
+  "summary": "模型网关 Respan（原 Keywords AI）在模型目录里给 Meta 11 月 9 日发布的 Muse Ember 开了免费线路 meta/muse-ember:free，输入输出均按 0 元计费。Muse Ember 是 Meta 最小、最高效的推理模型，100 万 Token 上下文，可输入文本、图片、视频、音频和 PDF。据 Respan 模型页和赛博鸡蛋整理，免费线路限额为每分钟 10 次请求、每小时 400 万 Tokens、每天 1000 次请求、每天 1500 万 Tokens。不带 :free 的普通线路收费（每百万输入 0.10 美元、输出 0.50 美元）。门槛：注册 Respan 账号即可，无需绑卡；官方没有公布免费结束时间，属限时推广。注意：官方文档写明余额用完的 Key 可能返回 activation_required，零余额账号能否一直调用尚未核实。同平台的 Gemini 4 Carbon 免费线路另见单独条目。",
+  "claim_steps": [
+    "打开 platform.respan.ai 用 Google、GitHub 或邮箱登录",
+    "在 Gateway → API keys 页创建 Key",
+    "OpenAI 兼容客户端 base_url 填 https://gateway.respan.ai/v1（或 https://api.respan.ai/api），model 填 meta/muse-ember:free",
+    "响应头会显示剩余免费额度"
+  ],
+  "claim_guide": [
+    {
+      "step": "登录 Respan",
+      "detail": "打开 Respan 平台，用 Google、GitHub 或邮箱注册登录",
+      "url": "https://platform.respan.ai/",
+      "note": "无需绑卡"
+    },
+    {
+      "step": "创建 API Key",
+      "detail": "进入 Gateway → API keys，新建 Key 并保存，可顺手设消费上限",
+      "url": "https://platform.respan.ai/platform/gateway/api-keys",
+      "note": ""
+    },
+    {
+      "step": "配置客户端",
+      "detail": "base_url 填 https://gateway.respan.ai/v1，Authorization 带 Bearer Key，model 填 meta/muse-ember:free",
+      "url": "https://www.respan.ai/models/muse-ember",
+      "note": "必须带 :free 后缀，否则按付费线路计费"
+    },
+    {
+      "step": "查看剩余额度",
+      "detail": "每次响应的头部会显示免费额度剩余量；每天 1000 次请求、1500 万 Tokens 用完后次日再用",
+      "url": "https://www.respan.ai/docs/changelog/changelog",
+      "note": ""
+    }
+  ],
+  "providers": [
+    {
+      "name": "Respan",
+      "action_url": "https://platform.respan.ai/platform/gateway/api-keys"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "meta/muse-ember:free",
+      "action_url": "https://www.respan.ai/models/muse-ember"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "coding",
+    "agent"
+  ],
+  "barriers": [
+    "need_key",
+    "third_party"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-12T04:35:00+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "success",
+    "note": "已有 Respan 账号（11/11 Google 注册），免费线路直接可用；之前 key 明文未取回，本轮未实测。",
+    "at": "2026-11-12T04:25:00+08:00"
+  }
+}

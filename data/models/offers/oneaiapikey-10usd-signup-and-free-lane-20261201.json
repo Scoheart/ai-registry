@@ -1,0 +1,78 @@
+{
+  "id": "oneaiapikey-10usd-signup-and-free-lane-20261201",
+  "title": "One AI API Key：新账号免绑卡送 $10，另有 :free 模型每天 100 次 / 300 万 tokens",
+  "platform": "One AI API Key",
+  "product": "One AI API Key 注册赠额与免费车道",
+  "model": "step-5:free 等 :free 模型",
+  "type": "注册赠金",
+  "deadline": null,
+  "url": "https://oneaiapikey.com/docs/billing",
+  "source": "本轮 2026-12-01 核验官方账单文档 https://oneaiapikey.com/docs/billing 与免费模型页 https://oneaiapikey.com/models/free。另有据 X 上的报道描述未绑卡 $10 与每日限额，已回官方页核对。",
+  "summary": "据 One AI API Key 官方账单文档与免费模型页本轮核验：每个新账号一次性送 $10.00 注册赠额，官方写无需绑卡，可用于定价表上的全部文本/图像/视频模型及工具调用；同一人、同一网络或同一设备浏览器不得重复领，也不能通过 VPN、代理或 Tor 注册。另有一批模型 ID 以 :free 结尾，不另计费，所有账号（含 Chat 与 API）共享每天 100 次请求、300 万 tokens，于 00:00 UTC（印度 05:30）重置，超出返回 429（daily_limit_free）。每人限 1 个 API Key，免费车道同时只能跑 1 个请求，第二路返回 429 free_lane_busy。Step 5、未审查模型及文档所列部分旗舰按 3 次请求计（每天约 33 次），Claude Sonnet 按 2 次计。官方写 $10 赠额先用于有定价的模型；赠额用尽后，标价为 $0 的 :free 模型仍可按每日限额继续用。免费模型页本轮列出 48 个 :free ID，并提到 Step 5 已上架免费车道（1M 上下文、图像输入；文档写 2026-12-02 在其服务器上测到约 120 tok/s）。这是第三方聚合网关，不是各模型官方接口；页面还预告 Claude 等闭源模型，不要把未上架或来源不明的闭源免费调用当成官方授权。在线充值入口官方写尚未开放，若要加额度需走站内 Email to buy 或写信给 support，不要为此付费。联系邮箱在页脚还写了个人 Gmail，请自行判断风险。",
+  "claim_steps": [
+    "打开 https://oneaiapikey.com/docs/billing 与 https://oneaiapikey.com/models/free，确认 $10 注册赠额与 :free 每日限额仍在",
+    "用 Google（Gmail）登录注册，官方写免绑卡；不要开 VPN/代理，也不要重复注册",
+    "在控制台复制唯一的 API Key，Base URL 使用 https://api.oneaiapikey.com/v1，调用 :free 模型时 ID 必须带 :free 后缀",
+    "不要走 Email to buy 或给个人邮箱转账来充值；赠额用尽后只继续用官方标价 $0 的 :free 车道，并遵守每天 100 次 / 300 万 tokens 与单并发限制"
+  ],
+  "claim_guide": [
+    {
+      "step": "阅读官方账单与免费模型页",
+      "detail": "确认新账号仍送 $10、免绑卡，以及 :free 车道每天 100 次 / 300 万 tokens、00:00 UTC 重置。",
+      "url": "https://oneaiapikey.com/docs/billing"
+    },
+    {
+      "step": "用 Google 登录",
+      "detail": "官方免费页写 Sign in with Google (Gmail)，一键、免绑卡。不要用 VPN/代理/Tor，也不要为了再领 $10 开第二个号。",
+      "url": "https://oneaiapikey.com/models/free",
+      "note": "需要你本人完成 Google 登录，本轮不能代登录。"
+    },
+    {
+      "step": "创建并保存 API Key",
+      "detail": "在控制台复制 API Key。官方写每人只有 1 个 Key，免费车道同时只能 1 个请求。",
+      "note": "密钥只显示时请自行妥善保存，不要发到聊天或网页里。"
+    },
+    {
+      "step": "调用免费模型",
+      "detail": "OpenAI 兼容地址为 https://api.oneaiapikey.com/v1，模型名必须带 :free，例如 step-5:free。Step 5 与未审查模型按 3 次请求计。",
+      "url": "https://oneaiapikey.com/models/free",
+      "note": "这是第三方网关。不要为加额度去邮件付款。"
+    }
+  ],
+  "providers": [
+    {
+      "name": "One AI API Key 账单文档",
+      "action_url": "https://oneaiapikey.com/docs/billing"
+    },
+    {
+      "name": "One AI API Key 免费模型页",
+      "action_url": "https://oneaiapikey.com/models/free"
+    }
+  ],
+  "agents": [],
+  "models": [
+    "step-5:free",
+    "gpt-6-luna:free",
+    "deepseek-deepseek-v4.1-flash:free",
+    "z-ai-glm-5.3-flash:free",
+    "moonshotai-kimi-k3.1-pro:free"
+  ],
+  "scenes": [
+    "api",
+    "chat"
+  ],
+  "barriers": [
+    "need_key",
+    "need_google",
+    "third_party",
+    "new_user_only"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方写免绑卡，但必须用 Google 登录，本轮不能代为完成授权。不要通过邮件通道充值，也不要为再领 $10 而重复注册。",
+    "at": "2026-12-01T22:20:00+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-01T22:20:00+08:00"
+}

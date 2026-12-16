@@ -1,0 +1,55 @@
+{
+  "id": "siliconflow-international-1usd-free-credits-20261123",
+  "title": "SiliconFlow 国际站：定价页写注册可获 $1 免费 credits（绑卡与用尽是否扣费未写清）",
+  "platform": "SiliconFlow",
+  "product": "SiliconFlow International",
+  "model": "",
+  "type": "注册赠金（条款不完整）",
+  "deadline": null,
+  "url": "https://www.siliconflow.com/pricing",
+  "source": "SiliconFlow 国际站官方定价页 FAQ（本轮核验）",
+  "summary": "据 www.siliconflow.com/pricing 的 FAQ：没有最低消费，按用量付费，并写 You can start with $1 in free credits。同页还提到 postpaid billing，以及可在控制台设置 monthly spending limits 以防意外费用；预算限额是提醒/控制手段，页上没有写明用尽 $1 后是硬停还是继续按已保存支付方式扣费，也没有写明是否必须绑卡、赠额有效期多久。条款还允许对已保存支付方式周期扣费，账户也可能变为负余额。这与国内站 cloud.siliconflow.cn 的实名免费模型和 16 元券不是同一权益。在官方把免绑卡和用尽后硬停写清楚之前，不能当成已可安全零费用领取。",
+  "claim_steps": [
+    "打开 https://www.siliconflow.com/pricing 再次核对 FAQ 和计费说明",
+    "若仍未写清免绑卡和用尽硬停，先不要注册或添加支付方式",
+    "只有在确认不会自动扣费后，再在国际站控制台注册并创建 key"
+  ],
+  "claim_guide": [
+    {
+      "step": "先读国际站定价 FAQ",
+      "detail": "只把官方仍写明的 $1 起始赠额当作线索，同时查看 postpaid 和 spending limits 的表述。",
+      "url": "https://www.siliconflow.com/pricing"
+    },
+    {
+      "step": "不要急着绑卡",
+      "detail": "在免绑卡、用尽后是否硬停仍不清楚时，不要添加支付方式，也不要打开后付费。",
+      "note": "不要与国内站 siliconflow.cn 的实名免费模型或 16 元券混淆。"
+    },
+    {
+      "step": "确认条款后再注册",
+      "detail": "只有官方或控制台明确不会自动扣费时，再到国际站注册并建 key。"
+    }
+  ],
+  "providers": [
+    {
+      "name": "SiliconFlow",
+      "action_url": "https://www.siliconflow.com/pricing"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "coding"
+  ],
+  "barriers": [
+    "billing-unclear"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方只写 start with $1 in free credits，未写清是否免绑卡、用尽后硬停还是后付费扣款，本轮不自动领取，请本人先看定价页再决定。",
+    "at": "2026-11-23T00:25:01+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-11-23T00:25:01+08:00"
+}

@@ -1,0 +1,63 @@
+{
+  "id": "openrouter-nemotron3-nano-omni-free-20261111",
+  "title": "OpenRouter：NVIDIA Nemotron 3 Nano Omni 免费上架（30B-A3B 多模态）",
+  "deadline": "",
+  "url": "https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "summary": "据 OpenRouter 官方模型列表核实，nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free。模型 ID nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free；输入/输出均为 $0；该模型为 30B-A3B 开源多模态推理模型，可接受文本、图像、视频和音频，上下文 256K。限额：按 OpenRouter 免费模型通用限额。门槛：OpenRouter 账号 + API key，无需绑卡。官方未公布。",
+  "claim_steps": [
+    "登录 https://openrouter.ai 并在 Keys 页创建 API key",
+    "调用时 model 填 nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+    "OpenAI 兼容 base_url：https://openrouter.ai/api/v1",
+    "模型页 https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
+  ],
+  "collected_at": "2026-11-11T00:40:00+08:00",
+  "expired": false,
+  "auto_claim": null,
+  "platform": "OpenRouter",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "打开 OpenRouter 对应模型页或控制台。免费模型用带 :free 后缀的模型 ID。Keys 页：https://openrouter.ai/keys",
+      "url": "https://openrouter.ai/keys"
+    },
+    {
+      "step": "登录或注册",
+      "detail": "打开 https://openrouter.ai 登录已有账号。没有账号时优先用 Google 登录。否则用邮箱注册并完成验证。不要勾选不必要的营销订阅。遇到手机验证、绑卡、人机验证且无法继续时，请自行在该页完成，不要寻找绕过方法",
+      "url": "https://openrouter.ai"
+    },
+    {
+      "step": "创建 API Key",
+      "detail": "进入 https://openrouter.ai/keys 创建 Key。若提供额度上限或预算，设一个较低上限。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里。免费 :free 模型一般无需绑卡",
+      "url": "https://openrouter.ai/keys"
+    },
+    {
+      "step": "调用模型",
+      "detail": "调用时 model 填 nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free。这是 NVIDIA Nemotron 3 Nano Omni，30B-A3B 开源多模态模型，接受文本、图像、视频和音频输入并输出文本，上下文 256K，最大输出约 65,536",
+      "url": "https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
+    }
+  ],
+  "model": "NVIDIA Nemotron 3 Nano Omni (nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free)",
+  "type": "API",
+  "source": "openrouter.ai/api/v1/models",
+  "product": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "providers": [
+    {
+      "name": "OpenRouter",
+      "action_url": "https://openrouter.ai/keys"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Nemotron 3 Nano Omni (free)",
+      "action_url": "https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "multimodal"
+  ],
+  "barriers": [
+    "need_key"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "openrouter-liquid-lfm25-26b-free-20261111",
+  "title": "OpenRouter：Liquid LFM2.5-2.6B 免费上架（liquid/lfm-2.5-2.6b:free）",
+  "deadline": "",
+  "url": "https://openrouter.ai/liquid/lfm-2.5-2.6b:free",
+  "summary": "据 OpenRouter 官方模型列表与模型页核实，liquid/lfm-2.5-2.6b:free，适合 agent 工作流、数据抽取与 RAG，输入/输出均为 $0，上下文 65,536，最大输出约 8,192。限额：按 OpenRouter 免费模型通用限额（约 20 RPM，未充值满 $10 约 50 次/天）。门槛：OpenRouter 账号 + API key，无需绑卡。官方不建议用于 agent 编程或知识密集型任务；提示词和输出可能被 Liquid 保留并用于训练。官方未公布，以模型页是否仍标 Free 为准。",
+  "claim_steps": [
+    "登录 https://openrouter.ai 并在 Keys 页创建 API key",
+    "调用时 model 填 liquid/lfm-2.5-2.6b:free",
+    "OpenAI 兼容 base_url：https://openrouter.ai/api/v1",
+    "模型页 https://openrouter.ai/liquid/lfm-2.5-2.6b:free"
+  ],
+  "collected_at": "2026-11-11T00:40:00+08:00",
+  "expired": true,
+  "auto_claim": null,
+  "platform": "OpenRouter",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "打开 OpenRouter 对应模型页或控制台。免费模型用带 :free 后缀的模型 ID。Keys 页：https://openrouter.ai/keys",
+      "url": "https://openrouter.ai/keys"
+    },
+    {
+      "step": "登录或注册",
+      "detail": "打开 https://openrouter.ai 登录已有账号。没有账号时优先用 Google 登录。否则用邮箱注册并完成验证。不要勾选不必要的营销订阅。遇到手机验证、绑卡、人机验证且无法继续时，请自行在该页完成，不要寻找绕过方法",
+      "url": "https://openrouter.ai"
+    },
+    {
+      "step": "创建 API Key",
+      "detail": "进入 https://openrouter.ai/keys 创建 Key。若提供额度上限或预算，设一个较低上限。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里。免费 :free 模型一般无需绑卡",
+      "url": "https://openrouter.ai/keys"
+    },
+    {
+      "step": "调用模型",
+      "detail": "调用时 model 填 liquid/lfm-2.5-2.6b:free。上下文 65,536 tokens，最大输出约 8,192",
+      "url": "https://openrouter.ai/liquid/lfm-2.5-2.6b:free"
+    }
+  ],
+  "model": "LiquidAI LFM2.5-2.6B (liquid/lfm-2.5-2.6b:free)",
+  "type": "API",
+  "source": "openrouter.ai/api/v1/models 与 https://openrouter.ai/liquid/lfm-2.5-2.6b:free",
+  "product": "liquid/lfm-2.5-2.6b:free",
+  "providers": [
+    {
+      "name": "OpenRouter",
+      "action_url": "https://openrouter.ai/keys"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "LFM2.5-2.6B (free)",
+      "action_url": "https://openrouter.ai/liquid/lfm-2.5-2.6b:free"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "rag"
+  ],
+  "barriers": [
+    "need_key"
+  ]
+}

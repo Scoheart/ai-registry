@@ -1,0 +1,58 @@
+{
+  "id": "baichuan-new-user-80yuan-credits-20261122",
+  "title": "百川智能开放平台：新用户注册送 80 元赠送金（约 3 个月）",
+  "platform": "百川智能开放平台",
+  "product": "开放平台赠送金",
+  "model": null,
+  "type": "新用户赠送",
+  "deadline": null,
+  "url": "https://platform.baichuan-ai.com/prices",
+  "source": "百川智能开放平台官方价格页「赠送金说明」",
+  "summary": "百川智能开放平台官方价格页「赠送金说明」写明：自 2024 年 5 月 22 日下午起，新注册用户的免费赠送金由 8 元提升至 80 元，相当于 Baichuan2-Turbo 1000 万 Tokens，有效期 3 个月，账号注册后生效。这是一次性新用户赠金，过期作废；等价 Token 数按 Baichuan2-Turbo 估算，调用更贵模型会更快耗尽。官方价格页只写「新注册的用户」「账号注册后生效」，没有写必须绑卡，也没有在该段写实名。国内平台注册页通常要手机号或微信，是否还要实名以控制台实际提示为准。未公布该新用户政策的下线日期，实际到期日需在控制台查看。",
+  "claim_steps": [
+    "打开 https://platform.baichuan-ai.com/ 注册或登录",
+    "到价格页核对赠送金说明，并在控制台查看余额与到期时间",
+    "按官方文档创建 API Key"
+  ],
+  "claim_guide": [
+    {
+      "step": "打开开放平台",
+      "detail": "打开 https://platform.baichuan-ai.com/ 注册或登录（通常会转到 /homePage）。官方价格页写赠金在账号注册后生效。",
+      "url": "https://platform.baichuan-ai.com/",
+      "note": "国内平台注册页通常要 +86 手机号或微信验证，遇到短信、实名或人脸就停下，由本人完成。"
+    },
+    {
+      "step": "核对赠金说明",
+      "detail": "到官方价格页查看「赠送金说明」，并在控制台确认余额和到期时间。",
+      "url": "https://platform.baichuan-ai.com/prices"
+    },
+    {
+      "step": "创建 API Key",
+      "detail": "按官方文档创建 API Key。模型名和调用地址以控制台及官方文档为准，不要使用未经官方确认的第三方地址。",
+      "url": "https://platform.baichuan-ai.com/docs"
+    }
+  ],
+  "providers": [
+    {
+      "name": "百川智能开放平台",
+      "action_url": "https://platform.baichuan-ai.com/prices"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "api",
+    "chat"
+  ],
+  "barriers": [
+    "phone"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-22T00:24:27+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "注册页要求 +86 手机号短信验证并同意条款；未代填手机号，未注册。需你本人完成注册后在控制台查看 80 元赠金并创建 Key。",
+    "at": "2026-11-22T00:24:27+08:00"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "hark-pro-free-plan-all-features-20261130",
+  "title": "Hark Pro：官方称全功能免费可用，付费档只加用量（免费额度数字未公布）",
+  "platform": "Hark",
+  "product": "Hark Pro",
+  "model": null,
+  "type": "免费层",
+  "deadline": null,
+  "url": "https://hark.com/pricing",
+  "source": "据 X 上的报道 @BlockInsight214，并回官网定价页与 Using Hark Pro 说明核验",
+  "summary": "据 X 上的报道 @BlockInsight214，并回 Hark 官网定价页与使用说明核验：Hark Pro 是生活助手（邮件、日历、Slack、点餐、云端电脑代操作等），不是通用大模型 API 赠金。官方定价页写 Free to use. Never see ads. Do it all.；使用说明写全功能对免费用户开放，付费只增加用量（Hark Pro² 为 2 倍用量、$20/月；Hark Pro³ 为 10 倍用量、$100/月）。官方未公布免费档的具体积分或次数，只写可能会达到 usage cap。免费档是否必须绑卡未写清；自动补额（auto top-up）需要绑卡并主动开启，会按用户设定的金额和上限自动补积分。未见免费档结束日。不能当成已能量化、已确认零费用的可领赠金。",
+  "claim_steps": [
+    "打开 https://hark.com/pricing 与 https://hark.com/using-hark 阅读当前免费档说明",
+    "如需使用，按官网入口用邮箱注册或登录网页 / iOS / Android",
+    "不要连接银行卡，也不要打开 auto top-up；若注册时要求绑卡或开通自动补额，请停止"
+  ],
+  "claim_guide": [
+    {
+      "step": "阅读定价与说明",
+      "detail": "确认全功能免费、付费只加用量的当前文案。",
+      "url": "https://hark.com/pricing"
+    },
+    {
+      "step": "自行注册或登录",
+      "detail": "按官网入口使用网页或 App。",
+      "url": "https://hark.com/using-hark",
+      "note": "不要绑卡或开启 auto top-up。官方未公布免费额度数字。"
+    }
+  ],
+  "providers": [],
+  "agents": [
+    {
+      "name": "Hark Pro",
+      "action_url": "https://hark.com/pricing"
+    }
+  ],
+  "models": [],
+  "scenes": [
+    "agent"
+  ],
+  "barriers": [
+    "need_signup",
+    "terms_unclear"
+  ],
+  "category": "agents",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官网确认免费档存在，但未公布具体额度，也未写清是否免绑卡；auto top-up 需绑卡并可能自动扣费。本轮未代为注册。",
+    "at": "2026-11-30T15:15:09+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-11-30T15:15:09+08:00"
+}

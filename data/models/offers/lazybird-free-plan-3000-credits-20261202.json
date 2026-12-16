@@ -1,0 +1,65 @@
+{
+  "id": "lazybird-free-plan-3000-credits-20261202",
+  "title": "Lazybird Free：官方免绑卡永久免费档，起步 3,000 credits，含语音 API",
+  "platform": "Lazybird",
+  "product": "Lazybird Speech API",
+  "model": "按 GET /v2/voices 返回的官方 voice id（文档示例 tgJ2Hes6DauwTg8kFrRPLN）",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://www.lazybird.app/pricing",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验官方定价页 https://www.lazybird.app/pricing 与官方 API 文档 https://www.lazybird.app/docs/api-reference 。官方 Free 计划写 Free forever、No credit card required、$0；3,000 credits to start；Unlimited API access；MCP server for AI agents。付费档另列按月 credits（如 Creator 每月 50 万 voice credits），与免费档「起步 3,000 credits」不是同一回事，不要把起步额度理解成每月刷新，官方定价页未写这 3,000 credits 会按月重置。官方 API base URL 为 https://api.lazybird.app/v2 ，生成语音为 POST /v2/generate-speech ，用 X-API-Key 鉴权，voiceId 从 GET /v2/voices 复制；文档示例 voiceId 为 tgJ2Hes6DauwTg8kFrRPLN（Elyssia）。新集成应使用 /v2，/v1 仅为兼容旧接入。账本此前没有 Lazybird 条目。官方未在定价页写明免费档用尽这 3,000 credits 之后是暂停还是引导购买；不要为领取这条免费档去升级、买 credits 或绑卡。",
+  "summary": "Lazybird 官方提供可直接调用的托管文本转语音 API，不是要自行部署的权重。官方定价页本轮核验：Free 计划永久免费、不需要信用卡；起步赠送 3,000 credits，并写明免费档包含不限次数的 API 访问。这 3,000 credits 官方表述为 to start，与付费档的每月 credits 不同，定价页未写免费档会按月补额。调用 https://api.lazybird.app/v2/generate-speech ，在 X-API-Key 头传入控制台或官方文档所述流程创建的 Key，voiceId 必须从官方 GET /v2/voices 复制，例如文档示例 tgJ2Hes6DauwTg8kFrRPLN。也可列出、设计或克隆语音（免费档官方写最多克隆 3 个声音）。使用须遵守官方服务条款与可接受使用政策。官方未为该免费档公布结束日期。不要为使用这条免费档去开通付费计划或购买 credits。",
+  "free_terms": "入口：https://www.lazybird.app/pricing ；按官网注册并在 Studio 设置或官方文档所述的无界面流程创建 API Key，调用 https://api.lazybird.app/v2 ，生成语音用 POST /v2/generate-speech ，voiceId 从 GET /v2/voices 复制。限额：官方 Free 档起步 3,000 credits；官方未写这 3,000 credits 按月重置。门槛：注册账号，官方写不需要信用卡。截止：官方写 Free forever，未公布结束日期。若申请 Key 或调用时被要求绑卡、购买 credits 或自动扣费，请停止。",
+  "claim_steps": [
+    "打开 https://www.lazybird.app/pricing ，确认 Free 计划仍写 Free forever、No credit card required，以及 3,000 credits to start 与 Unlimited API access",
+    "按官网注册并在 Studio 设置中创建 API Key。若被要求绑卡、购买 credits 或开通付费计划才能调用 API，立即停止",
+    "按 https://www.lazybird.app/docs/api-reference 调用 https://api.lazybird.app/v2 ：先 GET /v2/voices 复制 voiceId，再 POST /v2/generate-speech 。不要使用未在官方目录出现的 voice id",
+    "用量以官方账户页为准。起步 3,000 credits 用尽后若不想付费，请停止调用。不要为这条免费档去升级或买 credits。官方未写免费档截止日，改价以定价页为准"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方免费档",
+      "detail": "确认 Free 仍是永久免费、免绑卡，并阅读起步 3,000 credits 与 Unlimited API access 说明。不要把起步额度理解成付费档那种每月 credits。",
+      "url": "https://www.lazybird.app/pricing"
+    },
+    {
+      "step": "注册并创建 Key",
+      "detail": "按官网注册，在 Studio 设置创建 API Key，请求头使用 X-API-Key。不要为调用 API 去买付费计划。",
+      "url": "https://www.lazybird.app/docs/api-reference"
+    },
+    {
+      "step": "按官方 voiceId 调用",
+      "detail": "base URL 为 https://api.lazybird.app/v2 。先列出官方 voices，再把复制到的 voiceId 传给 POST /v2/generate-speech。文档示例为 tgJ2Hes6DauwTg8kFrRPLN。",
+      "url": "https://www.lazybird.app/docs/api-reference"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Lazybird",
+      "action_url": "https://www.lazybird.app/pricing"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "tgJ2Hes6DauwTg8kFrRPLN",
+      "action_url": "https://www.lazybird.app/docs/api-reference"
+    }
+  ],
+  "scenes": [
+    "chat"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "需要本人在 Lazybird 官网注册并创建 API Key，本轮不能代注册。官方 Free 档写明免绑卡；若被要求绑卡、购买 credits 或自动扣费，请停止。",
+    "at": "2026-12-02T02:30:12+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T02:30:12+08:00"
+}

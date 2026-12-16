@@ -1,0 +1,60 @@
+{
+  "id": "xkiro-free-tier-26-models-500k-daily-20261108",
+  "title": "xKiro 免费档：26 个免费模型，每天 50 万 Token（Telegram 验证升 100 万），免绑卡",
+  "model": "Mistral Large 2512 / Mistral Medium 3.5 / Devstral Medium / Codestral 2508、Cohere Command A 系列、SenseNova 6.8 Flash Lite、Big Pickle 等",
+  "type": "API",
+  "deadline": null,
+  "url": "https://x.com/SamsDigits/status/2119287315537473629",
+  "summary": "第三方多模型网关 xKiro 有永久免费档：每个账号可调用 26 个标价 $0 的模型，每天 50 万 Token，到 Telegram 验证后升到每天 100 万，不用绑卡、允许商用。接口兼容 OpenAI（api.xkiro.com/v1）和 Anthropic（api.xkiro.com），可接 Claude Code、Codex、Cline、OpenCode；免费模型以 Mistral、Cohere 系列为主；Claude/GPT 等需付费套餐，其低价属第三方中转，谨慎使用。限额：并发低，无自动故障切换。",
+  "source": "X @SamsDigits；官网 xkiro.com 与 api.xkiro.com/v1/models 核实",
+  "collected_at": "2026-11-08T12:50:00+08:00",
+  "expired": false,
+  "providers": [
+    {
+      "name": "xKiro",
+      "action_url": "https://xkiro.com/register"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "xKiro 模型与定价",
+      "action_url": "https://xkiro.com/"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "platform": "xKiro",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "打开该平台的官网、控制台或文档中给出的注册页。可用的官方入口包括：xKiro：https://xkiro.com/register",
+      "url": "https://xkiro.com/register"
+    },
+    {
+      "step": "登录或注册",
+      "detail": "打开登录或注册页，优先点「Continue with Google / 使用 Google 登录」。没有谷歌按钮时，再用邮箱注册（推荐 Gmail），然后到邮箱查收验证邮件或验证码。不要勾选不必要的营销订阅。遇到手机验证、绑卡、实名或人机验证且无法继续时，请自行在该页完成，不要寻找绕过方法",
+      "url": "https://xkiro.com/register"
+    },
+    {
+      "step": "领取额度或创建 API Key",
+      "detail": "如何领取：到 xkiro.com/register 注册（免绑卡）→ 控制台创建 API Key → OpenAI SDK 填 base URL https://api.xkiro.com/v1，模型选 /v1/models 里标价 0 的 ID（如 mistralai/devstral-medium）。免费档每天 50 万 Token，Telegram 验证后 100 万。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+    },
+    {
+      "step": "建议的密钥设置",
+      "detail": "能设过期时间就选大约一周，能设额度上限就设较低上限。若页面只有「永久」或没有限额选项，按实际界面创建，并尽快把密钥放到安全的地方，而不是聊天记录里"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "回到控制台查看免费额度、余额、模型列表或订单/密钥列表，确认对应项目已经出现。如果是 API，把密钥放到环境变量里，按官方文档发一条最小请求。能正常返回即表示领取成功"
+    }
+  ],
+  "claim_steps": [
+    "到 xkiro.com/register 注册→ 控制台创建 API Key → OpenAI SDK 填 base URL https://api.xkiro.com/v1，模型选 /v1/models 里标价 0 的 ID（如 mistralai/devstral-medium）。"
+  ]
+}

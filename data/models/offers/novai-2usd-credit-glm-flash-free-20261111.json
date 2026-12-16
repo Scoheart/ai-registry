@@ -1,0 +1,61 @@
+{
+  "collected_at": "2026-11-11T01:15:00+08:00",
+  "expired": false,
+  "auto_claim": null,
+  "agents": [],
+  "models": [],
+  "deadline": "",
+  "id": "novai-2usd-credit-glm-flash-free-20261111",
+  "title": "NovAI：新用户 $2 试用额度 + 5 个 GLM/Cog 免费模型（每天 10 次，免绑卡）",
+  "url": "https://aiapi-pro.com/free/index.html",
+  "summary": "据 NovAI 官方免费页与透明度页核实（透明度页生成于 2026-11-09 19:10 UTC）：邮箱注册并验证后，无需信用卡、押金或手机号，即可获得 $2 欢迎额度（透明度页写明有效 14 天），并免费调用 glm-4.7-flash、glm-4.6v-flash、glm-4.1v-thinking-flash、cogview-3-flash、cogvideox-flash。免费档每天 10 次免费模型调用、每分钟 5 次，00:00 UTC+8 重置；接口，Key 以 nvai- 开头。限额：5 个免费模型每天 10 次、5 RPM，视频每天 5 次，另有 $2 欢迎额度（约 14 天）可用于付费模型。截止：免费模型为长期档，额度以控制台为准。",
+  "claim_steps": [
+    "打开 https://aiapi-pro.com/free/index.html 用邮箱注册并完成验证（、免手机号）",
+    "在控制台复制以 nvai- 开头的 API Key，自行妥善保存",
+    "把客户端 base_url 设为 https://aiapi-pro.com/v1，模型填 glm-4.7-flash 等五个免费 ID 之一",
+    "免费档每天 10 次、5 RPM，用尽会 429 直到次日 00:00 UTC+8；$2 欢迎额度可试用付费模型"
+  ],
+  "platform": "NovAI",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "打开官方免费说明 https://aiapi-pro.com/free/index.html，并可对照 https://aiapi-pro.com/transparency.html",
+      "url": "https://aiapi-pro.com/free/index.html"
+    },
+    {
+      "step": "注册并验证邮箱",
+      "detail": "用邮箱注册并完成验证。官方写明不需要信用卡、押金或手机号"
+    },
+    {
+      "step": "创建并保存 Key",
+      "detail": "在控制台复制 nvai- 前缀的 API Key，自行保存，不要发到聊天里"
+    },
+    {
+      "step": "调用与限额",
+      "detail": "base_url 为 https://aiapi-pro.com/v1。$2 欢迎额度按官方透明度页约 14 天有效，只应用于付费目录。不要主动去充值"
+    }
+  ],
+  "model": "glm-4.7-flash / glm-4.6v-flash / glm-4.1v-thinking-flash / cogview-3-flash / cogvideox-flash",
+  "type": "API",
+  "source": "https://aiapi-pro.com/free/index.html ；https://aiapi-pro.com/transparency.html",
+  "product": "NovAI free models + $2 welcome credit",
+  "providers": [
+    {
+      "name": "NovAI 免费档",
+      "action_url": "https://aiapi-pro.com/free/index.html"
+    },
+    {
+      "name": "透明度页",
+      "action_url": "https://aiapi-pro.com/transparency.html"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "coding",
+    "image",
+    "video"
+  ],
+  "barriers": [
+    "need_key"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "zcode-start-plan-5day-glm54-8m-20261130",
+  "title": "智谱 ZCode 新用户体验套餐（Start Plan）：5 天每天 800 万 GLM token（含 GLM-5.4），仅限官方客户端",
+  "platform": "智谱 ZCode",
+  "product": "ZCode Start Plan",
+  "model": "GLM-5.4 / GLM-5.3-Flash",
+  "type": "赠额",
+  "deadline": null,
+  "url": "https://zcode.z.ai/cn/docs/configuration",
+  "source": "ZCode 官方中文文档「连接模型」与「常见问题」（本轮核验）",
+  "summary": "据 ZCode 官方中文文档核验：新用户可领取体验套餐（Start Plan），为期 5 天，每天共 800 万 GLM token，官方表为 GLM-5.4 300 万 + GLM-5.3-Flash 500 万，无需付费即可领取，但只能在官方 ZCode 客户端使用，不是开放平台 API 余额，也不能转到其他工具。文档写体验额度 5 天后到期，并非长期每日额度；未见「到期自动转付费套餐」的表述，升级 GLM Coding Plan 需用户在客户端主动订购。领取窗口起止、是否仍对所有新用户开放、是否要绑卡或实名，官方未写清。这与已过期的 11/13 邀请活动（同样是 5 天每天 800 万）以及后续 Weekend Build 夜间赠额不是同一条。第三方约 11/28 已整理过同类条款，不能当成今天才上线的限时活动。",
+  "claim_steps": [
+    "阅读 https://zcode.z.ai/cn/docs/configuration 确认 Start Plan 当前额度与限制",
+    "安装并打开官方 ZCode 客户端，用浏览器授权登录",
+    "在模型设置左侧领取「Start Plan」/体验套餐",
+    "只在官方客户端内使用；不要把这额度转到其他工具或当成 BigModel API 余额",
+    "不要为领取体验套餐去订购 GLM Coding Plan"
+  ],
+  "claim_guide": [
+    {
+      "step": "阅读官方文档",
+      "detail": "确认 5 天期限和每日额度拆分仍有效。",
+      "url": "https://zcode.z.ai/cn/docs/configuration"
+    },
+    {
+      "step": "在官方客户端领取",
+      "detail": "登录后在模型设置左侧领取 Start Plan。",
+      "url": "https://zcode.z.ai/",
+      "note": "只能在官方客户端用，不是通用 API 额度。"
+    }
+  ],
+  "providers": [],
+  "agents": [
+    {
+      "name": "智谱 ZCode",
+      "action_url": "https://zcode.z.ai/"
+    }
+  ],
+  "models": [
+    {
+      "name": "GLM-5.4",
+      "action_url": "https://zcode.z.ai/cn/docs/configuration"
+    },
+    {
+      "name": "GLM-5.3-Flash",
+      "action_url": "https://zcode.z.ai/cn/docs/configuration"
+    }
+  ],
+  "scenes": [
+    "agent"
+  ],
+  "barriers": [
+    "need_signup",
+    "official_client_only"
+  ],
+  "category": "agents",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "必须在官方 ZCode 客户端登录后领取，且只能在官方客户端使用，不能自动代领，也不能当成通用 API Key 额度。",
+    "at": "2026-11-30T15:15:09+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-11-30T15:15:09+08:00"
+}

@@ -1,0 +1,55 @@
+{
+  "collected_at": "2026-11-11T01:15:00+08:00",
+  "expired": false,
+  "auto_claim": null,
+  "agents": [],
+  "models": [],
+  "deadline": "",
+  "id": "runcrate-github-free-inference-20261111",
+  "title": "Runcrate：GitHub 账号满 30 天可免费用 DeepSeek V4.1 Flash / GLM 5.3 等 5 个开源模型",
+  "url": "https://www.runcrate.ai/inference/free",
+  "summary": "据 Runcrate 官方免费推理页核实：用满 30 天的 GitHub 账号登录即可获得免费推理，无需信用卡，每个 GitHub 账号一份额度。具体余量在控制台 API Keys 页显示。模型 deepseek-ai/DeepSeek-V4.1-Flash、zai-org/GLM-5.3-Flash、zai-org/GLM-5.3、openai/gpt-oss-120b、Qwen/Qwen3.8-Flash；当前免费模型为 DeepSeek V4.1 Flash（含 1017 更新）、GLM 5.3 Flash、GLM 5.3、gpt-oss 120B 与 Qwen3.8 Flash；免费用量按「当前会话」和「每周一重置的周额度」两套限制，先用完哪套就暂停，直到重置；OpenAI 兼容地址为；没有余额时用尽会停止，不会自动扣费。限额：会话额度 + 每周一重置的周额度，先耗尽者生效，精确数字以控制台为准。门槛：GitHub 账号至少 30 天，无需绑卡或信用卡。官方未公布截止时间。",
+  "claim_steps": [
+    "打开 https://www.runcrate.ai/inference/free 用已满 30 天的 GitHub 账号登录",
+    "在控制台创建 API Key，并查看会话/周免费余量",
+    "把客户端 base_url 设为 https://api.runcrate.ai/v1，选用五个免费模型之一",
+    "免费用量用尽且没有余额时请求会停止并提示何时重置，不要主动充值"
+  ],
+  "platform": "Runcrate",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "打开 https://www.runcrate.ai/inference/free，用满 30 天的 GitHub 账号登录。新注册的 GitHub 账号不符合条件",
+      "url": "https://www.runcrate.ai/inference/free"
+    },
+    {
+      "step": "创建 Key",
+      "detail": "在 API Keys 页创建密钥，并查看当前会话和每周额度还剩多少、何时重置"
+    },
+    {
+      "step": "调用",
+      "detail": "base_url 为 https://api.runcrate.ai/v1。官方模型 ID：deepseek-ai/DeepSeek-V4.1-Flash、zai-org/GLM-5.3-Flash、zai-org/GLM-5.3、openai/gpt-oss-120b、Qwen/Qwen3.8-Flash"
+    },
+    {
+      "step": "注意自动扣费",
+      "detail": "没有余额时，免费额度用尽或免费算力繁忙会直接停止。只有账户里有余额才会按半价/忙时原价继续，请不要主动充值，除非你自己决定"
+    }
+  ],
+  "model": "DeepSeek V4.1 Flash / GLM 5.3 Flash / GLM 5.3 / gpt-oss 120B / Qwen3.8 Flash",
+  "type": "API",
+  "source": "https://www.runcrate.ai/inference/free",
+  "product": "Runcrate GitHub free inference",
+  "providers": [
+    {
+      "name": "Runcrate 免费推理页",
+      "action_url": "https://www.runcrate.ai/inference/free"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key"
+  ]
+}

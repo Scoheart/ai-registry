@@ -1,0 +1,65 @@
+{
+  "id": "cerebras-free-trial-5usd-20261009",
+  "title": "Cerebras Inference：$5 试用额度（需绑卡，30 天有效）",
+  "model": "gpt-oss-120b / Qwen3.8-27B 等",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://x.com/calbuldelis69/status/2107817167081406541",
+  "summary": "官方文档：Cerebras 为新账号提供一次性试用额度，无长期免费档。社区免费资源清单亦常收录 Cerebras/Groq/Gemini 等常驻或试用额度。新账号验证支付方式后获一次性 $5 试用额度，30 天过期。限额：试用档约 5 RPM、每模型约 1M tokens/日。需验证支付方式。",
+  "source": "calbuldelis69",
+  "collected_at": "2026-10-09T17:23:25+08:00",
+  "expired": false,
+  "source_post_id": "2107817167081406541",
+  "product": "Cerebras Inference",
+  "providers": [
+    {
+      "name": "Cerebras",
+      "action_url": "https://cloud.cerebras.ai/"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key",
+    "deposit_hold"
+  ],
+  "platform": "Cerebras",
+  "claim_guide": [
+    {
+      "step": "打开控制台",
+      "detail": "打开 Cerebras Cloud 控制台",
+      "url": "https://cloud.cerebras.ai/"
+    },
+    {
+      "step": "登录或注册",
+      "detail": "优先用 Google 登录。2026-11-10 实测：用谷歌账号可以完成注册",
+      "url": "https://cloud.cerebras.ai/"
+    },
+    {
+      "step": "了解绑卡门槛",
+      "detail": "条目与官方文档写明：新账号验证支付方式后，获得一次性 $5 试用额度，30 天过期。无长期免费档。2026-11-10 实测：必须先绑定付款卡才能激活 API，激活后才送 $5 免费额度。是否绑卡请你自己决定。绑卡前看清是否会自动扣费、试用结束后如何计费",
+      "note": "需绑卡才能激活 API。$5 试用 30 天有效"
+    },
+    {
+      "step": "绑卡后再创建 Key",
+      "detail": "只有在 API 已激活的前提下，再到控制台的 API Keys 页面创建密钥。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "在账单或额度页确认 $5 试用已到账及到期日，再用环境变量发一条最小请求"
+    },
+    {
+      "step": "注意事项",
+      "detail": "这是一次性试用，不是长期免费层。到期或用完后继续调用可能会产生费用，请及时删除密钥或停用"
+    }
+  ],
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "需绑定银行卡才能激活 API（有 $5 赠额）",
+    "at": "2026-11-10"
+  }
+}

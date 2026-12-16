@@ -1,0 +1,105 @@
+{
+  "id": "merkium-current-models-permanently-free-api-20261120",
+  "title": "Merkium：当前 7 个自研模型 API 永久免费（免绑卡）",
+  "platform": "Merkium",
+  "product": "Merkium API",
+  "model": "ganymede-1.1 / pluto-1.2-flash / pluto-1.2-pro / ceres-1.0 / ceres-1.0-pro / pluto-1.1-flash / pluto-1.1-pro",
+  "type": "免费层",
+  "deadline": null,
+  "url": "https://www.merkium.nl/docs/pricing",
+  "source": "Merkium 官方定价文档与 Pricing 页（文档页注明 Last verified against the live API on October 20, 2026）；据 X 上的报道于 11/19 提醒",
+  "summary": "Merkium 官方 API 定价文档写明：当前模型通过 API 永久免费使用，按请求或按 token 均不收费，不是试用、也没有到期日；不需要信用卡或账单账户。免费档模型 ID 为 ganymede-1.1、pluto-1.2-flash、pluto-1.2-pro、ceres-1.0、ceres-1.0-pro、pluto-1.1-flash、pluto-1.1-pro。每个 API Key 限制 30 次/分钟（约每 2 秒一次请求）。文档同时写明以后发布的新模型可能收费，但不会改变上述已列出模型的价格。公开 Pricing 页另有一句 pricing may change，请以文档当时页为准。团队自称荷兰独立小组、尚未注册公司。本条为库存补录（官方文档称 2026-10-20 已对照过线上 API）。",
+  "claim_steps": [
+    "打开 chat.merkium.nl 注册或登录",
+    "在 Console 的 API 标签页创建免费 API Key",
+    "将基址设为 https://chat.merkium.nl/api/v1，用 Bearer Token 调用上表模型 ID"
+  ],
+  "claim_guide": [
+    {
+      "step": "阅读定价说明",
+      "detail": "打开官方定价文档，确认当前列出的模型仍为 Free，且不需要信用卡。",
+      "url": "https://www.merkium.nl/docs/pricing"
+    },
+    {
+      "step": "注册或登录",
+      "detail": "打开 chat.merkium.nl，登录或创建账号。官方写创建 Key 免费、没有账单步骤。",
+      "url": "https://chat.merkium.nl",
+      "note": "不要勾选营销订阅"
+    },
+    {
+      "step": "打开 Console",
+      "detail": "进入 Console 的 API 标签页，这里有密钥、接口地址和速率限制说明。",
+      "url": "https://chat.merkium.nl"
+    },
+    {
+      "step": "创建 API Key",
+      "detail": "新建一把 Key 并自行保存。若控制台能设额度上限或过期时间，尽量设较小额度、约 7 天过期。",
+      "url": "https://www.merkium.nl/docs/authentication"
+    },
+    {
+      "step": "设置接口地址",
+      "detail": "OpenAI 兼容基址为 https://chat.merkium.nl/api/v1，请求头使用 Authorization: Bearer <key>。列出模型的 GET /models 也要带 Key，否则会 401。",
+      "url": "https://www.merkium.nl/docs/authentication"
+    },
+    {
+      "step": "选择模型并注意速率",
+      "detail": "model 字段使用文档列出的 ID，例如 ganymede-1.1 或 ceres-1.0。每个 Key 30 次/分钟，超限返回 429 和 Retry-After。",
+      "url": "https://www.merkium.nl/docs/pricing"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Merkium",
+      "action_url": "https://chat.merkium.nl"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "ganymede-1.1",
+      "action_url": "https://www.merkium.nl/docs/pricing"
+    },
+    {
+      "name": "pluto-1.2-flash",
+      "action_url": "https://www.merkium.nl/docs/pricing"
+    },
+    {
+      "name": "pluto-1.2-pro",
+      "action_url": "https://www.merkium.nl/docs/pricing"
+    },
+    {
+      "name": "ceres-1.0",
+      "action_url": "https://www.merkium.nl/docs/pricing"
+    },
+    {
+      "name": "ceres-1.0-pro",
+      "action_url": "https://www.merkium.nl/docs/pricing"
+    },
+    {
+      "name": "pluto-1.1-flash",
+      "action_url": "https://www.merkium.nl/docs/pricing"
+    },
+    {
+      "name": "pluto-1.1-pro",
+      "action_url": "https://www.merkium.nl/docs/pricing"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "api"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-20T00:21:30+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官网称免绑卡，注册后可在 Console 建 Key；本轮自动化无法代填已保存登录或密码，尚未代为注册。",
+    "at": "2026-11-20T00:21:30+08:00"
+  },
+  "updated_at": "2026-11-25T00:21:35+08:00",
+  "update_note": "2026-11-25 控制台 https://chat.merkium.nl 已可打开，页面提示 Charon 与 Ceres 即将弃用。未登录，未能复核「当前 7 个自研模型 API 永久免费」是否仍成立。不要因此自动注册。"
+}

@@ -1,6 +1,6 @@
 # AI Registry
 
-Maintain model and MCP inputs in `data/`. The build writes public snapshots and checksums to `dist/`. AI Gateway, Arca, and Free consume the public files in `dist/`. The model catalog follows Models.dev. Provider IDs are top-level keys, and each provider's `models` object uses the exact upstream API model IDs as keys.
+Maintain model, MCP and agent inputs in `data/`. The build writes public snapshots and checksums to `dist/`. AI Gateway, Arca, and Free consume the public files in `dist/`. The model catalog follows Models.dev. Provider IDs are top-level keys, and each provider's `models` object uses the exact upstream API model IDs as keys.
 
 | Public artifacts | Consumers |
 | --- | --- |
@@ -9,6 +9,18 @@ Maintain model and MCP inputs in `data/`. The build writes public snapshots and 
 | [`dist/mcps/servers.json`](./dist/mcps/servers.json) and [SHA-256](./dist/mcps/servers.json.sha256) | AI Gateway, Arca, and other consumers of the MCP Registry data format |
 
 Fetch these files from `https://raw.githubusercontent.com/Scoheart/ai-registry/main/` followed by the path in the table. To pin a release, use the same full Git commit SHA in the JSON, checksum, and icon URLs. The checksum covers the exact JSON bytes. Each line of the icon manifest contains the lowercase SHA-256, two spaces, and the icon filename from the provider's `icon` field.
+
+## Public offers for Free
+
+| Authoritative records | Generated JSON array |
+| --- | --- |
+| `data/models/offers/<id>.json` | `dist/models/offers.json` |
+| `data/mcps/offers/<id>.json` | `dist/mcps/offers.json` |
+| `data/agents/offers/<id>.json` | `dist/agents/offers.json` |
+
+One record per offer, including archived offers. Use the existing ID and filename when updating a record. Record `id`, `title`, `summary`, `url`, `collected_at`, `expired` and `deadline` (null when unknown). Keep the public allowance, reset cycle, restrictions and sources in `free_terms`, `summary` and evidence links. Only set `provider_id` and `model_ids` when confirmed. Use `section` on MCP offers to choose the existing Free display section (`provider` or `agent`). An API or agent that incidentally supports MCP stays in its primary category. No cross-posting.
+
+Run `npm run build:offers` to generate all three feeds and their adjacent SHA-256 files without refreshing Models.dev. Free consumes these snapshots at build time. The model and MCP protocol catalogs retain their formats. Compute and VPS records remain in Free.
 
 ## Where the data comes from
 
@@ -39,11 +51,11 @@ Edit [`data/models/overlay-providers.json`](./data/models/overlay-providers.json
 }
 ```
 
-The snapshot can include public API routes, model-list and documentation URLs, model capabilities, limits, and prices. Local endpoint templates use a null base URL in the published directory. Store API keys, private endpoints, and account settings in the consuming application. Arca bundles a checksum-verified projection for desktop, CLI, web, and iOS. Keep offer and eligibility details specific to Free in the Free repository.
+The snapshot can include public API routes, model-list and documentation URLs, model capabilities, limits, and prices. Local endpoint templates use a null base URL in the published directory. Store API keys, private endpoints, and account settings in the consuming application. Arca bundles a checksum-verified projection for desktop, CLI, web, and iOS. Maintain public offers and eligibility in this repository.
 
 Run `npm run lint` before committing model catalog changes. It validates all overlay entries, reports duplicate keys and invalid fields, and checks referenced source icons. The model build runs the same input checks. Keep official API and model evidence in the commit description. `npm run catalog:submit` accepts a JSON document with `provider_id`, official `sources`, and a provider `patch` on stdin from a clean worktree. It validates and commits only the overlay, retaining unrelated providers and model fields.
 
-Automation invokes `npm run catalog:submit -- --verify-evidence`. It checks exact model IDs against the provider's public model list, or confirms the inference endpoint and model IDs against the provider's official documentation. Both authenticated and anonymous model APIs are eligible. Free offers and account-specific eligibility belong in the Free repository.
+Automation invokes `npm run catalog:submit -- --verify-evidence`. It checks exact model IDs against the provider's public model list, or confirms the inference endpoint and model IDs against the provider's official documentation. Both authenticated and anonymous model APIs are eligible. Public offers belong in the offer files described above. Keep private account details out of all snapshots.
 
 ## Update an MCP server
 

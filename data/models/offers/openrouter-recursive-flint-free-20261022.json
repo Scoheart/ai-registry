@@ -1,0 +1,78 @@
+{
+  "id": "openrouter-recursive-flint-free-20261022",
+  "title": "OpenRouter：Recursive Flint v1.1 (free) 编程模型免费上线（v1.0:free 已下架）",
+  "model": "recursive/flint-v1.1:free",
+  "type": "模型",
+  "deadline": null,
+  "url": "https://x.com/OpenRouter/status/2113007405563052313",
+  "summary": "OpenRouter 上 Recursive Flint 编程模型的免费线路已换代：官方模型目录显示 recursive/flint-v1.0:free 已下架，现为 recursive/flint-v1.1:free，输入输出均为 $0，262K 上下文，支持推理和工具调用；另有别名 ~recursive/flint-latest:free 始终指向该家族最新版。需 OpenRouter 账号与 API Key，受免费模型限速约束；未公布免费截止时间。这是托管推理接口，不是开源权重下载。",
+  "source": "X @OpenRouter 官方帖 + OpenRouter 模型列表（价格 0/0 已核实）",
+  "collected_at": "2026-10-22T04:52:00+08:00",
+  "expired": false,
+  "source_post_id": "2113007405563052313",
+  "post_time_bj": "2026-10-22T04:39:57+08:00",
+  "product": "OpenRouter",
+  "providers": [
+    {
+      "name": "OpenRouter",
+      "action_url": "https://openrouter.ai/settings/keys"
+    }
+  ],
+  "agents": [
+    {
+      "name": "Traycer",
+      "action_url": "https://traycer.ai/"
+    }
+  ],
+  "models": [
+    {
+      "name": "recursive/flint-v1.1:free",
+      "action_url": "https://openrouter.ai/recursive/flint-v1.1:free"
+    },
+    {
+      "name": "~recursive/flint-latest:free",
+      "action_url": "https://openrouter.ai/~recursive/flint-latest:free"
+    }
+  ],
+  "scenes": [
+    "coding"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "platform": "OpenRouter",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "打开 OpenRouter 登录页。一个账号可以调用当前所有 :free 或标价 $0 的端点，不必按模型重复注册",
+      "url": "https://openrouter.ai/sign-in"
+    },
+    {
+      "step": "登录或注册",
+      "detail": "打开登录页后，优先点「Continue with Google / 使用 Google 登录」。没有谷歌按钮时，再用邮箱注册（推荐 Gmail），然后到邮箱查收验证邮件或验证码。不要勾选不必要的营销订阅。遇到手机验证、绑卡、实名或人机验证且无法继续时，请自行在该页完成，不要寻找绕过方法。OpenRouter 支持 Google、GitHub 和邮箱登录",
+      "url": "https://openrouter.ai/sign-in"
+    },
+    {
+      "step": "创建 API Key",
+      "detail": "登录后打开 Keys 页面，创建一把 API Key。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里。Base URL 一般为 https://openrouter.ai/api/v1",
+      "url": "https://openrouter.ai/keys"
+    },
+    {
+      "step": "确认免费模型",
+      "detail": "在免费模型合集或模型页确认该模型仍标为 :free 或 $0。未充值时，社区与条目里常见的免费档限制大约是每天 50 次请求、每分钟 20 次。累计充值约 $10 后可能提升。具体以 OpenRouter 限额说明为准。名单会变",
+      "url": "https://openrouter.ai/collections/free-models"
+    },
+    {
+      "step": "调用 Flint",
+      "detail": "按模型页使用 Recursive Flint 的 :free 版本（条目写明 flint-v1.1:free（或别名 ~recursive/flint-latest:free），输入输出 $0）"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "用环境变量里的 Key 调一次目标模型。若返回正常内容或明确的限流错误（而不是 401/模型不存在），说明账号和 Key 可用。免费名单变化很快，失败时先回模型页看是否还是 $0"
+    }
+  ],
+  "updated_at": "2026-12-03T09:25:00+08:00",
+  "last_verified_at": "2026-12-03T09:25:00+08:00",
+  "update_source": "https://openrouter.ai/api/v1/models",
+  "update_note": "2026-12-03 核验 OpenRouter 模型目录：flint-v1.0:free 已下架（页面 404），改为 flint-v1.1:free（输入输出 $0，约北京 2026-12-03 05:54 创建，262K 上下文），并新增别名 ~recursive/flint-latest:free，始终指向 Flint 家族最新版。不把别名或开源权重单独入库。"
+}

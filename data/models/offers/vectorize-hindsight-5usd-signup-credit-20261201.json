@@ -1,0 +1,58 @@
+{
+  "id": "vectorize-hindsight-5usd-signup-credit-20261201",
+  "title": "Vectorize Hindsight Cloud：新账号起步送 $5 免费额度（绑卡与是否过期未写清）",
+  "platform": "Vectorize Hindsight",
+  "product": "Hindsight Cloud",
+  "model": "",
+  "type": "注册赠额",
+  "deadline": null,
+  "url": "https://vectorize.io/pricing",
+  "source": "vectorize.io 官方定价页",
+  "summary": "据 Vectorize 官方定价页：Hindsight Cloud 是按 token/次数计费的托管 Agent Memory 服务，页面写 New accounts start with $5 of free credit，用于同一信用余额上的 Memory / Knowledge 操作及 Hindsight Models 推理。这是记忆/检索与专用 decision、rerank、embed 模型，不是通用大模型聊天 API。自托管 Docker 方案为 MIT，官方写可免费自建，但需自备机器。定价页写的是所有新账号起步送 $5，没有写必须用 GitHub 注册。是否必须绑卡、额度是否过期、用尽后是否自动扣费，定价页未写清。未见日历截止，也不能写成今早才上线。",
+  "claim_steps": [
+    "打开 https://vectorize.io/pricing 核对仍写 New accounts start with $5 of free credit",
+    "若要云服务，从定价页的 Start for Free 或 https://ui.hindsight.vectorize.io/signup 注册",
+    "若注册要求绑卡、开通自动扣费或付费订阅，请停止",
+    "自托管可按官网 MIT 方案自行部署，不依赖这 $5"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对定价页",
+      "detail": "确认新账号 $5 的原文还在，并阅读计费说明。",
+      "url": "https://vectorize.io/pricing"
+    },
+    {
+      "step": "选择路径",
+      "detail": "只要云服务再去注册；若只需自托管，按官网 MIT/Docker 说明自行部署。",
+      "url": "https://ui.hindsight.vectorize.io/signup"
+    },
+    {
+      "step": "注册时注意费用",
+      "detail": "若要求绑卡、自动扣费或付费计划，请停止。额度是否过期官网未写清。"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Vectorize Hindsight",
+      "action_url": "https://vectorize.io/pricing"
+    }
+  ],
+  "agents": [],
+  "models": [],
+  "scenes": [
+    "api",
+    "agent-memory"
+  ],
+  "barriers": [
+    "need_signup",
+    "billing_unclear"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方写新账号送 $5，但未写清是否必须绑卡、额度是否过期、用尽后会不会自动扣费。零费用边界未核实，本轮未代注册。",
+    "at": "2026-12-01T09:19:43+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-01T09:19:43+08:00"
+}

@@ -1,0 +1,84 @@
+{
+  "id": "nous-portal-longcat-2.5-free-week-20261107",
+  "title": "Nous Portal：美团 LongCat-2.5 限时免费一周（标 LongCat-2.5:Free）",
+  "model": "LongCat-2.5:Free",
+  "type": "限时",
+  "deadline": "2026-11-13T23:59:59+08:00",
+  "url": "https://x.com/NousResearch/status/2118734093105946792",
+  "summary": "Nous Research 官方宣布：美团 LongCat-2.5（原生多模态，约 1.6T/48B 激活）在 Nous Portal 免费一周。免费档月付额度 0，只跑标 FREE 的模型；想用付费模型再升级；官方称一周，建议 11/13 前用完并盯 Portal 标价；Portal 模型目录现标 LongCat-2.5:Free；免费档仅覆盖 :free 模型，有速率限制。无需绑卡。截止：按 11/6 发帖推算约至 11/13（Portal 页未写精确截止时刻），北京时间 2026-11-13 23:59。",
+  "source": "X @NousResearch；Portal portal.nousresearch.com/models",
+  "collected_at": "2026-11-07T20:45:00+08:00",
+  "expired": true,
+  "source_post_id": "2118734093105946792",
+  "providers": [
+    {
+      "name": "Nous Portal",
+      "action_url": "https://portal.nousresearch.com"
+    },
+    {
+      "name": "Nous Portal Models",
+      "action_url": "https://portal.nousresearch.com/models"
+    }
+  ],
+  "agents": [
+    {
+      "name": "Hermes Agent",
+      "action_url": "https://hermes-agent.nousresearch.com/"
+    }
+  ],
+  "models": [
+    {
+      "name": "LongCat-2.5:Free",
+      "action_url": "https://portal.nousresearch.com/models"
+    },
+    {
+      "name": "LongCat-2.5 介绍",
+      "action_url": "https://longcat.ai/blog/longcat-2.5/"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat",
+    "image"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "platform": "Nous Portal",
+  "claim_guide": [
+    {
+      "step": "打开 Portal",
+      "detail": "打开 Nous Portal。免费档可以免绑卡使用页面上标为 FREE / $0 的模型",
+      "url": "https://portal.nousresearch.com"
+    },
+    {
+      "step": "登录或注册",
+      "detail": "按页面注册或登录免费账号。有 Google 登录时优先使用，否则用邮箱",
+      "url": "https://portal.nousresearch.com"
+    },
+    {
+      "step": "在网页中选用免费模型",
+      "detail": "打开模型列表 https://portal.nousresearch.com/models，只挑选仍标 FREE 或 $0 的模型。2026-11-10 实测：免费模型在网页上能看到也能在 Portal 界面里用。但免费档账户余额为 $0 时，不能创建 API Key。想走 API 需先自行充值，未充值请只用网页或 Hermes Agent",
+      "url": "https://portal.nousresearch.com/models",
+      "note": "免费档余额 $0 时不能建 API Key。免费模型仅网页（及 Hermes）可用"
+    },
+    {
+      "step": "选用 LongCat-2.5:Free",
+      "detail": "在模型列表中选 LongCat-2.5:Free。也可在 Hermes Agent 里把 provider 设为 Nous 后选用该模型"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "在 Portal 对话里对所选 :Free 模型发一条短消息，能正常回复即成功。不要因为建不了 Key 就反复刷新账单。免费档本来就可能没有 API 权限"
+    }
+  ],
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "账户余额为 $0，无法创建 API key；免费模型只能在网页使用",
+    "at": "2026-11-10"
+  },
+  "claim_steps": [
+    "1) 打开 https://portal.nousresearch.com 注册/登录免费账号（免费模型）",
+    "2) 模型列表选 LongCat-2.5:Free",
+    "3) 也可经 Hermes Agent 走 Nous provider"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "exa-promo-codes-40usd-credits-20261025",
+  "title": "Exa 搜索 API 两个优惠码叠加送 $40 额度（EXA20FREEBUFF + EXA20FIRESHIP）",
+  "model": "Exa Search / Contents / Answer API",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://x.com/dragono64v/status/2114203102085886249",
+  "summary": "在 Exa 控制台 Billing 页分别输入 EXA20FREEBUFF 和 EXA20FIRESHIP，每个码加 $20，同一团队可叠加共 $40，可抵扣 Search、Contents、Answer 等接口，适合给 Agent 做联网搜索/RAG。登录 dashboard.exa.ai → Billing → 分别输入 EXA20FREEBUFF 与 EXA20FIRESHIP（各 $20，可叠共 $40）；部分账号需先绑卡验证；码可能随时失效；叠加在 Free Tier 每月 $10 之上；部分账号需先验证支付方式才能使用赠额。截止：码为第三方汇总、官方文档未列出，未写截止时间，可能随时失效。",
+  "source": "X @dragono64v、@KevinWwwrz；aipromonow.com、jidan.si 汇总",
+  "collected_at": "2026-10-25T12:50:00+08:00",
+  "expired": false,
+  "source_post_id": "2114203102085886249",
+  "post_time_bj": "2026-10-25T11:51:14+08:00",
+  "product": "Exa Search API",
+  "providers": [
+    {
+      "name": "Exa",
+      "action_url": "https://dashboard.exa.ai/"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Exa API 定价",
+      "action_url": "https://exa.ai/docs/admin/pricing"
+    }
+  ],
+  "scenes": [
+    "coding"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "platform": "Exa",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "打开该平台的官网、控制台或文档中给出的注册页。可用的官方入口包括：Exa：https://dashboard.exa.ai/",
+      "url": "https://dashboard.exa.ai/"
+    },
+    {
+      "step": "登录或注册",
+      "detail": "先完成注册（优先 Google，其次邮箱）。该优惠通常还要绑定付款方式才能激活免费额度或 API。是否绑卡请你自己决定。绑卡前看清是否会自动扣费",
+      "url": "https://dashboard.exa.ai/"
+    },
+    {
+      "step": "领取额度或创建 API Key",
+      "detail": "登录 dashboard.exa.ai → Billing → 分别输入 EXA20FREEBUFF 与 EXA20FIRESHIP（各 $20，可叠共 $40）。每团队每码一次。部分账号需先绑卡验证。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+    },
+    {
+      "step": "建议的密钥设置",
+      "detail": "能设过期时间就选大约一周，能设额度上限就设较低上限。若页面只有「永久」或没有限额选项，按实际界面创建，并尽快把密钥放到安全的地方，而不是聊天记录里"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "回到控制台查看免费额度、余额、模型列表或订单/密钥列表，确认对应项目已经出现。如果是 API，把密钥放到环境变量里，按官方文档发一条最小请求。能正常返回即表示领取成功"
+    }
+  ]
+}

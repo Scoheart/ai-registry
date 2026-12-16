@@ -1,0 +1,72 @@
+{
+  "id": "siliconflow-xing41-preview-limited-free-20261129",
+  "title": "硅基流动：XingChenAGI/Xing4.1-Preview 限时免费至 12/15（12/16–12/20 为 2 折）",
+  "platform": "硅基流动",
+  "product": "硅基流动 API",
+  "model": "XingChenAGI/Xing4.1-Preview",
+  "type": "限免",
+  "deadline": "2026-12-15T23:59:59+08:00",
+  "url": "https://www.siliconflow.cn/models/XingChenAGI%2FXing4.1-Preview",
+  "source": "硅基流动官方新闻 https://www.siliconflow.cn/news/aa52fbe4-3577-4929-8934-b4f3d4981e91 与模型页（本轮 2026-12-01 21:00 核验）",
+  "summary": "据硅基流动官方新闻中心 2026-12-01 稿核验：即日起至 12 月 15 日，可在硅基流动平台免费调用 Xing4.1-Preview（模型 ID XingChenAGI/Xing4.1-Preview，MoE 总参 285B / 激活 17B，上下文 1,048,576 tokens）；12 月 16 日至 12 月 20 日改为限时 2 折。本轮模型页仍将输入、输出和缓存命中标为「免费 / M Tokens」，并可见「New | 限时免费」。官方新闻未印 12/15、12/20 的具体钟点和时区，本站按北京日期理解，截止先记为 2026-12-15 23:59 北京，2 折期至 12/20；2 折的基准价本轮模型页未列出。模型页仍有「按实际使用量计费」等通用说明，免费期或折扣期结束后可能恢复计费。国内平台常见实名要求，该页未写死，以控制台为准。不要为这次限免去绑卡或预充值。这与 TokenPlus 的 teleai/xing4.1-preview:free 不是同一入口。",
+  "claim_steps": [
+    "打开 https://www.siliconflow.cn/models/XingChenAGI%2FXing4.1-Preview，确认价格表仍为免费，并记下模型 ID XingChenAGI/Xing4.1-Preview",
+    "登录或注册 https://cloud.siliconflow.cn/ 的硅基流动控制台；若控制台要求中国大陆手机号或实名，请本人完成，不要为这次调用去绑卡或充值",
+    "在控制台创建 API Key，并把额度上限尽量设低",
+    "使用 Base URL https://api.siliconflow.cn/v1 ，模型名 XingChenAGI/Xing4.1-Preview，按官方示例调用 chat/completions",
+    "在账单页核对这次调用是否仍为 0；若出现付费或要加卡，立即停止"
+  ],
+  "claim_guide": [
+    {
+      "step": "核验官方模型页",
+      "detail": "确认 XingChenAGI/Xing4.1-Preview 的输入/输出/缓存价格仍显示免费，并查看是否已公布截止时间。",
+      "url": "https://www.siliconflow.cn/models/XingChenAGI%2FXing4.1-Preview"
+    },
+    {
+      "step": "进入控制台",
+      "detail": "登录硅基流动国内控制台。若弹出手机号或实名要求，由本人处理。",
+      "url": "https://cloud.siliconflow.cn/"
+    },
+    {
+      "step": "创建 API Key",
+      "detail": "在控制台生成 Key，并尽量设置较小的额度上限。不要为验证免费去绑卡或充值。"
+    },
+    {
+      "step": "按官方示例调用",
+      "detail": "Base URL 为 https://api.siliconflow.cn/v1，模型名为 XingChenAGI/Xing4.1-Preview，走 chat/completions。"
+    },
+    {
+      "step": "核对账单",
+      "detail": "调用后在账单或用量页确认费用仍为 0。若开始计费或要求加卡，立即停止。",
+      "note": "这与 TokenPlus 的 teleai/xing4.1-preview:free 不是同一条线路。"
+    }
+  ],
+  "providers": [
+    {
+      "name": "硅基流动",
+      "action_url": "https://cloud.siliconflow.cn/"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "XingChenAGI/Xing4.1-Preview",
+      "action_url": "https://www.siliconflow.cn/models/XingChenAGI%2FXing4.1-Preview"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "barriers": [
+    "need_account",
+    "realname_uncertain"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "at": "2026-11-29T00:33:52+08:00",
+    "note": "国内硅基流动控制台常见手机号和实名要求，官方也未写清免费截止与用尽是否改价；本轮未注册或创建 Key，请本人在控制台核验后再用。"
+  },
+  "expired": false,
+  "collected_at": "2026-11-29T00:33:52+08:00"
+}

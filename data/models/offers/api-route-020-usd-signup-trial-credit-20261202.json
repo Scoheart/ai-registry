@@ -1,0 +1,79 @@
+{
+  "id": "api-route-020-usd-signup-trial-credit-20261202",
+  "title": "API-Route：新账号送 $0.20 试用额度，官方写免绑卡",
+  "platform": "API-Route",
+  "product": "API-Route API",
+  "model": "以 GET /v1/models 为准（官方覆盖 GPT、Claude、Gemini、DeepSeek 等，按当前费率扣费）",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://www.api-route.com/pricing",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验 API-Route 官方定价页 https://www.api-route.com/pricing 、官方 llms.txt https://www.api-route.com/llms.txt 、官方 Quickstart https://www.api-route.com/docs/quickstart 与产品说明 https://www.api-route.com/docs/overview。",
+  "summary": "API-Route 是官方托管的 OpenAI 兼容多模型 API 网关，可直接调用，不必自行部署。官方定价页写明：Registration Trial: Automatically receive $0.20 in test credit upon signup (no credit card required)。官方 llms.txt 与 Quickstart 同样写新账号自动获得 $0.20 免费测试额度，可用于 AI Chat 或 API 调用，并按当前模型费率从余额扣减。这是按量扣费注册额度，不是把模型单价标成免费。官方基址为 https://global.api-route.com/v1 ，Authorization: Bearer；Anthropic 兼容客户端用 https://global.api-route.com（不带 /v1）走 /v1/messages。登录后在 API Access 复制 Key。模型 id 以经鉴权的 GET /v1/models 为准。本轮官方文档未写明余额耗尽时的具体 HTTP 状态码，不要自行假定为 402。充值优惠（24 小时内 $5 入账 $6 等）不是免费档，不要为续用去充值，除非你自己决定付费。",
+  "free_terms": "入口：https://www.api-route.com/pricing 。在 https://www.api-route.com/register 注册，登录后到 API Access 复制 API Key，官方定价页写免绑卡。调用 https://global.api-route.com/v1 ，例如 Chat Completions；模型 id 以 GET /v1/models 为准。限额：新账号自动获得 $0.20 测试额度，按当前费率扣减，能打多少次取决于模型和请求大小。本轮官方文档未给出余额耗尽的 HTTP 状态码。这是按量扣费额度，不是单价免费。若注册或创建 Key 时被要求绑卡或打开自动续费，请停止。",
+  "claim_steps": [
+    "打开 https://www.api-route.com/pricing 确认仍写新账号自动获得 $0.20 test credit，并且仍写 no credit card required",
+    "在 https://www.api-route.com/register 注册，登录后到 API Access 复制 API Key；若流程要求绑卡或自动充值，立即停止",
+    "把 OpenAI 兼容请求发到 https://global.api-route.com/v1 （例如 /chat/completions），Authorization: Bearer。模型 id 以 GET /v1/models 为准，不要臆造",
+    "这是按量扣费注册额度（$0.20），不是单价免费。用尽后不要为续用去充值或使用入金优惠，除非你自己决定付费。改价以官方定价页为准"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方定价页",
+      "detail": "确认仍写 Registration Trial 自动发放 $0.20，并且仍写 no credit card required。这是按量扣费试用额度，不是单价免费。",
+      "url": "https://www.api-route.com/pricing"
+    },
+    {
+      "step": "注册并创建 Key",
+      "detail": "在官网注册后，到 API Access 复制 API Key。官方写不必绑卡即可试用。",
+      "url": "https://www.api-route.com/register",
+      "note": "若出现绑卡或自动充值，不要继续。"
+    },
+    {
+      "step": "按官方接口调用",
+      "detail": "OpenAI 兼容基址 https://global.api-route.com/v1 ，Authorization: Bearer。模型列表用 GET /v1/models。",
+      "url": "https://www.api-route.com/docs/quickstart"
+    },
+    {
+      "step": "注意额度边界",
+      "detail": "$0.20 按当前费率扣减。官方本轮未写余额耗尽状态码。不要为续用去充值或领取入金优惠，除非你自己决定付费。",
+      "url": "https://www.api-route.com/llms.txt"
+    }
+  ],
+  "providers": [
+    {
+      "name": "API-Route 定价",
+      "action_url": "https://www.api-route.com/pricing"
+    },
+    {
+      "name": "API-Route 注册",
+      "action_url": "https://www.api-route.com/register"
+    },
+    {
+      "name": "API-Route Quickstart",
+      "action_url": "https://www.api-route.com/docs/quickstart"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "GET /v1/models（以鉴权目录为准）",
+      "action_url": "https://www.api-route.com/docs/overview"
+    }
+  ],
+  "scenes": [
+    "chat"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方写新账号送 $0.20 测试额度、不必绑卡；登录/注册需要本人在场，本轮不能代填凭据，也未代注册。不要为续用去绑卡或充值。",
+    "at": "2026-12-02T03:52:20+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T03:52:20+08:00"
+}

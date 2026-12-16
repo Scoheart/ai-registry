@@ -1,0 +1,49 @@
+{
+  "id": "halx-thx01-free-api-20261010",
+  "title": "HAL-X THX-01：决策模型托管 API 现免费用（免 Key）",
+  "model": "THX-01",
+  "type": "API",
+  "deadline": null,
+  "url": "https://x.com/socketdoofz/status/2108653553078480899",
+  "summary": "HAL-X（@socketdoofz）宣布 THX-01 托管 API 现已免费：无需注册、无需 API Key，直接 curl POST https://api.hal-x.ai/v1/systemone，约 200 次决策/分钟。权重 Apache 2.0 可本地下载；THX-01 是 322M 非自回归多语言决策模型（Apache 2.0），一次前向返回校准概率，支持 choice/noul/score/number/excerpt 与引用；约 10ms/请求；权重可在 Hugging Face 下载，本地 pip install thx01；文档仍写需 Key，但实测无 Key 可调用；有额度/鉴权需求可再走控制台；注意：这是决策/分类模型，不是对话 LLM。",
+  "source": "socketdoofz",
+  "collected_at": "2026-10-10T04:51:54+08:00",
+  "expired": false,
+  "source_post_id": "2108653553078480899",
+  "product": "HAL-X THX-01",
+  "providers": [
+    {
+      "name": "HAL-X API",
+      "action_url": "https://api.hal-x.ai/docs/thx-01"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "THX-01",
+      "action_url": "https://huggingface.co/doofz/THX-01"
+    }
+  ],
+  "scenes": [
+    "coding"
+  ],
+  "barriers": [
+    "zero_signup"
+  ],
+  "platform": "HAL-X",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "这一条通常免注册、免 API Key，打开即可用。不要被社交媒体链接带到仿冒站，优先用下面的官方地址。可用的官方入口包括：HAL-X API：https://api.hal-x.ai/docs/thx-01。注册/登录入口：https://duck.ai/",
+      "url": "https://api.hal-x.ai/docs/thx-01"
+    },
+    {
+      "step": "直接使用",
+      "detail": "托管 API 免 Key、免注册，约 200 decisions/min。权重 Apache 2.0 可本地下载"
+    },
+    {
+      "step": "如需接入工具",
+      "detail": "若要把公开端点接到本地工具，只填写条目或官方文档里已经写明的 URL、请求头或模型名。不要把其他平台的密钥填进去。免 Key 的公共接口往往有排队、限流，且不稳定"
+    }
+  ]
+}

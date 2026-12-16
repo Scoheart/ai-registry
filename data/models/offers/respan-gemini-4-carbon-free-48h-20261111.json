@@ -1,0 +1,54 @@
+{
+  "id": "respan-gemini-4-carbon-free-48h-20261111",
+  "title": "Respan：Gemini 4 Carbon 限免 48 小时（:free 模型，免绑卡，只需 API key）",
+  "platform": "Respan",
+  "product": "Respan LLM Gateway",
+  "model": "Gemini 4 Carbon（gemini-4-carbon:free）",
+  "type": "限免",
+  "deadline": "2026-11-13T06:37:00+08:00",
+  "url": "https://platform.respan.ai/platform/models/gemini-4-carbon%3Afree",
+  "source": "据 X 上的报道（@HendrixLiu29208，2026-11-11 06:37 北京）；Respan 模型页与 2026-11-04 changelog（respan.ai）",
+  "collected_at": "2026-11-11T08:10:00+08:00",
+  "expired": true,
+  "summary": "据 X 上的报道，Respan 把 Google 新出的 Gemini 4 Carbon 在其网关上限免 48 小时，「不用绑卡、不用充值，只要 API key」。注册 platform.respan.ai → API keys 页建 key；请求，model=google_gemini_ai/gemini-4-carbon:free；免卡，促销剩余额度见响应；限 48 小时（约至 11/13 06:37 北京，按 X 帖推算）；Respan 模型页显示 gemini-4-carbon:free 输入输出均为 Free、1M 上下文；Respan 11/4 changelog 说明 :free 后缀的促销模型会在响应里显示剩余额度。无需绑卡。截止：按帖子发布时间推算约 11/13 06:37 北京，官方页未写明确截止，北京时间 2026-11-13 06:37。",
+  "claim_steps": [
+    "打开 platform.respan.ai 注册或登录",
+    "在 API keys 页创建 key",
+    "调用 https://gateway.respan.ai/v1/chat/completions，model 填 google_gemini_ai/gemini-4-carbon:free",
+    "约 11/13 06:37 北京前使用（48 小时限免）"
+  ],
+  "claim_guide": [
+    {
+      "step": "打开模型页",
+      "detail": "打开 Respan 上 Gemini 4 Carbon :free 的模型页，确认 Input/Output 显示 Free",
+      "url": "https://platform.respan.ai/platform/models/gemini-4-carbon%3Afree",
+      "note": "页面为单页应用，需浏览器打开"
+    },
+    {
+      "step": "注册或登录",
+      "detail": "在 Respan 平台注册账号或登录（具体登录方式以页面为准）",
+      "url": "https://platform.respan.ai/"
+    },
+    {
+      "step": "创建 API key",
+      "detail": "在控制台的 API keys 页面新建一个 key（官方文档：Sign up and create a key on the API keys page）",
+      "url": "https://www.respan.ai/docs/integrations/gateway/model-providers/gemini"
+    },
+    {
+      "step": "发请求",
+      "detail": "POST https://gateway.respan.ai/v1/chat/completions，Header 带 Authorization: Bearer 你的 key，model=google_gemini_ai/gemini-4-carbon:free",
+      "url": "https://platform.respan.ai/platform/models/gemini-4-carbon%3Afree",
+      "note": "响应里会显示促销剩余额度（11/4 changelog）"
+    },
+    {
+      "step": "注意截止",
+      "detail": "X 帖称限免 48 小时，按发帖时间推算约 11/13 06:37 北京结束，以官方为准",
+      "url": "https://x.com/HendrixLiu29208/status/2120284649956221394"
+    }
+  ],
+  "auto_claim": {
+    "status": "success",
+    "note": "已用 Google 注册 Respan 并建好 key「Scoheart」（$1 终身额度上限、11/18 过期）；key 明文未取回，需在 Respan 控制台查看",
+    "at": "2026-11-11T08:16:00+08:00"
+  }
+}

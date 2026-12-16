@@ -1,0 +1,65 @@
+{
+  "agents": [],
+  "models": [],
+  "expired": false,
+  "collected_at": "2026-11-11T03:05:00+08:00",
+  "auto_claim": {
+    "status": "failed",
+    "note": "Google 授权后跳到「Something went wrong」错误页，未注册成功，下轮重试。",
+    "at": "2026-11-11T03:28:00+08:00"
+  },
+  "id": "sarvam-ai-inr100-signup-credits-20261111",
+  "providers": [
+    {
+      "name": "Sarvam AI",
+      "action_url": "https://dashboard.sarvam.ai"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "audio",
+    "translate"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "title": "Sarvam AI：验证用户注册送 ₹100 免费额度（永不过期，语音 / 翻译 / Sarvam-105B 对话通用）",
+  "platform": "Sarvam AI",
+  "product": "Sarvam AI API",
+  "model": "",
+  "type": "额度",
+  "deadline": "",
+  "url": "https://docs.sarvam.ai/api/getting-started/ratelimits",
+  "source": "Sarvam AI 官方文档 docs.sarvam.ai（Credits & Rate Limits）；aifree.dev 收录页",
+  "summary": "据 Sarvam AI 官方文档：每个完成验证的用户注册即送 ₹100 免费额度，可用于全部 API（语音识别 Saaras、语音合成 Bulbul、翻译、文档智能、Sarvam-105B 对话等），额度永不过期。据 aifree.dev。₹100 一次性，全部 API 通用，永不过期；限速：多数 API 每分钟 60 次，Sarvam-105B 每分钟 40 次（按账号计）；额度用完后需充值或升级套餐；Starter 档限速：语音、翻译、文本类每分钟 60 次，Sarvam-105B 每分钟 40 次，按账号计（不是按 Key）。无需绑卡（据 aifree.dev）。无截止日。",
+  "claim_steps": [
+    "打开 Sarvam Dashboard 注册并完成验证",
+    "₹100 免费额度自动到账",
+    "在 Dashboard 创建 API Key",
+    "按文档调用语音、翻译或 Sarvam-105B 对话接口"
+  ],
+  "claim_guide": [
+    {
+      "step": "注册 Sarvam",
+      "detail": "打开 Sarvam AI Dashboard 注册账号并完成验证",
+      "url": "https://dashboard.sarvam.ai"
+    },
+    {
+      "step": "确认额度",
+      "detail": "官方文档写明每个完成验证的用户注册即送 ₹100，全部 API 通用，永不过期",
+      "url": "https://docs.sarvam.ai/api/getting-started/ratelimits"
+    },
+    {
+      "step": "创建 API Key",
+      "detail": "在 Dashboard 里创建 API Key，具体位置以页面为准"
+    },
+    {
+      "step": "调用接口",
+      "detail": "可调用语音识别（Saaras）、语音合成（Bulbul）、翻译、文档智能和 Sarvam-105B 对话等接口，详见官方文档"
+    },
+    {
+      "step": "注意限速",
+      "detail": "Starter 档：语音、翻译、文本类每分钟 60 次，Sarvam-105B 每分钟 40 次，按账号计（多个 Key 共用）。额度用完后调用会报错，需充值或升级"
+    }
+  ]
+}

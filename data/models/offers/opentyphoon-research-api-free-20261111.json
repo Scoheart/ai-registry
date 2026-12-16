@@ -1,0 +1,64 @@
+{
+  "id": "opentyphoon-research-api-free-20261111",
+  "title": "OpenTyphoon（SCB 10X）：Typhoon 2.5 研究展示 API 免费开放",
+  "deadline": "",
+  "url": "https://docs.opentyphoon.ai/en/faq/",
+  "summary": "据 OpenTyphoon 官方 FAQ 与限流文档核实，由 SCB 10X 维护的 Typhoon API 是 research showcase，免费使用。需在 https://opentyphoon.ai 注册获取 API Key。模型 typhoon-v2.5-30b-a3b-instruct（另有 2.1-12B、OCR、ASR）；官方会收集 usage data 改进模型；官方会收集用量数据以改进模型。限额：2.5/2.1 为 5 RPS、200 RPM，OCR 为 2 RPS/20 RPM；对话模型 typhoon-v2.5-30b-a3b-instruct 限流 5 RPS / 200 RPM，面向泰语与英语。门槛：官方称免费，文档未要求绑卡。官方未公布截止时间。",
+  "claim_steps": [
+    "打开 https://opentyphoon.ai 注册并获取 API key",
+    "base_url 填 https://api.opentyphoon.ai/v1",
+    "对话模型填 typhoon-v2.5-30b-a3b-instruct",
+    "注意 5 RPS / 200 RPM 限流，以及用量数据会被收集"
+  ],
+  "collected_at": "2026-11-11T00:40:00+08:00",
+  "expired": false,
+  "auto_claim": null,
+  "platform": "OpenTyphoon",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "打开 OpenTyphoon 官网注册并申请 API Key：https://opentyphoon.ai/。文档：https://docs.opentyphoon.ai/en/。FAQ：https://docs.opentyphoon.ai/en/faq/。限流：https://docs.opentyphoon.ai/en/rate-limits/",
+      "url": "https://opentyphoon.ai/"
+    },
+    {
+      "step": "注册并获取 API Key",
+      "detail": "按官网提示注册/登录并进入 playground 获取 API Key。官方 FAQ 写明：Typhoon API 是 research showcase，免费使用。文档未要求绑卡。请自行保存密钥，不要发到聊天里",
+      "url": "https://opentyphoon.ai/"
+    },
+    {
+      "step": "按官方兼容接口调用",
+      "detail": "OpenAI 兼容 base_url 为 https://api.opentyphoon.ai/v1，调用 POST /v1/chat/completions，Authorization: Bearer <API Key>。主力对话模型 ID 为 typhoon-v2.5-30b-a3b-instruct，另有 typhoon-v2.1-12b-instruct、typhoon-ocr、typhoon-asr-realtime。模型针对泰语与英语"
+    },
+    {
+      "step": "确认限额与数据条款",
+      "detail": "typhoon-asr-realtime 为 100 RPM。超限返回 429。FAQ 写明会收集 usage data 用于改进模型和 API，不会把数据分享给第三方。API 目前为 beta，按 as-is 提供，无正式支持"
+    }
+  ],
+  "model": "typhoon-v2.5-30b-a3b-instruct 等",
+  "type": "API",
+  "source": "https://docs.opentyphoon.ai/en/faq/ ；https://docs.opentyphoon.ai/en/rate-limits/ ；https://docs.opentyphoon.ai/en/api-reference/",
+  "product": "OpenTyphoon / Typhoon API",
+  "providers": [
+    {
+      "name": "OpenTyphoon",
+      "action_url": "https://opentyphoon.ai/"
+    },
+    {
+      "name": "Typhoon Docs",
+      "action_url": "https://docs.opentyphoon.ai/en/"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Typhoon 2.5",
+      "action_url": "https://opentyphoon.ai/model/typhoon2-5"
+    }
+  ],
+  "scenes": [
+    "chat"
+  ],
+  "barriers": [
+    "need_key"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "agents": [],
+  "models": [],
+  "providers": [
+    {
+      "name": "LLMTR",
+      "action_url": "https://llmtr.com"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "expired": true,
+  "collected_at": "2026-11-11T02:06:00+08:00",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "只支持邮箱+密码注册（无 Google 登录），本轮无法生成并保存密码，需本人注册",
+    "at": "2026-11-11T02:22:00+08:00"
+  },
+  "id": "llmtr-qwen38-max-free-3m-tokens-nov13-20261111",
+  "title": "LLMTR：Qwen3.8-Max 免费版每账号 300 万 Tokens（至 11/13 03:00 土耳其时间）",
+  "platform": "LLMTR",
+  "product": "LLMTR Qwen3.8-Max Free",
+  "model": "qwen/qwen3.8-max-free",
+  "type": "API",
+  "deadline": "2026-11-13T08:00:00+08:00",
+  "url": "https://llmtr.com",
+  "source": "赛博鸡蛋 jidan.si 快讯；llmtr.com/v1/models 公开接口实测（qwen/qwen3.8-max-free 描述写明 13 Kasım 2026 03:00 TSİ 前免费）",
+  "summary": "据赛博鸡蛋快讯，并经 LLMTR 公开模型接口实测核实。262K 上下文，支持文本和图像输入，OpenAI 兼容，base_url https://llmtr.com/v1。每账号 300 万 Tokens（输入+输出+缓存合计，用完不续）；无需预充值；高峰 503 按 Retry-After 重试；免费额度提前用完会提前关闭，高峰期可能返回 503；同一接口还列有 LFM3-1.7B（至 12/30 免费）、Parallel 网搜（至 2027-01-04 免费）等免费模型。截止北京时间 2026-11-13 03:00 土耳其时间（北京 11/13 08:00），额度池提前耗尽会提前关闭。",
+  "claim_steps": [
+    "打开 https://llmtr.com 注册账号并创建 API Key",
+    "客户端 base_url 设为 https://llmtr.com/v1，模型填 qwen/qwen3.8-max-free",
+    "每账号 300 万 Tokens，北京 11/13 08:00 前用完",
+    "高峰期 503 时按 Retry-After 重试"
+  ],
+  "claim_guide": [
+    {
+      "step": "注册 LLMTR",
+      "detail": "打开 LLMTR 官网注册账号（土耳其 Knowhy 公司运营的 AI 网关，一个 Key 调多家模型）",
+      "url": "https://llmtr.com"
+    },
+    {
+      "step": "创建 API Key",
+      "detail": "在控制台创建 API Key，无需预充值"
+    },
+    {
+      "step": "配置客户端",
+      "detail": "base_url 填 https://llmtr.com/v1（OpenAI 兼容），模型填 qwen/qwen3.8-max-free。实测公开 /v1/models 接口列有此模型，描述写明免费至 2026-11-13 03:00 土耳其时间",
+      "url": "https://llmtr.com/v1/models"
+    },
+    {
+      "step": "注意额度与截止",
+      "detail": "每账号 300 万 Tokens，输入、输出、缓存读取合计，用完不续。平台免费额度池提前耗尽会提前关闭"
+    },
+    {
+      "step": "其他免费模型",
+      "detail": "同一接口还列有 liquid/lfm3-1.7b-free（至 12/30 免费）、qwen/qwen3.8-27b-free（每日配额）、parallel/parallel-free 网搜（至 2027-01-04）等，以 /v1/models 实时描述为准"
+    }
+  ]
+}

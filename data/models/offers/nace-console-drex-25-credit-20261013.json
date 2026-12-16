@@ -1,0 +1,60 @@
+{
+  "id": "nace-console-drex-25-credit-20261013",
+  "title": "Nace Console：符合条件的新账号送 $5 API 额度（3 个月有效，Drex 决策模型 + 文档处理）",
+  "model": "Drex 2.0 / Drex 1.5（开源权重）、Nace Document Intelligence 1.0",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://x.com/MAXdeg0/status/2109731683326980216",
+  "summary": "Nace 的开发者控制台 Console 一个 API Key 同时调用 Drex 决策模型（给每个选项输出校准概率，适合路由、分类、工具选择）和文档处理（解析、拆分、分类、抽取）。据 Nace 官网定价页（2026-11-11 13:20 北京核对）和模真真 11/10 报道，注册赠款已从早先的 $25 改为 $5：符合条件的新账号获 $5 额度，有效期 3 个月，所有调用共用这一余额，之后按量充值。据模真真报道，可用 Google、注册满 30 天的 GitHub 账号或邮箱加验证非预付银行卡注册；同一邮箱只送一次、临时邮箱不送，同一网络或同一公司邮箱域名每 24 小时各限 3 个账号获赠。不打开 Auto-pay 就不会超额扣费。Drex 1.5 权重可在 GitHub / Hugging Face 免费自部署。",
+  "source": "MAXdeg0（官网 nace.ai/developers 核实 $25 额度条款）",
+  "collected_at": "2026-10-13T03:55:00+08:00",
+  "expired": false,
+  "source_post_id": "2109731683326980216",
+  "product": "Nace Console",
+  "providers": [
+    {
+      "name": "Nace Console（创建 API Key）",
+      "action_url": "https://console.nace.ai/login"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Drex / NDI（官网介绍页）",
+      "action_url": "https://www.nace.ai/developers"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "platform": "Nace",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "打开该平台的官网、控制台或文档中给出的注册页。可用的官方入口包括：Nace Console（创建 API Key）：https://console.nace.ai/login。注册/登录入口：https://console.nace.ai/",
+      "url": "https://console.nace.ai/login"
+    },
+    {
+      "step": "登录或注册",
+      "detail": "打开登录或注册页，优先点「Continue with Google / 使用 Google 登录」。没有谷歌按钮时，再用邮箱注册（推荐 Gmail），然后到邮箱查收验证邮件或验证码。不要勾选不必要的营销订阅。遇到手机验证、绑卡、实名或人机验证且无法继续时，请自行在该页完成，不要寻找绕过方法",
+      "url": "https://console.nace.ai/login"
+    },
+    {
+      "step": "领取额度或创建 API Key",
+      "detail": "新账号 $25 额度，30 天内有效。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+    },
+    {
+      "step": "建议的密钥设置",
+      "detail": "能设过期时间就选大约一周，能设额度上限就设较低上限。若页面只有「永久」或没有限额选项，按实际界面创建，并尽快把密钥放到安全的地方，而不是聊天记录里"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "回到控制台查看免费额度、余额、模型列表或订单/密钥列表，确认对应项目已经出现。如果是 API，把密钥放到环境变量里，按官方文档发一条最小请求。能正常返回即表示领取成功"
+    }
+  ],
+  "terms_updated_at": "2026-11-11T13:10:00+08:00"
+}

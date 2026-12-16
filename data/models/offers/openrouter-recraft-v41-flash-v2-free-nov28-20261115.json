@@ -1,0 +1,71 @@
+{
+  "id": "openrouter-recraft-v41-flash-v2-free-nov28-20261115",
+  "title": "OpenRouter：Recraft V4.1 Flash V2 文生图限时免费（recraft/recraft-v4.1-flash-v2:free，至 11/28）",
+  "platform": "OpenRouter",
+  "product": "OpenRouter",
+  "model": "recraft/recraft-v4.1-flash-v2:free",
+  "type": "限免",
+  "deadline": "2026-11-28T23:59:59+08:00",
+  "url": "https://openrouter.ai/recraft/recraft-v4.1-flash-v2:free",
+  "source": "OpenRouter 模型接口（2026-11-15 00:20 北京核对，expiration_date 2026-11-28）与模型页；据 X 上的报道（@ModelsOnOR，帖子 2121391098585379170，2026-11-13 23:53 UTC）",
+  "summary": "据 OpenRouter 官方 API 本轮核验（2026-11-29 约 00:16 北京）：免费线路 recraft/recraft-v4.1-flash-v2:free 的 /endpoints 已返回空数组，主列表 13 条零价模型中已无 Recraft，模型页也不再显示 “Free variant retiring November 28, 2026” 横幅。付费线路 recraft/recraft-v4.1-flash-v2 仍在（约 $0.007/image）。精确下线钟点未知（2026-11-28 00:08 北京时免费端点仍在）。据 X 上的报道有人称当日 08:00 下线，官方账号未发帖证实该时刻，以 API 为准视为已结束。只需 OpenRouter 账号，不用绑卡；该免费线路现已不可用。",
+  "claim_steps": [
+    "登录 OpenRouter，在 Keys 页面创建或使用已有 API Key（建议设低额度上限）",
+    "打开模型页确认 recraft/recraft-v4.1-flash-v2:free 仍标 Free",
+    "用 OpenRouter 图片生成接口调用，模型名填 recraft/recraft-v4.1-flash-v2:free"
+  ],
+  "claim_guide": [
+    {
+      "step": "登录 OpenRouter",
+      "detail": "用已有账号登录 OpenRouter，没有就用 Google 账号注册",
+      "url": "https://openrouter.ai/",
+      "note": "已有账号无需重新注册"
+    },
+    {
+      "step": "创建或使用 API Key",
+      "detail": "进入 Keys 页面创建 Key，并设很低的额度上限；已有 Key 也可直接用",
+      "url": "https://openrouter.ai/settings/keys",
+      "note": ""
+    },
+    {
+      "step": "确认免费线路仍在",
+      "detail": "打开 Recraft V4.1 Flash V2 (free) 模型页，确认价格仍显示 Free",
+      "url": "https://openrouter.ai/recraft/recraft-v4.1-flash-v2:free",
+      "note": "接口写明 11/28 到期"
+    },
+    {
+      "step": "按图片生成文档调用",
+      "detail": "按 OpenRouter 图片生成文档发请求，模型名填 recraft/recraft-v4.1-flash-v2:free",
+      "url": "https://openrouter.ai/docs/features/multimodal/image-generation",
+      "note": "只支持文字生成图片"
+    }
+  ],
+  "providers": [
+    {
+      "name": "OpenRouter",
+      "action_url": "https://openrouter.ai/settings/keys"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "recraft/recraft-v4.1-flash-v2:free",
+      "action_url": "https://openrouter.ai/recraft/recraft-v4.1-flash-v2:free"
+    }
+  ],
+  "scenes": [
+    "image"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-15T00:15:00+08:00",
+  "expired": true,
+  "auto_claim": {
+    "status": "success",
+    "note": "你已有 OpenRouter 账号和 key，不用新领，现有 key 走图片生成接口即可。",
+    "at": "2026-11-15T00:15:00+08:00"
+  },
+  "last_verified_at": "2026-11-28T00:25:01+08:00"
+}

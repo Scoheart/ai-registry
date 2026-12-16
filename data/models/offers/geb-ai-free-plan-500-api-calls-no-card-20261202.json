@@ -1,0 +1,77 @@
+{
+  "id": "geb-ai-free-plan-500-api-calls-no-card-20261202",
+  "title": "Geb AI：官方 Free 档每月 500 次 API 调用（免绑卡，无按 token 收费）",
+  "platform": "Geb AI",
+  "product": "Geb API",
+  "model": "geb",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://gebai.ca/developers",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验官方定价页 https://gebai.ca/pricing 、官方开发者指南 https://gebai.ca/developers 与官方首页 https://gebai.ca/ 。不要把 Basic $2、Pro $15、Master $200、Developer $1,500 或企业席位写成新条。本轮未代注册或创建 API key。",
+  "summary": "Geb AI（Green Union Capital Inc.）提供官方托管的 OpenAI 兼容 Chat Completions API，可直接调用，不必自行部署。官方首页写：Free to start. No card needed. 官方定价页 Free 档为 $0 / month，并写 API calls (500 / mo), keys in Profile → API keys; developer guide at gebai.ca/developers。官方开发者指南写：Base URL https://api.gebai.ca/v2；Sign in required. Free accounts get 500 calls a month. No per-token charges.；Every plan can use the API, Free included: a Free account can create keys and make 500 calls per billing period.；对照表 Free 500、Basic 1,500、Pro 10,000、Master 100,000、Developer Unlimited；The period is your subscription billing period, or the calendar month (UTC) if you have no subscription. Only successful calls count. 官方还写额度与速率按账户统计（覆盖全部密钥），每账户最多 10 个有效密钥；一次工具往返计 2 次调用；各档每分钟突发上限 120 次。定价页写 All prices in CAD. Billed monthly. 官方示例模型名为 geb，鉴权为 Authorization: Bearer geb_live_...，路径 /v2/chat/completions（/v1 为别名）。官方错误表写月度额度用尽返回 429 quota_exceeded，并写 Waiting for the reset is the only fix, or a plan change；同时有 429 rate_limit_exceeded 与 429 rate_limit_error / geb_concurrency_limit。不要为继续调用去升级付费档。官方个人资料文案写对话学习（Help improve Geb）This is on by default on every plan，可在个人资料关闭；关闭后只影响之后的对话。本轮未代注册或创建 Key。",
+  "free_terms": "入口：https://gebai.ca/developers 。官方首页写免绑卡（No card needed），定价页 Free 档 $0 / month，包含每月 500 次 API 调用。在 https://gebai.ca 注册并登录后，到 https://gebai.ca/profile/api-keys 创建 Key。调用基址 https://api.gebai.ca/v2 ，模型名填 geb，Header 为 Authorization: Bearer geb_live_... 。官方写价格以加元按月计；不计 token、无按 token 收费。额度与速率按账户统计，覆盖该账户全部密钥，每账户最多 10 个有效密钥。无订阅时按日历月（UTC）计算周期，只统计成功调用，失败与带 Idempotency-Key 的重放不占额度；官方还写一次工具往返计 2 次调用。每分钟突发上限官方写各档均为 120 次。用尽时官方写返回 429 quota_exceeded，应等待重置（见响应体 reset_at 或头 X-Quota-Reset），不要为提限去购买付费档，除非你自己决定付费。截止：官方未公布。若注册或创建 Key 时被要求绑卡或付款，请停止。",
+  "claim_steps": [
+    "打开 https://gebai.ca/pricing 与 https://gebai.ca/developers ，确认仍写 Free $0、No card needed，以及 Free 账户每月 500 次 API 调用、无按 token 收费",
+    "在 https://gebai.ca 注册并登录；官方写免绑卡。若流程要求绑卡或付款，立即停止。本轮不能代注册",
+    "到 https://gebai.ca/profile/api-keys 创建 API key，把请求发到 https://api.gebai.ca/v2/chat/completions ，模型名必须是 geb，使用 Authorization: Bearer geb_live_... ；不要把付费档的更高次数写成新条",
+    "官方限额为每个计费周期 500 次成功调用（无订阅时按 UTC 日历月），按账户统计，每账户最多 10 个有效密钥；一次工具往返计 2 次调用。用尽返回 429 quota_exceeded，应等待重置，不要为继续调用去升级 Basic/Pro/Master/Developer。官方未写截止日，改价以定价页与开发者指南为准"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方定价与开发者指南",
+      "detail": "确认 Free 仍为 $0、免绑卡，且包含每月 500 次 API 调用、无按 token 收费。",
+      "url": "https://gebai.ca/pricing"
+    },
+    {
+      "step": "注册并创建 Key",
+      "detail": "在 Geb AI 注册登录后，到 Profile → API keys 创建密钥。官方写免绑卡。若出现绑卡或付款，不要继续。",
+      "url": "https://gebai.ca/profile/api-keys"
+    },
+    {
+      "step": "按官方接口调用并注意用尽行为",
+      "detail": "基址 https://api.gebai.ca/v2 ，模型名 geb。月度额度用尽官方写返回 429 quota_exceeded。不要为提限去购买付费档。",
+      "url": "https://gebai.ca/developers"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Geb AI 定价",
+      "action_url": "https://gebai.ca/pricing"
+    },
+    {
+      "name": "Geb AI 开发者指南",
+      "action_url": "https://gebai.ca/developers"
+    },
+    {
+      "name": "Geb AI API keys",
+      "action_url": "https://gebai.ca/profile/api-keys"
+    },
+    {
+      "name": "Geb AI 首页",
+      "action_url": "https://gebai.ca/"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "geb",
+      "action_url": "https://gebai.ca/developers"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方写免绑卡注册后，可在 Profile → API keys 创建密钥，Free 档每月 500 次成功调用。登录/注册需要本人在场，本轮不能代填凭据，也未代注册。不要为领取或提高这 500 次额度去购买付费档。",
+    "at": "2026-12-02T07:19:00+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T07:19:00+08:00"
+}

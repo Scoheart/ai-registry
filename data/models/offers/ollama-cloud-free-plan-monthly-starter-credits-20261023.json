@@ -1,0 +1,55 @@
+{
+  "id": "ollama-cloud-free-plan-monthly-starter-credits-20261023",
+  "title": "Ollama Cloud：旧免费月度入门额度已不适用，现按 token 付费",
+  "model": "Ollama Cloud 入门模型（如 gpt-oss、gemma4、glm-5.3-flash 等，以官网为准）",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://x.com/hodu382759/status/2113448823590990305",
+  "summary": "2026-11-12 复核：Ollama 当前定价已将入门方案列为 Pay as you go，所有云模型均按 token 计费；页面的 $0 指无订阅费，不代表免费云端调用，也不再承诺免费账号每月重置入门额度。Pay as you go 为 3 个并发请求，云调用使用购买的 usage credits。旧“免费月额度、并发 1”的说明已过时，本条从进行中的免费活动中移除。自行在本地硬件运行模型仍可免费使用 Ollama 软件，不含云算力。官方未提供旧政策结束的精确时刻，故不臆造截止时间。",
+  "source": "原线索：X @hodu382759；2026-11-12 复核 https://ollama.com/pricing 的 Pay as you go、Model pricing 与 Usage FAQ",
+  "collected_at": "2026-10-23T10:50:00+08:00",
+  "expired": true,
+  "source_post_id": "2113448823590990305",
+  "post_time_bj": "2026-10-23T09:54:00+08:00",
+  "product": "Ollama Cloud",
+  "providers": [
+    {
+      "name": "Ollama 定价与免费额度说明",
+      "action_url": "https://ollama.com/pricing"
+    },
+    {
+      "name": "Ollama 注册/登录",
+      "action_url": "https://ollama.com/signup"
+    }
+  ],
+  "agents": [
+    {
+      "name": "Ollama 下载",
+      "action_url": "https://ollama.com/download"
+    }
+  ],
+  "models": [
+    {
+      "name": "Ollama 云模型列表",
+      "action_url": "https://ollama.com/search?c=cloud"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key",
+    "need_client"
+  ],
+  "platform": "Ollama",
+  "claim_guide": [
+    {
+      "step": "核对当前计费",
+      "detail": "旧免费月度云额度已不适用。先读现行定价，不要因 $0 订阅价误以为云模型免费；本条不提供免费领取步骤。",
+      "url": "https://ollama.com/pricing"
+    }
+  ],
+  "updated_at": "2026-11-12T09:00:00+08:00",
+  "expired_reason": "官方现行方案为所有云模型按 token 计费，不再列出旧免费月度入门额度；$0 为无订阅费。"
+}

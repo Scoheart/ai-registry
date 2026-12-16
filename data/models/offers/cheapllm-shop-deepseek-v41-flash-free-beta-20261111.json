@@ -1,0 +1,79 @@
+{
+  "id": "cheapllm-shop-deepseek-v41-flash-free-beta-20261111",
+  "title": "cheapllm.shop：DeepSeek V4.1 Flash 1017 公测期免费、不限速（公测后保留每小时 5K 入 / 1K 出 永久免费档）",
+  "platform": "cheapllm.shop",
+  "product": "cheapllm.shop API",
+  "model": "deepseek-v4.1-flash-1017",
+  "type": "API",
+  "deadline": null,
+  "url": "https://cheapllm.shop/docs",
+  "source": "GitHub mvalentsev/awesome-free-ai-coding 11/10 新增条目；cheapllm.shop 官网、文档、/v1/models（2026-11-11 11:15 北京抓取）",
+  "summary": "cheapllm.shop 是一个只提供 deepseek-v4.1-flash-1017 的 OpenAI / Anthropic 兼容第三方 API，公测期间所有账号免费。来源：awesome-free-ai-coding 仓库 11/10 新增，经 cheapllm.shop 官网和文档核实。公测期间 deepseek-v4.1-flash-1017 免费调用，官方称不限每分钟请求数、token 数和并发；单个请求体最大 4 MB，每个账号最多 25 个 key。公测结束后保留永久免费档：每个账号按滚动 1 小时计，至少 5,000 输入 + 1,000 输出 token，所有 key 共用；超出部分按 $0.005/百万输入、$0.14/百万输出计费，要先添加支付方式。门槛：邮箱 + 密码注册，官方写明不需要银行卡和手机号。繁忙时最多排队 30 秒，仍跑不了就返回 503；官方称不存提示词和回答，只留时间、token 数等元数据；不是 DeepSeek 官方渠道。截止：公测结束时间未公布，官方称结束前会邮件通知。",
+  "claim_steps": [
+    "打开 https://cheapllm.shop/signup，填写邮箱和密码，点 Get my key",
+    "注册后下一屏会显示第一个 API Key（sk-cheap- 开头，只显示一次），立即复制保存",
+    "OpenAI 兼容工具：base_url 填 https://cheapllm.shop/v1，模型填 deepseek-v4.1-flash-1017",
+    "Claude Code 等 Anthropic 格式工具：ANTHROPIC_BASE_URL 填 https://cheapllm.shop（不要加 /v1）",
+    "以后要新建或吊销 key，到 https://cheapllm.shop 右上角 Dashboard 操作"
+  ],
+  "claim_guide": [
+    {
+      "step": "注册",
+      "detail": "打开注册页，表单只有邮箱和密码两项，填好后点 Get my key",
+      "url": "https://cheapllm.shop/signup",
+      "note": "未见 Google 登录入口"
+    },
+    {
+      "step": "保存 Key",
+      "detail": "注册后的下一屏直接给出第一个 API Key，以 sk-cheap- 开头，只显示这一次，立刻复制",
+      "url": "https://cheapllm.shop/signup",
+      "note": ""
+    },
+    {
+      "step": "接入 OpenAI 兼容工具",
+      "detail": "base_url 填 https://cheapllm.shop/v1，Authorization: Bearer 你的 key，模型名 deepseek-v4.1-flash-1017",
+      "url": "https://cheapllm.shop/docs",
+      "note": "GET /v1/models 可确认模型名"
+    },
+    {
+      "step": "接入 Claude Code / Codex",
+      "detail": "Anthropic 格式把 base 设为 https://cheapllm.shop（走 /v1/messages）；Codex 等 Responses 客户端用 https://cheapllm.shop/v1",
+      "url": "https://cheapllm.shop/integrations",
+      "note": "官网也提供一键配置脚本，运行前先自己看一遍脚本内容"
+    },
+    {
+      "step": "管理 Key 和用量",
+      "detail": "在页面右上角 Dashboard 里新建、吊销 key，查看每个 key 的请求数和 token 用量",
+      "url": "https://cheapllm.shop/",
+      "note": "按钮大致在顶部导航栏"
+    }
+  ],
+  "providers": [
+    {
+      "name": "cheapllm.shop",
+      "action_url": "https://cheapllm.shop/signup"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "deepseek-v4.1-flash-1017",
+      "action_url": "https://cheapllm.shop/v1/models"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-11T11:40:00+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "只能邮箱+密码注册（无 Google 登录），需你本人注册后建 key",
+    "at": "2026-11-11 11:17 北京"
+  }
+}

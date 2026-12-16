@@ -1,0 +1,85 @@
+{
+  "id": "unisound-uplan-free-tier-weekly-2500-points-20261111",
+  "title": "云知声 U Plan Free 档：0 元订阅，每周 2500 积分调 U2-Flash / U2-Med，另送 ASR 8 小时、TTS 4 万字、OCR 737.5 万 Token",
+  "platform": "云知声",
+  "product": "云知声 Token Hub · U Plan Free 档",
+  "model": "U2-Flash / U2-Med（文本）+ U2-ASR / U2-TTS / U2-OCR 等",
+  "type": "API",
+  "deadline": null,
+  "url": "https://maas.unisound.com/token-plan",
+  "source": "云知声 Token Hub 官方 U Plan 页（11/11 21:05 北京抓取）；FreeEgg 赛博鸡蛋（freeegg.top）收录",
+  "summary": "云知声 Token Hub 正式上线 U Plan 订阅，官方页写明「Free 档免费领」：订阅 Free 档不花钱，可调 U2-Flash（编程办公）和 U2-Med（医疗）文本模型，并赠送 5 款模型权益——U2-TTS 语音合成 4 万字、U2-ASR 语音识别 8 小时、U2-OCR 文档解析 737.5 万 Token 等。据 FreeEgg 整理，Free 档每周发 2500 积分（另有 5 小时动态窗口 500），积分每周刷新不结转，赠送资源包不随周刷新、用完即止；官方按 90% 缓存命中估算约每周 6000 万 Token。兼容主流 Agent 工具（OpenAI / Anthropic 协议）。门槛：需注册 Token Hub 账号（国内平台，通常要手机号）。付费档目前限时 5 折，与本条无关。",
+  "claim_steps": [
+    "打开云知声 Token Hub 的 U Plan 页面",
+    "注册登录 Token Hub",
+    "订阅 Free 档（0 元）",
+    "在控制台拿专属 API Key 和 Base URL，填进 Agent 工具，模型选 u2-flash"
+  ],
+  "claim_guide": [
+    {
+      "step": "打开 U Plan 页",
+      "detail": "进入云知声 Token Hub 的 U Plan 套餐页，找到 Free 档",
+      "url": "https://maas.unisound.com/token-plan",
+      "note": ""
+    },
+    {
+      "step": "注册登录",
+      "detail": "按页面提示注册并登录 Token Hub",
+      "url": "https://maas.unisound.com/",
+      "note": "国内平台，通常要手机号"
+    },
+    {
+      "step": "订阅 Free 档",
+      "detail": "在 Free 档点免费领取 / 订阅，0 元下单",
+      "url": "https://maas.unisound.com/token-plan",
+      "note": ""
+    },
+    {
+      "step": "获取 Key",
+      "detail": "在控制台复制 U Plan 专属 API Key 和 Base URL",
+      "url": "https://maas.unisound.com/",
+      "note": ""
+    },
+    {
+      "step": "接入工具",
+      "detail": "OpenAI 兼容填 https://maas-api.unisound.com/v1，Anthropic 兼容填 https://maas-api.unisound.com/anthropic，模型选 u2-flash 或 u2-med",
+      "url": "https://maas.unisound.com/token-plan",
+      "note": "以控制台给出的 Base URL 为准"
+    },
+    {
+      "step": "查看积分",
+      "detail": "在用量页查看每周积分和赠送资源包余量",
+      "url": "https://maas.unisound.com/",
+      "note": "积分每周刷新不结转"
+    }
+  ],
+  "providers": [
+    {
+      "name": "云知声 Token Hub",
+      "action_url": "https://maas.unisound.com/token-plan"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "u2-flash",
+      "action_url": "https://maas.unisound.com/token-plan"
+    }
+  ],
+  "scenes": [
+    "coding",
+    "chat",
+    "audio"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "category": "providers",
+  "collected_at": "2026-11-11T21:20:00+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "只支持 +86 手机号短信或密码登录，没有 Google 或邮箱注册",
+    "at": "2026-11-11 21:16 北京"
+  }
+}

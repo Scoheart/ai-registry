@@ -1,0 +1,67 @@
+{
+  "id": "llmtr-kimi-k3.1-pro-free-dec14-20261204",
+  "title": "LLMTR：Kimi K3.1 Pro 免费 API（至 2026-12-14 23:59 土耳其时间）",
+  "deadline": "2026-12-15T04:59:00+08:00",
+  "url": "https://llmtr.com/en/models/moonshot/kimi-k3.1-pro-free",
+  "summary": "据 LLMTR 官方模型页与 llms-full.txt 核验：moonshot/kimi-k3.1-pro-free 输入、输出和缓存命中均为 $0/百万 tokens，免费至 2026-12-14 23:59 土耳其时间（合北京 2026-12-15 04:59）；若免费使用提前结束，会更早关闭。页头另写 Retires Dec 15, 2026。上下文 1,048,576（输入输出共用）。支持图像输入、工具调用、JSON / schema；不支持视频、音频和文件输入。推理默认开启且无法关闭（reasoning_effort 为 low / high / max），推理 tokens 计入 max_tokens。高峰可能返回 429 或 503。官方目录将 Hosting 记为 provider infrastructure，并说明该免费线路经第三方基础设施提供，不是 LLMTR 土耳其本地托管；提示与补全可能被提供商记录。不要与付费 ID moonshot/kimi-k3.1-pro 混用。LLMTR 是第三方网关。官方模型页未写明是否必须先有余额或绑卡。",
+  "claim_steps": [
+    "打开 https://llmtr.com 用已有账号登录，或按站点支持的方式注册后创建 API Key",
+    "客户端 base_url 设为 https://llmtr.com/v1，模型填 moonshot/kimi-k3.1-pro-free"
+  ],
+  "collected_at": "2026-12-04T21:16:19+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "站点主要是邮箱+密码注册（无 Google 登录）。2026-11-11 曾因 Cloudflare 校验无法完成注册；.passwords.json 里已有为该站生成的密码，但当时未确认账号开通。本轮自动化不能代填登录或验证码。请本人到 https://llmtr.com 完成注册或登录并建 key。不要为这些免费模型去绑卡或充值，除非你已自行确认免费线路在零余额下可用。",
+    "at": "2026-12-04T21:16:19+08:00"
+  },
+  "platform": "LLMTR",
+  "category": "providers",
+  "claim_guide": [
+    {
+      "step": "打开官网并注册或登录",
+      "detail": "打开 https://llmtr.com 。若你尚未开通账号，按页面用邮箱注册（本站通常无 Google 登录）。若注册时遇到 Cloudflare 校验，需本人在浏览器里完成，不要反复撞。",
+      "url": "https://llmtr.com"
+    },
+    {
+      "step": "创建 API Key",
+      "detail": "登录后到控制台创建 API Key。能设额度就设较小试用额度，能设过期就设大约 7 天。",
+      "url": "https://llmtr.com/dashboard/api-keys"
+    },
+    {
+      "step": "按免费模型 ID 调用",
+      "detail": "把客户端 base_url 设为 https://llmtr.com/v1，模型填 moonshot/kimi-k3.1-pro-free。不要误用同系列的付费 ID。",
+      "url": "https://llmtr.com/en/models/moonshot/kimi-k3.1-pro-free",
+      "note": "官方模型页标价为 $0；是否必须先有余额或绑卡，本轮打开的官方页未写清"
+    }
+  ],
+  "product": "LLMTR Kimi K3.1 Pro (Free) free",
+  "model": "moonshot/kimi-k3.1-pro-free",
+  "type": "限时免费",
+  "source": "LLMTR 官方模型页 https://llmtr.com/en/models/moonshot/kimi-k3.1-pro-free；并与 https://llmtr.com/llms-full.txt 交叉核对（2026-12-04 21:00 档）",
+  "providers": [
+    {
+      "name": "LLMTR",
+      "action_url": "https://llmtr.com/"
+    },
+    {
+      "name": "LLMTR API Keys",
+      "action_url": "https://llmtr.com/dashboard/api-keys"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Kimi K3.1 Pro (Free)",
+      "action_url": "https://llmtr.com/en/models/moonshot/kimi-k3.1-pro-free"
+    }
+  ],
+  "scenes": [
+    "api",
+    "chat"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "section": "provider"
+}

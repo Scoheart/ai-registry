@@ -1,0 +1,50 @@
+{
+  "collected_at": "2026-11-11T01:15:00+08:00",
+  "expired": false,
+  "auto_claim": null,
+  "agents": [],
+  "models": [],
+  "deadline": "",
+  "id": "meganova-tier1-free-models-20261111",
+  "title": "MegaNova AI：Tier 1 免绑卡，多个小于 100B 的模型每天约 50 次免费请求",
+  "url": "https://docs.meganova.ai/tiers/tier-1",
+  "summary": "据 MegaNova 官方 Tier 1 与免费配额文档核实：免费注册无需信用卡。Tier 1 可使用多个小于 100B 的免费模型，例如 Manta Mini / Manta Flash、若干 L3 微调以及 Mistral-Small-3.2 等，多数为每天 50 次请求；OpenAI 兼容地址为；GLM-4.7-Flash 等部分模型在 Tier 1 免费额度为 0。限额：Tier 1 所选免费模型多为 50 次/天（以官方配额表为准），60 RPM、200,000 TPM，00:00 UTC 重置；Tier 1 的 RPM 为 60、TPM 为 20 万。无需绑卡或信用卡。未公布，配额可能调整。",
+  "claim_steps": [
+    "打开 https://meganova.ai 或文档 https://docs.meganova.ai/tiers/tier-1 免费注册（官方写明）",
+    "在控制台创建 API Key，自行妥善保存",
+    "base_url 设为 https://api.meganova.ai/v1，选用 Tier 1 配额表里免费次数大于 0 的模型",
+    "注意多数免费模型每天约 50 次，00:00 UTC 重置；不要打开「免费额度用尽后自动付费」之类开关，除非你自己决定充值"
+  ],
+  "platform": "MegaNova AI",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "阅读 https://docs.meganova.ai/tiers/tier-1 与 https://docs.meganova.ai/free-model-quota，再去官网免费注册",
+      "url": "https://docs.meganova.ai/tiers/tier-1"
+    },
+    {
+      "step": "创建 Key 并调用",
+      "detail": "OpenAI 兼容 base_url 为 https://api.meganova.ai/v1。模型 ID 以官方配额表为准，例如 meganova-ai/manta-mini-1.0"
+    }
+  ],
+  "model": "Manta Mini / Manta Flash 及 Tier 1 配额表内其他免费模型",
+  "type": "API",
+  "source": "https://docs.meganova.ai/tiers/tier-1 ；https://docs.meganova.ai/free-model-quota",
+  "product": "MegaNova Tier 1 free quota",
+  "providers": [
+    {
+      "name": "MegaNova Tier 1",
+      "action_url": "https://docs.meganova.ai/tiers/tier-1"
+    },
+    {
+      "name": "免费配额表",
+      "action_url": "https://docs.meganova.ai/free-model-quota"
+    }
+  ],
+  "scenes": [
+    "chat"
+  ],
+  "barriers": [
+    "need_key"
+  ]
+}

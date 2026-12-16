@@ -1,0 +1,91 @@
+{
+  "id": "alvoff-inference-500-inr-signup-credits-20261202",
+  "title": "Alvoff Inference：新账号送 ₹500（约 $5.41）起步额度，官方写免绑卡",
+  "platform": "Alvoff Inference",
+  "product": "Alvoff Inference API",
+  "model": "qwen2.5-coder:1.5b / qwen/qwen3-embedding-0.6b / openai/whisper-large-v3-turbo / hexgrad/kokoro-82m（以 GET /v1/models 为准）",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://inference.alvoff.ai/pricing",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验 Alvoff 官方定价接口 GET https://inference.alvoff.ai/v1/pricing （signup_credit_inr=500.0，signup_credit_usd=5.41）、官方模型目录 GET https://inference.alvoff.ai/v1/models 、官方首页文案（第一方前端资源写明 No credit card）以及官方文档页说明（余额为 0 返回 402）。注册入口为 https://inference.alvoff.ai/signup 。官方 llms.txt 只写 “free starter credits”，金额以官方 /v1/pricing 为准。页面上的 Self-hosted 指平台跑在自有基础设施上，不是要用户自行部署。",
+  "summary": "Alvoff Inference 提供官方托管的 OpenAI 兼容 API，覆盖语音转写、语音合成、嵌入与代码聊天，可直接调用，不必自行部署。官方首页写明 No credit card；官方定价接口本轮返回新账号赠额为 ₹500.00，按当时汇率约 $5.41（signup_credit_inr / signup_credit_usd）。这是按量扣费起步额度，不是把模型单价标成免费。官方文档写用量按次从余额扣除，余额为 0 时请求返回 402，直到自行充值。调用基址为 https://inference.alvoff.ai/v1 ，Authorization: Bearer，Key 以 sk-alv- 开头。本轮官方 GET /v1/models 列出的 id 为 qwen2.5-coder:1.5b、qwen/qwen3-embedding-0.6b、openai/whisper-large-v3-turbo、hexgrad/kokoro-82m；部分示例会用较短名称（如 whisper-large-v3-turbo、kokoro），调用前以目录为准。注册入口为 https://inference.alvoff.ai/signup ，官方写可用 Google 注册，赠额立即到账。",
+  "free_terms": "入口：https://inference.alvoff.ai/pricing 。在 https://inference.alvoff.ai/signup 注册并在控制台创建以 sk-alv- 开头的 Key，官方首页写免绑卡。调用 https://inference.alvoff.ai/v1 ，模型 id 以 GET /v1/models 为准。限额：官方 /v1/pricing 本轮写新账号送 ₹500（约 $5.41）起步额度，按官方单价从余额扣费，不是单价免费；余额为 0 返回 402。若注册或创建 Key 时被要求绑卡或打开自动充值，请停止。",
+  "claim_steps": [
+    "打开 https://inference.alvoff.ai/pricing 或 GET https://inference.alvoff.ai/v1/pricing ，确认仍提供注册赠额，并在首页确认仍写 No credit card",
+    "在 https://inference.alvoff.ai/signup 注册（官方写可用 Google），到控制台创建 API Key（sk-alv- 开头）；若流程要求绑卡或自动充值，立即停止",
+    "把 OpenAI 兼容请求发到 https://inference.alvoff.ai/v1 ，Authorization: Bearer。先用 GET /v1/models 核对模型 id，本轮目录包括 qwen2.5-coder:1.5b、qwen/qwen3-embedding-0.6b、openai/whisper-large-v3-turbo、hexgrad/kokoro-82m",
+    "这是按量扣费额度，用尽会 402。不要为继续调用去充值或绑卡，除非你自己决定付费。赠额数字以官方 /v1/pricing 的 signup_credit 字段为准"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方定价与免绑卡说明",
+      "detail": "定价页与 GET /v1/pricing 确认注册赠额（本轮为 ₹500 / 约 $5.41）。首页写 No credit card。这是按量扣费额度，不是单价免费。",
+      "url": "https://inference.alvoff.ai/pricing"
+    },
+    {
+      "step": "注册并创建 Key",
+      "detail": "在 inference.alvoff.ai/signup 注册并创建 sk-alv- Key。官方写赠额立即到账、不必绑卡。",
+      "url": "https://inference.alvoff.ai/signup",
+      "note": "若出现绑卡或自动充值，不要继续。"
+    },
+    {
+      "step": "按官方接口调用",
+      "detail": "基址 https://inference.alvoff.ai/v1 ，Authorization: Bearer。模型 id 以 GET /v1/models 为准。",
+      "url": "https://inference.alvoff.ai/docs"
+    },
+    {
+      "step": "注意额度与边界",
+      "detail": "余额为 0 返回 402。不要为续用去充值，除非你自己决定付费。官方说的 Self-hosted 是平台自有基础设施，不是让你自己部署。",
+      "url": "https://inference.alvoff.ai/docs"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Alvoff Inference 定价",
+      "action_url": "https://inference.alvoff.ai/pricing"
+    },
+    {
+      "name": "Alvoff Inference 注册",
+      "action_url": "https://inference.alvoff.ai/signup"
+    },
+    {
+      "name": "Alvoff Inference 文档",
+      "action_url": "https://inference.alvoff.ai/docs"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "qwen2.5-coder:1.5b",
+      "action_url": "https://inference.alvoff.ai/models"
+    },
+    {
+      "name": "qwen/qwen3-embedding-0.6b",
+      "action_url": "https://inference.alvoff.ai/models"
+    },
+    {
+      "name": "openai/whisper-large-v3-turbo",
+      "action_url": "https://inference.alvoff.ai/models"
+    },
+    {
+      "name": "hexgrad/kokoro-82m",
+      "action_url": "https://inference.alvoff.ai/models"
+    }
+  ],
+  "scenes": [
+    "chat"
+  ],
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方写新账号送起步额度、不必绑卡；登录/注册需要本人在场，本轮不能代填凭据，也未代注册。不要为续用去绑卡或充值。",
+    "at": "2026-12-02T03:28:30+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T03:28:30+08:00"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "google-vids-omni-12-flash-3-free-monthly-20261108",
+  "title": "Google Vids：Gemini Omni 1.2 Flash 每月免费生成 3 条 15 秒视频",
+  "model": "Gemini Omni 1.2 Flash（Omni 1.2 Flash）",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://x.com/lilbridge520/status/2119288370732138885",
+  "summary": "Google 11 月 5 日把 Google Vids 换上 Gemini Omni 1.2 Flash，并宣布：有个人 Google 账号或 Workspace 订阅即可每月免费生成最多 3 条、每条最长 15 秒的视频，入口是 vids.new。每月最多 3 条、每条最长 15 秒，按月重置；这是 Vids 网页功能；同一模型走 Gemini API / Cloud 按 720p 每秒 0.07 美元计费，不是免费 API；新模型支持 3–15 秒自选时长、用参考图保持人物/场景一致，以及更自然的旁白；开发者侧同一模型已在 Gemini API 和 Google Cloud 正式上线，720p 定价为每秒 0.07 美元（比上一代降 30%），API 本身不免费。门槛：官方写明有账号就能用，不用另开订阅、无需绑卡。",
+  "source": "X @lilbridge520；Google 官网博客 2026-11-05 核实 https://blog.google/products-and-platforms/products/workspace/omni-1-2-flash-google-vids/",
+  "collected_at": "2026-11-08T13:50:00+08:00",
+  "expired": false,
+  "source_post_id": "2119288370732138885",
+  "post_time_bj": "2026-11-08T12:38:16+08:00",
+  "providers": [
+    {
+      "name": "Google Vids",
+      "action_url": "https://vids.new"
+    },
+    {
+      "name": "Google 官方公告",
+      "action_url": "https://blog.google/products-and-platforms/products/workspace/omni-1-2-flash-google-vids/"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Gemini Omni 1.2 Flash 开发者介绍",
+      "action_url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/"
+    }
+  ],
+  "scenes": [
+    "video",
+    "image"
+  ],
+  "barriers": [],
+  "platform": "Google Vids",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "打开该平台的官网、控制台或文档中给出的注册页。可用的官方入口包括：Google Vids：https://vids.new。Google 官方公告：https://blog.google/products-and-platforms/products/workspace/omni-1-2-flash-google-vids/",
+      "url": "https://vids.new"
+    },
+    {
+      "step": "登录或注册",
+      "detail": "打开登录页后，优先点「Continue with Google / 使用 Google 登录」。没有谷歌按钮时，再用邮箱注册（推荐 Gmail），然后到邮箱查收验证邮件或验证码。不要勾选不必要的营销订阅。遇到手机验证、绑卡、实名或人机验证且无法继续时，请自行在该页完成，不要寻找绕过方法",
+      "url": "https://vids.new"
+    },
+    {
+      "step": "领取额度或创建 API Key",
+      "detail": "如何领取：打开 vids.new，用个人 Google 账号或 Workspace 登录，在 Google Vids 里生成视频即可。官方写明有账号就能用，不用另开订阅、不用绑卡。每月最多 3 条、每条最长 15 秒，按月重置。这是 Vids 网页功能。同一模型走 Gemini API / Cloud 按 720p 每秒 0.07 美元计费，不是免费 API。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+    },
+    {
+      "step": "建议的密钥设置",
+      "detail": "能设过期时间就选大约一周，能设额度上限就设较低上限。若页面只有「永久」或没有限额选项，按实际界面创建，并尽快把密钥放到安全的地方，而不是聊天记录里"
+    },
+    {
+      "step": "验证是否成功",
+      "detail": "回到控制台查看免费额度、余额、模型列表或订单/密钥列表，确认对应项目已经出现。如果是 API，把密钥放到环境变量里，按官方文档发一条最小请求。能正常返回即表示领取成功"
+    }
+  ],
+  "claim_steps": [
+    "打开 vids.new，用个人 Google 账号或 Workspace 登录，在 Google Vids 里生成视频即可。"
+  ]
+}

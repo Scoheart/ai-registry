@@ -1,0 +1,72 @@
+{
+  "id": "sakana-startup-program-antler-1500-credits-20261203",
+  "title": "Sakana Startup Program：Antler 投资组合企业可申请最高 1,500 美元 API 额度（6 个月，Fugu Max / Namazu）",
+  "deadline": null,
+  "url": "https://sakana.ai/startup-program/",
+  "summary": "据 Sakana AI 官方页（标注 2026-12-03）核验：Sakana 宣布启动 Sakana Startup Program，首个生态合作伙伴为 Antler。合格的 Antler 投资组合企业可申请每家最高 1,500 美元的 Sakana AI API credits，有效期 6 个月，用于通过 OpenAI 兼容接口调用 Sakana Fugu Max 与 Sakana Namazu（官方写现有代码只需改 base_url）。申请走 Antler 特典平台 https://perks.antler.co/ ，是否获批由 Sakana AI 决定，不是公开注册即用的免费档。因 GDPR 合规，目前在欧盟、英国或瑞士经营的企业不在范围内。官方页未写精确发布时间、审批周期、credits 计量细则，也未见绑卡或自动续费条款。这与已有的 Sakana Chat 网页免费用 Fugu Max 不是同一活动。未获批前不能调用，不能当成已经可领的公开赠额。",
+  "claim_steps": [
+    "仅限合格的 Antler 投资组合企业；不符合资格请不要申请",
+    "打开 https://sakana.ai/startup-program/ 核对仍开放",
+    "通过 Antler Perks https://perks.antler.co/ 提交申请，获批与否由 Sakana AI 决定",
+    "获批后再按官方说明用 OpenAI 兼容接口调用 Fugu Max / Namazu（只需改 base_url）"
+  ],
+  "collected_at": "2026-12-04T21:16:19+08:00",
+  "expired": false,
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "仅限合格的 Antler 投资组合企业，须经 Antler Perks 申请并由 Sakana AI 审批，不是公开注册即领。本轮未代为申请。不符合资格请不要申请。官方未写清是否须绑卡，不要为这条去绑卡或付费。",
+    "at": "2026-12-04T21:16:19+08:00"
+  },
+  "platform": "Sakana AI",
+  "category": "providers",
+  "claim_guide": [
+    {
+      "step": "先核对资格",
+      "detail": "本计划只面向合格的 Antler 投资组合企业。在欧盟、英国或瑞士经营的企业目前排除。若你不是 Antler 投资组合企业，不要申请。",
+      "url": "https://sakana.ai/startup-program/"
+    },
+    {
+      "step": "通过 Antler Perks 申请",
+      "detail": "符合资格时，从 Antler 特典平台提交申请。获批与否由 Sakana AI 决定，不能注册即用。",
+      "url": "https://perks.antler.co/"
+    },
+    {
+      "step": "获批后按官方接口使用",
+      "detail": "官方写额度最高 1,500 美元、有效期 6 个月，用于 Sakana Fugu Max 与 Sakana Namazu 的 OpenAI 兼容 API，现有代码只需改 base_url。具体 base_url 以获批后的官方说明为准，本轮未代为申请或建 key。",
+      "note": "官方页未写清是否须绑卡或后续自动续费，不要为此预付或绑卡"
+    }
+  ],
+  "product": "Sakana Startup Program（Antler）",
+  "model": "Sakana Fugu Max、Sakana Namazu",
+  "type": "申请制额度",
+  "source": "Sakana 官方公告 https://sakana.ai/startup-program/（页面标注 December 03, 2026；日英正文一致；2026-12-04 21:00 档打开核验）",
+  "providers": [
+    {
+      "name": "Sakana Startup Program",
+      "action_url": "https://sakana.ai/startup-program/"
+    },
+    {
+      "name": "Antler Perks",
+      "action_url": "https://perks.antler.co/"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Sakana Fugu Max",
+      "action_url": "https://sakana.ai/startup-program/"
+    },
+    {
+      "name": "Sakana Namazu",
+      "action_url": "https://sakana.ai/startup-program/"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "barriers": [
+    "need_eligibility",
+    "application_required"
+  ],
+  "section": "provider"
+}

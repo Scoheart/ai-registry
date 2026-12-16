@@ -1,0 +1,71 @@
+{
+  "id": "audo-free-api-daily-allowance-no-signup-20261202",
+  "title": "Audo：官方 Free API 每日免费额度（无需注册或 Key；各工具有时长与次数上限）",
+  "platform": "Audo",
+  "product": "Audo Free API",
+  "model": "以官方 Free API 目录为准（本轮官方路径为 POST https://audo.ai/api/try/<tool>，文档示例为 remove-noise；同一套每日免费额度覆盖官方列出的全部工具，不按工具、音色或接口拆条）。不要与 Audo Studio（app.audostudio.com）混用。",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://audo.ai/api",
+  "section": "provider",
+  "source": "本轮 2026-12-02 核验官方定价页 https://audo.ai/pricing 、官方文档 https://audo.ai/docs 与官方 Free API / REST API 页 https://audo.ai/api 。不要把从 $5 起的按量积分包、自动充值、带 Key 的整文件付费调用，或 Audo Studio 写成新条。本轮未代为上传文件、注册或付款。",
+  "summary": "Audo 提供官方托管的音频/视频处理与生成接口，可直接调用，不必自行部署。官方定价页标题写：Free to try. Pay by the minute.；免费档标题为 Free，标价 $0；Every tool, on the first part of a file: 1 to 3 minutes on most audio and video tools, plus daily generative tries.；1 to 10 times a day for each tool；No sign-up；Also in your assistant and the API。各工具免费额度以定价表为准，例如 Audio enhancer / Remove noise 为 First minute, 3 a day free，Text to speech 为 Up to 200 characters, once a day free，部分工具（如 Key and BPM、Media info）为 Whole file, 5 a day。官方文档写：Agents use the MCP server … or call the API with curl (POST /api/v1/tools/find , /api/try/<tool> , and /api/v1). Every way in shares the same tools, free tier, and pay-as-you-go prices；其中 Free API 一栏为 Any agent or script, with one curl request，Account 为 None for the first part of each file, a few times a day. Add an API key for whole files。官方 API 页写：Free API No key and no account. Send a file to POST https://audo.ai/api/try/<tool> and get the result back. Each tool processes the first part of the file for free, a few times a day. 官方示例：curl -F file=@interview.wav https://audo.ai/api/try/remove-noise。官方写 RateLimit-Policy 与 RateLimit 显示剩余免费次数；When the free uses run out, the API returns 429 with JSON that says which limit and when it resets（官方同时写用尽后请求仍可能带上从 $5 起付款的 finishUrl，那是付费整文件通道，不是本条免费额度）。不要把从 $5 起的积分包或自动充值写成新条，也不要与 Audo Studio 混用。本轮未代为调用或付款。",
+  "free_terms": "入口：https://audo.ai/api ；官方 Free API 无需注册、也无需 API Key，将文件 POST 到 https://audo.ai/api/try/<tool> 即可，文档示例为 https://audo.ai/api/try/remove-noise 。官方定价为 免费档标题为 Free、标价 $0、No sign-up，并写 Also in your assistant and the API。免费范围是各工具对文件前段（多数音视频工具 1 至 3 分钟）或官方表内的每日生成次数，每工具每天约 1 至 10 次，具体以定价表为准；这是按工具计的每日免费额度，不是整文件单价免费，也不是一次性注册赠金。官方写用尽时返回 429，并说明哪个限额以及何时重置。不要为继续调用去购买从 $5 起的积分、打开自动充值或跟随用尽响应里的付款链接，除非你自己决定付费。不要与 Audo Studio 混用。截止：官方未公布。",
+  "claim_steps": [
+    "打开 https://audo.ai/pricing 与 https://audo.ai/api ，确认仍写 免费档标题为 Free、标价 $0、No sign-up，以及 Free API 无需 Key、无需账号，且免费额度仍适用于 API",
+    "无需注册：按官方示例把请求发到 https://audo.ai/api/try/<tool> ，例如 curl -F file=@interview.wav https://audo.ai/api/try/remove-noise ；也可查阅 https://audo.ai/docs 上的官方工具目录，不要按单个工具拆成新条",
+    "官方写可用响应头 RateLimit-Policy 与 RateLimit 查看剩余免费次数。用尽时官方写返回 429，并说明限额与重置时间；响应里如出现从 $5 起付款的 finishUrl，不要为领取本条免费额度去付款或打开自动充值",
+    "带 Key 的 REST / 整文件按量扣费、从 $5 起的积分包和自动充值都不是本条。不要与 app.audostudio.com 上的 Audo Studio 混用。官方未写截止日，改价以定价页与 API 页为准"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对官方定价",
+      "detail": "确认仍写 免费档标题为 Free、标价 $0、No sign-up，以及免费额度 Also in your assistant and the API。各工具每日免费时长或次数以该页表格为准。",
+      "url": "https://audo.ai/pricing"
+    },
+    {
+      "step": "按官方 Free API 调用",
+      "detail": "官方写 No key and no account。将文件 POST 到 https://audo.ai/api/try/<tool> ，示例为 remove-noise。同一目录覆盖官方列出的全部工具，不按工具拆条。",
+      "url": "https://audo.ai/api"
+    },
+    {
+      "step": "注意用尽行为，不要误付费",
+      "detail": "官方写 RateLimit 头显示剩余免费次数；用尽返回 429。不要为继续调用去购买从 $5 起的积分或打开自动充值。",
+      "url": "https://audo.ai/api",
+      "note": "用尽响应里的 finishUrl 是从 $5 起的付费整文件通道，不是本条免费额度。"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Audo 定价",
+      "action_url": "https://audo.ai/pricing"
+    },
+    {
+      "name": "Audo Free API",
+      "action_url": "https://audo.ai/api"
+    },
+    {
+      "name": "Audo 文档",
+      "action_url": "https://audo.ai/docs"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "官方 Free API 目录 /api/try/<tool>（示例 remove-noise）",
+      "action_url": "https://audo.ai/api"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "barriers": [],
+  "category": "providers",
+  "auto_claim": {
+    "status": "needs_user",
+    "note": "官方 Free API 无需注册或 Key，用户可直接向 https://audo.ai/api/try/<tool> 发送请求。本轮未代为上传文件或付款。不要为领取或延长该每日免费额度去购买从 $5 起的积分包或打开自动充值。",
+    "at": "2026-12-02T07:05:00+08:00"
+  },
+  "expired": false,
+  "collected_at": "2026-12-02T07:05:00+08:00"
+}

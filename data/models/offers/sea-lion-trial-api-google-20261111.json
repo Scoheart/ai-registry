@@ -1,0 +1,54 @@
+{
+  "collected_at": "2026-11-11T01:15:00+08:00",
+  "expired": false,
+  "auto_claim": null,
+  "agents": [],
+  "models": [],
+  "deadline": "",
+  "id": "sea-lion-trial-api-google-20261111",
+  "title": "SEA-LION（AI Singapore）：用 Google 登录领取 Trial API Key（每用户 1 个 Key，10 次/分钟）",
+  "url": "https://docs.sea-lion.ai/guides/inferencing/api",
+  "summary": "据 AI Singapore SEA-LION 官方 API 文档核实：在 SEA-LION Playground 用 Google 账号登录后，到 API Key Manager 创建「Create New Trial API Key」，每个用户只能创建一个 Key。该 Trial Key 按官方说明面向概念验证，不是生产 SLA。接口兼容 OpenAI，地址为；截至 2026-06-04，限速为每用户每分钟 10 次请求；文档示例模型包括 aisingapore/Qwen-SEA-LION-v4.5-27B-IT，另有推理、安全与向量模型。未公布结束日，定位为 Trial / 概念验证。",
+  "claim_steps": [
+    "按 https://docs.sea-lion.ai/guides/inferencing/api 打开 SEA-LION Playground，用 Google 账号登录",
+    "进入 API Key Manager，点击 Create New Trial API Key，立即复制保存（之后无法再查看）",
+    "把客户端 base_url 设为 https://api.sea-lion.ai/v1，模型例如 aisingapore/Qwen-SEA-LION-v4.5-27B-IT",
+    "注意每用户只能有 1 个 Key，限速 10 RPM，仅适合试验不要当生产服务"
+  ],
+  "platform": "SEA-LION",
+  "claim_guide": [
+    {
+      "step": "打开入口",
+      "detail": "按官方文档 https://docs.sea-lion.ai/guides/inferencing/api 进入 SEA-LION Playground，用 Google 登录",
+      "url": "https://docs.sea-lion.ai/guides/inferencing/api"
+    },
+    {
+      "step": "创建 Trial Key",
+      "detail": "在 API Key Manager 创建 Create New Trial API Key。密钥只显示一次，每用户限 1 个"
+    },
+    {
+      "step": "调用",
+      "detail": "base_url 为 https://api.sea-lion.ai/v1。可用 GET /v1/models 查看当前模型。文档示例为 aisingapore/Qwen-SEA-LION-v4.5-27B-IT"
+    },
+    {
+      "step": "限速与定位",
+      "detail": "这是 Trial/概念验证接口，官方未提供生产保障"
+    }
+  ],
+  "model": "Qwen-SEA-LION-v4.5-27B-IT 等（以 /v1/models 为准）",
+  "type": "API",
+  "source": "https://docs.sea-lion.ai/guides/inferencing/api",
+  "product": "SEA-LION Trial API Key",
+  "providers": [
+    {
+      "name": "SEA-LION API 文档",
+      "action_url": "https://docs.sea-lion.ai/guides/inferencing/api"
+    }
+  ],
+  "scenes": [
+    "chat"
+  ],
+  "barriers": [
+    "need_key"
+  ]
+}

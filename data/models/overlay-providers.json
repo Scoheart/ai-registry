@@ -28529,7 +28529,10 @@
     "api_key_url": "https://console.nscale.com/",
     "doc": "https://docs.nscale.com/api-reference/inference/create-chat-completion",
     "icon": "nscale.png",
-    "models": {}
+    "models": {
+      "zai-org/GLM-5.3": {"name": "GLM 5.3", "modalities": {"input": ["text"], "output": ["text"]}, "cost": {"input": 1.4, "output": 4.4, "cache_read": 0.25}},
+      "Qwen/Qwen3.8-27B": {"name": "Qwen3.8-27B", "modalities": {"input": ["text", "image"], "output": ["text"]}, "cost": {"input": 0.2, "output": 2.5, "cache_read": 0.15}}
+    }
   },
   "ntechlab": {
     "id": "ntechlab",

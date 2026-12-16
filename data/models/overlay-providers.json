@@ -28273,7 +28273,10 @@
     "name": "Neuphonic",
     "api": "https://api.neuphonic.com/sse/speak/en",
     "homepage": "https://docs.neuphonic.com/",
-    "doc": "https://docs.neuphonic.com/"
+    "doc": "https://docs.neuphonic.com/build-group/text-to-speech",
+    "models": {
+      "neutts-max": {"name": "NeuTTS-Max", "type": "speech", "modalities": {"input": ["text"], "output": ["audio"]}}
+    }
   },
   "neural4d": {
     "id": "neural4d",
@@ -28453,7 +28456,13 @@
     "id": "nixtla",
     "name": "Nixtla",
     "api": "https://api.nixtla.io/v2/forecast",
-    "homepage": "https://www.nixtla.io/"
+    "homepage": "https://www.nixtla.io/",
+    "doc": "https://www.nixtla.io/docs/forecasting/timegpt_quickstart",
+    "models": {
+      "timegpt-1": {"name": "TimeGPT-1", "modalities": {"input": ["text"], "output": ["text"]}},
+      "timegpt-1-long-horizon": {"name": "TimeGPT-1 Long Horizon", "modalities": {"input": ["text"], "output": ["text"]}},
+      "timegpt-2.1": {"name": "TimeGPT-2.1", "modalities": {"input": ["text"], "output": ["text"]}}
+    }
   },
   "nlpcloud": {
     "id": "nlpcloud",
@@ -31904,7 +31913,25 @@
   "picpurify": {
     "id": "picpurify",
     "name": "PicPurify",
-    "homepage": "https://www.picpurify.com/pricing.html"
+    "api": "https://www.picpurify.com/analyse/1.1",
+    "homepage": "https://www.picpurify.com/pricing.html",
+    "doc": "https://www.picpurify.com/api-services.html",
+    "models": {
+      "porn_moderation": {"name": "Porn Moderation", "modalities": {"input": ["image", "video"], "output": ["text"]}},
+      "suggestive_nudity_moderation": {"name": "Suggestive Nudity Moderation", "modalities": {"input": ["image", "video"], "output": ["text"]}},
+      "gore_moderation": {"name": "Gore Moderation", "modalities": {"input": ["image", "video"], "output": ["text"]}},
+      "money_moderation": {"name": "Money Moderation", "modalities": {"input": ["image", "video"], "output": ["text"]}},
+      "weapon_moderation": {"name": "Weapon Moderation", "modalities": {"input": ["image", "video"], "output": ["text"]}},
+      "drug_moderation": {"name": "Drug Moderation", "modalities": {"input": ["image", "video"], "output": ["text"]}},
+      "hate_sign_moderation": {"name": "Hate Sign Moderation", "modalities": {"input": ["image", "video"], "output": ["text"]}},
+      "obscene_gesture_moderation": {"name": "Obscene Gesture Moderation", "modalities": {"input": ["image", "video"], "output": ["text"]}},
+      "qr_code_moderation": {"name": "QR Code Moderation", "modalities": {"input": ["image", "video"], "output": ["text"]}},
+      "face_detection": {"name": "Face Detection", "modalities": {"input": ["image", "video"], "output": ["text"]}},
+      "face_age_detection": {"name": "Face Age Detection", "modalities": {"input": ["image", "video"], "output": ["text"]}},
+      "face_gender_detection": {"name": "Face Gender Detection", "modalities": {"input": ["image", "video"], "output": ["text"]}},
+      "face_gender_age_detection": {"name": "Face Gender and Age Detection", "modalities": {"input": ["image", "video"], "output": ["text"]}},
+      "content_moderation_profile": {"name": "Content Moderation Profile", "modalities": {"input": ["image", "video"], "output": ["text"]}}
+    }
   },
   "picsart": {
     "id": "picsart",

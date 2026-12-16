@@ -267332,12 +267332,26 @@
     "id": "neuphonic",
     "name": "Neuphonic",
     "api": "https://api.neuphonic.com/sse/speak/en",
-    "api_key_url": "https://docs.neuphonic.com/",
-    "doc": "https://docs.neuphonic.com/",
+    "api_key_url": "https://docs.neuphonic.com/build-group/text-to-speech",
+    "doc": "https://docs.neuphonic.com/build-group/text-to-speech",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "neutts-max": {
+        "id": "neutts-max",
+        "name": "NeuTTS-Max",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      }
+    }
   },
   "neura-compute": {
     "id": "neura-compute",
@@ -268484,10 +268498,49 @@
     "id": "nixtla",
     "name": "Nixtla",
     "api": "https://api.nixtla.io/v2/forecast",
+    "api_key_url": "https://www.nixtla.io/docs/forecasting/timegpt_quickstart",
+    "doc": "https://www.nixtla.io/docs/forecasting/timegpt_quickstart",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "timegpt-1": {
+        "id": "timegpt-1",
+        "name": "TimeGPT-1",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "timegpt-1-long-horizon": {
+        "id": "timegpt-1-long-horizon",
+        "name": "TimeGPT-1 Long Horizon",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "timegpt-2.1": {
+        "id": "timegpt-2.1",
+        "name": "TimeGPT-2.1",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   },
   "nlpcloud": {
     "id": "nlpcloud",
@@ -312392,10 +312445,196 @@
   "picpurify": {
     "id": "picpurify",
     "name": "PicPurify",
+    "api": "https://www.picpurify.com/analyse/1.1",
+    "api_key_url": "https://www.picpurify.com/api-services.html",
+    "doc": "https://www.picpurify.com/api-services.html",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "content_moderation_profile": {
+        "id": "content_moderation_profile",
+        "name": "Content Moderation Profile",
+        "modalities": {
+          "input": [
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "drug_moderation": {
+        "id": "drug_moderation",
+        "name": "Drug Moderation",
+        "modalities": {
+          "input": [
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "face_age_detection": {
+        "id": "face_age_detection",
+        "name": "Face Age Detection",
+        "modalities": {
+          "input": [
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "face_detection": {
+        "id": "face_detection",
+        "name": "Face Detection",
+        "modalities": {
+          "input": [
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "face_gender_age_detection": {
+        "id": "face_gender_age_detection",
+        "name": "Face Gender and Age Detection",
+        "modalities": {
+          "input": [
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "face_gender_detection": {
+        "id": "face_gender_detection",
+        "name": "Face Gender Detection",
+        "modalities": {
+          "input": [
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gore_moderation": {
+        "id": "gore_moderation",
+        "name": "Gore Moderation",
+        "modalities": {
+          "input": [
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "hate_sign_moderation": {
+        "id": "hate_sign_moderation",
+        "name": "Hate Sign Moderation",
+        "modalities": {
+          "input": [
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "money_moderation": {
+        "id": "money_moderation",
+        "name": "Money Moderation",
+        "modalities": {
+          "input": [
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "obscene_gesture_moderation": {
+        "id": "obscene_gesture_moderation",
+        "name": "Obscene Gesture Moderation",
+        "modalities": {
+          "input": [
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "porn_moderation": {
+        "id": "porn_moderation",
+        "name": "Porn Moderation",
+        "modalities": {
+          "input": [
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qr_code_moderation": {
+        "id": "qr_code_moderation",
+        "name": "QR Code Moderation",
+        "modalities": {
+          "input": [
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "suggestive_nudity_moderation": {
+        "id": "suggestive_nudity_moderation",
+        "name": "Suggestive Nudity Moderation",
+        "modalities": {
+          "input": [
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "weapon_moderation": {
+        "id": "weapon_moderation",
+        "name": "Weapon Moderation",
+        "modalities": {
+          "input": [
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   },
   "picsart": {
     "id": "picsart",

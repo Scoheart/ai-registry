@@ -85175,5 +85175,140 @@
         }
       }
     }
+  },
+  "clodei": {
+    "id": "clodei",
+    "name": "Clodei",
+    "api": "https://inference.clodei.com/v1",
+    "models_url": "https://inference.clodei.com/v1/models",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://inference.clodei.com/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "doc": "https://clodei.com/en/manual",
+    "homepage": "https://clodei.com/en",
+    "models": {
+      "qwen3.6-27b": {
+        "name": "Qwen3.6-27B",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-oss-120b": {
+        "name": "gpt-oss-120b",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "kimi-k3": {
+        "name": "Kimi K3",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3-vl-235b": {
+        "name": "Qwen3-VL 235B",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "llama-4-scout": {
+        "name": "Llama 4 Scout",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3-embedding-8b": {
+        "name": "Qwen3-Embedding 8B",
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "bge-m3": {
+        "name": "BGE-M3",
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3-reranker-8b": {
+        "name": "Qwen3-Reranker 8B",
+        "type": "reranking",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "whisper-large-v3-turbo": {
+        "name": "Whisper large-v3 turbo",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "voxtral-small": {
+        "name": "Voxtral Small",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   }
 }

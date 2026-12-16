@@ -252760,6 +252760,32 @@
           ]
         }
       },
+      "muse-ember-1.1": {
+        "id": "muse-ember-1.1",
+        "name": "Muse Ember 1.1",
+        "limit": {
+          "context": 1048576,
+          "output": 270000
+        },
+        "cost": {
+          "input": 0.07,
+          "output": 0.35,
+          "cache_read": 0.002
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "muse-ember-1.1-free": {
         "id": "muse-ember-1.1-free",
         "name": "Muse Ember 1.1 Free",
@@ -252772,6 +252798,7 @@
           "output": 0,
           "cache_read": 0
         },
+        "status": "deprecated",
         "tool_call": true,
         "reasoning": true,
         "modalities": {
@@ -287738,6 +287765,3782 @@
         },
         "tool_call": true,
         "reasoning": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "qora": {
+    "id": "qora",
+    "name": "Qora API",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://qoraapi.com/v1",
+    "models_url": "https://qoraapi.com/v1/models",
+    "api_key_url": "https://qoraapi.com/docs/",
+    "doc": "https://qoraapi.com/docs/",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://qoraapi.com/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "anthropic",
+        "base_url": "https://qoraapi.com",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "Dolphin3.0-R1-Mistral-24B": {
+        "id": "Dolphin3.0-R1-Mistral-24B",
+        "name": "Dolphin3.0-R1-Mistral-24B",
+        "cost": {
+          "input": 0.43716,
+          "output": 0.87432
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "Llama-3.1-405B": {
+        "id": "Llama-3.1-405B",
+        "name": "Llama-3.1-405B",
+        "cost": {
+          "input": 1.8,
+          "output": 3.6
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "Meta-Llama-3-3-70B-Instruct": {
+        "id": "Meta-Llama-3-3-70B-Instruct",
+        "name": "Meta-Llama-3-3-70B-Instruct",
+        "cost": {
+          "input": 0.3,
+          "output": 1.2
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "Meta-Llama-3.1-405B-Instruct": {
+        "id": "Meta-Llama-3.1-405B-Instruct",
+        "name": "Meta-Llama-3.1-405B-Instruct",
+        "cost": {
+          "input": 1.8,
+          "output": 3.6
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "MiniMax-M2.5": {
+        "id": "MiniMax-M2.5",
+        "name": "MiniMax-M2.5",
+        "cost": {
+          "input": 0.5,
+          "output": 2
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "MiniMax-M2.7-highspeed": {
+        "id": "MiniMax-M2.7-highspeed",
+        "name": "MiniMax-M2.7-highspeed",
+        "cost": {
+          "input": 0.8,
+          "output": 3.2
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "MiniMax-M3": {
+        "id": "MiniMax-M3",
+        "name": "MiniMax-M3",
+        "cost": {
+          "input": 0.84,
+          "output": 3.36,
+          "cache_read": 0.168
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "chatgpt-4o-latest": {
+        "id": "chatgpt-4o-latest",
+        "name": "chatgpt-4o-latest",
+        "cost": {
+          "input": 1.5,
+          "output": 4.5
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-3-5-haiku-20241022": {
+        "id": "claude-3-5-haiku-20241022",
+        "name": "claude-3-5-haiku-20241022",
+        "cost": {
+          "input": 0.15,
+          "output": 0.75
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-3-5-sonnet-20240620": {
+        "id": "claude-3-5-sonnet-20240620",
+        "name": "claude-3-5-sonnet-20240620",
+        "cost": {
+          "input": 0.9,
+          "output": 4.5
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-3-5-sonnet-20241022": {
+        "id": "claude-3-5-sonnet-20241022",
+        "name": "claude-3-5-sonnet-20241022",
+        "cost": {
+          "input": 0.9,
+          "output": 4.5
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-3-7-sonnet-20250219": {
+        "id": "claude-3-7-sonnet-20250219",
+        "name": "claude-3-7-sonnet-20250219",
+        "cost": {
+          "input": 0.9,
+          "output": 4.5
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-3-opus-20240229": {
+        "id": "claude-3-opus-20240229",
+        "name": "claude-3-opus-20240229",
+        "cost": {
+          "input": 4.5,
+          "output": 22.5
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-3-sonnet-20240229": {
+        "id": "claude-3-sonnet-20240229",
+        "name": "claude-3-sonnet-20240229",
+        "cost": {
+          "input": 0.9,
+          "output": 4.5
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-fable-5": {
+        "id": "claude-fable-5",
+        "name": "claude-fable-5",
+        "cost": {
+          "input": 6,
+          "output": 30,
+          "cache_read": 0.6
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-fable-5-1": {
+        "id": "claude-fable-5-1",
+        "name": "claude-fable-5-1",
+        "cost": {
+          "input": 6,
+          "output": 30,
+          "cache_read": 0.15
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-fable-5-2": {
+        "id": "claude-fable-5-2",
+        "name": "claude-fable-5-2",
+        "cost": {
+          "input": 4.8,
+          "output": 24,
+          "cache_read": 0.12
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-fable-5.1": {
+        "id": "claude-fable-5.1",
+        "name": "claude-fable-5.1",
+        "cost": {
+          "input": 6,
+          "output": 30
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-fable-5.2": {
+        "id": "claude-fable-5.2",
+        "name": "claude-fable-5.2",
+        "cost": {
+          "input": 4.8,
+          "output": 24
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-haiku-4-5-20251001": {
+        "id": "claude-haiku-4-5-20251001",
+        "name": "claude-haiku-4-5-20251001",
+        "cost": {
+          "input": 0.3,
+          "output": 1.5,
+          "cache_read": 0.03
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-haiku-5-5": {
+        "id": "claude-haiku-5-5",
+        "name": "claude-haiku-5-5",
+        "cost": {
+          "input": 0.06,
+          "output": 0.3,
+          "cache_read": 0.006
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-opus-4-1-20250805": {
+        "id": "claude-opus-4-1-20250805",
+        "name": "claude-opus-4-1-20250805",
+        "cost": {
+          "input": 4.5,
+          "output": 22.5
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-opus-4-20250514": {
+        "id": "claude-opus-4-20250514",
+        "name": "claude-opus-4-20250514",
+        "cost": {
+          "input": 4.5,
+          "output": 22.5
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-opus-4-5": {
+        "id": "claude-opus-4-5",
+        "name": "claude-opus-4-5",
+        "cost": {
+          "input": 1.5,
+          "output": 7.5
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-opus-4-5-20251101": {
+        "id": "claude-opus-4-5-20251101",
+        "name": "claude-opus-4-5-20251101",
+        "cost": {
+          "input": 1.5,
+          "output": 7.5
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-opus-4-6": {
+        "id": "claude-opus-4-6",
+        "name": "claude-opus-4-6",
+        "cost": {
+          "input": 1.5,
+          "output": 7.5,
+          "cache_read": 0.15
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-opus-4-7": {
+        "id": "claude-opus-4-7",
+        "name": "claude-opus-4-7",
+        "cost": {
+          "input": 1.5,
+          "output": 7.5,
+          "cache_read": 0.15
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-opus-4-7-high": {
+        "id": "claude-opus-4-7-high",
+        "name": "claude-opus-4-7-high",
+        "cost": {
+          "input": 1.5,
+          "output": 7.5
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-opus-4-7-low": {
+        "id": "claude-opus-4-7-low",
+        "name": "claude-opus-4-7-low",
+        "cost": {
+          "input": 1.5,
+          "output": 7.5
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-opus-4-7-max": {
+        "id": "claude-opus-4-7-max",
+        "name": "claude-opus-4-7-max",
+        "cost": {
+          "input": 1.5,
+          "output": 7.5
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-opus-4-8": {
+        "id": "claude-opus-4-8",
+        "name": "claude-opus-4-8",
+        "cost": {
+          "input": 3,
+          "output": 15,
+          "cache_read": 0.3
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-opus-5": {
+        "id": "claude-opus-5",
+        "name": "claude-opus-5",
+        "cost": {
+          "input": 3,
+          "output": 15,
+          "cache_read": 0.3
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-opus-5-5": {
+        "id": "claude-opus-5-5",
+        "name": "claude-opus-5-5",
+        "cost": {
+          "input": 2.4,
+          "output": 12,
+          "cache_read": 0.12
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-sonnet-4-20250514": {
+        "id": "claude-sonnet-4-20250514",
+        "name": "claude-sonnet-4-20250514",
+        "cost": {
+          "input": 0.9,
+          "output": 4.5
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-sonnet-4-5-20250929": {
+        "id": "claude-sonnet-4-5-20250929",
+        "name": "claude-sonnet-4-5-20250929",
+        "cost": {
+          "input": 0.9,
+          "output": 4.5,
+          "cache_read": 0.09
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-sonnet-4-6": {
+        "id": "claude-sonnet-4-6",
+        "name": "claude-sonnet-4-6",
+        "cost": {
+          "input": 0.9,
+          "output": 4.5,
+          "cache_read": 0.09
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-sonnet-5": {
+        "id": "claude-sonnet-5",
+        "name": "claude-sonnet-5",
+        "cost": {
+          "input": 0.6,
+          "output": 3,
+          "cache_read": 0.06
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-sonnet-5-5": {
+        "id": "claude-sonnet-5-5",
+        "name": "claude-sonnet-5-5",
+        "cost": {
+          "input": 1.2,
+          "output": 6,
+          "cache_read": 0.12
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "codex-auto-review": {
+        "id": "codex-auto-review",
+        "name": "codex-auto-review",
+        "cost": {
+          "input": 1.5,
+          "output": 9
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-ai/DeepSeek-V3": {
+        "id": "deepseek-ai/DeepSeek-V3",
+        "name": "deepseek-ai/DeepSeek-V3",
+        "cost": {
+          "input": 0.3,
+          "output": 1.2
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-ai/DeepSeek-V3-0324": {
+        "id": "deepseek-ai/DeepSeek-V3-0324",
+        "name": "deepseek-ai/DeepSeek-V3-0324",
+        "cost": {
+          "input": 0.3,
+          "output": 1.2
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-ai/DeepSeek-V3.1": {
+        "id": "deepseek-ai/DeepSeek-V3.1",
+        "name": "deepseek-ai/DeepSeek-V3.1",
+        "cost": {
+          "input": 0.3,
+          "output": 1.2
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-ai/DeepSeek-V3.2-Exp": {
+        "id": "deepseek-ai/DeepSeek-V3.2-Exp",
+        "name": "deepseek-ai/DeepSeek-V3.2-Exp",
+        "cost": {
+          "input": 0.3,
+          "output": 1.2
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-chat": {
+        "id": "deepseek-chat",
+        "name": "deepseek-chat",
+        "cost": {
+          "input": 0.3,
+          "output": 1.2
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v3": {
+        "id": "deepseek-v3",
+        "name": "deepseek-v3",
+        "cost": {
+          "input": 0.3,
+          "output": 1.2
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v3-0324": {
+        "id": "deepseek-v3-0324",
+        "name": "deepseek-v3-0324",
+        "cost": {
+          "input": 0.3,
+          "output": 1.2
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v3-1-250821": {
+        "id": "deepseek-v3-1-250821",
+        "name": "deepseek-v3-1-250821",
+        "cost": {
+          "input": 0.3,
+          "output": 1.2
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v3-1-terminus": {
+        "id": "deepseek-v3-1-terminus",
+        "name": "deepseek-v3-1-terminus",
+        "cost": {
+          "input": 0.3,
+          "output": 1.2
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v3.1-0821": {
+        "id": "deepseek-v3.1-0821",
+        "name": "deepseek-v3.1-0821",
+        "cost": {
+          "input": 0.3,
+          "output": 1.2
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v3.1-think": {
+        "id": "deepseek-v3.1-think",
+        "name": "deepseek-v3.1-think",
+        "cost": {
+          "input": 0.3,
+          "output": 1.2
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v3.2-think": {
+        "id": "deepseek-v3.2-think",
+        "name": "deepseek-v3.2-think",
+        "cost": {
+          "input": 0.3,
+          "output": 1.2
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4-flash": {
+        "id": "deepseek-v4-flash",
+        "name": "deepseek-v4-flash",
+        "cost": {
+          "input": 0.1,
+          "output": 0.3,
+          "cache_read": 0.05
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4-pro": {
+        "id": "deepseek-v4-pro",
+        "name": "deepseek-v4-pro",
+        "cost": {
+          "input": 1.8,
+          "output": 5.4,
+          "cache_read": 0.06
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4.1-flash": {
+        "id": "deepseek-v4.1-flash",
+        "name": "deepseek-v4.1-flash",
+        "cost": {
+          "input": 0.4,
+          "output": 1.6,
+          "cache_read": 0.008
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek/deepseek-v4-flash-0731": {
+        "id": "deepseek/deepseek-v4-flash-0731",
+        "name": "deepseek/deepseek-v4-flash-0731",
+        "cost": {
+          "input": 0.15,
+          "output": 0.45
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek/deepseek-v4-pro": {
+        "id": "deepseek/deepseek-v4-pro",
+        "name": "deepseek/deepseek-v4-pro",
+        "cost": {
+          "input": 0.51,
+          "output": 1.05
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek/deepseek-v4.1-flash": {
+        "id": "deepseek/deepseek-v4.1-flash",
+        "name": "deepseek/deepseek-v4.1-flash",
+        "cost": {
+          "input": 0.15,
+          "output": 0.45
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "doubao-seedream-3-0-t2i-250415": {
+        "id": "doubao-seedream-3-0-t2i-250415",
+        "name": "doubao-seedream-3-0-t2i-250415",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "doubao-seedream-4-0": {
+        "id": "doubao-seedream-4-0",
+        "name": "doubao-seedream-4-0",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "doubao-seedream-4-0-250828": {
+        "id": "doubao-seedream-4-0-250828",
+        "name": "doubao-seedream-4-0-250828",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "doubao-seedream-4-0-4k": {
+        "id": "doubao-seedream-4-0-4k",
+        "name": "doubao-seedream-4-0-4k",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "doubao-seedream-4-5": {
+        "id": "doubao-seedream-4-5",
+        "name": "doubao-seedream-4-5",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "doubao-seedream-4-5-251128": {
+        "id": "doubao-seedream-4-5-251128",
+        "name": "doubao-seedream-4-5-251128",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "doubao-seedream-4-5-4k": {
+        "id": "doubao-seedream-4-5-4k",
+        "name": "doubao-seedream-4-5-4k",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "doubao-seedream-5-0": {
+        "id": "doubao-seedream-5-0",
+        "name": "doubao-seedream-5-0",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "doubao-seedream-5-0-260128": {
+        "id": "doubao-seedream-5-0-260128",
+        "name": "doubao-seedream-5-0-260128",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "gemini-1.5-flash": {
+        "id": "gemini-1.5-flash",
+        "name": "gemini-1.5-flash",
+        "cost": {
+          "input": 0.072,
+          "output": 0.288
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-1.5-flash-002": {
+        "id": "gemini-1.5-flash-002",
+        "name": "gemini-1.5-flash-002",
+        "cost": {
+          "input": 0.18,
+          "output": 0.72
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-1.5-flash-exp-0827": {
+        "id": "gemini-1.5-flash-exp-0827",
+        "name": "gemini-1.5-flash-exp-0827",
+        "cost": {
+          "input": 0.072,
+          "output": 0.288
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-1.5-flash-latest": {
+        "id": "gemini-1.5-flash-latest",
+        "name": "gemini-1.5-flash-latest",
+        "cost": {
+          "input": 0.072,
+          "output": 0.288
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-2.0-flash": {
+        "id": "gemini-2.0-flash",
+        "name": "gemini-2.0-flash",
+        "cost": {
+          "input": 0.18,
+          "output": 0.72
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-2.0-flash-exp": {
+        "id": "gemini-2.0-flash-exp",
+        "name": "gemini-2.0-flash-exp",
+        "cost": {
+          "input": 0.18,
+          "output": 0.72
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-2.0-flash-lite": {
+        "id": "gemini-2.0-flash-lite",
+        "name": "gemini-2.0-flash-lite",
+        "cost": {
+          "input": 0.18,
+          "output": 0.72
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-2.0-flash-lite-preview": {
+        "id": "gemini-2.0-flash-lite-preview",
+        "name": "gemini-2.0-flash-lite-preview",
+        "cost": {
+          "input": 0.36,
+          "output": 1.44
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-2.5-flash": {
+        "id": "gemini-2.5-flash",
+        "name": "gemini-2.5-flash",
+        "cost": {
+          "input": 0.12,
+          "output": 0.48
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-2.5-flash-lite-preview-09-2025": {
+        "id": "gemini-2.5-flash-lite-preview-09-2025",
+        "name": "gemini-2.5-flash-lite-preview-09-2025",
+        "cost": {
+          "input": 0.3,
+          "output": 1.2
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-2.5-flash-preview-04-17": {
+        "id": "gemini-2.5-flash-preview-04-17",
+        "name": "gemini-2.5-flash-preview-04-17",
+        "cost": {
+          "input": 0.18,
+          "output": 0.72
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-2.5-flash-preview-09-2025": {
+        "id": "gemini-2.5-flash-preview-09-2025",
+        "name": "gemini-2.5-flash-preview-09-2025",
+        "cost": {
+          "input": 0.3,
+          "output": 1.2
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-2.5-pro-preview-03-25": {
+        "id": "gemini-2.5-pro-preview-03-25",
+        "name": "gemini-2.5-pro-preview-03-25",
+        "cost": {
+          "input": 0.375,
+          "output": 3
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-2.5-pro-preview-05-06": {
+        "id": "gemini-2.5-pro-preview-05-06",
+        "name": "gemini-2.5-pro-preview-05-06",
+        "cost": {
+          "input": 0.75,
+          "output": 6
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-3-fast": {
+        "id": "gemini-3-fast",
+        "name": "gemini-3-fast",
+        "cost": {
+          "input": 0.15,
+          "output": 0.9
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-3-fast-all": {
+        "id": "gemini-3-fast-all",
+        "name": "gemini-3-fast-all",
+        "cost": {
+          "input": 0.15,
+          "output": 0.9
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-3-fast-deepsearch": {
+        "id": "gemini-3-fast-deepsearch",
+        "name": "gemini-3-fast-deepsearch",
+        "cost": {
+          "input": 0.15,
+          "output": 0.9
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-3-flash-all": {
+        "id": "gemini-3-flash-all",
+        "name": "gemini-3-flash-all",
+        "cost": {
+          "input": 0.15,
+          "output": 0.9
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-3-flash-preview": {
+        "id": "gemini-3-flash-preview",
+        "name": "gemini-3-flash-preview",
+        "cost": {
+          "input": 0.15,
+          "output": 0.9
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-3-pro": {
+        "id": "gemini-3-pro",
+        "name": "gemini-3-pro",
+        "cost": {
+          "input": 0.6,
+          "output": 3.6
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-3-pro-ci": {
+        "id": "gemini-3-pro-ci",
+        "name": "gemini-3-pro-ci",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-3-pro-deepsearch": {
+        "id": "gemini-3-pro-deepsearch",
+        "name": "gemini-3-pro-deepsearch",
+        "cost": {
+          "input": 0.6,
+          "output": 3.6
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-3-pro-high-ci": {
+        "id": "gemini-3-pro-high-ci",
+        "name": "gemini-3-pro-high-ci",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-3-pro-low": {
+        "id": "gemini-3-pro-low",
+        "name": "gemini-3-pro-low",
+        "cost": {
+          "input": 0.6,
+          "output": 3.6
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-3.1-fast": {
+        "id": "gemini-3.1-fast",
+        "name": "gemini-3.1-fast",
+        "cost": {
+          "input": 0.15,
+          "output": 0.9
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-3.1-pro": {
+        "id": "gemini-3.1-pro",
+        "name": "gemini-3.1-pro",
+        "cost": {
+          "input": 0.6,
+          "output": 3.6
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-3.1-pro-ci": {
+        "id": "gemini-3.1-pro-ci",
+        "name": "gemini-3.1-pro-ci",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-3.1-pro-preview": {
+        "id": "gemini-3.1-pro-preview",
+        "name": "gemini-3.1-pro-preview",
+        "cost": {
+          "input": 0.6,
+          "output": 3.6
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-3.5-flash": {
+        "id": "gemini-3.5-flash",
+        "name": "gemini-3.5-flash",
+        "cost": {
+          "input": 0.15,
+          "output": 0.9
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-3.5-flash-ci": {
+        "id": "gemini-3.5-flash-ci",
+        "name": "gemini-3.5-flash-ci",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-3.6-flash": {
+        "id": "gemini-3.6-flash",
+        "name": "gemini-3.6-flash",
+        "cost": {
+          "input": 0.15,
+          "output": 0.9
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-3.7-flash": {
+        "id": "gemini-3.7-flash",
+        "name": "gemini-3.7-flash",
+        "cost": {
+          "input": 0.15,
+          "output": 0.6
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-3.8-flash": {
+        "id": "gemini-3.8-flash",
+        "name": "gemini-3.8-flash",
+        "cost": {
+          "input": 0.15,
+          "output": 0.9
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-3.8-flash-ci": {
+        "id": "gemini-3.8-flash-ci",
+        "name": "gemini-3.8-flash-ci",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-4-argon": {
+        "id": "gemini-4-argon",
+        "name": "gemini-4-argon",
+        "cost": {
+          "input": 0.6,
+          "output": 3
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-4-carbon": {
+        "id": "gemini-4-carbon",
+        "name": "gemini-4-carbon",
+        "cost": {
+          "input": 0.6,
+          "output": 3,
+          "cache_read": 0.03
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-4-hydrogen": {
+        "id": "gemini-4-hydrogen",
+        "name": "gemini-4-hydrogen",
+        "cost": {
+          "input": 0.45,
+          "output": 2.25,
+          "cache_read": 0.045
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-4-neon": {
+        "id": "gemini-4-neon",
+        "name": "gemini-4-neon",
+        "cost": {
+          "input": 1.5,
+          "output": 7.5,
+          "cache_read": 0.075
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-4-airx": {
+        "id": "glm-4-airx",
+        "name": "glm-4-airx",
+        "cost": {
+          "input": 0.09,
+          "output": 0.36
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-4-long": {
+        "id": "glm-4-long",
+        "name": "glm-4-long",
+        "cost": {
+          "input": 0.09,
+          "output": 0.36
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-4.5-x": {
+        "id": "glm-4.5-x",
+        "name": "glm-4.5-x",
+        "cost": {
+          "input": 0.48,
+          "output": 1.92
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-4.6": {
+        "id": "glm-4.6",
+        "name": "glm-4.6",
+        "cost": {
+          "input": 0.48,
+          "output": 1.92
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-4.7": {
+        "id": "glm-4.7",
+        "name": "glm-4.7",
+        "cost": {
+          "input": 0.48,
+          "output": 1.92
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5": {
+        "id": "glm-5",
+        "name": "glm-5",
+        "cost": {
+          "input": 0.48,
+          "output": 1.92
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.1": {
+        "id": "glm-5.1",
+        "name": "glm-5.1",
+        "cost": {
+          "input": 0.48,
+          "output": 1.92
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.2": {
+        "id": "glm-5.2",
+        "name": "glm-5.2",
+        "cost": {
+          "input": 2.4,
+          "output": 8.4,
+          "cache_read": 0.6
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.3": {
+        "id": "glm-5.3",
+        "name": "glm-5.3",
+        "cost": {
+          "input": 1.6,
+          "output": 5.6
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.3-flash": {
+        "id": "glm-5.3-flash",
+        "name": "glm-5.3-flash",
+        "cost": {
+          "input": 0.16,
+          "output": 0.56
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.3-flashx": {
+        "id": "glm-5.3-flashx",
+        "name": "glm-5.3-flashx",
+        "cost": {
+          "input": 0.4,
+          "output": 1.4,
+          "cache_read": 0.114
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-4": {
+        "id": "gpt-4",
+        "name": "gpt-4",
+        "cost": {
+          "input": 0.75,
+          "output": 2.4
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-4-0125-preview": {
+        "id": "gpt-4-0125-preview",
+        "name": "gpt-4-0125-preview",
+        "cost": {
+          "input": 3,
+          "output": 6
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-4-0613": {
+        "id": "gpt-4-0613",
+        "name": "gpt-4-0613",
+        "cost": {
+          "input": 9,
+          "output": 18
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-4-1106-preview": {
+        "id": "gpt-4-1106-preview",
+        "name": "gpt-4-1106-preview",
+        "cost": {
+          "input": 3,
+          "output": 6
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-4-turbo": {
+        "id": "gpt-4-turbo",
+        "name": "gpt-4-turbo",
+        "cost": {
+          "input": 3,
+          "output": 9
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-4-turbo-2024-04-09": {
+        "id": "gpt-4-turbo-2024-04-09",
+        "name": "gpt-4-turbo-2024-04-09",
+        "cost": {
+          "input": 3,
+          "output": 9
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-4-turbo-preview": {
+        "id": "gpt-4-turbo-preview",
+        "name": "gpt-4-turbo-preview",
+        "cost": {
+          "input": 3,
+          "output": 9
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-4-vision-preview": {
+        "id": "gpt-4-vision-preview",
+        "name": "gpt-4-vision-preview",
+        "cost": {
+          "input": 1.5,
+          "output": 3
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-4.1": {
+        "id": "gpt-4.1",
+        "name": "gpt-4.1",
+        "cost": {
+          "input": 0.6,
+          "output": 2.4
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-4.1-2025-04-14": {
+        "id": "gpt-4.1-2025-04-14",
+        "name": "gpt-4.1-2025-04-14",
+        "cost": {
+          "input": 0.6,
+          "output": 2.4
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-4o": {
+        "id": "gpt-4o",
+        "name": "gpt-4o",
+        "cost": {
+          "input": 0.75,
+          "output": 3
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-4o-2024-05-13": {
+        "id": "gpt-4o-2024-05-13",
+        "name": "gpt-4o-2024-05-13",
+        "cost": {
+          "input": 1.5,
+          "output": 4.5
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-4o-2024-08-06": {
+        "id": "gpt-4o-2024-08-06",
+        "name": "gpt-4o-2024-08-06",
+        "cost": {
+          "input": 0.9,
+          "output": 3.6
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5": {
+        "id": "gpt-5",
+        "name": "gpt-5",
+        "cost": {
+          "input": 0.45,
+          "output": 3.6
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5-codex": {
+        "id": "gpt-5-codex",
+        "name": "gpt-5-codex",
+        "cost": {
+          "input": 0.375,
+          "output": 3
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5-codex-high": {
+        "id": "gpt-5-codex-high",
+        "name": "gpt-5-codex-high",
+        "cost": {
+          "input": 0.375,
+          "output": 3
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5-codex-low": {
+        "id": "gpt-5-codex-low",
+        "name": "gpt-5-codex-low",
+        "cost": {
+          "input": 0.75,
+          "output": 6
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5-codex-medium": {
+        "id": "gpt-5-codex-medium",
+        "name": "gpt-5-codex-medium",
+        "cost": {
+          "input": 0.375,
+          "output": 3
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5-codex-mini": {
+        "id": "gpt-5-codex-mini",
+        "name": "gpt-5-codex-mini",
+        "cost": {
+          "input": 0.075,
+          "output": 0.6
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5-high": {
+        "id": "gpt-5-high",
+        "name": "gpt-5-high",
+        "cost": {
+          "input": 0.375,
+          "output": 3
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5-medium": {
+        "id": "gpt-5-medium",
+        "name": "gpt-5-medium",
+        "cost": {
+          "input": 0.375,
+          "output": 3
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.1": {
+        "id": "gpt-5.1",
+        "name": "gpt-5.1",
+        "cost": {
+          "input": 0.375,
+          "output": 3
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.1-codex": {
+        "id": "gpt-5.1-codex",
+        "name": "gpt-5.1-codex",
+        "cost": {
+          "input": 0.375,
+          "output": 3
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.1-codex-high": {
+        "id": "gpt-5.1-codex-high",
+        "name": "gpt-5.1-codex-high",
+        "cost": {
+          "input": 0.375,
+          "output": 3
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.1-codex-low": {
+        "id": "gpt-5.1-codex-low",
+        "name": "gpt-5.1-codex-low",
+        "cost": {
+          "input": 0.375,
+          "output": 3
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.1-codex-max": {
+        "id": "gpt-5.1-codex-max",
+        "name": "gpt-5.1-codex-max",
+        "cost": {
+          "input": 0.375,
+          "output": 3
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.1-codex-medium": {
+        "id": "gpt-5.1-codex-medium",
+        "name": "gpt-5.1-codex-medium",
+        "cost": {
+          "input": 0.375,
+          "output": 3
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.1-codex-xhigh": {
+        "id": "gpt-5.1-codex-xhigh",
+        "name": "gpt-5.1-codex-xhigh",
+        "cost": {
+          "input": 0.375,
+          "output": 3
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.1-high": {
+        "id": "gpt-5.1-high",
+        "name": "gpt-5.1-high",
+        "cost": {
+          "input": 0.375,
+          "output": 3
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.1-medium": {
+        "id": "gpt-5.1-medium",
+        "name": "gpt-5.1-medium",
+        "cost": {
+          "input": 0.375,
+          "output": 3
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.2": {
+        "id": "gpt-5.2",
+        "name": "gpt-5.2",
+        "cost": {
+          "input": 0.48,
+          "output": 1.44
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.2-codex": {
+        "id": "gpt-5.2-codex",
+        "name": "gpt-5.2-codex",
+        "cost": {
+          "input": 0.525,
+          "output": 4.2
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.2-codex-high": {
+        "id": "gpt-5.2-codex-high",
+        "name": "gpt-5.2-codex-high",
+        "cost": {
+          "input": 0.525,
+          "output": 4.2
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.2-codex-low": {
+        "id": "gpt-5.2-codex-low",
+        "name": "gpt-5.2-codex-low",
+        "cost": {
+          "input": 0.525,
+          "output": 4.2
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.2-codex-medium": {
+        "id": "gpt-5.2-codex-medium",
+        "name": "gpt-5.2-codex-medium",
+        "cost": {
+          "input": 0.525,
+          "output": 4.2
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.2-codex-xhigh": {
+        "id": "gpt-5.2-codex-xhigh",
+        "name": "gpt-5.2-codex-xhigh",
+        "cost": {
+          "input": 0.525,
+          "output": 4.2
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.2-high": {
+        "id": "gpt-5.2-high",
+        "name": "gpt-5.2-high",
+        "cost": {
+          "input": 0.525,
+          "output": 4.2
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.2-medium": {
+        "id": "gpt-5.2-medium",
+        "name": "gpt-5.2-medium",
+        "cost": {
+          "input": 0.525,
+          "output": 4.2
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.3-codex": {
+        "id": "gpt-5.3-codex",
+        "name": "gpt-5.3-codex",
+        "cost": {
+          "input": 0.525,
+          "output": 4.2
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.3-codex-high": {
+        "id": "gpt-5.3-codex-high",
+        "name": "gpt-5.3-codex-high",
+        "cost": {
+          "input": 0.525,
+          "output": 4.2
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.3-codex-low": {
+        "id": "gpt-5.3-codex-low",
+        "name": "gpt-5.3-codex-low",
+        "cost": {
+          "input": 0.525,
+          "output": 4.2
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.3-codex-medium": {
+        "id": "gpt-5.3-codex-medium",
+        "name": "gpt-5.3-codex-medium",
+        "cost": {
+          "input": 0.525,
+          "output": 4.2
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.3-codex-xhigh": {
+        "id": "gpt-5.3-codex-xhigh",
+        "name": "gpt-5.3-codex-xhigh",
+        "cost": {
+          "input": 0.525,
+          "output": 4.2
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.4-openai-compact": {
+        "id": "gpt-5.4-openai-compact",
+        "name": "gpt-5.4-openai-compact",
+        "cost": {
+          "input": 0.75,
+          "output": 4.5
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.6-luna": {
+        "id": "gpt-5.6-luna",
+        "name": "gpt-5.6-luna",
+        "cost": {
+          "input": 0.1,
+          "output": 0.6,
+          "cache_read": 0.01
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.6-sol": {
+        "id": "gpt-5.6-sol",
+        "name": "gpt-5.6-sol",
+        "cost": {
+          "input": 1.5,
+          "output": 9,
+          "cache_read": 0.15
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.6-sol-high": {
+        "id": "gpt-5.6-sol-high",
+        "name": "gpt-5.6-sol-high",
+        "cost": {
+          "input": 1.2,
+          "output": 6,
+          "cache_read": 0.12
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.6-sol-low": {
+        "id": "gpt-5.6-sol-low",
+        "name": "gpt-5.6-sol-low",
+        "cost": {
+          "input": 1.2,
+          "output": 6,
+          "cache_read": 0.12
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.6-sol-max": {
+        "id": "gpt-5.6-sol-max",
+        "name": "gpt-5.6-sol-max",
+        "cost": {
+          "input": 1.2,
+          "output": 6,
+          "cache_read": 0.12
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.6-sol-medium": {
+        "id": "gpt-5.6-sol-medium",
+        "name": "gpt-5.6-sol-medium",
+        "cost": {
+          "input": 1.2,
+          "output": 6,
+          "cache_read": 0.12
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.6-sol-ultra": {
+        "id": "gpt-5.6-sol-ultra",
+        "name": "gpt-5.6-sol-ultra",
+        "cost": {
+          "input": 1.2,
+          "output": 6,
+          "cache_read": 0.12
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.6-sol-xhigh": {
+        "id": "gpt-5.6-sol-xhigh",
+        "name": "gpt-5.6-sol-xhigh",
+        "cost": {
+          "input": 1.2,
+          "output": 6,
+          "cache_read": 0.12
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.6-terra": {
+        "id": "gpt-5.6-terra",
+        "name": "gpt-5.6-terra",
+        "cost": {
+          "input": 0.6,
+          "output": 3.6,
+          "cache_read": 0.06
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.6-terra-high": {
+        "id": "gpt-5.6-terra-high",
+        "name": "gpt-5.6-terra-high",
+        "cost": {
+          "input": 0.6,
+          "output": 3.6,
+          "cache_read": 0.06
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.6-terra-low": {
+        "id": "gpt-5.6-terra-low",
+        "name": "gpt-5.6-terra-low",
+        "cost": {
+          "input": 0.6,
+          "output": 3.6,
+          "cache_read": 0.06
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.6-terra-max": {
+        "id": "gpt-5.6-terra-max",
+        "name": "gpt-5.6-terra-max",
+        "cost": {
+          "input": 0.6,
+          "output": 3.6,
+          "cache_read": 0.06
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.6-terra-medium": {
+        "id": "gpt-5.6-terra-medium",
+        "name": "gpt-5.6-terra-medium",
+        "cost": {
+          "input": 0.6,
+          "output": 3.6,
+          "cache_read": 0.06
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.6-terra-ultra": {
+        "id": "gpt-5.6-terra-ultra",
+        "name": "gpt-5.6-terra-ultra",
+        "cost": {
+          "input": 0.6,
+          "output": 3.6,
+          "cache_read": 0.06
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.6-terra-xhigh": {
+        "id": "gpt-5.6-terra-xhigh",
+        "name": "gpt-5.6-terra-xhigh",
+        "cost": {
+          "input": 0.6,
+          "output": 3.6,
+          "cache_read": 0.06
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6-astra": {
+        "id": "gpt-6-astra",
+        "name": "gpt-6-astra",
+        "cost": {
+          "input": 3,
+          "output": 15,
+          "cache_read": 0.3
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6-astra-high": {
+        "id": "gpt-6-astra-high",
+        "name": "gpt-6-astra-high",
+        "cost": {
+          "input": 3,
+          "output": 15,
+          "cache_read": 0.3
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6-astra-max": {
+        "id": "gpt-6-astra-max",
+        "name": "gpt-6-astra-max",
+        "cost": {
+          "input": 3,
+          "output": 15,
+          "cache_read": 0.3
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6-astra-xhigh": {
+        "id": "gpt-6-astra-xhigh",
+        "name": "gpt-6-astra-xhigh",
+        "cost": {
+          "input": 3,
+          "output": 15,
+          "cache_read": 0.3
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6-luna": {
+        "id": "gpt-6-luna",
+        "name": "gpt-6-luna",
+        "cost": {
+          "input": 0.05,
+          "output": 0.25,
+          "cache_read": 0.005
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6-sol": {
+        "id": "gpt-6-sol",
+        "name": "gpt-6-sol",
+        "cost": {
+          "input": 0.6,
+          "output": 3,
+          "cache_read": 0.06
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.1-sol": {
+        "id": "gpt-6.1-sol",
+        "name": "gpt-6.1-sol",
+        "cost": {
+          "input": 0.6,
+          "output": 3,
+          "cache_read": 0.03
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.1-terra": {
+        "id": "gpt-6.1-terra",
+        "name": "gpt-6.1-terra",
+        "cost": {
+          "input": 0.3,
+          "output": 1.5,
+          "cache_read": 0.015
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.2-astra": {
+        "id": "gpt-6.2-astra",
+        "name": "gpt-6.2-astra",
+        "cost": {
+          "input": 2.4,
+          "output": 12,
+          "cache_read": 0.12
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.2-sol": {
+        "id": "gpt-6.2-sol",
+        "name": "gpt-6.2-sol",
+        "cost": {
+          "input": 0.6,
+          "output": 3,
+          "cache_read": 0.03
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.3-astra": {
+        "id": "gpt-6.3-astra",
+        "name": "gpt-6.3-astra",
+        "cost": {
+          "input": 4.8,
+          "output": 18,
+          "cache_read": 0.24
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-image-2": {
+        "id": "gpt-image-2",
+        "name": "gpt-image-2",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "gpt-image-2.5": {
+        "id": "gpt-image-2.5",
+        "name": "gpt-image-2.5",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "gpt-image-2.5-flare": {
+        "id": "gpt-image-2.5-flare",
+        "name": "gpt-image-2.5-flare",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "gpt-image-2.5-sunburst": {
+        "id": "gpt-image-2.5-sunburst",
+        "name": "gpt-image-2.5-sunburst",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "gpt-image-2.6": {
+        "id": "gpt-image-2.6",
+        "name": "gpt-image-2.6",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "gpt-image-2.6-flare": {
+        "id": "gpt-image-2.6-flare",
+        "name": "gpt-image-2.6-flare",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "gpt-image-2.6-sunburst": {
+        "id": "gpt-image-2.6-sunburst",
+        "name": "gpt-image-2.6-sunburst",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "grok-4.3": {
+        "id": "grok-4.3",
+        "name": "grok-4.3",
+        "cost": {
+          "input": 0.375,
+          "output": 0.75
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "grok-4.5": {
+        "id": "grok-4.5",
+        "name": "grok-4.5",
+        "cost": {
+          "input": 0.6,
+          "output": 1.8,
+          "cache_read": 0.09
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "grok-4.5-ci": {
+        "id": "grok-4.5-ci",
+        "name": "grok-4.5-ci",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "grok-4.5-high": {
+        "id": "grok-4.5-high",
+        "name": "grok-4.5-high",
+        "cost": {
+          "input": 0.6,
+          "output": 1.8
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "grok-4.5-low": {
+        "id": "grok-4.5-low",
+        "name": "grok-4.5-low",
+        "cost": {
+          "input": 0.6,
+          "output": 1.8
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "grok-4.5-medium": {
+        "id": "grok-4.5-medium",
+        "name": "grok-4.5-medium",
+        "cost": {
+          "input": 0.6,
+          "output": 1.8
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "grok-4.6": {
+        "id": "grok-4.6",
+        "name": "grok-4.6",
+        "cost": {
+          "input": 0.6,
+          "output": 1.8,
+          "cache_read": 0.15
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "grok-4.6-ci": {
+        "id": "grok-4.6-ci",
+        "name": "grok-4.6-ci",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "grok-4.6-high": {
+        "id": "grok-4.6-high",
+        "name": "grok-4.6-high",
+        "cost": {
+          "input": 0.6,
+          "output": 1.8
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "grok-4.6-max": {
+        "id": "grok-4.6-max",
+        "name": "grok-4.6-max",
+        "cost": {
+          "input": 0.6,
+          "output": 1.8
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "grok-4.6-xhigh": {
+        "id": "grok-4.6-xhigh",
+        "name": "grok-4.6-xhigh",
+        "cost": {
+          "input": 0.6,
+          "output": 1.8
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "grok-4.7": {
+        "id": "grok-4.7",
+        "name": "grok-4.7",
+        "cost": {
+          "input": 0.6,
+          "output": 1.8,
+          "cache_read": 0.15
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "kimi-k2-0711-preview": {
+        "id": "kimi-k2-0711-preview",
+        "name": "kimi-k2-0711-preview",
+        "cost": {
+          "input": 0.75,
+          "output": 3
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "kimi-k2-0905-preview": {
+        "id": "kimi-k2-0905-preview",
+        "name": "kimi-k2-0905-preview",
+        "cost": {
+          "input": 0.75,
+          "output": 3
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "kimi-k2-250905": {
+        "id": "kimi-k2-250905",
+        "name": "kimi-k2-250905",
+        "cost": {
+          "input": 0.75,
+          "output": 3
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "kimi-k2-250905-ci": {
+        "id": "kimi-k2-250905-ci",
+        "name": "kimi-k2-250905-ci",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "kimi-k2-instruct-0905": {
+        "id": "kimi-k2-instruct-0905",
+        "name": "kimi-k2-instruct-0905",
+        "cost": {
+          "input": 0.75,
+          "output": 3
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "kimi-k2.5": {
+        "id": "kimi-k2.5",
+        "name": "kimi-k2.5",
+        "cost": {
+          "input": 0.75,
+          "output": 4.5
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "kimi-k3": {
+        "id": "kimi-k3",
+        "name": "kimi-k3",
+        "cost": {
+          "input": 4,
+          "output": 20
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "kimi-k3.1-pro": {
+        "id": "kimi-k3.1-pro",
+        "name": "kimi-k3.1-pro",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "llama-2-13b": {
+        "id": "llama-2-13b",
+        "name": "llama-2-13b",
+        "cost": {
+          "input": 0.45,
+          "output": 0.45
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "llama-2-70b": {
+        "id": "llama-2-70b",
+        "name": "llama-2-70b",
+        "cost": {
+          "input": 0.9,
+          "output": 0.9
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "llama-3-sonar-large-32k-chat": {
+        "id": "llama-3-sonar-large-32k-chat",
+        "name": "llama-3-sonar-large-32k-chat",
+        "cost": {
+          "input": 0.45,
+          "output": 0.45
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "llama-3.1-405b-instruct": {
+        "id": "llama-3.1-405b-instruct",
+        "name": "llama-3.1-405b-instruct",
+        "cost": {
+          "input": 0.6,
+          "output": 2.4
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "llama-4-maverick": {
+        "id": "llama-4-maverick",
+        "name": "llama-4-maverick",
+        "cost": {
+          "input": 0.75,
+          "output": 3
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "llama-4-scout": {
+        "id": "llama-4-scout",
+        "name": "llama-4-scout",
+        "cost": {
+          "input": 0.75,
+          "output": 3
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "meta-llama/Meta-Llama-3.1-405B-Instruct": {
+        "id": "meta-llama/Meta-Llama-3.1-405B-Instruct",
+        "name": "meta-llama/Meta-Llama-3.1-405B-Instruct",
+        "cost": {
+          "input": 0.6,
+          "output": 2.4
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "meta-llama/llama-3.1-70b-instruct": {
+        "id": "meta-llama/llama-3.1-70b-instruct",
+        "name": "meta-llama/llama-3.1-70b-instruct",
+        "cost": {
+          "input": 0.6,
+          "output": 2.4
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "meta-llama/llama-4-maverick": {
+        "id": "meta-llama/llama-4-maverick",
+        "name": "meta-llama/llama-4-maverick",
+        "cost": {
+          "input": 0.75,
+          "output": 3
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "meta-llama/llama-4-scout": {
+        "id": "meta-llama/llama-4-scout",
+        "name": "meta-llama/llama-4-scout",
+        "cost": {
+          "input": 0.75,
+          "output": 3
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "mimo-v2.5-pro": {
+        "id": "mimo-v2.5-pro",
+        "name": "mimo-v2.5-pro",
+        "cost": {
+          "input": 0.6,
+          "output": 1.2
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "mistral-large-2407": {
+        "id": "mistral-large-2407",
+        "name": "mistral-large-2407",
+        "cost": {
+          "input": 0.3,
+          "output": 0.9
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "mistral-large-2411": {
+        "id": "mistral-large-2411",
+        "name": "mistral-large-2411",
+        "cost": {
+          "input": 0.3,
+          "output": 0.9
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "mistral-large-latest": {
+        "id": "mistral-large-latest",
+        "name": "mistral-large-latest",
+        "cost": {
+          "input": 0.3,
+          "output": 0.9
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "mistral-small-2407": {
+        "id": "mistral-small-2407",
+        "name": "mistral-small-2407",
+        "cost": {
+          "input": 0.3,
+          "output": 0.9
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "mistral-small-latest": {
+        "id": "mistral-small-latest",
+        "name": "mistral-small-latest",
+        "cost": {
+          "input": 0.3,
+          "output": 0.9
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "o3-mini-all": {
+        "id": "o3-mini-all",
+        "name": "o3-mini-all",
+        "cost": {
+          "input": 0.45,
+          "output": 2.25
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "pixtral-large-2411": {
+        "id": "pixtral-large-2411",
+        "name": "pixtral-large-2411",
+        "cost": {
+          "input": 0.6,
+          "output": 1.8
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3.8-flash": {
+        "id": "qwen3.8-flash",
+        "name": "qwen3.8-flash",
+        "cost": {
+          "input": 0.16,
+          "output": 0.54,
+          "cache_read": 0.02
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3.8-max": {
+        "id": "qwen3.8-max",
+        "name": "qwen3.8-max",
+        "cost": {
+          "input": 2.4,
+          "output": 7.2,
+          "cache_read": 0.3
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen4-max": {
+        "id": "qwen4-max",
+        "name": "qwen4-max",
+        "cost": {
+          "input": 2,
+          "output": 6,
+          "cache_read": 0.1
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen4-max-preview": {
+        "id": "qwen4-max-preview",
+        "name": "qwen4-max-preview",
+        "cost": {
+          "input": 2,
+          "output": 6,
+          "cache_read": 0.1
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "zai-org/glm-4.5": {
+        "id": "zai-org/glm-4.5",
+        "name": "zai-org/glm-4.5",
+        "cost": {
+          "input": 0.48,
+          "output": 1.92
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "zai-org/glm-4.5-air": {
+        "id": "zai-org/glm-4.5-air",
+        "name": "zai-org/glm-4.5-air",
+        "cost": {
+          "input": 0.3,
+          "output": 1.2
+        },
         "modalities": {
           "input": [
             "text"

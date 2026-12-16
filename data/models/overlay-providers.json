@@ -28468,7 +28468,43 @@
     "id": "nlpcloud",
     "name": "NLP Cloud",
     "api": "https://api.nlpcloud.io/v1",
-    "homepage": "https://nlpcloud.com"
+    "homepage": "https://nlpcloud.com",
+    "doc": "https://docs.nlpcloud.com/",
+    "models": {
+      "en_core_web_lg": {"name": "spaCy English Large", "modalities": {"input": ["text"], "output": ["text"]}},
+      "fr_core_news_lg": {"name": "spaCy French Large", "modalities": {"input": ["text"], "output": ["text"]}},
+      "zh_core_web_lg": {"name": "spaCy Chinese Large", "modalities": {"input": ["text"], "output": ["text"]}},
+      "da_core_news_lg": {"name": "spaCy Danish Large", "modalities": {"input": ["text"], "output": ["text"]}},
+      "nl_core_news_lg": {"name": "spaCy Dutch Large", "modalities": {"input": ["text"], "output": ["text"]}},
+      "de_core_news_lg": {"name": "spaCy German Large", "modalities": {"input": ["text"], "output": ["text"]}},
+      "el_core_news_lg": {"name": "spaCy Greek Large", "modalities": {"input": ["text"], "output": ["text"]}},
+      "it_core_news_lg": {"name": "spaCy Italian Large", "modalities": {"input": ["text"], "output": ["text"]}},
+      "ja_ginza_electra": {"name": "Ginza Electra", "modalities": {"input": ["text"], "output": ["text"]}},
+      "ja_core_news_lg": {"name": "spaCy Japanese Large", "modalities": {"input": ["text"], "output": ["text"]}},
+      "lt_core_news_lg": {"name": "spaCy Lithuanian Large", "modalities": {"input": ["text"], "output": ["text"]}},
+      "nb_core_news_lg": {"name": "spaCy Norwegian Bokmål Large", "modalities": {"input": ["text"], "output": ["text"]}},
+      "pl_core_news_lg": {"name": "spaCy Polish Large", "modalities": {"input": ["text"], "output": ["text"]}},
+      "pt_core_news_lg": {"name": "spaCy Portuguese Large", "modalities": {"input": ["text"], "output": ["text"]}},
+      "ro_core_news_lg": {"name": "spaCy Romanian Large", "modalities": {"input": ["text"], "output": ["text"]}},
+      "es_core_news_lg": {"name": "spaCy Spanish Large", "modalities": {"input": ["text"], "output": ["text"]}},
+      "bart-large-mnli-yahoo-answers": {"name": "Bart Large MNLI Yahoo Answers", "modalities": {"input": ["text"], "output": ["text"]}},
+      "xlm-roberta-large-xnli": {"name": "XLM Roberta Large XNLI", "modalities": {"input": ["text"], "output": ["text"]}},
+      "bart-large-cnn": {"name": "Bart Large CNN", "modalities": {"input": ["text"], "output": ["text"]}},
+      "t5-base-en-generate-headline": {"name": "T5 Base EN Generate Headline", "modalities": {"input": ["text"], "output": ["text"]}},
+      "distilbert-base-uncased-finetuned-sst-2-english": {"name": "Distilbert Finetuned SST-2 English", "modalities": {"input": ["text"], "output": ["text"]}},
+      "distilbert-base-uncased-emotion": {"name": "Distilbert Emotion", "modalities": {"input": ["text"], "output": ["text"]}},
+      "gpt-oss-120b": {"name": "GPT-OSS 120B", "modalities": {"input": ["text"], "output": ["text"]}, "limit": {"context": 128000, "output": 4096}, "cost": {"input": 1.8, "output": 1.8}},
+      "llama-3-1-405b": {"name": "LLaMA 3.1 405B", "modalities": {"input": ["text"], "output": ["text"]}, "limit": {"context": 128000, "output": 4096}, "cost": {"input": 1.8, "output": 1.8}},
+      "finetuned-llama-3-70b": {"name": "Fine-tuned LLaMA 3.3 70B", "modalities": {"input": ["text"], "output": ["text"]}, "limit": {"context": 128000, "output": 4096}, "cost": {"input": 1.8, "output": 1.8}},
+      "chatdolphin": {"name": "ChatDolphin", "modalities": {"input": ["text"], "output": ["text"]}, "limit": {"context": 8192, "output": 2048}, "cost": {"input": 0.5, "output": 0.5}},
+      "dolphin-yi-34b": {"name": "Dolphin Yi 34B", "modalities": {"input": ["text"], "output": ["text"]}, "limit": {"context": 8192, "output": 2048}, "cost": {"input": 0.5, "output": 0.5}},
+      "dolphin-mixtral-8x7b": {"name": "Dolphin Mixtral 8x7B", "modalities": {"input": ["text"], "output": ["text"]}, "limit": {"context": 8192, "output": 2048}, "cost": {"input": 0.5, "output": 0.5}},
+      "nllb-200-3-3b": {"name": "NLLB 200 3.3B", "modalities": {"input": ["text"], "output": ["text"]}},
+      "paraphrase-multilingual-mpnet-base-v2": {"name": "Paraphrase Multilingual MPNet Base V2", "type": "embedding", "modalities": {"input": ["text"], "output": ["text"]}},
+      "python-langdetect": {"name": "Python LangDetect", "modalities": {"input": ["text"], "output": ["text"]}},
+      "speech-t5": {"name": "Speech T5", "type": "speech", "modalities": {"input": ["text"], "output": ["audio"]}},
+      "whisper": {"name": "Whisper Large", "type": "transcription", "modalities": {"input": ["audio"], "output": ["text"]}}
+    }
   },
   "nls": {
     "id": "nls",
@@ -37127,8 +37163,19 @@
   "sber": {
     "id": "sber",
     "name": "Sber",
+    "api": "https://api.giga.chat/v1",
     "homepage": "https://developers.sber.ru/portal/products/gigachat-api",
-    "doc": "https://developers.sber.ru/portal/products/gigachat-api"
+    "doc": "https://developers.sber.ru/docs/ru/gigachat/models/main",
+    "models": {
+      "GigaChat-2": {"name": "GigaChat 2 Lite", "modalities": {"input": ["text"], "output": ["text", "image"]}, "tool_call": true, "limit": {"context": 128000}},
+      "GigaChat-2-Pro": {"name": "GigaChat 2 Pro", "modalities": {"input": ["text", "image", "audio"], "output": ["text", "image"]}, "tool_call": true, "limit": {"context": 128000}},
+      "GigaChat-2-Max": {"name": "GigaChat 2 Max", "modalities": {"input": ["text", "image", "audio"], "output": ["text", "image"]}, "tool_call": true, "limit": {"context": 128000}},
+      "GigaChat-3-Ultra": {"name": "GigaChat 3 Ultra", "modalities": {"input": ["text"], "output": ["text"]}},
+      "Embeddings": {"name": "Embeddings", "type": "embedding", "modalities": {"input": ["text"], "output": ["text"]}, "limit": {"context": 512}},
+      "Embeddings-2": {"name": "Embeddings-2", "type": "embedding", "modalities": {"input": ["text"], "output": ["text"]}, "limit": {"context": 512}},
+      "GigaEmbeddings-3B-2025-09": {"name": "GigaEmbeddings-3B-2025-09", "type": "embedding", "modalities": {"input": ["text"], "output": ["text"]}, "limit": {"context": 4096}},
+      "EmbeddingsGigaR": {"name": "EmbeddingsGigaR", "type": "embedding", "modalities": {"input": ["text"], "output": ["text"]}, "limit": {"context": 4096}}
+    }
   },
   "scaledown": {
     "id": "scaledown",

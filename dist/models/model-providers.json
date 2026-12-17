@@ -49444,6 +49444,74 @@
       }
     }
   },
+  "aperture-syndicate": {
+    "id": "aperture-syndicate",
+    "name": "ASAI (Aperture Syndicate)",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://asai.aperturesyndicate.com/api/v1",
+    "models_url": "https://asai.aperturesyndicate.com/api/v1/models",
+    "api_key_url": "https://docs.aperturesyndicate.com/en/api/asai",
+    "doc": "https://docs.aperturesyndicate.com/en/api/asai",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://asai.aperturesyndicate.com/api/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "asai-arc": {
+        "id": "asai-arc",
+        "name": "ASAI Arc",
+        "limit": {
+          "output": 32768
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "asai-mini": {
+        "id": "asai-mini",
+        "name": "ASAI Mini",
+        "limit": {
+          "output": 32768
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "asai-reply-mini": {
+        "id": "asai-reply-mini",
+        "name": "ASAI Reply Mini",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "api-route-com": {
     "id": "api-route-com",
     "name": "api-route.com",
@@ -53175,6 +53243,99 @@
       "claude-sonnet-4-5": {
         "id": "claude-sonnet-4-5",
         "name": "claude-sonnet-4-5"
+      }
+    }
+  },
+  "asari": {
+    "id": "asari",
+    "name": "Asari AI",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://api.asari.ai/api/v1/serving",
+    "models_url": "https://api.asari.ai/api/v1/serving/models",
+    "api_key_url": "https://docs.asari.ai/quickstart",
+    "doc": "https://docs.asari.ai/quickstart",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.asari.ai/api/v1/serving",
+        "auth_required": true
+      },
+      {
+        "protocol": "anthropic",
+        "base_url": "https://api.asari.ai/api/v1/serving/anthropic",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "deepseek-v4.1-flash-1017-flex": {
+        "id": "deepseek-v4.1-flash-1017-flex",
+        "name": "DeepSeek V4.1 Flash 1017 (Flex)",
+        "limit": {
+          "context": 1048576,
+          "output": 393216
+        },
+        "cost": {
+          "input": 0.025,
+          "output": 0.245,
+          "cache_read": 0.00125
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4.1-flash-1214": {
+        "id": "deepseek-v4.1-flash-1214",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "limit": {
+          "context": 1048576,
+          "output": 393216
+        },
+        "cost": {
+          "input": 0.35,
+          "output": 1.4,
+          "cache_read": 0.007
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4.1-flash-1214-flex": {
+        "id": "deepseek-v4.1-flash-1214-flex",
+        "name": "DeepSeek V4.1 Flash 1214 (Flex)",
+        "limit": {
+          "context": 1048576,
+          "output": 393216
+        },
+        "cost": {
+          "input": 0.05,
+          "output": 0.49,
+          "cache_read": 0.0025
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       }
     }
   },
@@ -319396,6 +319557,7 @@
           "output": 0
         },
         "type": "decision",
+        "status": "beta",
         "tool_call": false,
         "reasoning": false,
         "modalities": {

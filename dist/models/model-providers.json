@@ -44076,7 +44076,791 @@
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "cinematic_video": {
+        "id": "cinematic_video",
+        "name": "Cinematic Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "flux3": {
+        "id": "flux3",
+        "name": "FLUX 3",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "gemini-3.8-flash-tts": {
+        "id": "gemini-3.8-flash-tts",
+        "name": "Gemini 3.8 Flash TTS",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "gemini_omni_12_flash": {
+        "id": "gemini_omni_12_flash",
+        "name": "Gemini Omni 1.2 Flash",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "gpt-image-2.6-flare": {
+        "id": "gpt-image-2.6-flare",
+        "name": "GPT Image 2.6 Flare",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "gpt-image-2.6-sunburst": {
+        "id": "gpt-image-2.6-sunburst",
+        "name": "GPT Image 2.6 Sunburst",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "happyhorse": {
+        "id": "happyhorse",
+        "name": "HappyHorse",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "happyhorse11": {
+        "id": "happyhorse11",
+        "name": "HappyHorse 1.1",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "happywan": {
+        "id": "happywan",
+        "name": "HappyWan",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "happywan_prime": {
+        "id": "happywan_prime",
+        "name": "HappyWan Prime",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "ideogram-v4": {
+        "id": "ideogram-v4",
+        "name": "Ideogram V4",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "ideogram-v4.6": {
+        "id": "ideogram-v4.6",
+        "name": "Ideogram V4.6",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "infinitetalk": {
+        "id": "infinitetalk",
+        "name": "InfiniteTalk",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "kling30_pro": {
+        "id": "kling30_pro",
+        "name": "Kling 3.0 Pro",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "kling30_standard": {
+        "id": "kling30_standard",
+        "name": "Kling 3.0 Standard",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "kling40": {
+        "id": "kling40",
+        "name": "Kling 4.0",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "kling40_edit": {
+        "id": "kling40_edit",
+        "name": "Kling 4.0 Edit",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "kling45": {
+        "id": "kling45",
+        "name": "Kling 4.5 Preview",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "kling45_draft": {
+        "id": "kling45_draft",
+        "name": "Kling 4.5 Preview Draft 480p",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "longcat_avatar": {
+        "id": "longcat_avatar",
+        "name": "LongCat Avatar",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "minimax-music-3.0": {
+        "id": "minimax-music-3.0",
+        "name": "MiniMax Music 3.0",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "minimax_h3": {
+        "id": "minimax_h3",
+        "name": "MiniMax H3",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "minimax_h3_max": {
+        "id": "minimax_h3_max",
+        "name": "MiniMax H3 Max",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "mureka-v9.5": {
+        "id": "mureka-v9.5",
+        "name": "Mureka V9.5",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "muse-image": {
+        "id": "muse-image",
+        "name": "Muse Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "muse_video": {
+        "id": "muse_video",
+        "name": "Muse Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "nano-banana": {
+        "id": "nano-banana",
+        "name": "Nano Banana (Gemini 2.5)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "nano-banana-2": {
+        "id": "nano-banana-2",
+        "name": "Nano Banana 2 Pro (Gemini 3.1)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "nano-banana-2-lite": {
+        "id": "nano-banana-2-lite",
+        "name": "Nano Banana 2 Lite (Gemini 3.1 Flash Lite)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "nano-banana-3": {
+        "id": "nano-banana-3",
+        "name": "Nano Banana 3",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "nano-banana-pro": {
+        "id": "nano-banana-pro",
+        "name": "Nano Banana Pro (Gemini 3)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "ray32": {
+        "id": "ray32",
+        "name": "Ray 3.2",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "recraft-4-1": {
+        "id": "recraft-4-1",
+        "name": "Recraft V4.1",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "scail2": {
+        "id": "scail2",
+        "name": "Scail 2",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "seed-audio-1.5": {
+        "id": "seed-audio-1.5",
+        "name": "Seed Audio 1.5",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "seedance2": {
+        "id": "seedance2",
+        "name": "Seedance 2",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "seedance25": {
+        "id": "seedance25",
+        "name": "Seedance 2.5",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "seedance25_draft": {
+        "id": "seedance25_draft",
+        "name": "Seedance 2.5 Draft 480p",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "seedance25_edit": {
+        "id": "seedance25_edit",
+        "name": "Seedance 2.5 Edit",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "seedance25_flash": {
+        "id": "seedance25_flash",
+        "name": "Seedance 2.5 Flash",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "seedance2_fast": {
+        "id": "seedance2_fast",
+        "name": "Seedance 2 Fast",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "seedance_v15": {
+        "id": "seedance_v15",
+        "name": "Seedance 1.5 Pro",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "seedream": {
+        "id": "seedream",
+        "name": "Seedream 4.5",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "seedream5.5": {
+        "id": "seedream5.5",
+        "name": "Seedream 5.5",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "sync_lipsync2_pro": {
+        "id": "sync_lipsync2_pro",
+        "name": "Sync Lipsync 2 Pro",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "video",
+            "audio"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "vellum": {
+        "id": "vellum",
+        "name": "Vellum",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "veo31_fast": {
+        "id": "veo31_fast",
+        "name": "Veo 3.1 Fast",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "veo31_lite": {
+        "id": "veo31_lite",
+        "name": "Veo 3.1 Lite",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "wan-2-7": {
+        "id": "wan-2-7",
+        "name": "WAN 2.7",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "wan-2-7-pro": {
+        "id": "wan-2-7-pro",
+        "name": "WAN 2.7 Pro",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "wan30": {
+        "id": "wan30",
+        "name": "WAN 3.0",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "wan30_edit": {
+        "id": "wan30_edit",
+        "name": "WAN 3.0 Edit",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "wan30_prime_edit": {
+        "id": "wan30_prime_edit",
+        "name": "WAN 3.0 Prime Edit",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "whimsical": {
+        "id": "whimsical",
+        "name": "Whimsical",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      }
+    }
   },
   "async": {
     "id": "async",
@@ -393664,10 +394448,205 @@
     "id": "textrazor",
     "name": "TextRazor",
     "api": "https://api.textrazor.com",
+    "api_key_url": "https://www.textrazor.com/docs/rest",
+    "doc": "https://www.textrazor.com/docs/rest",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "dependency-trees": {
+        "id": "dependency-trees",
+        "name": "dependency-trees",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "entailments": {
+        "id": "entailments",
+        "name": "entailments",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "entities": {
+        "id": "entities",
+        "name": "entities",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "phrases": {
+        "id": "phrases",
+        "name": "phrases",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "relations": {
+        "id": "relations",
+        "name": "relations",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "senses": {
+        "id": "senses",
+        "name": "senses",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "spelling": {
+        "id": "spelling",
+        "name": "spelling",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "textrazor_iab": {
+        "id": "textrazor_iab",
+        "name": "IAB",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "textrazor_iab_content_taxonomy": {
+        "id": "textrazor_iab_content_taxonomy",
+        "name": "IAB Content Taxonomy",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "textrazor_iab_content_taxonomy_2.2": {
+        "id": "textrazor_iab_content_taxonomy_2.2",
+        "name": "IAB Content Taxonomy 2.2",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "textrazor_iab_content_taxonomy_3.0": {
+        "id": "textrazor_iab_content_taxonomy_3.0",
+        "name": "IAB Content Taxonomy 3.0",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "textrazor_mediatopics": {
+        "id": "textrazor_mediatopics",
+        "name": "IPTC Media Topics",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "textrazor_mediatopics_2023Q1": {
+        "id": "textrazor_mediatopics_2023Q1",
+        "name": "IPTC Media Topics 2023Q1",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "textrazor_newscodes": {
+        "id": "textrazor_newscodes",
+        "name": "NewsCodes",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "topics": {
+        "id": "topics",
+        "name": "topics",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "words": {
+        "id": "words",
+        "name": "words",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   },
   "textsynth": {
     "id": "textsynth",

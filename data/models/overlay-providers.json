@@ -5486,7 +5486,11 @@
     "id": "checkpoint",
     "name": "Check Point / Lakera",
     "api": "https://api.lakera.ai/v2",
-    "homepage": "https://www.checkpoint.com/"
+    "homepage": "https://www.checkpoint.com/",
+    "doc": "https://docs.lakera.ai/docs/api",
+    "models": {
+      "lakera-guard-1": {"name": "Lakera Guard 1", "modalities": {"input": ["text"], "output": ["text"]}}
+    }
   },
   "chutes": {
     "_existing_only": true,
@@ -33554,8 +33558,16 @@
   "reducto": {
     "id": "reducto",
     "name": "Reducto",
+    "api": "https://platform.reducto.ai",
     "homepage": "https://docs.reducto.ai/",
-    "doc": "https://docs.reducto.ai/"
+    "doc": "https://docs.reducto.ai/parse/r-1",
+    "models": {
+      "r-1": {"name": "r-1", "modalities": {"input": ["text", "image"], "output": ["text"]}},
+      "r-1-latest": {"name": "r-1 Latest", "modalities": {"input": ["text", "image"], "output": ["text"]}},
+      "r-1-mini": {"name": "r-1 mini", "modalities": {"input": ["text", "image"], "output": ["text"]}},
+      "r-1-mini-latest": {"name": "r-1 mini Latest", "modalities": {"input": ["text", "image"], "output": ["text"]}},
+      "legacy": {"name": "Legacy Parse", "modalities": {"input": ["text", "image"], "output": ["text"]}}
+    }
   },
   "reeva": {
     "id": "reeva",
@@ -33821,7 +33833,11 @@
     "name": "Rev",
     "api": "https://api.rev.ai",
     "homepage": "https://docs.rev.ai/",
-    "doc": "https://docs.rev.ai/"
+    "doc": "https://docs.rev.ai/api/asynchronous/transcribers",
+    "models": {
+      "machine": {"name": "Reverb ASR (machine)", "type": "transcription", "modalities": {"input": ["audio"], "output": ["text"]}},
+      "machine_v2": {"name": "Reverb ASR (machine_v2)", "type": "transcription", "modalities": {"input": ["audio"], "output": ["text"]}}
+    }
   },
   "revana-si": {
     "models_url": "https://api.revana.si/v1/models",

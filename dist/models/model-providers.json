@@ -104337,13 +104337,26 @@
   "daglo": {
     "id": "daglo",
     "name": "ActionPower / Daglo",
-    "api": "https://apis.daglo.ai/stt/v1/async/transcripts",
-    "api_key_url": "https://developers.daglo.ai/",
-    "doc": "https://developers.daglo.ai/",
+    "api": "https://apis.daglo.ai",
+    "api_key_url": "https://developers.daglo.ai/guide/en/Language-chat-completion.html",
+    "doc": "https://developers.daglo.ai/guide/en/Language-chat-completion.html",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "elli": {
+        "id": "elli",
+        "name": "Elli",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   },
   "dahl-inference": {
     "id": "dahl-inference",
@@ -109997,12 +110010,74 @@
   "did": {
     "id": "did",
     "name": "D-ID",
-    "api_key_url": "https://docs.d-id.com/",
-    "doc": "https://docs.d-id.com/",
+    "api": "https://api.d-id.com",
+    "api_key_url": "https://docs.d-id.com/docs/llms-overview",
+    "doc": "https://docs.d-id.com/docs/llms-overview",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "gpt-4.1": {
+        "id": "gpt-4.1",
+        "name": "GPT-4.1",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-4.1-mini": {
+        "id": "gpt-4.1-mini",
+        "name": "GPT-4.1 Mini",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-4.1-nano": {
+        "id": "gpt-4.1-nano",
+        "name": "GPT-4.1 Nano",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-4o-global": {
+        "id": "gpt-4o-global",
+        "name": "GPT-4o Global",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-4o-mini": {
+        "id": "gpt-4o-mini",
+        "name": "GPT-4o Mini",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   },
   "digitalocean": {
     "id": "digitalocean",
@@ -112622,7 +112697,27 @@
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "deepseek-ai/DeepSeek-V4.1-Flash": {
+        "id": "deepseek-ai/DeepSeek-V4.1-Flash",
+        "name": "DeepSeek-V4.1-Flash",
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 0.01,
+          "output": 0.07
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   },
   "domoai-enterprise-api": {
     "id": "domoai-enterprise-api",
@@ -152118,14 +152213,832 @@
   },
   "fpt": {
     "id": "fpt",
-    "name": "FPT.AI",
-    "api": "https://api.fpt.ai/hmi/tts/v5",
-    "api_key_url": "https://docs.fpt.ai/docs/en/speech/api/text-to-speech/",
-    "doc": "https://docs.fpt.ai/docs/en/speech/api/text-to-speech/",
+    "name": "FPT.AI / FPT Token Factory",
+    "api": "https://token-api.fpt.ai/v1",
+    "api_key_url": "https://factory.fpt.ai/models",
+    "doc": "https://factory.fpt.ai/models",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "Alibaba:DeepSeek-V4.1-Flash": {
+        "id": "Alibaba:DeepSeek-V4.1-Flash",
+        "name": "Alibaba:DeepSeek-V4.1-Flash",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 0.3,
+          "output": 1.2,
+          "cache_read": 0.03
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "Alibaba:Deepseek-V4-Pro-0813": {
+        "id": "Alibaba:Deepseek-V4-Pro-0813",
+        "name": "Alibaba:Deepseek-V4-Pro-0813",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 1.32,
+          "output": 3.96,
+          "cache_read": 0.132
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "Alibaba:Kimi-K3": {
+        "id": "Alibaba:Kimi-K3",
+        "name": "Alibaba:Kimi-K3",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 3,
+          "output": 15,
+          "cache_read": 0.3
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "Alibaba:Kimi-K3.1-Pro": {
+        "id": "Alibaba:Kimi-K3.1-Pro",
+        "name": "Alibaba:Kimi-K3.1-Pro",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 2,
+          "output": 10,
+          "cache_read": 0.2
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "Alibaba:Qwen3.7-Text-Embedding": {
+        "id": "Alibaba:Qwen3.7-Text-Embedding",
+        "name": "Alibaba:Qwen3.7-Text-Embedding",
+        "limit": {
+          "context": 131100
+        },
+        "cost": {
+          "input": 0.07,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "Alibaba:Qwen3.8-Max": {
+        "id": "Alibaba:Qwen3.8-Max",
+        "name": "Alibaba:Qwen3.8-Max",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 2,
+          "output": 6,
+          "cache_read": 0.25
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "Alibaba:Qwen3.8-Omni-Flash": {
+        "id": "Alibaba:Qwen3.8-Omni-Flash",
+        "name": "Alibaba:Qwen3.8-Omni-Flash",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 0.15,
+          "output": 0.47,
+          "cache_read": 0.016
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "Azure:gpt-4.1-nano": {
+        "id": "Azure:gpt-4.1-nano",
+        "name": "Azure:gpt-4.1-nano",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 0.1,
+          "output": 0.4,
+          "cache_read": 0.03
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "Azure:gpt-5.6-luna": {
+        "id": "Azure:gpt-5.6-luna",
+        "name": "Azure:gpt-5.6-luna",
+        "limit": {
+          "context": 1100000
+        },
+        "cost": {
+          "input": 0.2,
+          "output": 1.2,
+          "cache_read": 0.02
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "Azure:gpt-5.6-sol": {
+        "id": "Azure:gpt-5.6-sol",
+        "name": "Azure:gpt-5.6-sol",
+        "limit": {
+          "context": 1100000
+        },
+        "cost": {
+          "input": 5,
+          "output": 30,
+          "cache_read": 0.5
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "Azure:gpt-5.6-terra": {
+        "id": "Azure:gpt-5.6-terra",
+        "name": "Azure:gpt-5.6-terra",
+        "limit": {
+          "context": 1100000
+        },
+        "cost": {
+          "input": 2,
+          "output": 12,
+          "cache_read": 0.2
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "Azure:grok-4.7": {
+        "id": "Azure:grok-4.7",
+        "name": "Azure:grok-4.7",
+        "limit": {
+          "context": 500000
+        },
+        "cost": {
+          "input": 4,
+          "output": 12,
+          "cache_read": 1
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "DeepSeek-V4.1-Flash": {
+        "id": "DeepSeek-V4.1-Flash",
+        "name": "DeepSeek-V4.1-Flash",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 0.28,
+          "output": 1.2,
+          "cache_read": 0.003
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "DeepSeek-V4.1-Flash-1214": {
+        "id": "DeepSeek-V4.1-Flash-1214",
+        "name": "DeepSeek-V4.1-Flash-1214",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 0.28,
+          "output": 1.2,
+          "cache_read": 0.003
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "FPT.TTS-pro": {
+        "id": "FPT.TTS-pro",
+        "name": "FPT.TTS-pro",
+        "limit": {
+          "context": 10000
+        },
+        "cost": {
+          "input": 16.5,
+          "output": 0
+        },
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "FPT.TTS-ultra": {
+        "id": "FPT.TTS-ultra",
+        "name": "FPT.TTS-ultra",
+        "limit": {
+          "context": 10000
+        },
+        "cost": {
+          "input": 50,
+          "output": 0
+        },
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "GLM-5.3": {
+        "id": "GLM-5.3",
+        "name": "GLM-5.3",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 1.35,
+          "output": 4.2,
+          "cache_read": 0.25
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "GLM-5.3-Flash": {
+        "id": "GLM-5.3-Flash",
+        "name": "GLM-5.3-Flash",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 0.06,
+          "output": 0.2,
+          "cache_read": 0.012
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "Google:Gemini-3.1-Pro-Preview-Custom-Tool": {
+        "id": "Google:Gemini-3.1-Pro-Preview-Custom-Tool",
+        "name": "Google:Gemini-3.1-Pro-Preview-Custom-Tool",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 2,
+          "output": 12,
+          "cache_read": 0.02
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "Google:Gemini-3.5-Flash": {
+        "id": "Google:Gemini-3.5-Flash",
+        "name": "Google:Gemini-3.5-Flash",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 1.5,
+          "output": 9,
+          "cache_read": 0.15
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "Google:Gemini-4-Carbon": {
+        "id": "Google:Gemini-4-Carbon",
+        "name": "Google:Gemini-4-Carbon",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 4,
+          "output": 20,
+          "cache_read": 0.2
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "Google:Gemini-4-Hydrogen": {
+        "id": "Google:Gemini-4-Hydrogen",
+        "name": "Google:Gemini-4-Hydrogen",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 1.5,
+          "output": 7.5,
+          "cache_read": 0.075
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "Google:Gemini-4-Neon": {
+        "id": "Google:Gemini-4-Neon",
+        "name": "Google:Gemini-4-Neon",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 3,
+          "output": 15,
+          "cache_read": 0.15
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "MiniMax:MiniMax-M3.1-Flash": {
+        "id": "MiniMax:MiniMax-M3.1-Flash",
+        "name": "MiniMax:MiniMax-M3.1-Flash",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 0.15,
+          "output": 0.6,
+          "cache_read": 0.015
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "MiniMax:MiniMax-M4": {
+        "id": "MiniMax:MiniMax-M4",
+        "name": "MiniMax:MiniMax-M4",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 0.8,
+          "output": 3.1,
+          "cache_read": 0.05
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "Minimax:Minimax-M3": {
+        "id": "Minimax:Minimax-M3",
+        "name": "Minimax:Minimax-M3",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 0.3,
+          "output": 1.2,
+          "cache_read": 0.06
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "Quyet-1.0-Large": {
+        "id": "Quyet-1.0-Large",
+        "name": "Quyet-1.0-Large",
+        "limit": {
+          "context": 10000
+        },
+        "cost": {
+          "input": 0.08,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "Qwen2.5-VL-7B-Instruct": {
+        "id": "Qwen2.5-VL-7B-Instruct",
+        "name": "Qwen2.5-VL-7B-Instruct",
+        "limit": {
+          "context": 33000
+        },
+        "cost": {
+          "input": 0.77,
+          "output": 0.77
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "Qwen3.8-27B": {
+        "id": "Qwen3.8-27B",
+        "name": "Qwen3.8-27B",
+        "limit": {
+          "context": 262100
+        },
+        "cost": {
+          "input": 0.45,
+          "output": 3.2,
+          "cache_read": 0.05
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "VN:DeepSeek-V4.1-Flash": {
+        "id": "VN:DeepSeek-V4.1-Flash",
+        "name": "VN:DeepSeek-V4.1-Flash",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 0.28,
+          "output": 1.2,
+          "cache_read": 0.003
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "Vietnamese_Embedding": {
+        "id": "Vietnamese_Embedding",
+        "name": "Vietnamese_Embedding",
+        "cost": {
+          "input": 0.011,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "Z.ai:GLM-5.2": {
+        "id": "Z.ai:GLM-5.2",
+        "name": "Z.ai:GLM-5.2",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 1.4,
+          "output": 4.4,
+          "cache_read": 0.26
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "Z.ai:GLM-5.3": {
+        "id": "Z.ai:GLM-5.3",
+        "name": "Z.ai:GLM-5.3",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 1.4,
+          "output": 4.4,
+          "cache_read": 0.26
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "Z.ai:GLM-5.3-Flash": {
+        "id": "Z.ai:GLM-5.3-Flash",
+        "name": "Z.ai:GLM-5.3-Flash",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 0.15,
+          "output": 0.5,
+          "cache_read": 0.03
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "Z.ai:GLM-5.4": {
+        "id": "Z.ai:GLM-5.4",
+        "name": "Z.ai:GLM-5.4",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 1.4,
+          "output": 4.4,
+          "cache_read": 0.26
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "bge-reranker-v2-m3": {
+        "id": "bge-reranker-v2-m3",
+        "name": "bge-reranker-v2-m3",
+        "limit": {
+          "context": 512
+        },
+        "cost": {
+          "input": 0.022,
+          "output": 0
+        },
+        "type": "reranking",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemma-4-26B-A4B-it": {
+        "id": "gemma-4-26B-A4B-it",
+        "name": "gemma-4-26B-A4B-it",
+        "cost": {
+          "input": 0.14,
+          "output": 0.4,
+          "cache_read": 0.05
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemma-4-31B-it": {
+        "id": "gemma-4-31B-it",
+        "name": "gemma-4-31B-it",
+        "limit": {
+          "context": 65500
+        },
+        "cost": {
+          "input": 0.15,
+          "output": 0.45,
+          "cache_read": 0.09
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-oss-120b": {
+        "id": "gpt-oss-120b",
+        "name": "gpt-oss-120b",
+        "cost": {
+          "input": 0.143,
+          "output": 0.605,
+          "cache_read": 0.03
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "multilingual-e5-large": {
+        "id": "multilingual-e5-large",
+        "name": "multilingual-e5-large",
+        "cost": {
+          "input": 0.022,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   },
   "free-ai": {
     "id": "free-ai",
@@ -210436,12 +211349,119 @@
   },
   "kugelaudio": {
     "id": "kugelaudio",
-    "name": "KugelAudio",
-    "api": "https://api.kugelaudio.com/v1/tts/generate",
+    "name": "KugelAudio / elbic",
+    "api": "https://api.elbic.com",
+    "api_key_url": "https://docs.elbic.com/api-reference/introduction",
+    "doc": "https://docs.elbic.com/api-reference/introduction",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "clarity-1": {
+        "id": "clarity-1",
+        "name": "Clarity 1",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "fluid-1": {
+        "id": "fluid-1",
+        "name": "Fluid 1",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "glm-5.3": {
+        "id": "glm-5.3",
+        "name": "GLM-5.3",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.3-flash": {
+        "id": "glm-5.3-flash",
+        "name": "GLM-5.3-Flash",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "kugel-3": {
+        "id": "kugel-3",
+        "name": "Kugel 3",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "kugel-3.5": {
+        "id": "kugel-3.5",
+        "name": "Kugel 3.5",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "kugel-ear-1": {
+        "id": "kugel-ear-1",
+        "name": "Kugel Ear 1",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "kugel-llm-1": {
+        "id": "kugel-llm-1",
+        "name": "Kugel LLM 1",
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   },
   "kunavo": {
     "id": "kunavo",
@@ -365085,13 +366105,26 @@
   "rws": {
     "id": "rws",
     "name": "RWS / Language Weaver",
-    "api": "https://api.languageweaver.com",
-    "api_key_url": "https://developers.rws.com/",
-    "doc": "https://developers.rws.com/",
+    "api": "https://api.languageweaver.com/v4",
+    "api_key_url": "https://developers.languageweaver.com/developer-tools/sdk/java/common-requests.html",
+    "doc": "https://developers.languageweaver.com/developer-tools/sdk/java/common-requests.html",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "generic": {
+        "id": "generic",
+        "name": "Language Weaver Generic",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   },
   "sagan": {
     "id": "sagan",

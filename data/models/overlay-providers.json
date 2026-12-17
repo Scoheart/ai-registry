@@ -31989,17 +31989,17 @@
   "oxion-ai": {
     "id": "oxion-ai",
     "name": "Oxion AI",
-    "api": "https://oxionai.com/v1",
+    "api": "https://www.oxionai.com/v1",
     "connections": [
       {
         "protocol": "openai-compatible",
-        "base_url": "https://oxionai.com/v1",
+        "base_url": "https://www.oxionai.com/v1",
         "auth_required": true,
         "catalog_pricing": false
       },
       {
         "protocol": "anthropic",
-        "base_url": "https://oxionai.com/v1",
+        "base_url": "https://www.oxionai.com/v1",
         "auth_required": true,
         "catalog_pricing": false
       }
@@ -32007,7 +32007,15 @@
     "api_key_url": "https://oxionai.com/dashboard/api-keys",
     "doc": "https://oxionai.com/docs/getting-started",
     "icon": "oxion-ai.png",
-    "models": {}
+    "models": {
+      "gemma-2-2b": {"name": "Gemma 2 2B", "modalities": {"input": ["text", "image"], "output": ["text"]}, "tool_call": true, "limit": {"context": 8000}, "cost": {"input": 0.115, "output": 0.23}, "reasoning": true},
+      "deepseek-v4-flash-0731": {"name": "DeepSeek-V4-Flash-0731", "modalities": {"input": ["text", "image"], "output": ["text"]}, "tool_call": true, "limit": {"context": 1049000}, "cost": {"input": 0.115, "output": 0.115}, "reasoning": true},
+      "gpt-5.6-luna": {"name": "GPT-5.6 Luna", "modalities": {"input": ["text", "image"], "output": ["text"]}, "tool_call": true, "limit": {"context": 1050000}, "cost": {"input": 0.357, "output": 0.357}, "reasoning": true},
+      "deepseek-v4-pro-0813": {"name": "DeepSeek-V4-Pro-0813", "modalities": {"input": ["text", "image"], "output": ["text"]}, "tool_call": true, "limit": {"context": 1049000}, "cost": {"input": 0.552, "output": 0.552}, "reasoning": true},
+      "qwen3.8-27b": {"name": "Qwen3.8-27B", "modalities": {"input": ["text", "image"], "output": ["text"]}, "tool_call": true, "limit": {"context": 262000}, "cost": {"input": 0.575, "output": 0.575}, "reasoning": true},
+      "seed-2.1-turbo": {"name": "Seed 2.1 Turbo", "modalities": {"input": ["text", "image"], "output": ["text"]}, "tool_call": true, "limit": {"context": 262000}, "cost": {"input": 0.92, "output": 0.92}, "reasoning": true},
+      "claude-opus-4.8": {"name": "Claude Opus 4.8", "modalities": {"input": ["text"], "output": ["text"]}}
+    }
   },
   "packetai": {
     "models_url": "https://api.packet.ai/v1/models",
@@ -43260,7 +43268,41 @@
     "api_key_url": "https://swarms.world/platform/api-keys",
     "doc": "https://docs.swarms.ai/docs/documentation/capabilities/openai-compatible",
     "icon": "swarms.png",
-    "models": {}
+    "models": {
+      "gpt-5.6-sol": {"name": "GPT-5.6 Sol", "modalities": {"input": ["text"], "output": ["text"]}},
+      "gpt-5.6-terra": {"name": "GPT-5.6 Terra", "modalities": {"input": ["text"], "output": ["text"]}},
+      "gpt-5.6-luna": {"name": "GPT-5.6 Luna", "modalities": {"input": ["text"], "output": ["text"]}},
+      "gpt-5.6": {"name": "GPT-5.6", "modalities": {"input": ["text"], "output": ["text"]}},
+      "gpt-5.6-cyber": {"name": "GPT-5.6 Cyber", "modalities": {"input": ["text"], "output": ["text"]}},
+      "claude-fable-5": {"name": "Claude Fable 5", "modalities": {"input": ["text"], "output": ["text"]}},
+      "claude-fable-5-1": {"name": "Claude Fable 5.1", "modalities": {"input": ["text"], "output": ["text"]}},
+      "claude-fable-5-2": {"name": "Claude Fable 5.2", "modalities": {"input": ["text"], "output": ["text"]}},
+      "claude-opus-5": {"name": "Claude Opus 5", "modalities": {"input": ["text"], "output": ["text"]}},
+      "claude-opus-5-5": {"name": "Claude Opus 5.5", "modalities": {"input": ["text"], "output": ["text"]}},
+      "claude-opus-4-8": {"name": "Claude Opus 4.8", "modalities": {"input": ["text"], "output": ["text"]}},
+      "gemini-3.1-pro": {"name": "Gemini 3.1 Pro", "modalities": {"input": ["text"], "output": ["text"]}},
+      "gemini-3.1-pro-preview": {"name": "Gemini 3.1 Pro Preview", "modalities": {"input": ["text"], "output": ["text"]}},
+      "gemini-3.1-pro-preview-customtools": {"name": "Gemini 3.1 Pro Preview Custom Tools", "modalities": {"input": ["text"], "output": ["text"]}},
+      "gemini-3.1-deep-think": {"name": "Gemini 3.1 Deep Think", "modalities": {"input": ["text"], "output": ["text"]}},
+      "xai/grok-4.5": {"name": "Grok 4.5", "modalities": {"input": ["text"], "output": ["text"]}},
+      "xai/grok-4.5-latest": {"name": "Grok 4.5 Latest", "modalities": {"input": ["text"], "output": ["text"]}},
+      "claude-sonnet-5": {"name": "Claude Sonnet 5", "modalities": {"input": ["text"], "output": ["text"]}},
+      "gpt-5.5": {"name": "GPT-5.5", "modalities": {"input": ["text"], "output": ["text"]}},
+      "gemini-3.5-flash": {"name": "Gemini 3.5 Flash", "modalities": {"input": ["text"], "output": ["text"]}},
+      "claude-haiku-4-5": {"name": "Claude Haiku 4.5", "modalities": {"input": ["text"], "output": ["text"]}},
+      "gpt-5.4-mini": {"name": "GPT-5.4 Mini", "modalities": {"input": ["text"], "output": ["text"]}},
+      "gemini-3.5-flash-lite": {"name": "Gemini 3.5 Flash Lite", "modalities": {"input": ["text"], "output": ["text"]}},
+      "gpt-4.1": {"name": "GPT-4.1", "modalities": {"input": ["text", "image"], "output": ["text"]}},
+      "gpt-4.1-mini": {"name": "GPT-4.1 Mini", "modalities": {"input": ["text"], "output": ["text"]}},
+      "gpt-5.4": {"name": "GPT-5.4", "modalities": {"input": ["text"], "output": ["text"]}, "cost": {"input": 2.875, "output": 17.25}},
+      "groq/openai/gpt-oss-120b": {"name": "GPT-OSS 120B (Groq)", "modalities": {"input": ["text"], "output": ["text"]}},
+      "groq/openai/gpt-oss-20b": {"name": "GPT-OSS 20B (Groq)", "modalities": {"input": ["text"], "output": ["text"]}},
+      "jev-latest": {"name": "Jev Latest", "modalities": {"input": ["text"], "output": ["text"]}, "cost": {"input": 0.0483, "output": 0}},
+      "jev-preview": {"name": "Jev Preview", "modalities": {"input": ["text"], "output": ["text"]}, "cost": {"input": 0.0483, "output": 0}},
+      "jev-1.13.0": {"name": "Jev 1.13.0", "modalities": {"input": ["text"], "output": ["text"]}, "cost": {"input": 0.0483, "output": 0}},
+      "gpt-6-luna": {"name": "GPT-6 Luna (Decision)", "modalities": {"input": ["text"], "output": ["text"]}, "cost": {"input": 0.115, "output": 0}},
+      "gemini-decision-1": {"name": "Gemini Decision 1", "modalities": {"input": ["text"], "output": ["text"]}, "cost": {"input": 0.115, "output": 0}}
+    }
   },
   "swiftlink": {
     "id": "swiftlink",

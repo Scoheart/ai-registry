@@ -41722,6 +41722,44 @@
           ]
         }
       },
+      "in.anthropic.claude-haiku-5-5": {
+        "id": "in.anthropic.claude-haiku-5-5",
+        "name": "Claude Haiku 5.5 (India)",
+        "limit": {
+          "context": 1000000,
+          "output": 128000
+        },
+        "cost": {
+          "input": 0.11,
+          "output": 0.55,
+          "cache_read": 0.011,
+          "cache_write": 0.1375,
+          "tiers": [
+            {
+              "input": 0.55,
+              "output": 2.75,
+              "cache_read": 0.055,
+              "cache_write": 0.6875,
+              "tier": {
+                "type": "context",
+                "size": 100000
+              }
+            }
+          ]
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "in.anthropic.claude-opus-5": {
         "id": "in.anthropic.claude-opus-5",
         "name": "Claude Opus 5 (India)",
@@ -176932,6 +176970,22 @@
       "overlay"
     ],
     "models": {
+      "Aleph-Alpha/Bienenelfe-1": {
+        "id": "Aleph-Alpha/Bienenelfe-1",
+        "name": "Bienenelfe 1",
+        "limit": {
+          "context": 262144
+        },
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "Aleph-Alpha/Kolibri-1": {
         "id": "Aleph-Alpha/Kolibri-1",
         "name": "Kolibri 1",
@@ -338191,10 +338245,3704 @@
   "pika-api-club": {
     "id": "pika-api-club",
     "name": "Pika API Club",
+    "api": "https://api.dev.pika.art",
+    "api_key_url": "https://dev.pika.art/models",
+    "doc": "https://dev.pika.art/models",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "alibaba/happyhorse-1.0/image-to-video": {
+        "id": "alibaba/happyhorse-1.0/image-to-video",
+        "name": "Happyhorse 1.0 Image To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "alibaba/happyhorse-1.0/reference-to-video": {
+        "id": "alibaba/happyhorse-1.0/reference-to-video",
+        "name": "Happyhorse 1.0 Reference To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "alibaba/happyhorse-1.0/text-to-video": {
+        "id": "alibaba/happyhorse-1.0/text-to-video",
+        "name": "Happyhorse 1.0 Text To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "alibaba/happyhorse-1.0/video-to-video": {
+        "id": "alibaba/happyhorse-1.0/video-to-video",
+        "name": "Happyhorse 1.0 Video To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "video",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "alibaba/happyhorse-1.1/image-to-video": {
+        "id": "alibaba/happyhorse-1.1/image-to-video",
+        "name": "Happyhorse 1.1 Image To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "alibaba/happyhorse-1.1/reference-to-video": {
+        "id": "alibaba/happyhorse-1.1/reference-to-video",
+        "name": "Happyhorse 1.1 Reference To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "alibaba/happyhorse-1.1/text-to-video": {
+        "id": "alibaba/happyhorse-1.1/text-to-video",
+        "name": "Happyhorse 1.1 Text To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "alibaba/happywan-prime/image-to-video": {
+        "id": "alibaba/happywan-prime/image-to-video",
+        "name": "HappyWan Prime Image To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "alibaba/happywan-prime/reference-to-video": {
+        "id": "alibaba/happywan-prime/reference-to-video",
+        "name": "HappyWan Prime Reference To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "alibaba/happywan-prime/text-to-video": {
+        "id": "alibaba/happywan-prime/text-to-video",
+        "name": "HappyWan Prime Text To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "alibaba/happywan-prime/video-extension": {
+        "id": "alibaba/happywan-prime/video-extension",
+        "name": "HappyWan Prime Video Extension",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "video",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "alibaba/happywan-prime/video-to-video": {
+        "id": "alibaba/happywan-prime/video-to-video",
+        "name": "HappyWan Prime Video To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "video",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "alibaba/happywan/image-to-video": {
+        "id": "alibaba/happywan/image-to-video",
+        "name": "HappyWan Image To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "alibaba/happywan/reference-to-video": {
+        "id": "alibaba/happywan/reference-to-video",
+        "name": "HappyWan Reference To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "alibaba/happywan/text-to-video": {
+        "id": "alibaba/happywan/text-to-video",
+        "name": "HappyWan Text To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "alibaba/happywan/video-extension": {
+        "id": "alibaba/happywan/video-extension",
+        "name": "HappyWan Video Extension",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "video",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "alibaba/happywan/video-to-video": {
+        "id": "alibaba/happywan/video-to-video",
+        "name": "HappyWan Video To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "video",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "alibaba/wan2.7-image-pro/image-to-image": {
+        "id": "alibaba/wan2.7-image-pro/image-to-image",
+        "name": "Wan 2.7 Image Pro Image To Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "alibaba/wan2.7-image-pro/text-to-image": {
+        "id": "alibaba/wan2.7-image-pro/text-to-image",
+        "name": "Wan 2.7 Image Pro Text To Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "alibaba/wan2.7-image/image-to-image": {
+        "id": "alibaba/wan2.7-image/image-to-image",
+        "name": "Wan 2.7 Image Image To Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "alibaba/wan2.7-image/text-to-image": {
+        "id": "alibaba/wan2.7-image/text-to-image",
+        "name": "Wan 2.7 Image Text To Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "alibaba/wan2.7/image-to-video": {
+        "id": "alibaba/wan2.7/image-to-video",
+        "name": "Wan 2.7 Image To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "alibaba/wan2.7/reference-to-video": {
+        "id": "alibaba/wan2.7/reference-to-video",
+        "name": "Wan 2.7 Reference To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "alibaba/wan2.7/text-to-video": {
+        "id": "alibaba/wan2.7/text-to-video",
+        "name": "Wan 2.7 Text To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "alibaba/wan2.7/video-to-video": {
+        "id": "alibaba/wan2.7/video-to-video",
+        "name": "Wan 2.7 Video To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "video",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "alibaba/wan3.0-video-prime/image-to-video": {
+        "id": "alibaba/wan3.0-video-prime/image-to-video",
+        "name": "Wan 3.0 Prime Image To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "alibaba/wan3.0-video-prime/omni-video": {
+        "id": "alibaba/wan3.0-video-prime/omni-video",
+        "name": "Wan 3.0 Prime Omni Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "alibaba/wan3.0-video-prime/text-to-video": {
+        "id": "alibaba/wan3.0-video-prime/text-to-video",
+        "name": "Wan 3.0 Prime Text To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "alibaba/wan3.0-video/image-to-video": {
+        "id": "alibaba/wan3.0-video/image-to-video",
+        "name": "Wan 3.0 Image To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "alibaba/wan3.0-video/omni-video": {
+        "id": "alibaba/wan3.0-video/omni-video",
+        "name": "Wan 3.0 Omni Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "alibaba/wan3.0-video/text-to-video": {
+        "id": "alibaba/wan3.0-video/text-to-video",
+        "name": "Wan 3.0 Text To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "anthropic/claude-fable-5": {
+        "id": "anthropic/claude-fable-5",
+        "name": "Claude Fable 5",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "anthropic/claude-fable-5.1": {
+        "id": "anthropic/claude-fable-5.1",
+        "name": "Claude Fable 5.1",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "anthropic/claude-fable-5.2": {
+        "id": "anthropic/claude-fable-5.2",
+        "name": "Claude Fable 5.2",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "anthropic/claude-haiku-4.5": {
+        "id": "anthropic/claude-haiku-4.5",
+        "name": "Claude Haiku 4.5",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "anthropic/claude-haiku-5.5": {
+        "id": "anthropic/claude-haiku-5.5",
+        "name": "Claude Haiku 5.5",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "anthropic/claude-opus-5": {
+        "id": "anthropic/claude-opus-5",
+        "name": "Claude Opus 5",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "anthropic/claude-opus-5.5": {
+        "id": "anthropic/claude-opus-5.5",
+        "name": "Claude Opus 5.5",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "anthropic/claude-sonnet-5": {
+        "id": "anthropic/claude-sonnet-5",
+        "name": "Claude Sonnet 5",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "anthropic/claude-sonnet-5.5": {
+        "id": "anthropic/claude-sonnet-5.5",
+        "name": "Claude Sonnet 5.5",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "black-forest-labs/flux-3-video/image-to-video": {
+        "id": "black-forest-labs/flux-3-video/image-to-video",
+        "name": "FLUX 3 Video Image To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "black-forest-labs/flux-3-video/text-to-video": {
+        "id": "black-forest-labs/flux-3-video/text-to-video",
+        "name": "FLUX 3 Video Text To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "black-forest-labs/flux-3-video/video-to-video": {
+        "id": "black-forest-labs/flux-3-video/video-to-video",
+        "name": "FLUX 3 Video Video To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "video",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "bytedance/seed-3d-3.0/image-to-3d": {
+        "id": "bytedance/seed-3d-3.0/image-to-3d",
+        "name": "Seed 3D 3.0 Image To 3d",
+        "type": "3d",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "3d"
+          ]
+        }
+      },
+      "bytedance/seed-3d-3.0/multiview-to-3d": {
+        "id": "bytedance/seed-3d-3.0/multiview-to-3d",
+        "name": "Seed 3D 3.0 Multiview To 3d",
+        "type": "3d",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "3d"
+          ]
+        }
+      },
+      "bytedance/seed-audio-1.0/text-to-audio": {
+        "id": "bytedance/seed-audio-1.0/text-to-audio",
+        "name": "Seed Audio 1.0 Text To Audio",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "bytedance/seed-audio-1.5/audio-separation": {
+        "id": "bytedance/seed-audio-1.5/audio-separation",
+        "name": "Seed Audio 1.5 Audio Separation",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "bytedance/seed-audio-1.5/dubbing": {
+        "id": "bytedance/seed-audio-1.5/dubbing",
+        "name": "Seed Audio 1.5 Dubbing",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "bytedance/seed-audio-1.5/text-to-audio": {
+        "id": "bytedance/seed-audio-1.5/text-to-audio",
+        "name": "Seed Audio 1.5 Text To Audio",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "bytedance/seed-audio-1.5/video-to-speech": {
+        "id": "bytedance/seed-audio-1.5/video-to-speech",
+        "name": "Seed Audio 1.5 Video To Speech",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "video"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "bytedance/seedance-2.0-fast/image-to-video": {
+        "id": "bytedance/seedance-2.0-fast/image-to-video",
+        "name": "Seedance 2.0 Fast Image To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "bytedance/seedance-2.0-fast/reference-to-video": {
+        "id": "bytedance/seedance-2.0-fast/reference-to-video",
+        "name": "Seedance 2.0 Fast Reference To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "bytedance/seedance-2.0-fast/text-to-video": {
+        "id": "bytedance/seedance-2.0-fast/text-to-video",
+        "name": "Seedance 2.0 Fast Text To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "bytedance/seedance-2.0-mini/image-to-video": {
+        "id": "bytedance/seedance-2.0-mini/image-to-video",
+        "name": "Seedance 2.0 Mini Image To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "bytedance/seedance-2.0-mini/reference-to-video": {
+        "id": "bytedance/seedance-2.0-mini/reference-to-video",
+        "name": "Seedance 2.0 Mini Reference To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "bytedance/seedance-2.0-mini/text-to-video": {
+        "id": "bytedance/seedance-2.0-mini/text-to-video",
+        "name": "Seedance 2.0 Mini Text To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "bytedance/seedance-2.0/image-to-video": {
+        "id": "bytedance/seedance-2.0/image-to-video",
+        "name": "Seedance 2.0 Image To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "bytedance/seedance-2.0/reference-to-video": {
+        "id": "bytedance/seedance-2.0/reference-to-video",
+        "name": "Seedance 2.0 Reference To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "bytedance/seedance-2.0/text-to-video": {
+        "id": "bytedance/seedance-2.0/text-to-video",
+        "name": "Seedance 2.0 Text To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "bytedance/seedance-2.5-flash/image-to-video": {
+        "id": "bytedance/seedance-2.5-flash/image-to-video",
+        "name": "Seedance 2.5 Flash Image To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "bytedance/seedance-2.5-flash/reference-to-video": {
+        "id": "bytedance/seedance-2.5-flash/reference-to-video",
+        "name": "Seedance 2.5 Flash Reference To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "bytedance/seedance-2.5-flash/text-to-video": {
+        "id": "bytedance/seedance-2.5-flash/text-to-video",
+        "name": "Seedance 2.5 Flash Text To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "bytedance/seedance-2.5/draft-to-video": {
+        "id": "bytedance/seedance-2.5/draft-to-video",
+        "name": "Seedance 2.5 Draft To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "video"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "bytedance/seedance-2.5/image-to-video": {
+        "id": "bytedance/seedance-2.5/image-to-video",
+        "name": "Seedance 2.5 Image To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "bytedance/seedance-2.5/reference-to-video": {
+        "id": "bytedance/seedance-2.5/reference-to-video",
+        "name": "Seedance 2.5 Reference To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "bytedance/seedance-2.5/text-to-video": {
+        "id": "bytedance/seedance-2.5/text-to-video",
+        "name": "Seedance 2.5 Text To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "bytedance/seedream-4.0/image-to-image": {
+        "id": "bytedance/seedream-4.0/image-to-image",
+        "name": "Seedream 4.0 Image To Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "bytedance/seedream-4.0/text-to-image": {
+        "id": "bytedance/seedream-4.0/text-to-image",
+        "name": "Seedream 4.0 Text To Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "bytedance/seedream-4.5/image-to-image": {
+        "id": "bytedance/seedream-4.5/image-to-image",
+        "name": "Seedream 4.5 Image To Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "bytedance/seedream-4.5/text-to-image": {
+        "id": "bytedance/seedream-4.5/text-to-image",
+        "name": "Seedream 4.5 Text To Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "bytedance/seedream-5.0-flash/image-to-image": {
+        "id": "bytedance/seedream-5.0-flash/image-to-image",
+        "name": "Seedream 5.0 Flash Image To Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "bytedance/seedream-5.0-flash/layer-decomposition": {
+        "id": "bytedance/seedream-5.0-flash/layer-decomposition",
+        "name": "Seedream 5.0 Flash Layer Decomposition",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "bytedance/seedream-5.0-flash/text-to-image": {
+        "id": "bytedance/seedream-5.0-flash/text-to-image",
+        "name": "Seedream 5.0 Flash Text To Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "bytedance/seedream-5.0-lite/image-to-image": {
+        "id": "bytedance/seedream-5.0-lite/image-to-image",
+        "name": "Seedream 5.0 Lite Image To Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "bytedance/seedream-5.0-lite/text-to-image": {
+        "id": "bytedance/seedream-5.0-lite/text-to-image",
+        "name": "Seedream 5.0 Lite Text To Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "bytedance/seedream-5.0-pro/image-to-image": {
+        "id": "bytedance/seedream-5.0-pro/image-to-image",
+        "name": "Seedream 5.0 Pro Image To Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "bytedance/seedream-5.0-pro/layer-decomposition": {
+        "id": "bytedance/seedream-5.0-pro/layer-decomposition",
+        "name": "Seedream 5.0 Pro Layer Decomposition",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "bytedance/seedream-5.0-pro/text-to-image": {
+        "id": "bytedance/seedream-5.0-pro/text-to-image",
+        "name": "Seedream 5.0 Pro Text To Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "bytedance/seedream-5.5/image-to-image": {
+        "id": "bytedance/seedream-5.5/image-to-image",
+        "name": "Seedream 5.5 Image To Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "bytedance/seedream-5.5/layer-decomposition": {
+        "id": "bytedance/seedream-5.5/layer-decomposition",
+        "name": "Seedream 5.5 Layer Decomposition",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "bytedance/seedream-5.5/text-to-image": {
+        "id": "bytedance/seedream-5.5/text-to-image",
+        "name": "Seedream 5.5 Text To Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "deepseek/deepseek-v4-pro": {
+        "id": "deepseek/deepseek-v4-pro",
+        "name": "DeepSeek V4 Pro",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek/deepseek-v4.1-flash": {
+        "id": "deepseek/deepseek-v4.1-flash",
+        "name": "DeepSeek V4.1 Flash",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "elevenlabs/eleven-multilingual-sts-v2/speech-to-speech": {
+        "id": "elevenlabs/eleven-multilingual-sts-v2/speech-to-speech",
+        "name": "Eleven Multilingual STS v2 Speech To Speech",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "elevenlabs/eleven-multilingual-v2/text-to-speech": {
+        "id": "elevenlabs/eleven-multilingual-v2/text-to-speech",
+        "name": "Eleven Multilingual v2 Text To Speech",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "elevenlabs/eleven-scribe/transcription": {
+        "id": "elevenlabs/eleven-scribe/transcription",
+        "name": "Eleven Scribe Transcription",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "elevenlabs/eleven-text-to-dialogue/text-to-speech": {
+        "id": "elevenlabs/eleven-text-to-dialogue/text-to-speech",
+        "name": "Eleven Text to Dialogue Text To Speech",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "elevenlabs/eleven-text-to-sound-v2/sound-effects": {
+        "id": "elevenlabs/eleven-text-to-sound-v2/sound-effects",
+        "name": "Eleven Text to Sound v2 Sound Effects",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "elevenlabs/eleven-turbo-v2-5/text-to-speech": {
+        "id": "elevenlabs/eleven-turbo-v2-5/text-to-speech",
+        "name": "Eleven Turbo v2.5 Text To Speech",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "elevenlabs/eleven-v4-turbo/text-to-speech": {
+        "id": "elevenlabs/eleven-v4-turbo/text-to-speech",
+        "name": "Eleven v4 Turbo Text To Speech",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "elevenlabs/eleven-v4/text-to-speech": {
+        "id": "elevenlabs/eleven-v4/text-to-speech",
+        "name": "Eleven v4 Text To Speech",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "elevenlabs/eleven-voice-dubbing/dubbing": {
+        "id": "elevenlabs/eleven-voice-dubbing/dubbing",
+        "name": "Eleven Voice Dubbing Dubbing",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "elevenlabs/eleven-voice-isolation/voice-isolation": {
+        "id": "elevenlabs/eleven-voice-isolation/voice-isolation",
+        "name": "Eleven Voice Isolation Voice Isolation",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "fish-audio/s3-pro/text-to-speech": {
+        "id": "fish-audio/s3-pro/text-to-speech",
+        "name": "Fish Audio S3 Pro Text To Speech",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "fish-audio/transcribe-2-pro/transcription": {
+        "id": "fish-audio/transcribe-2-pro/transcription",
+        "name": "Fish Audio Transcribe 2 Pro Transcription",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "google/gemini-3-pro-image": {
+        "id": "google/gemini-3-pro-image",
+        "name": "Nano Banana Pro (Gemini 3 Pro Image)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "google/gemini-3-pro-image/image-to-image": {
+        "id": "google/gemini-3-pro-image/image-to-image",
+        "name": "Nano Banana Pro Image To Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "google/gemini-3-pro-image/text-to-image": {
+        "id": "google/gemini-3-pro-image/text-to-image",
+        "name": "Nano Banana Pro Text To Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "google/gemini-3.1-flash-image": {
+        "id": "google/gemini-3.1-flash-image",
+        "name": "Nano Banana (Gemini 3.1 Flash Image)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "google/gemini-3.1-flash-image/image-to-image": {
+        "id": "google/gemini-3.1-flash-image/image-to-image",
+        "name": "Nano Banana 2 Image To Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "google/gemini-3.1-flash-image/text-to-image": {
+        "id": "google/gemini-3.1-flash-image/text-to-image",
+        "name": "Nano Banana 2 Text To Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "google/gemini-3.1-flash-lite-image/image-to-image": {
+        "id": "google/gemini-3.1-flash-lite-image/image-to-image",
+        "name": "Nano Banana 2 Lite Image To Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "google/gemini-3.1-flash-lite-image/text-to-image": {
+        "id": "google/gemini-3.1-flash-lite-image/text-to-image",
+        "name": "Nano Banana 2 Lite Text To Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "google/gemini-3.1-pro": {
+        "id": "google/gemini-3.1-pro",
+        "name": "Gemini 3.1 Pro",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "google/gemini-3.5-flash-lite": {
+        "id": "google/gemini-3.5-flash-lite",
+        "name": "Gemini 3.5 Flash-Lite",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "google/gemini-3.6-flash": {
+        "id": "google/gemini-3.6-flash",
+        "name": "Gemini 3.6 Flash",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "google/gemini-3.7-flash": {
+        "id": "google/gemini-3.7-flash",
+        "name": "Gemini 3.7 Flash",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "google/gemini-3.8-flash": {
+        "id": "google/gemini-3.8-flash",
+        "name": "Gemini 3.8 Flash",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "google/gemini-4-argon": {
+        "id": "google/gemini-4-argon",
+        "name": "Gemini 4 Argon",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "google/gemini-4-carbon": {
+        "id": "google/gemini-4-carbon",
+        "name": "Gemini 4 Carbon",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "google/gemini-4-hydrogen": {
+        "id": "google/gemini-4-hydrogen",
+        "name": "Gemini 4 Hydrogen",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "google/gemini-4-neon": {
+        "id": "google/gemini-4-neon",
+        "name": "Gemini 4 Neon",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "google/gemini-nano-banana-2.1/image-to-image": {
+        "id": "google/gemini-nano-banana-2.1/image-to-image",
+        "name": "Nano Banana 2.1 Image To Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "google/gemini-nano-banana-2.1/text-to-image": {
+        "id": "google/gemini-nano-banana-2.1/text-to-image",
+        "name": "Nano Banana 2.1 Text To Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "google/gemini-nano-banana-3/image-to-image": {
+        "id": "google/gemini-nano-banana-3/image-to-image",
+        "name": "Nano Banana 3 Image To Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "google/gemini-nano-banana-3/image-to-svg": {
+        "id": "google/gemini-nano-banana-3/image-to-svg",
+        "name": "Nano Banana 3 Image To Svg",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "google/gemini-nano-banana-3/layer-decomposition": {
+        "id": "google/gemini-nano-banana-3/layer-decomposition",
+        "name": "Nano Banana 3 Layer Decomposition",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "google/gemini-nano-banana-3/text-to-image": {
+        "id": "google/gemini-nano-banana-3/text-to-image",
+        "name": "Nano Banana 3 Text To Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "google/gemini-nano-banana-3/text-to-svg": {
+        "id": "google/gemini-nano-banana-3/text-to-svg",
+        "name": "Nano Banana 3 Text To Svg",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "google/gemini-omni-1.1-flash/image-to-video": {
+        "id": "google/gemini-omni-1.1-flash/image-to-video",
+        "name": "Gemini Omni 1.1 Flash Image To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "google/gemini-omni-1.1-flash/reference-to-video": {
+        "id": "google/gemini-omni-1.1-flash/reference-to-video",
+        "name": "Gemini Omni 1.1 Flash Reference To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "google/gemini-omni-1.1-flash/text-to-video": {
+        "id": "google/gemini-omni-1.1-flash/text-to-video",
+        "name": "Gemini Omni 1.1 Flash Text To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "google/gemini-omni-1.1-flash/video-to-video": {
+        "id": "google/gemini-omni-1.1-flash/video-to-video",
+        "name": "Gemini Omni 1.1 Flash Video To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "video",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "google/gemini-omni-1.2-flash/image-to-video": {
+        "id": "google/gemini-omni-1.2-flash/image-to-video",
+        "name": "Gemini Omni 1.2 Flash Image To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "google/gemini-omni-1.2-flash/reference-to-video": {
+        "id": "google/gemini-omni-1.2-flash/reference-to-video",
+        "name": "Gemini Omni 1.2 Flash Reference To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "google/gemini-omni-1.2-flash/text-to-video": {
+        "id": "google/gemini-omni-1.2-flash/text-to-video",
+        "name": "Gemini Omni 1.2 Flash Text To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "google/gemini-omni-1.2-flash/video-extension": {
+        "id": "google/gemini-omni-1.2-flash/video-extension",
+        "name": "Gemini Omni 1.2 Flash Video Extension",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "video",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "google/gemini-omni-1.2-flash/video-to-video": {
+        "id": "google/gemini-omni-1.2-flash/video-to-video",
+        "name": "Gemini Omni 1.2 Flash Video To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "video",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "google/gemini-omni-1.2-flash/video-upscale": {
+        "id": "google/gemini-omni-1.2-flash/video-upscale",
+        "name": "Gemini Omni 1.2 Flash Video Upscale",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "video"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "google/gemini-omni-flash/image-to-video": {
+        "id": "google/gemini-omni-flash/image-to-video",
+        "name": "Gemini Omni Flash Image To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "google/gemini-omni-flash/reference-to-video": {
+        "id": "google/gemini-omni-flash/reference-to-video",
+        "name": "Gemini Omni Flash Reference To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "google/gemini-omni-flash/text-to-video": {
+        "id": "google/gemini-omni-flash/text-to-video",
+        "name": "Gemini Omni Flash Text To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "google/gemini-omni-flash/video-to-video": {
+        "id": "google/gemini-omni-flash/video-to-video",
+        "name": "Gemini Omni Flash Video To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "video",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "google/lyria-2/sound-effects": {
+        "id": "google/lyria-2/sound-effects",
+        "name": "Lyria 2 Sound Effects",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "google/lyria-3-pro/text-to-audio": {
+        "id": "google/lyria-3-pro/text-to-audio",
+        "name": "Lyria 3 Pro Text To Audio",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "google/lyria-3.5/text-to-audio": {
+        "id": "google/lyria-3.5/text-to-audio",
+        "name": "Lyria 3.5 Text To Audio",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "google/lyria-3/text-to-audio": {
+        "id": "google/lyria-3/text-to-audio",
+        "name": "Lyria 3 Text To Audio",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "google/veo-3.1-fast/text-to-video": {
+        "id": "google/veo-3.1-fast/text-to-video",
+        "name": "Veo 3.1 Fast Text To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "google/veo-3.1-fast/video-extension": {
+        "id": "google/veo-3.1-fast/video-extension",
+        "name": "Veo 3.1 Fast Video Extension",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "video",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "google/veo-3.1-lite/image-to-video": {
+        "id": "google/veo-3.1-lite/image-to-video",
+        "name": "Veo 3.1 Lite Image To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "google/veo-3.1/text-to-video": {
+        "id": "google/veo-3.1/text-to-video",
+        "name": "Veo 3.1 Text To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "google/veo-3.1/video-extension": {
+        "id": "google/veo-3.1/video-extension",
+        "name": "Veo 3.1 Video Extension",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "video",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "ideogram/ideogram-4.0-transparent/text-to-image": {
+        "id": "ideogram/ideogram-4.0-transparent/text-to-image",
+        "name": "Ideogram 4.0 Transparent Text To Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "ideogram/ideogram-4.0/text-to-image": {
+        "id": "ideogram/ideogram-4.0/text-to-image",
+        "name": "Ideogram 4.0 Text To Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "ideogram/ideogram-4.5/image-to-image": {
+        "id": "ideogram/ideogram-4.5/image-to-image",
+        "name": "Ideogram 4.5 Image To Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "ideogram/ideogram-4.5/text-to-image": {
+        "id": "ideogram/ideogram-4.5/text-to-image",
+        "name": "Ideogram 4.5 Text To Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "ideogram/p-image/text-to-image": {
+        "id": "ideogram/p-image/text-to-image",
+        "name": "Ideogram P-Image Text To Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "kling/kling-3.0-turbo/image-to-video": {
+        "id": "kling/kling-3.0-turbo/image-to-video",
+        "name": "Kling 3.0 Turbo Image To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "kling/kling-3.0-turbo/text-to-video": {
+        "id": "kling/kling-3.0-turbo/text-to-video",
+        "name": "Kling 3.0 Turbo Text To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "kling/kling-3.0/image-to-video": {
+        "id": "kling/kling-3.0/image-to-video",
+        "name": "Kling 3.0 Image To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "kling/kling-3.0/motion-control": {
+        "id": "kling/kling-3.0/motion-control",
+        "name": "Kling 3.0 Motion Control",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "video",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "kling/kling-3.0/omni-video": {
+        "id": "kling/kling-3.0/omni-video",
+        "name": "Kling 3.0 Omni Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "kling/kling-3.0/text-to-video": {
+        "id": "kling/kling-3.0/text-to-video",
+        "name": "Kling 3.0 Text To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "kling/kling-4.0/image-to-video": {
+        "id": "kling/kling-4.0/image-to-video",
+        "name": "Kling 4.0 Image To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "kling/kling-4.0/omni-video": {
+        "id": "kling/kling-4.0/omni-video",
+        "name": "Kling 4.0 Omni Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "kling/kling-4.0/text-to-video": {
+        "id": "kling/kling-4.0/text-to-video",
+        "name": "Kling 4.0 Text To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "kling/kling-4.5-preview/draft-to-video": {
+        "id": "kling/kling-4.5-preview/draft-to-video",
+        "name": "Kling 4.5 Preview Draft To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "video"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "kling/kling-4.5-preview/image-to-video": {
+        "id": "kling/kling-4.5-preview/image-to-video",
+        "name": "Kling 4.5 Preview Image To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "kling/kling-4.5-preview/text-to-video": {
+        "id": "kling/kling-4.5-preview/text-to-video",
+        "name": "Kling 4.5 Preview Text To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "kling/kling-ai-avatar-v2/avatar": {
+        "id": "kling/kling-ai-avatar-v2/avatar",
+        "name": "Kling AI Avatar v2 Avatar",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "audio",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "kling/kling-audio/text-to-audio": {
+        "id": "kling/kling-audio/text-to-audio",
+        "name": "Kling Audio Text To Audio",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "kling/kling-audio/video-to-audio": {
+        "id": "kling/kling-audio/video-to-audio",
+        "name": "Kling Audio Video To Audio",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "video"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "kling/kling-image-4.0/image-to-image": {
+        "id": "kling/kling-image-4.0/image-to-image",
+        "name": "Kling Image 4.0 Image To Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "kling/kling-image-4.0/long-image": {
+        "id": "kling/kling-image-4.0/long-image",
+        "name": "Kling Image 4.0 Long Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "kling/kling-image-4.0/text-to-image": {
+        "id": "kling/kling-image-4.0/text-to-image",
+        "name": "Kling Image 4.0 Text To Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "kling/kling-lipsync/avatar": {
+        "id": "kling/kling-lipsync/avatar",
+        "name": "Kling Lipsync Avatar",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "audio",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "meshy/meshy-6-lite/image-to-3d": {
+        "id": "meshy/meshy-6-lite/image-to-3d",
+        "name": "Meshy 6 Lite Image To 3d",
+        "type": "3d",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "3d"
+          ]
+        }
+      },
+      "meshy/meshy-6-lite/multiview-to-3d": {
+        "id": "meshy/meshy-6-lite/multiview-to-3d",
+        "name": "Meshy 6 Lite Multiview To 3d",
+        "type": "3d",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "3d"
+          ]
+        }
+      },
+      "meshy/meshy-6-lite/text-to-3d": {
+        "id": "meshy/meshy-6-lite/text-to-3d",
+        "name": "Meshy 6 Lite Text To 3d",
+        "type": "3d",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "3d"
+          ]
+        }
+      },
+      "meshy/meshy-7.5/image-to-3d": {
+        "id": "meshy/meshy-7.5/image-to-3d",
+        "name": "Meshy 7.5 Image To 3d",
+        "type": "3d",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "3d"
+          ]
+        }
+      },
+      "meshy/meshy-7.5/multiview-to-3d": {
+        "id": "meshy/meshy-7.5/multiview-to-3d",
+        "name": "Meshy 7.5 Multiview To 3d",
+        "type": "3d",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "3d"
+          ]
+        }
+      },
+      "meshy/meshy-7.5/text-to-3d": {
+        "id": "meshy/meshy-7.5/text-to-3d",
+        "name": "Meshy 7.5 Text To 3d",
+        "type": "3d",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "3d"
+          ]
+        }
+      },
+      "meta/muse-image-1.0/image-to-image": {
+        "id": "meta/muse-image-1.0/image-to-image",
+        "name": "Muse Image Image To Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "meta/muse-image-1.0/text-to-image": {
+        "id": "meta/muse-image-1.0/text-to-image",
+        "name": "Muse Image Text To Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "meta/muse-video-2.0/image-to-video": {
+        "id": "meta/muse-video-2.0/image-to-video",
+        "name": "Muse Video 2 Image To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "meta/muse-video-2.0/reference-to-video": {
+        "id": "meta/muse-video-2.0/reference-to-video",
+        "name": "Muse Video 2 Reference To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "meta/muse-video-2.0/text-to-video": {
+        "id": "meta/muse-video-2.0/text-to-video",
+        "name": "Muse Video 2 Text To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "meta/muse-video-2.0/video-extension": {
+        "id": "meta/muse-video-2.0/video-extension",
+        "name": "Muse Video 2 Video Extension",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "video",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "meta/muse-video-2.0/video-to-video": {
+        "id": "meta/muse-video-2.0/video-to-video",
+        "name": "Muse Video 2 Video To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "video",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "minimax/h3/image-to-video": {
+        "id": "minimax/h3/image-to-video",
+        "name": "MiniMax H3 Image To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "minimax/h3/reference-to-video": {
+        "id": "minimax/h3/reference-to-video",
+        "name": "MiniMax H3 Reference To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "minimax/h3/text-to-video": {
+        "id": "minimax/h3/text-to-video",
+        "name": "MiniMax H3 Text To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "minimax/hailuo-2.3-fast/image-to-video": {
+        "id": "minimax/hailuo-2.3-fast/image-to-video",
+        "name": "Hailuo 2.3 Fast Image To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "minimax/hailuo-2.3/image-to-video": {
+        "id": "minimax/hailuo-2.3/image-to-video",
+        "name": "Hailuo 2.3 Image To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "minimax/hailuo-2.3/text-to-video": {
+        "id": "minimax/hailuo-2.3/text-to-video",
+        "name": "Hailuo 2.3 Text To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "minimax/minimax-music-3.0/text-to-audio": {
+        "id": "minimax/minimax-music-3.0/text-to-audio",
+        "name": "MiniMax Music 3.0 Text To Audio",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "minimax/minimax-speech-2.8-hd/text-to-speech": {
+        "id": "minimax/minimax-speech-2.8-hd/text-to-speech",
+        "name": "MiniMax Speech 2.8 HD Text To Speech",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "minimax/minimax-speech-2.8-turbo/text-to-speech": {
+        "id": "minimax/minimax-speech-2.8-turbo/text-to-speech",
+        "name": "MiniMax Speech 2.8 Turbo Text To Speech",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "moonshotai/kimi-k3": {
+        "id": "moonshotai/kimi-k3",
+        "name": "Kimi K3",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/gpt-5.5": {
+        "id": "openai/gpt-5.5",
+        "name": "GPT-5.5",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/gpt-5.6-luna": {
+        "id": "openai/gpt-5.6-luna",
+        "name": "GPT-5.6 Luna",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/gpt-5.6-sol": {
+        "id": "openai/gpt-5.6-sol",
+        "name": "GPT-5.6 Sol",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/gpt-6-astra": {
+        "id": "openai/gpt-6-astra",
+        "name": "GPT-6 Astra",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/gpt-6-luna": {
+        "id": "openai/gpt-6-luna",
+        "name": "GPT-6 Luna",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/gpt-6-sol": {
+        "id": "openai/gpt-6-sol",
+        "name": "GPT-6 Sol",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/gpt-6.1-sol": {
+        "id": "openai/gpt-6.1-sol",
+        "name": "GPT-6.1 Sol",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/gpt-6.1-terra": {
+        "id": "openai/gpt-6.1-terra",
+        "name": "GPT-6.1 Terra",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/gpt-6.2-astra": {
+        "id": "openai/gpt-6.2-astra",
+        "name": "GPT-6.2 Astra",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/gpt-6.2-sol": {
+        "id": "openai/gpt-6.2-sol",
+        "name": "GPT-6.2 Sol",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/gpt-image-2.5-flare/image-to-image": {
+        "id": "openai/gpt-image-2.5-flare/image-to-image",
+        "name": "GPT Image 2.5 Flare Image To Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "openai/gpt-image-2.5-flare/text-to-image": {
+        "id": "openai/gpt-image-2.5-flare/text-to-image",
+        "name": "GPT Image 2.5 Flare Text To Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "openai/gpt-image-2.5-sunburst/image-to-image": {
+        "id": "openai/gpt-image-2.5-sunburst/image-to-image",
+        "name": "GPT Image 2.5 Sunburst Image To Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "openai/gpt-image-2.5-sunburst/text-to-image": {
+        "id": "openai/gpt-image-2.5-sunburst/text-to-image",
+        "name": "GPT Image 2.5 Sunburst Text To Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "openai/gpt-image-2.6-flare/image-to-image": {
+        "id": "openai/gpt-image-2.6-flare/image-to-image",
+        "name": "GPT Image 2.6 Flare Image To Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "openai/gpt-image-2.6-flare/text-to-image": {
+        "id": "openai/gpt-image-2.6-flare/text-to-image",
+        "name": "GPT Image 2.6 Flare Text To Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "openai/gpt-image-2.6-sunburst/image-to-image": {
+        "id": "openai/gpt-image-2.6-sunburst/image-to-image",
+        "name": "GPT Image 2.6 Sunburst Image To Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "openai/gpt-image-2.6-sunburst/text-to-image": {
+        "id": "openai/gpt-image-2.6-sunburst/text-to-image",
+        "name": "GPT Image 2.6 Sunburst Text To Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "openai/gpt-image-2/image-to-image": {
+        "id": "openai/gpt-image-2/image-to-image",
+        "name": "GPT Image 2 Image To Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "openai/gpt-image-2/text-to-image": {
+        "id": "openai/gpt-image-2/text-to-image",
+        "name": "GPT Image 2 Text To Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "openai/whisper/transcription": {
+        "id": "openai/whisper/transcription",
+        "name": "Whisper Transcription",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "pika/dynamic-captions/caption-video": {
+        "id": "pika/dynamic-captions/caption-video",
+        "name": "Pika Dynamic Captions Caption Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "video"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "pika/pika-2.5/image-to-video": {
+        "id": "pika/pika-2.5/image-to-video",
+        "name": "Pika 2.5 Image To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "pika/pika-2.5/text-to-video": {
+        "id": "pika/pika-2.5/text-to-video",
+        "name": "Pika 2.5 Text To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "pika/pika-audio/pika-music": {
+        "id": "pika/pika-audio/pika-music",
+        "name": "Pika Audio Pika Music",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "pika/pika-audio/pika-sfx": {
+        "id": "pika/pika-audio/pika-sfx",
+        "name": "Pika Audio Pika Sfx",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "pika/pika-audio/pika-soundtrack": {
+        "id": "pika/pika-audio/pika-soundtrack",
+        "name": "Pika Audio Pika Soundtrack",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "video"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "pika/pika-audio/pika-speech": {
+        "id": "pika/pika-audio/pika-speech",
+        "name": "Pika Audio Pika Speech",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "pika/pika-h3-flex/audio-stems": {
+        "id": "pika/pika-h3-flex/audio-stems",
+        "name": "Pika H3 Flex Audio Stems",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "pika/pika-h3-flex/draft-to-video": {
+        "id": "pika/pika-h3-flex/draft-to-video",
+        "name": "Pika H3 Flex Draft To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "video"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "pika/pika-h3-flex/image-to-video": {
+        "id": "pika/pika-h3-flex/image-to-video",
+        "name": "Pika H3 Flex Image To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "pika/pika-h3-flex/prompt-rewriter": {
+        "id": "pika/pika-h3-flex/prompt-rewriter",
+        "name": "Pika H3 Flex Prompt Rewriter",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "pika/pika-h3-flex/reference-to-video": {
+        "id": "pika/pika-h3-flex/reference-to-video",
+        "name": "Pika H3 Flex Reference To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "pika/pika-h3-flex/text-to-video": {
+        "id": "pika/pika-h3-flex/text-to-video",
+        "name": "Pika H3 Flex Text To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "pika/pikadditions/video-to-video": {
+        "id": "pika/pikadditions/video-to-video",
+        "name": "Pikadditions Video To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "video",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "pika/pikaffects/image-to-video": {
+        "id": "pika/pikaffects/image-to-video",
+        "name": "Pikaffects Image To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "pika/pikaffects/video-to-video": {
+        "id": "pika/pikaffects/video-to-video",
+        "name": "Pikaffects Video To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "video",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "pika/pikaframes/image-to-video": {
+        "id": "pika/pikaframes/image-to-video",
+        "name": "Pika 2.5 Keyframe Image To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "pika/pikaswaps/video-to-video": {
+        "id": "pika/pikaswaps/video-to-video",
+        "name": "Pikaswaps Video To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "video",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "pika/video-compose/compose-video": {
+        "id": "pika/video-compose/compose-video",
+        "name": "Pika Video Compose Compose Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "video"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "pika/video-merge/merge-videos": {
+        "id": "pika/video-merge/merge-videos",
+        "name": "Pika Video Merge Merge Videos",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "video"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "qwen/qwen3.8-flash": {
+        "id": "qwen/qwen3.8-flash",
+        "name": "Qwen3.8 Flash",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen/qwen3.8-max": {
+        "id": "qwen/qwen3.8-max",
+        "name": "Qwen3.8 Max",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "recraft/recraft-4.1/text-to-image": {
+        "id": "recraft/recraft-4.1/text-to-image",
+        "name": "Recraft 4.1 Text To Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "sand-ai/magi-2/image-to-video": {
+        "id": "sand-ai/magi-2/image-to-video",
+        "name": "MAGI-2 Image To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "sand-ai/magi-2/reference-to-video": {
+        "id": "sand-ai/magi-2/reference-to-video",
+        "name": "MAGI-2 Reference To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "sand-ai/magi-2/text-to-video": {
+        "id": "sand-ai/magi-2/text-to-video",
+        "name": "MAGI-2 Text To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "sonilo/sonilo-v1.1-music/text-to-music": {
+        "id": "sonilo/sonilo-v1.1-music/text-to-music",
+        "name": "Sonilo v1.1 Music Text To Music",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "sonilo/sonilo-v1.1-music/video-to-music": {
+        "id": "sonilo/sonilo-v1.1-music/video-to-music",
+        "name": "Sonilo v1.1 Music Video To Music",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "video"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "sonilo/sonilo-v1.1-music/video-to-scored-video": {
+        "id": "sonilo/sonilo-v1.1-music/video-to-scored-video",
+        "name": "Sonilo v1.1 Music Video To Scored Video",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "video"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "sonilo/sonilo-v1.1-sfx/sound-effects": {
+        "id": "sonilo/sonilo-v1.1-sfx/sound-effects",
+        "name": "Sonilo v1.1 SFX Sound Effects",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "sonilo/sonilo-v1.1-sfx/video-to-sound-effects": {
+        "id": "sonilo/sonilo-v1.1-sfx/video-to-sound-effects",
+        "name": "Sonilo v1.1 SFX Video To Sound Effects",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "video"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "sync/lipsync-2-pro/avatar": {
+        "id": "sync/lipsync-2-pro/avatar",
+        "name": "Sync Lipsync 2 Pro Avatar",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "audio",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "sync/lipsync-2/avatar": {
+        "id": "sync/lipsync-2/avatar",
+        "name": "Sync Lipsync 2 Avatar",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "audio",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "sync/sync-3/avatar": {
+        "id": "sync/sync-3/avatar",
+        "name": "Sync 3 Avatar",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "audio",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "tencent/hy4-preview": {
+        "id": "tencent/hy4-preview",
+        "name": "Hunyuan 4 Preview",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "topaz/topaz-image-upscale/image-upscale": {
+        "id": "topaz/topaz-image-upscale/image-upscale",
+        "name": "Topaz Image Upscale Image Upscale",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "topaz/topaz-video-upscale/video-upscale": {
+        "id": "topaz/topaz-video-upscale/video-upscale",
+        "name": "Topaz Video Upscale Video Upscale",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "video"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "tripo/tripo-h3.1/image-to-3d": {
+        "id": "tripo/tripo-h3.1/image-to-3d",
+        "name": "Tripo H3.1 Image To 3d",
+        "type": "3d",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "3d"
+          ]
+        }
+      },
+      "tripo/tripo-h3.1/multiview-to-3d": {
+        "id": "tripo/tripo-h3.1/multiview-to-3d",
+        "name": "Tripo H3.1 Multiview To 3d",
+        "type": "3d",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "3d"
+          ]
+        }
+      },
+      "tripo/tripo-h3.1/text-to-3d": {
+        "id": "tripo/tripo-h3.1/text-to-3d",
+        "name": "Tripo H3.1 Text To 3d",
+        "type": "3d",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "3d"
+          ]
+        }
+      },
+      "tripo/tripo-h3.5/image-to-3d": {
+        "id": "tripo/tripo-h3.5/image-to-3d",
+        "name": "Tripo H3.5 Image To 3d",
+        "type": "3d",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "3d"
+          ]
+        }
+      },
+      "tripo/tripo-h3.5/multiview-to-3d": {
+        "id": "tripo/tripo-h3.5/multiview-to-3d",
+        "name": "Tripo H3.5 Multiview To 3d",
+        "type": "3d",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "3d"
+          ]
+        }
+      },
+      "tripo/tripo-h3.5/text-to-3d": {
+        "id": "tripo/tripo-h3.5/text-to-3d",
+        "name": "Tripo H3.5 Text To 3d",
+        "type": "3d",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "3d"
+          ]
+        }
+      },
+      "tripo/tripo-p1/image-to-3d": {
+        "id": "tripo/tripo-p1/image-to-3d",
+        "name": "Tripo P1 Image To 3d",
+        "type": "3d",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "3d"
+          ]
+        }
+      },
+      "tripo/tripo-p1/multiview-to-3d": {
+        "id": "tripo/tripo-p1/multiview-to-3d",
+        "name": "Tripo P1 Multiview To 3d",
+        "type": "3d",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "3d"
+          ]
+        }
+      },
+      "tripo/tripo-p1/text-to-3d": {
+        "id": "tripo/tripo-p1/text-to-3d",
+        "name": "Tripo P1 Text To 3d",
+        "type": "3d",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "3d"
+          ]
+        }
+      },
+      "tripo/tripo-p2/image-to-3d": {
+        "id": "tripo/tripo-p2/image-to-3d",
+        "name": "Tripo P2 Image To 3d",
+        "type": "3d",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "3d"
+          ]
+        }
+      },
+      "tripo/tripo-p2/multiview-to-3d": {
+        "id": "tripo/tripo-p2/multiview-to-3d",
+        "name": "Tripo P2 Multiview To 3d",
+        "type": "3d",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "3d"
+          ]
+        }
+      },
+      "tripo/tripo-p2/text-to-3d": {
+        "id": "tripo/tripo-p2/text-to-3d",
+        "name": "Tripo P2 Text To 3d",
+        "type": "3d",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "3d"
+          ]
+        }
+      },
+      "typesafe/jev-1.13": {
+        "id": "typesafe/jev-1.13",
+        "name": "JEV 1.13",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "x-ai/grok-4.7": {
+        "id": "x-ai/grok-4.7",
+        "name": "Grok 4.7",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "x-ai/grok-imagine-image-2.0/image-to-image": {
+        "id": "x-ai/grok-imagine-image-2.0/image-to-image",
+        "name": "Grok Imagine Image 2.0 Image To Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "x-ai/grok-imagine-image-2.0/text-to-image": {
+        "id": "x-ai/grok-imagine-image-2.0/text-to-image",
+        "name": "Grok Imagine Image 2.0 Text To Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "x-ai/grok-imagine-image-quality/image-to-image": {
+        "id": "x-ai/grok-imagine-image-quality/image-to-image",
+        "name": "Grok Imagine Image Quality Image To Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "x-ai/grok-imagine-image-quality/text-to-image": {
+        "id": "x-ai/grok-imagine-image-quality/text-to-image",
+        "name": "Grok Imagine Image Quality Text To Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "x-ai/grok-imagine-image/image-to-image": {
+        "id": "x-ai/grok-imagine-image/image-to-image",
+        "name": "Grok Imagine Image To Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "x-ai/grok-imagine-image/text-to-image": {
+        "id": "x-ai/grok-imagine-image/text-to-image",
+        "name": "Grok Imagine Text To Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "x-ai/grok-imagine-video-1.5/image-to-video": {
+        "id": "x-ai/grok-imagine-video-1.5/image-to-video",
+        "name": "Grok Imagine Video 1.5 Image To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "x-ai/grok-imagine-video/image-to-video": {
+        "id": "x-ai/grok-imagine-video/image-to-video",
+        "name": "Grok Imagine Video Image To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "x-ai/grok-imagine-video/reference-to-video": {
+        "id": "x-ai/grok-imagine-video/reference-to-video",
+        "name": "Grok Imagine Video Reference To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "x-ai/grok-imagine-video/text-to-video": {
+        "id": "x-ai/grok-imagine-video/text-to-video",
+        "name": "Grok Imagine Video Text To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "x-ai/grok-imagine-video/video-to-video": {
+        "id": "x-ai/grok-imagine-video/video-to-video",
+        "name": "Grok Imagine Video Video To Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "video",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "xiaomi/mimo-v2.6-flash": {
+        "id": "xiaomi/mimo-v2.6-flash",
+        "name": "MiMo V2.6 Flash",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "xiaomi/mimo-v2.6-pro": {
+        "id": "xiaomi/mimo-v2.6-pro",
+        "name": "MiMo V2.6 Pro",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "xiaomi/mimo-v2.6-pro-ultraspeed": {
+        "id": "xiaomi/mimo-v2.6-pro-ultraspeed",
+        "name": "MiMo V2.6 Pro UltraSpeed",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "z-ai/glm-5.2": {
+        "id": "z-ai/glm-5.2",
+        "name": "GLM-5.2",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "z-ai/glm-5.3": {
+        "id": "z-ai/glm-5.3",
+        "name": "GLM-5.3",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "z-ai/glm-5.3-flash": {
+        "id": "z-ai/glm-5.3-flash",
+        "name": "GLM-5.3 Flash",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "z-ai/glm-5.3-flashx": {
+        "id": "z-ai/glm-5.3-flashx",
+        "name": "GLM-5.3 FlashX",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   },
   "pindo": {
     "id": "pindo",
@@ -375005,6 +378753,14 @@
       "overlay"
     ],
     "models": {
+      "classify": {
+        "id": "classify",
+        "name": "ScaleDown Classify",
+        "limit": {
+          "context": 1000000
+        },
+        "type": "decision"
+      },
       "classify-1": {
         "id": "classify-1",
         "name": "ScaleDown Classify 1",
@@ -375020,9 +378776,23 @@
           "context": 1000000
         }
       },
+      "extract": {
+        "id": "extract",
+        "name": "ScaleDown Extract",
+        "limit": {
+          "context": 1000000
+        }
+      },
       "extract-1": {
         "id": "extract-1",
         "name": "ScaleDown Extract 1",
+        "limit": {
+          "context": 1000000
+        }
+      },
+      "summarize": {
+        "id": "summarize",
+        "name": "ScaleDown Summarize",
         "limit": {
           "context": 1000000
         }
@@ -375034,11 +378804,32 @@
           "context": 1000000
         }
       },
+      "toolcall": {
+        "id": "toolcall",
+        "name": "ScaleDown Toolcall",
+        "limit": {
+          "context": 1000000
+        }
+      },
       "toolcall-1": {
         "id": "toolcall-1",
         "name": "ScaleDown Toolcall 1",
         "limit": {
           "context": 1000000
+        }
+      },
+      "toolcall-fast": {
+        "id": "toolcall-fast",
+        "name": "ScaleDown Toolcall Fast",
+        "limit": {
+          "context": 100000
+        }
+      },
+      "toolcall-fast-1": {
+        "id": "toolcall-fast-1",
+        "name": "ScaleDown Toolcall Fast 1",
+        "limit": {
+          "context": 100000
         }
       }
     }
@@ -415924,8 +419715,7 @@
         "id": "subq-savant-1.4",
         "name": "SubQ Savant 1.4",
         "limit": {
-          "context": 4194304,
-          "output": 4194304
+          "context": 4000000
         },
         "cost": {
           "input": 0.1,
@@ -415938,8 +419728,72 @@
         "modalities": {
           "input": [
             "text",
-            "image",
-            "pdf"
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "subq-savant-latest": {
+        "id": "subq-savant-latest",
+        "name": "SubQ Savant Latest",
+        "limit": {
+          "context": 4000000
+        },
+        "cost": {
+          "input": 0.1,
+          "output": 0.5,
+          "cache_read": 0.01
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "subq-snap-1.3": {
+        "id": "subq-snap-1.3",
+        "name": "SubQ Snap 1.3",
+        "limit": {
+          "context": 384000
+        },
+        "cost": {
+          "input": 0.04,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "subq-snap-latest": {
+        "id": "subq-snap-latest",
+        "name": "SubQ Snap Latest",
+        "limit": {
+          "context": 384000
+        },
+        "cost": {
+          "input": 0.04,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
           ],
           "output": [
             "text"

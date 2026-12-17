@@ -44022,7 +44022,7 @@
     "api": "https://inference.asicloud.cudos.org/v1",
     "models_url": "https://inference.asicloud.cudos.org/v1/models",
     "api_key_url": "https://asicloud.cudos.org/",
-    "doc": "https://docs.cudos.org/docs/asi-cloud/inference/quickstart",
+    "doc": "https://docs.cudos.org/docs/asi-cloud/inference/models",
     "icon": "asi-cloud.png",
     "connections": [
       {
@@ -44035,7 +44035,117 @@
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "BAAI/bge-base-en-v1.5": {
+        "id": "BAAI/bge-base-en-v1.5",
+        "name": "bge-base-en-v1.5",
+        "limit": {
+          "context": 512
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "WhereIsAI/UAE-Large-V1": {
+        "id": "WhereIsAI/UAE-Large-V1",
+        "name": "UAE-Large-V1",
+        "limit": {
+          "context": 512
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "asi1-mini": {
+        "id": "asi1-mini",
+        "name": "asi1-mini",
+        "limit": {
+          "context": 128000
+        },
+        "cost": {
+          "input": 0,
+          "output": 0
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-oss-120b": {
+        "id": "gpt-oss-120b",
+        "name": "gpt-oss-120b",
+        "limit": {
+          "context": 131072
+        },
+        "cost": {
+          "input": 0.15,
+          "output": 0.6
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-oss-20b": {
+        "id": "gpt-oss-20b",
+        "name": "gpt-oss-20b",
+        "limit": {
+          "context": 131072
+        },
+        "cost": {
+          "input": 0.03,
+          "output": 0.13
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "super-decider": {
+        "id": "super-decider",
+        "name": "Super Decider",
+        "limit": {
+          "context": 131072
+        },
+        "cost": {
+          "input": 0.03,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   },
   "aspose": {
     "id": "aspose",
@@ -406389,10 +406499,611 @@
     "id": "tts-ai",
     "name": "TTS.ai",
     "api": "https://api.tts.ai/v1",
+    "api_key_url": "https://tts.ai/api/",
+    "doc": "https://tts.ai/api/",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "audio-super-res": {
+        "id": "audio-super-res",
+        "name": "audio-super-res",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "bark": {
+        "id": "bark",
+        "name": "bark",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "bark-small": {
+        "id": "bark-small",
+        "name": "bark-small",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "chatterbox": {
+        "id": "chatterbox",
+        "name": "chatterbox",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "chatterbox-turbo": {
+        "id": "chatterbox-turbo",
+        "name": "chatterbox-turbo",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "confucius4": {
+        "id": "confucius4",
+        "name": "confucius4",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "cosyvoice2": {
+        "id": "cosyvoice2",
+        "name": "cosyvoice2",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "cosyvoice3": {
+        "id": "cosyvoice3",
+        "name": "cosyvoice3",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "darwin-tts": {
+        "id": "darwin-tts",
+        "name": "darwin-tts",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "denoiser": {
+        "id": "denoiser",
+        "name": "denoiser",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "dia": {
+        "id": "dia",
+        "name": "dia",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "dia2": {
+        "id": "dia2",
+        "name": "dia2",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "fish-speech": {
+        "id": "fish-speech",
+        "name": "fish-speech",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "freya-tts": {
+        "id": "freya-tts",
+        "name": "freya-tts",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "glm-tts": {
+        "id": "glm-tts",
+        "name": "glm-tts",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "gpt-sovits": {
+        "id": "gpt-sovits",
+        "name": "gpt-sovits",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "higgs-v2": {
+        "id": "higgs-v2",
+        "name": "higgs-v2",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "indextts2": {
+        "id": "indextts2",
+        "name": "indextts2",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "indic-parler": {
+        "id": "indic-parler",
+        "name": "indic-parler",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "kani-tts": {
+        "id": "kani-tts",
+        "name": "kani-tts",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "khanomtan": {
+        "id": "khanomtan",
+        "name": "khanomtan",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "kitten-tts": {
+        "id": "kitten-tts",
+        "name": "kitten-tts",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "kokoro": {
+        "id": "kokoro",
+        "name": "kokoro",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "megatts3": {
+        "id": "megatts3",
+        "name": "megatts3",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "melotts": {
+        "id": "melotts",
+        "name": "melotts",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "ming-omni-tts": {
+        "id": "ming-omni-tts",
+        "name": "ming-omni-tts",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "moss-tts-nano": {
+        "id": "moss-tts-nano",
+        "name": "moss-tts-nano",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "moss-ttsd": {
+        "id": "moss-ttsd",
+        "name": "moss-ttsd",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "openvoice": {
+        "id": "openvoice",
+        "name": "openvoice",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "orpheus": {
+        "id": "orpheus",
+        "name": "orpheus",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "outetts": {
+        "id": "outetts",
+        "name": "outetts",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "parler": {
+        "id": "parler",
+        "name": "parler",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "piper": {
+        "id": "piper",
+        "name": "piper",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "pocket-tts": {
+        "id": "pocket-tts",
+        "name": "pocket-tts",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "qwen3-tts": {
+        "id": "qwen3-tts",
+        "name": "qwen3-tts",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "resemble-enhance": {
+        "id": "resemble-enhance",
+        "name": "resemble-enhance",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "saudi-tts": {
+        "id": "saudi-tts",
+        "name": "saudi-tts",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "sesame-csm": {
+        "id": "sesame-csm",
+        "name": "sesame-csm",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "spark": {
+        "id": "spark",
+        "name": "spark",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "styletts2": {
+        "id": "styletts2",
+        "name": "styletts2",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "tortoise": {
+        "id": "tortoise",
+        "name": "tortoise",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "vibevoice": {
+        "id": "vibevoice",
+        "name": "vibevoice",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "vieneu": {
+        "id": "vieneu",
+        "name": "vieneu",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "vits": {
+        "id": "vits",
+        "name": "vits",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "voxcpm": {
+        "id": "voxcpm",
+        "name": "voxcpm",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "xtts-v2": {
+        "id": "xtts-v2",
+        "name": "xtts-v2",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      }
+    }
   },
   "ttsforfree": {
     "id": "ttsforfree",

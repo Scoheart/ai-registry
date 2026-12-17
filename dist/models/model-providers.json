@@ -65057,6 +65057,46 @@
       }
     }
   },
+  "beatmusic": {
+    "id": "beatmusic",
+    "name": "BeatMusic",
+    "api": "https://beatmusic.ai/api/v1",
+    "api_key_url": "https://beatmusic.ai/ai-music-api/docs",
+    "doc": "https://beatmusic.ai/ai-music-api/docs",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "lite": {
+        "id": "lite",
+        "name": "BeatMusic Lite",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "text",
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "pro": {
+        "id": "pro",
+        "name": "BeatMusic Pro",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "text",
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      }
+    }
+  },
   "beatoven": {
     "id": "beatoven",
     "name": "Beatoven.ai",
@@ -68873,6 +68913,69 @@
             "text",
             "image",
             "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "bespoke-labs": {
+    "id": "bespoke-labs",
+    "name": "Bespoke Labs",
+    "api": "https://api.bespokelabs.ai",
+    "api_key_url": "https://docs.bespokelabs.ai/nimble/overview",
+    "doc": "https://docs.bespokelabs.ai/nimble/overview",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "nimble-latest": {
+        "id": "nimble-latest",
+        "name": "Nimble Latest",
+        "cost": {
+          "input": 0.04,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "nimble-v4-max": {
+        "id": "nimble-v4-max",
+        "name": "Nimble v4 Max",
+        "cost": {
+          "input": 0.04,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "nimble-v4.1-max": {
+        "id": "nimble-v4.1-max",
+        "name": "Nimble v4.1 Max",
+        "cost": {
+          "input": 0.04,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
           ],
           "output": [
             "text"
@@ -129554,6 +129657,50 @@
       "jsc/alias-eve": {
         "id": "jsc/alias-eve",
         "name": "jsc/alias-eve"
+      }
+    }
+  },
+  "eu-jev": {
+    "id": "eu-jev",
+    "name": "eu/jev",
+    "api": "https://eu-jev.com",
+    "api_key_url": "https://jev.bevel.software/docs",
+    "doc": "https://jev.bevel.software/docs",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "eu-jeff-1.0.0": {
+        "id": "eu-jeff-1.0.0",
+        "name": "eu/jev Jeff 1.0.0",
+        "limit": {
+          "context": 32768
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "eu-jeff-latest": {
+        "id": "eu-jeff-latest",
+        "name": "eu/jev Jeff Latest",
+        "limit": {
+          "context": 32768
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       }
     }
   },
@@ -322470,7 +322617,9 @@
       },
       "langchain/raven-1:free": {
         "id": "langchain/raven-1:free",
-        "name": "raven-1 (free)",
+        "name": "LangChain Raven 1 (free)",
+        "free": true,
+        "free_conditions": "Free on OpenRouter Decisions API until 2026-12-31; then $0.00075/request + $0.0025/1M input tokens",
         "limit": {
           "context": 5000000
         },
@@ -446784,6 +446933,184 @@
       }
     }
   },
+  "tokentractor": {
+    "id": "tokentractor",
+    "name": "TokenTractor",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://api.tokentractor.com/v1",
+    "models_url": "https://api.tokentractor.com/v1/models",
+    "api_key_url": "https://tokentractor.com/docs",
+    "doc": "https://tokentractor.com/docs",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.tokentractor.com/v1",
+        "auth_required": true
+      },
+      {
+        "protocol": "anthropic",
+        "base_url": "https://api.tokentractor.com",
+        "auth_required": true
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "anthropic/claude-fable-5-2": {
+        "id": "anthropic/claude-fable-5-2",
+        "name": "Claude Fable 5.2 (TokenTractor)",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 5.6,
+          "output": 28
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "anthropic/claude-haiku-5-5": {
+        "id": "anthropic/claude-haiku-5-5",
+        "name": "Claude Haiku 5.5 (TokenTractor)",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 0.08,
+          "output": 0.4
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "anthropic/claude-opus-5-5": {
+        "id": "anthropic/claude-opus-5-5",
+        "name": "Claude Opus 5.5 (TokenTractor)",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 2,
+          "output": 10
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "anthropic/claude-sonnet-5-5": {
+        "id": "anthropic/claude-sonnet-5-5",
+        "name": "Claude Sonnet 5.5 (TokenTractor)",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 1.6,
+          "output": 8
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/gpt-6-luna": {
+        "id": "openai/gpt-6-luna",
+        "name": "GPT-6 Luna (TokenTractor)",
+        "limit": {
+          "context": 1050000
+        },
+        "cost": {
+          "input": 0.08,
+          "output": 0.4
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/gpt-6.1-terra": {
+        "id": "openai/gpt-6.1-terra",
+        "name": "GPT-6.1 Terra (TokenTractor)",
+        "limit": {
+          "context": 1050000
+        },
+        "cost": {
+          "input": 0.8,
+          "output": 4
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/gpt-6.2-astra": {
+        "id": "openai/gpt-6.2-astra",
+        "name": "GPT-6.2 Astra (TokenTractor)",
+        "limit": {
+          "context": 1050000
+        },
+        "cost": {
+          "input": 4,
+          "output": 20
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/gpt-6.2-sol": {
+        "id": "openai/gpt-6.2-sol",
+        "name": "GPT-6.2 Sol (TokenTractor)",
+        "limit": {
+          "context": 1050000
+        },
+        "cost": {
+          "input": 1,
+          "output": 5
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "tokenwatt": {
     "id": "tokenwatt",
     "name": "TokenWatt",
@@ -469944,6 +470271,32 @@
         "id": "origin",
         "name": "Origin",
         "type": "video"
+      }
+    }
+  },
+  "videogen": {
+    "id": "videogen",
+    "name": "VideoGen",
+    "api": "https://api.videogen.io/v1",
+    "api_key_url": "https://docs.videogen.io/guides/model-1",
+    "doc": "https://docs.videogen.io/guides/model-1",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "model-1": {
+        "id": "model-1",
+        "name": "VideoGen Model 1",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
       }
     }
   },

@@ -15865,7 +15865,16 @@
     "name": "Corti",
     "api": "https://ai.{REGION}.corti.app/v1",
     "homepage": "https://docs.corti.ai/",
-    "doc": "https://docs.corti.ai/"
+    "doc": "https://docs.corti.ai/models/models",
+    "models": {
+      "corti-s1": {"name": "Corti S1", "modalities": {"input": ["text"], "output": ["text"]}, "reasoning": true, "limit": {"context": 1000000}, "cost": {"input": 2, "output": 8, "cache_read": 0.2}},
+      "corti-s1-instant": {"name": "Corti S1 Instant", "modalities": {"input": ["text"], "output": ["text"]}, "reasoning": false, "cost": {"input": 2, "output": 8, "cache_read": 0.2}},
+      "corti-s1-mini": {"name": "Corti S1 Mini", "modalities": {"input": ["text", "image"], "output": ["text"]}, "reasoning": true, "limit": {"context": 256000}, "cost": {"input": 1, "output": 4, "cache_read": 0.1}},
+      "corti-s1-mini-instant": {"name": "Corti S1 Mini Instant", "modalities": {"input": ["text", "image"], "output": ["text"]}, "reasoning": false, "cost": {"input": 1, "output": 4, "cache_read": 0.1}},
+      "corti-s1-embedding": {"name": "Corti S1 Embedding", "type": "embedding", "modalities": {"input": ["text"], "output": ["text"]}, "cost": {"input": 0.03, "output": 0}},
+      "mammoth-1": {"name": "Mammoth 1", "type": "decision", "modalities": {"input": ["text"], "output": ["text"]}, "cost": {"input": 0.1, "output": 0}},
+      "joey-1": {"name": "Joey 1", "type": "decision", "modalities": {"input": ["text"], "output": ["text"]}, "cost": {"input": 0.01, "output": 0}}
+    }
   },
   "cresily": {
     "id": "cresily",
@@ -23784,7 +23793,14 @@
   "krisp": {
     "id": "krisp",
     "name": "Krisp",
-    "homepage": "https://sdk-docs.krisp.ai/"
+    "api": "https://streaming.krisp.ai",
+    "homepage": "https://developers-docs.krisp.ai/docs/getting-started",
+    "doc": "https://developers-docs.krisp.ai/docs/models-and-versions",
+    "models": {
+      "VIVA-tel": {"name": "Krisp VIVA-tel (Voice Isolation)", "type": "audio", "modalities": {"input": ["audio"], "output": ["audio"]}},
+      "nc-tel": {"name": "Krisp Noise Cancellation Telephony", "type": "audio", "modalities": {"input": ["audio"], "output": ["audio"]}},
+      "nc-pro": {"name": "Krisp Noise Cancellation HD", "type": "audio", "modalities": {"input": ["audio"], "output": ["audio"]}}
+    }
   },
   "krutrim-ai-studio": {
     "id": "krutrim-ai-studio",

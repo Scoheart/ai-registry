@@ -15619,6 +15619,114 @@
       }
     }
   },
+  "aicredits": {
+    "id": "aicredits",
+    "name": "AICredits",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://api.aicredits.in/v1",
+    "models_url": "https://api.aicredits.in/v1/models",
+    "api_key_url": "https://aicredits.in/",
+    "doc": "https://aicredits.in/",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.aicredits.in/v1",
+        "auth_required": true
+      },
+      {
+        "protocol": "anthropic",
+        "base_url": "https://api.aicredits.in",
+        "auth_required": true
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "anthropic/claude-haiku-5.5": {
+        "id": "anthropic/claude-haiku-5.5",
+        "name": "Claude Haiku 5.5",
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "anthropic/claude-sonnet-5.5": {
+        "id": "anthropic/claude-sonnet-5.5",
+        "name": "Claude Sonnet 5.5",
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek/deepseek-v4.1-flash": {
+        "id": "deepseek/deepseek-v4.1-flash",
+        "name": "DeepSeek V4.1 Flash",
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "google/gemini-3.8-flash": {
+        "id": "google/gemini-3.8-flash",
+        "name": "Gemini 3.8 Flash",
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/gpt-6-luna": {
+        "id": "openai/gpt-6-luna",
+        "name": "GPT-6 Luna",
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/gpt-6.2-sol": {
+        "id": "openai/gpt-6.2-sol",
+        "name": "GPT-6.2 Sol",
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "aifast-hk": {
     "id": "aifast-hk",
     "name": "AI快站 / AIFast HK",
@@ -33693,6 +33801,206 @@
             "text",
             "image",
             "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "akarouter": {
+    "id": "akarouter",
+    "name": "AkaRouter",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://router.aka.ai.id/v1",
+    "models_url": "https://router.aka.ai.id/v1/models",
+    "api_key_url": "https://aka.ai.id/en",
+    "doc": "https://aka.ai.id/en",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://router.aka.ai.id/v1",
+        "auth_required": true
+      },
+      {
+        "protocol": "anthropic",
+        "base_url": "https://router.aka.ai.id",
+        "auth_required": true
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "claude-sonnet-5-5": {
+        "id": "claude-sonnet-5-5",
+        "name": "Claude Sonnet 5.5",
+        "cost": {
+          "input": 2.4,
+          "output": 12
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4-pro": {
+        "id": "deepseek-v4-pro",
+        "name": "DeepSeek V4 Pro",
+        "cost": {
+          "input": 1.58,
+          "output": 4.75
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-3.1-pro": {
+        "id": "gemini-3.1-pro",
+        "name": "Gemini 3.1 Pro",
+        "cost": {
+          "input": 2.4,
+          "output": 14.4
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-3.5-flash": {
+        "id": "gemini-3.5-flash",
+        "name": "Gemini 3.5 Flash",
+        "cost": {
+          "input": 1.8,
+          "output": 10.8
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.3": {
+        "id": "glm-5.3",
+        "name": "GLM-5.3",
+        "cost": {
+          "input": 1.68,
+          "output": 5.28
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.3-flash": {
+        "id": "glm-5.3-flash",
+        "name": "GLM-5.3 Flash",
+        "cost": {
+          "input": 0.018,
+          "output": 0.3
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.6-luna": {
+        "id": "gpt-5.6-luna",
+        "name": "GPT-5.6 Luna",
+        "cost": {
+          "input": 0.24,
+          "output": 1.44
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.6-sol": {
+        "id": "gpt-5.6-sol",
+        "name": "GPT-5.6 Sol",
+        "cost": {
+          "input": 6,
+          "output": 36
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "kimi-k3": {
+        "id": "kimi-k3",
+        "name": "Kimi K3",
+        "cost": {
+          "input": 3.6,
+          "output": 18
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3.8-max": {
+        "id": "qwen3.8-max",
+        "name": "Qwen3.8 Max",
+        "cost": {
+          "input": 1.2,
+          "output": 3.6
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
           ],
           "output": [
             "text"
@@ -71961,6 +72269,44 @@
       }
     }
   },
+  "bunyan": {
+    "id": "bunyan",
+    "name": "Bunyan Inference Hub",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://inference-v2.bunyan.ai/v1",
+    "models_url": "https://inference-v2.bunyan.ai/v1/models",
+    "api_key_url": "https://wiki.bunyan.ai/deploying-ai-models/llm-endpoints/",
+    "doc": "https://wiki.bunyan.ai/deploying-ai-models/llm-endpoints/",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://inference-v2.bunyan.ai/v1",
+        "auth_required": true
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "global/glm-5.3-flash": {
+        "id": "global/glm-5.3-flash",
+        "name": "GLM-5.3 Flash",
+        "cost": {
+          "input": 0.6,
+          "output": 3.5
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "burncloud": {
     "id": "burncloud",
     "name": "BurnCloud",
@@ -72595,6 +72941,53 @@
         "name": "CantoGen TTS",
         "free": true,
         "free_conditions": "2,000 chars/month free tier, 50 requests/day",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      }
+    }
+  },
+  "cantonesetts": {
+    "id": "cantonesetts",
+    "name": "CantoneseTTS",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://cantonesetts.com/api/v1",
+    "models_url": "https://cantonesetts.com/api/v1/models",
+    "api_key_url": "https://cantonesetts.com/en/blog/wordpress-shopify-cantonese-audio-player-tts-api-guide",
+    "doc": "https://cantonesetts.com/en/blog/wordpress-shopify-cantonese-audio-player-tts-api-guide",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://cantonesetts.com/api/v1",
+        "auth_required": true
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "canto-emotion-v4": {
+        "id": "canto-emotion-v4",
+        "name": "Canto Emotion v4",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "canto-flash-lite": {
+        "id": "canto-flash-lite",
+        "name": "Canto Flash Lite",
         "type": "speech",
         "modalities": {
           "input": [
@@ -107800,6 +108193,30 @@
           ]
         }
       },
+      "deepseek-ai/DeepSeek-V4.1-Flash-1214": {
+        "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "limit": {
+          "context": 1048576,
+          "output": 384000
+        },
+        "cost": {
+          "input": 0.29,
+          "output": 1.2,
+          "cache_read": 0.007
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "google/gemma-4-31b-it": {
         "id": "google/gemma-4-31b-it",
         "name": "Gemma 4 31B IT",
@@ -113864,6 +114281,151 @@
         "modalities": {
           "input": [
             "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "deployalo": {
+    "id": "deployalo",
+    "name": "Deployalo AI Gateway",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://api.deployalo.com/ai/gateway/v1",
+    "models_url": "https://api.deployalo.com/ai/gateway/v1/models",
+    "api_key_url": "https://deployalo.com/docs/en/integraciones/ai-gateway-quickstart",
+    "doc": "https://deployalo.com/docs/en/integraciones/ai-gateway-quickstart",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.deployalo.com/ai/gateway/v1",
+        "auth_required": true
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "aion-labs/aion-3.5": {
+        "id": "aion-labs/aion-3.5",
+        "name": "Aion 3.5",
+        "limit": {
+          "context": 262144
+        },
+        "cost": {
+          "input": 3.3,
+          "output": 6.6
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "aion-labs/aion-3.5-mini": {
+        "id": "aion-labs/aion-3.5-mini",
+        "name": "Aion 3.5 Mini",
+        "limit": {
+          "context": 262144
+        },
+        "cost": {
+          "input": 0.77,
+          "output": 1.54
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "amazon/ergo-1.0": {
+        "id": "amazon/ergo-1.0",
+        "name": "Amazon Ergo 1.0",
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 1.1,
+          "output": 3.3
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "amazon/nova-2-lite-v1": {
+        "id": "amazon/nova-2-lite-v1",
+        "name": "Amazon Nova 2 Lite v1",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 0.36,
+          "output": 3.03
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "anthropic/claude-haiku-4.5": {
+        "id": "anthropic/claude-haiku-4.5",
+        "name": "Claude Haiku 4.5",
+        "limit": {
+          "context": 200000
+        },
+        "cost": {
+          "input": 1.1,
+          "output": 5.5
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "anthropic/claude-haiku-5.5": {
+        "id": "anthropic/claude-haiku-5.5",
+        "name": "Claude Haiku 5.5",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 0.11,
+          "output": 0.55
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
           ],
           "output": [
             "text"
@@ -172335,6 +172897,50 @@
           ]
         }
       },
+      "gemini-3.8-flash-lite-tts": {
+        "id": "gemini-3.8-flash-lite-tts",
+        "name": "Gemini 3.8 Flash Lite TTS",
+        "free": true,
+        "free_conditions": "Free tier in Google AI Studio",
+        "limit": {
+          "context": 8192
+        },
+        "cost": {
+          "input": 0.5,
+          "output": 6
+        },
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "gemini-3.8-flash-tts": {
+        "id": "gemini-3.8-flash-tts",
+        "name": "Gemini 3.8 Flash TTS",
+        "free": true,
+        "free_conditions": "Free tier in Google AI Studio",
+        "limit": {
+          "context": 8192
+        },
+        "cost": {
+          "input": 0.5,
+          "output": 9
+        },
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
       "gemini-4-argon": {
         "id": "gemini-4-argon",
         "name": "Gemini 4 Argon",
@@ -185453,6 +186059,83 @@
         },
         "tool_call": true,
         "reasoning": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "iapp": {
+    "id": "iapp",
+    "name": "iApp Technology",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://api.iapp.co.th",
+    "models_url": "https://api.iapp.co.th/models",
+    "api_key_url": "https://iapp.co.th/en/docs/pricing",
+    "doc": "https://iapp.co.th/en/docs/pricing",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.iapp.co.th",
+        "auth_required": true
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "openthai-systemone": {
+        "id": "openthai-systemone",
+        "name": "OpenThai SystemOne",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openthai2.0": {
+        "id": "openthai2.0",
+        "name": "OpenThai 2.0",
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openthai2.0-legal": {
+        "id": "openthai2.0-legal",
+        "name": "OpenThai 2.0 Legal",
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openthai2.2-qwen4-35b-a3b": {
+        "id": "openthai2.2-qwen4-35b-a3b",
+        "name": "OpenThai 2.2 Qwen4 35B-A3B",
+        "limit": {
+          "context": 65536
+        },
+        "tool_call": true,
         "modalities": {
           "input": [
             "text"
@@ -199720,6 +200403,48 @@
         "id": "google/nano-banana-3",
         "name": "Nano Banana 3",
         "type": "image"
+      }
+    }
+  },
+  "khatt": {
+    "id": "khatt",
+    "name": "KHATT",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://api.khatthub.com/v1",
+    "models_url": "https://api.khatthub.com/v1/models",
+    "api_key_url": "https://khatthub.com/",
+    "doc": "https://khatthub.com/",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.khatthub.com/v1",
+        "auth_required": true
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "claude-opus-5.5": {
+        "id": "claude-opus-5.5",
+        "name": "Claude Opus 5.5",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 3.75,
+          "output": 18.75
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       }
     }
   },
@@ -218064,6 +218789,75 @@
       "openai/gpt-5": {
         "id": "openai/gpt-5",
         "name": "openai/gpt-5"
+      }
+    }
+  },
+  "lighton": {
+    "id": "lighton",
+    "name": "LightOn",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://paradigm.lighton.ai/api/v3",
+    "models_url": "https://paradigm.lighton.ai/api/v3/models",
+    "api_key_url": "https://docs.lighton.ai/api-reference-v3/models/generate-a-chat-completion",
+    "doc": "https://docs.lighton.ai/api-reference-v3/models/generate-a-chat-completion",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://paradigm.lighton.ai/api/v3",
+        "auth_required": true
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "alfred-4.2": {
+        "id": "alfred-4.2",
+        "name": "Alfred 4.2",
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "alfred-ft5": {
+        "id": "alfred-ft5",
+        "name": "Alfred Frontier 5",
+        "limit": {
+          "context": 32768
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "alfred-sv5": {
+        "id": "alfred-sv5",
+        "name": "Alfred Sovereign 5",
+        "limit": {
+          "context": 32768
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       }
     }
   },
@@ -240560,57 +241354,6 @@
             "text"
           ]
         }
-      }
-    }
-  },
-  "logfare": {
-    "id": "logfare",
-    "name": "Logfare",
-    "npm": "@ai-sdk/openai-compatible",
-    "api": "https://logfare.ai/v1",
-    "models_url": "https://logfare.ai/v1/models",
-    "api_key_url": "https://logfare.ai/register",
-    "doc": "https://logfare.ai/docs",
-    "icon": "logfare.png",
-    "connections": [
-      {
-        "protocol": "openai-compatible",
-        "base_url": "https://logfare.ai/v1",
-        "auth_required": true,
-        "catalog_pricing": false
-      },
-      {
-        "protocol": "openai-responses",
-        "base_url": "https://logfare.ai/v1",
-        "auth_required": true,
-        "catalog_pricing": false
-      },
-      {
-        "protocol": "anthropic",
-        "base_url": "https://logfare.ai/v1",
-        "auth_required": true,
-        "catalog_pricing": false
-      }
-    ],
-    "sources": [
-      "overlay"
-    ],
-    "models": {
-      "economy/deepseek-v4.1-flash": {
-        "id": "economy/deepseek-v4.1-flash",
-        "name": "economy/deepseek-v4.1-flash"
-      },
-      "gemma-4-26b": {
-        "id": "gemma-4-26b",
-        "name": "gemma-4-26b"
-      },
-      "gemma-4-31b-it": {
-        "id": "gemma-4-31b-it",
-        "name": "gemma-4-31b-it"
-      },
-      "qwen-3.8-27b": {
-        "id": "qwen-3.8-27b",
-        "name": "qwen-3.8-27b"
       }
     }
   },
@@ -293568,6 +294311,51 @@
       }
     }
   },
+  "netra-runtime": {
+    "id": "netra-runtime",
+    "name": "Netra Runtime",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://api.netraruntime.com/v1",
+    "models_url": "https://api.netraruntime.com/v1/models",
+    "api_key_url": "https://netra.sh/docs/models",
+    "doc": "https://netra.sh/docs/models",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.netraruntime.com/v1",
+        "auth_required": true
+      },
+      {
+        "protocol": "anthropic",
+        "base_url": "https://api.netraruntime.com",
+        "auth_required": true
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "deepseek/deepseek-v4.1-flash": {
+        "id": "deepseek/deepseek-v4.1-flash",
+        "name": "DeepSeek V4.1 Flash",
+        "cost": {
+          "input": 0.3,
+          "output": 1.2,
+          "cache_read": 0.05
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "neuphonic": {
     "id": "neuphonic",
     "name": "Neuphonic",
@@ -332566,6 +333354,7 @@
           "output": 0
         },
         "tool_call": true,
+        "reasoning": true,
         "modalities": {
           "input": [
             "text",
@@ -361725,8 +362514,8 @@
           "output": 30000
         },
         "cost": {
-          "input": 0.46,
-          "output": 2.42
+          "input": 1.08,
+          "output": 3.68
         },
         "tool_call": true,
         "reasoning": false,
@@ -361747,8 +362536,8 @@
           "output": 15000
         },
         "cost": {
-          "input": 0,
-          "output": 0
+          "input": 0.11,
+          "output": 0.22
         },
         "status": "beta",
         "tool_call": true,
@@ -361776,6 +362565,29 @@
         },
         "tool_call": false,
         "reasoning": false,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4.1-flash": {
+        "id": "deepseek-v4.1-flash",
+        "name": "DeepSeek V4.1 Flash",
+        "limit": {
+          "context": 750000,
+          "output": 96000
+        },
+        "cost": {
+          "input": 0.49,
+          "output": 1.95
+        },
+        "tool_call": true,
+        "reasoning": true,
         "modalities": {
           "input": [
             "text",
@@ -361817,8 +362629,8 @@
           "output": 100000
         },
         "cost": {
-          "input": 0.46,
-          "output": 2.42
+          "input": 0.43,
+          "output": 0.65
         },
         "tool_call": true,
         "reasoning": true,
@@ -361840,8 +362652,31 @@
           "output": 96000
         },
         "cost": {
-          "input": 2.31,
-          "output": 6
+          "input": 2.49,
+          "output": 7.47
+        },
+        "status": "deprecated",
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm5.3": {
+        "id": "glm5.3",
+        "name": "GLM-5.3",
+        "limit": {
+          "context": 750000,
+          "output": 96000
+        },
+        "cost": {
+          "input": 2.49,
+          "output": 7.47
         },
         "tool_call": true,
         "reasoning": true,
@@ -361862,8 +362697,8 @@
           "output": 16384
         },
         "cost": {
-          "input": 1.1215,
-          "output": 4.7103
+          "input": 0.22,
+          "output": 0.76
         },
         "tool_call": true,
         "reasoning": true,
@@ -361884,8 +362719,8 @@
           "output": 16384
         },
         "cost": {
-          "input": 0.11215,
-          "output": 0.47103
+          "input": 0.11,
+          "output": 0.22
         },
         "tool_call": true,
         "reasoning": true,
@@ -361906,8 +362741,8 @@
           "output": 16384
         },
         "cost": {
-          "input": 0.56075,
-          "output": 2.35515
+          "input": 0.22,
+          "output": 0.76
         },
         "tool_call": true,
         "reasoning": true,
@@ -361998,8 +362833,8 @@
           "output": 16384
         },
         "cost": {
-          "input": 1.1215,
-          "output": 4.7103
+          "input": 0.65,
+          "output": 3.68
         },
         "tool_call": true,
         "reasoning": true,
@@ -362021,8 +362856,8 @@
           "output": 8192
         },
         "cost": {
-          "input": 0.078505,
-          "output": 0.392525
+          "input": 0.11,
+          "output": 0.22
         },
         "tool_call": true,
         "reasoning": true,
@@ -362044,8 +362879,8 @@
           "output": 120000
         },
         "cost": {
-          "input": 0.58,
-          "output": 2.42
+          "input": 0.54,
+          "output": 3.68
         },
         "tool_call": true,
         "reasoning": true,
@@ -381922,6 +382757,42 @@
       "generic": {
         "id": "generic",
         "name": "Language Weaver Generic",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "s2speech": {
+    "id": "s2speech",
+    "name": "S2Speech",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://s2speech.com/v1",
+    "models_url": "https://s2speech.com/v1/models",
+    "api_key_url": "https://s2speech.com/developers",
+    "doc": "https://s2speech.com/developers",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://s2speech.com/v1",
+        "auth_required": true
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "aivision-L1.0": {
+        "id": "aivision-L1.0",
+        "name": "AIVISION L1.0",
+        "free": true,
+        "free_conditions": "Free daily usage limit resetting at midnight, no card",
+        "tool_call": true,
         "modalities": {
           "input": [
             "text"
@@ -470415,6 +471286,40 @@
         "cost": {
           "input": 0.1,
           "output": 0.2
+        }
+      }
+    }
+  },
+  "voai": {
+    "id": "voai",
+    "name": "VoAI",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://connect.voai.ai",
+    "models_url": "https://connect.voai.ai/models",
+    "api_key_url": "https://go.voai.ai/eng/",
+    "doc": "https://go.voai.ai/eng/",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://connect.voai.ai",
+        "auth_required": true
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "Neo": {
+        "id": "Neo",
+        "name": "VoAI Neo",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
         }
       }
     }

@@ -5698,7 +5698,8 @@
       "flux-3.1-image": {
         "name": "FLUX 3.1 Image",
         "type": "image"
-      }
+      },
+      "flux-3.1-video": {"name": "FLUX 3.1 Video", "type": "video", "modalities": {"input": ["text", "image", "video", "audio"], "output": ["video", "audio"]}}
     }
   },
   "blackboxai": {
@@ -19027,7 +19028,14 @@
         "name": "Muse Video 2 Video to Video",
         "type": "video",
         "modalities": {"input": ["text", "video", "image", "audio"], "output": ["video", "audio"]}
-      }
+      },
+      "descript/lipsync/v2.5": {"name": "Descript Lip Sync v2.5 (fal)", "type": "video", "modalities": {"input": ["video", "audio"], "output": ["video"]}},
+      "bytedance/seed3d/v3": {"name": "Seed3D 3.0 (fal)", "type": "3d", "modalities": {"input": ["image"], "output": ["3d"]}},
+      "bytedance/seed3d/v3/texture": {"name": "Seed3D 3.0 Texture (fal)", "type": "3d", "modalities": {"input": ["3d", "image"], "output": ["3d"]}},
+      "lightricks/ltx-2.5/layout-to-render": {"name": "LTX-2.5 Layout to Render (fal)", "type": "video", "modalities": {"input": ["video", "image", "text"], "output": ["video"]}},
+      "pixverse/v7/text-to-video": {"name": "PixVerse V7 Text to Video (fal)", "type": "video", "modalities": {"input": ["text"], "output": ["video", "audio"]}},
+      "pixverse/v7/image-to-video": {"name": "PixVerse V7 Image to Video (fal)", "type": "video", "modalities": {"input": ["image", "text"], "output": ["video", "audio"]}},
+      "pixverse/v7/reference-to-video": {"name": "PixVerse V7 Reference to Video (fal)", "type": "video", "modalities": {"input": ["text", "image", "video", "audio"], "output": ["video", "audio"]}}
     }
   },
   "fanar": {
@@ -39339,7 +39347,12 @@
       "minimax:h3@max-turbo": {
         "name": "MiniMax H3 Max Turbo",
         "type": "video"
-      }
+      },
+      "meta:muse@image-2": {"name": "Muse Image 2 (Runware)", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}},
+      "meta:muse@video-2": {"name": "Muse Video 2 (Runware)", "type": "video", "modalities": {"input": ["text", "image", "video", "audio"], "output": ["video", "audio"]}},
+      "bytedance:seed3d@3.0": {"name": "Seed3D 3.0 (Runware)", "type": "3d", "modalities": {"input": ["image", "3d"], "output": ["3d"]}},
+      "prunaai:p-image@2": {"name": "P-Image-2 (Runware)", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}},
+      "pixverse:pixverse@7": {"name": "PixVerse V7 (Runware)", "type": "video", "modalities": {"input": ["text", "image", "video", "audio"], "output": ["video", "audio"]}}
     }
   },
   "runway": {
@@ -39530,7 +39543,9 @@
       },
       "fugu-max": {
         "name": "fugu-max"
-      }
+      },
+      "fugu-max-v2.0": {"name": "Sakana Fugu Max v2.0", "modalities": {"input": ["text"], "output": ["text"]}, "cost": {"input": 1.0, "output": 4.5, "cache_read": 0.1}},
+      "fugu-max-v1.0": {"name": "Sakana Fugu Max v1.0", "modalities": {"input": ["text"], "output": ["text"]}, "cost": {"input": 2.0, "output": 6.0, "cache_read": 0.25}}
     }
   },
   "sakana-fugu": {
@@ -41322,7 +41337,8 @@
       "tts-rt-v2": {
         "name": "Soniox TTS Real-Time v2",
         "type": "speech"
-      }
+      },
+      "omnio-v1": {"name": "Soniox Omnio v1", "type": "audio", "modalities": {"input": ["audio", "text", "image"], "output": ["audio", "text"]}, "tool_call": true}
     }
   },
   "sonix": {
@@ -49151,7 +49167,11 @@
     "icon": "vercel-ai-gateway.png",
     "aliases": [
       "vercel-ai-gateway"
-    ]
+    ],
+    "models": {
+      "quiverai/arrow-2.5": {"name": "Arrow 2.5 (Vercel AI Gateway)", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}, "limit": {"context": 131072, "output": 65536}, "cost": {"input": 0, "output": 0}, "free": true, "free_conditions": "Free on Vercel AI Gateway until 2026-12-18 (model page lists Free / $0); standard pricing applies after the promotion."},
+      "quiverai/arrow-2.5-telos": {"name": "Arrow 2.5 Telos (Vercel AI Gateway)", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}, "limit": {"context": 131072, "output": 125000}, "cost": {"input": 6.0, "output": 30.0, "cache_read": 0.6, "cache_write": 7.5}}
+    }
   },
   "verda": {
     "_existing_only": true,
@@ -101486,6 +101506,256 @@
           ]
         },
         "tool_call": true
+      }
+    }
+  },
+  "siray": {
+    "id": "siray",
+    "name": "Siray AI",
+    "api": "https://api.siray.ai/v1",
+    "homepage": "https://www.siray.ai/",
+    "doc": "https://docs.siray.ai/api-reference/models",
+    "models": {
+      "pixverse/pixverse-v7-text-to-video": {
+        "name": "PixVerse V7 Text to Video (Siray)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "video",
+            "audio"
+          ]
+        }
+      },
+      "pixverse/pixverse-v7-image-to-video": {
+        "name": "PixVerse V7 Image to Video (Siray)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "video",
+            "audio"
+          ]
+        }
+      },
+      "pixverse/pixverse-v7-reference-to-video": {
+        "name": "PixVerse V7 Reference to Video (Siray)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "video",
+            "audio"
+          ]
+        }
+      }
+    }
+  },
+  "juice": {
+    "id": "juice",
+    "name": "Juice (MagicPath)",
+    "api": "https://api.tryjuice.ai/v1",
+    "homepage": "https://tryjuice.ai/platform",
+    "doc": "https://tryjuice.ai/platform/docs/generations",
+    "models": {
+      "juice-1": {
+        "name": "Juice 1",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text",
+            "image"
+          ]
+        }
+      }
+    }
+  },
+  "evolvex": {
+    "id": "evolvex",
+    "name": "EvolveX",
+    "api": "https://api.evolvex.gg/v1",
+    "homepage": "https://www.evolvex.gg/",
+    "doc": "https://www.evolvex.gg/docs",
+    "models": {
+      "gpt-4o": {
+        "name": "gpt-4o (EvolveX)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true
+      },
+      "gpt-4.1-mini": {
+        "name": "gpt-4.1-mini (EvolveX)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true
+      },
+      "gpt-5.3-codex": {
+        "name": "gpt-5.3-codex (EvolveX)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true
+      },
+      "claude-sonnet-4-6": {
+        "name": "claude-sonnet-4-6 (EvolveX)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true
+      },
+      "claude-opus-4-6": {
+        "name": "claude-opus-4-6 (EvolveX)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true
+      },
+      "claude-haiku-4-5": {
+        "name": "claude-haiku-4-5 (EvolveX)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true
+      },
+      "gemini-2.5-pro": {
+        "name": "gemini-2.5-pro (EvolveX)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true
+      },
+      "gemini-3-pro": {
+        "name": "gemini-3-pro (EvolveX)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true
+      },
+      "gemini-3-flash": {
+        "name": "gemini-3-flash (EvolveX)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true
+      },
+      "qwen3-coder-max": {
+        "name": "qwen3-coder-max (EvolveX)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true
+      },
+      "glm-5": {
+        "name": "glm-5 (EvolveX)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true
+      },
+      "grok-code-fast-1": {
+        "name": "grok-code-fast-1 (EvolveX)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true
+      }
+    }
+  },
+  "lingx": {
+    "id": "lingx",
+    "name": "LingX Intelligence",
+    "api": "https://lingx.cn/api",
+    "homepage": "https://lingx.cn/",
+    "doc": "https://lingx.cn/tts-api-doc.html",
+    "models": {
+      "lingx-tts-2": {
+        "name": "LingX TTS 2",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text",
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
       }
     }
   }

@@ -24717,6 +24717,11 @@
       },
       "kling-video-o1": {
         "name": "Kling Video O1"
+      },
+      "kling-4.5-preview": {
+        "name": "Kling 4.5 Preview",
+        "type": "video",
+        "modalities": {"input": ["text", "image"], "output": ["video"]}
       }
     }
   },
@@ -32823,6 +32828,13 @@
         "name": "GPT-6 Cyber",
         "modalities": {"input": ["text", "image"], "output": ["text"]},
         "cost": {"input": 20, "output": 100, "cache_read": 2, "cache_write": 25}
+      },
+      "gpt-6.3-astra": {
+        "name": "GPT-6.3 Astra",
+        "modalities": {"input": ["text", "image", "audio"], "output": ["text"]},
+        "limit": {"context": 1050000, "output": 128000},
+        "cost": {"input": 8, "output": 40, "cache_read": 0.4},
+        "tool_call": true
       }
     }
   },
@@ -41507,19 +41519,7 @@
     "models": {
       "stable-audio-3": {"name": "Stable Audio 3", "type": "audio", "modalities": {"input": ["text","audio"], "output": ["audio"]}},
       "stable-audio-2.5": {"name": "Stable Audio 2.5", "type": "audio", "modalities": {"input": ["text","audio"], "output": ["audio"]}},
-      "stable-audio-2": {"name": "Stable Audio 2", "type": "audio", "modalities": {"input": ["text","audio"], "output": ["audio"]}},
-      "sd3.5-large": {
-        "name": "Stable Diffusion 3.5 Large",
-        "type": "image"
-      },
-      "sd3.5-large-turbo": {
-        "name": "Stable Diffusion 3.5 Large Turbo",
-        "type": "image"
-      },
-      "sd3.5-medium": {
-        "name": "Stable Diffusion 3.5 Medium",
-        "type": "image"
-      }
+      "stable-audio-2": {"name": "Stable Audio 2", "type": "audio", "modalities": {"input": ["text","audio"], "output": ["audio"]}}
     }
   },
   "stackit": {
@@ -45559,17 +45559,352 @@
         "catalog_pricing": false
       }
     ],
-    "doc": "https://synap402.com/docs",
+    "doc": "https://synap402.com/pricing",
     "icon": "synap.png",
     "models": {
-      "qwen3-coder-30b": {
-        "name": "qwen3-coder-30b"
+      "synap-v1": {
+        "name": "Synap v1 (auto-router)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "synap-v1-pro": {
+        "name": "Synap v1 Pro (auto-router)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3-embedding-0.6b": {
+        "name": "Qwen3 Embedding 0.6B",
+        "type": "embedding",
+        "limit": {
+          "context": 16384
+        },
+        "cost": {
+          "input": 0.009,
+          "output": 0
+        }
       },
       "gpt-oss-20b": {
-        "name": "gpt-oss-20b"
+        "name": "GPT-OSS 20B (Synap)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 131072
+        },
+        "cost": {
+          "input": 0.017,
+          "output": 0.085
+        }
+      },
+      "qwen/qwen4-35b-a3b": {
+        "name": "Qwen4 35B A3B (Synap)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 32768
+        },
+        "cost": {
+          "input": 0.022,
+          "output": 0.13
+        }
       },
       "gemma-4-26b-a4b-it": {
-        "name": "gemma-4-26b-a4b-it"
+        "name": "Gemma 4 26B A4B IT (Synap)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 131072
+        },
+        "cost": {
+          "input": 0.04,
+          "output": 0.21
+        }
+      },
+      "deepseek/deepseek-v4-flash-0731": {
+        "name": "DeepSeek V4 Flash 0731 (Synap)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 0.066,
+          "output": 0.198
+        }
+      },
+      "qwen3-coder-30b": {
+        "name": "Qwen3 Coder 30B (Synap)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 131072
+        },
+        "cost": {
+          "input": 0.0675,
+          "output": 0.27
+        },
+        "free": true,
+        "free_conditions": "Free tier with Google sign-in: 100,000 tokens + 50 requests on the first day, then 30,000 tokens + 25 requests per day."
+      },
+      "z-ai/glm-5.3": {
+        "name": "GLM-5.3 (Synap)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 0.07667,
+          "output": 1.54
+        }
+      },
+      "z-ai/glm-5.3-flash": {
+        "name": "GLM-5.3 Flash (Synap)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 0.077,
+          "output": 0.275
+        }
+      },
+      "deepseek/deepseek-v4-flash": {
+        "name": "DeepSeek V4 Flash (Synap)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 0.0792,
+          "output": 0.1584
+        }
+      },
+      "qwen/qwen3-30b-a3b-instruct-2507": {
+        "name": "Qwen3 30B A3B Instruct 2507 (Synap)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 131072
+        },
+        "cost": {
+          "input": 0.081267,
+          "output": 0.2438
+        }
+      },
+      "deepseek/deepseek-v4.1-flash-1017": {
+        "name": "DeepSeek V4.1 Flash 1017 (Synap)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 0.08624,
+          "output": 0.25872
+        }
+      },
+      "deepseek/deepseek-v4.1-flash-1214": {
+        "name": "DeepSeek V4.1 Flash 1214 (Synap)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 0.11,
+          "output": 0.44
+        }
+      },
+      "huihui-ai/qwen3.8-27b-abliterated": {
+        "name": "Qwen3.8 27B Abliterated (Synap)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 65536
+        },
+        "cost": {
+          "input": 0.14,
+          "output": 2.15
+        }
+      },
+      "qwen/qwen3-vl-30b-a3b-instruct": {
+        "name": "Qwen3 VL 30B A3B Instruct (Synap)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 65536
+        },
+        "cost": {
+          "input": 0.14,
+          "output": 0.55
+        }
+      },
+      "minimax/minimax-m3.1-flash": {
+        "name": "MiniMax M3.1 Flash (Synap)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 0.1485,
+          "output": 0.594
+        }
+      },
+      "cognitivecomputations/dolphin-mistral-24b-venice-edition": {
+        "name": "Dolphin Mistral 24B Venice Edition (Synap)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 128000
+        },
+        "cost": {
+          "input": 0.22,
+          "output": 0.99
+        }
+      },
+      "meta/muse-glimmer-30b": {
+        "name": "Muse Glimmer 30B (Synap)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 131072
+        },
+        "cost": {
+          "input": 0.24,
+          "output": 1.1
+        }
+      },
+      "deepseek/deepseek-v4-pro": {
+        "name": "DeepSeek V4 Pro (Synap)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 0.979,
+          "output": 1.7358
+        }
       }
     }
   },
@@ -100398,6 +100733,43 @@
             "text"
           ]
         }
+      }
+    }
+  },
+  "kalpna": {
+    "id": "kalpna",
+    "name": "Kalpna AI",
+    "api": "https://api.kalpna.ai",
+    "homepage": "https://kalpna.ai/",
+    "doc": "https://kalpna.ai/developers",
+    "models": {
+      "kalpna-shruti-1": {
+        "name": "Kalpna Shruti 1",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "free": true,
+        "free_conditions": "Preview access; free plan 1 hour of audio per day, 10 requests per minute."
+      },
+      "kalpna-lipi-1": {
+        "name": "Kalpna Lipi 1",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "free": true,
+        "free_conditions": "Preview access; free plan 50 pages per day, 10 requests per minute."
       }
     }
   }

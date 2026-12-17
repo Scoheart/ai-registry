@@ -113884,10 +113884,52 @@
     "id": "ditto-audio",
     "name": "Ditto Audio",
     "api": "https://ditto.audio/v1",
+    "api_key_url": "https://ditto.audio/docs",
+    "doc": "https://ditto.audio/docs",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "kokoro": {
+        "id": "kokoro",
+        "name": "kokoro",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "pocket": {
+        "id": "pocket",
+        "name": "pocket",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "xtts": {
+        "id": "xtts",
+        "name": "xtts",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      }
+    }
   },
   "dolphin": {
     "id": "dolphin",
@@ -129866,7 +129908,48 @@
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "gpt-4o": {
+        "id": "gpt-4o",
+        "name": "gpt-4o",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-image-1": {
+        "id": "gpt-image-1",
+        "name": "gpt-image-1",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "qwen-audio-3.0-tts-flash": {
+        "id": "qwen-audio-3.0-tts-flash",
+        "name": "qwen-audio-3.0-tts-flash",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      }
+    }
   },
   "exoscale": {
     "id": "exoscale",
@@ -290863,10 +290946,39 @@
   "neuro-net": {
     "id": "neuro-net",
     "name": "Neuro.net",
+    "api_key_url": "https://speech.neuro.net/",
+    "doc": "https://speech.neuro.net/",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "neuro_asr_v2": {
+        "id": "neuro_asr_v2",
+        "name": "neuro_asr_v2",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "neuro_tts_v2": {
+        "id": "neuro_tts_v2",
+        "name": "neuro_tts_v2",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      }
+    }
   },
   "neuroapi": {
     "id": "neuroapi",

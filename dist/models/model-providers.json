@@ -42194,7 +42194,56 @@
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "lingdt-decision-1.0": {
+        "id": "lingdt-decision-1.0",
+        "name": "LingDT-Decision-1.0",
+        "limit": {
+          "context": 16384
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "lingdt-decision-1.1-27b": {
+        "id": "lingdt-decision-1.1-27b",
+        "name": "LingDT-Decision-1.1-27B",
+        "limit": {
+          "context": 32768
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "lingdt-decision-1.1-4b": {
+        "id": "lingdt-decision-1.1-4b",
+        "name": "LingDT-Decision-1.1-4B",
+        "limit": {
+          "context": 32768
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   },
   "anthropic": {
     "id": "anthropic",
@@ -75048,15 +75097,15 @@
     "id": "codecraft",
     "name": "CodeCraft API",
     "npm": "@ai-sdk/openai-compatible",
-    "api": "https://codecraftapi.com/v1",
-    "models_url": "https://codecraftapi.com/v1/models",
+    "api": "https://www.codecraftapi.com/v1",
+    "models_url": "https://www.codecraftapi.com/v1/models",
     "api_key_url": "https://codecraftapi.com/register",
-    "doc": "https://codecraftapi.com/docs",
+    "doc": "https://www.codecraftapi.com/models",
     "icon": "codecraft.png",
     "connections": [
       {
         "protocol": "openai-compatible",
-        "base_url": "https://codecraftapi.com/v1",
+        "base_url": "https://www.codecraftapi.com/v1",
         "auth_required": true,
         "catalog_pricing": false
       }
@@ -75064,7 +75113,152 @@
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "claude-opus-4.8": {
+        "id": "claude-opus-4.8",
+        "name": "Claude Opus 4.8",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4-flash-0731": {
+        "id": "deepseek-v4-flash-0731",
+        "name": "DeepSeek-V4-Flash-0731",
+        "limit": {
+          "context": 1049000
+        },
+        "cost": {
+          "input": 0.115,
+          "output": 0.115
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4-pro-0813": {
+        "id": "deepseek-v4-pro-0813",
+        "name": "DeepSeek-V4-Pro-0813",
+        "limit": {
+          "context": 1049000
+        },
+        "cost": {
+          "input": 0.552,
+          "output": 0.552
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemma-2-2b": {
+        "id": "gemma-2-2b",
+        "name": "Gemma 2 2B",
+        "limit": {
+          "context": 8000
+        },
+        "cost": {
+          "input": 0.115,
+          "output": 0.23
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.6-luna": {
+        "id": "gpt-5.6-luna",
+        "name": "GPT-5.6 Luna",
+        "limit": {
+          "context": 1050000
+        },
+        "cost": {
+          "input": 0.357,
+          "output": 0.357
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3.8-27b": {
+        "id": "qwen3.8-27b",
+        "name": "Qwen3.8-27B",
+        "limit": {
+          "context": 262000
+        },
+        "cost": {
+          "input": 0.575,
+          "output": 0.575
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "seed-2.1-turbo": {
+        "id": "seed-2.1-turbo",
+        "name": "Seed 2.1 Turbo",
+        "limit": {
+          "context": 262000
+        },
+        "cost": {
+          "input": 0.92,
+          "output": 0.92
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   },
   "coderouter": {
     "id": "coderouter",

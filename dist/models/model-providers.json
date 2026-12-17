@@ -57629,10 +57629,40 @@
   "bland": {
     "id": "bland",
     "name": "Bland AI",
+    "api": "https://api.bland.ai/v2",
+    "api_key_url": "https://docs.bland.ai/api-v2/get/models",
+    "doc": "https://docs.bland.ai/api-v2/get/models",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "btts-2": {
+        "id": "btts-2",
+        "name": "Bland Speech v2",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "btts-3": {
+        "id": "btts-3",
+        "name": "Bland Speech v3",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      }
+    }
   },
   "blazerail": {
     "id": "blazerail",
@@ -337693,12 +337723,26 @@
   "resemble": {
     "id": "resemble",
     "name": "Resemble AI",
-    "api_key_url": "https://docs.resemble.ai/",
-    "doc": "https://docs.resemble.ai/",
+    "api_key_url": "https://docs.resemble.ai/getting-started/model-versions",
+    "doc": "https://docs.resemble.ai/getting-started/model-versions",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "resemble-ultra": {
+        "id": "resemble-ultra",
+        "name": "Resemble Ultra",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      }
+    }
   },
   "resetdata": {
     "id": "resetdata",

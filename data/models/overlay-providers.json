@@ -5500,7 +5500,16 @@
   "civo-relaxai": {
     "id": "civo-relaxai",
     "name": "Civo relaxAI",
-    "homepage": "https://www.civo.com/ai/relaxai"
+    "api": "https://api.relax.ai/v1",
+    "homepage": "https://www.civo.com/ai/relaxai",
+    "doc": "https://www.relax.ai/docs/integrations/introduction",
+    "models": {
+      "Mistral-7b-embedding": {"name": "Mistral 7B Embedding", "type": "embedding", "modalities": {"input": ["text"], "output": ["text"]}, "limit": {"context": 32000}},
+      "Muse-Glimmer-30B": {"name": "Muse Glimmer 30B", "modalities": {"input": ["text", "image"], "output": ["text"]}, "tool_call": true, "limit": {"context": 131000}},
+      "DeepSeek-V41-Flash": {"name": "DeepSeek V4.1 Flash", "modalities": {"input": ["text", "image"], "output": ["text"]}, "tool_call": true, "limit": {"context": 1049000}},
+      "Nemotron-3-Super": {"name": "Nemotron 3 Super", "modalities": {"input": ["text"], "output": ["text"]}, "reasoning": true, "limit": {"context": 262000}},
+      "DeepSeek-V4-Pro": {"name": "DeepSeek V4 Pro", "modalities": {"input": ["text"], "output": ["text"]}, "reasoning": true, "limit": {"context": 1049000}}
+    }
   },
   "claid": {
     "id": "claid",
@@ -20177,7 +20186,13 @@
   "greennode-maas": {
     "id": "greennode-maas",
     "name": "GreenNode MaaS",
-    "homepage": "https://greennode.ai/pricing"
+    "api": "https://maas-llm-aiplatform-hcm.api.vngcloud.vn/v1",
+    "homepage": "https://greennode.ai/pricing",
+    "doc": "https://greennode.ai/en/product/model-as-a-service",
+    "models": {
+      "z-ai/glm-5.3": {"name": "GLM-5.3", "modalities": {"input": ["text"], "output": ["text"]}, "reasoning": true, "limit": {"context": 1000000, "output": 128000}},
+      "z-ai/deepseek-v4.1-flash": {"name": "DeepSeek V4.1 Flash", "modalities": {"input": ["text", "image"], "output": ["text"]}, "reasoning": true, "tool_call": true, "limit": {"context": 1000000, "output": 384000}}
+    }
   },
   "greenpt": {
     "_existing_only": true,

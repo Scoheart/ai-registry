@@ -3958,9 +3958,31 @@
   "articul8": {
     "id": "articul8",
     "name": "Articul8",
-    "api": "https://api.articul8.ai/bivia/boolean",
-    "homepage": "https://docs.articul8.ai/bivia/quickstart/",
-    "doc": "https://docs.articul8.ai/bivia/quickstart/"
+    "api": "https://api.articul8.ai/bivia",
+    "homepage": "https://www.articul8.ai/bivia",
+    "doc": "https://docs.articul8.ai/bivia",
+    "models": {
+      "dec-1": {
+        "name": "Bivia dec-1",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio",
+            "video",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.042,
+          "output": 0
+        }
+      }
+    }
   },
   "asale": {
     "id": "asale",
@@ -4094,7 +4116,59 @@
   "async": {
     "id": "async",
     "name": "Async",
-    "homepage": "https://async.com"
+    "api": "https://api.async.com",
+    "homepage": "https://async.com",
+    "doc": "https://docs.async.com/models-2161359m0",
+    "models": {
+      "async_pro_v1.0": {
+        "name": "Async Pro v1.0",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "async_flash_v1.5": {
+        "name": "Async Flash v1.5",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "async_flash_v1.0": {
+        "name": "Async Flash v1.0",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "async_asr_v1.0": {
+        "name": "Async ASR v1.0",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   },
   "atlascloud-ai": {
     "id": "atlascloud-ai",

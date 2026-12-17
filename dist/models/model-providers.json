@@ -8965,6 +8965,78 @@
       }
     }
   },
+  "abliterator": {
+    "id": "abliterator",
+    "name": "Abliterator",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://abliterator.ai/v1",
+    "models_url": "https://abliterator.ai/v1/models",
+    "api_key_url": "https://abliterator.ai/docs/quickstart",
+    "doc": "https://abliterator.ai/docs/quickstart",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://abliterator.ai/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "anthropic",
+        "base_url": "https://abliterator.ai",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "deepseek-v4.1-flash-abliterated": {
+        "id": "deepseek-v4.1-flash-abliterated",
+        "name": "DeepSeek V4.1 Flash Abliterated",
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 0.12,
+          "output": 0.45,
+          "cache_read": 0.019
+        },
+        "type": "text",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "kimi-k3.1-pro-abliterated": {
+        "id": "kimi-k3.1-pro-abliterated",
+        "name": "Kimi K3.1 Pro Abliterated",
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 4,
+          "output": 15,
+          "cache_read": 0.4
+        },
+        "type": "text",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "above": {
     "id": "above",
     "name": "above.dev",
@@ -52695,7 +52767,7 @@
       },
       {
         "protocol": "anthropic",
-        "base_url": "https://api.arena.ai/v1",
+        "base_url": "https://api.arena.ai",
         "auth_required": true,
         "catalog_pricing": false
       }
@@ -52704,6 +52776,23 @@
       "overlay"
     ],
     "models": {
+      "arena-auto": {
+        "id": "arena-auto",
+        "name": "Arena Auto",
+        "limit": {
+          "context": 1000000
+        },
+        "type": "text",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "coding-router-preview": {
         "id": "coding-router-preview",
         "name": "coding-router-preview"
@@ -70518,6 +70607,34 @@
           ]
         }
       },
+      "dreamina-seedance-2-6-261215": {
+        "id": "dreamina-seedance-2-6-261215",
+        "name": "Dreamina Seedance 2.6 261215",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "dreamina-seedance-2-6-flash-261215": {
+        "id": "dreamina-seedance-2-6-flash-261215",
+        "name": "Dreamina Seedance 2.6 Flash 261215",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
       "glm-5-2-260617": {
         "id": "glm-5-2-260617",
         "name": "GLM-5.2",
@@ -70917,6 +71034,39 @@
         },
         "tool_call": true,
         "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "celeris": {
+    "id": "celeris",
+    "name": "Celeris",
+    "api": "https://inference.celeris.ai/celeris-1-decision",
+    "api_key_url": "https://docs.celeris.ai/decisions",
+    "doc": "https://docs.celeris.ai/decisions",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "celeris-1.1-decision": {
+        "id": "celeris-1.1-decision",
+        "name": "Celeris 1.1 Decision",
+        "limit": {
+          "context": 131072
+        },
+        "cost": {
+          "input": 0.004,
+          "output": 0
+        },
+        "type": "decision",
         "modalities": {
           "input": [
             "text",
@@ -150282,6 +150432,30 @@
           ]
         }
       },
+      "accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex": {
+        "id": "accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex",
+        "name": "DeepSeek V4.1 Flash 1214 Flex",
+        "limit": {
+          "context": 1048576,
+          "output": 384000
+        },
+        "cost": {
+          "input": 0.075,
+          "output": 0.6,
+          "cache_read": 0
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "accounts/fireworks/routers/deepseek-v4p1-flash-1214-spot": {
         "id": "accounts/fireworks/routers/deepseek-v4p1-flash-1214-spot",
         "name": "DeepSeek V4.1 Flash 1214 Spot",
@@ -153458,6 +153632,110 @@
       "flymyai/step-5-preview": {
         "id": "flymyai/step-5-preview",
         "name": "flymyai/step-5-preview"
+      }
+    }
+  },
+  "foldbun-stack": {
+    "id": "foldbun-stack",
+    "name": "Foldbun Stack",
+    "api": "https://api.stack.foldbun.com/v1",
+    "api_key_url": "https://stack.foldbun.com/pricing/",
+    "doc": "https://stack.foldbun.com/pricing/",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "birefnet": {
+        "id": "birefnet",
+        "name": "BiRefNet",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "dinov3": {
+        "id": "dinov3",
+        "name": "DINOv3",
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "paddleocr-vl": {
+        "id": "paddleocr-vl",
+        "name": "PaddleOCR-VL",
+        "type": "text",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "ppocr-v6": {
+        "id": "ppocr-v6",
+        "name": "PP-OCR v6",
+        "type": "text",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "sam-lite": {
+        "id": "sam-lite",
+        "name": "SAM Lite",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "sam3": {
+        "id": "sam3",
+        "name": "SAM 3",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "siglip2": {
+        "id": "siglip2",
+        "name": "SigLIP 2",
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       }
     }
   },
@@ -163761,6 +164039,47 @@
       }
     }
   },
+  "freepi": {
+    "id": "freepi",
+    "name": "Freepi",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://inference.freepi.ai/v1",
+    "models_url": "https://inference.freepi.ai/v1/models",
+    "api_key_url": "https://freepi.ai/docs/api",
+    "doc": "https://freepi.ai/docs/api",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://inference.freepi.ai/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      },
+      {
+        "protocol": "anthropic",
+        "base_url": "https://inference.freepi.ai",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "deepseek-v4.1-flash": {
+        "id": "deepseek-v4.1-flash",
+        "name": "DeepSeek V4.1 Flash",
+        "type": "text",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "freepik": {
     "id": "freepik",
     "name": "Freepik",
@@ -169316,6 +169635,27 @@
           ]
         }
       },
+      "gemini-decision-2": {
+        "id": "gemini-decision-2",
+        "name": "Gemini Decision 2",
+        "cost": {
+          "input": 0.1,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "gemini-embedding-001": {
         "id": "gemini-embedding-001",
         "name": "Gemini Embedding 001",
@@ -169421,6 +169761,48 @@
           ],
           "output": [
             "text"
+          ]
+        }
+      },
+      "gemini-live-1": {
+        "id": "gemini-live-1",
+        "name": "Gemini Live 1",
+        "limit": {
+          "context": 131072,
+          "output": 65536
+        },
+        "cost": {
+          "input": 0.75,
+          "output": 4.5
+        },
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio",
+            "video"
+          ],
+          "output": [
+            "text",
+            "audio"
+          ]
+        }
+      },
+      "gemini-live-duplex-1": {
+        "id": "gemini-live-duplex-1",
+        "name": "Gemini Live Duplex 1",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio",
+            "video"
+          ],
+          "output": [
+            "text",
+            "audio"
           ]
         }
       },
@@ -169561,6 +169943,20 @@
           ],
           "output": [
             "text",
+            "audio"
+          ]
+        }
+      },
+      "lyria-4": {
+        "id": "lyria-4",
+        "name": "Lyria 4",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "text",
+            "audio"
+          ],
+          "output": [
             "audio"
           ]
         }
@@ -173997,6 +174393,23 @@
       "free": {
         "id": "free",
         "name": "Hanzo Free"
+      },
+      "kai": {
+        "id": "kai",
+        "name": "Kai",
+        "cost": {
+          "input": 0.021,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       },
       "zen6": {
         "id": "zen6",
@@ -185029,6 +185442,27 @@
         "modalities": {
           "input": [
             "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "mercury-decide": {
+        "id": "mercury-decide",
+        "name": "Mercury Decide",
+        "limit": {
+          "context": 32768
+        },
+        "cost": {
+          "input": 0.04,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
           ],
           "output": [
             "text"
@@ -335395,6 +335829,90 @@
       "overlay"
     ],
     "models": {
+      "pplx-decider-flash-latest": {
+        "id": "pplx-decider-flash-latest",
+        "name": "PPLX Decider Flash Latest",
+        "limit": {
+          "context": 262144
+        },
+        "cost": {
+          "input": 0.01,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "pplx-decider-flash-v1.3": {
+        "id": "pplx-decider-flash-v1.3",
+        "name": "PPLX Decider Flash v1.3",
+        "limit": {
+          "context": 262144
+        },
+        "cost": {
+          "input": 0.01,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "pplx-decider-latest": {
+        "id": "pplx-decider-latest",
+        "name": "PPLX Decider Latest",
+        "limit": {
+          "context": 262144
+        },
+        "cost": {
+          "input": 0.02,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "pplx-decider-v1.3": {
+        "id": "pplx-decider-v1.3",
+        "name": "PPLX Decider v1.3",
+        "limit": {
+          "context": 262144
+        },
+        "cost": {
+          "input": 0.02,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "sonar": {
         "id": "sonar",
         "name": "Sonar",
@@ -356308,6 +356826,98 @@
       }
     }
   },
+  "quiverai": {
+    "id": "quiverai",
+    "name": "QuiverAI",
+    "api": "https://api.quiver.ai/v1",
+    "api_key_url": "https://docs.quiver.ai/developers/pricing",
+    "doc": "https://docs.quiver.ai/developers/pricing",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "arrow-2": {
+        "id": "arrow-2",
+        "name": "Arrow 2",
+        "cost": {
+          "input": 4,
+          "output": 20,
+          "cache_read": 0.4,
+          "cache_write": 5
+        },
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "arrow-2-telos": {
+        "id": "arrow-2-telos",
+        "name": "Arrow 2 Telos",
+        "cost": {
+          "input": 6,
+          "output": 30,
+          "cache_read": 0.6,
+          "cache_write": 7.5
+        },
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "arrow-2.5": {
+        "id": "arrow-2.5",
+        "name": "Arrow 2.5",
+        "cost": {
+          "input": 4,
+          "output": 20,
+          "cache_read": 0.4,
+          "cache_write": 5
+        },
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "arrow-2.5-telos": {
+        "id": "arrow-2.5-telos",
+        "name": "Arrow 2.5 Telos",
+        "cost": {
+          "input": 6,
+          "output": 30,
+          "cache_read": 0.6,
+          "cache_write": 7.5
+        },
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      }
+    }
+  },
   "qvac": {
     "id": "qvac",
     "name": "QVAC",
@@ -371979,6 +372589,78 @@
       "kimi-k3.1-pro": {
         "id": "kimi-k3.1-pro",
         "name": "Kimi K3.1 Pro"
+      }
+    }
+  },
+  "rubk": {
+    "id": "rubk",
+    "name": "Rubk",
+    "api": "https://rubk.ai/v1",
+    "api_key_url": "https://rubk.ai/docs",
+    "doc": "https://rubk.ai/docs",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "gemini-4-carbon": {
+        "id": "gemini-4-carbon",
+        "name": "Gemini 4 Carbon",
+        "type": "text",
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6-astra": {
+        "id": "gpt-6-astra",
+        "name": "GPT-6 Astra",
+        "type": "text",
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.2-astra": {
+        "id": "gpt-6.2-astra",
+        "name": "GPT-6.2 Astra",
+        "type": "text",
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.2-sol": {
+        "id": "gpt-6.2-sol",
+        "name": "GPT-6.2 Sol",
+        "type": "text",
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       }
     }
   },
@@ -442306,6 +442988,81 @@
     ],
     "models": {}
   },
+  "typesafe": {
+    "id": "typesafe",
+    "name": "TypeSafe AI",
+    "api": "https://api.typesafe.ai/v1",
+    "api_key_url": "https://docs.typesafe.ai/models",
+    "doc": "https://docs.typesafe.ai/models",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "jev-1.13.0": {
+        "id": "jev-1.13.0",
+        "name": "Jev 1.13.0",
+        "limit": {
+          "context": 65536
+        },
+        "cost": {
+          "input": 0.042,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "jev-1.14.0": {
+        "id": "jev-1.14.0",
+        "name": "Jev 1.14.0",
+        "limit": {
+          "context": 65536
+        },
+        "cost": {
+          "input": 0.042,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "jev-1.16.0": {
+        "id": "jev-1.16.0",
+        "name": "Jev 1.16.0",
+        "limit": {
+          "context": 65536
+        },
+        "cost": {
+          "input": 0.042,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "uberduck": {
     "id": "uberduck",
     "name": "Uberduck",
@@ -447177,6 +447934,46 @@
         "id": "embedding-query",
         "name": "Embedding Query",
         "type": "embedding"
+      },
+      "solar-decide": {
+        "id": "solar-decide",
+        "name": "Solar Decide",
+        "limit": {
+          "context": 524288
+        },
+        "cost": {
+          "input": 0.1,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "solar-decide-flash": {
+        "id": "solar-decide-flash",
+        "name": "Solar Decide Flash",
+        "limit": {
+          "context": 524288
+        },
+        "cost": {
+          "input": 0.1,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       },
       "solar-embedding-2-passage": {
         "id": "solar-embedding-2-passage",
@@ -464243,6 +465040,31 @@
       }
     }
   },
+  "voicefinder": {
+    "id": "voicefinder",
+    "name": "Voicefinder",
+    "api": "https://api.voicefinder.io/v1",
+    "api_key_url": "https://voicefinder.io/en/developers/docs",
+    "doc": "https://voicefinder.io/en/developers/docs",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "voyager-1": {
+        "id": "voyager-1",
+        "name": "Voyager 1",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      }
+    }
+  },
   "voicegain": {
     "id": "voicegain",
     "name": "Voicegain",
@@ -464456,6 +465278,27 @@
       "overlay"
     ],
     "models": {
+      "coze-2-2-turbo-261215": {
+        "id": "coze-2-2-turbo-261215",
+        "name": "Coze 2.2 Turbo 261215",
+        "limit": {
+          "context": 1048576,
+          "output": 262144
+        },
+        "type": "text",
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "deepseek-v4-1-flash-260910": {
         "id": "deepseek-v4-1-flash-260910",
         "name": "DeepSeek V4.1 Flash",

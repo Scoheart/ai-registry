@@ -1850,6 +1850,8 @@
       "Alibaba Cloud"
     ],
     "models": {
+      "wan2.6-t2v": {"name": "wan2.6 t2v", "type": "video", "modalities": {"input": ["text"], "output": ["video"]}},
+      "wan2.6-i2v-flash": {"name": "wan2.6 i2v Flash", "type": "video", "modalities": {"input": ["image", "text"], "output": ["video"]}},
       "wan2.6-image": {"name": "wan2.6 Image", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}},
       "wan2.6-t2i": {"name": "wan2.6 t2i", "type": "image", "modalities": {"input": ["text"], "output": ["image"]}},
       "wan2.6-i2v": {"name": "wan2.6 i2v", "type": "video", "modalities": {"input": ["image", "text"], "output": ["video"]}},
@@ -49031,6 +49033,7 @@
       "Volcengine Ark (火山方舟)"
     ],
     "models": {
+      "doubao-seed-world-1-0-preview-261215": {"name": "Doubao Seed World 1 0 Preview 261215", "type": "video", "modalities": {"input": ["text", "image"], "output": ["video"]}},
       "doubao-embedding-vision": {
         "name": "Doubao Embedding Vision",
         "type": "embedding"
@@ -97201,6 +97204,23 @@
     "homepage": "https://www.seeapi.com/",
     "doc": "https://www.seeapi.com/docs/getting-started/",
     "models": {
+      "nano-banana-3": {"name": "Nano Banana 3", "type": "image", "modalities": {"input": ["text"], "output": ["image"]}},
+      "seedream-5-5": {"name": "Seedream 5 5", "type": "image", "modalities": {"input": ["text"], "output": ["image"]}},
+      "kling-image-4-0": {"name": "Kling Image 4 0", "type": "image", "modalities": {"input": ["text"], "output": ["image"]}},
+      "nano-banana-pro": {"name": "Nano Banana Pro", "type": "image", "modalities": {"input": ["text"], "output": ["image"]}},
+      "minimax-h3-image": {"name": "Minimax h3 Image", "type": "image", "modalities": {"input": ["text"], "output": ["image"]}},
+      "flux-3-klein": {"name": "Flux 3 Klein", "type": "image", "modalities": {"input": ["text"], "output": ["image"]}},
+      "seedance-2-5": {"name": "Seedance 2 5", "type": "video", "modalities": {"input": ["text", "image"], "output": ["video"]}},
+      "kling-4-0": {"name": "Kling 4 0", "type": "video", "modalities": {"input": ["text", "image"], "output": ["video"]}},
+      "veo-3-1-lite": {"name": "Veo 3 1 Lite", "type": "video", "modalities": {"input": ["text", "image"], "output": ["video"]}},
+      "minimax-h3": {"name": "Minimax h3", "type": "video", "modalities": {"input": ["text", "image"], "output": ["video"]}},
+      "minimax-h3-max-turbo": {"name": "Minimax h3 Max Turbo", "type": "video", "modalities": {"input": ["text", "image"], "output": ["video"]}},
+      "magi-2": {"name": "Magi 2", "type": "video", "modalities": {"input": ["text", "image"], "output": ["video"]}},
+      "ai-music-m2": {"name": "AI Music m2", "type": "audio", "modalities": {"input": ["text"], "output": ["audio"]}},
+      "ai-music-m3": {"name": "AI Music m3", "type": "audio", "modalities": {"input": ["text"], "output": ["audio"]}},
+      "text-nsfw-filter": {"name": "Text NSFW Filter", "type": "decision", "modalities": {"input": ["text"], "output": ["text"]}},
+      "nsfw-filter": {"name": "NSFW Filter", "type": "decision", "modalities": {"input": ["image"], "output": ["text"]}},
+      "jev-1-14": {"name": "Jev 1 14", "type": "decision", "modalities": {"input": ["text", "image"], "output": ["text"]}},
       "z-image-turbo": {"name": "Z Image Turbo", "type": "image", "modalities": {"input": ["text"], "output": ["image"]}},
       "wan-2-7-image": {"name": "Wan 2 7 Image", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}},
       "nano-banana-2": {"name": "Nano Banana 2", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}},

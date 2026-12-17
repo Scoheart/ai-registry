@@ -18992,6 +18992,41 @@
       "fal-ai/kling-video/v3/pro/image-to-video": {
         "name": "Kling Video v3 Image to Video [Pro]",
         "type": "video"
+      },
+      "meta/muse-image-2": {
+        "name": "Muse Image 2",
+        "type": "image",
+        "modalities": {"input": ["text", "image"], "output": ["image"]}
+      },
+      "meta/muse-image-2/edit": {
+        "name": "Muse Image 2 Edit",
+        "type": "image",
+        "modalities": {"input": ["text", "image"], "output": ["image"]}
+      },
+      "meta/muse-video-2/text-to-video": {
+        "name": "Muse Video 2 Text to Video",
+        "type": "video",
+        "modalities": {"input": ["text"], "output": ["video", "audio"]}
+      },
+      "meta/muse-video-2/image-to-video": {
+        "name": "Muse Video 2 Image to Video",
+        "type": "video",
+        "modalities": {"input": ["text", "image"], "output": ["video", "audio"]}
+      },
+      "meta/muse-video-2/reference-to-video": {
+        "name": "Muse Video 2 Reference to Video",
+        "type": "video",
+        "modalities": {"input": ["text", "image", "audio"], "output": ["video", "audio"]}
+      },
+      "meta/muse-video-2/continue-video": {
+        "name": "Muse Video 2 Continue Video",
+        "type": "video",
+        "modalities": {"input": ["text", "video", "image", "audio"], "output": ["video", "audio"]}
+      },
+      "meta/muse-video-2/video-to-video": {
+        "name": "Muse Video 2 Video to Video",
+        "type": "video",
+        "modalities": {"input": ["text", "video", "image", "audio"], "output": ["video", "audio"]}
       }
     }
   },
@@ -32782,7 +32817,14 @@
       }
     ],
     "api_key_url": "https://platform.openai.com/api-keys",
-    "icon": "openai.svg"
+    "icon": "openai.svg",
+    "models": {
+      "gpt-6-cyber": {
+        "name": "GPT-6 Cyber",
+        "modalities": {"input": ["text", "image"], "output": ["text"]},
+        "cost": {"input": 20, "output": 100, "cache_read": 2, "cache_write": 25}
+      }
+    }
   },
   "opencode": {
     "_existing_only": true,
@@ -99852,6 +99894,509 @@
         },
         "limit": {
           "context": 32768
+        }
+      }
+    }
+  },
+  "routerplus": {
+    "id": "routerplus",
+    "name": "RouterPlus",
+    "api": "https://api.routerplus.com/v1",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.routerplus.com/v1",
+        "auth_required": true
+      },
+      {
+        "protocol": "anthropic",
+        "base_url": "https://api.routerplus.com",
+        "auth_required": true
+      }
+    ],
+    "homepage": "https://routerplus.com/",
+    "doc": "https://app.routerplus.com/docs/models",
+    "models": {
+      "claude-opus-5-5": {
+        "name": "Claude Opus 5.5 (RouterPlus)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 4,
+          "output": 20,
+          "cache_read": 0.2
+        }
+      },
+      "claude-sonnet-5-5": {
+        "name": "Claude Sonnet 5.5 (RouterPlus)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 2,
+          "output": 10,
+          "cache_read": 0.1
+        }
+      },
+      "claude-haiku-5-5": {
+        "name": "Claude Haiku 5.5 (RouterPlus)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 0.1,
+          "output": 0.5,
+          "cache_read": 0.01
+        }
+      },
+      "gpt-6.3-astra": {
+        "name": "GPT-6.3 Astra (RouterPlus)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1050000
+        },
+        "cost": {
+          "input": 8,
+          "output": 40,
+          "cache_read": 0.4
+        }
+      },
+      "gpt-6-luna": {
+        "name": "GPT-6 Luna (RouterPlus)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1050000
+        },
+        "cost": {
+          "input": 0.1,
+          "output": 0.5,
+          "cache_read": 0.01
+        }
+      },
+      "gpt-5.6-luna": {
+        "name": "GPT-5.6 Luna (RouterPlus)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1050000
+        },
+        "cost": {
+          "input": 0.2,
+          "output": 1.2,
+          "cache_read": 0.02
+        }
+      },
+      "deepseek/deepseek-v4.1-flash": {
+        "name": "DeepSeek V4.1 Flash (RouterPlus)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1050000
+        },
+        "cost": {
+          "input": 0.3,
+          "output": 1.2,
+          "cache_read": 0.006
+        }
+      },
+      "deepseek/deepseek-v4.1-flash-1214": {
+        "name": "DeepSeek V4.1 Flash 1214 (RouterPlus)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1050000
+        },
+        "cost": {
+          "input": 0.3,
+          "output": 1.2,
+          "cache_read": 0.006
+        }
+      },
+      "deepseek/deepseek-v4-pro": {
+        "name": "DeepSeek V4 Pro (RouterPlus)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1050000
+        },
+        "cost": {
+          "input": 1.6,
+          "output": 3.2,
+          "cache_read": 0.135
+        }
+      },
+      "z-ai/glm-5.3": {
+        "name": "GLM-5.3 (RouterPlus)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1050000
+        },
+        "cost": {
+          "input": 1.4,
+          "output": 4.4,
+          "cache_read": 0.06
+        }
+      },
+      "z-ai/glm-5.3-flash": {
+        "name": "GLM-5.3 Flash (RouterPlus)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1050000
+        },
+        "cost": {
+          "input": 0.15,
+          "output": 0.5,
+          "cache_read": 0.015
+        }
+      },
+      "qwen/qwen4-35b-a3b": {
+        "name": "Qwen4 35B A3B (RouterPlus)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1020000
+        },
+        "cost": {
+          "input": 0.048,
+          "output": 0.288,
+          "cache_read": 0.0024
+        }
+      },
+      "moonshotai/kimi-k3.1-pro": {
+        "name": "Kimi K3.1 Pro (RouterPlus)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1050000
+        },
+        "cost": {
+          "input": 2.5,
+          "output": 14,
+          "cache_read": 0.29
+        }
+      },
+      "openai/gpt-oss-120b": {
+        "name": "GPT-OSS 120B (RouterPlus)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 131000
+        },
+        "cost": {
+          "input": 0.037,
+          "output": 0.17
+        }
+      },
+      "openai/gpt-oss-20b": {
+        "name": "GPT-OSS 20B (RouterPlus)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 131000
+        },
+        "cost": {
+          "input": 0.03,
+          "output": 0.14
+        }
+      },
+      "minimax/minimax-m3.1-flash": {
+        "name": "MiniMax M3.1 Flash (RouterPlus)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 0.15,
+          "output": 0.6,
+          "cache_read": 0.015
+        }
+      },
+      "tencent/hy4": {
+        "name": "Hy4 (RouterPlus)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 0.417,
+          "output": 1.2505,
+          "cache_read": 0.021
+        }
+      },
+      "scaledown/extract-1": {
+        "name": "ScaleDown Extract 1 (RouterPlus)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 0.05,
+          "output": 0
+        }
+      },
+      "scaledown/summarize-1": {
+        "name": "ScaleDown Summarize 1 (RouterPlus)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 0.05,
+          "output": 0
+        }
+      },
+      "scaledown/toolcall-1": {
+        "name": "ScaleDown Toolcall 1 (RouterPlus)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 0.05,
+          "output": 0
+        }
+      },
+      "routerplus/decider-2b": {
+        "name": "RouterPlus Decider 2B",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 25600
+        },
+        "cost": {
+          "input": 0,
+          "output": 0
+        }
+      },
+      "routerplus/kev-4b": {
+        "name": "RouterPlus Kev 4B",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 8192
+        },
+        "cost": {
+          "input": 0,
+          "output": 0
+        }
+      }
+    }
+  },
+  "octen": {
+    "id": "octen",
+    "name": "Octen",
+    "api": "https://api.octen.ai",
+    "homepage": "https://octen.ai/",
+    "doc": "https://docs.octen.ai/capabilities/embedding",
+    "models": {
+      "octen-embedding-8b": {
+        "name": "Octen Embedding 8B",
+        "type": "embedding",
+        "cost": {
+          "input": 0.07,
+          "output": 0
+        }
+      },
+      "octen-embedding-4b": {
+        "name": "Octen Embedding 4B",
+        "type": "embedding",
+        "cost": {
+          "input": 0.04,
+          "output": 0
+        }
+      },
+      "octen-embedding-0.6b": {
+        "name": "Octen Embedding 0.6B",
+        "type": "embedding",
+        "cost": {
+          "input": 0.01,
+          "output": 0
+        }
+      },
+      "octen-vl-embedding": {
+        "name": "Octen VL Embedding",
+        "type": "embedding",
+        "cost": {
+          "input": 0.05,
+          "output": 0
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "octen-vl-embedding-large": {
+        "name": "Octen VL Embedding Large",
+        "type": "embedding",
+        "cost": {
+          "input": 0.1,
+          "output": 0
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
         }
       }
     }

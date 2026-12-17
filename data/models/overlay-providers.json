@@ -17597,7 +17597,13 @@
     "id": "ditto-audio",
     "name": "Ditto Audio",
     "api": "https://ditto.audio/v1",
-    "homepage": "https://ditto.audio/"
+    "doc": "https://ditto.audio/docs",
+    "homepage": "https://ditto.audio/",
+    "models": {
+      "kokoro": {"name": "kokoro", "type": "speech", "modalities": {"input": ["text"], "output": ["audio"]}},
+      "xtts": {"name": "xtts", "type": "speech", "modalities": {"input": ["text"], "output": ["audio"]}},
+      "pocket": {"name": "pocket", "type": "speech", "modalities": {"input": ["text"], "output": ["audio"]}}
+    }
   },
   "dolphin": {
     "id": "dolphin",
@@ -30196,7 +30202,12 @@
   "neuro-net": {
     "id": "neuro-net",
     "name": "Neuro.net",
-    "homepage": "https://neuro.net/"
+    "doc": "https://speech.neuro.net/",
+    "homepage": "https://neuro.net/",
+    "models": {
+      "neuro_tts_v2": {"name": "neuro_tts_v2", "type": "speech", "modalities": {"input": ["text"], "output": ["audio"]}},
+      "neuro_asr_v2": {"name": "neuro_asr_v2", "type": "transcription", "modalities": {"input": ["audio"], "output": ["text"]}}
+    }
   },
   "neuroapi": {
     "id": "neuroapi",
@@ -53164,7 +53175,12 @@
       }
     ],
     "doc": "https://www.mytok.cc/documentation",
-    "homepage": "https://excelscale.com/"
+    "homepage": "https://excelscale.com/",
+    "models": {
+      "gpt-4o": {"name": "gpt-4o", "modalities": {"input": ["text", "image"], "output": ["text"]}},
+      "gpt-image-1": {"name": "gpt-image-1", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}},
+      "qwen-audio-3.0-tts-flash": {"name": "qwen-audio-3.0-tts-flash", "type": "speech", "modalities": {"input": ["text"], "output": ["audio"]}}
+    }
   },
   "bridge-wekoya": {
     "id": "bridge-wekoya",

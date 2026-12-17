@@ -463,6 +463,102 @@
     "aliases": [
       "agnes-ai"
     ]
+,
+    "models": {
+      "agnes-2.5-pro": {
+        "id": "agnes-2.5-pro",
+        "name": "Agnes 2.5 Pro",
+        "limit": {
+          "context": 1000000,
+          "output": 65536
+        },
+        "cost": {
+          "input": 0.45,
+          "output": 0.9,
+          "cache_read": 0.045
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+          "text",
+          "image"
+          ],
+          "output": [
+          "text"
+          ]
+        }
+      },
+      "agnes-2.5-pro-beta": {
+        "id": "agnes-2.5-pro-beta",
+        "name": "Agnes 2.5 Pro Beta",
+        "limit": {
+          "context": 1000000,
+          "output": 65536
+        },
+        "cost": {
+          "input": 0.1,
+          "output": 0.3,
+          "cache_read": 0.01
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+          "text",
+          "image"
+          ],
+          "output": [
+          "text"
+          ]
+        }
+      },
+      "agnes-2.5-pro-theta": {
+        "id": "agnes-2.5-pro-theta",
+        "name": "Agnes 2.5 Pro Theta",
+        "cost": {
+          "input": 0.1,
+          "output": 0.3,
+          "cache_read": 0.01
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+          "text",
+          "image"
+          ],
+          "output": [
+          "text"
+          ]
+        }
+      },
+      "agnes-3.0-pro": {
+        "id": "agnes-3.0-pro",
+        "name": "Agnes 3.0 Pro",
+        "limit": {
+          "context": 1000000,
+          "output": 256000
+        },
+        "cost": {
+          "input": 0.1,
+          "output": 0.3,
+          "cache_read": 0.01
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+          "text",
+          "image",
+          "video"
+          ],
+          "output": [
+          "text"
+          ]
+        }
+      }
+    }
   },
   "agnes-ai-cn": {
     "id": "agnes-ai-cn",
@@ -491,7 +587,47 @@
     "api_key_url": "https://platform.agnes-ai.cn/",
     "doc": "https://wiki.agnes-ai.cn/zh-Hans/docs/quickstart",
     "icon": "agnes-ai.png",
-    "models": {}
+    "models": {
+      "agnes-2.5-pro": {
+        "id": "agnes-2.5-pro",
+        "name": "Agnes 2.5 Pro",
+        "limit": {
+          "context": 1000000,
+          "output": 65536
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+          "text",
+          "image"
+          ],
+          "output": [
+          "text"
+          ]
+        }
+      },
+      "agnes-3.0-flash": {
+        "id": "agnes-3.0-flash",
+        "name": "Agnes 3.0 Flash",
+        "limit": {
+          "context": 512000,
+          "output": 65536
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+          "text",
+          "image",
+          "video"
+          ],
+          "output": [
+          "text"
+          ]
+        }
+      }
+    }
   },
   "ai-cc": {
     "id": "ai-cc",

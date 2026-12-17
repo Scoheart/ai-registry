@@ -72156,10 +72156,338 @@
   "cleanlab": {
     "id": "cleanlab",
     "name": "Cleanlab",
+    "api": "https://api.cleanlab.ai/api/v1/openai_trustworthy_llm",
+    "api_key_url": "https://help.cleanlab.ai/tlm/tutorials/tlm_chat_completion/",
+    "doc": "https://help.cleanlab.ai/tlm/tutorials/tlm_chat_completion/",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "claude-3-haiku": {
+        "id": "claude-3-haiku",
+        "name": "claude-3-haiku",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-3.5-haiku": {
+        "id": "claude-3.5-haiku",
+        "name": "claude-3.5-haiku",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-3.5-sonnet": {
+        "id": "claude-3.5-sonnet",
+        "name": "claude-3.5-sonnet",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-3.5-sonnet-v2": {
+        "id": "claude-3.5-sonnet-v2",
+        "name": "claude-3.5-sonnet-v2",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-3.7-sonnet": {
+        "id": "claude-3.7-sonnet",
+        "name": "claude-3.7-sonnet",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-opus-4-0": {
+        "id": "claude-opus-4-0",
+        "name": "claude-opus-4-0",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-sonnet-4-0": {
+        "id": "claude-sonnet-4-0",
+        "name": "claude-sonnet-4-0",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-3.5-turbo-16k": {
+        "id": "gpt-3.5-turbo-16k",
+        "name": "gpt-3.5-turbo-16k",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-4": {
+        "id": "gpt-4",
+        "name": "gpt-4",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-4.1": {
+        "id": "gpt-4.1",
+        "name": "gpt-4.1",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-4.1-mini": {
+        "id": "gpt-4.1-mini",
+        "name": "gpt-4.1-mini",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-4.1-nano": {
+        "id": "gpt-4.1-nano",
+        "name": "gpt-4.1-nano",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-4.5-preview": {
+        "id": "gpt-4.5-preview",
+        "name": "gpt-4.5-preview",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-4o": {
+        "id": "gpt-4o",
+        "name": "gpt-4o",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-4o-mini": {
+        "id": "gpt-4o-mini",
+        "name": "gpt-4o-mini",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5": {
+        "id": "gpt-5",
+        "name": "gpt-5",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5-mini": {
+        "id": "gpt-5-mini",
+        "name": "gpt-5-mini",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5-nano": {
+        "id": "gpt-5-nano",
+        "name": "gpt-5-nano",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.1": {
+        "id": "gpt-5.1",
+        "name": "gpt-5.1",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "nova-lite": {
+        "id": "nova-lite",
+        "name": "nova-lite",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "nova-micro": {
+        "id": "nova-micro",
+        "name": "nova-micro",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "nova-pro": {
+        "id": "nova-pro",
+        "name": "nova-pro",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "o1": {
+        "id": "o1",
+        "name": "o1",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "o1-mini": {
+        "id": "o1-mini",
+        "name": "o1-mini",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "o3": {
+        "id": "o3",
+        "name": "o3",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "o3-mini": {
+        "id": "o3-mini",
+        "name": "o3-mini",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "o4-mini": {
+        "id": "o4-mini",
+        "name": "o4-mini",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   },
   "cline-pass": {
     "id": "cline-pass",
@@ -98093,7 +98421,84 @@
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "CosyVoice-300M": {
+        "id": "CosyVoice-300M",
+        "name": "CosyVoice-300M",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "QwQ-32B": {
+        "id": "QwQ-32B",
+        "name": "QwQ-32B",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "Qwen2-0.5B-Instruct": {
+        "id": "Qwen2-0.5B-Instruct",
+        "name": "Qwen2-0.5B-Instruct",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "SenseVoiceSmall": {
+        "id": "SenseVoiceSmall",
+        "name": "SenseVoiceSmall",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "bce-embedding-base_v1": {
+        "id": "bce-embedding-base_v1",
+        "name": "bce-embedding-base_v1",
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "bce-reranker-base_v1": {
+        "id": "bce-reranker-base_v1",
+        "name": "bce-reranker-base_v1",
+        "type": "reranking",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   },
   "cortecs": {
     "id": "cortecs",
@@ -210735,10 +211140,126 @@
     "id": "krutrim-ai-studio",
     "name": "Krutrim Cloud AI Studio",
     "api": "https://cloud.olakrutrim.com/v1",
+    "api_key_url": "https://docs.cloud.olakrutrim.com/basics/ai-studio/model-catalogue.md",
+    "doc": "https://docs.cloud.olakrutrim.com/basics/ai-studio/model-catalogue.md",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "GLM-5.3-Flash": {
+        "id": "GLM-5.3-Flash",
+        "name": "GLM-5.3-Flash",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "Qwen3.5-9B": {
+        "id": "Qwen3.5-9B",
+        "name": "Qwen3.5-9B",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "Qwen3.6-35B-A3B": {
+        "id": "Qwen3.6-35B-A3B",
+        "name": "Qwen3.6-35B-A3B",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemma-4-26B-A4B-it": {
+        "id": "gemma-4-26B-A4B-it",
+        "name": "Gemma 4 26B A4B IT",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemma-4-31b-it": {
+        "id": "gemma-4-31b-it",
+        "name": "Gemma 4 31B IT",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemma-4-E4B-it": {
+        "id": "gemma-4-E4B-it",
+        "name": "Gemma 4 E4B IT",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-oss-120b": {
+        "id": "gpt-oss-120b",
+        "name": "gpt-oss-120b",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-oss-20b": {
+        "id": "gpt-oss-20b",
+        "name": "gpt-oss-20b",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "krutrim-1": {
+        "id": "krutrim-1",
+        "name": "Krutrim-1",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   },
   "kuae-cloud-coding-plan": {
     "id": "kuae-cloud-coding-plan",
@@ -212767,11 +213288,130 @@
   "lesan": {
     "id": "lesan",
     "name": "Lesan",
-    "api": "https://asr.lesan.ai/v1/transcriptions",
+    "api": "https://asr.lesan.ai/v1",
+    "api_key_url": "https://docs.lesan.ai/guides/asr",
+    "doc": "https://docs.lesan.ai/guides/asr",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "beta-am-v1": {
+        "id": "beta-am-v1",
+        "name": "beta-am-v1",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "beta-om-v1": {
+        "id": "beta-om-v1",
+        "name": "beta-om-v1",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "beta-ti-v1": {
+        "id": "beta-ti-v1",
+        "name": "beta-ti-v1",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "small-am-v1": {
+        "id": "small-am-v1",
+        "name": "small-am-v1",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "small-am-v2": {
+        "id": "small-am-v2",
+        "name": "small-am-v2",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "small-om-v1": {
+        "id": "small-om-v1",
+        "name": "small-om-v1",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "small-so-v1": {
+        "id": "small-so-v1",
+        "name": "small-so-v1",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "small-ti-dialect-v1": {
+        "id": "small-ti-dialect-v1",
+        "name": "small-ti-dialect-v1",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "small-ti-v1": {
+        "id": "small-ti-v1",
+        "name": "small-ti-v1",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   },
   "lessstrict": {
     "id": "lessstrict",
@@ -213467,11 +214107,27 @@
   "listenai": {
     "id": "listenai",
     "name": "ListenAI / إسمع",
-    "api": "https://listenai.studio/v1/text-to-speech/voice_212",
+    "api": "https://listenai.studio/v1",
+    "api_key_url": "https://listenai.studio/en/developers",
+    "doc": "https://listenai.studio/en/developers",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "listen_tts_premium_v1": {
+        "id": "listen_tts_premium_v1",
+        "name": "Listen TTS Premium v1",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      }
+    }
   },
   "listnr": {
     "id": "listnr",
@@ -237747,12 +238403,26 @@
   "magalu-cloud-ai-hub": {
     "id": "magalu-cloud-ai-hub",
     "name": "Magalu Cloud AI Hub",
-    "api_key_url": "https://docs.magalu.cloud/docs/ai-hub/prices",
-    "doc": "https://docs.magalu.cloud/docs/ai-hub/prices",
+    "api": "https://api.inferencia.llm.mglu.io/v1",
+    "api_key_url": "https://docs.magalu.cloud/docs/ai-hub/models",
+    "doc": "https://docs.magalu.cloud/docs/ai-hub/models",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "llama-3.1-8b-instruct": {
+        "id": "llama-3.1-8b-instruct",
+        "name": "Llama 3.1 8B Instruct",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   },
   "magic-hour": {
     "id": "magic-hour",
@@ -252765,10 +253435,53 @@
   "mihu": {
     "id": "mihu",
     "name": "Mihu AI",
+    "api": "https://stt.eu.mihu.ai/v1",
+    "api_key_url": "https://developers.mihu.ai/stt/introduction",
+    "doc": "https://developers.mihu.ai/stt/introduction",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "mihu-ses-v1": {
+        "id": "mihu-ses-v1",
+        "name": "Mihu Ses v1",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "umay": {
+        "id": "umay",
+        "name": "Umay",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "umay-stream": {
+        "id": "umay-stream",
+        "name": "Umay Stream",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   },
   "mindee": {
     "id": "mindee",
@@ -266931,10 +267644,48 @@
   "nace": {
     "id": "nace",
     "name": "Nace",
+    "api": "https://console.nace.ai/v1",
+    "api_key_url": "https://console.nace.ai/docs/drex/reference/pricing",
+    "doc": "https://console.nace.ai/docs/drex/reference/pricing",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "drex-latest": {
+        "id": "drex-latest",
+        "name": "Drex Latest",
+        "cost": {
+          "input": 0.04,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "drex-max-v2": {
+        "id": "drex-max-v2",
+        "name": "Drex Max v2",
+        "cost": {
+          "input": 0.04,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   },
   "nagaac": {
     "id": "nagaac",
@@ -288264,13 +289015,52 @@
   "neuronai-uz": {
     "id": "neuronai-uz",
     "name": "NeuronAI",
-    "api": "https://my.neuronai.uz/api/v1/tts/synthesize",
+    "api": "https://my.neuronai.uz/api/v1",
     "api_key_url": "https://neuronai.uz/en/api/",
     "doc": "https://neuronai.uz/en/api/",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "bge-m3": {
+        "id": "bge-m3",
+        "name": "BGE-M3",
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "bge-reranker-v2-m3": {
+        "id": "bge-reranker-v2-m3",
+        "name": "BGE Reranker v2 M3",
+        "type": "reranking",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemma-4-26b-a4b": {
+        "id": "gemma-4-26b-a4b",
+        "name": "Gemma 4 26B A4B",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   },
   "neurosnap": {
     "id": "neurosnap",
@@ -292606,7 +293396,45 @@
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "kayra-v1": {
+        "id": "kayra-v1",
+        "name": "Kayra v1",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "llama-3-erato-v1": {
+        "id": "llama-3-erato-v1",
+        "name": "Llama 3 Erato v1",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "nai-diffusion-3": {
+        "id": "nai-diffusion-3",
+        "name": "NAI Diffusion 3",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      }
+    }
   },
   "novita-ai": {
     "id": "novita-ai",
@@ -369104,10 +369932,40 @@
   "sarj": {
     "id": "sarj",
     "name": "Sarj.ai",
+    "api": "https://sarj-omni-tts.sarj.ai",
+    "api_key_url": "https://platform-docs.sarj.ai/",
+    "doc": "https://platform-docs.sarj.ai/",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "sarj-stt-v2": {
+        "id": "sarj-stt-v2",
+        "name": "Sarj STT v2",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "sarj-tts": {
+        "id": "sarj-tts",
+        "name": "Sarj TTS",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      }
+    }
   },
   "sarvam": {
     "id": "sarvam",
@@ -382082,11 +382940,105 @@
   "shunya": {
     "id": "shunya",
     "name": "Shunya Labs",
-    "api": "https://asrv2prod.shunyalabs.ai/v1/audio/transcriptions",
+    "api": "https://asrv2prod.shunyalabs.ai/v1",
+    "api_key_url": "https://www.shunyalabs.ai/docs/horizon/models",
+    "doc": "https://www.shunyalabs.ai/docs/horizon/models",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "horizon-codeswitch": {
+        "id": "horizon-codeswitch",
+        "name": "Horizon Codeswitch",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "horizon-indic": {
+        "id": "horizon-indic",
+        "name": "Horizon Indic",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "horizon-medical": {
+        "id": "horizon-medical",
+        "name": "Horizon Medical",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "horizon-universal": {
+        "id": "horizon-universal",
+        "name": "Horizon Universal",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "radiance-indic": {
+        "id": "radiance-indic",
+        "name": "Radiance Indic",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "radiance-oriental": {
+        "id": "radiance-oriental",
+        "name": "Radiance Oriental",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "radiance-universal": {
+        "id": "radiance-universal",
+        "name": "Radiance Universal",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      }
+    }
   },
   "sideren": {
     "id": "sideren",
@@ -385068,10 +386020,38 @@
   "silma": {
     "id": "silma",
     "name": "SILMA AI",
+    "api": "https://api.silma.ai/tts/v2",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "silma-tts-v2-ksa": {
+        "id": "silma-tts-v2-ksa",
+        "name": "SILMA TTS v2 KSA",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "silma-tts-v2-msa": {
+        "id": "silma-tts-v2-msa",
+        "name": "SILMA TTS v2 MSA",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      }
+    }
   },
   "simli": {
     "id": "simli",
@@ -421305,10 +422285,27 @@
   "timeweb-ai-gateway": {
     "id": "timeweb-ai-gateway",
     "name": "Timeweb Cloud AI Gateway",
+    "api": "https://api.timeweb.ai/v1",
+    "api_key_url": "https://timeweb.cloud/docs/ai-gateway/manage",
+    "doc": "https://timeweb.cloud/docs/ai-gateway/manage",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "openai/text-embedding-3-large": {
+        "id": "openai/text-embedding-3-large",
+        "name": "OpenAI Text Embedding 3 Large",
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   },
   "tinfoil": {
     "id": "tinfoil",

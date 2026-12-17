@@ -19239,7 +19239,9 @@
     "api_key_url": "https://platform.flock.io/",
     "doc": "https://docs.flock.io/flock-products/api-platform/api-endpoint",
     "icon": "flock.png",
-    "models": {}
+    "models": {
+      "qwen3-30b-a3b-instruct-2507": {"name":"Qwen3 30B A3B Instruct 2507","modalities":{"input":["text"],"output":["text"]}}
+    }
   },
   "flonno": {
     "id": "flonno",
@@ -19319,8 +19321,15 @@
   "fotor-ai-apis": {
     "id": "fotor-ai-apis",
     "name": "Fotor AI APIs",
+    "api": "https://api-b.fotor.com",
     "homepage": "https://developers.fotor.com/",
-    "doc": "https://developers.fotor.com/"
+    "doc": "https://developers.fotor.com/",
+    "models": {
+      "qwen": {"name":"qwen","type":"image","modalities":{"input":["text"],"output":["image"]}},
+      "seedream-4-0-250828": {"name":"seedream-4-0-250828","type":"image","modalities":{"input":["text"],"output":["image"]}},
+      "gemini-2.5-flash-image": {"name":"gemini-2.5-flash-image","type":"image","modalities":{"input":["text"],"output":["image"]}},
+      "gemini-3-pro-image-preview": {"name":"gemini-3-pro-image-preview","type":"image","modalities":{"input":["text"],"output":["image"]}}
+    }
   },
   "fpt": {
     "id": "fpt",
@@ -20658,8 +20667,12 @@
   "gooseai": {
     "id": "gooseai",
     "name": "GooseAI",
+    "doc": "https://www.goose.ai/docs/api/completions",
     "api": "https://api.goose.ai/v1",
-    "homepage": "https://goose.ai/pricing"
+    "homepage": "https://goose.ai/pricing",
+    "models": {
+      "gpt-neo-20b": {"name":"GPT-Neo 20B","modalities":{"input":["text"],"output":["text"]}}
+    }
   },
   "goto": {
     "id": "goto",
@@ -28709,7 +28722,15 @@
   "move-ai": {
     "id": "move-ai",
     "name": "Move AI",
-    "homepage": "https://www.move.ai/"
+    "doc": "https://developers.move.ai/docs/models/",
+    "api": "https://api.move.ai/ugc/graphql",
+    "homepage": "https://www.move.ai/",
+    "models": {
+      "s1": {"name":"S1","type":"3d","modalities":{"input":["video"],"output":["video"]}},
+      "s2": {"name":"S2","type":"3d","modalities":{"input":["video"],"output":["video"]}},
+      "m1": {"name":"M1","type":"3d","modalities":{"input":["video"],"output":["video"]}},
+      "m2": {"name":"M2","type":"3d","modalities":{"input":["video"],"output":["video"]}}
+    }
   },
   "mtuo": {
     "id": "mtuo",
@@ -29952,13 +29973,81 @@
   "neural4d": {
     "id": "neural4d",
     "name": "DreamTech / Neural4D",
-    "homepage": "https://www.neural4d.com/"
+    "doc": "https://www.neural4d.com/how-tos/how-to-integrate-neural4d-api-into-custom-workflows",
+    "api": "https://alb.neural4d.com:3000/api",
+    "homepage": "https://www.neural4d.com/",
+    "models": {
+      "image-2": {"name":"image-2","type":"image","modalities":{"input":["text"],"output":["image"]}}
+    }
   },
   "neuraldeep": {
     "id": "neuraldeep",
     "name": "neuraldeep.ru",
-    "api": "https://api.neuraldeep.ru/v1",
-    "homepage": "https://neuraldeep.ru"
+    "doc": "https://neuraldeep.tech/docs",
+    "api": "https://api.neuraldeep.tech/v1",
+    "homepage": "https://neuraldeep.ru",
+    "models": {
+      "gemini-4-neon": {"name":"gemini-4-neon","modalities":{"input":["text"],"output":["text"]}},
+      "gemini-4-hydrogen": {"name":"gemini-4-hydrogen","modalities":{"input":["text"],"output":["text"]}},
+      "gemini-4-argon": {"name":"gemini-4-argon","modalities":{"input":["text"],"output":["text"]}},
+      "gemini-4-carbon": {"name":"gemini-4-carbon","modalities":{"input":["text"],"output":["text"]}},
+      "claude-fable-5.2": {"name":"claude-fable-5.2","modalities":{"input":["text"],"output":["text"]}},
+      "claude-sonnet-5.5": {"name":"claude-sonnet-5.5","modalities":{"input":["text"],"output":["text"]}},
+      "claude-opus-5.5": {"name":"claude-opus-5.5","modalities":{"input":["text"],"output":["text"]}},
+      "claude-haiku-5.5": {"name":"claude-haiku-5.5","modalities":{"input":["text"],"output":["text"]}},
+      "gpt-oss-120b": {"name":"gpt-oss-120b","modalities":{"input":["text"],"output":["text"]}},
+      "gpt-oss-20b": {"name":"gpt-oss-20b","modalities":{"input":["text"],"output":["text"]}},
+      "qwen3.8-27b": {"name":"qwen3.8-27b","modalities":{"input":["text"],"output":["text"]}},
+      "qwen3.8-27b-noreason": {"name":"qwen3.8-27b-noreason","modalities":{"input":["text"],"output":["text"]}},
+      "qwen4-35b-a3b": {"name":"qwen4-35b-a3b","modalities":{"input":["text"],"output":["text"]}},
+      "qwen4-35b-a3b-noreason": {"name":"qwen4-35b-a3b-noreason","modalities":{"input":["text"],"output":["text"]}},
+      "qwen3.8-flash-next-ru": {"name":"qwen3.8-flash-next-ru","modalities":{"input":["text"],"output":["text"]}},
+      "qwen3.8-flash-next-ru-noreason": {"name":"qwen3.8-flash-next-ru-noreason","modalities":{"input":["text"],"output":["text"]}},
+      "gemma-4-31b": {"name":"gemma-4-31b","modalities":{"input":["text"],"output":["text"]}},
+      "gemma-4-31b-noreason": {"name":"gemma-4-31b-noreason","modalities":{"input":["text"],"output":["text"]}},
+      "kimi-k2.6": {"name":"kimi-k2.6","modalities":{"input":["text"],"output":["text"]}},
+      "glm-5.2": {"name":"glm-5.2","modalities":{"input":["text"],"output":["text"]}},
+      "glm-5.3": {"name":"glm-5.3","modalities":{"input":["text"],"output":["text"]}},
+      "glm-5.4": {"name":"glm-5.4","modalities":{"input":["text"],"output":["text"]}},
+      "glm-5.3-flash": {"name":"glm-5.3-flash","modalities":{"input":["text"],"output":["text"]}},
+      "glm-5.3-flashx": {"name":"glm-5.3-flashx","modalities":{"input":["text"],"output":["text"]}},
+      "qwen3.7-flash": {"name":"qwen3.7-flash","modalities":{"input":["text"],"output":["text"]}},
+      "qwen3.8-flash": {"name":"qwen3.8-flash","modalities":{"input":["text"],"output":["text"]}},
+      "deepseek-v4-pro": {"name":"deepseek-v4-pro","modalities":{"input":["text"],"output":["text"]}},
+      "deepseek-v4-flash": {"name":"deepseek-v4-flash","modalities":{"input":["text"],"output":["text"]}},
+      "deepseek-v4.1-flash": {"name":"deepseek-v4.1-flash","modalities":{"input":["text"],"output":["text"]}},
+      "deepseek-v4-flash-vision-exp": {"name":"deepseek-v4-flash-vision-exp","modalities":{"input":["text"],"output":["text"]}},
+      "deepseek-v4-flash-b24": {"name":"deepseek-v4-flash-b24","modalities":{"input":["text"],"output":["text"]}},
+      "gemma-b24": {"name":"gemma-b24","modalities":{"input":["text"],"output":["text"]}},
+      "minimax-m2.5": {"name":"minimax-m2.5","modalities":{"input":["text"],"output":["text"]}},
+      "qwen3.7-plus": {"name":"qwen3.7-plus","modalities":{"input":["text"],"output":["text"]}},
+      "kimi-k2.7-code": {"name":"kimi-k2.7-code","modalities":{"input":["text"],"output":["text"]}},
+      "kimi-k3": {"name":"kimi-k3","modalities":{"input":["text"],"output":["text"]}},
+      "kimi-k3.1-pro": {"name":"kimi-k3.1-pro","modalities":{"input":["text"],"output":["text"]}},
+      "qwen4-unlim": {"name":"qwen4-unlim","modalities":{"input":["text"],"output":["text"]}},
+      "qwen4-unlim-noreason": {"name":"qwen4-unlim-noreason","modalities":{"input":["text"],"output":["text"]}},
+      "qwen4-unlim-xl": {"name":"qwen4-unlim-xl","modalities":{"input":["text"],"output":["text"]}},
+      "qwen4-unlim-xl-noreason": {"name":"qwen4-unlim-xl-noreason","modalities":{"input":["text"],"output":["text"]}},
+      "e5-large": {"name":"e5-large","type":"embedding","modalities":{"input":["text"],"output":["text"]}},
+      "bge-m3": {"name":"bge-m3","type":"embedding","modalities":{"input":["text"],"output":["text"]}},
+      "frida": {"name":"frida","type":"embedding","modalities":{"input":["text"],"output":["text"]}},
+      "jina-embeddings-v4": {"name":"jina-embeddings-v4","type":"embedding","modalities":{"input":["text"],"output":["text"]}},
+      "qwen3-embedding-4b": {"name":"qwen3-embedding-4b","type":"embedding","modalities":{"input":["text"],"output":["text"]}},
+      "giga-embeddings": {"name":"giga-embeddings","type":"embedding","modalities":{"input":["text"],"output":["text"]}},
+      "qwen3-embedding-8b": {"name":"qwen3-embedding-8b","type":"embedding","modalities":{"input":["text"],"output":["text"]}},
+      "qwen3-reranker-8b": {"name":"qwen3-reranker-8b","type":"reranking","modalities":{"input":["text"],"output":["text"]}},
+      "bge-reranker": {"name":"bge-reranker","type":"reranking","modalities":{"input":["text"],"output":["text"]}},
+      "frida-decisions": {"name":"frida-decisions","type":"reranking","modalities":{"input":["text"],"output":["text"]}},
+      "clef-flash": {"name":"clef-flash","type":"reranking","modalities":{"input":["text"],"output":["text"]}},
+      "whisper-1": {"name":"whisper-1","type":"transcription","modalities":{"input":["audio"],"output":["text"]}},
+      "whisper-podlodka-turbo": {"name":"whisper-podlodka-turbo","type":"transcription","modalities":{"input":["audio"],"output":["text"]}},
+      "gigaam-v3": {"name":"gigaam-v3","type":"transcription","modalities":{"input":["audio"],"output":["text"]}},
+      "nemotron-3-diarization": {"name":"nemotron-3-diarization","type":"transcription","modalities":{"input":["audio"],"output":["text"]}},
+      "qwen3-tts": {"name":"qwen3-tts","type":"speech","modalities":{"input":["text"],"output":["audio"]}},
+      "espeech-tts": {"name":"espeech-tts","type":"speech","modalities":{"input":["text"],"output":["audio"]}},
+      "Lyria-3-Pro": {"name":"Lyria-3-Pro","type":"audio","modalities":{"input":["text"],"output":["audio"]}},
+      "Qwen-Image-2.1": {"name":"Qwen-Image-2.1","type":"image","modalities":{"input":["text"],"output":["image"]}}
+    }
   },
   "neuralgate": {
     "id": "neuralgate",
@@ -35546,7 +35635,17 @@
   "respeecher": {
     "id": "respeecher",
     "name": "Respeecher",
-    "homepage": "https://www.respeecher.com/api"
+    "doc": "https://space.respeecher.com/docs/quickstart",
+    "api": "https://api.respeecher.com/v1",
+    "homepage": "https://www.respeecher.com/api",
+    "models": {
+      "en-rt": {"name":"en-rt","type":"speech","modalities":{"input":["text"],"output":["audio"]}},
+      "ua-rt": {"name":"ua-rt","type":"speech","modalities":{"input":["text"],"output":["audio"]}},
+      "sv-rt": {"name":"sv-rt","type":"speech","modalities":{"input":["text"],"output":["audio"]}},
+      "de-rt": {"name":"de-rt","type":"speech","modalities":{"input":["text"],"output":["audio"]}},
+      "pt-br-rt": {"name":"pt-br-rt","type":"speech","modalities":{"input":["text"],"output":["audio"]}},
+      "ar-rt": {"name":"ar-rt","type":"speech","modalities":{"input":["text"],"output":["audio"]}}
+    }
   },
   "retell-ai": {
     "id": "retell-ai",

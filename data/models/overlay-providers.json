@@ -16843,9 +16843,12 @@
   "daglo": {
     "id": "daglo",
     "name": "ActionPower / Daglo",
-    "api": "https://apis.daglo.ai/stt/v1/async/transcripts",
+    "api": "https://apis.daglo.ai",
     "homepage": "https://developers.daglo.ai",
-    "doc": "https://developers.daglo.ai"
+    "doc": "https://developers.daglo.ai/guide/en/Language-chat-completion.html",
+    "models": {
+      "elli": {"name": "Elli", "modalities": {"input": ["text"], "output": ["text"]}}
+    }
   },
   "dahl-inference": {
     "id": "dahl-inference",
@@ -17414,8 +17417,16 @@
   "did": {
     "id": "did",
     "name": "D-ID",
+    "api": "https://api.d-id.com",
     "homepage": "https://docs.d-id.com/",
-    "doc": "https://docs.d-id.com/"
+    "doc": "https://docs.d-id.com/docs/llms-overview",
+    "models": {
+      "gpt-4o-global": {"name": "GPT-4o Global", "modalities": {"input": ["text"], "output": ["text"]}},
+      "gpt-4o-mini": {"name": "GPT-4o Mini", "modalities": {"input": ["text"], "output": ["text"]}},
+      "gpt-4.1": {"name": "GPT-4.1", "modalities": {"input": ["text"], "output": ["text"]}},
+      "gpt-4.1-mini": {"name": "GPT-4.1 Mini", "modalities": {"input": ["text"], "output": ["text"]}},
+      "gpt-4.1-nano": {"name": "GPT-4.1 Nano", "modalities": {"input": ["text"], "output": ["text"]}}
+    }
   },
   "digitalocean": {
     "_existing_only": true,
@@ -17486,7 +17497,9 @@
     "api_key_url": "https://app.dphn.ai/",
     "doc": "https://dphn.ai/docs/dphn-api/",
     "icon": "dolphin.png",
-    "models": {}
+    "models": {
+      "deepseek-ai/DeepSeek-V4.1-Flash": {"name": "DeepSeek-V4.1-Flash", "modalities": {"input": ["text"], "output": ["text"]}, "limit": {"context": 1048576}, "cost": {"input": 0.01, "output": 0.07}}
+    }
   },
   "domoai-enterprise-api": {
     "id": "domoai-enterprise-api",
@@ -19272,10 +19285,52 @@
   },
   "fpt": {
     "id": "fpt",
-    "name": "FPT.AI",
-    "api": "https://api.fpt.ai/hmi/tts/v5",
-    "homepage": "https://docs.fpt.ai/docs/en/speech/api/text-to-speech/",
-    "doc": "https://docs.fpt.ai/docs/en/speech/api/text-to-speech/"
+    "name": "FPT.AI / FPT Token Factory",
+    "api": "https://token-api.fpt.ai/v1",
+    "homepage": "https://factory.fpt.ai/fpt-token-factory",
+    "doc": "https://factory.fpt.ai/models",
+    "models": {
+      "DeepSeek-V4.1-Flash-1214": {"name": "DeepSeek-V4.1-Flash-1214", "modalities": {"input": ["text", "image"], "output": ["text"]}, "limit": {"context": 1000000}, "cost": {"input": 0.28, "output": 1.2, "cache_read": 0.003}},
+      "DeepSeek-V4.1-Flash": {"name": "DeepSeek-V4.1-Flash", "modalities": {"input": ["text", "image"], "output": ["text"]}, "limit": {"context": 1000000}, "cost": {"input": 0.28, "output": 1.2, "cache_read": 0.003}},
+      "VN:DeepSeek-V4.1-Flash": {"name": "VN:DeepSeek-V4.1-Flash", "modalities": {"input": ["text", "image"], "output": ["text"]}, "limit": {"context": 1000000}, "cost": {"input": 0.28, "output": 1.2, "cache_read": 0.003}},
+      "Alibaba:Qwen3.7-Text-Embedding": {"name": "Alibaba:Qwen3.7-Text-Embedding", "type": "embedding", "modalities": {"input": ["text"], "output": ["text"]}, "limit": {"context": 131100}, "cost": {"input": 0.07, "output": 0}},
+      "Azure:grok-4.7": {"name": "Azure:grok-4.7", "modalities": {"input": ["text", "image"], "output": ["text"]}, "limit": {"context": 500000}, "cost": {"input": 4, "output": 12, "cache_read": 1}},
+      "Alibaba:Kimi-K3.1-Pro": {"name": "Alibaba:Kimi-K3.1-Pro", "modalities": {"input": ["text", "image"], "output": ["text"]}, "limit": {"context": 1000000}, "cost": {"input": 2, "output": 10, "cache_read": 0.2}},
+      "MiniMax:MiniMax-M4": {"name": "MiniMax:MiniMax-M4", "modalities": {"input": ["text", "image"], "output": ["text"]}, "limit": {"context": 1000000}, "cost": {"input": 0.8, "output": 3.1, "cache_read": 0.05}},
+      "MiniMax:MiniMax-M3.1-Flash": {"name": "MiniMax:MiniMax-M3.1-Flash", "modalities": {"input": ["text", "image"], "output": ["text"]}, "limit": {"context": 1000000}, "cost": {"input": 0.15, "output": 0.6, "cache_read": 0.015}},
+      "Google:Gemini-4-Carbon": {"name": "Google:Gemini-4-Carbon", "modalities": {"input": ["text", "image"], "output": ["text"]}, "limit": {"context": 1000000}, "cost": {"input": 4, "output": 20, "cache_read": 0.2}},
+      "Google:Gemini-4-Hydrogen": {"name": "Google:Gemini-4-Hydrogen", "modalities": {"input": ["text", "image"], "output": ["text"]}, "limit": {"context": 1000000}, "cost": {"input": 1.5, "output": 7.5, "cache_read": 0.075}},
+      "Google:Gemini-4-Neon": {"name": "Google:Gemini-4-Neon", "modalities": {"input": ["text", "image"], "output": ["text"]}, "limit": {"context": 1000000}, "cost": {"input": 3, "output": 15, "cache_read": 0.15}},
+      "Z.ai:GLM-5.4": {"name": "Z.ai:GLM-5.4", "modalities": {"input": ["text", "image", "video"], "output": ["text"]}, "limit": {"context": 1000000}, "cost": {"input": 1.4, "output": 4.4, "cache_read": 0.26}},
+      "GLM-5.3": {"name": "GLM-5.3", "modalities": {"input": ["text"], "output": ["text"]}, "limit": {"context": 1000000}, "cost": {"input": 1.35, "output": 4.2, "cache_read": 0.25}},
+      "FPT.TTS-ultra": {"name": "FPT.TTS-ultra", "type": "speech", "modalities": {"input": ["text"], "output": ["audio"]}, "limit": {"context": 10000}, "cost": {"input": 50, "output": 0}},
+      "GLM-5.3-Flash": {"name": "GLM-5.3-Flash", "modalities": {"input": ["text", "image"], "output": ["text"]}, "limit": {"context": 1000000}, "cost": {"input": 0.06, "output": 0.2, "cache_read": 0.012}},
+      "Quyet-1.0-Large": {"name": "Quyet-1.0-Large", "type": "decision", "modalities": {"input": ["text"], "output": ["text"]}, "limit": {"context": 10000}, "cost": {"input": 0.08, "output": 0}},
+      "Azure:gpt-5.6-luna": {"name": "Azure:gpt-5.6-luna", "modalities": {"input": ["text"], "output": ["text"]}, "limit": {"context": 1100000}, "cost": {"input": 0.2, "output": 1.2, "cache_read": 0.02}},
+      "Azure:gpt-5.6-terra": {"name": "Azure:gpt-5.6-terra", "modalities": {"input": ["text"], "output": ["text"]}, "limit": {"context": 1100000}, "cost": {"input": 2, "output": 12, "cache_read": 0.2}},
+      "Azure:gpt-4.1-nano": {"name": "Azure:gpt-4.1-nano", "modalities": {"input": ["text"], "output": ["text"]}, "limit": {"context": 1000000}, "cost": {"input": 0.1, "output": 0.4, "cache_read": 0.03}},
+      "Azure:gpt-5.6-sol": {"name": "Azure:gpt-5.6-sol", "modalities": {"input": ["text", "image"], "output": ["text"]}, "limit": {"context": 1100000}, "cost": {"input": 5, "output": 30, "cache_read": 0.5}},
+      "Alibaba:Qwen3.8-Omni-Flash": {"name": "Alibaba:Qwen3.8-Omni-Flash", "modalities": {"input": ["text", "image", "audio", "video"], "output": ["text"]}, "limit": {"context": 1000000}, "cost": {"input": 0.15, "output": 0.47, "cache_read": 0.016}},
+      "Alibaba:Kimi-K3": {"name": "Alibaba:Kimi-K3", "modalities": {"input": ["text", "image"], "output": ["text"]}, "limit": {"context": 1000000}, "cost": {"input": 3, "output": 15, "cache_read": 0.3}},
+      "Alibaba:Deepseek-V4-Pro-0813": {"name": "Alibaba:Deepseek-V4-Pro-0813", "modalities": {"input": ["text"], "output": ["text"]}, "limit": {"context": 1000000}, "cost": {"input": 1.32, "output": 3.96, "cache_read": 0.132}},
+      "Alibaba:DeepSeek-V4.1-Flash": {"name": "Alibaba:DeepSeek-V4.1-Flash", "modalities": {"input": ["text", "image"], "output": ["text"]}, "limit": {"context": 1000000}, "cost": {"input": 0.3, "output": 1.2, "cache_read": 0.03}},
+      "Z.ai:GLM-5.3-Flash": {"name": "Z.ai:GLM-5.3-Flash", "modalities": {"input": ["text", "image"], "output": ["text"]}, "limit": {"context": 1000000}, "cost": {"input": 0.15, "output": 0.5, "cache_read": 0.03}},
+      "Qwen3.8-27B": {"name": "Qwen3.8-27B", "modalities": {"input": ["text", "image", "video"], "output": ["text"]}, "limit": {"context": 262100}, "cost": {"input": 0.45, "output": 3.2, "cache_read": 0.05}},
+      "Z.ai:GLM-5.3": {"name": "Z.ai:GLM-5.3", "modalities": {"input": ["text"], "output": ["text"]}, "limit": {"context": 1000000}, "cost": {"input": 1.4, "output": 4.4, "cache_read": 0.26}},
+      "FPT.TTS-pro": {"name": "FPT.TTS-pro", "type": "speech", "modalities": {"input": ["text"], "output": ["audio"]}, "limit": {"context": 10000}, "cost": {"input": 16.5, "output": 0}},
+      "Google:Gemini-3.1-Pro-Preview-Custom-Tool": {"name": "Google:Gemini-3.1-Pro-Preview-Custom-Tool", "modalities": {"input": ["text", "image"], "output": ["text"]}, "limit": {"context": 1000000}, "cost": {"input": 2, "output": 12, "cache_read": 0.02}},
+      "Google:Gemini-3.5-Flash": {"name": "Google:Gemini-3.5-Flash", "modalities": {"input": ["text", "image"], "output": ["text"]}, "limit": {"context": 1000000}, "cost": {"input": 1.5, "output": 9, "cache_read": 0.15}},
+      "Alibaba:Qwen3.8-Max": {"name": "Alibaba:Qwen3.8-Max", "modalities": {"input": ["text", "image", "video"], "output": ["text"]}, "limit": {"context": 1000000}, "cost": {"input": 2, "output": 6, "cache_read": 0.25}},
+      "Z.ai:GLM-5.2": {"name": "Z.ai:GLM-5.2", "modalities": {"input": ["text"], "output": ["text"]}, "limit": {"context": 1000000}, "cost": {"input": 1.4, "output": 4.4, "cache_read": 0.26}},
+      "Minimax:Minimax-M3": {"name": "Minimax:Minimax-M3", "modalities": {"input": ["text", "image"], "output": ["text"]}, "limit": {"context": 1000000}, "cost": {"input": 0.3, "output": 1.2, "cache_read": 0.06}},
+      "Qwen2.5-VL-7B-Instruct": {"name": "Qwen2.5-VL-7B-Instruct", "modalities": {"input": ["text", "image"], "output": ["text"]}, "limit": {"context": 33000}, "cost": {"input": 0.77, "output": 0.77}},
+      "gemma-4-31B-it": {"name": "gemma-4-31B-it", "modalities": {"input": ["text", "image"], "output": ["text"]}, "limit": {"context": 65500}, "cost": {"input": 0.15, "output": 0.45, "cache_read": 0.09}},
+      "bge-reranker-v2-m3": {"name": "bge-reranker-v2-m3", "type": "reranking", "modalities": {"input": ["text"], "output": ["text"]}, "limit": {"context": 512}, "cost": {"input": 0.022, "output": 0}},
+      "gpt-oss-120b": {"name": "gpt-oss-120b", "modalities": {"input": ["text"], "output": ["text"]}, "cost": {"input": 0.143, "output": 0.605, "cache_read": 0.03}},
+      "Vietnamese_Embedding": {"name": "Vietnamese_Embedding", "type": "embedding", "modalities": {"input": ["text"], "output": ["text"]}, "cost": {"input": 0.011, "output": 0}},
+      "multilingual-e5-large": {"name": "multilingual-e5-large", "type": "embedding", "modalities": {"input": ["text"], "output": ["text"]}, "cost": {"input": 0.022, "output": 0}},
+      "gemma-4-26B-A4B-it": {"name": "gemma-4-26B-A4B-it", "modalities": {"input": ["text", "image"], "output": ["text"]}, "cost": {"input": 0.14, "output": 0.4, "cache_read": 0.05}}
+    }
   },
   "free-ai": {
     "id": "free-ai",
@@ -24739,9 +24794,20 @@
   },
   "kugelaudio": {
     "id": "kugelaudio",
-    "name": "KugelAudio",
-    "api": "https://api.kugelaudio.com/v1/tts/generate",
-    "homepage": "https://kugelaudio.com"
+    "name": "KugelAudio / elbic",
+    "api": "https://api.elbic.com",
+    "homepage": "https://elbic.com/",
+    "doc": "https://docs.elbic.com/api-reference/introduction",
+    "models": {
+      "kugel-3.5": {"name": "Kugel 3.5", "type": "speech", "modalities": {"input": ["text"], "output": ["audio"]}},
+      "kugel-3": {"name": "Kugel 3", "type": "speech", "modalities": {"input": ["text"], "output": ["audio"]}},
+      "fluid-1": {"name": "Fluid 1", "type": "speech", "modalities": {"input": ["text"], "output": ["audio"]}},
+      "kugel-ear-1": {"name": "Kugel Ear 1", "type": "transcription", "modalities": {"input": ["audio"], "output": ["text"]}},
+      "clarity-1": {"name": "Clarity 1", "type": "audio", "modalities": {"input": ["audio"], "output": ["audio"]}},
+      "kugel-llm-1": {"name": "Kugel LLM 1", "modalities": {"input": ["text", "image"], "output": ["text"]}, "reasoning": true, "tool_call": true},
+      "glm-5.3-flash": {"name": "GLM-5.3-Flash", "modalities": {"input": ["text"], "output": ["text"]}},
+      "glm-5.3": {"name": "GLM-5.3", "modalities": {"input": ["text"], "output": ["text"]}}
+    }
   },
   "kunavo": {
     "_existing_only": true,
@@ -38292,9 +38358,12 @@
   "rws": {
     "id": "rws",
     "name": "RWS / Language Weaver",
-    "api": "https://api.languageweaver.com",
+    "api": "https://api.languageweaver.com/v4",
     "homepage": "https://developers.rws.com/",
-    "doc": "https://developers.rws.com/"
+    "doc": "https://developers.languageweaver.com/developer-tools/sdk/java/common-requests.html",
+    "models": {
+      "generic": {"name": "Language Weaver Generic", "modalities": {"input": ["text"], "output": ["text"]}}
+    }
   },
   "sagan": {
     "id": "sagan",

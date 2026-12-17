@@ -1850,6 +1850,14 @@
       "Alibaba Cloud"
     ],
     "models": {
+      "wan2.6-image": {"name": "wan2.6 Image", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}},
+      "wan2.6-t2i": {"name": "wan2.6 t2i", "type": "image", "modalities": {"input": ["text"], "output": ["image"]}},
+      "wan2.6-i2v": {"name": "wan2.6 i2v", "type": "video", "modalities": {"input": ["image", "text"], "output": ["video"]}},
+      "wan2.6-r2v": {"name": "wan2.6 r2v", "type": "video", "modalities": {"input": ["image", "text"], "output": ["video"]}},
+      "wan2.6-r2v-flash": {"name": "wan2.6 r2v Flash", "type": "video", "modalities": {"input": ["image", "text"], "output": ["video"]}},
+      "happyoyster-1.0-adventure": {"name": "HappyOyster 1.0 Adventure", "type": "video", "modalities": {"input": ["text"], "output": ["video"]}},
+      "happyoyster-1.0-directing": {"name": "HappyOyster 1.0 Directing", "type": "video", "modalities": {"input": ["text"], "output": ["video"]}},
+      "happyoyster-1.0-acting": {"name": "HappyOyster 1.0 Acting", "type": "video", "modalities": {"input": ["text"], "output": ["video"]}},
       "qwen3.7-text-embedding": {
         "name": "Qwen3.7 Text Embedding",
         "type": "embedding"
@@ -97120,6 +97128,96 @@
     "doc": "https://docs.celeris.ai/decisions",
     "models": {
       "celeris-1.1-decision": {"name": "Celeris 1.1 Decision", "type": "decision", "modalities": {"input": ["text", "image"], "output": ["text"]}, "limit": {"context": 131072}, "cost": {"input": 0.004, "output": 0}}
+    }
+  },
+  "cloudinary": {
+    "id": "cloudinary",
+    "name": "Cloudinary",
+    "api": "https://api.cloudinary.com/v2/generate/{cloud_name}",
+    "homepage": "https://cloudinary.com/",
+    "doc": "https://cloudinary.com/documentation/image_generation_addon",
+    "models": {
+      "nano-banana-1": {"name": "Nano Banana 1", "type": "image", "modalities": {"input": ["text"], "output": ["image"]}},
+      "nano-banana-2": {"name": "Nano Banana 2", "type": "image", "modalities": {"input": ["text"], "output": ["image"]}},
+      "nano-banana-2-lite": {"name": "Nano Banana 2 Lite", "type": "image", "modalities": {"input": ["text"], "output": ["image"]}},
+      "nano-banana-2.1": {"name": "Nano Banana 2.1", "type": "image", "modalities": {"input": ["text"], "output": ["image"]}},
+      "nano-banana-3": {"name": "Nano Banana 3", "type": "image", "modalities": {"input": ["text"], "output": ["image"]}},
+      "flux-2-klein-9b": {"name": "Flux 2 Klein 9b", "type": "image", "modalities": {"input": ["text"], "output": ["image"]}},
+      "flux-2-pro": {"name": "Flux 2 Pro", "type": "image", "modalities": {"input": ["text"], "output": ["image"]}},
+      "flux-2-flash": {"name": "Flux 2 Flash", "type": "image", "modalities": {"input": ["text"], "output": ["image"]}},
+      "flux-3": {"name": "Flux 3", "type": "image", "modalities": {"input": ["text"], "output": ["image"]}},
+      "recraft-v3": {"name": "Recraft v3", "type": "image", "modalities": {"input": ["text"], "output": ["image"]}},
+      "recraft-v4": {"name": "Recraft v4", "type": "image", "modalities": {"input": ["text"], "output": ["image"]}},
+      "recraft-v4.1-utility": {"name": "Recraft v4.1 Utility", "type": "image", "modalities": {"input": ["text"], "output": ["image"]}},
+      "recraft-v4.1-utility-pro": {"name": "Recraft v4.1 Utility Pro", "type": "image", "modalities": {"input": ["text"], "output": ["image"]}},
+      "gpt-image-2": {"name": "GPT Image 2", "type": "image", "modalities": {"input": ["text"], "output": ["image"]}},
+      "gpt-image-2.5-flare": {"name": "GPT Image 2.5 Flare", "type": "image", "modalities": {"input": ["text"], "output": ["image"]}},
+      "gpt-image-2.5-sunburst": {"name": "GPT Image 2.5 Sunburst", "type": "image", "modalities": {"input": ["text"], "output": ["image"]}},
+      "gpt-image-2.6-flare": {"name": "GPT Image 2.6 Flare", "type": "image", "modalities": {"input": ["text"], "output": ["image"]}},
+      "gpt-image-2.6-sunburst": {"name": "GPT Image 2.6 Sunburst", "type": "image", "modalities": {"input": ["text"], "output": ["image"]}},
+      "ideogram-v4-turbo": {"name": "Ideogram v4 Turbo", "type": "image", "modalities": {"input": ["text"], "output": ["image"]}},
+      "ideogram-v4-base": {"name": "Ideogram v4 Base", "type": "image", "modalities": {"input": ["text"], "output": ["image"]}},
+      "muse-image": {"name": "Muse Image", "type": "image", "modalities": {"input": ["text"], "output": ["image"]}},
+      "mai-image-2.5": {"name": "MAI Image 2.5", "type": "image", "modalities": {"input": ["text"], "output": ["image"]}},
+      "mai-image-2.5-pro": {"name": "MAI Image 2.5 Pro", "type": "image", "modalities": {"input": ["text"], "output": ["image"]}},
+      "mai-image-2.7": {"name": "MAI Image 2.7", "type": "image", "modalities": {"input": ["text"], "output": ["image"]}},
+      "mai-image-2.7-flash": {"name": "MAI Image 2.7 Flash", "type": "image", "modalities": {"input": ["text"], "output": ["image"]}},
+      "seedream-5-lite": {"name": "Seedream 5 Lite", "type": "image", "modalities": {"input": ["text"], "output": ["image"]}},
+      "seedream-5-pro": {"name": "Seedream 5 Pro", "type": "image", "modalities": {"input": ["text"], "output": ["image"]}},
+      "grok-imagine-image": {"name": "Grok Imagine Image", "type": "image", "modalities": {"input": ["text"], "output": ["image"]}},
+      "grok-imagine-image-2.0-low": {"name": "Grok Imagine Image 2.0 Low", "type": "image", "modalities": {"input": ["text"], "output": ["image"]}},
+      "qwen-image-3": {"name": "Qwen Image 3", "type": "image", "modalities": {"input": ["text"], "output": ["image"]}},
+      "nano-banana-1-edit": {"name": "Nano Banana 1 Edit", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}},
+      "nano-banana-2-edit": {"name": "Nano Banana 2 Edit", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}},
+      "nano-banana-2-lite-edit": {"name": "Nano Banana 2 Lite Edit", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}},
+      "nano-banana-2.1-edit": {"name": "Nano Banana 2.1 Edit", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}},
+      "nano-banana-3-edit": {"name": "Nano Banana 3 Edit", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}},
+      "flux-2-klein-9b-edit": {"name": "Flux 2 Klein 9b Edit", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}},
+      "flux-2-pro-edit": {"name": "Flux 2 Pro Edit", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}},
+      "flux-2-flash-edit": {"name": "Flux 2 Flash Edit", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}},
+      "flux-3-edit": {"name": "Flux 3 Edit", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}},
+      "recraft-v3-edit": {"name": "Recraft v3 Edit", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}},
+      "gpt-image-2-edit": {"name": "GPT Image 2 Edit", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}},
+      "gpt-image-2.5-flare-edit": {"name": "GPT Image 2.5 Flare Edit", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}},
+      "gpt-image-2.5-sunburst-edit": {"name": "GPT Image 2.5 Sunburst Edit", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}},
+      "gpt-image-2.6-flare-edit": {"name": "GPT Image 2.6 Flare Edit", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}},
+      "gpt-image-2.6-sunburst-edit": {"name": "GPT Image 2.6 Sunburst Edit", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}},
+      "muse-image-edit": {"name": "Muse Image Edit", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}},
+      "mai-image-2.5-edit": {"name": "MAI Image 2.5 Edit", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}},
+      "mai-image-2.5-pro-edit": {"name": "MAI Image 2.5 Pro Edit", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}},
+      "mai-image-2.7-edit": {"name": "MAI Image 2.7 Edit", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}},
+      "mai-image-2.7-flash-edit": {"name": "MAI Image 2.7 Flash Edit", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}},
+      "seedream-5-lite-edit": {"name": "Seedream 5 Lite Edit", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}},
+      "seedream-5-pro-edit": {"name": "Seedream 5 Pro Edit", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}},
+      "grok-imagine-image-edit": {"name": "Grok Imagine Image Edit", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}},
+      "grok-imagine-image-2.0-low-edit": {"name": "Grok Imagine Image 2.0 Low Edit", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}},
+      "qwen-image-3-edit": {"name": "Qwen Image 3 Edit", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}}
+    }
+  },
+  "seeapi": {
+    "id": "seeapi",
+    "name": "SeeAPI",
+    "api": "https://api.seeapi.com",
+    "homepage": "https://www.seeapi.com/",
+    "doc": "https://www.seeapi.com/docs/getting-started/",
+    "models": {
+      "z-image-turbo": {"name": "Z Image Turbo", "type": "image", "modalities": {"input": ["text"], "output": ["image"]}},
+      "wan-2-7-image": {"name": "Wan 2 7 Image", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}},
+      "nano-banana-2": {"name": "Nano Banana 2", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}},
+      "nano-banana-2-1": {"name": "Nano Banana 2 1", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}},
+      "wan-3-0": {"name": "Wan 3 0", "type": "video", "modalities": {"input": ["text", "image"], "output": ["video"]}},
+      "minimax-h3-max-16bit-pixel": {"name": "Minimax h3 Max 16bit Pixel", "type": "video", "modalities": {"input": ["text", "image"], "output": ["video"]}}
+    }
+  },
+  "tianshu": {
+    "id": "tianshu",
+    "name": "Tianshu 天枢",
+    "api": "https://tian-shu.org/v1",
+    "homepage": "https://tian-shu.org/",
+    "doc": "https://doc.tian-shu.org/en/",
+    "models": {
+      "gpt-image-2": {"name": "GPT Image 2", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}},
+      "nano-banana-2": {"name": "Nano Banana 2", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}}
     }
   }
 }

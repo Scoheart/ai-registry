@@ -34830,6 +34830,20 @@
           ]
         }
       },
+      "wan2.6-i2v-flash": {
+        "id": "wan2.6-i2v-flash",
+        "name": "wan2.6 i2v Flash",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
       "wan2.6-image": {
         "id": "wan2.6-image",
         "name": "wan2.6 Image",
@@ -34882,6 +34896,19 @@
           ],
           "output": [
             "image"
+          ]
+        }
+      },
+      "wan2.6-t2v": {
+        "id": "wan2.6-t2v",
+        "name": "wan2.6 t2v",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "video"
           ]
         }
       }
@@ -85250,33 +85277,6 @@
           ]
         }
       },
-      "meta/muse-spark-1.2-contributor": {
-        "id": "meta/muse-spark-1.2-contributor",
-        "name": "Muse Spark 1.2 (Contributor)",
-        "limit": {
-          "context": 1048576,
-          "output": 131072
-        },
-        "cost": {
-          "input": 0.1,
-          "output": 0.2,
-          "cache_read": 0.002
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "video",
-            "pdf",
-            "audio"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
       "meta/muse-spark-1.3": {
         "id": "meta/muse-spark-1.3",
         "name": "Muse Spark 1.3",
@@ -85288,33 +85288,6 @@
           "input": 1.25,
           "output": 4.25,
           "cache_read": 0.15
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "video",
-            "pdf",
-            "audio"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "meta/muse-spark-1.3-contributor": {
-        "id": "meta/muse-spark-1.3-contributor",
-        "name": "Muse Spark 1.3 (Contributor)",
-        "limit": {
-          "context": 1048576,
-          "output": 131072
-        },
-        "cost": {
-          "input": 0.1,
-          "output": 0.2,
-          "cache_read": 0.002
         },
         "tool_call": true,
         "reasoning": true,
@@ -255693,34 +255666,6 @@
           ]
         }
       },
-      "muse-spark-1.2-contributor": {
-        "id": "muse-spark-1.2-contributor",
-        "name": "Muse Spark 1.2 Contributor",
-        "limit": {
-          "context": 1048576,
-          "output": 131072
-        },
-        "cost": {
-          "input": 0.1,
-          "output": 0.2,
-          "cache_read": 0.002
-        },
-        "status": "deprecated",
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "video",
-            "pdf",
-            "audio"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
       "muse-spark-1.3": {
         "id": "muse-spark-1.3",
         "name": "Muse Spark 1.3",
@@ -255733,34 +255678,6 @@
           "output": 4.25,
           "cache_read": 0.15
         },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "video",
-            "pdf",
-            "audio"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "muse-spark-1.3-contributor": {
-        "id": "muse-spark-1.3-contributor",
-        "name": "Muse Spark 1.3 Contributor",
-        "limit": {
-          "context": 1048576,
-          "output": 131072
-        },
-        "cost": {
-          "input": 0.1,
-          "output": 0.2,
-          "cache_read": 0.002
-        },
-        "status": "deprecated",
         "tool_call": true,
         "reasoning": true,
         "modalities": {
@@ -394181,9 +394098,144 @@
       "overlay"
     ],
     "models": {
+      "ai-music-m2": {
+        "id": "ai-music-m2",
+        "name": "AI Music m2",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "ai-music-m3": {
+        "id": "ai-music-m3",
+        "name": "AI Music m3",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "flux-3-klein": {
+        "id": "flux-3-klein",
+        "name": "Flux 3 Klein",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "jev-1-14": {
+        "id": "jev-1-14",
+        "name": "Jev 1 14",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "kling-4-0": {
+        "id": "kling-4-0",
+        "name": "Kling 4 0",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "kling-image-4-0": {
+        "id": "kling-image-4-0",
+        "name": "Kling Image 4 0",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "magi-2": {
+        "id": "magi-2",
+        "name": "Magi 2",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "minimax-h3": {
+        "id": "minimax-h3",
+        "name": "Minimax h3",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "minimax-h3-image": {
+        "id": "minimax-h3-image",
+        "name": "Minimax h3 Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
       "minimax-h3-max-16bit-pixel": {
         "id": "minimax-h3-max-16bit-pixel",
         "name": "Minimax h3 Max 16bit Pixel",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "minimax-h3-max-turbo": {
+        "id": "minimax-h3-max-turbo",
+        "name": "Minimax h3 Max Turbo",
         "type": "video",
         "modalities": {
           "input": [
@@ -394220,6 +394272,99 @@
           ],
           "output": [
             "image"
+          ]
+        }
+      },
+      "nano-banana-3": {
+        "id": "nano-banana-3",
+        "name": "Nano Banana 3",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "nano-banana-pro": {
+        "id": "nano-banana-pro",
+        "name": "Nano Banana Pro",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "nsfw-filter": {
+        "id": "nsfw-filter",
+        "name": "NSFW Filter",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "seedance-2-5": {
+        "id": "seedance-2-5",
+        "name": "Seedance 2 5",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "seedream-5-5": {
+        "id": "seedream-5-5",
+        "name": "Seedream 5 5",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "text-nsfw-filter": {
+        "id": "text-nsfw-filter",
+        "name": "Text NSFW Filter",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "veo-3-1-lite": {
+        "id": "veo-3-1-lite",
+        "name": "Veo 3 1 Lite",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
           ]
         }
       },
@@ -466857,6 +467002,20 @@
           ],
           "output": [
             "text"
+          ]
+        }
+      },
+      "doubao-seed-world-1-0-preview-261215": {
+        "id": "doubao-seed-world-1-0-preview-261215",
+        "name": "Doubao Seed World 1 0 Preview 261215",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
           ]
         }
       },

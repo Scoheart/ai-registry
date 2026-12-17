@@ -35312,6 +35312,30 @@
           ]
         }
       },
+      "deepseek-v4.1-flash-1214": {
+        "id": "deepseek-v4.1-flash-1214",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "limit": {
+          "context": 1000000,
+          "output": 393216
+        },
+        "cost": {
+          "input": 0.298429,
+          "output": 1.193717,
+          "cache_read": 0.005969
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "glm-5": {
         "id": "glm-5",
         "name": "GLM-5",
@@ -257804,6 +257828,42 @@
           ]
         }
       },
+      "mistral-ocr-2512": {
+        "id": "mistral-ocr-2512",
+        "name": "Mistral OCR 3",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "mistral-ocr-4-1": {
+        "id": "mistral-ocr-4-1",
+        "name": "Mistral OCR 4.1",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "mistral-ocr-latest": {
+        "id": "mistral-ocr-latest",
+        "name": "Mistral OCR Latest",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "mistral-small-2603": {
         "id": "mistral-small-2603",
         "name": "Mistral Small 4",
@@ -257871,6 +257931,45 @@
           ]
         }
       },
+      "voxtral-mini-transcribe-3-0": {
+        "id": "voxtral-mini-transcribe-3-0",
+        "name": "Voxtral Mini Transcribe 3",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "voxtral-mini-transcribe-realtime-3-0": {
+        "id": "voxtral-mini-transcribe-realtime-3-0",
+        "name": "Voxtral Mini Transcribe Realtime 3",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "voxtral-mini-tts-3-0": {
+        "id": "voxtral-mini-tts-3-0",
+        "name": "Voxtral Mini TTS 3",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
       "voxtral-mini-tts-latest": {
         "id": "voxtral-mini-tts-latest",
         "name": "Voxtral Mini TTS (latest)",
@@ -257932,6 +258031,19 @@
             "text",
             "audio",
             "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "voxtral-small-transcribe-3-0": {
+        "id": "voxtral-small-transcribe-3-0",
+        "name": "Voxtral Small Transcribe 3",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
           ],
           "output": [
             "text"
@@ -336826,9 +336938,72 @@
       "overlay"
     ],
     "models": {
+      "guardian-1-decider": {
+        "id": "guardian-1-decider",
+        "name": "Guardian 1 Decider",
+        "limit": {
+          "context": 262144
+        },
+        "cost": {
+          "input": 0.02,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "guardian-decider-latest": {
+        "id": "guardian-decider-latest",
+        "name": "Guardian Decider Latest",
+        "limit": {
+          "context": 262144
+        },
+        "cost": {
+          "input": 0.02,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "pplx-decider-flash-latest": {
         "id": "pplx-decider-flash-latest",
         "name": "PPLX Decider Flash Latest",
+        "limit": {
+          "context": 262144
+        },
+        "cost": {
+          "input": 0.01,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "pplx-decider-flash-v1.2": {
+        "id": "pplx-decider-flash-v1.2",
+        "name": "PPLX Decider Flash v1.2",
         "limit": {
           "context": 262144
         },
@@ -336889,6 +337064,27 @@
           ]
         }
       },
+      "pplx-decider-v1.2": {
+        "id": "pplx-decider-v1.2",
+        "name": "PPLX Decider v1.2",
+        "limit": {
+          "context": 262144
+        },
+        "cost": {
+          "input": 0.02,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "pplx-decider-v1.3": {
         "id": "pplx-decider-v1.3",
         "name": "PPLX Decider v1.3",
@@ -336900,6 +337096,110 @@
           "output": 0
         },
         "type": "decision",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "pplx-embed-context-v1-0.6b": {
+        "id": "pplx-embed-context-v1-0.6b",
+        "name": "PPLX Embed Context v1 0.6B",
+        "cost": {
+          "input": 0.008,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "pplx-embed-context-v1-4b": {
+        "id": "pplx-embed-context-v1-4b",
+        "name": "PPLX Embed Context v1 4B",
+        "cost": {
+          "input": 0.05,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "pplx-embed-v1-0.6b": {
+        "id": "pplx-embed-v1-0.6b",
+        "name": "PPLX Embed v1 0.6B",
+        "cost": {
+          "input": 0.004,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "pplx-embed-v1-4b": {
+        "id": "pplx-embed-v1-4b",
+        "name": "PPLX Embed v1 4B",
+        "cost": {
+          "input": 0.03,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "pplx-embed-v2-context-0.6b": {
+        "id": "pplx-embed-v2-context-0.6b",
+        "name": "PPLX Embed v2 Context 0.6B",
+        "cost": {
+          "input": 0.02,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "pplx-embed-v2-context-9b": {
+        "id": "pplx-embed-v2-context-9b",
+        "name": "PPLX Embed v2 Context 9B",
+        "cost": {
+          "input": 0.12,
+          "output": 0
+        },
+        "type": "embedding",
         "modalities": {
           "input": [
             "text",

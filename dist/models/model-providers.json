@@ -2286,11 +2286,900 @@
   "1minai": {
     "id": "1minai",
     "name": "1min.AI",
-    "api": "https://api.1min.ai/api/chat-with-ai",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://api.1min.ai/openai/v1",
+    "models_url": "https://api.1min.ai/openai/v1/models",
+    "api_key_url": "https://docs.1min.ai/docs/api/openai-compatible",
+    "doc": "https://docs.1min.ai/docs/api/openai-compatible",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.1min.ai/openai/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "deepseek-flash": {
+        "id": "deepseek-flash",
+        "name": "deepseek-flash",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4-pro": {
+        "id": "deepseek-v4-pro",
+        "name": "deepseek-v4-pro",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5": {
+        "id": "glm-5",
+        "name": "glm-5",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.1": {
+        "id": "glm-5.1",
+        "name": "glm-5.1",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.2": {
+        "id": "glm-5.2",
+        "name": "glm-5.2",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.3": {
+        "id": "glm-5.3",
+        "name": "glm-5.3",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.3-flash": {
+        "id": "glm-5.3-flash",
+        "name": "glm-5.3-flash",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-3.5-turbo": {
+        "id": "gpt-3.5-turbo",
+        "name": "gpt-3.5-turbo",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-4-turbo": {
+        "id": "gpt-4-turbo",
+        "name": "gpt-4-turbo",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-4.1": {
+        "id": "gpt-4.1",
+        "name": "gpt-4.1",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-4.1-mini": {
+        "id": "gpt-4.1-mini",
+        "name": "gpt-4.1-mini",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-4.1-nano": {
+        "id": "gpt-4.1-nano",
+        "name": "gpt-4.1-nano",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-4o": {
+        "id": "gpt-4o",
+        "name": "gpt-4o",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-4o-mini": {
+        "id": "gpt-4o-mini",
+        "name": "gpt-4o-mini",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5": {
+        "id": "gpt-5",
+        "name": "gpt-5",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5-mini": {
+        "id": "gpt-5-mini",
+        "name": "gpt-5-mini",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5-nano": {
+        "id": "gpt-5-nano",
+        "name": "gpt-5-nano",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.1": {
+        "id": "gpt-5.1",
+        "name": "gpt-5.1",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.2": {
+        "id": "gpt-5.2",
+        "name": "gpt-5.2",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.4": {
+        "id": "gpt-5.4",
+        "name": "gpt-5.4",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.4-mini": {
+        "id": "gpt-5.4-mini",
+        "name": "gpt-5.4-mini",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.4-nano": {
+        "id": "gpt-5.4-nano",
+        "name": "gpt-5.4-nano",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.5": {
+        "id": "gpt-5.5",
+        "name": "gpt-5.5",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.6-luna": {
+        "id": "gpt-5.6-luna",
+        "name": "gpt-5.6-luna",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.6-sol": {
+        "id": "gpt-5.6-sol",
+        "name": "gpt-5.6-sol",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.6-terra": {
+        "id": "gpt-5.6-terra",
+        "name": "gpt-5.6-terra",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6-astra": {
+        "id": "gpt-6-astra",
+        "name": "gpt-6-astra",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6-luna": {
+        "id": "gpt-6-luna",
+        "name": "gpt-6-luna",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6-sol": {
+        "id": "gpt-6-sol",
+        "name": "gpt-6-sol",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.1-sol": {
+        "id": "gpt-6.1-sol",
+        "name": "gpt-6.1-sol",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.1-terra": {
+        "id": "gpt-6.1-terra",
+        "name": "gpt-6.1-terra",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.2-astra": {
+        "id": "gpt-6.2-astra",
+        "name": "gpt-6.2-astra",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.2-sol": {
+        "id": "gpt-6.2-sol",
+        "name": "gpt-6.2-sol",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.3-astra": {
+        "id": "gpt-6.3-astra",
+        "name": "gpt-6.3-astra",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "magistral-medium-latest": {
+        "id": "magistral-medium-latest",
+        "name": "magistral-medium-latest",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "magistral-small-latest": {
+        "id": "magistral-small-latest",
+        "name": "magistral-small-latest",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "meta/muse-ember": {
+        "id": "meta/muse-ember",
+        "name": "meta/muse-ember",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "meta/muse-spark-1.1": {
+        "id": "meta/muse-spark-1.1",
+        "name": "meta/muse-spark-1.1",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "meta/muse-spark-1.2": {
+        "id": "meta/muse-spark-1.2",
+        "name": "meta/muse-spark-1.2",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "meta/muse-spark-1.3": {
+        "id": "meta/muse-spark-1.3",
+        "name": "meta/muse-spark-1.3",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "meta/muse-wonder": {
+        "id": "meta/muse-wonder",
+        "name": "meta/muse-wonder",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "ministral-14b-latest": {
+        "id": "ministral-14b-latest",
+        "name": "ministral-14b-latest",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "mistral-large-2512": {
+        "id": "mistral-large-2512",
+        "name": "mistral-large-2512",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "mistral-large-4": {
+        "id": "mistral-large-4",
+        "name": "mistral-large-4",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "mistral-large-latest": {
+        "id": "mistral-large-latest",
+        "name": "mistral-large-latest",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "mistral-medium-3-5": {
+        "id": "mistral-medium-3-5",
+        "name": "mistral-medium-3-5",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "mistral-medium-latest": {
+        "id": "mistral-medium-latest",
+        "name": "mistral-medium-latest",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "mistral-small-2603": {
+        "id": "mistral-small-2603",
+        "name": "mistral-small-2603",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "mistral-small-latest": {
+        "id": "mistral-small-latest",
+        "name": "mistral-small-latest",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "moonshotai/kimi-k2.6": {
+        "id": "moonshotai/kimi-k2.6",
+        "name": "moonshotai/kimi-k2.6",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "moonshotai/kimi-k2.7-code": {
+        "id": "moonshotai/kimi-k2.7-code",
+        "name": "moonshotai/kimi-k2.7-code",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "moonshotai/kimi-k3.1-pro": {
+        "id": "moonshotai/kimi-k3.1-pro",
+        "name": "moonshotai/kimi-k3.1-pro",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "o3": {
+        "id": "o3",
+        "name": "o3",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "o3-mini": {
+        "id": "o3-mini",
+        "name": "o3-mini",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "open-mistral-nemo": {
+        "id": "open-mistral-nemo",
+        "name": "open-mistral-nemo",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen-flash": {
+        "id": "qwen-flash",
+        "name": "qwen-flash",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen-max": {
+        "id": "qwen-max",
+        "name": "qwen-max",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen-plus": {
+        "id": "qwen-plus",
+        "name": "qwen-plus",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen-vl-max": {
+        "id": "qwen-vl-max",
+        "name": "qwen-vl-max",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen-vl-plus": {
+        "id": "qwen-vl-plus",
+        "name": "qwen-vl-plus",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3-8b": {
+        "id": "qwen3-8b",
+        "name": "qwen3-8b",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3-max": {
+        "id": "qwen3-max",
+        "name": "qwen3-max",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3-vl-flash": {
+        "id": "qwen3-vl-flash",
+        "name": "qwen3-vl-flash",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3-vl-plus": {
+        "id": "qwen3-vl-plus",
+        "name": "qwen3-vl-plus",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3.6-flash": {
+        "id": "qwen3.6-flash",
+        "name": "qwen3.6-flash",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3.6-max-preview": {
+        "id": "qwen3.6-max-preview",
+        "name": "qwen3.6-max-preview",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3.6-plus": {
+        "id": "qwen3.6-plus",
+        "name": "qwen3.6-plus",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3.7-flash": {
+        "id": "qwen3.7-flash",
+        "name": "qwen3.7-flash",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3.7-max": {
+        "id": "qwen3.7-max",
+        "name": "qwen3.7-max",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3.7-plus": {
+        "id": "qwen3.7-plus",
+        "name": "qwen3.7-plus",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3.8-flash": {
+        "id": "qwen3.8-flash",
+        "name": "qwen3.8-flash",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3.8-max": {
+        "id": "qwen3.8-max",
+        "name": "qwen3.8-max",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen4-max": {
+        "id": "qwen4-max",
+        "name": "qwen4-max",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   },
   "302ai": {
     "id": "302ai",
@@ -8676,12 +9565,34 @@
     "id": "addisai",
     "name": "Addis AI",
     "api": "https://api.addisassistant.com/api/v1/chat_generate",
-    "api_key_url": "https://docs.addisassistant.com/",
-    "doc": "https://docs.addisassistant.com/",
+    "api_key_url": "https://docs.addisassistant.com/docs/capabilities/multimodal",
+    "doc": "https://docs.addisassistant.com/docs/capabilities/multimodal",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "Addis-፩-አሌፍ": {
+        "id": "Addis-፩-አሌፍ",
+        "name": "Addis-Aleph-1",
+        "limit": {
+          "context": 128000
+        },
+        "cost": {
+          "input": 1.9,
+          "output": 5.1
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   },
   "adobe": {
     "id": "adobe",
@@ -102679,9 +103590,9 @@
           "output": 262144
         },
         "cost": {
-          "input": 0.24,
-          "output": 0.8,
-          "cache_read": 0.024
+          "input": 0.27,
+          "output": 0.9,
+          "cache_read": 0.027
         },
         "tool_call": true,
         "reasoning": true,
@@ -111723,9 +112634,9 @@
           "output": 262144
         },
         "cost": {
-          "input": 0.24,
-          "output": 0.8,
-          "cache_read": 0.024
+          "input": 0.27,
+          "output": 0.9,
+          "cache_read": 0.027
         },
         "tool_call": true,
         "reasoning": true,
@@ -111840,8 +112751,8 @@
           "output": 262144
         },
         "cost": {
-          "input": 0.64398,
-          "output": 3.2199
+          "input": 0.64224,
+          "output": 3.211201
         },
         "tool_call": true,
         "reasoning": true,
@@ -112356,9 +113267,9 @@
           "output": 524288
         },
         "cost": {
-          "input": 0.075,
-          "output": 0.3,
-          "cache_read": 0.0075
+          "input": 0.135,
+          "output": 0.54,
+          "cache_read": 0.015
         },
         "tool_call": true,
         "reasoning": true,
@@ -112378,7 +113289,7 @@
         "id": "minimax-m4",
         "name": "MiniMax-M4",
         "limit": {
-          "context": 1000000,
+          "context": 1048576,
           "output": 262144
         },
         "cost": {
@@ -112478,8 +113389,8 @@
           "output": 100000
         },
         "cost": {
-          "input": 0.32199,
-          "output": 0.42932
+          "input": 0.32112,
+          "output": 0.42816
         },
         "tool_call": true,
         "reasoning": false,
@@ -113493,8 +114404,8 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.160995,
-          "output": 0.85864
+          "input": 0.16056,
+          "output": 0.85632
         },
         "tool_call": true,
         "reasoning": false,
@@ -169333,9 +170244,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.78,
-          "output": 2.34,
-          "cache_read": 0.02574
+          "input": 0.67,
+          "output": 2.2,
+          "cache_read": 0.02
         },
         "tool_call": true,
         "reasoning": true,
@@ -170131,9 +171042,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.085,
-          "output": 0.125,
-          "cache_read": 0.0765
+          "input": 0.071,
+          "output": 0.105,
+          "cache_read": 0.064
         },
         "tool_call": true,
         "reasoning": true,
@@ -170390,9 +171301,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.14,
+          "input": 0.35,
           "output": 0.28,
-          "cache_read": 0.0028
+          "cache_read": 0.06
         },
         "tool_call": true,
         "reasoning": true,
@@ -170622,9 +171533,9 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.64403,
-          "output": 1.5804,
-          "cache_read": 0.21
+          "input": 0.888188,
+          "output": 1.5082,
+          "cache_read": 0.2
         },
         "tool_call": true,
         "reasoning": true,
@@ -171323,9 +172234,9 @@
           "output": 1048576
         },
         "cost": {
-          "input": 0.45,
-          "output": 3.5,
-          "cache_read": 0.3
+          "input": 1.5,
+          "output": 7.5,
+          "cache_read": 0.15
         },
         "tool_call": true,
         "reasoning": true,
@@ -188367,9 +189278,9 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.6322,
-          "output": 1.5804,
-          "cache_read": 0.22
+          "input": 0.888188,
+          "output": 1.5082,
+          "cache_read": 0.2
         },
         "tool_call": true,
         "reasoning": true,
@@ -188390,9 +189301,9 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.66,
-          "output": 1.98,
-          "cache_read": 0.022
+          "input": 1.32,
+          "output": 3.96,
+          "cache_read": 0.044
         },
         "tool_call": true,
         "reasoning": true,
@@ -191791,7 +192702,7 @@
         "name": "Nemotron 3 Ultra 550B A55B",
         "limit": {
           "context": 262144,
-          "output": 16384
+          "output": 128000
         },
         "cost": {
           "input": 0.25,
@@ -195534,31 +196445,6 @@
           ]
         }
       },
-      "qwen/qwen3.8-flash-next": {
-        "id": "qwen/qwen3.8-flash-next",
-        "name": "Qwen: Qwen3.8 Flash Next",
-        "limit": {
-          "context": 262144,
-          "output": 32768
-        },
-        "cost": {
-          "input": 0.15,
-          "output": 0.5,
-          "cache_read": 0.03
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "video"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
       "qwen/qwen3.8-max": {
         "id": "qwen/qwen3.8-max",
         "name": "Qwen: Qwen 3.8 Max",
@@ -195667,13 +196553,12 @@
         "id": "qwen/qwen4-35b-a3b",
         "name": "Qwen: Qwen4 35B A3B",
         "limit": {
-          "context": 1048576,
+          "context": 500000,
           "output": 65536
         },
         "cost": {
-          "input": 0.024,
-          "output": 0.144,
-          "cache_read": 0.0012
+          "input": 0.04,
+          "output": 0.3
         },
         "tool_call": true,
         "reasoning": true,
@@ -197465,9 +198350,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.9394,
-          "output": 2.9524,
-          "cache_read": 0.17446
+          "input": 1.4,
+          "output": 4.4,
+          "cache_read": 0.26
         },
         "tool_call": true,
         "reasoning": true,
@@ -197952,9 +198837,9 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.66,
-          "output": 1.98,
-          "cache_read": 0.022
+          "input": 1.32,
+          "output": 3.96,
+          "cache_read": 0.044
         },
         "tool_call": true,
         "reasoning": true,
@@ -259748,55 +260633,6 @@
           ]
         }
       },
-      "lyber/ling-3.1-flash-abliterated": {
-        "id": "lyber/ling-3.1-flash-abliterated",
-        "name": "Ling 3.1 Flash Uncensored (Lyber)",
-        "limit": {
-          "context": 1048576,
-          "input": 1048576,
-          "output": 262144
-        },
-        "cost": {
-          "input": 0.29,
-          "output": 0.99,
-          "cache_read": 0.029
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "lyber/ling-3.2-flash-abliterated": {
-        "id": "lyber/ling-3.2-flash-abliterated",
-        "name": "Ling 3.2 Flash Uncensored (Lyber)",
-        "limit": {
-          "context": 1048576,
-          "input": 1048576,
-          "output": 262144
-        },
-        "cost": {
-          "input": 0.232,
-          "output": 0.792,
-          "cache_read": 0.0232
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
       "meganova-ai/manta-flash-1.0": {
         "id": "meganova-ai/manta-flash-1.0",
         "name": "Manta Flash 1.0",
@@ -281254,9 +282090,9 @@
           "output": 524288
         },
         "cost": {
-          "input": 0.14625,
+          "input": 0.143,
           "output": 0.624,
-          "cache_read": 0.014625
+          "cache_read": 0.0143
         },
         "tool_call": true,
         "reasoning": true,
@@ -297412,9 +298248,9 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.62375,
-          "output": 1.5086,
-          "cache_read": 0.22
+          "input": 0.888188,
+          "output": 1.5082,
+          "cache_read": 0.2
         },
         "tool_call": true,
         "reasoning": true,
@@ -298543,9 +299379,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.0765,
-          "output": 0.2295,
-          "cache_read": 0.03825
+          "input": 0.09,
+          "output": 0.27,
+          "cache_read": 0.045
         },
         "tool_call": true,
         "reasoning": true,
@@ -300642,12 +301478,12 @@
         "name": "Nemotron 3 Ultra 550B A55B",
         "limit": {
           "context": 262144,
-          "output": 16384
+          "output": 128000
         },
         "cost": {
-          "input": 0.5,
-          "output": 2.2,
-          "cache_read": 0.1
+          "input": 0.3,
+          "output": 1.2,
+          "cache_read": 0.06
         },
         "tool_call": true,
         "reasoning": true,
@@ -304205,31 +305041,6 @@
           ]
         }
       },
-      "qwen/qwen3.8-flash-next": {
-        "id": "qwen/qwen3.8-flash-next",
-        "name": "Qwen3.8 Flash Next",
-        "limit": {
-          "context": 262144,
-          "output": 32768
-        },
-        "cost": {
-          "input": 0.15,
-          "output": 0.5,
-          "cache_read": 0.03
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "video"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
       "qwen/qwen3.8-max-0902": {
         "id": "qwen/qwen3.8-max-0902",
         "name": "Qwen3.8 Max 0902",
@@ -304315,9 +305126,8 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.024,
-          "output": 0.144,
-          "cache_read": 0.0012
+          "input": 0.02,
+          "output": 0.15
         },
         "tool_call": true,
         "reasoning": true,
@@ -306096,9 +306906,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.9394,
-          "output": 2.9524,
-          "cache_read": 0.17446
+          "input": 1.4,
+          "output": 4.4,
+          "cache_read": 0.26
         },
         "tool_call": true,
         "reasoning": true,
@@ -307136,7 +307946,7 @@
           "context": 262144
         },
         "cost": {
-          "input": 0.042,
+          "input": 0.021,
           "output": 0
         },
         "type": "decision",
@@ -354728,9 +355538,9 @@
           "output": 384000
         },
         "cost": {
-          "input": 0.40788,
-          "output": 1.22364,
-          "cache_read": 0.012978
+          "input": 0.29458,
+          "output": 0.88374,
+          "cache_read": 0.009373
         },
         "tool_call": true,
         "reasoning": true,
@@ -419469,9 +420279,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 1,
-          "output": 5,
-          "cache_read": 0.1
+          "input": 2,
+          "output": 10,
+          "cache_read": 0.2
         },
         "tool_call": true,
         "reasoning": true,

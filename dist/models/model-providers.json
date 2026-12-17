@@ -61314,10 +61314,25 @@
     "id": "checkpoint",
     "name": "Check Point / Lakera",
     "api": "https://api.lakera.ai/v2",
+    "api_key_url": "https://docs.lakera.ai/docs/api",
+    "doc": "https://docs.lakera.ai/docs/api",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "lakera-guard-1": {
+        "id": "lakera-guard-1",
+        "name": "Lakera Guard 1",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   },
   "chutes": {
     "id": "chutes",
@@ -328785,12 +328800,79 @@
   "reducto": {
     "id": "reducto",
     "name": "Reducto",
-    "api_key_url": "https://docs.reducto.ai/",
-    "doc": "https://docs.reducto.ai/",
+    "api": "https://platform.reducto.ai",
+    "api_key_url": "https://docs.reducto.ai/parse/r-1",
+    "doc": "https://docs.reducto.ai/parse/r-1",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "legacy": {
+        "id": "legacy",
+        "name": "Legacy Parse",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "r-1": {
+        "id": "r-1",
+        "name": "r-1",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "r-1-latest": {
+        "id": "r-1-latest",
+        "name": "r-1 Latest",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "r-1-mini": {
+        "id": "r-1-mini",
+        "name": "r-1 mini",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "r-1-mini-latest": {
+        "id": "r-1-mini-latest",
+        "name": "r-1 mini Latest",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   },
   "reeva": {
     "id": "reeva",
@@ -336606,12 +336688,39 @@
     "id": "rev",
     "name": "Rev",
     "api": "https://api.rev.ai",
-    "api_key_url": "https://docs.rev.ai/",
-    "doc": "https://docs.rev.ai/",
+    "api_key_url": "https://docs.rev.ai/api/asynchronous/transcribers",
+    "doc": "https://docs.rev.ai/api/asynchronous/transcribers",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "machine": {
+        "id": "machine",
+        "name": "Reverb ASR (machine)",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "machine_v2": {
+        "id": "machine_v2",
+        "name": "Reverb ASR (machine_v2)",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   },
   "revana-si": {
     "id": "revana-si",

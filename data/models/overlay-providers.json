@@ -8432,6 +8432,8 @@
     "api": "https://api.cohere.com/v2",
     "models": {
       "parse-v5.1": {"name": "Parse v5.1", "type": "text", "modalities": {"input": ["image","pdf"], "output": ["text"]}},
+      "cohere-transcribe-2.0": {"name": "Cohere Transcribe 2.0", "type": "audio", "modalities": {"input": ["audio"], "output": ["text"]}, "free": true, "free_conditions": "Trial API key: Audio Transcriptions limited to 20 requests/min and 1,000 requests/month; production via Model Vault or sales."},
+      "cohere-transcribe-2.0-nano": {"name": "Cohere Transcribe 2.0 Nano", "type": "audio", "modalities": {"input": ["audio"], "output": ["text"]}, "free": true, "free_conditions": "Trial API key: Audio Transcriptions limited to 20 requests/min and 1,000 requests/month; production via Model Vault or sales."},
       "embed-v5.0-pro": {
         "name": "embed-v5.0-pro",
         "type": "embedding"
@@ -19035,7 +19037,10 @@
       "lightricks/ltx-2.5/layout-to-render": {"name": "LTX-2.5 Layout to Render (fal)", "type": "video", "modalities": {"input": ["video", "image", "text"], "output": ["video"]}},
       "pixverse/v7/text-to-video": {"name": "PixVerse V7 Text to Video (fal)", "type": "video", "modalities": {"input": ["text"], "output": ["video", "audio"]}},
       "pixverse/v7/image-to-video": {"name": "PixVerse V7 Image to Video (fal)", "type": "video", "modalities": {"input": ["image", "text"], "output": ["video", "audio"]}},
-      "pixverse/v7/reference-to-video": {"name": "PixVerse V7 Reference to Video (fal)", "type": "video", "modalities": {"input": ["text", "image", "video", "audio"], "output": ["video", "audio"]}}
+      "pixverse/v7/reference-to-video": {"name": "PixVerse V7 Reference to Video (fal)", "type": "video", "modalities": {"input": ["text", "image", "video", "audio"], "output": ["video", "audio"]}},
+      "kling/v4.5-preview/text-to-video": {"name": "Kling 4.5 Preview Text to Video (fal)", "type": "video", "modalities": {"input": ["text"], "output": ["video", "audio"]}},
+      "kling/v4.5-preview/image-to-video": {"name": "Kling 4.5 Preview Image to Video (fal)", "type": "video", "modalities": {"input": ["image", "text"], "output": ["video", "audio"]}},
+      "kling/v4.5-preview/draft-to-video": {"name": "Kling 4.5 Preview Draft to Video (fal)", "type": "video", "modalities": {"input": ["video"], "output": ["video", "audio"]}}
     }
   },
   "fanar": {
@@ -21976,6 +21981,12 @@
         "name": "Ideogram 4.6",
         "type": "image"
       },
+      "tripo-3-1": {"name": "Tripo 3.1 (Ideogram 3D)", "type": "3d", "modalities": {"input": ["text", "image"], "output": ["3d"]}},
+      "hunyuan-3d-3-1-pro": {"name": "Hunyuan3D 3.1 Pro (Ideogram 3D)", "type": "3d", "modalities": {"input": ["text", "image"], "output": ["3d"]}},
+      "hunyuan-3d-3-1-rapid": {"name": "Hunyuan3D 3.1 Rapid (Ideogram 3D)", "type": "3d", "modalities": {"input": ["text", "image"], "output": ["3d"]}},
+      "meshy-7-5": {"name": "Meshy 7.5 (Ideogram 3D)", "type": "3d", "modalities": {"input": ["text", "image"], "output": ["3d"]}},
+      "seed3d-3": {"name": "Seed3D 3.0 (Ideogram 3D)", "type": "3d", "modalities": {"input": ["image"], "output": ["3d"]}},
+      "auto": {"name": "Ideogram 3D Auto", "type": "3d", "modalities": {"input": ["text", "image"], "output": ["3d"]}},
       "ideogram-4-5": {
         "name": "Ideogram 4.5",
         "type": "image"
@@ -24459,7 +24470,8 @@
       "jina-reranker-v3.5": {
         "name": "Jina Reranker v3.5",
         "type": "reranking"
-      }
+      },
+      "jina-decision-v1": {"name": "Jina Decision v1", "type": "decision", "modalities": {"input": ["text"], "output": ["text"]}, "limit": {"context": 262144}, "cost": {"input": 0.02, "output": 0}}
     }
   },
   "joingonka": {
@@ -33271,7 +33283,9 @@
         "cost": {"input": 0, "output": 0},
         "free": true,
         "free_conditions": "Free on OpenRouter Decisions API until 2026-12-31; then $0.00075/request + $0.0025/1M input tokens"
-      }
+      },
+      "meta/muse-image-2": {"name": "Muse Image 2 (OpenRouter)", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}},
+      "meta/muse-video-2": {"name": "Muse Video 2 (OpenRouter)", "type": "video", "modalities": {"input": ["text", "image", "video", "audio"], "output": ["video", "audio"]}}
     }
   },
   "opentyphoon": {
@@ -33960,7 +33974,7 @@
       "guardian-1-decider": {"name": "Guardian 1 Decider", "type": "decision", "modalities": {"input": ["text", "image"], "output": ["text"]}, "limit": {"context": 262144}, "cost": {"input": 0.02, "output": 0}},
       "guardian-decider-latest": {"name": "Guardian Decider Latest", "type": "decision", "modalities": {"input": ["text", "image"], "output": ["text"]}, "limit": {"context": 262144}, "cost": {"input": 0.02, "output": 0}},
       "pplx-decider-v1.2": {"name": "PPLX Decider v1.2", "type": "decision", "modalities": {"input": ["text", "image"], "output": ["text"]}, "limit": {"context": 262144}, "cost": {"input": 0.02, "output": 0}},
-      "pplx-decider-flash-v1.2": {"name": "PPLX Decider Flash v1.2", "type": "decision", "modalities": {"input": ["text", "image"], "output": ["text"]}, "limit": {"context": 262144}, "cost": {"input": 0.01, "output": 0}},
+      "pplx-decider-flash-v1.2": {"name": "PPLX Decider Flash v1.2", "type": "decision", "status": "deprecated", "modalities": {"input": ["text", "image"], "output": ["text"]}, "limit": {"context": 262144}, "cost": {"input": 0.01, "output": 0}},
       "pplx-embed-v2-context-0.6b": {"name": "PPLX Embed v2 Context 0.6B", "type": "embedding", "modalities": {"input": ["text", "image"], "output": ["text"]}, "cost": {"input": 0.02, "output": 0}},
       "pplx-embed-v2-context-9b": {"name": "PPLX Embed v2 Context 9B", "type": "embedding", "modalities": {"input": ["text", "image"], "output": ["text"]}, "cost": {"input": 0.12, "output": 0}},
       "pplx-embed-v1-0.6b": {"name": "PPLX Embed v1 0.6B", "type": "embedding", "modalities": {"input": ["text"], "output": ["text"]}, "cost": {"input": 0.004, "output": 0}},
@@ -35302,6 +35316,7 @@
         "name": "P-Image",
         "type": "image"
       },
+      "p-image-2": {"name": "P-Image-2", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}},
       "p-image-ideogram": {
         "name": "P-Image-Ideogram",
         "type": "image"
@@ -39376,6 +39391,7 @@
     "type": "video",
     "modalities": {"input": ["text", "image", "video", "audio"], "output": ["video", "audio"]}
    },
+      "kling_4_5": {"name": "Kling 4.5 (Runway)", "type": "video", "modalities": {"input": ["text", "image"], "output": ["video", "audio"]}},
       "gen4_turbo": {
         "name": "Gen-4 Turbo",
         "type": "video"
@@ -101756,6 +101772,211 @@
             "audio"
           ]
         }
+      }
+    }
+  },
+  "xiaozhan-aihub": {
+    "id": "xiaozhan-aihub",
+    "name": "XiaoZhan AIhub",
+    "api": "https://api.dflop.top/v1",
+    "homepage": "https://model.dflop.top",
+    "doc": "https://model.dflop.top/en/docs/faq",
+    "models": {
+      "gpt-6-luna": {
+        "name": "GPT-6 Luna (XiaoZhan AIhub)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true,
+        "free": true,
+        "free_conditions": "Free tier: 120 credits on signup plus 100 credits per daily login, usable across models; credit pricing beyond that."
+      },
+      "claude-sonnet-4-6": {
+        "name": "Claude Sonnet 4.6 (XiaoZhan AIhub)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true,
+        "free": true,
+        "free_conditions": "Free tier: 120 credits on signup plus 100 credits per daily login, usable across models; credit pricing beyond that."
+      },
+      "codex-auto-review": {
+        "name": "Codex Auto Review (XiaoZhan AIhub)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true,
+        "limit": {
+          "context": 272000
+        },
+        "cost": {
+          "input": 0.06,
+          "output": 0.36
+        },
+        "free": true,
+        "free_conditions": "Free tier: 120 credits on signup plus 100 credits per daily login, usable across models; credit pricing beyond that."
+      },
+      "gpt-5.6-luna": {
+        "name": "GPT-5.6 Luna (XiaoZhan AIhub)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true,
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 0.06,
+          "output": 0.36
+        },
+        "free": true,
+        "free_conditions": "Free tier: 120 credits on signup plus 100 credits per daily login, usable across models; credit pricing beyond that."
+      },
+      "deepseek-v4.1-flash": {
+        "name": "DeepSeek V4.1 Flash (XiaoZhan AIhub)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true,
+        "free": true,
+        "free_conditions": "Free tier: 120 credits on signup plus 100 credits per daily login, usable across models; credit pricing beyond that."
+      },
+      "gpt-image-2": {
+        "name": "GPT Image 2 (XiaoZhan AIhub)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        },
+        "free": true,
+        "free_conditions": "Free tier: 120 credits on signup plus 100 credits per daily login, usable across models; credit pricing beyond that."
+      }
+    }
+  },
+  "aireiter": {
+    "id": "aireiter",
+    "name": "AIReiter",
+    "api": "https://aireiter.com/api/v1",
+    "homepage": "https://aireiter.com",
+    "doc": "https://docs.aireiter.com/en/overview",
+    "models": {
+      "qwen3.8-max": {
+        "name": "Qwen3.8 Max (AIReiter)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true,
+        "limit": {
+          "context": 1000000,
+          "output": 131072
+        },
+        "cost": {
+          "input": 0.8571,
+          "output": 2.5714,
+          "cache_read": 0.1071
+        }
+      },
+      "qwen3.8-flash": {
+        "name": "Qwen3.8 Flash (AIReiter)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true,
+        "cost": {
+          "input": 0.057,
+          "output": 0.193
+        }
+      },
+      "claude-sonnet-5-5": {
+        "name": "Claude Sonnet 5.5 (AIReiter)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true
+      }
+    }
+  },
+  "ultralytics": {
+    "id": "ultralytics",
+    "name": "Ultralytics Platform",
+    "api": "https://api.ultralytics.com/v1/predict",
+    "homepage": "https://www.ultralytics.com/",
+    "doc": "https://docs.ultralytics.com/platform/data/annotation",
+    "models": {
+      "vlm-2b": {
+        "name": "Ultralytics VLM1 2B",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "free": true,
+        "free_conditions": "Free for a limited time per official announcement; no end date or later pricing published."
+      },
+      "vlm-4b": {
+        "name": "Ultralytics VLM1 4B",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "free": true,
+        "free_conditions": "Free for a limited time per official announcement; no end date or later pricing published."
       }
     }
   }

@@ -97376,5 +97376,150 @@
         "tool_call": true
       }
     }
+  },
+  "asari": {
+    "id": "asari",
+    "name": "Asari AI",
+    "api": "https://api.asari.ai/api/v1/serving",
+    "homepage": "https://asari.ai/",
+    "doc": "https://docs.asari.ai/quickstart",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.asari.ai/api/v1/serving",
+        "auth_required": true
+      },
+      {
+        "protocol": "anthropic",
+        "base_url": "https://api.asari.ai/api/v1/serving/anthropic",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "models": {
+      "deepseek-v4.1-flash-1214": {
+        "name": "DeepSeek V4.1 Flash 1214",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true,
+        "limit": {
+          "context": 1048576,
+          "output": 393216
+        },
+        "cost": {
+          "input": 0.35,
+          "output": 1.4,
+          "cache_read": 0.007
+        }
+      },
+      "deepseek-v4.1-flash-1214-flex": {
+        "name": "DeepSeek V4.1 Flash 1214 (Flex)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true,
+        "limit": {
+          "context": 1048576,
+          "output": 393216
+        },
+        "cost": {
+          "input": 0.05,
+          "output": 0.49,
+          "cache_read": 0.0025
+        }
+      },
+      "deepseek-v4.1-flash-1017-flex": {
+        "name": "DeepSeek V4.1 Flash 1017 (Flex)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true,
+        "limit": {
+          "context": 1048576,
+          "output": 393216
+        },
+        "cost": {
+          "input": 0.025,
+          "output": 0.245,
+          "cache_read": 0.00125
+        }
+      }
+    }
+  },
+  "aperture-syndicate": {
+    "id": "aperture-syndicate",
+    "name": "ASAI (Aperture Syndicate)",
+    "api": "https://asai.aperturesyndicate.com/api/v1",
+    "homepage": "https://aperturesyndicate.com/",
+    "doc": "https://docs.aperturesyndicate.com/en/api/asai",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://asai.aperturesyndicate.com/api/v1",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "models": {
+      "asai-mini": {
+        "name": "ASAI Mini",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true,
+        "limit": {
+          "output": 32768
+        }
+      },
+      "asai-arc": {
+        "name": "ASAI Arc",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true,
+        "limit": {
+          "output": 32768
+        }
+      },
+      "asai-reply-mini": {
+        "name": "ASAI Reply Mini",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   }
 }

@@ -61959,10 +61959,96 @@
   "civo-relaxai": {
     "id": "civo-relaxai",
     "name": "Civo relaxAI",
+    "api": "https://api.relax.ai/v1",
+    "api_key_url": "https://www.relax.ai/docs/integrations/introduction",
+    "doc": "https://www.relax.ai/docs/integrations/introduction",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "DeepSeek-V4-Pro": {
+        "id": "DeepSeek-V4-Pro",
+        "name": "DeepSeek V4 Pro",
+        "limit": {
+          "context": 1049000
+        },
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "DeepSeek-V41-Flash": {
+        "id": "DeepSeek-V41-Flash",
+        "name": "DeepSeek V4.1 Flash",
+        "limit": {
+          "context": 1049000
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "Mistral-7b-embedding": {
+        "id": "Mistral-7b-embedding",
+        "name": "Mistral 7B Embedding",
+        "limit": {
+          "context": 32000
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "Muse-Glimmer-30B": {
+        "id": "Muse-Glimmer-30B",
+        "name": "Muse Glimmer 30B",
+        "limit": {
+          "context": 131000
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "Nemotron-3-Super": {
+        "id": "Nemotron-3-Super",
+        "name": "Nemotron 3 Super",
+        "limit": {
+          "context": 262000
+        },
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   },
   "claid": {
     "id": "claid",
@@ -159570,10 +159656,50 @@
   "greennode-maas": {
     "id": "greennode-maas",
     "name": "GreenNode MaaS",
+    "api": "https://maas-llm-aiplatform-hcm.api.vngcloud.vn/v1",
+    "api_key_url": "https://greennode.ai/en/product/model-as-a-service",
+    "doc": "https://greennode.ai/en/product/model-as-a-service",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "z-ai/deepseek-v4.1-flash": {
+        "id": "z-ai/deepseek-v4.1-flash",
+        "name": "DeepSeek V4.1 Flash",
+        "limit": {
+          "context": 1000000,
+          "output": 384000
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "z-ai/glm-5.3": {
+        "id": "z-ai/glm-5.3",
+        "name": "GLM-5.3",
+        "limit": {
+          "context": 1000000,
+          "output": 128000
+        },
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   },
   "greenpt": {
     "id": "greenpt",

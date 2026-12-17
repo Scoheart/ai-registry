@@ -52719,13 +52719,35 @@
   "articul8": {
     "id": "articul8",
     "name": "Articul8",
-    "api": "https://api.articul8.ai/bivia/boolean",
-    "api_key_url": "https://docs.articul8.ai/bivia/quickstart/",
-    "doc": "https://docs.articul8.ai/bivia/quickstart/",
+    "api": "https://api.articul8.ai/bivia",
+    "api_key_url": "https://docs.articul8.ai/bivia",
+    "doc": "https://docs.articul8.ai/bivia",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "dec-1": {
+        "id": "dec-1",
+        "name": "Bivia dec-1",
+        "cost": {
+          "input": 0.042,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio",
+            "video",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   },
   "asai": {
     "id": "asai",
@@ -53785,10 +53807,66 @@
   "async": {
     "id": "async",
     "name": "Async",
+    "api": "https://api.async.com",
+    "api_key_url": "https://docs.async.com/models-2161359m0",
+    "doc": "https://docs.async.com/models-2161359m0",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "async_asr_v1.0": {
+        "id": "async_asr_v1.0",
+        "name": "Async ASR v1.0",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "async_flash_v1.0": {
+        "id": "async_flash_v1.0",
+        "name": "Async Flash v1.0",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "async_flash_v1.5": {
+        "id": "async_flash_v1.5",
+        "name": "Async Flash v1.5",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "async_pro_v1.0": {
+        "id": "async_pro_v1.0",
+        "name": "Async Pro v1.0",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      }
+    }
   },
   "atlara": {
     "id": "atlara",

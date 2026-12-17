@@ -186383,6 +186383,111 @@
       }
     }
   },
+  "imagga": {
+    "id": "imagga",
+    "name": "Imagga",
+    "api": "https://api.imagga.com",
+    "api_key_url": "https://docs.imagga.com/",
+    "doc": "https://docs.imagga.com/",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "adult_content": {
+        "id": "adult_content",
+        "name": "Imagga Adult Content Categorizer",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "general_v3": {
+        "id": "general_v3",
+        "name": "Imagga General Categorizer",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "light": {
+        "id": "light",
+        "name": "Imagga Tagging Light",
+        "free": true,
+        "free_conditions": "Free plan 100 requests/month, light model on all plans",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "personal_photos": {
+        "id": "personal_photos",
+        "name": "Imagga Personal Photos Categorizer",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "pro": {
+        "id": "pro",
+        "name": "Imagga Tagging Pro",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "realestate_dwellings": {
+        "id": "realestate_dwellings",
+        "name": "Imagga Real Estate Dwellings Categorizer",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "realestate_rooms": {
+        "id": "realestate_rooms",
+        "name": "Imagga Real Estate Rooms Categorizer",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "imgapi-vip": {
     "id": "imgapi-vip",
     "name": "imgapi.vip",

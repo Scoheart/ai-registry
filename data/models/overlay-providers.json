@@ -28559,6 +28559,13 @@
       "Mistral AI"
     ],
     "models": {
+      "mistral-ocr-4-1": {"name": "Mistral OCR 4.1", "modalities": {"input": ["image"], "output": ["text"]}},
+      "mistral-ocr-latest": {"name": "Mistral OCR Latest", "modalities": {"input": ["image"], "output": ["text"]}},
+      "mistral-ocr-2512": {"name": "Mistral OCR 3", "modalities": {"input": ["image"], "output": ["text"]}},
+      "voxtral-mini-tts-3-0": {"name": "Voxtral Mini TTS 3", "type": "speech", "modalities": {"input": ["text"], "output": ["audio"]}},
+      "voxtral-mini-transcribe-3-0": {"name": "Voxtral Mini Transcribe 3", "type": "transcription", "modalities": {"input": ["audio"], "output": ["text"]}},
+      "voxtral-mini-transcribe-realtime-3-0": {"name": "Voxtral Mini Transcribe Realtime 3", "type": "transcription", "modalities": {"input": ["audio"], "output": ["text"]}},
+      "voxtral-small-transcribe-3-0": {"name": "Voxtral Small Transcribe 3", "type": "transcription", "modalities": {"input": ["audio"], "output": ["text"]}},
       "codestral-embed": {
         "name": "Codestral Embed",
         "type": "embedding"
@@ -33909,6 +33916,16 @@
       "Perplexity Sonar"
     ],
     "models": {
+      "guardian-1-decider": {"name": "Guardian 1 Decider", "type": "decision", "modalities": {"input": ["text", "image"], "output": ["text"]}, "limit": {"context": 262144}, "cost": {"input": 0.02, "output": 0}},
+      "guardian-decider-latest": {"name": "Guardian Decider Latest", "type": "decision", "modalities": {"input": ["text", "image"], "output": ["text"]}, "limit": {"context": 262144}, "cost": {"input": 0.02, "output": 0}},
+      "pplx-decider-v1.2": {"name": "PPLX Decider v1.2", "type": "decision", "modalities": {"input": ["text", "image"], "output": ["text"]}, "limit": {"context": 262144}, "cost": {"input": 0.02, "output": 0}},
+      "pplx-decider-flash-v1.2": {"name": "PPLX Decider Flash v1.2", "type": "decision", "modalities": {"input": ["text", "image"], "output": ["text"]}, "limit": {"context": 262144}, "cost": {"input": 0.01, "output": 0}},
+      "pplx-embed-v2-context-0.6b": {"name": "PPLX Embed v2 Context 0.6B", "type": "embedding", "modalities": {"input": ["text", "image"], "output": ["text"]}, "cost": {"input": 0.02, "output": 0}},
+      "pplx-embed-v2-context-9b": {"name": "PPLX Embed v2 Context 9B", "type": "embedding", "modalities": {"input": ["text", "image"], "output": ["text"]}, "cost": {"input": 0.12, "output": 0}},
+      "pplx-embed-v1-0.6b": {"name": "PPLX Embed v1 0.6B", "type": "embedding", "modalities": {"input": ["text"], "output": ["text"]}, "cost": {"input": 0.004, "output": 0}},
+      "pplx-embed-v1-4b": {"name": "PPLX Embed v1 4B", "type": "embedding", "modalities": {"input": ["text"], "output": ["text"]}, "cost": {"input": 0.03, "output": 0}},
+      "pplx-embed-context-v1-0.6b": {"name": "PPLX Embed Context v1 0.6B", "type": "embedding", "modalities": {"input": ["text"], "output": ["text"]}, "cost": {"input": 0.008, "output": 0}},
+      "pplx-embed-context-v1-4b": {"name": "PPLX Embed Context v1 4B", "type": "embedding", "modalities": {"input": ["text"], "output": ["text"]}, "cost": {"input": 0.05, "output": 0}},
       "pplx-decider-v1.3": {"name": "PPLX Decider v1.3", "type": "decision", "modalities": {"input": ["text", "image"], "output": ["text"]}, "limit": {"context": 262144}, "cost": {"input": 0.02, "output": 0}},
       "pplx-decider-flash-v1.3": {"name": "PPLX Decider Flash v1.3", "type": "decision", "modalities": {"input": ["text", "image"], "output": ["text"]}, "limit": {"context": 262144}, "cost": {"input": 0.01, "output": 0}},
       "pplx-decider-latest": {"name": "PPLX Decider Latest", "type": "decision", "modalities": {"input": ["text", "image"], "output": ["text"]}, "limit": {"context": 262144}, "cost": {"input": 0.02, "output": 0}},

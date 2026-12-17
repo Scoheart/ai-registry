@@ -33193,6 +33193,15 @@
       "nvidia/nemotron-3-embed-1b:free": {
         "name": "Nemotron 3 Embed 1B (free)",
         "type": "embedding"
+      },
+      "langchain/raven-1:free": {
+        "name": "LangChain Raven 1 (free)",
+        "type": "decision",
+        "modalities": {"input": ["text"], "output": ["text"]},
+        "limit": {"context": 5000000},
+        "cost": {"input": 0, "output": 0},
+        "free": true,
+        "free_conditions": "Free on OpenRouter Decisions API until 2026-12-31; then $0.00075/request + $0.0025/1M input tokens"
       }
     }
   },
@@ -99525,6 +99534,324 @@
           "output": [
             "text"
           ]
+        }
+      }
+    }
+  },
+  "tokentractor": {
+    "id": "tokentractor",
+    "name": "TokenTractor",
+    "api": "https://api.tokentractor.com/v1",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.tokentractor.com/v1",
+        "auth_required": true
+      },
+      {
+        "protocol": "anthropic",
+        "base_url": "https://api.tokentractor.com",
+        "auth_required": true
+      }
+    ],
+    "homepage": "https://tokentractor.com/",
+    "doc": "https://tokentractor.com/docs",
+    "models": {
+      "openai/gpt-6.2-astra": {
+        "name": "GPT-6.2 Astra (TokenTractor)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1050000
+        },
+        "cost": {
+          "input": 4,
+          "output": 20
+        }
+      },
+      "openai/gpt-6.2-sol": {
+        "name": "GPT-6.2 Sol (TokenTractor)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1050000
+        },
+        "cost": {
+          "input": 1,
+          "output": 5
+        }
+      },
+      "openai/gpt-6.1-terra": {
+        "name": "GPT-6.1 Terra (TokenTractor)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1050000
+        },
+        "cost": {
+          "input": 0.8,
+          "output": 4
+        }
+      },
+      "openai/gpt-6-luna": {
+        "name": "GPT-6 Luna (TokenTractor)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1050000
+        },
+        "cost": {
+          "input": 0.08,
+          "output": 0.4
+        }
+      },
+      "anthropic/claude-fable-5-2": {
+        "name": "Claude Fable 5.2 (TokenTractor)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 5.6,
+          "output": 28
+        }
+      },
+      "anthropic/claude-opus-5-5": {
+        "name": "Claude Opus 5.5 (TokenTractor)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 2,
+          "output": 10
+        }
+      },
+      "anthropic/claude-sonnet-5-5": {
+        "name": "Claude Sonnet 5.5 (TokenTractor)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 1.6,
+          "output": 8
+        }
+      },
+      "anthropic/claude-haiku-5-5": {
+        "name": "Claude Haiku 5.5 (TokenTractor)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 0.08,
+          "output": 0.4
+        }
+      }
+    }
+  },
+  "beatmusic": {
+    "id": "beatmusic",
+    "name": "BeatMusic",
+    "api": "https://beatmusic.ai/api/v1",
+    "homepage": "https://beatmusic.ai/ai-music-api",
+    "doc": "https://beatmusic.ai/ai-music-api/docs",
+    "models": {
+      "pro": {
+        "name": "BeatMusic Pro",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "text",
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "lite": {
+        "name": "BeatMusic Lite",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "text",
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      }
+    }
+  },
+  "videogen": {
+    "id": "videogen",
+    "name": "VideoGen",
+    "api": "https://api.videogen.io/v1",
+    "homepage": "https://videogen.io/",
+    "doc": "https://docs.videogen.io/guides/model-1",
+    "models": {
+      "model-1": {
+        "name": "VideoGen Model 1",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      }
+    }
+  },
+  "bespoke-labs": {
+    "id": "bespoke-labs",
+    "name": "Bespoke Labs",
+    "api": "https://api.bespokelabs.ai",
+    "homepage": "https://bespokelabs.ai/",
+    "doc": "https://docs.bespokelabs.ai/nimble/overview",
+    "models": {
+      "nimble-v4.1-max": {
+        "name": "Nimble v4.1 Max",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.04,
+          "output": 0
+        }
+      },
+      "nimble-v4-max": {
+        "name": "Nimble v4 Max",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.04,
+          "output": 0
+        }
+      },
+      "nimble-latest": {
+        "name": "Nimble Latest",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.04,
+          "output": 0
+        }
+      }
+    }
+  },
+  "eu-jev": {
+    "id": "eu-jev",
+    "name": "eu/jev",
+    "api": "https://eu-jev.com",
+    "homepage": "https://eu-jev.com/",
+    "doc": "https://jev.bevel.software/docs",
+    "models": {
+      "eu-jeff-latest": {
+        "name": "eu/jev Jeff Latest",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 32768
+        }
+      },
+      "eu-jeff-1.0.0": {
+        "name": "eu/jev Jeff 1.0.0",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 32768
         }
       }
     }

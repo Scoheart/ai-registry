@@ -99433,5 +99433,100 @@
         }
       }
     }
+  },
+  "imagga": {
+    "id": "imagga",
+    "name": "Imagga",
+    "api": "https://api.imagga.com",
+    "homepage": "https://imagga.com/",
+    "doc": "https://docs.imagga.com/",
+    "models": {
+      "light": {
+        "name": "Imagga Tagging Light",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "free": true,
+        "free_conditions": "Free plan 100 requests/month, light model on all plans"
+      },
+      "pro": {
+        "name": "Imagga Tagging Pro",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "general_v3": {
+        "name": "Imagga General Categorizer",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "personal_photos": {
+        "name": "Imagga Personal Photos Categorizer",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "realestate_dwellings": {
+        "name": "Imagga Real Estate Dwellings Categorizer",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "realestate_rooms": {
+        "name": "Imagga Real Estate Rooms Categorizer",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "adult_content": {
+        "name": "Imagga Adult Content Categorizer",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   }
 }

@@ -32456,7 +32456,14 @@
       "nvidia/nv-rerankqa-mistral-4b-v3": {
         "name": "NV RerankQA Mistral 4B v3",
         "type": "reranking"
-      }
+      },
+  "nvidia/nemotron-3.5-decision-8b": {
+   "name": "Nemotron 3.5 Decision 8B",
+   "type": "decision",
+   "modalities": {"input": ["text"], "output": ["text"]},
+   "free": true,
+   "free_conditions": "Free prototype endpoint on NVIDIA API Catalog (POST https://integrate.api.nvidia.com/v1/systemone, Bearer API key); no production token price listed."
+  }
     }
   },
   "nyckel": {
@@ -51554,13 +51561,6 @@
     ],
     "api_key_url": "https://zenmux.ai/",
     "icon": "zenmux.svg"
-  },
-  "zeroentropy": {
-    "id": "zeroentropy",
-    "name": "ZeroEntropy",
-    "api": "https://api.zeroentropy.dev/v1",
-    "homepage": "https://docs.zeroentropy.dev/",
-    "doc": "https://docs.zeroentropy.dev/"
   },
   "zerolimitai": {
     "id": "zerolimitai",
@@ -100770,6 +100770,318 @@
         },
         "free": true,
         "free_conditions": "Preview access; free plan 50 pages per day, 10 requests per minute."
+      }
+    }
+  },
+  "protoface": {
+    "id": "protoface",
+    "name": "Protoface",
+    "api": "https://llm.protoface.com/v1",
+    "homepage": "https://protoface.com/",
+    "doc": "https://docs.protoface.com/",
+    "models": {
+      "deepseek/deepseek-v4.1-flash-1214": {
+        "name": "DeepSeek V4.1 Flash 1214 (Protoface)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true,
+        "cost": {
+          "input": 0.089,
+          "output": 0.35,
+          "cache_read": 0.0025
+        }
+      },
+      "moonshotai/kimi-k3.1-pro": {
+        "name": "Kimi K3.1 Pro (Protoface)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true,
+        "cost": {
+          "input": 2.0,
+          "output": 10.0,
+          "cache_read": 0.2
+        }
+      },
+      "z-ai/glm-5.3": {
+        "name": "GLM 5.3 (Protoface)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true,
+        "cost": {
+          "input": 0.9,
+          "output": 4.0,
+          "cache_read": 0.2
+        }
+      },
+      "z-ai/glm-5.3-flash": {
+        "name": "GLM 5.3 Flash (Protoface)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true,
+        "cost": {
+          "input": 0.15,
+          "output": 0.5,
+          "cache_read": 0.03
+        }
+      }
+    }
+  },
+  "modelpop": {
+    "id": "modelpop",
+    "name": "ModelPop AI",
+    "api": "https://modelpop.dev/v1",
+    "homepage": "https://modelpop.dev/",
+    "doc": "https://modelpop.dev/pricing",
+    "models": {
+      "gpt-6.3-astra": {
+        "name": "GPT-6.3 Astra (ModelPop)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true,
+        "cost": {
+          "input": 1.8,
+          "output": 9.0,
+          "cache_read": 0.09
+        }
+      },
+      "claude-opus-5-5": {
+        "name": "Claude Opus 5.5 (ModelPop)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true,
+        "cost": {
+          "input": 1.25,
+          "output": 6.25
+        }
+      },
+      "claude-sonnet-5-5": {
+        "name": "Claude Sonnet 5.5 (ModelPop)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true,
+        "cost": {
+          "input": 0.62,
+          "output": 3.1
+        }
+      },
+      "gpt-6.2-sol": {
+        "name": "GPT-6.2 Sol (ModelPop)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true,
+        "cost": {
+          "input": 0.44,
+          "output": 2.2
+        }
+      },
+      "gpt-image-2.6-flare": {
+        "name": "GPT Image 2.6 Flare (ModelPop)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "midjourney-imagine": {
+        "name": "Midjourney Imagine (ModelPop)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "nano-banana-pro": {
+        "name": "Nano Banana Pro (ModelPop)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "grok-imagine-video-1.5": {
+        "name": "Grok Imagine Video 1.5 (ModelPop)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "wan3.0-video": {
+        "name": "Wan 3.0 Video (ModelPop)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "seedance-2.5": {
+        "name": "Seedance 2.5 (ModelPop)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      }
+    }
+  },
+  "assetfeed": {
+    "id": "assetfeed",
+    "name": "AssetFeed",
+    "api": "https://api.assetfeed.com/api/v1",
+    "homepage": "https://assetfeed.com/",
+    "doc": "https://assetfeed.com/models",
+    "models": {
+      "assetfeed/assetfeed-rerank-v1": {
+        "name": "AssetFeed Rerank v1",
+        "type": "reranking"
+      },
+      "assetfeed/assetfeed-embed-v1.3": {
+        "name": "AssetFeed Embed v1.3",
+        "type": "embedding"
+      },
+      "assetfeed/assetfeed-ocr-v1": {
+        "name": "AssetFeed OCR v1",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "assetfeed/assetfeed-ai-detector-v0.5": {
+        "name": "AssetFeed AI Detector v0.5",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "assetfeed-classifier-v1": {
+        "name": "AssetFeed Classifier v1",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "desertgrid": {
+    "id": "desertgrid",
+    "name": "DesertGrid",
+    "api": "https://api.desertgrid.ai/v1",
+    "homepage": "https://desertgrid.ai/",
+    "doc": "https://desertgrid.ai/",
+    "models": {
+      "deepseek-v4-flash": {
+        "name": "DeepSeek V4 Flash (DesertGrid)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true,
+        "cost": {
+          "input": 0.14,
+          "output": 0.28
+        }
       }
     }
   }

@@ -32698,6 +32698,70 @@
       }
     }
   },
+  "aireiter": {
+    "id": "aireiter",
+    "name": "AIReiter",
+    "api": "https://aireiter.com/api/v1",
+    "api_key_url": "https://docs.aireiter.com/en/overview",
+    "doc": "https://docs.aireiter.com/en/overview",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "claude-sonnet-5-5": {
+        "id": "claude-sonnet-5-5",
+        "name": "Claude Sonnet 5.5 (AIReiter)",
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3.8-flash": {
+        "id": "qwen3.8-flash",
+        "name": "Qwen3.8 Flash (AIReiter)",
+        "cost": {
+          "input": 0.057,
+          "output": 0.193
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3.8-max": {
+        "id": "qwen3.8-max",
+        "name": "Qwen3.8 Max (AIReiter)",
+        "limit": {
+          "context": 1000000,
+          "output": 131072
+        },
+        "cost": {
+          "input": 0.8571,
+          "output": 2.5714,
+          "cache_read": 0.1071
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "airouter-kz": {
     "id": "airouter-kz",
     "name": "AI Router Kazakhstan",
@@ -85599,6 +85663,36 @@
           "input": [
             "text",
             "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "cohere-transcribe-2.0": {
+        "id": "cohere-transcribe-2.0",
+        "name": "Cohere Transcribe 2.0",
+        "free": true,
+        "free_conditions": "Trial API key: Audio Transcriptions limited to 20 requests/min and 1,000 requests/month; production via Model Vault or sales.",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "cohere-transcribe-2.0-nano": {
+        "id": "cohere-transcribe-2.0-nano",
+        "name": "Cohere Transcribe 2.0 Nano",
+        "free": true,
+        "free_conditions": "Trial API key: Audio Transcriptions limited to 20 requests/min and 1,000 requests/month; production via Model Vault or sales.",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "audio"
           ],
           "output": [
             "text"
@@ -144398,6 +144492,49 @@
         "name": "Nano Banana 2.1",
         "type": "image"
       },
+      "kling/v4.5-preview/draft-to-video": {
+        "id": "kling/v4.5-preview/draft-to-video",
+        "name": "Kling 4.5 Preview Draft to Video (fal)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "video"
+          ],
+          "output": [
+            "video",
+            "audio"
+          ]
+        }
+      },
+      "kling/v4.5-preview/image-to-video": {
+        "id": "kling/v4.5-preview/image-to-video",
+        "name": "Kling 4.5 Preview Image to Video (fal)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "video",
+            "audio"
+          ]
+        }
+      },
+      "kling/v4.5-preview/text-to-video": {
+        "id": "kling/v4.5-preview/text-to-video",
+        "name": "Kling 4.5 Preview Text to Video (fal)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "video",
+            "audio"
+          ]
+        }
+      },
       "lightricks/ltx-2.5/layout-to-render": {
         "id": "lightricks/ltx-2.5/layout-to-render",
         "name": "LTX-2.5 Layout to Render (fal)",
@@ -186836,6 +186973,48 @@
       "overlay"
     ],
     "models": {
+      "auto": {
+        "id": "auto",
+        "name": "Ideogram 3D Auto",
+        "type": "3d",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "3d"
+          ]
+        }
+      },
+      "hunyuan-3d-3-1-pro": {
+        "id": "hunyuan-3d-3-1-pro",
+        "name": "Hunyuan3D 3.1 Pro (Ideogram 3D)",
+        "type": "3d",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "3d"
+          ]
+        }
+      },
+      "hunyuan-3d-3-1-rapid": {
+        "id": "hunyuan-3d-3-1-rapid",
+        "name": "Hunyuan3D 3.1 Rapid (Ideogram 3D)",
+        "type": "3d",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "3d"
+          ]
+        }
+      },
       "ideogram-3": {
         "id": "ideogram-3",
         "name": "Ideogram 3.0",
@@ -186865,6 +187044,47 @@
         "id": "ideogram-vector-1",
         "name": "Ideogram Vector 1",
         "type": "image"
+      },
+      "meshy-7-5": {
+        "id": "meshy-7-5",
+        "name": "Meshy 7.5 (Ideogram 3D)",
+        "type": "3d",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "3d"
+          ]
+        }
+      },
+      "seed3d-3": {
+        "id": "seed3d-3",
+        "name": "Seed3D 3.0 (Ideogram 3D)",
+        "type": "3d",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "3d"
+          ]
+        }
+      },
+      "tripo-3-1": {
+        "id": "tripo-3-1",
+        "name": "Tripo 3.1 (Ideogram 3D)",
+        "type": "3d",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "3d"
+          ]
+        }
       }
     }
   },
@@ -197576,6 +197796,26 @@
       "overlay"
     ],
     "models": {
+      "jina-decision-v1": {
+        "id": "jina-decision-v1",
+        "name": "Jina Decision v1",
+        "limit": {
+          "context": 262144
+        },
+        "cost": {
+          "input": 0.02,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "jina-embeddings-v3": {
         "id": "jina-embeddings-v3",
         "name": "Jina Embeddings v3",
@@ -324158,6 +324398,20 @@
           ]
         }
       },
+      "meta/muse-image-2": {
+        "id": "meta/muse-image-2",
+        "name": "Muse Image 2 (OpenRouter)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
       "meta/muse-spark-1.1": {
         "id": "meta/muse-spark-1.1",
         "name": "Muse Spark 1.1",
@@ -324312,6 +324566,23 @@
           ],
           "output": [
             "text"
+          ]
+        }
+      },
+      "meta/muse-video-2": {
+        "id": "meta/muse-video-2",
+        "name": "Muse Video 2 (OpenRouter)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "video",
+            "audio"
           ]
         }
       },
@@ -341637,6 +341908,7 @@
           "output": 0
         },
         "type": "decision",
+        "status": "deprecated",
         "modalities": {
           "input": [
             "text",
@@ -357410,6 +357682,20 @@
         "id": "p-image",
         "name": "P-Image",
         "type": "image"
+      },
+      "p-image-2": {
+        "id": "p-image-2",
+        "name": "P-Image-2",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
       },
       "p-image-edit": {
         "id": "p-image-edit",
@@ -384709,6 +384995,21 @@
         "id": "gwm1_avatars",
         "name": "GWM-1 Avatars",
         "type": "video"
+      },
+      "kling_4_5": {
+        "id": "kling_4_5",
+        "name": "Kling 4.5 (Runway)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video",
+            "audio"
+          ]
+        }
       },
       "mirelo_sfx_2_1": {
         "id": "mirelo_sfx_2_1",
@@ -452008,6 +452309,50 @@
       }
     }
   },
+  "ultralytics": {
+    "id": "ultralytics",
+    "name": "Ultralytics Platform",
+    "api": "https://api.ultralytics.com/v1/predict",
+    "api_key_url": "https://docs.ultralytics.com/platform/data/annotation",
+    "doc": "https://docs.ultralytics.com/platform/data/annotation",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "vlm-2b": {
+        "id": "vlm-2b",
+        "name": "Ultralytics VLM1 2B",
+        "free": true,
+        "free_conditions": "Free for a limited time per official announcement; no end date or later pricing published.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "vlm-4b": {
+        "id": "vlm-4b",
+        "name": "Ultralytics VLM1 4B",
+        "free": true,
+        "free_conditions": "Free for a limited time per official announcement; no end date or later pricing published.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "umans-ai": {
     "id": "umans-ai",
     "name": "Umans AI",
@@ -479857,6 +480202,123 @@
           ],
           "output": [
             "text"
+          ]
+        }
+      }
+    }
+  },
+  "xiaozhan-aihub": {
+    "id": "xiaozhan-aihub",
+    "name": "XiaoZhan AIhub",
+    "api": "https://api.dflop.top/v1",
+    "api_key_url": "https://model.dflop.top/en/docs/faq",
+    "doc": "https://model.dflop.top/en/docs/faq",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "claude-sonnet-4-6": {
+        "id": "claude-sonnet-4-6",
+        "name": "Claude Sonnet 4.6 (XiaoZhan AIhub)",
+        "free": true,
+        "free_conditions": "Free tier: 120 credits on signup plus 100 credits per daily login, usable across models; credit pricing beyond that.",
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "codex-auto-review": {
+        "id": "codex-auto-review",
+        "name": "Codex Auto Review (XiaoZhan AIhub)",
+        "free": true,
+        "free_conditions": "Free tier: 120 credits on signup plus 100 credits per daily login, usable across models; credit pricing beyond that.",
+        "limit": {
+          "context": 272000
+        },
+        "cost": {
+          "input": 0.06,
+          "output": 0.36
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4.1-flash": {
+        "id": "deepseek-v4.1-flash",
+        "name": "DeepSeek V4.1 Flash (XiaoZhan AIhub)",
+        "free": true,
+        "free_conditions": "Free tier: 120 credits on signup plus 100 credits per daily login, usable across models; credit pricing beyond that.",
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.6-luna": {
+        "id": "gpt-5.6-luna",
+        "name": "GPT-5.6 Luna (XiaoZhan AIhub)",
+        "free": true,
+        "free_conditions": "Free tier: 120 credits on signup plus 100 credits per daily login, usable across models; credit pricing beyond that.",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 0.06,
+          "output": 0.36
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6-luna": {
+        "id": "gpt-6-luna",
+        "name": "GPT-6 Luna (XiaoZhan AIhub)",
+        "free": true,
+        "free_conditions": "Free tier: 120 credits on signup plus 100 credits per daily login, usable across models; credit pricing beyond that.",
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-image-2": {
+        "id": "gpt-image-2",
+        "name": "GPT Image 2 (XiaoZhan AIhub)",
+        "free": true,
+        "free_conditions": "Free tier: 120 credits on signup plus 100 credits per daily login, usable across models; credit pricing beyond that.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
           ]
         }
       }

@@ -97521,5 +97521,303 @@
         }
       }
     }
+  },
+  "asi-one": {
+    "id": "asi-one",
+    "name": "ASI:One",
+    "api": "https://api.asi1.ai/v1",
+    "homepage": "https://asi1.ai/",
+    "doc": "https://docs.asi1.ai/documentation/models",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.asi1.ai/v1",
+        "auth_required": true
+      }
+    ],
+    "models": {
+      "asi1": {
+        "name": "ASI:One asi1",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true,
+        "limit": {
+          "context": 409600
+        },
+        "cost": {
+          "input": 0.5,
+          "output": 1.9,
+          "cache_read": 0.05
+        }
+      },
+      "asi1-ultra": {
+        "name": "ASI:One asi1-ultra",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true,
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 1.26,
+          "output": 3.96,
+          "cache_read": 0.126
+        }
+      },
+      "asi1-mini": {
+        "name": "ASI:One asi1-mini",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true,
+        "limit": {
+          "context": 262144
+        },
+        "cost": {
+          "input": 0.18,
+          "output": 0.45,
+          "cache_read": 0.018
+        }
+      }
+    }
+  },
+  "urun": {
+    "id": "urun",
+    "name": "uRun",
+    "api": "https://inference.urun.sh/v1",
+    "homepage": "https://urun.sh/",
+    "doc": "https://docs.urun.sh/docs/video",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://inference.urun.sh/v1",
+        "auth_required": true
+      }
+    ],
+    "models": {
+      "voice-agent": {
+        "name": "uRun Voice Agent",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "audio",
+            "text"
+          ],
+          "output": [
+            "audio",
+            "text"
+          ]
+        }
+      },
+      "sense-latest": {
+        "name": "uRun Sense Latest",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.025,
+          "output": 0
+        }
+      },
+      "ltx-2.5": {
+        "name": "LTX-2.5",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video",
+            "audio"
+          ]
+        }
+      }
+    }
+  },
+  "bharatrouter": {
+    "id": "bharatrouter",
+    "name": "BharatRouter",
+    "api": "https://api.bharatrouter.com/v1",
+    "homepage": "https://www.bharatrouter.com/",
+    "doc": "https://www.bharatrouter.com/docs/api-reference",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.bharatrouter.com/v1",
+        "auth_required": true
+      },
+      {
+        "protocol": "anthropic",
+        "base_url": "https://api.bharatrouter.com",
+        "auth_required": true,
+        "catalog_pricing": false
+      }
+    ],
+    "models": {
+      "qwen2.5-7b-instruct": {
+        "name": "Qwen2.5 7B Instruct",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true
+      },
+      "qwen3-8b": {
+        "name": "Qwen3 8B",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true
+      },
+      "bge-m3": {
+        "name": "BGE-M3",
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.3-flash": {
+        "name": "GLM-5.3 Flash",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true
+      },
+      "kimi-k3": {
+        "name": "Kimi K3",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true
+      },
+      "bharatrouter/sangam": {
+        "name": "BharatRouter Sangam",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true
+      },
+      "auto:code": {
+        "name": "BharatRouter Auto Code",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true
+      },
+      "auto:agent": {
+        "name": "BharatRouter Auto Agent",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true
+      },
+      "auto:vision": {
+        "name": "BharatRouter Auto Vision",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true
+      },
+      "auto:reasoning": {
+        "name": "BharatRouter Auto Reasoning",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true
+      },
+      "auto:sovereign": {
+        "name": "BharatRouter Auto Sovereign",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true
+      }
+    }
   }
 }

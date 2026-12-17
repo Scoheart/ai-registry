@@ -4859,7 +4859,35 @@
   "bland": {
     "id": "bland",
     "name": "Bland AI",
-    "homepage": "https://www.bland.ai"
+    "api": "https://api.bland.ai/v2",
+    "homepage": "https://www.bland.ai",
+    "doc": "https://docs.bland.ai/api-v2/get/models",
+    "models": {
+      "btts-3": {
+        "name": "Bland Speech v3",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "btts-2": {
+        "name": "Bland Speech v2",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      }
+    }
   },
   "blazerail": {
     "id": "blazerail",
@@ -33855,7 +33883,21 @@
     "id": "resemble",
     "name": "Resemble AI",
     "homepage": "https://docs.resemble.ai/",
-    "doc": "https://docs.resemble.ai/"
+    "doc": "https://docs.resemble.ai/getting-started/model-versions",
+    "models": {
+      "resemble-ultra": {
+        "name": "Resemble Ultra",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      }
+    }
   },
   "resetdata": {
     "id": "resetdata",

@@ -70344,6 +70344,23 @@
         "id": "flux-3.1-image",
         "name": "FLUX 3.1 Image",
         "type": "image"
+      },
+      "flux-3.1-video": {
+        "id": "flux-3.1-video",
+        "name": "FLUX 3.1 Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "video",
+            "audio"
+          ]
+        }
       }
     }
   },
@@ -133090,6 +133107,174 @@
       }
     }
   },
+  "evolvex": {
+    "id": "evolvex",
+    "name": "EvolveX",
+    "api": "https://api.evolvex.gg/v1",
+    "api_key_url": "https://www.evolvex.gg/docs",
+    "doc": "https://www.evolvex.gg/docs",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "claude-haiku-4-5": {
+        "id": "claude-haiku-4-5",
+        "name": "claude-haiku-4-5 (EvolveX)",
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-opus-4-6": {
+        "id": "claude-opus-4-6",
+        "name": "claude-opus-4-6 (EvolveX)",
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-sonnet-4-6": {
+        "id": "claude-sonnet-4-6",
+        "name": "claude-sonnet-4-6 (EvolveX)",
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-2.5-pro": {
+        "id": "gemini-2.5-pro",
+        "name": "gemini-2.5-pro (EvolveX)",
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-3-flash": {
+        "id": "gemini-3-flash",
+        "name": "gemini-3-flash (EvolveX)",
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-3-pro": {
+        "id": "gemini-3-pro",
+        "name": "gemini-3-pro (EvolveX)",
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5": {
+        "id": "glm-5",
+        "name": "glm-5 (EvolveX)",
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-4.1-mini": {
+        "id": "gpt-4.1-mini",
+        "name": "gpt-4.1-mini (EvolveX)",
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-4o": {
+        "id": "gpt-4o",
+        "name": "gpt-4o (EvolveX)",
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.3-codex": {
+        "id": "gpt-5.3-codex",
+        "name": "gpt-5.3-codex (EvolveX)",
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "grok-code-fast-1": {
+        "id": "grok-code-fast-1",
+        "name": "grok-code-fast-1 (EvolveX)",
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3-coder-max": {
+        "id": "qwen3-coder-max",
+        "name": "qwen3-coder-max (EvolveX)",
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "evroc": {
     "id": "evroc",
     "name": "evroc",
@@ -144152,6 +144337,47 @@
       "overlay"
     ],
     "models": {
+      "bytedance/seed3d/v3": {
+        "id": "bytedance/seed3d/v3",
+        "name": "Seed3D 3.0 (fal)",
+        "type": "3d",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "3d"
+          ]
+        }
+      },
+      "bytedance/seed3d/v3/texture": {
+        "id": "bytedance/seed3d/v3/texture",
+        "name": "Seed3D 3.0 Texture (fal)",
+        "type": "3d",
+        "modalities": {
+          "input": [
+            "3d",
+            "image"
+          ],
+          "output": [
+            "3d"
+          ]
+        }
+      },
+      "descript/lipsync/v2.5": {
+        "id": "descript/lipsync/v2.5",
+        "name": "Descript Lip Sync v2.5 (fal)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "video",
+            "audio"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
       "fal-ai/flux/schnell": {
         "id": "fal-ai/flux/schnell",
         "name": "FLUX.1 [schnell]",
@@ -144171,6 +144397,21 @@
         "id": "google/nano-banana-2.1",
         "name": "Nano Banana 2.1",
         "type": "image"
+      },
+      "lightricks/ltx-2.5/layout-to-render": {
+        "id": "lightricks/ltx-2.5/layout-to-render",
+        "name": "LTX-2.5 Layout to Render (fal)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "video",
+            "image",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
       },
       "meta/muse-image-2": {
         "id": "meta/muse-image-2",
@@ -144288,6 +144529,52 @@
         "id": "openai/gpt-image-2",
         "name": "GPT Image 2",
         "type": "image"
+      },
+      "pixverse/v7/image-to-video": {
+        "id": "pixverse/v7/image-to-video",
+        "name": "PixVerse V7 Image to Video (fal)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "video",
+            "audio"
+          ]
+        }
+      },
+      "pixverse/v7/reference-to-video": {
+        "id": "pixverse/v7/reference-to-video",
+        "name": "PixVerse V7 Reference to Video (fal)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "video",
+            "audio"
+          ]
+        }
+      },
+      "pixverse/v7/text-to-video": {
+        "id": "pixverse/v7/text-to-video",
+        "name": "PixVerse V7 Text to Video (fal)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "video",
+            "audio"
+          ]
+        }
       }
     }
   },
@@ -197405,6 +197692,33 @@
       }
     }
   },
+  "juice": {
+    "id": "juice",
+    "name": "Juice (MagicPath)",
+    "api": "https://api.tryjuice.ai/v1",
+    "api_key_url": "https://tryjuice.ai/platform/docs/generations",
+    "doc": "https://tryjuice.ai/platform/docs/generations",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "juice-1": {
+        "id": "juice-1",
+        "name": "Juice 1",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text",
+            "image"
+          ]
+        }
+      }
+    }
+  },
   "jzstoken": {
     "id": "jzstoken",
     "name": "JZSTOKEN",
@@ -219582,6 +219896,32 @@
       "overlay"
     ],
     "models": {}
+  },
+  "lingx": {
+    "id": "lingx",
+    "name": "LingX Intelligence",
+    "api": "https://lingx.cn/api",
+    "api_key_url": "https://lingx.cn/tts-api-doc.html",
+    "doc": "https://lingx.cn/tts-api-doc.html",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "lingx-tts-2": {
+        "id": "lingx-tts-2",
+        "name": "LingX TTS 2",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text",
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      }
+    }
   },
   "linkagi": {
     "id": "linkagi",
@@ -316924,7 +317264,8 @@
         "id": "iceman-contributor-free",
         "name": "Iceman Contributor Free",
         "limit": {
-          "context": 262144,
+          "context": 1048576,
+          "input": 917504,
           "output": 131072
         },
         "cost": {
@@ -384236,10 +384577,86 @@
         "name": "FLUX 3 Image Klein Base",
         "type": "image"
       },
+      "bytedance:seed3d@3.0": {
+        "id": "bytedance:seed3d@3.0",
+        "name": "Seed3D 3.0 (Runware)",
+        "type": "3d",
+        "modalities": {
+          "input": [
+            "image",
+            "3d"
+          ],
+          "output": [
+            "3d"
+          ]
+        }
+      },
+      "meta:muse@image-2": {
+        "id": "meta:muse@image-2",
+        "name": "Muse Image 2 (Runware)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "meta:muse@video-2": {
+        "id": "meta:muse@video-2",
+        "name": "Muse Video 2 (Runware)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "video",
+            "audio"
+          ]
+        }
+      },
       "minimax:h3@max-turbo": {
         "id": "minimax:h3@max-turbo",
         "name": "MiniMax H3 Max Turbo",
         "type": "video"
+      },
+      "pixverse:pixverse@7": {
+        "id": "pixverse:pixverse@7",
+        "name": "PixVerse V7 (Runware)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "video",
+            "audio"
+          ]
+        }
+      },
+      "prunaai:p-image@2": {
+        "id": "prunaai:p-image@2",
+        "name": "P-Image-2 (Runware)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
       },
       "runware:101@1": {
         "id": "runware:101@1",
@@ -384666,9 +385083,26 @@
           ]
         }
       },
+      "fugu-max-v1.0": {
+        "id": "fugu-max-v1.0",
+        "name": "Sakana Fugu Max v1.0",
+        "cost": {
+          "input": 2,
+          "output": 6,
+          "cache_read": 0.25
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "fugu-max-v2.0": {
         "id": "fugu-max-v2.0",
-        "name": "Fugu Max v2",
+        "name": "Sakana Fugu Max v2.0",
         "limit": {
           "context": 1000000,
           "output": 1000000
@@ -384682,9 +385116,7 @@
         "reasoning": true,
         "modalities": {
           "input": [
-            "text",
-            "image",
-            "pdf"
+            "text"
           ],
           "output": [
             "text"
@@ -421926,6 +422358,64 @@
       }
     }
   },
+  "siray": {
+    "id": "siray",
+    "name": "Siray AI",
+    "api": "https://api.siray.ai/v1",
+    "api_key_url": "https://docs.siray.ai/api-reference/models",
+    "doc": "https://docs.siray.ai/api-reference/models",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "pixverse/pixverse-v7-image-to-video": {
+        "id": "pixverse/pixverse-v7-image-to-video",
+        "name": "PixVerse V7 Image to Video (Siray)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "video",
+            "audio"
+          ]
+        }
+      },
+      "pixverse/pixverse-v7-reference-to-video": {
+        "id": "pixverse/pixverse-v7-reference-to-video",
+        "name": "PixVerse V7 Reference to Video (Siray)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "video",
+            "audio"
+          ]
+        }
+      },
+      "pixverse/pixverse-v7-text-to-video": {
+        "id": "pixverse/pixverse-v7-text-to-video",
+        "name": "PixVerse V7 Text to Video (Siray)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "video",
+            "audio"
+          ]
+        }
+      }
+    }
+  },
   "sitehost": {
     "id": "sitehost",
     "name": "SiteHost AI Platform",
@@ -423065,6 +423555,23 @@
       "overlay"
     ],
     "models": {
+      "omnio-v1": {
+        "id": "omnio-v1",
+        "name": "Soniox Omnio v1",
+        "type": "audio",
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "audio",
+            "text",
+            "image"
+          ],
+          "output": [
+            "audio",
+            "text"
+          ]
+        }
+      },
       "stt-async-v6": {
         "id": "stt-async-v6",
         "name": "Soniox STT Async v6",
@@ -469468,7 +469975,9 @@
       },
       "quiverai/arrow-2.5": {
         "id": "quiverai/arrow-2.5",
-        "name": "Arrow 2.5",
+        "name": "Arrow 2.5 (Vercel AI Gateway)",
+        "free": true,
+        "free_conditions": "Free on Vercel AI Gateway until 2026-12-18 (model page lists Free / $0); standard pricing applies after the promotion.",
         "limit": {
           "context": 131072,
           "output": 65536
@@ -469477,6 +469986,7 @@
           "input": 0,
           "output": 0
         },
+        "type": "image",
         "tool_call": true,
         "reasoning": true,
         "modalities": {
@@ -469485,13 +469995,13 @@
             "image"
           ],
           "output": [
-            "text"
+            "image"
           ]
         }
       },
       "quiverai/arrow-2.5-telos": {
         "id": "quiverai/arrow-2.5-telos",
-        "name": "Arrow 2.5 Telos",
+        "name": "Arrow 2.5 Telos (Vercel AI Gateway)",
         "limit": {
           "context": 131072,
           "output": 125000
@@ -469502,6 +470012,7 @@
           "cache_read": 0.6,
           "cache_write": 7.5
         },
+        "type": "image",
         "tool_call": true,
         "reasoning": true,
         "modalities": {
@@ -469510,7 +470021,7 @@
             "image"
           ],
           "output": [
-            "text"
+            "image"
           ]
         }
       },

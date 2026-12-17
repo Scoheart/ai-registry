@@ -94625,7 +94625,333 @@
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "EigenLabs/Qwen3.8-27B-4bit-mtp": {
+        "id": "EigenLabs/Qwen3.8-27B-4bit-mtp",
+        "name": "EigenLabs/Qwen3.8-27B-4bit-mtp",
+        "cost": {
+          "input": 0.035,
+          "output": 1.5,
+          "cache_read": 0.0175
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "EigenLabs/Ternary-Bonsai-2-9B-MLX-2bit": {
+        "id": "EigenLabs/Ternary-Bonsai-2-9B-MLX-2bit",
+        "name": "EigenLabs/Ternary-Bonsai-2-9B-MLX-2bit",
+        "cost": {
+          "input": 0.08,
+          "output": 0.13,
+          "cache_read": 0.04
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "Qwen3.5-9B": {
+        "id": "Qwen3.5-9B",
+        "name": "Qwen3.5-9B",
+        "cost": {
+          "input": 0.07644,
+          "output": 0.11172,
+          "cache_read": 0.04
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "RecursiveSI/flint-int4": {
+        "id": "RecursiveSI/flint-int4",
+        "name": "RecursiveSI/flint-int4",
+        "cost": {
+          "input": 0.05,
+          "output": 0.4,
+          "cache_read": 0.025
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemma-4-26b": {
+        "id": "gemma-4-26b",
+        "name": "gemma-4-26b",
+        "cost": {
+          "input": 0.032878,
+          "output": 0.120553,
+          "cache_read": 0.009225
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemma-4-26b-8bit": {
+        "id": "gemma-4-26b-8bit",
+        "name": "gemma-4-26b-8bit",
+        "cost": {
+          "input": 0.04455,
+          "output": 0.16335,
+          "cache_read": 0.0125
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemma-4-26b-qat-4bit": {
+        "id": "gemma-4-26b-qat-4bit",
+        "name": "gemma-4-26b-qat-4bit",
+        "cost": {
+          "input": 0.032878,
+          "output": 0.120553,
+          "cache_read": 0.009225
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.3-flash": {
+        "id": "glm-5.3-flash",
+        "name": "glm-5.3-flash",
+        "cost": {
+          "input": 0.065,
+          "output": 0.18,
+          "cache_read": 0.012
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-oss-20b": {
+        "id": "gpt-oss-20b",
+        "name": "gpt-oss-20b",
+        "cost": {
+          "input": 0.017,
+          "output": 0.085,
+          "cache_read": 0.0085
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "mimo-v2.6-flash-mopd": {
+        "id": "mimo-v2.6-flash-mopd",
+        "name": "mimo-v2.6-flash-mopd",
+        "cost": {
+          "input": 0.1,
+          "output": 0.2772,
+          "cache_read": 0.0028
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "nvidia-nemotron-3.5-lightning": {
+        "id": "nvidia-nemotron-3.5-lightning",
+        "name": "nvidia-nemotron-3.5-lightning",
+        "cost": {
+          "input": 0.02,
+          "output": 0.096,
+          "cache_read": 0.01
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "nvidia-nemotron-3.5-super": {
+        "id": "nvidia-nemotron-3.5-super",
+        "name": "nvidia-nemotron-3.5-super",
+        "cost": {
+          "input": 0.06,
+          "output": 0.35,
+          "cache_read": 0.01
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3-vl-30b-a3b-instruct": {
+        "id": "qwen3-vl-30b-a3b-instruct",
+        "name": "qwen3-vl-30b-a3b-instruct",
+        "cost": {
+          "input": 0.09,
+          "output": 0.4,
+          "cache_read": 0.045
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3.5-35b-a3b": {
+        "id": "qwen3.5-35b-a3b",
+        "name": "qwen3.5-35b-a3b",
+        "cost": {
+          "input": 0.065,
+          "output": 0.75,
+          "cache_read": 0.0325
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3.6-35b-a3b-vl-mtp-mxfp8": {
+        "id": "qwen3.6-35b-a3b-vl-mtp-mxfp8",
+        "name": "qwen3.6-35b-a3b-vl-mtp-mxfp8",
+        "cost": {
+          "input": 0.05,
+          "output": 0.7,
+          "cache_read": 0.025
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3.8-flash-next": {
+        "id": "qwen3.8-flash-next",
+        "name": "qwen3.8-flash-next",
+        "cost": {
+          "input": 0.13,
+          "output": 0.4,
+          "cache_read": 0.065
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen4-35b-a3b": {
+        "id": "qwen4-35b-a3b",
+        "name": "qwen4-35b-a3b",
+        "cost": {
+          "input": 0.024,
+          "output": 0.144,
+          "cache_read": 0.0012
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "ternary-bonsai-2-27b": {
+        "id": "ternary-bonsai-2-27b",
+        "name": "ternary-bonsai-2-27b",
+        "cost": {
+          "input": 0.075,
+          "output": 0.5,
+          "cache_read": 0.0375
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "thinkingmachines/Inkling-2-Mini": {
+        "id": "thinkingmachines/Inkling-2-Mini",
+        "name": "thinkingmachines/Inkling-2-Mini",
+        "cost": {
+          "input": 0.02475,
+          "output": 0.099,
+          "cache_read": 0.01176
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   },
   "dashacompute": {
     "id": "dashacompute",
@@ -163460,7 +163786,7 @@
     "api": "https://api.blablador.fz-juelich.de/v1",
     "models_url": "https://api.blablador.fz-juelich.de/v1/models",
     "api_key_url": "https://codebase.helmholtz.cloud/-/user_settings/personal_access_tokens",
-    "doc": "https://sdlaml.pages.jsc.fz-juelich.de/ai/guides/blablador_api_access/",
+    "doc": "https://sdlaml.pages.jsc.fz-juelich.de/ai/guides/blablador_models/",
     "icon": "helmholtz-blablador.png",
     "connections": [
       {
@@ -163473,7 +163799,651 @@
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "alias-aleph-kolibri-1": {
+        "id": "alias-aleph-kolibri-1",
+        "name": "Kolibri-1 (alias-aleph-kolibri-1)",
+        "limit": {
+          "context": 262144
+        },
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "alias-anonymizer": {
+        "id": "alias-anonymizer",
+        "name": "ShinrAI PII (alias-anonymizer)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "alias-apertus": {
+        "id": "alias-apertus",
+        "name": "Apertus-v1.5-70B (alias-apertus)",
+        "limit": {
+          "context": 262144
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "alias-apertus-70b": {
+        "id": "alias-apertus-70b",
+        "name": "Apertus-v1.5-70B (alias-apertus-70b)",
+        "limit": {
+          "context": 262144
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "alias-arete": {
+        "id": "alias-arete",
+        "name": "HyperArete-27B-W4A16 (alias-arete)",
+        "limit": {
+          "context": 150000
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "alias-clef": {
+        "id": "alias-clef",
+        "name": "Cloudflare Clef (alias-clef)",
+        "limit": {
+          "context": 16384
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "alias-code": {
+        "id": "alias-code",
+        "name": "Qwen3.8-27B-FP8 (alias-code)",
+        "limit": {
+          "context": 262144
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "alias-deepseek-v41-flash-booster": {
+        "id": "alias-deepseek-v41-flash-booster",
+        "name": "DeepSeek-V4.1-Flash-1017 (alias-deepseek-v41-flash-booster)",
+        "limit": {
+          "context": 1048576
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "alias-embeddings": {
+        "id": "alias-embeddings",
+        "name": "Qwen3-Embedding-8B (alias-embeddings)",
+        "limit": {
+          "context": 8192
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "alias-eve": {
+        "id": "alias-eve",
+        "name": "EVE-Instruct (alias-eve)",
+        "limit": {
+          "context": 131072
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "alias-fast": {
+        "id": "alias-fast",
+        "name": "GPT-OSS-120B (alias-fast)",
+        "limit": {
+          "context": 131072
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "alias-flux2": {
+        "id": "alias-flux2",
+        "name": "FLUX.2-dev (alias-flux2)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "alias-glm-5.3-flash": {
+        "id": "alias-glm-5.3-flash",
+        "name": "GLM-5.3-Flash AWQ-W4A16 (alias-glm-5.3-flash)",
+        "limit": {
+          "context": 1048576
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "alias-huge": {
+        "id": "alias-huge",
+        "name": "MiMo-V2.6-Pro-RL (alias-huge)",
+        "limit": {
+          "context": 1048576
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "alias-hyper-arete": {
+        "id": "alias-hyper-arete",
+        "name": "HyperArete-27B-W4A16 (alias-hyper-arete)",
+        "limit": {
+          "context": 150000
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "alias-hyperqwen": {
+        "id": "alias-hyperqwen",
+        "name": "Qwen3.8-27B-W4A16-AutoRound (alias-hyperqwen)",
+        "limit": {
+          "context": 150000
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "alias-hyperqwen-27b": {
+        "id": "alias-hyperqwen-27b",
+        "name": "Qwen3.8-27B-W4A16-AutoRound (alias-hyperqwen-27b)",
+        "limit": {
+          "context": 150000
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "alias-image": {
+        "id": "alias-image",
+        "name": "Qwen-Image-2.1 (alias-image)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "alias-kimi-k3-1m": {
+        "id": "alias-kimi-k3-1m",
+        "name": "Kimi-K3.1-Pro (alias-kimi-k3-1m)",
+        "limit": {
+          "context": 1048576
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "alias-kimi-k31-pro": {
+        "id": "alias-kimi-k31-pro",
+        "name": "Kimi-K3.1-Pro (alias-kimi-k31-pro)",
+        "limit": {
+          "context": 1048576
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "alias-large": {
+        "id": "alias-large",
+        "name": "Qwen3.8-Flash-Next NVFP4 (alias-large)",
+        "limit": {
+          "context": 262144
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "alias-medgemma": {
+        "id": "alias-medgemma",
+        "name": "MedGemma-27B-IT (alias-medgemma)",
+        "limit": {
+          "context": 131072
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "alias-mimo-v2.6-flash": {
+        "id": "alias-mimo-v2.6-flash",
+        "name": "MiMo-V2.6-Flash-RL (alias-mimo-v2.6-flash)",
+        "limit": {
+          "context": 1048576
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "alias-mimo-v2.6-pro": {
+        "id": "alias-mimo-v2.6-pro",
+        "name": "MiMo-V2.6-Pro-RL (alias-mimo-v2.6-pro)",
+        "limit": {
+          "context": 1048576
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "alias-mistral-large": {
+        "id": "alias-mistral-large",
+        "name": "Mistral-Large-4-1T-A52B (alias-mistral-large)",
+        "limit": {
+          "context": 262144
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "alias-muse-spark": {
+        "id": "alias-muse-spark",
+        "name": "Muse-Spark-Open-816B-A42B (alias-muse-spark)",
+        "limit": {
+          "context": 1048576
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "alias-ocr": {
+        "id": "alias-ocr",
+        "name": "LightOnOCR-3-4B (alias-ocr)",
+        "limit": {
+          "context": 262144
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "alias-qwen3-4b-embeddings": {
+        "id": "alias-qwen3-4b-embeddings",
+        "name": "Qwen3-Embedding-4B (alias-qwen3-4b-embeddings)",
+        "limit": {
+          "context": 32768
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "alias-qwen3-4b-reranker": {
+        "id": "alias-qwen3-4b-reranker",
+        "name": "Qwen3-Reranker-4B (alias-qwen3-4b-reranker)",
+        "limit": {
+          "context": 32768
+        },
+        "type": "reranking",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "alias-qwen3-4b-reranking": {
+        "id": "alias-qwen3-4b-reranking",
+        "name": "Qwen3-Reranker-4B (alias-qwen3-4b-reranking)",
+        "limit": {
+          "context": 32768
+        },
+        "type": "reranking",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "alias-qwen3-8b-embeddings": {
+        "id": "alias-qwen3-8b-embeddings",
+        "name": "Qwen3-Embedding-8B (alias-qwen3-8b-embeddings)",
+        "limit": {
+          "context": 8192
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "alias-qwen3-8b-reranking": {
+        "id": "alias-qwen3-8b-reranking",
+        "name": "Qwen3-Reranker-8B (alias-qwen3-8b-reranking)",
+        "limit": {
+          "context": 131072
+        },
+        "type": "reranking",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "alias-qwen3.8-27b": {
+        "id": "alias-qwen3.8-27b",
+        "name": "Qwen3.8-27B (alias-qwen3.8-27b)",
+        "limit": {
+          "context": 262144
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "alias-qwen3.8-flash-next": {
+        "id": "alias-qwen3.8-flash-next",
+        "name": "Qwen3.8-Flash-Next NVFP4 (alias-qwen3.8-flash-next)",
+        "limit": {
+          "context": 262144
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "alias-qwen38-27b": {
+        "id": "alias-qwen38-27b",
+        "name": "Qwen3.8-27B-FP8 (alias-qwen38-27b)",
+        "limit": {
+          "context": 262144
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "alias-qwen38-quick": {
+        "id": "alias-qwen38-quick",
+        "name": "Swift-1.5-Qwen3.8-27b (alias-qwen38-quick)",
+        "limit": {
+          "context": 262144
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "alias-science": {
+        "id": "alias-science",
+        "name": "Hydrogen-1.0-NVFP4 (alias-science)",
+        "limit": {
+          "context": 262144
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "alias-video": {
+        "id": "alias-video",
+        "name": "MiniMax-H3 (alias-video)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video",
+            "audio"
+          ]
+        }
+      },
+      "alias-visual-geometry": {
+        "id": "alias-visual-geometry",
+        "name": "VGGT-Omega (alias-visual-geometry)",
+        "limit": {
+          "context": 32768
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "alias-visual-geometry-omega": {
+        "id": "alias-visual-geometry-omega",
+        "name": "VGGT-Omega (alias-visual-geometry-omega)",
+        "limit": {
+          "context": 32768
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "alias-voice-drama3": {
+        "id": "alias-voice-drama3",
+        "name": "Fish Audio Drama 3 (alias-voice-drama3)",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "faster-whisper-large-v3": {
+        "id": "faster-whisper-large-v3",
+        "name": "Faster Whisper Large v3",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   },
   "helyx-ai": {
     "id": "helyx-ai",

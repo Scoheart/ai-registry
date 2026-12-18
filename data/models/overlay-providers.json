@@ -19057,7 +19057,8 @@
       "pixverse/v7/reference-to-video": {"name": "PixVerse V7 Reference to Video (fal)", "type": "video", "modalities": {"input": ["text", "image", "video", "audio"], "output": ["video", "audio"]}},
       "kling/v4.5-preview/text-to-video": {"name": "Kling 4.5 Preview Text to Video (fal)", "type": "video", "modalities": {"input": ["text"], "output": ["video", "audio"]}},
       "kling/v4.5-preview/image-to-video": {"name": "Kling 4.5 Preview Image to Video (fal)", "type": "video", "modalities": {"input": ["image", "text"], "output": ["video", "audio"]}},
-      "kling/v4.5-preview/draft-to-video": {"name": "Kling 4.5 Preview Draft to Video (fal)", "type": "video", "modalities": {"input": ["video"], "output": ["video", "audio"]}}
+      "kling/v4.5-preview/draft-to-video": {"name": "Kling 4.5 Preview Draft to Video (fal)", "type": "video", "modalities": {"input": ["video"], "output": ["video", "audio"]}},
+      "pixelcut/expand": {"name": "Pixelcut Expand (fal)", "type": "image", "modalities": {"input": ["image"], "output": ["image"]}}
     }
   },
   "fanar": {
@@ -33321,7 +33322,10 @@
       "google/gemini-decision-2": {"name": "Gemini Decision 2 (OpenRouter)", "type": "decision", "modalities": {"input": ["text"], "output": ["text"]}, "limit": {"context": 262144}, "cost": {"input": 0.1, "output": 0}},
       "liquid/d1.3": {"name": "Liquid D1.3 (OpenRouter)", "type": "decision", "modalities": {"input": ["text", "image"], "output": ["text"]}, "limit": {"context": 65536}, "cost": {"input": 0.02, "output": 0}},
       "mistralai/mistral-5-flash": {"name": "Mistral 5 Flash (OpenRouter)", "modalities": {"input": ["text", "image"], "output": ["text"]}, "tool_call": true, "cost": {"input": 0.105, "output": 0.3, "cache_read": 0.0125}, "limit": {"context": 1048576}},
-      "mistralai/mistral-5-nano": {"name": "Mistral 5 Nano (OpenRouter)", "modalities": {"input": ["text", "image"], "output": ["text"]}, "tool_call": true, "cost": {"input": 0.0525, "output": 0.15, "cache_read": 0.00625}, "limit": {"context": 1048576}}
+      "mistralai/mistral-5-nano": {"name": "Mistral 5 Nano (OpenRouter)", "modalities": {"input": ["text", "image"], "output": ["text"]}, "tool_call": true, "cost": {"input": 0.0525, "output": 0.15, "cache_read": 0.00625}, "limit": {"context": 1048576}},
+      "inworld-ai/inworld-tts-2": {"name": "Inworld TTS 2 (OpenRouter)", "type": "speech", "modalities": {"input": ["text"], "output": ["audio"]}},
+      "inworld-ai/inworld-tts-2-flash": {"name": "Inworld TTS 2 Flash (OpenRouter)", "type": "speech", "modalities": {"input": ["text"], "output": ["audio"]}},
+      "inworld-ai/inworld-stt-1": {"name": "Inworld STT 1 (OpenRouter)", "type": "transcription", "modalities": {"input": ["audio"], "output": ["text"]}}
     }
   },
   "opentyphoon": {
@@ -46841,7 +46845,8 @@
     "icon": "together.png",
     "aliases": [
       "together"
-    ]
+    ],
+    "models": {"deepseek-ai/DeepSeek-V4.1-Flash-1214-fast": {"name": "DeepSeek V4.1 Flash 1214 Fast (Together)", "modalities": {"input": ["text"], "output": ["text"]}, "tool_call": true, "cost": {"input": 0.48, "output": 1.92, "cache_read": 0.0096}, "limit": {"context": 1048576}}}
   },
   "token360": {
     "id": "token360",
@@ -103213,6 +103218,185 @@
         },
         "free": true,
         "free_conditions": "Free for Czech research/academic community only; MetaCentrum or Masaryk University account required; research use only; max 4 parallel requests per account."
+      }
+    }
+  },
+  "ironlane": {
+    "id": "ironlane",
+    "name": "Ironlane",
+    "api": "https://api.ironlane.ai/v1",
+    "homepage": "https://www.ironlane.ai/",
+    "doc": "https://www.ironlane.ai/docs/api/conventions",
+    "models": {
+      "minimax/minimax-m4": {
+        "name": "MiniMax M4 (Ironlane)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true,
+        "cost": {
+          "input": 0.8,
+          "output": 3.1,
+          "cache_read": 0.05
+        },
+        "limit": {
+          "context": 1000000,
+          "output": 524288
+        }
+      }
+    }
+  },
+  "niuron": {
+    "id": "niuron",
+    "name": "Niuron",
+    "api": "https://api.niuron.ai/v1",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.niuron.ai/v1",
+        "auth_required": true
+      },
+      {
+        "protocol": "anthropic",
+        "base_url": "https://api.niuron.ai",
+        "auth_required": true
+      }
+    ],
+    "homepage": "https://niuron.ai",
+    "doc": "https://niuron.ai/docs",
+    "models": {
+      "niuron/auto": {
+        "name": "Niuron Auto (routing preset)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true
+      },
+      "niuron/code": {
+        "name": "Niuron Code (routing preset)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true
+      },
+      "niuron/agent": {
+        "name": "Niuron Agent (routing preset)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true
+      },
+      "niuron/extract": {
+        "name": "Niuron Extract (routing preset)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true
+      },
+      "niuron/reason": {
+        "name": "Niuron Reason (routing preset)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true
+      }
+    }
+  },
+  "minimax-us": {
+    "id": "minimax-us",
+    "name": "MiniMax (US)",
+    "api": "https://api-us.minimax.io/v1",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api-us.minimax.io/v1",
+        "auth_required": true
+      },
+      {
+        "protocol": "anthropic",
+        "base_url": "https://api-us.minimax.io/anthropic",
+        "auth_required": true
+      }
+    ],
+    "homepage": "https://platform.minimax.io",
+    "doc": "https://platform.minimax.io/docs/guides/models-intro",
+    "search_names": [
+      "MiniMax US",
+      "MiniMax United States"
+    ],
+    "models": {
+      "MiniMax-M4": {
+        "name": "MiniMax M4 (US endpoint)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true,
+        "cost": {
+          "input": 1.2,
+          "output": 4.65,
+          "cache_read": 0.075
+        },
+        "limit": {
+          "context": 1048576
+        }
+      },
+      "MiniMax-M4-Highspeed": {
+        "name": "MiniMax M4 Highspeed (US endpoint)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true,
+        "cost": {
+          "input": 2.4,
+          "output": 9.3,
+          "cache_read": 0.15
+        },
+        "limit": {
+          "context": 1048576
+        }
       }
     }
   }

@@ -107123,5 +107123,260 @@
         }
       }
     }
+  },
+  "bladecp": {
+    "id": "bladecp",
+    "name": "BladeCP AI Models",
+    "api": "https://api.bladecp.com/api/v1/inference/v1",
+    "homepage": "https://bladecp.com/ai-models",
+    "doc": "https://bladecp.com/ai-models",
+    "models": {
+      "deepseek-ai/DeepSeek-V4.1-Flash-1017": {
+        "name": "DeepSeek V4.1 Flash 1017 (BladeCP)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 0.08,
+          "output": 0.48
+        }
+      },
+      "deepseek-ai/DeepSeek-V4-Flash": {
+        "name": "DeepSeek V4 Flash (BladeCP)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 0.09,
+          "output": 0.18
+        }
+      },
+      "deepseek/deepseek-v4.1-flash-1214": {
+        "name": "DeepSeek V4.1 Flash 1214 (BladeCP)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 0.27,
+          "output": 0.67
+        }
+      },
+      "meta/muse-ember-1.1": {
+        "name": "Muse Ember 1.1 (BladeCP)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 0.09,
+          "output": 0.47
+        }
+      },
+      "meta/muse-spark-1.1": {
+        "name": "Muse Spark 1.1 (BladeCP)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 1.68,
+          "output": 5.71
+        }
+      },
+      "tencent/hy4-flash": {
+        "name": "Hy4 Flash (BladeCP)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 0.07,
+          "output": 0.27
+        }
+      },
+      "sakana/fugu-max": {
+        "name": "Fugu Max (BladeCP)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 2.69,
+          "output": 8.06
+        }
+      }
+    }
+  },
+  "shihab-voice": {
+    "id": "shihab-voice",
+    "name": "Shihab Voice",
+    "api": "https://api.shihab.co.uk/v1",
+    "homepage": "https://voice.shihab.co.uk/",
+    "doc": "https://voice.shihab.co.uk/docs/pricing",
+    "models": {
+      "shihab-asr-v1": {
+        "name": "Shihab ASR v1",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "transcription"
+      },
+      "shihab-tts-v1": {
+        "name": "Shihab TTS v1",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        },
+        "type": "speech"
+      }
+    }
+  },
+  "orchard": {
+    "id": "orchard",
+    "name": "Orchard",
+    "api": "https://api.orchardrun.com/v1",
+    "homepage": "https://orchardrun.com/",
+    "doc": "https://orchardrun.com/docs",
+    "models": {
+      "orchard-stt-v1": {
+        "name": "Orchard STT v1",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "transcription",
+        "free": true,
+        "free_conditions": "Free plan: 500 minutes/month (STT/TTS shared balance), no card required, 1 concurrency."
+      }
+    }
+  },
+  "synthcue": {
+    "id": "synthcue",
+    "name": "SynthCue",
+    "api": "https://api.synthcue.com/v1",
+    "homepage": "https://synthcue.com/",
+    "doc": "https://synthcue.com/guides/best-tts-api-for-developers",
+    "models": {
+      "synthcue-v1": {
+        "name": "SynthCue v1",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        },
+        "type": "speech"
+      }
+    }
+  },
+  "pemius": {
+    "id": "pemius",
+    "name": "Pemius",
+    "api": "https://api.pemius.ru/v1",
+    "homepage": "https://pemius.com/",
+    "doc": "https://pemius.com/en/blog/api-gpt-bez-vpn",
+    "models": {
+      "gpt-4o": {
+        "name": "GPT-4o (Pemius)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-4o-mini": {
+        "name": "GPT-4o Mini (Pemius)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "text-embedding-3-small": {
+        "name": "Text Embedding 3 Small (Pemius)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "embedding"
+          ]
+        },
+        "type": "embedding"
+      }
+    }
   }
 }

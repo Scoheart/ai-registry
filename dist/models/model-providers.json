@@ -128639,6 +128639,70 @@
       }
     }
   },
+  "cyanite": {
+    "id": "cyanite",
+    "name": "Cyanite",
+    "api": "https://rest-api.cyanite.ai/v1",
+    "api_key_url": "https://docs.cyanite.ai/docs/intro/",
+    "doc": "https://docs.cyanite.ai/docs/intro/",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "AiMusicDetectionV1": {
+        "id": "AiMusicDetectionV1",
+        "name": "AI Music Detection (model=AiMusicDetectionV1)",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "BpmV2": {
+        "id": "BpmV2",
+        "name": "BpmV2 (model=BpmV2)",
+        "free": true,
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "KeyV2": {
+        "id": "KeyV2",
+        "name": "KeyV2 (model=KeyV2)",
+        "free": true,
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "TempoV1": {
+        "id": "TempoV1",
+        "name": "TempoV1 (GET /v1/library-tracks/{id}/models?model=TempoV1)",
+        "free": true,
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "czi": {
     "id": "czi",
     "name": "Biohub (CZI / former EvolutionaryScale)",
@@ -152833,6 +152897,45 @@
         "id": "eist-1",
         "name": "Éist 1",
         "type": "speech"
+      }
+    }
+  },
+  "elai": {
+    "id": "elai",
+    "name": "Elai.io",
+    "api": "https://apis.elai.io/api/v1",
+    "api_key_url": "https://elai.readme.io/reference/create-video",
+    "doc": "https://elai.readme.io/reference/create-video",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "videos": {
+        "id": "videos",
+        "name": "Create a video (POST /api/v1/videos)",
+        "free": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "videos/render": {
+        "id": "videos/render",
+        "name": "Render a video (POST /api/v1/videos/render/{id})",
+        "free": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
       }
     }
   },
@@ -185100,6 +185203,42 @@
       "Llama-3.3-70B-Instruct-FP8": {
         "id": "Llama-3.3-70B-Instruct-FP8",
         "name": "Llama 3.3 70B Instruct FP8"
+      }
+    }
+  },
+  "fliki": {
+    "id": "fliki",
+    "name": "Fliki",
+    "api": "https://api.fliki.ai/v1",
+    "api_key_url": "https://developer.fliki.ai/docs/api/generate/video",
+    "doc": "https://developer.fliki.ai/docs/api/generate/video",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "generate/template": {
+        "id": "generate/template",
+        "name": "Generate from Template (POST /v1/generate/template)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "generate/video": {
+        "id": "generate/video",
+        "name": "Generate Video (POST /v1/generate/video)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
       }
     }
   },
@@ -230158,6 +230297,30 @@
       "overlay"
     ],
     "models": {}
+  },
+  "intento": {
+    "id": "intento",
+    "name": "Intento",
+    "api": "https://api.inten.to",
+    "api_key_url": "https://help.inten.to/article/translation-api-quick-guide",
+    "doc": "https://help.inten.to/article/translation-api-quick-guide",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "ai/text/translate": {
+        "id": "ai/text/translate",
+        "name": "Translation API (POST /ai/text/translate)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   },
   "intern-ai": {
     "id": "intern-ai",
@@ -297159,6 +297322,30 @@
       }
     }
   },
+  "me-nasoma": {
+    "id": "me-nasoma",
+    "name": "Me-Nasoma Voice",
+    "api": "https://api.me-nasoma.com/v1",
+    "api_key_url": "https://developers.me-nasoma.com/docs/pricing",
+    "doc": "https://developers.me-nasoma.com/docs/pricing",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "speech": {
+        "id": "speech",
+        "name": "Text-to-Speech (POST /v1/speech; voice id e.g. asha, 36 voices/5 languages incl. Kiswahili)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      }
+    }
+  },
   "meaningcloud": {
     "id": "meaningcloud",
     "name": "MeaningCloud",
@@ -340898,6 +341085,84 @@
       "HCX-005": {
         "id": "HCX-005",
         "name": "HCX-005"
+      }
+    }
+  },
+  "nawa": {
+    "id": "nawa",
+    "name": "NAWA",
+    "api": "https://api.trynawa.com/v1",
+    "api_key_url": "https://developers.trynawa.com/content/billing",
+    "doc": "https://developers.trynawa.com/content/billing",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "classify": {
+        "id": "classify",
+        "name": "Classify Comment (POST /v1/classify)",
+        "free": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "moderate": {
+        "id": "moderate",
+        "name": "Moderate (POST /v1/moderate)",
+        "free": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "report": {
+        "id": "report",
+        "name": "Intelligence Report (POST /v1/report Basic/Pro)",
+        "free": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "rubric/classify": {
+        "id": "rubric/classify",
+        "name": "Rubric Classify (POST /v1/rubric/classify)",
+        "free": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "translate": {
+        "id": "translate",
+        "name": "Translate (POST /v1/translate, Arabic-English dialect-aware)",
+        "free": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       }
     }
   },
@@ -454668,6 +454933,30 @@
       }
     }
   },
+  "revery": {
+    "id": "revery",
+    "name": "Revery.ai",
+    "api": "https://api.revery.ai/console/v2",
+    "api_key_url": "https://reveryai.notion.site/Developer-API-Get-Started-Guide-39c7519585bd4b128b7af8a3ffa975d5",
+    "doc": "https://reveryai.notion.site/Developer-API-Get-Started-Guide-39c7519585bd4b128b7af8a3ffa975d5",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "process_new_garment": {
+        "id": "process_new_garment",
+        "name": "Process New Garment (POST /console/v2/process_new_garment)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      }
+    }
+  },
   "rime": {
     "id": "rime",
     "name": "Rime",
@@ -506184,6 +506473,42 @@
       "overlay"
     ],
     "models": {}
+  },
+  "soundverse": {
+    "id": "soundverse",
+    "name": "Soundverse AI",
+    "api": "https://apiv2.soundverse.ai",
+    "api_key_url": "https://www.soundverse.ai/blog/article/soundverse-api-first-ai-song-in-3-api-calls",
+    "doc": "https://www.soundverse.ai/blog/article/soundverse-api-first-ai-song-in-3-api-calls",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "v7/generate/music": {
+        "id": "v7/generate/music",
+        "name": "Music generation (POST /v7/generate/music)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "v7/generate/song": {
+        "id": "v7/generate/song",
+        "name": "Song generation v7 (POST /v7/generate/song)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      }
+    }
   },
   "souz": {
     "id": "souz",

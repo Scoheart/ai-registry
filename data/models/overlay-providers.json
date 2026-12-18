@@ -2338,7 +2338,10 @@
   "anthropic": {
     "_existing_only": true,
     "api_key_url": "https://platform.claude.com/settings/keys",
-    "icon": "anthropic.png"
+    "icon": "anthropic.png",
+    "models": {
+      "claude-mythos-5-2": {"name": "Claude Mythos 5.2", "modalities": {"input": ["text", "image"], "output": ["text"]}, "cost": {"input": 8, "output": 40}}
+    }
   },
   "anyapi": {
     "_existing_only": true,
@@ -18336,8 +18339,15 @@
   },
   "entrim": {
     "_existing_only": true,
-    "doc": "https://docs.entrim.ai/model-api/",
-    "icon": "entrim.png"
+    "api": "https://api.entrim.ai/v1",
+    "doc": "https://entrim.ai/pricing",
+    "icon": "entrim.png",
+    "models": {
+      "zai-org/GLM-5.3": {"name": "GLM-5.3 (Entrim)", "modalities": {"input": ["text"], "output": ["text"]}, "cost": {"input": 0.5, "output": 2}, "free": true, "free_conditions": "$10 trial credit; card verification required, claim within 7 days, expires in 14 days."},
+      "zai-org/GLM-5.3-Flash": {"name": "GLM-5.3 Flash (Entrim)", "modalities": {"input": ["text", "image", "video"], "output": ["text"]}, "cost": {"input": 0.1, "output": 0.35}, "free": true, "free_conditions": "$10 trial credit; card verification required, claim within 7 days, expires in 14 days."},
+      "deepseek-ai/DeepSeek-V4.1-Flash-1214": {"name": "DeepSeek V4.1 Flash 1214 (Entrim)", "modalities": {"input": ["text", "image"], "output": ["text"]}, "cost": {"input": 0.2, "output": 0.6}, "free": true, "free_conditions": "$10 trial credit; card verification required, claim within 7 days, expires in 14 days."},
+      "Qwen/Qwen3-Embedding-8B": {"name": "Qwen3 Embedding 8B (Entrim)", "modalities": {"input": ["text"], "output": ["text"]}, "cost": {"input": 0.01, "output": 0}, "type": "embedding", "free": true, "free_conditions": "$10 trial credit; card verification required, claim within 7 days, expires in 14 days."}
+    }
   },
   "epithre": {
     "id": "epithre",
@@ -20604,7 +20614,7 @@
   },
   "freepik": {
     "id": "freepik",
-    "name": "Freepik",
+    "name": "Magnific (formerly Freepik)",
     "api": "https://api.magnific.com",
     "homepage": "https://docs.magnific.com/",
     "doc": "https://docs.magnific.com/api-reference/text-to-image/magnific-one/generate",
@@ -21077,6 +21087,8 @@
       "Google AI Studio"
     ],
     "models": {
+      "gemini-decision-1": {"name": "Gemini Decision 1", "modalities": {"input": ["text", "image", "video", "audio", "pdf"], "output": ["text"]}, "cost": {"input": 0.1, "output": 0}, "type": "decision", "free": true, "free_conditions": "Free Tier available; paid $0.10/1M input tokens, no output tokens."},
+      "lyria-3.5": {"name": "Lyria 3.5", "modalities": {"input": ["text"], "output": ["audio"]}, "type": "audio"},
       "gemini-nano-banana-3": {"name": "Gemini Nano Banana 3", "modalities": {"input": ["text", "image", "video"], "output": ["text", "image"]}, "type": "image", "limit": {"context": 131072, "output": 65536}, "cost": {"input": 1.5, "output": 7.5}},
       "gemini-4-live-translate": {"name": "Gemini 4 Live Translate", "modalities": {"input": ["audio"], "output": ["audio"]}, "type": "audio", "cost": {"input": 3.5, "output": 21}, "free": true, "free_conditions": "Free tier in Google AI Studio; paid audio input $3.50/1M tokens, output $21/1M tokens."},
       "gemini-4-live": {"name": "Gemini 4 Live", "modalities": {"input": ["text", "image", "video", "audio"], "output": ["text", "audio"]}, "type": "audio", "cost": {"input": 0.75, "output": 4.5}, "free": true, "free_conditions": "Free tier in Google AI Studio; paid text input $0.75/output $4.50 per 1M tokens, audio input $3.00/output $12.00, image/video input $1.00."},
@@ -118592,5 +118604,8 @@
         "free_conditions": "Free tier with daily quotas for embeddings, rerank and OCR/fetch."
       }
     }
-  }
+  },
+  "qiniu": {"id": "qiniu", "name": "Qiniu Cloud", "api": "https://api.qnaigc.com/v1", "homepage": "https://www.qiniu.com/", "doc": "https://www.qiniu.com/ai/free-models/conatus-2026", "models": {"qiniu/conatus-free": {"name": "Conatus Free (Qiniu)", "modalities": {"input": ["text", "image"], "output": ["text"]}, "free": true, "free_until": "2026-12-31", "free_conditions": "Free until 2026-12-31: 100M tokens/day after real-name verification; 1B/day after a single top-up over CNY 100."}}},
+  "tokenrhythm": {"id": "tokenrhythm", "name": "TokenRhythm", "api": "https://tokenrhythm.studio/v1", "homepage": "https://tokenrhythm.studio/", "doc": "https://tokenrhythm.studio/docs/api-integration", "models": {"deepseek-v4-flash": {"name": "DeepSeek V4 Flash (TokenRhythm)", "modalities": {"input": ["text", "image"], "output": ["text"]}}, "NeoHorse-Jev-4B": {"name": "NeoHorse Jev 4B (TokenRhythm)", "modalities": {"input": ["text"], "output": ["text"]}, "type": "decision"}, "wan3.0-video": {"name": "Wan 3.0 Video (TokenRhythm)", "modalities": {"input": ["text", "image"], "output": ["video"]}, "type": "video"}, "happywan": {"name": "HappyWan (TokenRhythm)", "modalities": {"input": ["text", "image"], "output": ["video"]}, "type": "video"}, "happywan-prime": {"name": "HappyWan Prime (TokenRhythm)", "modalities": {"input": ["text", "image"], "output": ["video"]}, "type": "video"}}},
+  "sevenai": {"id": "sevenai", "name": "SevenAI", "api": "https://api.7thtowertech.com/v1", "homepage": "https://www.7thtowertech.com/", "doc": "https://www.7thtowertech.com/platform.html", "models": {"sevenai-llm-pro": {"name": "SevenAI LLM Pro", "modalities": {"input": ["text"], "output": ["text"]}, "free": true, "free_conditions": "Free Starter tier: 10k characters."}, "sevenai-diffusion": {"name": "SevenAI Diffusion", "modalities": {"input": ["text"], "output": ["image"]}, "free": true, "free_conditions": "Free Starter tier: 10k characters.", "type": "image"}, "sevenai-automl": {"name": "SevenAI AutoML", "modalities": {"input": ["text"], "output": ["text"]}, "free": true, "free_conditions": "Free Starter tier: 10k characters."}}}
 }

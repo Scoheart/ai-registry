@@ -33316,7 +33316,9 @@
         "free_conditions": "Free on OpenRouter Decisions API until 2026-12-31; then $0.00075/request + $0.0025/1M input tokens"
       },
       "meta/muse-image-2": {"name": "Muse Image 2 (OpenRouter)", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}},
-      "meta/muse-video-2": {"name": "Muse Video 2 (OpenRouter)", "type": "video", "modalities": {"input": ["text", "image", "video", "audio"], "output": ["video", "audio"]}}
+      "meta/muse-video-2": {"name": "Muse Video 2 (OpenRouter)", "type": "video", "modalities": {"input": ["text", "image", "video", "audio"], "output": ["video", "audio"]}},
+      "google/gemini-decision-2": {"name": "Gemini Decision 2 (OpenRouter)", "type": "decision", "modalities": {"input": ["text"], "output": ["text"]}, "limit": {"context": 262144}, "cost": {"input": 0.1, "output": 0}},
+      "liquid/d1.3": {"name": "Liquid D1.3 (OpenRouter)", "type": "decision", "modalities": {"input": ["text", "image"], "output": ["text"]}, "limit": {"context": 65536}, "cost": {"input": 0.02, "output": 0}}
     }
   },
   "opentyphoon": {
@@ -35374,7 +35376,12 @@
       "p-video-2-pro-avatar": {"name": "P-Video-2-Pro Avatar", "type": "video", "modalities": {"input": ["image", "text", "audio"], "output": ["video"]}},
       "p-video-2-pro-reference": {"name": "P-Video-2-Pro Reference", "type": "video", "modalities": {"input": ["text", "image", "video", "audio"], "output": ["video"]}},
       "p-video-2-pro-lipsync": {"name": "P-Video-2-Pro Lipsync", "type": "video", "modalities": {"input": ["video", "audio"], "output": ["video"]}},
-      "p-video-2-pro-replace": {"name": "P-Video-2-Pro Replace", "type": "video", "modalities": {"input": ["video", "image"], "output": ["video"]}}
+      "p-video-2-pro-replace": {"name": "P-Video-2-Pro Replace", "type": "video", "modalities": {"input": ["video", "image"], "output": ["video"]}},
+      "p-video-avatar": {"name": "P-Video-Avatar", "type": "video", "modalities": {"input": ["image", "text", "audio"], "output": ["video"]}},
+      "p-video-animate": {"name": "P-Video-Animate", "type": "video", "modalities": {"input": ["image", "video", "text"], "output": ["video"]}},
+      "p-video-replace": {"name": "P-Video-Replace", "type": "video", "modalities": {"input": ["video", "image"], "output": ["video"]}},
+      "p-video-edit": {"name": "P-Video-Edit", "type": "video", "modalities": {"input": ["video", "text"], "output": ["video"]}},
+      "p-video-upscale": {"name": "P-Video-Upscale", "type": "video", "modalities": {"input": ["video"], "output": ["video"]}}
     }
   },
   "publicai": {
@@ -97782,7 +97789,7 @@
     "homepage": "https://platform.cuddler.ai/",
     "doc": "https://platform.cuddler.ai/docs/api-reference",
     "models": {
-      "kling-4-5-preview": {"name": "Kling 4.5 Preview", "type": "video", "modalities": {"input": ["text","image"], "output": ["video"]}},
+      "kling-4.5-preview": {"name": "Kling 4.5 Preview", "type": "video", "modalities": {"input": ["text","image"], "output": ["video"]}},
       "muse-video-2": {"name": "Muse Video 2", "type": "video", "modalities": {"input": ["text","image"], "output": ["video"]}}
     }
   },
@@ -102027,6 +102034,441 @@
         },
         "free": true,
         "free_conditions": "Free for a limited time per official announcement; no end date or later pricing published."
+      }
+    }
+  },
+  "landingai": {
+    "id": "landingai",
+    "name": "LandingAI",
+    "api": "https://api.ade.landing.ai/v2",
+    "homepage": "https://www.landing.ai/ade/parse/verity",
+    "doc": "https://docs.landing.ai/dpt3/parse-models",
+    "models": {
+      "dpt-3-pro-latest": {
+        "name": "DPT-3 Pro (latest)",
+        "type": "text",
+        "modalities": {
+          "input": [
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "dpt-3-pro": {
+        "name": "DPT-3 Pro",
+        "type": "text",
+        "modalities": {
+          "input": [
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "dpt-3-pro-20260710": {
+        "name": "DPT-3 Pro 20260710",
+        "type": "text",
+        "modalities": {
+          "input": [
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "dpt-3-pro-20261111": {
+        "name": "DPT-3 Pro 20261111",
+        "type": "text",
+        "modalities": {
+          "input": [
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "dpt-3-verity-latest": {
+        "name": "DPT-3 Verity (latest)",
+        "type": "text",
+        "modalities": {
+          "input": [
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "dpt-3-verity": {
+        "name": "DPT-3 Verity",
+        "type": "text",
+        "modalities": {
+          "input": [
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "dpt-3-verity-20261125": {
+        "name": "DPT-3 Verity 20261125",
+        "type": "text",
+        "modalities": {
+          "input": [
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "ezkielyna": {
+    "id": "ezkielyna",
+    "name": "Ezkielyna",
+    "api": "https://api.ezkielyna.store/v1",
+    "homepage": "https://ezkielyna.store/en/cheap-openai-compatible-api",
+    "doc": "https://ezkielyna.store/en/free-models",
+    "models": {
+      "deepseek-v4.1-flash": {
+        "name": "DeepSeek V4.1 Flash (Ezkielyna)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true,
+        "cost": {
+          "input": 0.0234,
+          "output": 0.209,
+          "cache_read": 0.00316
+        }
+      },
+      "deepseek-v4-pro": {
+        "name": "DeepSeek V4 Pro (Ezkielyna)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true,
+        "cost": {
+          "input": 2.23,
+          "output": 6.7,
+          "cache_read": 0.0745
+        }
+      },
+      "glm-5.3-flash": {
+        "name": "GLM-5.3 Flash (Ezkielyna)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true,
+        "cost": {
+          "input": 0.15,
+          "output": 0.5,
+          "cache_read": 0.03
+        }
+      },
+      "glm-5.3": {
+        "name": "GLM-5.3 (Ezkielyna)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true,
+        "cost": {
+          "input": 0.377,
+          "output": 1.32,
+          "cache_read": 0.0941
+        }
+      },
+      "kimi-k2.8": {
+        "name": "Kimi K2.8 (Ezkielyna)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true,
+        "cost": {
+          "input": 0.39,
+          "output": 1.64,
+          "cache_read": 0.078
+        }
+      },
+      "minimax-m3.1-flash": {
+        "name": "MiniMax M3.1 Flash (Ezkielyna)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true,
+        "cost": {
+          "input": 0.06,
+          "output": 0.24,
+          "cache_read": 0.006
+        }
+      },
+      "qwen3.8-flash": {
+        "name": "Qwen3.8 Flash (Ezkielyna)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true,
+        "cost": {
+          "input": 0.0396,
+          "output": 0.134,
+          "cache_read": 0.00792
+        }
+      },
+      "qwen3.7-plus": {
+        "name": "Qwen3.7 Plus (Ezkielyna)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true,
+        "cost": {
+          "input": 0.264,
+          "output": 1.31,
+          "cache_read": 0.0659
+        }
+      },
+      "gpt-6.1-sol": {
+        "name": "GPT-6.1 Sol (Ezkielyna)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true,
+        "cost": {
+          "input": 0.371,
+          "output": 1.84,
+          "cache_read": 0.0184
+        }
+      },
+      "claude-sonnet-5": {
+        "name": "Claude Sonnet 5 (Ezkielyna)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true,
+        "cost": {
+          "input": 0.274,
+          "output": 1.37,
+          "cache_read": 0.0274
+        }
+      },
+      "qwen3-235b:free": {
+        "name": "Qwen3 235B (free)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true,
+        "cost": {
+          "input": 0,
+          "output": 0
+        },
+        "free": true,
+        "free_conditions": "Free Models group key required; account must have at least $3 cumulative paid top-up; 30M tokens/account/day, resets 00:00 WIB."
+      },
+      "gpt-oss-120b:free": {
+        "name": "GPT-OSS 120B (free)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true,
+        "cost": {
+          "input": 0,
+          "output": 0
+        },
+        "free": true,
+        "free_conditions": "Free Models group key required; account must have at least $3 cumulative paid top-up; 30M tokens/account/day, resets 00:00 WIB."
+      },
+      "gpt-oss-20b:free": {
+        "name": "GPT-OSS 20B (free)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true,
+        "cost": {
+          "input": 0,
+          "output": 0
+        },
+        "free": true,
+        "free_conditions": "Free Models group key required; account must have at least $3 cumulative paid top-up; 30M tokens/account/day, resets 00:00 WIB."
+      },
+      "nemotron-3-super-120b:free": {
+        "name": "Nemotron 3 Super 120B (free)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true,
+        "cost": {
+          "input": 0,
+          "output": 0
+        },
+        "free": true,
+        "free_conditions": "Free Models group key required; account must have at least $3 cumulative paid top-up; 30M tokens/account/day, resets 00:00 WIB."
+      },
+      "nemotron-3-nano-30b:free": {
+        "name": "Nemotron 3 Nano 30B (free)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true,
+        "cost": {
+          "input": 0,
+          "output": 0
+        },
+        "free": true,
+        "free_conditions": "Free Models group key required; account must have at least $3 cumulative paid top-up; 30M tokens/account/day, resets 00:00 WIB."
+      },
+      "gemma-4-e2b:free": {
+        "name": "Gemma 4 E2B (free)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true,
+        "cost": {
+          "input": 0,
+          "output": 0
+        },
+        "free": true,
+        "free_conditions": "Free Models group key required; account must have at least $3 cumulative paid top-up; 30M tokens/account/day, resets 00:00 WIB."
+      }
+    }
+  },
+  "humain-node": {
+    "id": "humain-node",
+    "name": "HUMAIN Node",
+    "api": "https://api.node.humain.com/v1",
+    "homepage": "https://node.humain.com/",
+    "doc": "https://node.humain.com/",
+    "models": {
+      "humain-m3-preview": {
+        "name": "HUMAIN M3 Preview",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "noorai": {
+    "id": "noorai",
+    "name": "NoorAI Orchestra",
+    "api": "https://orchestra.nooraisolutions.com/v1",
+    "homepage": "https://nooraisolutions.com/en/products/orchestra/",
+    "doc": "https://nooraisolutions.com/en/docs/orchestra-api/",
+    "models": {
+      "Orchestra": {
+        "name": "NoorAI Orchestra",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true,
+        "cost": {
+          "input": 0.05,
+          "output": 0.1
+        }
       }
     }
   }

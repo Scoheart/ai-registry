@@ -35305,6 +35305,38 @@
           ]
         }
       },
+      "qwen-audio-3.1-tts-next": {
+        "id": "qwen-audio-3.1-tts-next",
+        "name": "Qwen-Audio-3.1-TTS-Next (Alibaba)",
+        "cost": {
+          "input": 0.93,
+          "output": 1.87
+        },
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "qwen-audio-3.1-tts-plus": {
+        "id": "qwen-audio-3.1-tts-plus",
+        "name": "Qwen-Audio-3.1-TTS-Plus (Alibaba)",
+        "free": true,
+        "free_conditions": "10K characters free for 90 days.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
       "qwen-flash": {
         "id": "qwen-flash",
         "name": "Qwen Flash",
@@ -454630,6 +454662,34 @@
           ]
         }
       },
+      "hy-image-v3.5": {
+        "id": "hy-image-v3.5",
+        "name": "Hy-Image-v3.5 (Tencent TokenHub CN)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "hy-image-v3.5-preview": {
+        "id": "hy-image-v3.5-preview",
+        "name": "Hy-Image-v3.5-preview (Tencent TokenHub CN)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
       "hy-mt3-lite": {
         "id": "hy-mt3-lite",
         "name": "Hy-MT3 Lite",
@@ -458146,6 +458206,51 @@
       "overlay"
     ],
     "models": {}
+  },
+  "thalient-wes": {
+    "id": "thalient-wes",
+    "name": "Wes by Thalient Labs",
+    "api": "https://api.thalientlabs.ai/v1",
+    "api_key_url": "https://wes.thalientlabs.ai/docs",
+    "doc": "https://wes.thalientlabs.ai/docs",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "thalient/wes-max": {
+        "id": "thalient/wes-max",
+        "name": "Wes Max",
+        "free": true,
+        "free_conditions": "$2 starter credits for new workspaces.",
+        "limit": {
+          "context": 384000
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "thalient/wes-nano": {
+        "id": "thalient/wes-nano",
+        "name": "Wes Nano",
+        "free": true,
+        "free_conditions": "$2 starter credits for new workspaces.",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   },
   "the-grid-ai": {
     "id": "the-grid-ai",

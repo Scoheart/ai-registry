@@ -59129,6 +59129,454 @@
       }
     }
   },
+  "audioshake": {
+    "id": "audioshake",
+    "name": "AudioShake",
+    "api": "https://api.audioshake.ai",
+    "api_key_url": "https://developer.audioshake.ai/api-reference/tasks/create",
+    "doc": "https://developer.audioshake.ai/api-reference/tasks/create",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "alignment": {
+        "id": "alignment",
+        "name": "alignment (AudioShake)",
+        "free": true,
+        "free_conditions": "10 free credits on signup.",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "bass": {
+        "id": "bass",
+        "name": "bass (AudioShake)",
+        "free": true,
+        "free_conditions": "10 free credits on signup.",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "dialogue": {
+        "id": "dialogue",
+        "name": "dialogue (AudioShake)",
+        "free": true,
+        "free_conditions": "10 free credits on signup.",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "diarization": {
+        "id": "diarization",
+        "name": "diarization (AudioShake)",
+        "free": true,
+        "free_conditions": "10 free credits on signup.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "drum_kit": {
+        "id": "drum_kit",
+        "name": "drum_kit (AudioShake)",
+        "free": true,
+        "free_conditions": "10 free credits on signup.",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "drums": {
+        "id": "drums",
+        "name": "drums (AudioShake)",
+        "free": true,
+        "free_conditions": "10 free credits on signup.",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "effects": {
+        "id": "effects",
+        "name": "effects (AudioShake)",
+        "free": true,
+        "free_conditions": "10 free credits on signup.",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "guitar": {
+        "id": "guitar",
+        "name": "guitar (AudioShake)",
+        "free": true,
+        "free_conditions": "10 free credits on signup.",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "guitar_acoustic": {
+        "id": "guitar_acoustic",
+        "name": "guitar_acoustic (AudioShake)",
+        "free": true,
+        "free_conditions": "10 free credits on signup.",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "guitar_electric": {
+        "id": "guitar_electric",
+        "name": "guitar_electric (AudioShake)",
+        "free": true,
+        "free_conditions": "10 free credits on signup.",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "instrumental": {
+        "id": "instrumental",
+        "name": "instrumental (AudioShake)",
+        "free": true,
+        "free_conditions": "10 free credits on signup.",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "keys": {
+        "id": "keys",
+        "name": "keys (AudioShake)",
+        "free": true,
+        "free_conditions": "10 free credits on signup.",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "multi_voice": {
+        "id": "multi_voice",
+        "name": "multi_voice (AudioShake)",
+        "free": true,
+        "free_conditions": "10 free credits on signup.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "music_detection": {
+        "id": "music_detection",
+        "name": "music_detection (AudioShake)",
+        "free": true,
+        "free_conditions": "10 free credits on signup.",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "music_fx": {
+        "id": "music_fx",
+        "name": "music_fx (AudioShake)",
+        "free": true,
+        "free_conditions": "10 free credits on signup.",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "music_identification": {
+        "id": "music_identification",
+        "name": "music_identification (AudioShake)",
+        "free": true,
+        "free_conditions": "10 free credits on signup.",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "music_removal": {
+        "id": "music_removal",
+        "name": "music_removal (AudioShake)",
+        "free": true,
+        "free_conditions": "10 free credits on signup.",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "other": {
+        "id": "other",
+        "name": "other (AudioShake)",
+        "free": true,
+        "free_conditions": "10 free credits on signup.",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "other-x-guitar": {
+        "id": "other-x-guitar",
+        "name": "other-x-guitar (AudioShake)",
+        "free": true,
+        "free_conditions": "10 free credits on signup.",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "piano": {
+        "id": "piano",
+        "name": "piano (AudioShake)",
+        "free": true,
+        "free_conditions": "10 free credits on signup.",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "residual": {
+        "id": "residual",
+        "name": "residual (AudioShake)",
+        "free": true,
+        "free_conditions": "10 free credits on signup.",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "speech_denoise": {
+        "id": "speech_denoise",
+        "name": "speech_denoise (AudioShake)",
+        "free": true,
+        "free_conditions": "10 free credits on signup.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "speech_dereverb": {
+        "id": "speech_dereverb",
+        "name": "speech_dereverb (AudioShake)",
+        "free": true,
+        "free_conditions": "10 free credits on signup.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "strings": {
+        "id": "strings",
+        "name": "strings (AudioShake)",
+        "free": true,
+        "free_conditions": "10 free credits on signup.",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "transcription": {
+        "id": "transcription",
+        "name": "transcription (AudioShake)",
+        "free": true,
+        "free_conditions": "10 free credits on signup.",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "vocals": {
+        "id": "vocals",
+        "name": "vocals (AudioShake)",
+        "free": true,
+        "free_conditions": "10 free credits on signup.",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "vocals_backing": {
+        "id": "vocals_backing",
+        "name": "vocals_backing (AudioShake)",
+        "free": true,
+        "free_conditions": "10 free credits on signup.",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "vocals_lead": {
+        "id": "vocals_lead",
+        "name": "vocals_lead (AudioShake)",
+        "free": true,
+        "free_conditions": "10 free credits on signup.",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "wind": {
+        "id": "wind",
+        "name": "wind (AudioShake)",
+        "free": true,
+        "free_conditions": "10 free credits on signup.",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      }
+    }
+  },
   "audiostack": {
     "id": "audiostack",
     "name": "AudioStack",
@@ -60656,7 +61104,6 @@
           "cache_read": 0.1,
           "cache_write": 1.25
         },
-        "status": "deprecated",
         "tool_call": true,
         "reasoning": true,
         "modalities": {
@@ -60721,7 +61168,6 @@
           "cache_read": 0.5,
           "cache_write": 6.25
         },
-        "status": "deprecated",
         "tool_call": true,
         "reasoning": true,
         "modalities": {
@@ -60990,7 +61436,6 @@
           "input": 0.3,
           "output": 0.9
         },
-        "status": "deprecated",
         "tool_call": true,
         "reasoning": false,
         "modalities": {
@@ -61013,7 +61458,6 @@
           "input": 2.5,
           "output": 10
         },
-        "status": "deprecated",
         "tool_call": true,
         "reasoning": true,
         "modalities": {
@@ -63304,7 +63748,6 @@
           "input": 0.125,
           "output": 0.5
         },
-        "status": "deprecated",
         "tool_call": false,
         "reasoning": false,
         "modalities": {
@@ -63327,7 +63770,6 @@
           "input": 0.075,
           "output": 0.3
         },
-        "status": "deprecated",
         "tool_call": false,
         "reasoning": false,
         "modalities": {
@@ -63350,7 +63792,6 @@
           "input": 0.075,
           "output": 0.3
         },
-        "status": "deprecated",
         "tool_call": false,
         "reasoning": true,
         "modalities": {
@@ -63374,7 +63815,6 @@
           "output": 0.32,
           "input_audio": 4
         },
-        "status": "deprecated",
         "tool_call": false,
         "reasoning": false,
         "modalities": {
@@ -63399,7 +63839,6 @@
           "input": 0.125,
           "output": 0.5
         },
-        "status": "deprecated",
         "tool_call": false,
         "reasoning": true,
         "modalities": {
@@ -63587,7 +64026,6 @@
           "cache_read": 0.1,
           "cache_write": 1.25
         },
-        "status": "deprecated",
         "tool_call": true,
         "reasoning": true,
         "modalities": {
@@ -63652,7 +64090,6 @@
           "cache_read": 0.5,
           "cache_write": 6.25
         },
-        "status": "deprecated",
         "tool_call": true,
         "reasoning": true,
         "modalities": {
@@ -63921,7 +64358,6 @@
           "input": 0.3,
           "output": 0.9
         },
-        "status": "deprecated",
         "tool_call": true,
         "reasoning": false,
         "modalities": {
@@ -63944,7 +64380,6 @@
           "input": 2.5,
           "output": 10
         },
-        "status": "deprecated",
         "tool_call": true,
         "reasoning": true,
         "modalities": {
@@ -66235,7 +66670,6 @@
           "input": 0.125,
           "output": 0.5
         },
-        "status": "deprecated",
         "tool_call": false,
         "reasoning": false,
         "modalities": {
@@ -66258,7 +66692,6 @@
           "input": 0.075,
           "output": 0.3
         },
-        "status": "deprecated",
         "tool_call": false,
         "reasoning": false,
         "modalities": {
@@ -66281,7 +66714,6 @@
           "input": 0.075,
           "output": 0.3
         },
-        "status": "deprecated",
         "tool_call": false,
         "reasoning": true,
         "modalities": {
@@ -66305,7 +66737,6 @@
           "output": 0.32,
           "input_audio": 4
         },
-        "status": "deprecated",
         "tool_call": false,
         "reasoning": false,
         "modalities": {
@@ -66330,7 +66761,6 @@
           "input": 0.125,
           "output": 0.5
         },
-        "status": "deprecated",
         "tool_call": false,
         "reasoning": true,
         "modalities": {
@@ -80794,6 +81224,191 @@
           ]
         }
       },
+      "qwen-audio-3.0-asr-flash": {
+        "id": "qwen-audio-3.0-asr-flash",
+        "name": "qwen-audio-3.0-asr-flash (ChinaAPI)",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen-audio-3.0-realtime-flash": {
+        "id": "qwen-audio-3.0-realtime-flash",
+        "name": "qwen-audio-3.0-realtime-flash (ChinaAPI)",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "text",
+            "audio"
+          ],
+          "output": [
+            "text",
+            "audio"
+          ]
+        }
+      },
+      "qwen-audio-3.0-realtime-plus": {
+        "id": "qwen-audio-3.0-realtime-plus",
+        "name": "qwen-audio-3.0-realtime-plus (ChinaAPI)",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "text",
+            "audio"
+          ],
+          "output": [
+            "text",
+            "audio"
+          ]
+        }
+      },
+      "qwen-audio-3.0-tts-flash": {
+        "id": "qwen-audio-3.0-tts-flash",
+        "name": "qwen-audio-3.0-tts-flash (ChinaAPI)",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "qwen-audio-3.0-tts-plus": {
+        "id": "qwen-audio-3.0-tts-plus",
+        "name": "qwen-audio-3.0-tts-plus (ChinaAPI)",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "qwen-audio-3.1-asr-flash": {
+        "id": "qwen-audio-3.1-asr-flash",
+        "name": "qwen-audio-3.1-asr-flash (ChinaAPI)",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen-audio-3.1-captioner": {
+        "id": "qwen-audio-3.1-captioner",
+        "name": "qwen-audio-3.1-captioner (ChinaAPI)",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen-audio-3.1-live": {
+        "id": "qwen-audio-3.1-live",
+        "name": "qwen-audio-3.1-live (ChinaAPI)",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "text",
+            "audio"
+          ],
+          "output": [
+            "text",
+            "audio"
+          ]
+        }
+      },
+      "qwen-audio-3.1-realtime-flash": {
+        "id": "qwen-audio-3.1-realtime-flash",
+        "name": "qwen-audio-3.1-realtime-flash (ChinaAPI)",
+        "limit": {
+          "context": 262144
+        },
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "text",
+            "audio"
+          ],
+          "output": [
+            "text",
+            "audio"
+          ]
+        }
+      },
+      "qwen-audio-3.1-realtime-plus": {
+        "id": "qwen-audio-3.1-realtime-plus",
+        "name": "qwen-audio-3.1-realtime-plus (ChinaAPI)",
+        "limit": {
+          "context": 262144
+        },
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "text",
+            "audio"
+          ],
+          "output": [
+            "text",
+            "audio"
+          ]
+        }
+      },
+      "qwen-audio-3.1-tts-flash": {
+        "id": "qwen-audio-3.1-tts-flash",
+        "name": "qwen-audio-3.1-tts-flash (ChinaAPI)",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "qwen-audio-3.1-tts-plus": {
+        "id": "qwen-audio-3.1-tts-plus",
+        "name": "qwen-audio-3.1-tts-plus (ChinaAPI)",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "qwen-audio-3.1-understanding": {
+        "id": "qwen-audio-3.1-understanding",
+        "name": "qwen-audio-3.1-understanding (ChinaAPI)",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "qwen-flash-character": {
         "id": "qwen-flash-character",
         "name": "qwen-flash-character (ChinaAPI)",
@@ -80910,6 +81525,21 @@
           ]
         }
       },
+      "qwen3.5-livetranslate-flash-realtime": {
+        "id": "qwen3.5-livetranslate-flash-realtime",
+        "name": "qwen3.5-livetranslate-flash-realtime (ChinaAPI)",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "text",
+            "audio"
+          ],
+          "output": [
+            "text",
+            "audio"
+          ]
+        }
+      },
       "qwen3.5-ocr": {
         "id": "qwen3.5-ocr",
         "name": "qwen3.5-ocr (ChinaAPI)",
@@ -80944,6 +81574,21 @@
           ]
         }
       },
+      "qwen3.5-omni-flash-realtime": {
+        "id": "qwen3.5-omni-flash-realtime",
+        "name": "qwen3.5-omni-flash-realtime (ChinaAPI)",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "text",
+            "audio"
+          ],
+          "output": [
+            "text",
+            "audio"
+          ]
+        }
+      },
       "qwen3.5-omni-plus": {
         "id": "qwen3.5-omni-plus",
         "name": "qwen3.5-omni-plus (ChinaAPI)",
@@ -80958,6 +81603,21 @@
           ],
           "output": [
             "text"
+          ]
+        }
+      },
+      "qwen3.5-omni-plus-realtime": {
+        "id": "qwen3.5-omni-plus-realtime",
+        "name": "qwen3.5-omni-plus-realtime (ChinaAPI)",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "text",
+            "audio"
+          ],
+          "output": [
+            "text",
+            "audio"
           ]
         }
       },
@@ -80988,8 +81648,8 @@
           "context": 1000000
         },
         "cost": {
-          "input": 1.2,
-          "output": 4.8
+          "input": 0.4,
+          "output": 1.6
         },
         "modalities": {
           "input": [
@@ -81118,6 +81778,21 @@
           ],
           "output": [
             "text"
+          ]
+        }
+      },
+      "qwen3.8-omni-flash-realtime": {
+        "id": "qwen3.8-omni-flash-realtime",
+        "name": "qwen3.8-omni-flash-realtime (ChinaAPI)",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "text",
+            "audio"
+          ],
+          "output": [
+            "text",
+            "audio"
           ]
         }
       },
@@ -81424,15 +82099,22 @@
           ]
         }
       },
+      "stepaudio-3-gen-preview": {
+        "id": "stepaudio-3-gen-preview",
+        "name": "stepaudio-3-gen-preview (ChinaAPI)",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
       "stepaudio-3-music-preview": {
         "id": "stepaudio-3-music-preview",
         "name": "stepaudio-3-music-preview (ChinaAPI)",
-        "free": true,
-        "free_conditions": "Free preview.",
-        "cost": {
-          "input": 0,
-          "output": 0
-        },
         "type": "audio",
         "modalities": {
           "input": [
@@ -93357,6 +94039,22 @@
       "overlay"
     ],
     "models": {
+      "claude-fable-5-1": {
+        "id": "claude-fable-5-1",
+        "name": "claude-fable-5-1 (CodingPass)",
+        "limit": {
+          "context": 1000000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "claude-fable-5-2": {
         "id": "claude-fable-5-2",
         "name": "claude-fable-5-2 (CodingPass)",
@@ -93409,9 +94107,127 @@
           ]
         }
       },
+      "deepseek-v4.1-flash": {
+        "id": "deepseek-v4.1-flash",
+        "name": "deepseek-v4.1-flash (CodingPass)",
+        "limit": {
+          "context": 1000000
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-4-hydrogen": {
+        "id": "gemini-4-hydrogen",
+        "name": "gemini-4-hydrogen (CodingPass)",
+        "limit": {
+          "context": 1048576
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-4-neon": {
+        "id": "gemini-4-neon",
+        "name": "gemini-4-neon (CodingPass)",
+        "limit": {
+          "context": 1048576
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.3-flash": {
+        "id": "glm-5.3-flash",
+        "name": "glm-5.3-flash (CodingPass)",
+        "limit": {
+          "context": 1000000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.3-flashx": {
+        "id": "glm-5.3-flashx",
+        "name": "glm-5.3-flashx (CodingPass)",
+        "limit": {
+          "context": 1000000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.4": {
+        "id": "glm-5.4",
+        "name": "glm-5.4 (CodingPass)",
+        "limit": {
+          "context": 1000000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "gpt-6-astra": {
         "id": "gpt-6-astra",
         "name": "gpt-6-astra (CodingPass)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6-luna": {
+        "id": "gpt-6-luna",
+        "name": "gpt-6-luna (CodingPass)",
+        "limit": {
+          "context": 1050000
+        },
         "modalities": {
           "input": [
             "text",
@@ -93435,6 +94251,38 @@
           ]
         }
       },
+      "gpt-6.1-terra": {
+        "id": "gpt-6.1-terra",
+        "name": "gpt-6.1-terra (CodingPass)",
+        "limit": {
+          "context": 1050000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.2-astra": {
+        "id": "gpt-6.2-astra",
+        "name": "gpt-6.2-astra (CodingPass)",
+        "limit": {
+          "context": 1050000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "gpt-6.2-sol": {
         "id": "gpt-6.2-sol",
         "name": "gpt-6.2-sol (CodingPass)",
@@ -93448,6 +94296,154 @@
           ]
         }
       },
+      "gpt-6.3-astra": {
+        "id": "gpt-6.3-astra",
+        "name": "gpt-6.3-astra (CodingPass)",
+        "limit": {
+          "context": 1050000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "grok-4.7": {
+        "id": "grok-4.7",
+        "name": "grok-4.7 (CodingPass)",
+        "limit": {
+          "context": 500000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "hy4": {
+        "id": "hy4",
+        "name": "hy4 (CodingPass)",
+        "limit": {
+          "context": 1000000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "kimi-k2.7-code": {
+        "id": "kimi-k2.7-code",
+        "name": "kimi-k2.7-code (CodingPass)",
+        "limit": {
+          "context": 262144
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "kimi-k3": {
+        "id": "kimi-k3",
+        "name": "kimi-k3 (CodingPass)",
+        "limit": {
+          "context": 1000000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "kimi-k3.1-pro": {
+        "id": "kimi-k3.1-pro",
+        "name": "kimi-k3.1-pro (CodingPass)",
+        "limit": {
+          "context": 1000000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "mimo-v2.6-flash": {
+        "id": "mimo-v2.6-flash",
+        "name": "mimo-v2.6-flash (CodingPass)",
+        "limit": {
+          "context": 1000000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "minimax-m3": {
+        "id": "minimax-m3",
+        "name": "minimax-m3 (CodingPass)",
+        "limit": {
+          "context": 1000000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "minimax-m4": {
+        "id": "minimax-m4",
+        "name": "minimax-m4 (CodingPass)",
+        "limit": {
+          "context": 1000000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "qwen3.8-flash": {
         "id": "qwen3.8-flash",
         "name": "qwen3.8-flash (CodingPass)",
@@ -93455,6 +94451,23 @@
           "input": [
             "text",
             "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen4-max": {
+        "id": "qwen4-max",
+        "name": "qwen4-max (CodingPass)",
+        "limit": {
+          "context": 1000000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
           ],
           "output": [
             "text"
@@ -94066,6 +95079,89 @@
       "gpt-5.5": {
         "id": "gpt-5.5",
         "name": "gpt-5.5"
+      }
+    }
+  },
+  "comfy-router": {
+    "id": "comfy-router",
+    "name": "Comfy Router",
+    "api": "https://api.comfy.org",
+    "api_key_url": "https://docs.comfy.org/development/comfy-router/quickstart",
+    "doc": "https://docs.comfy.org/development/comfy-router/quickstart",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "fal/h3-max": {
+        "id": "fal/h3-max",
+        "name": "fal/h3-max (Comfy Router)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "kling/kling-image-o1": {
+        "id": "kling/kling-image-o1",
+        "name": "kling/kling-image-o1 (Comfy Router)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "kling/kling-v2-6": {
+        "id": "kling/kling-v2-6",
+        "name": "kling/kling-v2-6 (Comfy Router)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "openai/gpt-image-2": {
+        "id": "openai/gpt-image-2",
+        "name": "openai/gpt-image-2 (Comfy Router)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "pika/pika-h3-flex-image-to-video": {
+        "id": "pika/pika-h3-flex-image-to-video",
+        "name": "pika/pika-h3-flex-image-to-video (Comfy Router)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
       }
     }
   },
@@ -121855,6 +122951,13 @@
         "name": "Flux Aina (es)",
         "type": "speech"
       },
+      "flux-aisha-en": {
+        "id": "flux-aisha-en",
+        "name": "Flux Aisha (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
       "flux-ajay-hi": {
         "id": "flux-ajay-hi",
         "name": "Flux Ajay (hi)",
@@ -121876,6 +122979,27 @@
       "flux-alfredo-es": {
         "id": "flux-alfredo-es",
         "name": "Flux Alfredo (es)",
+        "type": "speech"
+      },
+      "flux-alicia-en": {
+        "id": "flux-alicia-en",
+        "name": "Flux Alicia (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
+      "flux-alma-en": {
+        "id": "flux-alma-en",
+        "name": "Flux Alma (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
+      "flux-ama-en": {
+        "id": "flux-ama-en",
+        "name": "Flux Ama (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
         "type": "speech"
       },
       "flux-ambreen-ur": {
@@ -121918,9 +123042,23 @@
         "name": "Flux Artur (pt)",
         "type": "speech"
       },
+      "flux-aruzhan-en": {
+        "id": "flux-aruzhan-en",
+        "name": "Flux Aruzhan (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
       "flux-axel-sv": {
         "id": "flux-axel-sv",
         "name": "Flux Axel (sv)",
+        "type": "speech"
+      },
+      "flux-ayana-en": {
+        "id": "flux-ayana-en",
+        "name": "Flux Ayana (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
         "type": "speech"
       },
       "flux-ayumi-ja": {
@@ -121973,14 +123111,49 @@
         "name": "Flux Bram (nl)",
         "type": "speech"
       },
+      "flux-bree-en": {
+        "id": "flux-bree-en",
+        "name": "Flux Bree (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
       "flux-brigitte-fr": {
         "id": "flux-brigitte-fr",
         "name": "Flux Brigitte (fr)",
         "type": "speech"
       },
+      "flux-brittany-en": {
+        "id": "flux-brittany-en",
+        "name": "Flux Brittany (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
+      "flux-brooke-en": {
+        "id": "flux-brooke-en",
+        "name": "Flux Brooke (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
+      "flux-bruce-en": {
+        "id": "flux-bruce-en",
+        "name": "Flux Bruce (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
       "flux-bruno-pt": {
         "id": "flux-bruno-pt",
         "name": "Flux Bruno (pt)",
+        "type": "speech"
+      },
+      "flux-bukola-en": {
+        "id": "flux-bukola-en",
+        "name": "Flux Bukola (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
         "type": "speech"
       },
       "flux-camille-fr": {
@@ -122028,6 +123201,20 @@
         "name": "Flux Christian (de)",
         "type": "speech"
       },
+      "flux-claire-en": {
+        "id": "flux-claire-en",
+        "name": "Flux Claire (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
+      "flux-clark-en": {
+        "id": "flux-clark-en",
+        "name": "Flux Clark (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
       "flux-claudia-pt": {
         "id": "flux-claudia-pt",
         "name": "Flux Claudia (pt)",
@@ -122063,6 +123250,20 @@
           ]
         }
       },
+      "flux-colin-en": {
+        "id": "flux-colin-en",
+        "name": "Flux Colin (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
+      "flux-conor-en": {
+        "id": "flux-conor-en",
+        "name": "Flux Conor (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
       "flux-cosmin-ro": {
         "id": "flux-cosmin-ro",
         "name": "Flux Cosmin (ro)",
@@ -122078,6 +123279,34 @@
         "name": "Flux Danijela (hr)",
         "type": "speech"
       },
+      "flux-dawit-en": {
+        "id": "flux-dawit-en",
+        "name": "Flux Dawit (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
+      "flux-deepak-en": {
+        "id": "flux-deepak-en",
+        "name": "Flux Deepak (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
+      "flux-denise-en": {
+        "id": "flux-denise-en",
+        "name": "Flux Denise (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
+      "flux-dennis-en": {
+        "id": "flux-dennis-en",
+        "name": "Flux Dennis (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
       "flux-denys-uk": {
         "id": "flux-denys-uk",
         "name": "Flux Denys (uk)",
@@ -122088,9 +123317,23 @@
         "name": "Flux Desislava (bg)",
         "type": "speech"
       },
+      "flux-devon-en": {
+        "id": "flux-devon-en",
+        "name": "Flux Devon (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
       "flux-dewi-id": {
         "id": "flux-dewi-id",
         "name": "Flux Dewi (id)",
+        "type": "speech"
+      },
+      "flux-diane-en": {
+        "id": "flux-diane-en",
+        "name": "Flux Diane (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
         "type": "speech"
       },
       "flux-dilek-tr": {
@@ -122118,6 +123361,27 @@
         "name": "Flux Dominika (sk)",
         "type": "speech"
       },
+      "flux-donovan-en": {
+        "id": "flux-donovan-en",
+        "name": "Flux Donovan (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
+      "flux-drew-en": {
+        "id": "flux-drew-en",
+        "name": "Flux Drew (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
+      "flux-drita-en": {
+        "id": "flux-drita-en",
+        "name": "Flux Drita (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
       "flux-duvan-es": {
         "id": "flux-duvan-es",
         "name": "Flux Duvan (es)",
@@ -122136,6 +123400,27 @@
       "flux-eduardo-es": {
         "id": "flux-eduardo-es",
         "name": "Flux Eduardo (es)",
+        "type": "speech"
+      },
+      "flux-elijah-en": {
+        "id": "flux-elijah-en",
+        "name": "Flux Elijah (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
+      "flux-elise-en": {
+        "id": "flux-elise-en",
+        "name": "Flux Elise (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
+      "flux-elmarie-en": {
+        "id": "flux-elmarie-en",
+        "name": "Flux Elmarie (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
         "type": "speech"
       },
       "flux-emre-tr": {
@@ -122176,6 +123461,13 @@
       "flux-fajar-id": {
         "id": "flux-fajar-id",
         "name": "Flux Fajar (id)",
+        "type": "speech"
+      },
+      "flux-farah-en": {
+        "id": "flux-farah-en",
+        "name": "Flux Farah (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
         "type": "speech"
       },
       "flux-federico-it": {
@@ -122228,6 +123520,13 @@
         "name": "Flux Frida (sv)",
         "type": "speech"
       },
+      "flux-gemma-en": {
+        "id": "flux-gemma-en",
+        "name": "Flux Gemma (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
       "flux-general-en": {
         "id": "flux-general-en",
         "name": "Flux General English",
@@ -122251,6 +123550,20 @@
       "flux-gergana-bg": {
         "id": "flux-gergana-bg",
         "name": "Flux Gergana (bg)",
+        "type": "speech"
+      },
+      "flux-gina-en": {
+        "id": "flux-gina-en",
+        "name": "Flux Gina (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
+      "flux-giorgio-en": {
+        "id": "flux-giorgio-en",
+        "name": "Flux Giorgio (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
         "type": "speech"
       },
       "flux-giorgio-it": {
@@ -122278,9 +123591,23 @@
         "name": "Flux Gregor (sl)",
         "type": "speech"
       },
+      "flux-gunel-en": {
+        "id": "flux-gunel-en",
+        "name": "Flux Gunel (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
       "flux-gustavo-es": {
         "id": "flux-gustavo-es",
         "name": "Flux Gustavo (es)",
+        "type": "speech"
+      },
+      "flux-hal-en": {
+        "id": "flux-hal-en",
+        "name": "Flux Hal (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
         "type": "speech"
       },
       "flux-haley-en": {
@@ -122311,9 +123638,30 @@
           ]
         }
       },
+      "flux-hao-en": {
+        "id": "flux-hao-en",
+        "name": "Flux Hao (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
       "flux-haoran-zh": {
         "id": "flux-haoran-zh",
         "name": "Flux Haoran (zh)",
+        "type": "speech"
+      },
+      "flux-harpreet-en": {
+        "id": "flux-harpreet-en",
+        "name": "Flux Harpreet (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
+      "flux-harriet-en": {
+        "id": "flux-harriet-en",
+        "name": "Flux Harriet (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
         "type": "speech"
       },
       "flux-hayato-ja": {
@@ -122341,14 +123689,35 @@
           ]
         }
       },
+      "flux-hendrik-en": {
+        "id": "flux-hendrik-en",
+        "name": "Flux Hendrik (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
       "flux-hetal-gu": {
         "id": "flux-hetal-gu",
         "name": "Flux Hetal (gu)",
         "type": "speech"
       },
+      "flux-hoa-en": {
+        "id": "flux-hoa-en",
+        "name": "Flux Hoa (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
       "flux-hoa-vi": {
         "id": "flux-hoa-vi",
         "name": "Flux Hoa (vi)",
+        "type": "speech"
+      },
+      "flux-holly-en": {
+        "id": "flux-holly-en",
+        "name": "Flux Holly (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
         "type": "speech"
       },
       "flux-hugo-pt": {
@@ -122364,6 +123733,13 @@
       "flux-ida-no": {
         "id": "flux-ida-no",
         "name": "Flux Ida (no)",
+        "type": "speech"
+      },
+      "flux-ingrid-en": {
+        "id": "flux-ingrid-en",
+        "name": "Flux Ingrid (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
         "type": "speech"
       },
       "flux-ioana-ro": {
@@ -122386,6 +123762,13 @@
         "name": "Flux Izzah (ms)",
         "type": "speech"
       },
+      "flux-jack-en": {
+        "id": "flux-jack-en",
+        "name": "Flux Jack (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
       "flux-jaime-es": {
         "id": "flux-jaime-es",
         "name": "Flux Jaime (es)",
@@ -122394,6 +123777,13 @@
       "flux-jakub-cs": {
         "id": "flux-jakub-cs",
         "name": "Flux Jakub (cs)",
+        "type": "speech"
+      },
+      "flux-jamila-en": {
+        "id": "flux-jamila-en",
+        "name": "Flux Jamila (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
         "type": "speech"
       },
       "flux-janine-de": {
@@ -122429,6 +123819,13 @@
       "flux-jian-zh": {
         "id": "flux-jian-zh",
         "name": "Flux Jian (zh)",
+        "type": "speech"
+      },
+      "flux-jiayi-en": {
+        "id": "flux-jiayi-en",
+        "name": "Flux Jiayi (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
         "type": "speech"
       },
       "flux-jie-zh": {
@@ -122516,14 +123913,42 @@
           ]
         }
       },
+      "flux-kamran-en": {
+        "id": "flux-kamran-en",
+        "name": "Flux Kamran (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
+      "flux-karim-en": {
+        "id": "flux-karim-en",
+        "name": "Flux Karim (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
       "flux-katja-sl": {
         "id": "flux-katja-sl",
         "name": "Flux Katja (sl)",
         "type": "speech"
       },
+      "flux-katya-en": {
+        "id": "flux-katya-en",
+        "name": "Flux Katya (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
       "flux-kavya-ta": {
         "id": "flux-kavya-ta",
         "name": "Flux Kavya (ta)",
+        "type": "speech"
+      },
+      "flux-kelsey-en": {
+        "id": "flux-kelsey-en",
+        "name": "Flux Kelsey (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
         "type": "speech"
       },
       "flux-kinga-hu": {
@@ -122539,6 +123964,27 @@
       "flux-kirsi-fi": {
         "id": "flux-kirsi-fi",
         "name": "Flux Kirsi (fi)",
+        "type": "speech"
+      },
+      "flux-kit-en": {
+        "id": "flux-kit-en",
+        "name": "Flux Kit (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
+      "flux-klara-en": {
+        "id": "flux-klara-en",
+        "name": "Flux Klara (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
+      "flux-kofi-en": {
+        "id": "flux-kofi-en",
+        "name": "Flux Kofi (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
         "type": "speech"
       },
       "flux-konrad-pl": {
@@ -122561,9 +124007,23 @@
         "name": "Flux Leandro (pt)",
         "type": "speech"
       },
+      "flux-leon-en": {
+        "id": "flux-leon-en",
+        "name": "Flux Leon (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
       "flux-leonie-de": {
         "id": "flux-leonie-de",
         "name": "Flux Leonie (de)",
+        "type": "speech"
+      },
+      "flux-levan-en": {
+        "id": "flux-levan-en",
+        "name": "Flux Levan (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
         "type": "speech"
       },
       "flux-liezel-tl": {
@@ -122576,9 +124036,23 @@
         "name": "Flux Lijuan (zh)",
         "type": "speech"
       },
+      "flux-lorena-en": {
+        "id": "flux-lorena-en",
+        "name": "Flux Lorena (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
       "flux-lotte-nl": {
         "id": "flux-lotte-nl",
         "name": "Flux Lotte (nl)",
+        "type": "speech"
+      },
+      "flux-lucie-en": {
+        "id": "flux-lucie-en",
+        "name": "Flux Lucie (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
         "type": "speech"
       },
       "flux-ludvig-sv": {
@@ -122589,6 +124063,13 @@
       "flux-luuk-nl": {
         "id": "flux-luuk-nl",
         "name": "Flux Luuk (nl)",
+        "type": "speech"
+      },
+      "flux-madhura-en": {
+        "id": "flux-madhura-en",
+        "name": "Flux Madhura (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
         "type": "speech"
       },
       "flux-maeve-en": {
@@ -122626,9 +124107,30 @@
         "name": "Flux Manlok (zh)",
         "type": "speech"
       },
+      "flux-manzi-en": {
+        "id": "flux-manzi-en",
+        "name": "Flux Manzi (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
+      "flux-marcelo-en": {
+        "id": "flux-marcelo-en",
+        "name": "Flux Marcelo (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
       "flux-marcia-pt": {
         "id": "flux-marcia-pt",
         "name": "Flux Marcia (pt)",
+        "type": "speech"
+      },
+      "flux-marcus-en": {
+        "id": "flux-marcus-en",
+        "name": "Flux Marcus (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
         "type": "speech"
       },
       "flux-mariana-pt": {
@@ -122671,6 +124173,20 @@
         "name": "Flux Maxim (ru)",
         "type": "speech"
       },
+      "flux-meena-en": {
+        "id": "flux-meena-en",
+        "name": "Flux Meena (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
+      "flux-meghan-en": {
+        "id": "flux-meghan-en",
+        "name": "Flux Meghan (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
       "flux-mehmet-tr": {
         "id": "flux-mehmet-tr",
         "name": "Flux Mehmet (tr)",
@@ -122686,6 +124202,13 @@
         "name": "Flux Mihaela (hr)",
         "type": "speech"
       },
+      "flux-mikel-en": {
+        "id": "flux-mikel-en",
+        "name": "Flux Mikel (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
       "flux-mikhail-ru": {
         "id": "flux-mikhail-ru",
         "name": "Flux Mikhail (ru)",
@@ -122696,6 +124219,13 @@
         "name": "Flux Mikyung (ko)",
         "type": "speech"
       },
+      "flux-miles-en": {
+        "id": "flux-miles-en",
+        "name": "Flux Miles (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
       "flux-minh-vi": {
         "id": "flux-minh-vi",
         "name": "Flux Minh (vi)",
@@ -122704,6 +124234,13 @@
       "flux-minjun-ko": {
         "id": "flux-minjun-ko",
         "name": "Flux Minjun (ko)",
+        "type": "speech"
+      },
+      "flux-modou-en": {
+        "id": "flux-modou-en",
+        "name": "Flux Modou (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
         "type": "speech"
       },
       "flux-monique-nl": {
@@ -122721,9 +124258,30 @@
         "name": "Flux Nadine (de)",
         "type": "speech"
       },
+      "flux-nandini-en": {
+        "id": "flux-nandini-en",
+        "name": "Flux Nandini (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
+      "flux-nasreen-en": {
+        "id": "flux-nasreen-en",
+        "name": "Flux Nasreen (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
       "flux-natalia-ru": {
         "id": "flux-natalia-ru",
         "name": "Flux Natalia (ru)",
+        "type": "speech"
+      },
+      "flux-naveen-en": {
+        "id": "flux-naveen-en",
+        "name": "Flux Naveen (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
         "type": "speech"
       },
       "flux-neringa-lt": {
@@ -122761,9 +124319,23 @@
         "name": "Flux Olga (ru)",
         "type": "speech"
       },
+      "flux-omar-en": {
+        "id": "flux-omar-en",
+        "name": "Flux Omar (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
       "flux-oskar-sv": {
         "id": "flux-oskar-sv",
         "name": "Flux Oskar (sv)",
+        "type": "speech"
+      },
+      "flux-paige-en": {
+        "id": "flux-paige-en",
+        "name": "Flux Paige (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
         "type": "speech"
       },
       "flux-pallavi-hi": {
@@ -122774,6 +124346,13 @@
       "flux-paola-it": {
         "id": "flux-paola-it",
         "name": "Flux Paola (it)",
+        "type": "speech"
+      },
+      "flux-pascal-en": {
+        "id": "flux-pascal-en",
+        "name": "Flux Pascal (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
         "type": "speech"
       },
       "flux-patricia-es": {
@@ -122831,9 +124410,23 @@
         "name": "Flux Pratik (mr)",
         "type": "speech"
       },
+      "flux-priya-en": {
+        "id": "flux-priya-en",
+        "name": "Flux Priya (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
       "flux-rafael-es": {
         "id": "flux-rafael-es",
         "name": "Flux Rafael (es)",
+        "type": "speech"
+      },
+      "flux-raffaele-en": {
+        "id": "flux-raffaele-en",
+        "name": "Flux Raffaele (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
         "type": "speech"
       },
       "flux-rahul-hi": {
@@ -122841,9 +124434,23 @@
         "name": "Flux Rahul (hi)",
         "type": "speech"
       },
+      "flux-rajesh-en": {
+        "id": "flux-rajesh-en",
+        "name": "Flux Rajesh (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
       "flux-rajesh-hi": {
         "id": "flux-rajesh-hi",
         "name": "Flux Rajesh (hi)",
+        "type": "speech"
+      },
+      "flux-ramon-en": {
+        "id": "flux-ramon-en",
+        "name": "Flux Ramon (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
         "type": "speech"
       },
       "flux-rasmus-da": {
@@ -122856,9 +124463,30 @@
         "name": "Flux Ravi (te)",
         "type": "speech"
       },
+      "flux-ray-en": {
+        "id": "flux-ray-en",
+        "name": "Flux Ray (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
       "flux-renato-pt": {
         "id": "flux-renato-pt",
         "name": "Flux Renato (pt)",
+        "type": "speech"
+      },
+      "flux-reza-en": {
+        "id": "flux-reza-en",
+        "name": "Flux Reza (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
+      "flux-ricardo-en": {
+        "id": "flux-ricardo-en",
+        "name": "Flux Ricardo (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
         "type": "speech"
       },
       "flux-ricardo-pt": {
@@ -122871,9 +124499,23 @@
         "name": "Flux Rikke (da)",
         "type": "speech"
       },
+      "flux-rina-en": {
+        "id": "flux-rina-en",
+        "name": "Flux Rina (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
       "flux-ritu-hi": {
         "id": "flux-ritu-hi",
         "name": "Flux Ritu (hi)",
+        "type": "speech"
+      },
+      "flux-riya-en": {
+        "id": "flux-riya-en",
+        "name": "Flux Riya (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
         "type": "speech"
       },
       "flux-rizky-id": {
@@ -122931,14 +124573,63 @@
           ]
         }
       },
+      "flux-roya-en": {
+        "id": "flux-roya-en",
+        "name": "Flux Roya (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
       "flux-ruben-nl": {
         "id": "flux-ruben-nl",
         "name": "Flux Ruben (nl)",
         "type": "speech"
       },
+      "flux-rufus-en": {
+        "id": "flux-rufus-en",
+        "name": "Flux Rufus (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
+      "flux-rukundo-en": {
+        "id": "flux-rukundo-en",
+        "name": "Flux Rukundo (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
+      "flux-russ-en": {
+        "id": "flux-russ-en",
+        "name": "Flux Russ (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
       "flux-sabbir-bn": {
         "id": "flux-sabbir-bn",
         "name": "Flux Sabbir (bn)",
+        "type": "speech"
+      },
+      "flux-saima-en": {
+        "id": "flux-saima-en",
+        "name": "Flux Saima (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
+      "flux-sandip-en": {
+        "id": "flux-sandip-en",
+        "name": "Flux Sandip (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
+      "flux-sandy-en": {
+        "id": "flux-sandy-en",
+        "name": "Flux Sandy (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
         "type": "speech"
       },
       "flux-sanne-nl": {
@@ -122981,9 +124672,30 @@
           ]
         }
       },
+      "flux-selma-en": {
+        "id": "flux-selma-en",
+        "name": "Flux Selma (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
+      "flux-sergei-en": {
+        "id": "flux-sergei-en",
+        "name": "Flux Sergei (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
       "flux-serkan-tr": {
         "id": "flux-serkan-tr",
         "name": "Flux Serkan (tr)",
+        "type": "speech"
+      },
+      "flux-sharon-en": {
+        "id": "flux-sharon-en",
+        "name": "Flux Sharon (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
         "type": "speech"
       },
       "flux-shreya-hi": {
@@ -123026,6 +124738,20 @@
         "name": "Flux Silje (no)",
         "type": "speech"
       },
+      "flux-siya-en": {
+        "id": "flux-siya-en",
+        "name": "Flux Siya (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
+      "flux-smriti-en": {
+        "id": "flux-smriti-en",
+        "name": "Flux Smriti (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
       "flux-sneha-mr": {
         "id": "flux-sneha-mr",
         "name": "Flux Sneha (mr)",
@@ -123051,6 +124777,13 @@
         "name": "Flux Soojin (ko)",
         "type": "speech"
       },
+      "flux-sora-en": {
+        "id": "flux-sora-en",
+        "name": "Flux Sora (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
       "flux-sowmya-ta": {
         "id": "flux-sowmya-ta",
         "name": "Flux Sowmya (ta)",
@@ -123064,6 +124797,20 @@
       "flux-stefano-it": {
         "id": "flux-stefano-it",
         "name": "Flux Stefano (it)",
+        "type": "speech"
+      },
+      "flux-steph-en": {
+        "id": "flux-steph-en",
+        "name": "Flux Steph (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
+      "flux-steve-en": {
+        "id": "flux-steve-en",
+        "name": "Flux Steve (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
         "type": "speech"
       },
       "flux-sumaiya-bn": {
@@ -123084,6 +124831,27 @@
       "flux-sven-de": {
         "id": "flux-sven-de",
         "name": "Flux Sven (de)",
+        "type": "speech"
+      },
+      "flux-tamara-en": {
+        "id": "flux-tamara-en",
+        "name": "Flux Tamara (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
+      "flux-tanner-en": {
+        "id": "flux-tanner-en",
+        "name": "Flux Tanner (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
+      "flux-tara-en": {
+        "id": "flux-tara-en",
+        "name": "Flux Tara (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
         "type": "speech"
       },
       "flux-teemu-fi": {
@@ -123111,14 +124879,42 @@
         "name": "Flux Teguh (id)",
         "type": "speech"
       },
+      "flux-tekla-en": {
+        "id": "flux-tekla-en",
+        "name": "Flux Tekla (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
+      "flux-thandi-en": {
+        "id": "flux-thandi-en",
+        "name": "Flux Thandi (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
       "flux-thierry-fr": {
         "id": "flux-thierry-fr",
         "name": "Flux Thierry (fr)",
         "type": "speech"
       },
+      "flux-tiago-en": {
+        "id": "flux-tiago-en",
+        "name": "Flux Tiago (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
       "flux-tibor-hu": {
         "id": "flux-tibor-hu",
         "name": "Flux Tibor (hu)",
+        "type": "speech"
+      },
+      "flux-tobi-en": {
+        "id": "flux-tobi-en",
+        "name": "Flux Tobi (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
         "type": "speech"
       },
       "flux-tobias-de": {
@@ -123149,6 +124945,13 @@
       "flux-valentina-es": {
         "id": "flux-valentina-es",
         "name": "Flux Valentina (es)",
+        "type": "speech"
+      },
+      "flux-vanessa-en": {
+        "id": "flux-vanessa-en",
+        "name": "Flux Vanessa (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
         "type": "speech"
       },
       "flux-vedran-hr": {
@@ -123201,6 +125004,13 @@
         "name": "Flux Vladimir (ru)",
         "type": "speech"
       },
+      "flux-wade-en": {
+        "id": "flux-wade-en",
+        "name": "Flux Wade (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
       "flux-warren-en": {
         "id": "flux-warren-en",
         "name": "flux-warren-en (Deepgram)",
@@ -123226,6 +125036,20 @@
         "name": "Flux Wenjing (zh)",
         "type": "speech"
       },
+      "flux-werner-en": {
+        "id": "flux-werner-en",
+        "name": "Flux Werner (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
+      "flux-wes-en": {
+        "id": "flux-wes-en",
+        "name": "Flux Wes (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
       "flux-wilma-sv": {
         "id": "flux-wilma-sv",
         "name": "Flux Wilma (sv)",
@@ -123234,6 +125058,13 @@
       "flux-yannick-de": {
         "id": "flux-yannick-de",
         "name": "Flux Yannick (de)",
+        "type": "speech"
+      },
+      "flux-yared-en": {
+        "id": "flux-yared-en",
+        "name": "Flux Yared (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
         "type": "speech"
       },
       "flux-yasmine-fr": {
@@ -123249,6 +125080,13 @@
       "flux-ysabel-es": {
         "id": "flux-ysabel-es",
         "name": "Flux Ysabel (es)",
+        "type": "speech"
+      },
+      "flux-yue-en": {
+        "id": "flux-yue-en",
+        "name": "Flux Yue (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
         "type": "speech"
       },
       "flux-yuting-zh": {
@@ -123269,6 +125107,20 @@
       "flux-zhen-zh": {
         "id": "flux-zhen-zh",
         "name": "Flux Zhen (zh)",
+        "type": "speech"
+      },
+      "flux-zoe-en": {
+        "id": "flux-zoe-en",
+        "name": "Flux Zoe (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech"
+      },
+      "flux-zoran-en": {
+        "id": "flux-zoran-en",
+        "name": "Flux Zoran (en)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
         "type": "speech"
       },
       "flux-zuzanna-pl": {
@@ -125687,6 +127539,274 @@
         "modalities": {
           "input": [
             "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "detector24": {
+    "id": "detector24",
+    "name": "Detector24",
+    "api": "https://api.bynn.com",
+    "api_key_url": "https://detect24.ai/docs",
+    "doc": "https://detect24.ai/docs",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "alcohol-detection": {
+        "id": "alcohol-detection",
+        "name": "alcohol-detection (Detector24)",
+        "free": true,
+        "free_conditions": "100 free moderations/month.",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "bynn-deepfake-image": {
+        "id": "bynn-deepfake-image",
+        "name": "bynn-deepfake-image (Detector24)",
+        "free": true,
+        "free_conditions": "100 free moderations/month.",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "bynn-deepfake-video": {
+        "id": "bynn-deepfake-video",
+        "name": "bynn-deepfake-video (Detector24)",
+        "free": true,
+        "free_conditions": "100 free moderations/month.",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "content-rating": {
+        "id": "content-rating",
+        "name": "content-rating (Detector24)",
+        "free": true,
+        "free_conditions": "100 free moderations/month.",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "destruction-fire-detection": {
+        "id": "destruction-fire-detection",
+        "name": "destruction-fire-detection (Detector24)",
+        "free": true,
+        "free_conditions": "100 free moderations/month.",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "document-liveness": {
+        "id": "document-liveness",
+        "name": "document-liveness (Detector24)",
+        "free": true,
+        "free_conditions": "100 free moderations/month.",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "face-redaction": {
+        "id": "face-redaction",
+        "name": "face-redaction (Detector24)",
+        "free": true,
+        "free_conditions": "100 free moderations/month.",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "graphic-language-detection": {
+        "id": "graphic-language-detection",
+        "name": "graphic-language-detection (Detector24)",
+        "free": true,
+        "free_conditions": "100 free moderations/month.",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "mental-health-detection": {
+        "id": "mental-health-detection",
+        "name": "mental-health-detection (Detector24)",
+        "free": true,
+        "free_conditions": "100 free moderations/month.",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "military-detection": {
+        "id": "military-detection",
+        "name": "military-detection (Detector24)",
+        "free": true,
+        "free_conditions": "100 free moderations/month.",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "minor-detection": {
+        "id": "minor-detection",
+        "name": "minor-detection (Detector24)",
+        "free": true,
+        "free_conditions": "100 free moderations/month.",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "nudity-detection": {
+        "id": "nudity-detection",
+        "name": "nudity-detection (Detector24)",
+        "free": true,
+        "free_conditions": "100 free moderations/month.",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "people-counting": {
+        "id": "people-counting",
+        "name": "people-counting (Detector24)",
+        "free": true,
+        "free_conditions": "100 free moderations/month.",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "vlm-violence-detection": {
+        "id": "vlm-violence-detection",
+        "name": "vlm-violence-detection (Detector24)",
+        "free": true,
+        "free_conditions": "100 free moderations/month.",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "wanted-person-detection": {
+        "id": "wanted-person-detection",
+        "name": "wanted-person-detection (Detector24)",
+        "free": true,
+        "free_conditions": "100 free moderations/month.",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "wanted-person-detection-image": {
+        "id": "wanted-person-detection-image",
+        "name": "wanted-person-detection-image (Detector24)",
+        "free": true,
+        "free_conditions": "100 free moderations/month.",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "weapons-detection": {
+        "id": "weapons-detection",
+        "name": "weapons-detection (Detector24)",
+        "free": true,
+        "free_conditions": "100 free moderations/month.",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "image"
           ],
           "output": [
             "text"
@@ -197957,9 +200077,35 @@
           ]
         }
       },
+      "google/paligemma2-10b-ft-docci-448": {
+        "id": "google/paligemma2-10b-ft-docci-448",
+        "name": "google/paligemma2-10b-ft-docci-448 (HostYourAI)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "hyai/auto": {
         "id": "hyai/auto",
         "name": "hyai/auto (HostYourAI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "meta-llama/Llama-Guard-3-1B": {
+        "id": "meta-llama/Llama-Guard-3-1B",
+        "name": "meta-llama/Llama-Guard-3-1B (HostYourAI)",
+        "type": "moderation",
         "modalities": {
           "input": [
             "text"
@@ -199858,31 +202004,6 @@
           ]
         }
       },
-      "Qwen/Qwen3.8-Flash-Next": {
-        "id": "Qwen/Qwen3.8-Flash-Next",
-        "name": "Qwen3.8 Flash Next",
-        "limit": {
-          "context": 262144,
-          "output": 131072
-        },
-        "cost": {
-          "input": 0.15,
-          "output": 0.5,
-          "cache_read": 0.03
-        },
-        "status": "deprecated",
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
       "Qwen/Qwen4-35B-A3B": {
         "id": "Qwen/Qwen4-35B-A3B",
         "name": "Qwen4 35B-A3B",
@@ -200846,6 +202967,56 @@
           "output": 2.1,
           "cache_read": 0.07
         },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "mistralai/NemoChonk-Flash-422B-A24B-Preview": {
+        "id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+        "name": "Mistral 5 Flash",
+        "limit": {
+          "context": 1048576,
+          "output": 262144
+        },
+        "cost": {
+          "input": 0.105,
+          "output": 0.3,
+          "cache_read": 0.0125
+        },
+        "status": "beta",
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "mistralai/NemoChonk-Nano-95B-A7B-Preview": {
+        "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+        "name": "Mistral 5 Nano",
+        "limit": {
+          "context": 1048576,
+          "output": 262144
+        },
+        "cost": {
+          "input": 0.0525,
+          "output": 0.15,
+          "cache_read": 0.00625
+        },
+        "status": "beta",
         "tool_call": true,
         "reasoning": true,
         "modalities": {
@@ -206073,7 +208244,7 @@
     "models": {
       "mercury-2": {
         "id": "mercury-2",
-        "name": "Mercury 2",
+        "name": "mercury-2 (Inception)",
         "limit": {
           "context": 128000,
           "output": 50000
@@ -206083,11 +208254,13 @@
           "output": 0.75,
           "cache_read": 0.025
         },
+        "status": "deprecated",
         "tool_call": true,
         "reasoning": true,
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
@@ -206096,7 +208269,7 @@
       },
       "mercury-2.5": {
         "id": "mercury-2.5",
-        "name": "Mercury 2.5",
+        "name": "mercury-2.5 (Inception)",
         "limit": {
           "context": 260000,
           "output": 65536
@@ -206106,11 +208279,13 @@
           "output": 0.75,
           "cache_read": 0.02
         },
+        "status": "deprecated",
         "tool_call": true,
         "reasoning": true,
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
@@ -206119,7 +208294,7 @@
       },
       "mercury-3": {
         "id": "mercury-3",
-        "name": "Mercury 3",
+        "name": "mercury-3 (Inception)",
         "limit": {
           "context": 1000000,
           "output": 131072
@@ -206129,11 +208304,13 @@
           "output": 0.35,
           "cache_read": 0.01
         },
+        "status": "deprecated",
         "tool_call": true,
         "reasoning": true,
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
@@ -206164,7 +208341,7 @@
       },
       "mercury-edit-2": {
         "id": "mercury-edit-2",
-        "name": "Mercury Edit 2",
+        "name": "mercury-edit-2 (Inception)",
         "limit": {
           "context": 32000,
           "output": 8192
@@ -206174,11 +208351,13 @@
           "output": 0.75,
           "cache_read": 0.025
         },
+        "status": "deprecated",
         "tool_call": false,
         "reasoning": false,
         "modalities": {
           "input": [
-            "text"
+            "text",
+            "image"
           ],
           "output": [
             "text"
@@ -213261,8 +215440,6 @@
       "cloudflare/clef-2": {
         "id": "cloudflare/clef-2",
         "name": "cloudflare/clef-2 (JevModel)",
-        "free": true,
-        "free_conditions": "100,000 free input tokens on signup, no card required.",
         "type": "decision",
         "modalities": {
           "input": [
@@ -213277,8 +215454,6 @@
       "google/gemini-decision-1": {
         "id": "google/gemini-decision-1",
         "name": "google/gemini-decision-1 (JevModel)",
-        "free": true,
-        "free_conditions": "100,000 free input tokens on signup, no card required.",
         "type": "decision",
         "modalities": {
           "input": [
@@ -213325,8 +215500,6 @@
       "jev-1.16.0": {
         "id": "jev-1.16.0",
         "name": "jev-1.16.0 (JevModel)",
-        "free": true,
-        "free_conditions": "100,000 free input tokens on signup, no card required.",
         "type": "decision",
         "modalities": {
           "input": [
@@ -213341,8 +215514,6 @@
       "liquid/d1.3-ultra": {
         "id": "liquid/d1.3-ultra",
         "name": "liquid/d1.3-ultra (JevModel)",
-        "free": true,
-        "free_conditions": "100,000 free input tokens on signup, no card required.",
         "type": "decision",
         "modalities": {
           "input": [
@@ -213357,8 +215528,6 @@
       "microsoft/microsoft-decision-1.1": {
         "id": "microsoft/microsoft-decision-1.1",
         "name": "microsoft/microsoft-decision-1.1 (JevModel)",
-        "free": true,
-        "free_conditions": "100,000 free input tokens on signup, no card required.",
         "type": "decision",
         "modalities": {
           "input": [
@@ -213373,8 +215542,6 @@
       "nace-ai/drex-max": {
         "id": "nace-ai/drex-max",
         "name": "nace-ai/drex-max (JevModel)",
-        "free": true,
-        "free_conditions": "100,000 free input tokens on signup, no card required.",
         "type": "decision",
         "modalities": {
           "input": [
@@ -213389,8 +215556,6 @@
       "openai/gpt-6-luna-decisions": {
         "id": "openai/gpt-6-luna-decisions",
         "name": "openai/gpt-6-luna-decisions (JevModel)",
-        "free": true,
-        "free_conditions": "100,000 free input tokens on signup, no card required.",
         "type": "decision",
         "modalities": {
           "input": [
@@ -213405,8 +215570,6 @@
       "perplexity/pplx-decider-v1.2": {
         "id": "perplexity/pplx-decider-v1.2",
         "name": "perplexity/pplx-decider-v1.2 (JevModel)",
-        "free": true,
-        "free_conditions": "100,000 free input tokens on signup, no card required.",
         "type": "decision",
         "modalities": {
           "input": [
@@ -280242,7 +282405,7 @@
     "api": "https://api.minimax.cn/anthropic/v1",
     "models_url": "https://api.minimax.cn/anthropic/v1/models",
     "api_key_url": "https://platform.minimax.cn/console/plan",
-    "doc": "https://platform.minimaxi.com/docs/token-plan/intro",
+    "doc": "https://platform.minimaxi.com/docs/m-plan/intro",
     "icon": "minimax.png",
     "connections": [
       {
@@ -280553,7 +282716,7 @@
     "api": "https://api.minimax.io/anthropic/v1",
     "models_url": "https://api.minimax.io/anthropic/v1/models",
     "api_key_url": "https://platform.minimax.io/console/plan",
-    "doc": "https://platform.minimax.io/docs/token-plan/intro",
+    "doc": "https://platform.minimax.io/docs/m-plan/intro",
     "icon": "minimax.png",
     "connections": [
       {
@@ -285288,6 +287451,250 @@
       "overlay"
     ],
     "models": {
+      "DeepSeek-V4.1-Flash-1214": {
+        "id": "DeepSeek-V4.1-Flash-1214",
+        "name": "DeepSeek-V4.1-Flash-1214 (Modelseed)",
+        "free": true,
+        "free_conditions": "Welcome bonus $0.20-$1.00 for new verified accounts, no card required (trial credit).",
+        "cost": {
+          "input": 0.082216,
+          "output": 0.328865
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "Doubao-Seed-2.0-lite": {
+        "id": "Doubao-Seed-2.0-lite",
+        "name": "Doubao-Seed-2.0-lite (Modelseed)",
+        "free": true,
+        "free_conditions": "Welcome bonus $0.20-$1.00 for new verified accounts, no card required (trial credit).",
+        "limit": {
+          "context": 256000
+        },
+        "cost": {
+          "input": 0.116723,
+          "output": 0.700339
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "Doubao-Seed-2.1-pro": {
+        "id": "Doubao-Seed-2.1-pro",
+        "name": "Doubao-Seed-2.1-pro (Modelseed)",
+        "free": true,
+        "free_conditions": "Welcome bonus $0.20-$1.00 for new verified accounts, no card required (trial credit).",
+        "limit": {
+          "context": 1024000
+        },
+        "cost": {
+          "input": 1.211,
+          "output": 6.055002
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "Doubao-Seed-2.1-turbo": {
+        "id": "Doubao-Seed-2.1-turbo",
+        "name": "Doubao-Seed-2.1-turbo (Modelseed)",
+        "free": true,
+        "free_conditions": "Welcome bonus $0.20-$1.00 for new verified accounts, no card required (trial credit).",
+        "limit": {
+          "context": 256000
+        },
+        "cost": {
+          "input": 0.6055,
+          "output": 3.027501
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "Doubao-Seedance-2.0": {
+        "id": "Doubao-Seedance-2.0",
+        "name": "Doubao-Seedance-2.0 (Modelseed)",
+        "free": true,
+        "free_conditions": "Welcome bonus $0.20-$1.00 for new verified accounts, no card required (trial credit).",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "Doubao-Seedance-2.0-fast": {
+        "id": "Doubao-Seedance-2.0-fast",
+        "name": "Doubao-Seedance-2.0-fast (Modelseed)",
+        "free": true,
+        "free_conditions": "Welcome bonus $0.20-$1.00 for new verified accounts, no card required (trial credit).",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "Doubao-Seedance-2.0-mini": {
+        "id": "Doubao-Seedance-2.0-mini",
+        "name": "Doubao-Seedance-2.0-mini (Modelseed)",
+        "free": true,
+        "free_conditions": "Welcome bonus $0.20-$1.00 for new verified accounts, no card required (trial credit).",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "Doubao-Seedance-2.5": {
+        "id": "Doubao-Seedance-2.5",
+        "name": "Doubao-Seedance-2.5 (Modelseed)",
+        "free": true,
+        "free_conditions": "Welcome bonus $0.20-$1.00 for new verified accounts, no card required (trial credit).",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "Doubao-Seedream-5.0-pro": {
+        "id": "Doubao-Seedream-5.0-pro",
+        "name": "Doubao-Seedream-5.0-pro (Modelseed)",
+        "free": true,
+        "free_conditions": "Welcome bonus $0.20-$1.00 for new verified accounts, no card required (trial credit).",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "MiniMax-H3": {
+        "id": "MiniMax-H3",
+        "name": "MiniMax-H3 (Modelseed)",
+        "free": true,
+        "free_conditions": "Welcome bonus $0.20-$1.00 for new verified accounts, no card required (trial credit).",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "MiniMax-H3-Max": {
+        "id": "MiniMax-H3-Max",
+        "name": "MiniMax-H3-Max (Modelseed)",
+        "free": true,
+        "free_conditions": "Welcome bonus $0.20-$1.00 for new verified accounts, no card required (trial credit).",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "MiniMax-M3": {
+        "id": "MiniMax-M3",
+        "name": "MiniMax-M3 (Modelseed)",
+        "free": true,
+        "free_conditions": "Welcome bonus $0.20-$1.00 for new verified accounts, no card required (trial credit).",
+        "limit": {
+          "context": 512000
+        },
+        "cost": {
+          "input": 0.478723,
+          "output": 1.914891
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "MiniMax-M3.1-Flash": {
+        "id": "MiniMax-M3.1-Flash",
+        "name": "MiniMax-M3.1-Flash (Modelseed)",
+        "free": true,
+        "free_conditions": "Welcome bonus $0.20-$1.00 for new verified accounts, no card required (trial credit).",
+        "cost": {
+          "input": 0.216573,
+          "output": 0.86629
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "claude-opus-5-5-kiro": {
         "id": "claude-opus-5-5-kiro",
         "name": "claude-opus-5-5-kiro (Modelseed)",
@@ -285324,6 +287731,25 @@
           ]
         }
       },
+      "deepseek-v4-flash": {
+        "id": "deepseek-v4-flash",
+        "name": "deepseek-v4-flash (Modelseed)",
+        "free": true,
+        "free_conditions": "Welcome bonus $0.20-$1.00 for new verified accounts, no card required (trial credit).",
+        "cost": {
+          "input": 0.091185,
+          "output": 0.364741
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "deepseek-v4-pro": {
         "id": "deepseek-v4-pro",
         "name": "deepseek-v4-pro (Modelseed)",
@@ -285332,6 +287758,72 @@
         "cost": {
           "input": 0.4103,
           "output": 1.231
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-4-carbon": {
+        "id": "gemini-4-carbon",
+        "name": "gemini-4-carbon (Modelseed)",
+        "free": true,
+        "free_conditions": "Welcome bonus $0.20-$1.00 for new verified accounts, no card required (trial credit).",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 0.223479,
+          "output": 1.117393
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-4-hydrogen": {
+        "id": "gemini-4-hydrogen",
+        "name": "gemini-4-hydrogen (Modelseed)",
+        "free": true,
+        "free_conditions": "Welcome bonus $0.20-$1.00 for new verified accounts, no card required (trial credit).",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 0.167609,
+          "output": 0.838045
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-4-neon": {
+        "id": "gemini-4-neon",
+        "name": "gemini-4-neon (Modelseed)",
+        "free": true,
+        "free_conditions": "Welcome bonus $0.20-$1.00 for new verified accounts, no card required (trial credit).",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 0.335218,
+          "output": 1.67609
         },
         "modalities": {
           "input": [
@@ -285383,6 +287875,101 @@
           ]
         }
       },
+      "gpt-6-astra": {
+        "id": "gpt-6-astra",
+        "name": "gpt-6-astra (Modelseed)",
+        "free": true,
+        "free_conditions": "Welcome bonus $0.20-$1.00 for new verified accounts, no card required (trial credit).",
+        "cost": {
+          "input": 0.320823,
+          "output": 1.604113
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6-sol": {
+        "id": "gpt-6-sol",
+        "name": "gpt-6-sol (Modelseed)",
+        "free": true,
+        "free_conditions": "Welcome bonus $0.20-$1.00 for new verified accounts, no card required (trial credit).",
+        "cost": {
+          "input": 0.064165,
+          "output": 0.320823
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.1-sol": {
+        "id": "gpt-6.1-sol",
+        "name": "gpt-6.1-sol (Modelseed)",
+        "free": true,
+        "free_conditions": "Welcome bonus $0.20-$1.00 for new verified accounts, no card required (trial credit).",
+        "cost": {
+          "input": 0.064165,
+          "output": 0.320823
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.1-terra": {
+        "id": "gpt-6.1-terra",
+        "name": "gpt-6.1-terra (Modelseed)",
+        "free": true,
+        "free_conditions": "Welcome bonus $0.20-$1.00 for new verified accounts, no card required (trial credit).",
+        "cost": {
+          "input": 0.032082,
+          "output": 0.160411
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.2-astra": {
+        "id": "gpt-6.2-astra",
+        "name": "gpt-6.2-astra (Modelseed)",
+        "free": true,
+        "free_conditions": "Welcome bonus $0.20-$1.00 for new verified accounts, no card required (trial credit).",
+        "cost": {
+          "input": 0.256658,
+          "output": 1.283291
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "gpt-6.2-sol": {
         "id": "gpt-6.2-sol",
         "name": "gpt-6.2-sol (Modelseed)",
@@ -285391,6 +287978,47 @@
         "cost": {
           "input": 0.0642,
           "output": 0.3208
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.3-astra": {
+        "id": "gpt-6.3-astra",
+        "name": "gpt-6.3-astra (Modelseed)",
+        "free": true,
+        "free_conditions": "Welcome bonus $0.20-$1.00 for new verified accounts, no card required (trial credit).",
+        "cost": {
+          "input": 0.233195,
+          "output": 1.165976
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "kimi-k3": {
+        "id": "kimi-k3",
+        "name": "kimi-k3 (Modelseed)",
+        "free": true,
+        "free_conditions": "Welcome bonus $0.20-$1.00 for new verified accounts, no card required (trial credit).",
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 2.6444,
+          "output": 13.2219
         },
         "modalities": {
           "input": [
@@ -285431,6 +288059,25 @@
         "cost": {
           "input": 0.1908,
           "output": 0.6439
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3.8-max": {
+        "id": "qwen3.8-max",
+        "name": "qwen3.8-max (Modelseed)",
+        "free": true,
+        "free_conditions": "Welcome bonus $0.20-$1.00 for new verified accounts, no card required (trial credit).",
+        "cost": {
+          "input": 2.8618,
+          "output": 8.5855
         },
         "modalities": {
           "input": [
@@ -330224,6 +332871,26 @@
           ]
         }
       },
+      "amazon/titan-embed-text-v2": {
+        "id": "amazon/titan-embed-text-v2",
+        "name": "amazon/titan-embed-text-v2 (OceanToken)",
+        "limit": {
+          "context": 8000
+        },
+        "cost": {
+          "input": 0.02,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "anthropic/claude-fable-5.2": {
         "id": "anthropic/claude-fable-5.2",
         "name": "anthropic/claude-fable-5.2 (OceanToken)",
@@ -330520,6 +333187,23 @@
           ]
         }
       },
+      "inclusionai/ling-3.1-flash": {
+        "id": "inclusionai/ling-3.1-flash",
+        "name": "inclusionai/ling-3.1-flash (OceanToken)",
+        "cost": {
+          "input": 0.3,
+          "output": 0.9
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "meta-llama/llama-3.2-3b-instruct": {
         "id": "meta-llama/llama-3.2-3b-instruct",
         "name": "meta-llama/llama-3.2-3b-instruct (OceanToken)",
@@ -330566,6 +333250,26 @@
         "cost": {
           "input": 0.3,
           "output": 1.2
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "minimax/minimax-m4": {
+        "id": "minimax/minimax-m4",
+        "name": "minimax/minimax-m4 (OceanToken)",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 0.8,
+          "output": 3.1
         },
         "modalities": {
           "input": [
@@ -330637,6 +333341,23 @@
           ]
         }
       },
+      "mistralai/mistral-large-4-0": {
+        "id": "mistralai/mistral-large-4-0",
+        "name": "mistralai/mistral-large-4-0 (OceanToken)",
+        "cost": {
+          "input": 0.7,
+          "output": 2.1
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "moonshotai/kimi-k3": {
         "id": "moonshotai/kimi-k3",
         "name": "moonshotai/kimi-k3 (OceanToken)",
@@ -330668,6 +333389,25 @@
           "input": [
             "text",
             "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "nvidia/nemotron-3-embed-1b:free": {
+        "id": "nvidia/nemotron-3-embed-1b:free",
+        "name": "nvidia/nemotron-3-embed-1b:free (OceanToken)",
+        "free": true,
+        "free_conditions": "Free model, zero balance (throughput limited).",
+        "cost": {
+          "input": 0,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
           ],
           "output": [
             "text"
@@ -330733,6 +333473,23 @@
           ]
         }
       },
+      "nvidia/nemotron-3.5-super-vl": {
+        "id": "nvidia/nemotron-3.5-super-vl",
+        "name": "nvidia/nemotron-3.5-super-vl (OceanToken)",
+        "cost": {
+          "input": 0.15,
+          "output": 0.45
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "openai/gpt-6-astra": {
         "id": "openai/gpt-6-astra",
         "name": "GPT-6 Astra (OceanToken)",
@@ -330782,6 +333539,23 @@
         "cost": {
           "input": 1.8,
           "output": 9
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/gpt-6.1-sol-pro": {
+        "id": "openai/gpt-6.1-sol-pro",
+        "name": "openai/gpt-6.1-sol-pro (OceanToken)",
+        "cost": {
+          "input": 2,
+          "output": 10
         },
         "modalities": {
           "input": [
@@ -331067,6 +333841,59 @@
           ]
         }
       },
+      "reflection/beam-1.0-501b-a23b": {
+        "id": "reflection/beam-1.0-501b-a23b",
+        "name": "reflection/beam-1.0-501b-a23b (OceanToken)",
+        "cost": {
+          "input": 0.125,
+          "output": 0.4
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "scaledown/extract": {
+        "id": "scaledown/extract",
+        "name": "scaledown/extract (OceanToken)",
+        "cost": {
+          "input": 0.05,
+          "output": 0
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "stepfun/step-5": {
+        "id": "stepfun/step-5",
+        "name": "stepfun/step-5 (OceanToken)",
+        "limit": {
+          "context": 1050000
+        },
+        "cost": {
+          "input": 1,
+          "output": 2.7
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "tencent/hy-mt2-1.8b": {
         "id": "tencent/hy-mt2-1.8b",
         "name": "tencent/hy-mt2-1.8b (OceanToken)",
@@ -331117,6 +333944,52 @@
           "input": 0.074,
           "output": 0.295
         },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "tripo/h3.1": {
+        "id": "tripo/h3.1",
+        "name": "tripo/h3.1 (OceanToken)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "tripo/p1": {
+        "id": "tripo/p1",
+        "name": "tripo/p1 (OceanToken)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "typesafe/jev-1.14": {
+        "id": "typesafe/jev-1.14",
+        "name": "typesafe/jev-1.14 (OceanToken)",
+        "cost": {
+          "input": 0.042,
+          "output": 0
+        },
+        "type": "decision",
         "modalities": {
           "input": [
             "text",
@@ -341577,6 +344450,29 @@
         },
         "cost": {
           "input": 0.042,
+          "output": 0
+        },
+        "type": "decision",
+        "tool_call": false,
+        "reasoning": false,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "jev-1.16": {
+        "id": "jev-1.16",
+        "name": "Jev 1.16",
+        "limit": {
+          "context": 64000
+        },
+        "cost": {
+          "input": 0.021,
           "output": 0
         },
         "type": "decision",
@@ -368267,6 +371163,161 @@
             "text",
             "image",
             "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "parseclab": {
+    "id": "parseclab",
+    "name": "ParsecLab",
+    "api": "https://platform.parseclab.ai/v1",
+    "api_key_url": "https://parseclab.ai/tod/",
+    "doc": "https://parseclab.ai/tod/",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "grok-imagine-1": {
+        "id": "grok-imagine-1",
+        "name": "grok-imagine-1 (ParsecLab)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "grok-imagine-1.5": {
+        "id": "grok-imagine-1.5",
+        "name": "grok-imagine-1.5 (ParsecLab)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "grok-imagine-image": {
+        "id": "grok-imagine-image",
+        "name": "grok-imagine-image (ParsecLab)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "grok-imagine-image-2": {
+        "id": "grok-imagine-image-2",
+        "name": "grok-imagine-image-2 (ParsecLab)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "grok-imagine-image-quality": {
+        "id": "grok-imagine-image-quality",
+        "name": "grok-imagine-image-quality (ParsecLab)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "nano-banana-2": {
+        "id": "nano-banana-2",
+        "name": "nano-banana-2 (ParsecLab)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "nano-banana-2-lite": {
+        "id": "nano-banana-2-lite",
+        "name": "nano-banana-2-lite (ParsecLab)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "nano-banana-2.1": {
+        "id": "nano-banana-2.1",
+        "name": "nano-banana-2.1 (ParsecLab)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "nano-banana-pro": {
+        "id": "nano-banana-pro",
+        "name": "nano-banana-pro (ParsecLab)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "tod-picker": {
+        "id": "tod-picker",
+        "name": "tod-picker (ParsecLab)",
+        "limit": {
+          "context": 48000
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
           ],
           "output": [
             "text"
@@ -462061,6 +465112,27 @@
             "audio"
           ]
         }
+      },
+      "stepaudio-3-chat": {
+        "id": "stepaudio-3-chat",
+        "name": "StepAudio 3 Chat",
+        "limit": {},
+        "cost": {
+          "input": 0.4022,
+          "output": 3.2772,
+          "cache_read": 0.10427
+        },
+        "tool_call": true,
+        "reasoning": false,
+        "modalities": {
+          "input": [
+            "text",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       }
     }
   },
@@ -462289,6 +465361,27 @@
           ],
           "output": [
             "audio"
+          ]
+        }
+      },
+      "stepaudio-3-chat": {
+        "id": "stepaudio-3-chat",
+        "name": "StepAudio 3 Chat",
+        "limit": {},
+        "cost": {
+          "input": 0.5,
+          "output": 3.5,
+          "cache_read": 0.1
+        },
+        "tool_call": true,
+        "reasoning": false,
+        "modalities": {
+          "input": [
+            "text",
+            "audio"
+          ],
+          "output": [
+            "text"
           ]
         }
       }
@@ -477237,6 +480330,26 @@
             "text"
           ]
         }
+      },
+      "z-ai/glm-5.3-flash": {
+        "id": "z-ai/glm-5.3-flash",
+        "name": "z-ai/glm-5.3-flash (Tokenator)",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 0.00797,
+          "output": 0.0266
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       }
     }
   },
@@ -477309,6 +480422,66 @@
         "cost": {
           "input": 0.528,
           "output": 1.584
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "tokenforge/glm-5.3": {
+        "id": "tokenforge/glm-5.3",
+        "name": "tokenforge/glm-5.3 (Token Forge Cloud)",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 0.98,
+          "output": 3.08
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "tokenforge/glm-5.3-flash": {
+        "id": "tokenforge/glm-5.3-flash",
+        "name": "tokenforge/glm-5.3-flash (Token Forge Cloud)",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 0.105,
+          "output": 0.35
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "tokenforge/kimi-k3": {
+        "id": "tokenforge/kimi-k3",
+        "name": "tokenforge/kimi-k3 (Token Forge Cloud)",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 2.1,
+          "output": 10.5
         },
         "modalities": {
           "input": [
@@ -510097,32 +513270,6 @@
           ]
         }
       },
-      "kimi-k3": {
-        "id": "kimi-k3",
-        "name": "Kimi K3",
-        "limit": {
-          "context": 1048576,
-          "output": 131072
-        },
-        "cost": {
-          "input": 0,
-          "output": 0,
-          "cache_read": 0
-        },
-        "status": "deprecated",
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "video"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
       "kimi-k3.1-pro": {
         "id": "kimi-k3.1-pro",
         "name": "Kimi K3.1 Pro",
@@ -510271,6 +513418,74 @@
         "id": "voyage-multimodal-3.5",
         "name": "Voyage Multimodal 3.5",
         "type": "embedding"
+      }
+    }
+  },
+  "voyager": {
+    "id": "voyager",
+    "name": "Voyager API",
+    "api": "https://api.voyager.so",
+    "api_key_url": "https://docs.voyager.so/api/models",
+    "doc": "https://docs.voyager.so/api/models",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "eleven-v4": {
+        "id": "eleven-v4",
+        "name": "eleven-v4 (Voyager API)",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "meshy-7.1": {
+        "id": "meshy-7.1",
+        "name": "meshy-7.1 (Voyager API)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "nano-banana-2.1": {
+        "id": "nano-banana-2.1",
+        "name": "nano-banana-2.1 (Voyager API)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "seedance-2.5": {
+        "id": "seedance-2.5",
+        "name": "seedance-2.5 (Voyager API)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "video"
+          ]
+        }
       }
     }
   },
@@ -512718,6 +515933,31 @@
       }
     }
   },
+  "webpurify": {
+    "id": "webpurify",
+    "name": "WebPurify",
+    "api": "https://im-api1.webpurify.com/services/rest",
+    "api_key_url": "https://www.webpurify.com/image-moderation/documentation/",
+    "doc": "https://www.webpurify.com/image-moderation/documentation/",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "webpurify.aim.imgcheck": {
+        "id": "webpurify.aim.imgcheck",
+        "name": "webpurify.aim.imgcheck (WebPurify)",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "webwright": {
     "id": "webwright",
     "name": "WebWright",
@@ -515150,6 +518390,7 @@
             }
           ]
         },
+        "status": "beta",
         "tool_call": false,
         "reasoning": true,
         "modalities": {
@@ -522407,12 +525648,46 @@
           ]
         }
       },
+      "claude-fable-5-2": {
+        "id": "claude-fable-5-2",
+        "name": "claude-fable-5-2 (you.bot)",
+        "cost": {
+          "input": 3.2,
+          "output": 16
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "gemini-4-neon": {
         "id": "gemini-4-neon",
         "name": "gemini-4-neon (you.bot)",
         "cost": {
           "input": 1.08,
           "output": 5.4
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5-6-sol": {
+        "id": "gpt-5-6-sol",
+        "name": "gpt-5-6-sol (you.bot)",
+        "cost": {
+          "input": 1.35,
+          "output": 8.1
         },
         "modalities": {
           "input": [
@@ -522511,6 +525786,54 @@
           ],
           "output": [
             "text"
+          ]
+        }
+      },
+      "grok-4-6": {
+        "id": "grok-4-6",
+        "name": "grok-4-6 (you.bot)",
+        "cost": {
+          "input": 0.75,
+          "output": 2.25
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "minimax-m3": {
+        "id": "minimax-m3",
+        "name": "minimax-m3 (you.bot)",
+        "cost": {
+          "input": 0.292,
+          "output": 1.17
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "nano-banana-pro": {
+        "id": "nano-banana-pro",
+        "name": "nano-banana-pro (you.bot)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
           ]
         }
       }

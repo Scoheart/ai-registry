@@ -104774,11 +104774,19 @@
       "embed-v5.0-fast": {
         "id": "embed-v5.0-fast",
         "name": "embed-v5.0-fast",
+        "cost": {
+          "input": 0.08,
+          "output": 0
+        },
         "type": "embedding"
       },
       "embed-v5.0-pro": {
         "id": "embed-v5.0-pro",
         "name": "embed-v5.0-pro",
+        "cost": {
+          "input": 0.12,
+          "output": 0
+        },
         "type": "embedding"
       },
       "north-mini-code-1-0": {
@@ -104911,11 +104919,19 @@
       "rerank-v5.0-fast": {
         "id": "rerank-v5.0-fast",
         "name": "rerank-v5.0-fast",
+        "cost": {
+          "input": 0.02,
+          "output": 0
+        },
         "type": "reranking"
       },
       "rerank-v5.0-pro": {
         "id": "rerank-v5.0-pro",
         "name": "rerank-v5.0-pro",
+        "cost": {
+          "input": 0.05,
+          "output": 0
+        },
         "type": "reranking"
       },
       "tiny-aya-earth": {
@@ -125018,6 +125034,18 @@
       }
     }
   },
+  "cradl-ai": {
+    "id": "cradl-ai",
+    "name": "Cradl AI",
+    "api": "https://api.cradl.ai/v1",
+    "api_key_url": "https://docs.cradl.ai/api-reference/introduction",
+    "doc": "https://docs.cradl.ai/api-reference/introduction",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {}
+  },
   "creativly": {
     "id": "creativly",
     "name": "Creativly",
@@ -144126,6 +144154,18 @@
         }
       }
     }
+  },
+  "doxis-ai-dp": {
+    "id": "doxis-ai-dp",
+    "name": "Doxis AI.dp",
+    "api": "https://dochorizon.klippa.com/api/services",
+    "api_key_url": "https://dochorizon.klippa.com/docs/api/getting-started",
+    "doc": "https://dochorizon.klippa.com/docs/api/getting-started",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {}
   },
   "dreamprompting": {
     "id": "dreamprompting",
@@ -171321,6 +171361,18 @@
         "tool_call": true
       }
     }
+  },
+  "faceplusplus": {
+    "id": "faceplusplus",
+    "name": "Face++",
+    "api": "https://api-us.faceplusplus.com",
+    "api_key_url": "https://console.faceplusplus.com/documents/5679127",
+    "doc": "https://console.faceplusplus.com/documents/5679127",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {}
   },
   "fal": {
     "id": "fal",
@@ -250283,6 +250335,18 @@
       }
     }
   },
+  "koncile": {
+    "id": "koncile",
+    "name": "Koncile",
+    "api": "https://api.koncile.ai/v1",
+    "api_key_url": "https://www.koncile.ai/en/pricing",
+    "doc": "https://www.koncile.ai/en/pricing",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {}
+  },
   "korouter": {
     "id": "korouter",
     "name": "KoRouter",
@@ -306367,6 +306431,10 @@
       "codestral-embed": {
         "id": "codestral-embed",
         "name": "Codestral Embed",
+        "cost": {
+          "input": 0.15,
+          "output": 0
+        },
         "type": "embedding"
       },
       "codestral-latest": {
@@ -439821,6 +439889,42 @@
           ]
         }
       },
+      "doubao-seedance-2.0-eco": {
+        "id": "doubao-seedance-2.0-eco",
+        "name": "Seedance 2.0 Eco (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "doubao-seedance-2.0-eco-mini": {
+        "id": "doubao-seedance-2.0-eco-mini",
+        "name": "Seedance 2.0 Mini Eco (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
       "doubao-seedance-2.0-face": {
         "id": "doubao-seedance-2.0-face",
         "name": "Seedance 2.0 (reAPI)",
@@ -439857,6 +439961,24 @@
           ]
         }
       },
+      "doubao-seedance-2.5-eco": {
+        "id": "doubao-seedance-2.5-eco",
+        "name": "Seedance 2.5 Eco (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
       "doubao-seedance-2.5-face": {
         "id": "doubao-seedance-2.5-face",
         "name": "Seedance 2.5 (reAPI)",
@@ -439875,9 +439997,57 @@
           ]
         }
       },
+      "doubao-seedream-5-0-flash": {
+        "id": "doubao-seedream-5-0-flash",
+        "name": "Seedream 5.0 Flash (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
       "doubao-seedream-5-0-lite": {
         "id": "doubao-seedream-5-0-lite",
         "name": "Seedream 5.0 Lite (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "doubao-seedream-5-0-pro": {
+        "id": "doubao-seedream-5-0-pro",
+        "name": "Seedream 5.0 Pro (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "doubao-seedream-5-5": {
+        "id": "doubao-seedream-5-5",
+        "name": "Seedream 5.5 (reAPI)",
         "free": true,
         "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
         "type": "image",
@@ -439923,6 +440093,120 @@
           ]
         }
       },
+      "flux-2-flex-std": {
+        "id": "flux-2-flex-std",
+        "name": "FLUX.2 Flex (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "flux-2-max": {
+        "id": "flux-2-max",
+        "name": "FLUX.2 Max (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "flux-2-pro": {
+        "id": "flux-2-pro",
+        "name": "FLUX.2 Pro (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "flux-3-image": {
+        "id": "flux-3-image",
+        "name": "FLUX 3 Image (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "flux-3-video": {
+        "id": "flux-3-video",
+        "name": "FLUX 3 (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "video",
+            "audio"
+          ]
+        }
+      },
+      "flux-kontext-max": {
+        "id": "flux-kontext-max",
+        "name": "FLUX Kontext Max (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "flux-kontext-pro": {
+        "id": "flux-kontext-pro",
+        "name": "FLUX Kontext Pro (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
       "gemini-2.5-flash-image-preview": {
         "id": "gemini-2.5-flash-image-preview",
         "name": "Gemini 2.5 Flash Image Preview (reAPI)",
@@ -439955,6 +440239,120 @@
           ]
         }
       },
+      "gemini-3-1-flash-image-preview": {
+        "id": "gemini-3-1-flash-image-preview",
+        "name": "Gemini 3.1 Flash Image Preview (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "gemini-3-pro-image-preview": {
+        "id": "gemini-3-pro-image-preview",
+        "name": "Gemini 3 Pro Image Preview (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "gemini-3-pro-image-preview-official": {
+        "id": "gemini-3-pro-image-preview-official",
+        "name": "Gemini 3 Pro Image Preview Official (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "gemini-3.1-flash-image-preview": {
+        "id": "gemini-3.1-flash-image-preview",
+        "name": "Gemini 3.1 Flash Image Preview (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "gemini-3.1-flash-image-preview-official": {
+        "id": "gemini-3.1-flash-image-preview-official",
+        "name": "Gemini 3.1 Flash Image Preview Official (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "gemini-omni": {
+        "id": "gemini-omni",
+        "name": "Gemini Omni (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "gemini-omni-1-1": {
+        "id": "gemini-omni-1-1",
+        "name": "Gemini Omni 1.1 (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
       "gemini-omni-1-2": {
         "id": "gemini-omni-1-2",
         "name": "Gemini Omni 1.2 (reAPI)",
@@ -439972,9 +440370,249 @@
           ]
         }
       },
+      "gpt-image-2": {
+        "id": "gpt-image-2",
+        "name": "GPT Image 2 (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "gpt-image-2-5": {
+        "id": "gpt-image-2-5",
+        "name": "GPT Image 2.5 (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "gpt-image-2-adobe": {
+        "id": "gpt-image-2-adobe",
+        "name": "GPT Image 2 Adobe (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "gpt-image-2-official": {
+        "id": "gpt-image-2-official",
+        "name": "GPT Image 2 Official (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
       "gpt-image-2.5-flare": {
         "id": "gpt-image-2.5-flare",
         "name": "GPT Image 2.5 (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "gpt-image-2.5-flare-adobe": {
+        "id": "gpt-image-2.5-flare-adobe",
+        "name": "GPT Image 2.5 Flare Adobe (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "gpt-image-2.5-flare-official": {
+        "id": "gpt-image-2.5-flare-official",
+        "name": "GPT Image 2.5 Flare Official (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "gpt-image-2.5-sunburst": {
+        "id": "gpt-image-2.5-sunburst",
+        "name": "GPT Image 2.5 Sunburst (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "gpt-image-2.5-sunburst-adobe": {
+        "id": "gpt-image-2.5-sunburst-adobe",
+        "name": "GPT Image 2.5 Sunburst Adobe (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "gpt-image-2.5-sunburst-official": {
+        "id": "gpt-image-2.5-sunburst-official",
+        "name": "GPT Image 2.5 Sunburst Official (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "gpt-image-2.6-flare": {
+        "id": "gpt-image-2.6-flare",
+        "name": "GPT Image 2.6 Flare (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "gpt-image-2.6-flare-adobe": {
+        "id": "gpt-image-2.6-flare-adobe",
+        "name": "GPT Image 2.6 Flare Adobe (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "gpt-image-2.6-flare-official": {
+        "id": "gpt-image-2.6-flare-official",
+        "name": "GPT Image 2.6 Flare Official (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "gpt-image-2.6-sunburst": {
+        "id": "gpt-image-2.6-sunburst",
+        "name": "GPT Image 2.6 Sunburst (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "gpt-image-2.6-sunburst-adobe": {
+        "id": "gpt-image-2.6-sunburst-adobe",
+        "name": "GPT Image 2.6 Sunburst Adobe (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "gpt-image-2.6-sunburst-official": {
+        "id": "gpt-image-2.6-sunburst-official",
+        "name": "GPT Image 2.6 Sunburst Official (reAPI)",
         "free": true,
         "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
         "type": "image",
@@ -440016,6 +440654,38 @@
           ],
           "output": [
             "text"
+          ]
+        }
+      },
+      "grok-imagine-image-2-0": {
+        "id": "grok-imagine-image-2-0",
+        "name": "Grok Imagine Image 2.0 (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "grok-imagine-image-2.0-official": {
+        "id": "grok-imagine-image-2.0-official",
+        "name": "Grok Imagine Image 2.0 Official (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
           ]
         }
       },
@@ -440067,6 +440737,59 @@
           ]
         }
       },
+      "happywan": {
+        "id": "happywan",
+        "name": "HappyWan (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "video",
+            "audio"
+          ]
+        }
+      },
+      "happywan-prime": {
+        "id": "happywan-prime",
+        "name": "HappyWan Prime (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "video",
+            "audio"
+          ]
+        }
+      },
+      "imagen-4-0": {
+        "id": "imagen-4-0",
+        "name": "Imagen 4.0 (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
       "kling-3-0": {
         "id": "kling-3-0",
         "name": "Kling 3.0 (reAPI)",
@@ -440097,6 +440820,25 @@
           ],
           "output": [
             "video"
+          ]
+        }
+      },
+      "kling-4-0": {
+        "id": "kling-4-0",
+        "name": "Kling 4.0 (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "video",
+            "audio"
           ]
         }
       },
@@ -440197,6 +440939,74 @@
           ]
         }
       },
+      "magi-2-image-to-video": {
+        "id": "magi-2-image-to-video",
+        "name": "MAGI-2 Image-to-Video (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video",
+            "audio"
+          ]
+        }
+      },
+      "magi-2-reference-to-video": {
+        "id": "magi-2-reference-to-video",
+        "name": "MAGI-2 Reference-to-Video (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "video",
+            "audio"
+          ]
+        }
+      },
+      "magi-2-text-to-video": {
+        "id": "magi-2-text-to-video",
+        "name": "MAGI-2 Text-to-Video (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "video",
+            "audio"
+          ]
+        }
+      },
+      "mai-image-2.6": {
+        "id": "mai-image-2.6",
+        "name": "MAI Image 2.6 (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
       "mai-image-2.7": {
         "id": "mai-image-2.7",
         "name": "MAI-Image-2.7 (reAPI)",
@@ -440226,6 +441036,57 @@
           ],
           "output": [
             "image"
+          ]
+        }
+      },
+      "midjourney": {
+        "id": "midjourney",
+        "name": "Midjourney V8 (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "midjourney-video": {
+        "id": "midjourney-video",
+        "name": "Midjourney V8 Video (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "minimax-h3": {
+        "id": "minimax-h3",
+        "name": "MiniMax H3 (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "video",
+            "audio"
           ]
         }
       },
@@ -440261,6 +441122,41 @@
           ]
         }
       },
+      "minimax-h3-lite": {
+        "id": "minimax-h3-lite",
+        "name": "MiniMax H3 Lite (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "video",
+            "audio"
+          ]
+        }
+      },
+      "minimax-h3-max": {
+        "id": "minimax-h3-max",
+        "name": "MiniMax H3 Max (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
       "mj-v7": {
         "id": "mj-v7",
         "name": "Midjourney V7 (reAPI)",
@@ -440289,6 +441185,22 @@
           ],
           "output": [
             "audio"
+          ]
+        }
+      },
+      "muse-image": {
+        "id": "muse-image",
+        "name": "Muse Image (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
           ]
         }
       },
@@ -440358,6 +441270,73 @@
           ]
         }
       },
+      "nano-banana-2-1": {
+        "id": "nano-banana-2-1",
+        "name": "Nano Banana 2.1 (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "nano-banana-2-lite": {
+        "id": "nano-banana-2-lite",
+        "name": "Nano Banana 2 Lite (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "nano-banana-2.1": {
+        "id": "nano-banana-2.1",
+        "name": "Nano Banana 2.1 (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "nano-banana-2.1-official": {
+        "id": "nano-banana-2.1-official",
+        "name": "Nano Banana 2.1 Official (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
       "nano-banana-3": {
         "id": "nano-banana-3",
         "name": "Nano Banana 3 (reAPI)",
@@ -440408,6 +441387,23 @@
           ]
         }
       },
+      "pixverse-v6-max": {
+        "id": "pixverse-v6-max",
+        "name": "PixVerse V6 Max (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video",
+            "audio"
+          ]
+        }
+      },
       "pixverse-v7": {
         "id": "pixverse-v7",
         "name": "PixVerse V7 (reAPI)",
@@ -440439,6 +441435,73 @@
           ],
           "output": [
             "image"
+          ]
+        }
+      },
+      "qwen-image-2.1": {
+        "id": "qwen-image-2.1",
+        "name": "Qwen Image 2.1 (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "qwen-image-3.0": {
+        "id": "qwen-image-3.0",
+        "name": "Qwen Image 3.0 (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "qwen-image-3.0-pro": {
+        "id": "qwen-image-3.0-pro",
+        "name": "Qwen Image 3.0 Pro (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "reapi-video-1": {
+        "id": "reapi-video-1",
+        "name": "reAPI Video 1 (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "video",
+            "audio"
           ]
         }
       },
@@ -440604,6 +441667,60 @@
           ]
         }
       },
+      "seedance-2.0-mini-pr": {
+        "id": "seedance-2.0-mini-pr",
+        "name": "Seedance 2.0 Mini PR (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "seedance-2.0-pr": {
+        "id": "seedance-2.0-pr",
+        "name": "Seedance 2.0 PR (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "seedance-2.5-pr": {
+        "id": "seedance-2.5-pr",
+        "name": "Seedance 2.5 PR (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
       "speech-2.8-hd": {
         "id": "speech-2.8-hd",
         "name": "MiniMax Speech 2.8 (reAPI)",
@@ -440634,6 +441751,69 @@
           ]
         }
       },
+      "suno-add-instrumental": {
+        "id": "suno-add-instrumental",
+        "name": "Suno Add Instrumental (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "music",
+        "modalities": {
+          "input": [
+            "text",
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "suno-add-vocals": {
+        "id": "suno-add-vocals",
+        "name": "Suno Add Vocals (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "music",
+        "modalities": {
+          "input": [
+            "text",
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "suno-extend": {
+        "id": "suno-extend",
+        "name": "Suno Extend (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "music",
+        "modalities": {
+          "input": [
+            "text",
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "suno-mashup": {
+        "id": "suno-mashup",
+        "name": "Suno Mashup (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "music",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
       "suno-music": {
         "id": "suno-music",
         "name": "Suno (reAPI)",
@@ -440643,6 +441823,66 @@
         "modalities": {
           "input": [
             "text",
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "suno-sounds": {
+        "id": "suno-sounds",
+        "name": "Suno Sounds (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "suno-speech": {
+        "id": "suno-speech",
+        "name": "Suno Speech (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "suno-upload-cover": {
+        "id": "suno-upload-cover",
+        "name": "Suno Upload Cover (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "music",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "suno-upload-extend": {
+        "id": "suno-upload-extend",
+        "name": "Suno Upload Extend (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "music",
+        "modalities": {
+          "input": [
             "audio"
           ],
           "output": [
@@ -440764,6 +442004,24 @@
           ]
         }
       },
+      "viduq4-preview": {
+        "id": "viduq4-preview",
+        "name": "Vidu Q4 (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio"
+          ],
+          "output": [
+            "video",
+            "audio"
+          ]
+        }
+      },
       "wan2.7-image": {
         "id": "wan2.7-image",
         "name": "Wan 2.7 Image (reAPI)",
@@ -440813,9 +442071,62 @@
           ]
         }
       },
+      "wan3.0-video": {
+        "id": "wan3.0-video",
+        "name": "Wan 3.0 (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "video",
+            "audio"
+          ]
+        }
+      },
+      "wan3.0-video-prime": {
+        "id": "wan3.0-video-prime",
+        "name": "Wan 3.0 Video Prime (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "video",
+            "audio"
+          ]
+        }
+      },
       "z-image": {
         "id": "z-image",
         "name": "Z-Image (reAPI)",
+        "free": true,
+        "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "z-image-pro": {
+        "id": "z-image-pro",
+        "name": "Z-Image Pro (reAPI)",
         "free": true,
         "free_conditions": "Signup without card; possible free credit by email domain, amount/eligibility not published.",
         "type": "image",
@@ -480310,6 +481621,22 @@
           ],
           "output": [
             "text"
+          ]
+        }
+      },
+      "sensenova-u1.5-lite": {
+        "id": "sensenova-u1.5-lite",
+        "name": "SenseNova U1.5 Lite",
+        "free": true,
+        "free_conditions": "Public beta: 1,500 requests every 5 hours free.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
           ]
         }
       }
@@ -520020,6 +521347,18 @@
       }
     }
   },
+  "textin": {
+    "id": "textin",
+    "name": "TextIn xParse",
+    "api": "https://api.textin.com",
+    "api_key_url": "https://docs.textin.com/xparse/api-key",
+    "doc": "https://docs.textin.com/xparse/api-key",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {}
+  },
   "textrazor": {
     "id": "textrazor",
     "name": "TextRazor",
@@ -559012,6 +560351,91 @@
       "overlay"
     ],
     "models": {
+      "rerank-1": {
+        "id": "rerank-1",
+        "name": "Rerank 1",
+        "cost": {
+          "input": 0.05,
+          "output": 0
+        },
+        "type": "reranking",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "rerank-2": {
+        "id": "rerank-2",
+        "name": "Rerank 2",
+        "cost": {
+          "input": 0.05,
+          "output": 0
+        },
+        "type": "reranking",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "rerank-2-lite": {
+        "id": "rerank-2-lite",
+        "name": "Rerank 2 Lite",
+        "cost": {
+          "input": 0.02,
+          "output": 0
+        },
+        "type": "reranking",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "rerank-2.5": {
+        "id": "rerank-2.5",
+        "name": "Rerank 2.5",
+        "cost": {
+          "input": 0.05,
+          "output": 0
+        },
+        "type": "reranking",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "rerank-2.5-lite": {
+        "id": "rerank-2.5-lite",
+        "name": "Rerank 2.5 Lite",
+        "cost": {
+          "input": 0.02,
+          "output": 0
+        },
+        "type": "reranking",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "rerank-3": {
         "id": "rerank-3",
         "name": "Rerank 3",
@@ -559021,6 +560445,125 @@
         "id": "rerank-3-lite",
         "name": "Rerank 3 Lite",
         "type": "reranking"
+      },
+      "rerank-lite-1": {
+        "id": "rerank-lite-1",
+        "name": "Rerank Lite 1",
+        "cost": {
+          "input": 0.02,
+          "output": 0
+        },
+        "type": "reranking",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "voyage-2": {
+        "id": "voyage-2",
+        "name": "Voyage 2",
+        "cost": {
+          "input": 0.1,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "voyage-3": {
+        "id": "voyage-3",
+        "name": "Voyage 3",
+        "cost": {
+          "input": 0.06,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "voyage-3-large": {
+        "id": "voyage-3-large",
+        "name": "Voyage 3 Large",
+        "cost": {
+          "input": 0.18,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "voyage-3-lite": {
+        "id": "voyage-3-lite",
+        "name": "Voyage 3 Lite",
+        "cost": {
+          "input": 0.02,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "voyage-3.5": {
+        "id": "voyage-3.5",
+        "name": "Voyage 3.5",
+        "cost": {
+          "input": 0.06,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "voyage-3.5-lite": {
+        "id": "voyage-3.5-lite",
+        "name": "Voyage 3.5 Lite",
+        "cost": {
+          "input": 0.02,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       },
       "voyage-4": {
         "id": "voyage-4",
@@ -559037,10 +560580,44 @@
         "name": "Voyage 4 Lite",
         "type": "embedding"
       },
+      "voyage-code-3": {
+        "id": "voyage-code-3",
+        "name": "Voyage Code 3",
+        "cost": {
+          "input": 0.18,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "voyage-code-4": {
         "id": "voyage-code-4",
         "name": "Voyage Code 4",
         "type": "embedding"
+      },
+      "voyage-context-3": {
+        "id": "voyage-context-3",
+        "name": "Voyage Context 3",
+        "cost": {
+          "input": 0.18,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       },
       "voyage-context-4": {
         "id": "voyage-context-4",
@@ -559052,10 +560629,61 @@
         "name": "Voyage Finance 2",
         "type": "embedding"
       },
+      "voyage-large-2": {
+        "id": "voyage-large-2",
+        "name": "Voyage Large 2",
+        "cost": {
+          "input": 0.12,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "voyage-large-2-instruct": {
+        "id": "voyage-large-2-instruct",
+        "name": "Voyage Large 2 Instruct",
+        "cost": {
+          "input": 0.12,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "voyage-law-2": {
         "id": "voyage-law-2",
         "name": "Voyage Law 2",
         "type": "embedding"
+      },
+      "voyage-multilingual-2": {
+        "id": "voyage-multilingual-2",
+        "name": "Voyage Multilingual 2",
+        "cost": {
+          "input": 0.12,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       },
       "voyage-multimodal-3": {
         "id": "voyage-multimodal-3",

@@ -79832,6 +79832,32 @@
       }
     }
   },
+  "cleanvoice": {
+    "id": "cleanvoice",
+    "name": "Cleanvoice AI",
+    "api": "https://api.cleanvoice.ai/v2",
+    "api_key_url": "https://cleanvoice.ai/developers/",
+    "doc": "https://cleanvoice.ai/developers/",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "edits": {
+        "id": "edits",
+        "name": "Studio Sound v4 Edits (Cleanvoice)",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "audio",
+            "video"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      }
+    }
+  },
   "cline-pass": {
     "id": "cline-pass",
     "name": "ClinePass",
@@ -93324,6 +93350,52 @@
           "input": [
             "text",
             "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "conare": {
+    "id": "conare",
+    "name": "Conare",
+    "api": "https://api.conare.ai/v1",
+    "api_key_url": "https://docs.conare.ai/embed-rerank.md",
+    "doc": "https://docs.conare.ai/embed-rerank.md",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "conare-embed-1": {
+        "id": "conare-embed-1",
+        "name": "Conare Embed 1",
+        "free": true,
+        "free_conditions": "$10 credit for work-email signup.",
+        "cost": {
+          "input": 0.1,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "conare-rerank-1": {
+        "id": "conare-rerank-1",
+        "name": "Conare Rerank 1",
+        "free": true,
+        "free_conditions": "$10 credit for work-email signup; rerank billed $2.50/1k calls.",
+        "type": "rerank",
+        "modalities": {
+          "input": [
+            "text"
           ],
           "output": [
             "text"
@@ -132974,6 +133046,61 @@
       "whisper-large-v3": {
         "id": "whisper-large-v3",
         "name": "whisper-large-v3"
+      }
+    }
+  },
+  "emix": {
+    "id": "emix",
+    "name": "Emix",
+    "api": "https://api.emix.ai/codex/v1",
+    "api_key_url": "https://docs.emix.ai/",
+    "doc": "https://docs.emix.ai/",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "gpt-6-1-sol": {
+        "id": "gpt-6-1-sol",
+        "name": "GPT-6.1 Sol (Emix)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6-3-astra": {
+        "id": "gpt-6-3-astra",
+        "name": "GPT-6.3 Astra (Emix)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6-astra": {
+        "id": "gpt-6-astra",
+        "name": "GPT-6 Astra (Emix)",
+        "cost": {
+          "input": 2.8,
+          "output": 14
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       }
     }
   },
@@ -174941,6 +175068,45 @@
         "name": "Mystic Fluid",
         "type": "image"
       },
+      "image-upscaler": {
+        "id": "image-upscaler",
+        "name": "Image Upscaler Creative (Magnific)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "image-upscaler-precision": {
+        "id": "image-upscaler-precision",
+        "name": "Image Upscaler Precision (Magnific)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "image-upscaler-precision-v2": {
+        "id": "image-upscaler-precision-v2",
+        "name": "Image Upscaler Precision V2 (Magnific)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
       "realism": {
         "id": "realism",
         "name": "Mystic Realism",
@@ -174950,6 +175116,19 @@
         "id": "super_real",
         "name": "Mystic Super Real",
         "type": "image"
+      },
+      "video-upscaler-precision": {
+        "id": "video-upscaler-precision",
+        "name": "Video Upscaler Precision (Magnific)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "video"
+          ],
+          "output": [
+            "video"
+          ]
+        }
       },
       "zen": {
         "id": "zen",
@@ -227421,6 +227600,108 @@
           "input": [
             "text",
             "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "kumoapi": {
+    "id": "kumoapi",
+    "name": "KumoAPI",
+    "api": "https://api.kumoapi.com/v1",
+    "api_key_url": "https://kumoapi.com/en/gpt",
+    "doc": "https://kumoapi.com/en/gpt",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "gpt-5.6-luna": {
+        "id": "gpt-5.6-luna",
+        "name": "gpt-5.6-luna (KumoAPI)",
+        "limit": {
+          "context": 1050000
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.6-sol": {
+        "id": "gpt-5.6-sol",
+        "name": "gpt-5.6-sol (KumoAPI)",
+        "limit": {
+          "context": 1050000
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6-astra": {
+        "id": "gpt-6-astra",
+        "name": "gpt-6-astra (KumoAPI)",
+        "limit": {
+          "context": 1050000
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.1-sol": {
+        "id": "gpt-6.1-sol",
+        "name": "gpt-6.1-sol (KumoAPI)",
+        "limit": {
+          "context": 1050000
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.2-sol": {
+        "id": "gpt-6.2-sol",
+        "name": "gpt-6.2-sol (KumoAPI)",
+        "limit": {
+          "context": 1050000
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.3-astra": {
+        "id": "gpt-6.3-astra",
+        "name": "gpt-6.3-astra (KumoAPI)",
+        "limit": {
+          "context": 1050000
+        },
+        "modalities": {
+          "input": [
+            "text"
           ],
           "output": [
             "text"
@@ -402625,6 +402906,40 @@
         "name": "GWM-1 Avatars",
         "type": "video"
       },
+      "happywan": {
+        "id": "happywan",
+        "name": "HappyWan (Runway)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "video",
+            "audio"
+          ]
+        }
+      },
+      "happywan_prime": {
+        "id": "happywan_prime",
+        "name": "HappyWan Prime (Runway)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "video",
+            "audio"
+          ]
+        }
+      },
       "kling_4_5": {
         "id": "kling_4_5",
         "name": "Kling 4.5 (Runway)",
@@ -402680,6 +402995,46 @@
           "output": [
             "video",
             "audio"
+          ]
+        }
+      },
+      "nano_banana_3": {
+        "id": "nano_banana_3",
+        "name": "Nano Banana 3 (Runway)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "nano_banana_3_layers": {
+        "id": "nano_banana_3_layers",
+        "name": "Nano Banana 3 Layers (Runway)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "nano_banana_3_upscale": {
+        "id": "nano_banana_3_upscale",
+        "name": "Nano Banana 3 Upscale (Runway)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
           ]
         }
       },
@@ -451094,6 +451449,117 @@
       }
     }
   },
+  "stockup-quan": {
+    "id": "stockup-quan",
+    "name": "StockUp Quan",
+    "api": "https://stockup.cc/v1/query",
+    "api_key_url": "https://stockup.cc/quan-3-4-developer-api-guide",
+    "doc": "https://stockup.cc/quan-3-4-developer-api-guide",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "quan-3.0": {
+        "id": "quan-3.0",
+        "name": "Quan 3.0 Lite (StockUp)",
+        "free": true,
+        "free_conditions": "One-time 100,000 free tokens for verified developers, no card.",
+        "limit": {
+          "output": 65536
+        },
+        "cost": {
+          "input": 0.5,
+          "output": 3
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "quan-3.4": {
+        "id": "quan-3.4",
+        "name": "Quan 3.4 (StockUp)",
+        "limit": {
+          "output": 65536
+        },
+        "cost": {
+          "input": 3,
+          "output": 18
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "quan-3.4-deep-research": {
+        "id": "quan-3.4-deep-research",
+        "name": "Quan 3.4 Deep Research (StockUp)",
+        "limit": {
+          "output": 65536
+        },
+        "cost": {
+          "input": 4,
+          "output": 24
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "quan-3.4-l": {
+        "id": "quan-3.4-l",
+        "name": "Quan 3.4-L (StockUp)",
+        "free": true,
+        "free_conditions": "One-time 100,000 free tokens for verified developers, no card.",
+        "limit": {
+          "output": 65536
+        },
+        "cost": {
+          "input": 0.75,
+          "output": 4.5
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "quan-3.5": {
+        "id": "quan-3.5",
+        "name": "Quan 3.5 (StockUp)",
+        "limit": {
+          "output": 65536
+        },
+        "cost": {
+          "input": 5.5,
+          "output": 28
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "straitly": {
     "id": "straitly",
     "name": "Straitly",
@@ -464788,6 +465254,99 @@
       }
     }
   },
+  "tokenator": {
+    "id": "tokenator",
+    "name": "Tokenator",
+    "api": "https://api.tokenator.gg/v1",
+    "api_key_url": "https://tokenator.gg/models/",
+    "doc": "https://tokenator.gg/models/",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "anthropic/claude-opus-5-5": {
+        "id": "anthropic/claude-opus-5-5",
+        "name": "Claude Opus 5.5 (Tokenator)",
+        "limit": {
+          "context": 1000000,
+          "output": 128000
+        },
+        "cost": {
+          "input": 0.251,
+          "output": 1.25
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "anthropic/claude-sonnet-5-5": {
+        "id": "anthropic/claude-sonnet-5-5",
+        "name": "Claude Sonnet 5.5 (Tokenator)",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 0.226,
+          "output": 1.13
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek/deepseek-v4.1-flash": {
+        "id": "deepseek/deepseek-v4.1-flash",
+        "name": "DeepSeek V4.1 Flash (Tokenator)",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 0.00135,
+          "output": 0.0054
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/gpt-6.3-astra": {
+        "id": "openai/gpt-6.3-astra",
+        "name": "GPT-6.3 Astra (Tokenator)",
+        "limit": {
+          "context": 1050000
+        },
+        "cost": {
+          "input": 0.173,
+          "output": 0.864
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "tokeness": {
     "id": "tokeness",
     "name": "Tokeness",
@@ -471983,6 +472542,91 @@
       "overlay"
     ],
     "models": {
+      "baai/bge-m3": {
+        "id": "baai/bge-m3",
+        "name": "bge-m3 (turbopuffer)",
+        "cost": {
+          "input": 0.01,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "cohere/embed-v4.0": {
+        "id": "cohere/embed-v4.0",
+        "name": "embed-v4.0 (turbopuffer)",
+        "cost": {
+          "input": 0.12,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "google/embeddinggemma-2": {
+        "id": "google/embeddinggemma-2",
+        "name": "embeddinggemma-2 (turbopuffer)",
+        "cost": {
+          "input": 0.01,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "google/gemini-embedding-2": {
+        "id": "google/gemini-embedding-2",
+        "name": "gemini-embedding-2 (turbopuffer)",
+        "cost": {
+          "input": 0.2,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "nvidia/nemotron-3-embed-1b": {
+        "id": "nvidia/nemotron-3-embed-1b",
+        "name": "nemotron-3-embed-1b (turbopuffer)",
+        "cost": {
+          "input": 0.02,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "nvidia/nemotron-3-embed-8b": {
         "id": "nvidia/nemotron-3-embed-8b",
         "name": "Nemotron 3 Embed 8B (turbopuffer)",
@@ -471991,6 +472635,278 @@
           "output": 0
         },
         "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "nvidia/nemotron-3.5-embed-1b": {
+        "id": "nvidia/nemotron-3.5-embed-1b",
+        "name": "nemotron-3.5-embed-1b (turbopuffer)",
+        "cost": {
+          "input": 0.02,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "nvidia/nemotron-3.5-embed-8b": {
+        "id": "nvidia/nemotron-3.5-embed-8b",
+        "name": "nemotron-3.5-embed-8b (turbopuffer)",
+        "cost": {
+          "input": 0.05,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/text-embedding-3-large": {
+        "id": "openai/text-embedding-3-large",
+        "name": "text-embedding-3-large (turbopuffer)",
+        "cost": {
+          "input": 0.13,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/text-embedding-3-small": {
+        "id": "openai/text-embedding-3-small",
+        "name": "text-embedding-3-small (turbopuffer)",
+        "cost": {
+          "input": 0.02,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/text-embedding-ada-002": {
+        "id": "openai/text-embedding-ada-002",
+        "name": "text-embedding-ada-002 (turbopuffer)",
+        "cost": {
+          "input": 0.1,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen/qwen3-embedding-0p6b": {
+        "id": "qwen/qwen3-embedding-0p6b",
+        "name": "qwen3-embedding-0p6b (turbopuffer)",
+        "cost": {
+          "input": 0.01,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen/qwen3-embedding-4b": {
+        "id": "qwen/qwen3-embedding-4b",
+        "name": "qwen3-embedding-4b (turbopuffer)",
+        "cost": {
+          "input": 0.02,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen/qwen3-embedding-8b": {
+        "id": "qwen/qwen3-embedding-8b",
+        "name": "qwen3-embedding-8b (turbopuffer)",
+        "cost": {
+          "input": 0.07,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "voyage/voyage-4": {
+        "id": "voyage/voyage-4",
+        "name": "voyage-4 (turbopuffer)",
+        "cost": {
+          "input": 0.06,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "voyage/voyage-4-large": {
+        "id": "voyage/voyage-4-large",
+        "name": "voyage-4-large (turbopuffer)",
+        "cost": {
+          "input": 0.12,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "voyage/voyage-4-lite": {
+        "id": "voyage/voyage-4-lite",
+        "name": "voyage-4-lite (turbopuffer)",
+        "cost": {
+          "input": 0.02,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "voyage/voyage-4-nano": {
+        "id": "voyage/voyage-4-nano",
+        "name": "voyage-4-nano (turbopuffer)",
+        "cost": {
+          "input": 0.016,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "voyage/voyage-code-3": {
+        "id": "voyage/voyage-code-3",
+        "name": "voyage-code-3 (turbopuffer)",
+        "cost": {
+          "input": 0.18,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "voyage/voyage-code-4": {
+        "id": "voyage/voyage-code-4",
+        "name": "voyage-code-4 (turbopuffer)",
+        "cost": {
+          "input": 0.12,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "zeroentropy/zembed-1": {
+        "id": "zeroentropy/zembed-1",
+        "name": "zembed-1 (turbopuffer)",
+        "cost": {
+          "input": 0.05,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "zeroentropy/zerank-2": {
+        "id": "zeroentropy/zerank-2",
+        "name": "zerank-2 (turbopuffer)",
+        "cost": {
+          "input": 0.025,
+          "output": 0
+        },
+        "type": "rerank",
         "modalities": {
           "input": [
             "text"

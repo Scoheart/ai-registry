@@ -19003,6 +19003,7 @@
       "meshy/t3-preview/image-to-3d": {"name": "Meshy T3 Preview Image-to-3D (fal)", "modalities": {"input": ["image"], "output": ["3d"]}, "type": "3d"},
       "meshy/t3-preview/text-to-3d": {"name": "Meshy T3 Preview Text-to-3D (fal)", "modalities": {"input": ["text"], "output": ["3d"]}, "type": "3d"},
       "google/gemini-3.8-flash-tts": {"name": "Gemini 3.8 Flash TTS (fal)", "modalities": {"input": ["text"], "output": ["audio"]}, "limit": {"context": 8192}, "type": "speech"},
+      "google/gemini-3.8-flash-lite-tts": {"name": "Gemini 3.8 Flash Lite TTS (fal)", "modalities": {"input": ["text"], "output": ["audio"]}, "limit": {"context": 8192}, "type": "speech"},
       "fal-ai/flux/schnell": {
         "name": "FLUX.1 [schnell]",
         "type": "image"
@@ -111992,6 +111993,990 @@
         "type": "extraction",
         "free": true,
         "free_conditions": "Pay-as-you-go plan is $0/month with 10,000 free credits every month."
+      }
+    }
+  },
+  "zurelay": {
+    "id": "zurelay",
+    "name": "Zurelay",
+    "api": "https://api.zurelay.com/v1",
+    "homepage": "https://zurelay.com",
+    "doc": "https://zurelay.com/gpt-api",
+    "models": {
+      "gpt-6.3-astra": {
+        "name": "GPT-6.3 Astra (Zurelay)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 2.0,
+          "output": 10.0
+        }
+      },
+      "gpt-6.2-sol": {
+        "name": "GPT-6.2 Sol (Zurelay)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.5,
+          "output": 2.5
+        }
+      },
+      "gpt-6.1-terra": {
+        "name": "GPT-6.1 Terra (Zurelay)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.25,
+          "output": 1.25
+        }
+      },
+      "gpt-6-luna": {
+        "name": "GPT-6 Luna (Zurelay)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.025,
+          "output": 0.125
+        }
+      },
+      "gpt-5.6-sol": {
+        "name": "GPT-5.6 Sol (Zurelay)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 1.14,
+          "output": 5.7
+        }
+      },
+      "claude-opus-5-5": {
+        "name": "Claude Opus 5.5 (Zurelay)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 1.6,
+          "output": 8.0
+        }
+      },
+      "deepseek-v4.1-flash": {
+        "name": "DeepSeek V4.1 Flash (Zurelay)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.03,
+          "output": 0.12
+        }
+      },
+      "grok-4.7": {
+        "name": "Grok 4.7 (Zurelay)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.7,
+          "output": 2.1
+        }
+      }
+    }
+  },
+  "modelflare": {
+    "id": "modelflare",
+    "name": "Modelflare",
+    "api": "https://modelflare.dev/v1",
+    "homepage": "https://modelflare.dev",
+    "doc": "https://docs.modelflare.dev/models/text/responses/",
+    "models": {
+      "claude-sonnet-5-5": {
+        "name": "Claude Sonnet 5.5 (Modelflare)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.2-sol": {
+        "name": "GPT-6.2 Sol (Modelflare)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-3.8-flash": {
+        "name": "Gemini 3.8 Flash (Modelflare)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-4-hydrogen": {
+        "name": "Gemini 4 Hydrogen (Modelflare)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-opus-4-8": {
+        "name": "Claude Opus 4.8 (Modelflare)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-fable-5-1": {
+        "name": "Claude Fable 5.1 (Modelflare)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "omniakey": {
+    "id": "omniakey",
+    "name": "OmniaKey",
+    "api": "https://api.omniakey.com/v1",
+    "homepage": "https://www.omniakey.com",
+    "doc": "https://www.omniakey.com/minimax-m3",
+    "models": {
+      "minimax-m3": {
+        "name": "MiniMax M3 (OmniaKey)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.07,
+          "output": 0.28
+        }
+      },
+      "minimax-m3.1-flash": {
+        "name": "MiniMax M3.1 Flash (OmniaKey)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.0333,
+          "output": 0.1333
+        }
+      },
+      "MiniMax-M2.7": {
+        "name": "MiniMax M2.7 (OmniaKey)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.07,
+          "output": 0.28
+        }
+      },
+      "hy3": {
+        "name": "Hy3 (OmniaKey)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.03333,
+          "output": 0.1333
+        }
+      },
+      "hy4-preview": {
+        "name": "Hy4 Preview (OmniaKey)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.2,
+          "output": 1.8
+        }
+      },
+      "gpt-6.1-sol": {
+        "name": "GPT-6.1 Sol (OmniaKey)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.225,
+          "output": 1.464
+        }
+      },
+      "gpt-5.6-sol": {
+        "name": "GPT-5.6 Sol (OmniaKey)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.45,
+          "output": 2.7
+        }
+      },
+      "gpt-5.6-luna": {
+        "name": "GPT-5.6 Luna (OmniaKey)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.2,
+          "output": 1.2
+        }
+      }
+    }
+  },
+  "x6": {
+    "id": "x6",
+    "name": "X6.AI",
+    "api": "https://api.x6.ai/v1",
+    "homepage": "https://x6cn.io/en/deepseek",
+    "doc": "https://x6cn.io/en/docs/api/model-pricing/raw",
+    "models": {
+      "deepseek/deepseek-v4-pro": {
+        "name": "DeepSeek V4 Pro (X6.AI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek/deepseek-v4-flash": {
+        "name": "DeepSeek V4 Flash (X6.AI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "moonshot/kimi-k3": {
+        "name": "Kimi K3 (X6.AI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "moonshot/kimi-k2.7-code": {
+        "name": "Kimi K2.7 Code (X6.AI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen/qwen3.8-max": {
+        "name": "Qwen3.8 Max (X6.AI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen/qwen3.6-flash": {
+        "name": "Qwen3.6 Flash (X6.AI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "cc-api-yzzt": {
+    "id": "cc-api-yzzt",
+    "name": "CC API",
+    "api": "https://cc.yzzt.top/v1",
+    "homepage": "https://cc.yzzt.top/",
+    "doc": "https://cc.yzzt.top/docs/",
+    "models": {
+      "claude-opus-5-5": {
+        "name": "Claude Opus 5.5 (CC API)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-sonnet-5-5": {
+        "name": "Claude Sonnet 5.5 (CC API)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-fable-5-2": {
+        "name": "Claude Fable 5.2 (CC API)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.3-astra": {
+        "name": "GPT-6.3 Astra (CC API)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.2-sol": {
+        "name": "GPT-6.2 Sol (CC API)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-4-carbon": {
+        "name": "Gemini 4 Carbon (CC API)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "grok-4.7": {
+        "name": "Grok 4.7 (CC API)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.3": {
+        "name": "GLM 5.3 (CC API)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4.1-flash": {
+        "name": "DeepSeek V4.1 Flash (CC API)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "sophnet": {
+    "id": "sophnet",
+    "name": "Sophnet",
+    "api": "https://model.sophnet.com/api/open-apis/v1",
+    "homepage": "https://maas.sophnet.com",
+    "doc": "https://maas.sophnet.com/en/docs/model-service/quickstart",
+    "models": {
+      "DeepSeek-V3.2": {
+        "name": "DeepSeek V3.2 (Sophnet)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "DeepSeek-V3.1": {
+        "name": "DeepSeek V3.1 (Sophnet)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "DeepSeek-R1-0528": {
+        "name": "DeepSeek R1 0528 (Sophnet)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "GLM-5.1": {
+        "name": "GLM 5.1 (Sophnet)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "Kimi-K2.6": {
+        "name": "Kimi K2.6 (Sophnet)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "Qwen3.6-max-preview": {
+        "name": "Qwen3.6 Max Preview (Sophnet)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "Qwen2.5-72B-Instruct": {
+        "name": "Qwen2.5 72B Instruct (Sophnet)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "bge-m3": {
+        "name": "BGE-M3 (Sophnet)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "embedding"
+      },
+      "text-embeddings": {
+        "name": "Text Embeddings (Sophnet)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "embedding"
+      },
+      "clip-embeddings": {
+        "name": "CLIP Embeddings (Sophnet)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "embedding"
+      }
+    }
+  },
+  "ocr-space": {
+    "id": "ocr-space",
+    "name": "OCR.space",
+    "api": "https://api.ocr.space",
+    "homepage": "https://ocr.space/ocrapi",
+    "doc": "https://ocr.space/ocrapi",
+    "models": {
+      "2": {
+        "name": "OCR.space Engine 2",
+        "modalities": {
+          "input": [
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "extraction",
+        "free": true,
+        "free_conditions": "Permanent free tier: 25,000 requests/month (500/day/IP), files up to 1MB and PDFs up to 3 pages; Engine 3 limited to 1,000 calls/month. Free API key on signup, no card required."
+      },
+      "3": {
+        "name": "OCR.space Engine 3",
+        "modalities": {
+          "input": [
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "extraction",
+        "free": true,
+        "free_conditions": "Permanent free tier: 25,000 requests/month (500/day/IP), files up to 1MB and PDFs up to 3 pages; Engine 3 limited to 1,000 calls/month. Free API key on signup, no card required."
+      }
+    }
+  },
+  "mathpix": {
+    "id": "mathpix",
+    "name": "Mathpix",
+    "api": "https://api.mathpix.com",
+    "homepage": "https://mathpix.com/ocr",
+    "doc": "https://docs.mathpix.com/guides/image-ocr",
+    "models": {
+      "v3/text": {
+        "name": "Mathpix Image OCR",
+        "modalities": {
+          "input": [
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "extraction",
+        "free": true,
+        "free_conditions": "No permanent free tier; card required plus a one-time $19.99 activation fee, offset by $29 of test credit."
+      },
+      "v3/pdf": {
+        "name": "Mathpix PDF Convert",
+        "modalities": {
+          "input": [
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "extraction",
+        "free": true,
+        "free_conditions": "No permanent free tier; card required plus a one-time $19.99 activation fee, offset by $29 of test credit."
+      },
+      "v3/strokes": {
+        "name": "Mathpix Strokes",
+        "modalities": {
+          "input": [
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "extraction",
+        "free": true,
+        "free_conditions": "No permanent free tier; card required plus a one-time $19.99 activation fee, offset by $29 of test credit."
+      },
+      "v3/batch": {
+        "name": "Mathpix Batch",
+        "modalities": {
+          "input": [
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "extraction",
+        "free": true,
+        "free_conditions": "No permanent free tier; card required plus a one-time $19.99 activation fee, offset by $29 of test credit."
+      },
+      "files/v1": {
+        "name": "Mathpix Files",
+        "modalities": {
+          "input": [
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "extraction",
+        "free": true,
+        "free_conditions": "No permanent free tier; card required plus a one-time $19.99 activation fee, offset by $29 of test credit."
+      }
+    }
+  },
+  "leonardo": {
+    "id": "leonardo",
+    "name": "Leonardo.Ai",
+    "api": "https://cloud.leonardo.ai/api/rest/v2",
+    "homepage": "https://leonardo.ai/api",
+    "doc": "https://docs.leonardo.ai/docs/lucid-origin",
+    "models": {
+      "lucid-origin": {
+        "name": "Lucid Origin",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        },
+        "type": "image"
+      }
+    }
+  },
+  "taggun": {
+    "id": "taggun",
+    "name": "Taggun",
+    "api": "https://api.taggun.io",
+    "homepage": "https://www.taggun.io/pricing",
+    "doc": "https://developers.taggun.io/reference/overview",
+    "models": {
+      "receipt/v1/simple": {
+        "name": "Taggun Receipt Simple",
+        "modalities": {
+          "input": [
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "extraction",
+        "free": true,
+        "free_conditions": "No permanent free tier; 30-day trial with up to 1,000 scans."
+      },
+      "receipt/v1/verbose": {
+        "name": "Taggun Receipt Verbose",
+        "modalities": {
+          "input": [
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "extraction",
+        "free": true,
+        "free_conditions": "No permanent free tier; 30-day trial with up to 1,000 scans."
+      }
+    }
+  },
+  "scriptix": {
+    "id": "scriptix",
+    "name": "Scriptix",
+    "api": "https://api.scriptix.io/api/v3",
+    "homepage": "https://scriptix.io/pricing",
+    "doc": "https://docs.scriptix.io/api/Realtime/Overview",
+    "models": {
+      "batch": {
+        "name": "Scriptix Batch Transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "transcription"
+      },
+      "realtime": {
+        "name": "Scriptix Realtime Transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "transcription"
+      }
+    }
+  },
+  "sensible": {
+    "id": "sensible",
+    "name": "Sensible",
+    "api": "https://api.sensible.so/v0",
+    "homepage": "https://www.sensible.so/pricing",
+    "doc": "https://docs.sensible.so/docs/portfolio",
+    "models": {
+      "extract": {
+        "name": "Sensible Extract",
+        "modalities": {
+          "input": [
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "extraction",
+        "free": true,
+        "free_conditions": "14-day trial, no credit card required."
+      }
+    }
+  },
+  "marqo": {
+    "id": "marqo",
+    "name": "Marqo Cloud",
+    "api": "https://api.marqo.ai",
+    "homepage": "https://marqo.pages.dev/2.25/models/marqo/list-of-models/",
+    "doc": "https://marqo.pages.dev/2.6/Cloud-Reference/getting_started/",
+    "models": {
+      "Marqo/dunzhang-stella_en_400M_v5": {
+        "name": "Stella EN 400M v5 (Marqo)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "embedding"
+      },
+      "hf/e5-large-v2": {
+        "name": "E5 Large v2 (Marqo)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "embedding"
+      },
+      "hf/bge-large-en-v1.5": {
+        "name": "BGE Large EN v1.5 (Marqo)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "embedding"
+      },
+      "hf/bge-large-zh-v1.5": {
+        "name": "BGE Large ZH v1.5 (Marqo)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "embedding"
+      },
+      "hf/multilingual-e5-large": {
+        "name": "Multilingual E5 Large (Marqo)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "embedding"
+      },
+      "Marqo/marqo-fashionCLIP": {
+        "name": "Marqo FashionCLIP",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "embedding"
+      },
+      "Marqo/marqo-fashionSigLIP": {
+        "name": "Marqo FashionSigLIP",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "embedding"
+      },
+      "open_clip/ViT-B-32/laion2b_s34b_b79k": {
+        "name": "OpenCLIP ViT-B-32 (Marqo)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "embedding"
       }
     }
   }

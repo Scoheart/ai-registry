@@ -15807,6 +15807,94 @@
       }
     }
   },
+  "aichat-fyi": {
+    "id": "aichat-fyi",
+    "name": "aichat.fyi",
+    "api": "https://aichat.fyi/v1",
+    "api_key_url": "https://aichat.fyi/llms.txt",
+    "doc": "https://aichat.fyi/llms.txt",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "auto": {
+        "id": "auto",
+        "name": "auto (aichat.fyi)",
+        "free": true,
+        "free_conditions": "Free tier with no account, key or card (proof-of-work); max 512 output tokens per request.",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "staccs/DeepSeek-V4.1-Flash-1017-lecore-vq10sh12-GGUF": {
+        "id": "staccs/DeepSeek-V4.1-Flash-1017-lecore-vq10sh12-GGUF",
+        "name": "staccs/DeepSeek-V4.1-Flash-1017-lecore-vq10sh12-GGUF (aichat.fyi)",
+        "free": true,
+        "free_conditions": "Free tier with no account, key or card (proof-of-work); max 512 output tokens per request.",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "staccs/Qwen3-4B-Instruct-2507-Qwencoin": {
+        "id": "staccs/Qwen3-4B-Instruct-2507-Qwencoin",
+        "name": "staccs/Qwen3-4B-Instruct-2507-Qwencoin (aichat.fyi)",
+        "free": true,
+        "free_conditions": "Free tier with no account, key or card (proof-of-work); max 512 output tokens per request.",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "staccs/Qwen3.5-9B-Ablit-Qwencoin-GGUF": {
+        "id": "staccs/Qwen3.5-9B-Ablit-Qwencoin-GGUF",
+        "name": "staccs/Qwen3.5-9B-Ablit-Qwencoin-GGUF (aichat.fyi)",
+        "free": true,
+        "free_conditions": "Free tier with no account, key or card (proof-of-work); max 512 output tokens per request.",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "staccs/Qwen4-35B-A3B-abliterated-UD-GGUF-Qwencoin": {
+        "id": "staccs/Qwen4-35B-A3B-abliterated-UD-GGUF-Qwencoin",
+        "name": "staccs/Qwen4-35B-A3B-abliterated-UD-GGUF-Qwencoin (aichat.fyi)",
+        "free": true,
+        "free_conditions": "Free tier with no account, key or card (proof-of-work); max 512 output tokens per request.",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "aicodewith": {
     "id": "aicodewith",
     "name": "AI Code With",
@@ -80776,14 +80864,17 @@
       "hy-mt2-lite": {
         "id": "hy-mt2-lite",
         "name": "hy-mt2-lite (ChinaAPI)",
+        "limit": {
+          "context": 4096,
+          "output": 4096
+        },
         "cost": {
           "input": 0.044,
           "output": 0.177
         },
         "modalities": {
           "input": [
-            "text",
-            "image"
+            "text"
           ],
           "output": [
             "text"
@@ -80793,14 +80884,17 @@
       "hy-mt2-plus": {
         "id": "hy-mt2-plus",
         "name": "hy-mt2-plus (ChinaAPI)",
+        "limit": {
+          "context": 4096,
+          "output": 4096
+        },
         "cost": {
           "input": 0.074,
           "output": 0.295
         },
         "modalities": {
           "input": [
-            "text",
-            "image"
+            "text"
           ],
           "output": [
             "text"
@@ -80810,14 +80904,17 @@
       "hy-mt2-pro": {
         "id": "hy-mt2-pro",
         "name": "hy-mt2-pro (ChinaAPI)",
+        "limit": {
+          "context": 4096,
+          "output": 4096
+        },
         "cost": {
           "input": 0.074,
           "output": 0.295
         },
         "modalities": {
           "input": [
-            "text",
-            "image"
+            "text"
           ],
           "output": [
             "text"
@@ -80945,7 +81042,7 @@
         "id": "jev-latest",
         "name": "jev-latest (ChinaAPI)",
         "limit": {
-          "context": 64000
+          "context": 32000
         },
         "cost": {
           "input": 0.0462,
@@ -81592,6 +81689,9 @@
       "qwen3.5-omni-plus": {
         "id": "qwen3.5-omni-plus",
         "name": "qwen3.5-omni-plus (ChinaAPI)",
+        "limit": {
+          "context": 65536
+        },
         "cost": {
           "input": 1.4,
           "output": 8.3
@@ -119700,10 +119800,10 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.25,
-          "output": 1.5,
-          "cache_read": 0.025,
-          "input_audio": 0.5
+          "input": 0.3125,
+          "output": 1.875,
+          "cache_read": 0.03125,
+          "input_audio": 0.625
         },
         "tool_call": true,
         "reasoning": true,
@@ -119728,20 +119828,20 @@
           "output": 65536
         },
         "cost": {
-          "input": 2,
-          "output": 12,
-          "cache_read": 0.2,
-          "input_audio": 2,
+          "input": 2.5,
+          "output": 15,
+          "cache_read": 0.25,
+          "input_audio": 2.5,
           "context_over_200k": {
-            "input": 4,
-            "output": 18,
-            "cache_read": 0.4
+            "input": 5,
+            "output": 22.5,
+            "cache_read": 0.5
           },
           "tiers": [
             {
-              "input": 4,
-              "output": 18,
-              "cache_read": 0.4,
+              "input": 5,
+              "output": 22.5,
+              "cache_read": 0.5,
               "tier": {
                 "type": "context",
                 "size": 200000
@@ -119749,6 +119849,7 @@
             }
           ]
         },
+        "status": "beta",
         "tool_call": true,
         "reasoning": true,
         "modalities": {
@@ -119772,10 +119873,10 @@
           "output": 65536
         },
         "cost": {
-          "input": 1.5,
-          "output": 9,
-          "cache_read": 0.15,
-          "input_audio": 1.5
+          "input": 1.875,
+          "output": 11.25,
+          "cache_read": 0.1875,
+          "input_audio": 1.875
         },
         "tool_call": true,
         "reasoning": true,
@@ -119799,10 +119900,10 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.3,
-          "output": 2.5,
-          "cache_read": 0.03,
-          "input_audio": 0.3
+          "input": 0.375,
+          "output": 3.125,
+          "cache_read": 0.0375,
+          "input_audio": 0.375
         },
         "tool_call": true,
         "reasoning": true,
@@ -119826,10 +119927,10 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.75,
-          "output": 3.75,
-          "cache_read": 0.075,
-          "input_audio": 0.75
+          "input": 1.5,
+          "output": 7.5,
+          "cache_read": 0.15,
+          "input_audio": 1.5
         },
         "status": "deprecated",
         "tool_call": true,
@@ -119854,10 +119955,10 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.75,
-          "output": 3.75,
-          "cache_read": 0.075,
-          "input_audio": 0.75
+          "input": 1.5,
+          "output": 7.5,
+          "cache_read": 0.15,
+          "input_audio": 1.5
         },
         "tool_call": true,
         "reasoning": true,
@@ -119881,10 +119982,10 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.5,
-          "output": 3,
-          "cache_read": 0.05,
-          "input_audio": 1
+          "input": 0.625,
+          "output": 3.75,
+          "cache_read": 0.0625,
+          "input_audio": 1.25
         },
         "tool_call": true,
         "reasoning": true,
@@ -120722,9 +120823,9 @@
           "output": 500000
         },
         "cost": {
-          "input": 2,
-          "output": 6,
-          "cache_read": 0.5
+          "input": 2.5,
+          "output": 7.5,
+          "cache_read": 0.625
         },
         "tool_call": true,
         "reasoning": true,
@@ -120745,19 +120846,19 @@
           "output": 500000
         },
         "cost": {
-          "input": 2,
-          "output": 6,
-          "cache_read": 0.5,
+          "input": 2.5,
+          "output": 7.5,
+          "cache_read": 0.625,
           "context_over_200k": {
-            "input": 4,
-            "output": 12,
-            "cache_read": 1
+            "input": 5,
+            "output": 15,
+            "cache_read": 1.25
           },
           "tiers": [
             {
-              "input": 4,
-              "output": 12,
-              "cache_read": 1,
+              "input": 5,
+              "output": 15,
+              "cache_read": 1.25,
               "tier": {
                 "type": "context",
                 "size": 200000
@@ -126456,7 +126557,6 @@
           "output": 0.36,
           "cache_read": 0.024
         },
-        "status": "deprecated",
         "tool_call": true,
         "reasoning": true,
         "modalities": {
@@ -126610,7 +126710,6 @@
           "input": 0.07,
           "output": 0.14
         },
-        "status": "deprecated",
         "tool_call": false,
         "reasoning": false,
         "modalities": {
@@ -127050,7 +127149,6 @@
           "output": 1.2,
           "cache_read": 0.1
         },
-        "status": "deprecated",
         "tool_call": true,
         "reasoning": true,
         "modalities": {
@@ -127547,6 +127645,49 @@
       }
     }
   },
+  "detectivision": {
+    "id": "detectivision",
+    "name": "Detectivision",
+    "api": "https://api.detectivision.ai/api/v1",
+    "api_key_url": "https://detectivision.ai/guides/moderate-ai-generated-images",
+    "doc": "https://detectivision.ai/guides/moderate-ai-generated-images",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "image_moderation": {
+        "id": "image_moderation",
+        "name": "image_moderation (Detectivision)",
+        "free": true,
+        "free_conditions": "Basic plan two-month free trial (card required, no charge during trial).",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "text_moderation": {
+        "id": "text_moderation",
+        "name": "text_moderation (Detectivision)",
+        "free": true,
+        "free_conditions": "Basic plan two-month free trial (card required, no charge during trial).",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "detector24": {
     "id": "detector24",
     "name": "Detector24",
@@ -127558,6 +127699,96 @@
     ],
     "free": true,
     "models": {
+      "advanced-sentiment-analysis": {
+        "id": "advanced-sentiment-analysis",
+        "name": "advanced-sentiment-analysis (Detector24)",
+        "free": true,
+        "free_conditions": "100 free moderations/month.",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "age-detection": {
+        "id": "age-detection",
+        "name": "age-detection (Detector24)",
+        "free": true,
+        "free_conditions": "100 free moderations/month.",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "ai-edited-image-forgery": {
+        "id": "ai-edited-image-forgery",
+        "name": "ai-edited-image-forgery (Detector24)",
+        "free": true,
+        "free_conditions": "100 free moderations/month.",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "ai-generated-image": {
+        "id": "ai-generated-image",
+        "name": "ai-generated-image (Detector24)",
+        "free": true,
+        "free_conditions": "100 free moderations/month.",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "ai-generated-music": {
+        "id": "ai-generated-music",
+        "name": "ai-generated-music (Detector24)",
+        "free": true,
+        "free_conditions": "100 free moderations/month.",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "ai-generated-text": {
+        "id": "ai-generated-text",
+        "name": "ai-generated-text (Detector24)",
+        "free": true,
+        "free_conditions": "100 free moderations/month.",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "alcohol-detection": {
         "id": "alcohol-detection",
         "name": "alcohol-detection (Detector24)",
@@ -127567,6 +127798,36 @@
         "modalities": {
           "input": [
             "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "bynn-cctv-abnormality-crime": {
+        "id": "bynn-cctv-abnormality-crime",
+        "name": "bynn-cctv-abnormality-crime (Detector24)",
+        "free": true,
+        "free_conditions": "100 free moderations/month.",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "bynn-csam-text": {
+        "id": "bynn-csam-text",
+        "name": "bynn-csam-text (Detector24)",
+        "free": true,
+        "free_conditions": "100 free moderations/month.",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "text"
           ],
           "output": [
             "text"
@@ -127633,6 +127894,21 @@
           ]
         }
       },
+      "document-classifier": {
+        "id": "document-classifier",
+        "name": "document-classifier (Detector24)",
+        "free": true,
+        "free_conditions": "100 free moderations/month.",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "document-liveness": {
         "id": "document-liveness",
         "name": "document-liveness (Detector24)",
@@ -127648,9 +127924,129 @@
           ]
         }
       },
+      "document-tampering": {
+        "id": "document-tampering",
+        "name": "document-tampering (Detector24)",
+        "free": true,
+        "free_conditions": "100 free moderations/month.",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "drugs-detection": {
+        "id": "drugs-detection",
+        "name": "drugs-detection (Detector24)",
+        "free": true,
+        "free_conditions": "100 free moderations/month.",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "face-liveness": {
+        "id": "face-liveness",
+        "name": "face-liveness (Detector24)",
+        "free": true,
+        "free_conditions": "100 free moderations/month.",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "face-occlusion-detection": {
+        "id": "face-occlusion-detection",
+        "name": "face-occlusion-detection (Detector24)",
+        "free": true,
+        "free_conditions": "100 free moderations/month.",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "face-redaction": {
         "id": "face-redaction",
         "name": "face-redaction (Detector24)",
+        "free": true,
+        "free_conditions": "100 free moderations/month.",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "face-redaction-minors": {
+        "id": "face-redaction-minors",
+        "name": "face-redaction-minors (Detector24)",
+        "free": true,
+        "free_conditions": "100 free moderations/month.",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "fake-news-detection": {
+        "id": "fake-news-detection",
+        "name": "fake-news-detection (Detector24)",
+        "free": true,
+        "free_conditions": "100 free moderations/month.",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "fraud-text-detection": {
+        "id": "fraud-text-detection",
+        "name": "fraud-text-detection (Detector24)",
+        "free": true,
+        "free_conditions": "100 free moderations/month.",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gambling-detection": {
+        "id": "gambling-detection",
+        "name": "gambling-detection (Detector24)",
         "free": true,
         "free_conditions": "100 free moderations/month.",
         "type": "moderation",
@@ -127723,6 +128119,21 @@
           ]
         }
       },
+      "money-detection": {
+        "id": "money-detection",
+        "name": "money-detection (Detector24)",
+        "free": true,
+        "free_conditions": "100 free moderations/month.",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "nudity-detection": {
         "id": "nudity-detection",
         "name": "nudity-detection (Detector24)",
@@ -127753,6 +128164,96 @@
           ]
         }
       },
+      "pii-solicitation-detection": {
+        "id": "pii-solicitation-detection",
+        "name": "pii-solicitation-detection (Detector24)",
+        "free": true,
+        "free_conditions": "100 free moderations/month.",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "smoking-detection": {
+        "id": "smoking-detection",
+        "name": "smoking-detection (Detector24)",
+        "free": true,
+        "free_conditions": "100 free moderations/month.",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "vehicle-detection": {
+        "id": "vehicle-detection",
+        "name": "vehicle-detection (Detector24)",
+        "free": true,
+        "free_conditions": "100 free moderations/month.",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "video-content-rating": {
+        "id": "video-content-rating",
+        "name": "video-content-rating (Detector24)",
+        "free": true,
+        "free_conditions": "100 free moderations/month.",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "vlm-ocr": {
+        "id": "vlm-ocr",
+        "name": "vlm-ocr (Detector24)",
+        "free": true,
+        "free_conditions": "100 free moderations/month.",
+        "type": "ocr",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "vlm-video-violence-detection": {
+        "id": "vlm-video-violence-detection",
+        "name": "vlm-video-violence-detection (Detector24)",
+        "free": true,
+        "free_conditions": "100 free moderations/month.",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "vlm-violence-detection": {
         "id": "vlm-violence-detection",
         "name": "vlm-violence-detection (Detector24)",
@@ -127762,6 +128263,36 @@
         "modalities": {
           "input": [
             "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "voice-deepfake-detection": {
+        "id": "voice-deepfake-detection",
+        "name": "voice-deepfake-detection (Detector24)",
+        "free": true,
+        "free_conditions": "100 free moderations/month.",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "voice-safety-detection": {
+        "id": "voice-safety-detection",
+        "name": "voice-safety-detection (Detector24)",
+        "free": true,
+        "free_conditions": "100 free moderations/month.",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "audio"
           ],
           "output": [
             "text"
@@ -169338,9 +169869,33 @@
           ]
         }
       },
+      "accounts/fireworks/models/ultramarine-1-flash": {
+        "id": "accounts/fireworks/models/ultramarine-1-flash",
+        "name": "Ultramarine 1 Flash",
+        "limit": {
+          "context": 1048576,
+          "output": 131072
+        },
+        "cost": {
+          "input": 0.15,
+          "output": 0.5,
+          "cache_read": 0.03
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "accounts/fireworks/models/ultramarine-1-flash-us": {
         "id": "accounts/fireworks/models/ultramarine-1-flash-us",
-        "name": "Ultramarine 1 Flash",
+        "name": "Ultramarine 1 Flash (legacy -us ID)",
         "limit": {
           "context": 1048576,
           "output": 131072
@@ -170405,6 +170960,30 @@
         "modalities": {
           "input": [
             "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "accounts/fireworks/routers/minimax-m3p1-flash-spot": {
+        "id": "accounts/fireworks/routers/minimax-m3p1-flash-spot",
+        "name": "MiniMax-M3.1-Flash Spot",
+        "limit": {
+          "context": 1048576,
+          "output": 524288
+        },
+        "cost": {
+          "input": 0.075,
+          "output": 0.3,
+          "cache_read": 0.0075
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
           ],
           "output": [
             "text"
@@ -186271,6 +186850,137 @@
       }
     }
   },
+  "gikyapi": {
+    "id": "gikyapi",
+    "name": "Giky API",
+    "api": "https://gikyapi.com",
+    "api_key_url": "https://gikyapi.com/blog/what-is-happywan-api-guide/",
+    "doc": "https://gikyapi.com/blog/what-is-happywan-api-guide/",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "happy-wan": {
+        "id": "happy-wan",
+        "name": "happy-wan (Giky API)",
+        "free": true,
+        "free_conditions": "Free signup credits for new accounts.",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "kling-4-0": {
+        "id": "kling-4-0",
+        "name": "kling-4-0 (Giky API)",
+        "free": true,
+        "free_conditions": "Free signup credits for new accounts.",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "nano-banana-3": {
+        "id": "nano-banana-3",
+        "name": "nano-banana-3 (Giky API)",
+        "free": true,
+        "free_conditions": "Free signup credits for new accounts.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "seedance-2-5": {
+        "id": "seedance-2-5",
+        "name": "seedance-2-5 (Giky API)",
+        "free": true,
+        "free_conditions": "Free signup credits for new accounts.",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "seedance-2-5-flash": {
+        "id": "seedance-2-5-flash",
+        "name": "seedance-2-5-flash (Giky API)",
+        "free": true,
+        "free_conditions": "Free signup credits for new accounts.",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "veo-3-1-standard": {
+        "id": "veo-3-1-standard",
+        "name": "veo-3-1-standard (Giky API)",
+        "free": true,
+        "free_conditions": "Free signup credits for new accounts.",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "wan-3-0": {
+        "id": "wan-3-0",
+        "name": "wan-3-0 (Giky API)",
+        "free": true,
+        "free_conditions": "Free signup credits for new accounts.",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      }
+    }
+  },
   "gisoo": {
     "id": "gisoo",
     "name": "Gisoo",
@@ -187708,9 +188418,9 @@
           "output": 128000
         },
         "cost": {
-          "input": 0.5,
-          "output": 2.5,
-          "cache_read": 0.025
+          "input": 1,
+          "output": 5,
+          "cache_read": 0.05
         },
         "tool_call": true,
         "reasoning": true,
@@ -187733,9 +188443,9 @@
           "output": 128000
         },
         "cost": {
-          "input": 0.05,
-          "output": 0.25,
-          "cache_read": 0.005
+          "input": 0.1,
+          "output": 0.5,
+          "cache_read": 0.01
         },
         "tool_call": true,
         "reasoning": true,
@@ -189471,7 +190181,6 @@
           "output": 2.5
         },
         "type": "image",
-        "status": "deprecated",
         "tool_call": false,
         "reasoning": false,
         "modalities": {
@@ -189524,7 +190233,7 @@
           "output": 10
         },
         "type": "speech",
-        "status": "deprecated",
+        "status": "beta",
         "tool_call": false,
         "reasoning": false,
         "modalities": {
@@ -189575,7 +190284,7 @@
           "output": 20
         },
         "type": "speech",
-        "status": "deprecated",
+        "status": "beta",
         "tool_call": false,
         "reasoning": false,
         "modalities": {
@@ -189684,7 +190393,6 @@
           "cache_read": 0.025,
           "input_audio": 0.5
         },
-        "status": "deprecated",
         "tool_call": true,
         "reasoning": true,
         "modalities": {
@@ -189768,7 +190476,7 @@
           "output": 20
         },
         "type": "speech",
-        "status": "deprecated",
+        "status": "beta",
         "tool_call": false,
         "reasoning": true,
         "modalities": {
@@ -190292,7 +191000,6 @@
           "output": 0
         },
         "type": "embedding",
-        "status": "deprecated",
         "tool_call": false,
         "reasoning": false,
         "modalities": {
@@ -190394,12 +191101,17 @@
         "free": true,
         "free_conditions": "Free Tier available (content may be used to improve products).",
         "limit": {
-          "context": 1048576
+          "context": 1048576,
+          "output": 65536
         },
         "cost": {
           "input": 1.5,
-          "output": 7.5
+          "output": 7.5,
+          "cache_read": 0.075,
+          "input_audio": 1.5
         },
+        "tool_call": true,
+        "reasoning": true,
         "modalities": {
           "input": [
             "text",
@@ -190850,33 +191562,6 @@
           ]
         }
       },
-      "claude-opus-4-1@20250805": {
-        "id": "claude-opus-4-1@20250805",
-        "name": "Claude Opus 4.1",
-        "limit": {
-          "context": 200000,
-          "output": 32000
-        },
-        "cost": {
-          "input": 15,
-          "output": 75,
-          "cache_read": 1.5,
-          "cache_write": 18.75
-        },
-        "status": "deprecated",
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
       "claude-opus-4-5@20251101": {
         "id": "claude-opus-4-5@20251101",
         "name": "Claude Opus 4.5",
@@ -190982,33 +191667,6 @@
           ]
         }
       },
-      "claude-opus-4@20250514": {
-        "id": "claude-opus-4@20250514",
-        "name": "Claude Opus 4",
-        "limit": {
-          "context": 200000,
-          "output": 32000
-        },
-        "cost": {
-          "input": 15,
-          "output": 75,
-          "cache_read": 1.5,
-          "cache_write": 18.75
-        },
-        "status": "deprecated",
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
       "claude-opus-5-5@default": {
         "id": "claude-opus-5-5@default",
         "name": "Claude Opus 5.5",
@@ -191074,33 +191732,6 @@
           "cache_read": 0.3,
           "cache_write": 3.75
         },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "claude-sonnet-4@20250514": {
-        "id": "claude-sonnet-4@20250514",
-        "name": "Claude Sonnet 4",
-        "limit": {
-          "context": 200000,
-          "output": 64000
-        },
-        "cost": {
-          "input": 3,
-          "output": 15,
-          "cache_read": 0.3,
-          "cache_write": 3.75
-        },
-        "status": "deprecated",
         "tool_call": true,
         "reasoning": true,
         "modalities": {
@@ -191638,7 +192269,6 @@
           "cache_read": 0.075,
           "input_audio": 0.75
         },
-        "status": "deprecated",
         "tool_call": true,
         "reasoning": true,
         "modalities": {
@@ -192364,33 +192994,6 @@
           ]
         }
       },
-      "claude-opus-4-1@20250805": {
-        "id": "claude-opus-4-1@20250805",
-        "name": "Claude Opus 4.1",
-        "limit": {
-          "context": 200000,
-          "output": 32000
-        },
-        "cost": {
-          "input": 15,
-          "output": 75,
-          "cache_read": 1.5,
-          "cache_write": 18.75
-        },
-        "status": "deprecated",
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
       "claude-opus-4-5@20251101": {
         "id": "claude-opus-4-5@20251101",
         "name": "Claude Opus 4.5",
@@ -192496,33 +193099,6 @@
           ]
         }
       },
-      "claude-opus-4@20250514": {
-        "id": "claude-opus-4@20250514",
-        "name": "Claude Opus 4",
-        "limit": {
-          "context": 200000,
-          "output": 32000
-        },
-        "cost": {
-          "input": 15,
-          "output": 75,
-          "cache_read": 1.5,
-          "cache_write": 18.75
-        },
-        "status": "deprecated",
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
       "claude-opus-5-5@default": {
         "id": "claude-opus-5-5@default",
         "name": "Claude Opus 5.5",
@@ -192588,33 +193164,6 @@
           "cache_read": 0.3,
           "cache_write": 3.75
         },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "claude-sonnet-4@20250514": {
-        "id": "claude-sonnet-4@20250514",
-        "name": "Claude Sonnet 4",
-        "limit": {
-          "context": 200000,
-          "output": 64000
-        },
-        "cost": {
-          "input": 3,
-          "output": 15,
-          "cache_read": 0.3,
-          "cache_write": 3.75
-        },
-        "status": "deprecated",
         "tool_call": true,
         "reasoning": true,
         "modalities": {
@@ -209266,6 +209815,355 @@
       }
     }
   },
+  "infer-farm": {
+    "id": "infer-farm",
+    "name": "infer farm",
+    "api": "https://infer.farm/v1",
+    "api_key_url": "https://infer.farm/docs/api",
+    "doc": "https://infer.farm/docs/api",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "ifarm/deepseek-v4.1-flash-1214": {
+        "id": "ifarm/deepseek-v4.1-flash-1214",
+        "name": "ifarm/deepseek-v4.1-flash-1214 (infer farm)",
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 0.098,
+          "output": 0.29
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "ifarm/ergo": {
+        "id": "ifarm/ergo",
+        "name": "ifarm/ergo (infer farm)",
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 0.765,
+          "output": 2.295
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "ifarm/glm-5.3": {
+        "id": "ifarm/glm-5.3",
+        "name": "ifarm/glm-5.3 (infer farm)",
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 0.393,
+          "output": 1.236
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "ifarm/glm-5.3-flash": {
+        "id": "ifarm/glm-5.3-flash",
+        "name": "ifarm/glm-5.3-flash (infer farm)",
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 0.065,
+          "output": 0.217
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "ifarm/inkling-2-mini": {
+        "id": "ifarm/inkling-2-mini",
+        "name": "ifarm/inkling-2-mini (infer farm)",
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 0.034,
+          "output": 0.135
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "ifarm/kimi-k3.1-pro": {
+        "id": "ifarm/kimi-k3.1-pro",
+        "name": "ifarm/kimi-k3.1-pro (infer farm)",
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 0.788,
+          "output": 3.94
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "ifarm/mimo-v2.6-flash": {
+        "id": "ifarm/mimo-v2.6-flash",
+        "name": "ifarm/mimo-v2.6-flash (infer farm)",
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 0.112,
+          "output": 0.224
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "ifarm/qwen4-35b-a3b": {
+        "id": "ifarm/qwen4-35b-a3b",
+        "name": "ifarm/qwen4-35b-a3b (infer farm)",
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 0.048,
+          "output": 0.288
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "infer-flow7": {
+    "id": "infer-flow7",
+    "name": "Infer by Flow7",
+    "api": "https://infer.flow7.org/v1",
+    "api_key_url": "https://infer.flow7.org/docs",
+    "doc": "https://infer.flow7.org/docs",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "infer/claude-haiku-5-5:official": {
+        "id": "infer/claude-haiku-5-5:official",
+        "name": "infer/claude-haiku-5-5:official (Infer by Flow7)",
+        "cost": {
+          "input": 0.125,
+          "output": 0.625
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/claude-opus-5-5:low-cost": {
+        "id": "infer/claude-opus-5-5:low-cost",
+        "name": "infer/claude-opus-5-5:low-cost (Infer by Flow7)",
+        "cost": {
+          "input": 1.97,
+          "output": 9.81
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/deepseek-v4.1-flash:low-cost": {
+        "id": "infer/deepseek-v4.1-flash:low-cost",
+        "name": "infer/deepseek-v4.1-flash:low-cost (Infer by Flow7)",
+        "cost": {
+          "input": 0.21,
+          "output": 0.83
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/gemini-4-neon:low-cost": {
+        "id": "infer/gemini-4-neon:low-cost",
+        "name": "infer/gemini-4-neon:low-cost (Infer by Flow7)",
+        "cost": {
+          "input": 0.89,
+          "output": 4.42
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/gpt-6-luna:low-cost": {
+        "id": "infer/gpt-6-luna:low-cost",
+        "name": "infer/gpt-6-luna:low-cost (Infer by Flow7)",
+        "cost": {
+          "input": 0.03,
+          "output": 0.12
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/gpt-6.3-astra:low-cost": {
+        "id": "infer/gpt-6.3-astra:low-cost",
+        "name": "infer/gpt-6.3-astra:low-cost (Infer by Flow7)",
+        "cost": {
+          "input": 0.95,
+          "output": 3.54
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/gpt-image-2:stable": {
+        "id": "infer/gpt-image-2:stable",
+        "name": "infer/gpt-image-2:stable (Infer by Flow7)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "infer/kimi-k3.1-pro:low-cost": {
+        "id": "infer/kimi-k3.1-pro:low-cost",
+        "name": "infer/kimi-k3.1-pro:low-cost (Infer by Flow7)",
+        "cost": {
+          "input": 2.5,
+          "output": 13.06
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/kling-3.0:stable": {
+        "id": "infer/kling-3.0:stable",
+        "name": "infer/kling-3.0:stable (Infer by Flow7)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "infer/qwen4-max:official": {
+        "id": "infer/qwen4-max:official",
+        "name": "infer/qwen4-max:official (Infer by Flow7)",
+        "cost": {
+          "input": 1.78125,
+          "output": 5.34375
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "inferall": {
     "id": "inferall",
     "name": "InferAll",
@@ -213577,6 +214475,51 @@
       "anthropic/claude-sonnet-4-6": {
         "id": "anthropic/claude-sonnet-4-6",
         "name": "Claude Sonnet 4.6"
+      },
+      "inworld-tts-2": {
+        "id": "inworld-tts-2",
+        "name": "Realtime TTS-2 (Inworld)",
+        "free": true,
+        "free_conditions": "On-Demand plan $0/month includes evaluation allowance (up to 70 min TTS / 400 min STT).",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "inworld-tts-2-flash": {
+        "id": "inworld-tts-2-flash",
+        "name": "Realtime TTS-2 Flash (Inworld)",
+        "free": true,
+        "free_conditions": "On-Demand plan $0/month includes evaluation allowance (up to 70 min TTS / 400 min STT).",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "inworld/inworld-stt-1": {
+        "id": "inworld/inworld-stt-1",
+        "name": "Realtime STT-1 (Inworld)",
+        "free": true,
+        "free_conditions": "On-Demand plan $0/month includes evaluation allowance (up to 70 min TTS / 400 min STT).",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       }
     }
   },
@@ -263648,6 +264591,27 @@
             "text"
           ]
         }
+      },
+      "LongCat-2.6-Flash-Preview": {
+        "id": "LongCat-2.6-Flash-Preview",
+        "name": "LongCat-2.6-Flash-Preview",
+        "limit": {
+          "context": 1048576,
+          "output": 262144
+        },
+        "status": "beta",
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       }
     }
   },
@@ -287835,6 +288799,29 @@
           ]
         }
       },
+      "glm-5.2": {
+        "id": "glm-5.2",
+        "name": "glm-5.2 (Modelseed)",
+        "free": true,
+        "free_conditions": "Welcome bonus $0.20-$1.00 for new verified accounts, no card required (trial credit).",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 0.820727,
+          "output": 2.872546,
+          "cache_read": 0.205182
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "glm-5.3": {
         "id": "glm-5.3",
         "name": "glm-5.3 (Modelseed)",
@@ -288296,6 +289283,18 @@
         }
       }
     }
+  },
+  "moder8r": {
+    "id": "moder8r",
+    "name": "moder8r",
+    "api": "https://api.moder8r.app/v1/moderate/text",
+    "api_key_url": "https://moder8r.app/docs/rate-limits",
+    "doc": "https://moder8r.app/docs/rate-limits",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {}
   },
   "moderatehatespeech": {
     "id": "moderatehatespeech",
@@ -293846,6 +294845,88 @@
           ],
           "output": [
             "text"
+          ]
+        }
+      }
+    }
+  },
+  "mureka": {
+    "id": "mureka",
+    "name": "Mureka",
+    "api": "https://api.mureka.ai",
+    "api_key_url": "https://platform.mureka.ai/docs/en/quickstart.html",
+    "doc": "https://platform.mureka.ai/docs/en/quickstart.html",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "mureka-7.6": {
+        "id": "mureka-7.6",
+        "name": "Mureka V7.6 (Mureka)",
+        "type": "music",
+        "modalities": {
+          "input": [
+            "text",
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "mureka-8": {
+        "id": "mureka-8",
+        "name": "Mureka V8 (Mureka)",
+        "type": "music",
+        "modalities": {
+          "input": [
+            "text",
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "mureka-9": {
+        "id": "mureka-9",
+        "name": "Mureka V9 (Mureka)",
+        "type": "music",
+        "modalities": {
+          "input": [
+            "text",
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "mureka-9.5": {
+        "id": "mureka-9.5",
+        "name": "Mureka V9.5 (Mureka)",
+        "type": "music",
+        "modalities": {
+          "input": [
+            "text",
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "mureka-o2": {
+        "id": "mureka-o2",
+        "name": "Mureka O2 (Mureka)",
+        "type": "music",
+        "modalities": {
+          "input": [
+            "text",
+            "audio"
+          ],
+          "output": [
+            "audio"
           ]
         }
       }
@@ -319608,6 +320689,18 @@
     ],
     "models": {}
   },
+  "neomechanical": {
+    "id": "neomechanical",
+    "name": "Neomechanical",
+    "api": "https://api.neomechanical.com",
+    "api_key_url": "https://neomechanical.com/docs",
+    "doc": "https://neomechanical.com/docs",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {}
+  },
   "neon": {
     "id": "neon",
     "name": "Neon",
@@ -331352,67 +332445,6 @@
       "overlay"
     ],
     "models": {
-      "black-forest-labs/flux.1-dev": {
-        "id": "black-forest-labs/flux.1-dev",
-        "name": "FLUX.1-dev",
-        "limit": {},
-        "cost": {
-          "input": 0,
-          "output": 0
-        },
-        "type": "image",
-        "tool_call": false,
-        "reasoning": false,
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "image"
-          ]
-        }
-      },
-      "black-forest-labs/flux_1-kontext-dev": {
-        "id": "black-forest-labs/flux_1-kontext-dev",
-        "name": "FLUX.1-Kontext-dev",
-        "limit": {},
-        "cost": {
-          "input": 0,
-          "output": 0
-        },
-        "type": "image",
-        "tool_call": false,
-        "reasoning": false,
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "image"
-          ]
-        }
-      },
-      "black-forest-labs/flux_1-schnell": {
-        "id": "black-forest-labs/flux_1-schnell",
-        "name": "FLUX.1-schnell",
-        "limit": {},
-        "cost": {
-          "input": 0,
-          "output": 0
-        },
-        "type": "image",
-        "tool_call": false,
-        "reasoning": false,
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "image"
-          ]
-        }
-      },
       "black-forest-labs/flux_2-klein-4b": {
         "id": "black-forest-labs/flux_2-klein-4b",
         "name": "FLUX.2 Klein 4B",
@@ -333011,6 +334043,65 @@
           ]
         }
       },
+      "baai/bge-m3": {
+        "id": "baai/bge-m3",
+        "name": "baai/bge-m3 (OceanToken)",
+        "limit": {
+          "context": 8194
+        },
+        "cost": {
+          "input": 0.01,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "cohere/rerank-4-fast": {
+        "id": "cohere/rerank-4-fast",
+        "name": "cohere/rerank-4-fast (OceanToken)",
+        "type": "reranking",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "cohere/rerank-4-pro": {
+        "id": "cohere/rerank-4-pro",
+        "name": "cohere/rerank-4-pro (OceanToken)",
+        "type": "reranking",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "cohere/rerank-v3.5": {
+        "id": "cohere/rerank-v3.5",
+        "name": "cohere/rerank-v3.5 (OceanToken)",
+        "type": "reranking",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "deepseek/deepseek-v4-pro": {
         "id": "deepseek/deepseek-v4-pro",
         "name": "DeepSeek V4 Pro (OceanToken)",
@@ -333137,6 +334228,47 @@
           "input": 2.7,
           "output": 13.5
         },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "google/gemini-embedding-001": {
+        "id": "google/gemini-embedding-001",
+        "name": "google/gemini-embedding-001 (OceanToken)",
+        "limit": {
+          "context": 2048
+        },
+        "cost": {
+          "input": 0.15,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "google/gemini-embedding-2": {
+        "id": "google/gemini-embedding-2",
+        "name": "google/gemini-embedding-2 (OceanToken)",
+        "limit": {
+          "context": 8192
+        },
+        "cost": {
+          "input": 0.2,
+          "output": 0
+        },
+        "type": "embedding",
         "modalities": {
           "input": [
             "text",
@@ -333281,6 +334413,26 @@
           ]
         }
       },
+      "mistralai/codestral-embed-2505": {
+        "id": "mistralai/codestral-embed-2505",
+        "name": "mistralai/codestral-embed-2505 (OceanToken)",
+        "limit": {
+          "context": 8192
+        },
+        "cost": {
+          "input": 0.15,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "mistralai/ministral-14b-2512": {
         "id": "mistralai/ministral-14b-2512",
         "name": "mistralai/ministral-14b-2512 (OceanToken)",
@@ -333335,6 +334487,26 @@
           "input": [
             "text",
             "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "mistralai/mistral-embed-2312": {
+        "id": "mistralai/mistral-embed-2312",
+        "name": "mistralai/mistral-embed-2312 (OceanToken)",
+        "limit": {
+          "context": 8192
+        },
+        "cost": {
+          "input": 0.1,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
           ],
           "output": [
             "text"
@@ -333687,6 +334859,86 @@
           ]
         }
       },
+      "openai/text-embedding-3-large": {
+        "id": "openai/text-embedding-3-large",
+        "name": "openai/text-embedding-3-large (OceanToken)",
+        "limit": {
+          "context": 8191
+        },
+        "cost": {
+          "input": 0.117,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/text-embedding-3-small": {
+        "id": "openai/text-embedding-3-small",
+        "name": "openai/text-embedding-3-small (OceanToken)",
+        "limit": {
+          "context": 8191
+        },
+        "cost": {
+          "input": 0.018,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "perplexity/pplx-embed-v1-0.6b": {
+        "id": "perplexity/pplx-embed-v1-0.6b",
+        "name": "perplexity/pplx-embed-v1-0.6b (OceanToken)",
+        "limit": {
+          "context": 32000
+        },
+        "cost": {
+          "input": 0.004,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "perplexity/pplx-embed-v1-4b": {
+        "id": "perplexity/pplx-embed-v1-4b",
+        "name": "perplexity/pplx-embed-v1-4b (OceanToken)",
+        "limit": {
+          "context": 32000
+        },
+        "cost": {
+          "input": 0.03,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "qwen/qwen3-30b-a3b-instruct-2507": {
         "id": "qwen/qwen3-30b-a3b-instruct-2507",
         "name": "qwen/qwen3-30b-a3b-instruct-2507 (OceanToken)",
@@ -333721,6 +334973,63 @@
           "input": [
             "text",
             "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen/qwen3-embedding-4b": {
+        "id": "qwen/qwen3-embedding-4b",
+        "name": "qwen/qwen3-embedding-4b (OceanToken)",
+        "limit": {
+          "context": 32768
+        },
+        "cost": {
+          "input": 0.02,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen/qwen3-embedding-8b": {
+        "id": "qwen/qwen3-embedding-8b",
+        "name": "qwen/qwen3-embedding-8b (OceanToken)",
+        "limit": {
+          "context": 40960
+        },
+        "cost": {
+          "input": 0.01,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen/qwen3-reranker-8b": {
+        "id": "qwen/qwen3-reranker-8b",
+        "name": "qwen/qwen3-reranker-8b (OceanToken)",
+        "cost": {
+          "input": 0.2,
+          "output": 0
+        },
+        "type": "reranking",
+        "modalities": {
+          "input": [
+            "text"
           ],
           "output": [
             "text"
@@ -333954,6 +335263,46 @@
           ]
         }
       },
+      "thenlper/gte-base": {
+        "id": "thenlper/gte-base",
+        "name": "thenlper/gte-base (OceanToken)",
+        "limit": {
+          "context": 512
+        },
+        "cost": {
+          "input": 0.005,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "thenlper/gte-large": {
+        "id": "thenlper/gte-large",
+        "name": "thenlper/gte-large (OceanToken)",
+        "limit": {
+          "context": 512
+        },
+        "cost": {
+          "input": 0.01,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "tripo/h3.1": {
         "id": "tripo/h3.1",
         "name": "tripo/h3.1 (OceanToken)",
@@ -333994,6 +335343,120 @@
           "input": [
             "text",
             "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "voyageai/rerank-2.5": {
+        "id": "voyageai/rerank-2.5",
+        "name": "voyageai/rerank-2.5 (OceanToken)",
+        "cost": {
+          "input": 0.05,
+          "output": 0
+        },
+        "type": "reranking",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "voyageai/rerank-2.5-lite": {
+        "id": "voyageai/rerank-2.5-lite",
+        "name": "voyageai/rerank-2.5-lite (OceanToken)",
+        "cost": {
+          "input": 0.02,
+          "output": 0
+        },
+        "type": "reranking",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "voyageai/voyage-4": {
+        "id": "voyageai/voyage-4",
+        "name": "voyageai/voyage-4 (OceanToken)",
+        "limit": {
+          "context": 32000
+        },
+        "cost": {
+          "input": 0.06,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "voyageai/voyage-4-large": {
+        "id": "voyageai/voyage-4-large",
+        "name": "voyageai/voyage-4-large (OceanToken)",
+        "limit": {
+          "context": 32000
+        },
+        "cost": {
+          "input": 0.12,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "voyageai/voyage-4-lite": {
+        "id": "voyageai/voyage-4-lite",
+        "name": "voyageai/voyage-4-lite (OceanToken)",
+        "limit": {
+          "context": 32000
+        },
+        "cost": {
+          "input": 0.02,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "voyageai/voyage-code-4": {
+        "id": "voyageai/voyage-code-4",
+        "name": "voyageai/voyage-code-4 (OceanToken)",
+        "limit": {
+          "context": 32000
+        },
+        "cost": {
+          "input": 0.12,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
           ],
           "output": [
             "text"
@@ -339193,6 +340656,734 @@
       "claude-sonnet-5": {
         "id": "claude-sonnet-5",
         "name": "claude-sonnet-5"
+      }
+    }
+  },
+  "onomeo": {
+    "id": "onomeo",
+    "name": "onomeo",
+    "api": "https://onomeo.com/v1",
+    "api_key_url": "https://onomeo.com/docs",
+    "doc": "https://onomeo.com/docs",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "auto": {
+        "id": "auto",
+        "name": "auto (onomeo)",
+        "free": true,
+        "free_conditions": "Free models: 30 requests/5h per account (90 after top-up), no card required; shared pool.",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-fable-5.1": {
+        "id": "claude-fable-5.1",
+        "name": "claude-fable-5.1 (onomeo)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-fable-5.2": {
+        "id": "claude-fable-5.2",
+        "name": "claude-fable-5.2 (onomeo)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-haiku-5.5": {
+        "id": "claude-haiku-5.5",
+        "name": "claude-haiku-5.5 (onomeo)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-opus-5.5": {
+        "id": "claude-opus-5.5",
+        "name": "claude-opus-5.5 (onomeo)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-sonnet-5.5": {
+        "id": "claude-sonnet-5.5",
+        "name": "claude-sonnet-5.5 (onomeo)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-flash": {
+        "id": "deepseek-flash",
+        "name": "deepseek-flash (onomeo)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4-pro": {
+        "id": "deepseek-v4-pro",
+        "name": "deepseek-v4-pro (onomeo)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4.1-flash": {
+        "id": "deepseek-v4.1-flash",
+        "name": "deepseek-v4.1-flash (onomeo)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-3.8-flash": {
+        "id": "gemini-3.8-flash",
+        "name": "gemini-3.8-flash (onomeo)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-4-argon": {
+        "id": "gemini-4-argon",
+        "name": "gemini-4-argon (onomeo)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-4-carbon": {
+        "id": "gemini-4-carbon",
+        "name": "gemini-4-carbon (onomeo)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-4-hydrogen": {
+        "id": "gemini-4-hydrogen",
+        "name": "gemini-4-hydrogen (onomeo)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemma-4-31b": {
+        "id": "gemma-4-31b",
+        "name": "gemma-4-31b (onomeo)",
+        "free": true,
+        "free_conditions": "Free models: 30 requests/5h per account (90 after top-up), no card required; shared pool.",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-4.7-flash": {
+        "id": "glm-4.7-flash",
+        "name": "glm-4.7-flash (onomeo)",
+        "free": true,
+        "free_conditions": "Free models: 30 requests/5h per account (90 after top-up), no card required; shared pool.",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.2": {
+        "id": "glm-5.2",
+        "name": "glm-5.2 (onomeo)",
+        "free": true,
+        "free_conditions": "Free models: 30 requests/5h per account (90 after top-up), no card required; shared pool.",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.3": {
+        "id": "glm-5.3",
+        "name": "glm-5.3 (onomeo)",
+        "free": true,
+        "free_conditions": "Free models: 30 requests/5h per account (90 after top-up), no card required; shared pool.",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.3-flash": {
+        "id": "glm-5.3-flash",
+        "name": "glm-5.3-flash (onomeo)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5v-turbo": {
+        "id": "glm-5v-turbo",
+        "name": "glm-5v-turbo (onomeo)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.6-luna": {
+        "id": "gpt-5.6-luna",
+        "name": "gpt-5.6-luna (onomeo)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6-astra": {
+        "id": "gpt-6-astra",
+        "name": "gpt-6-astra (onomeo)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6-luna": {
+        "id": "gpt-6-luna",
+        "name": "gpt-6-luna (onomeo)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.1-sol": {
+        "id": "gpt-6.1-sol",
+        "name": "gpt-6.1-sol (onomeo)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.1-terra": {
+        "id": "gpt-6.1-terra",
+        "name": "gpt-6.1-terra (onomeo)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-image-2": {
+        "id": "gpt-image-2",
+        "name": "gpt-image-2 (onomeo)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "grok-4.20": {
+        "id": "grok-4.20",
+        "name": "grok-4.20 (onomeo)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "grok-4.7": {
+        "id": "grok-4.7",
+        "name": "grok-4.7 (onomeo)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "grok-build-0.1": {
+        "id": "grok-build-0.1",
+        "name": "grok-build-0.1 (onomeo)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "hy4-preview": {
+        "id": "hy4-preview",
+        "name": "hy4-preview (onomeo)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "kimi-k2.7-code": {
+        "id": "kimi-k2.7-code",
+        "name": "kimi-k2.7-code (onomeo)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "kimi-k3": {
+        "id": "kimi-k3",
+        "name": "kimi-k3 (onomeo)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "kimi-k3.1-pro": {
+        "id": "kimi-k3.1-pro",
+        "name": "kimi-k3.1-pro (onomeo)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "kling-3-0": {
+        "id": "kling-3-0",
+        "name": "kling-3-0 (onomeo)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "llama-4-scout": {
+        "id": "llama-4-scout",
+        "name": "llama-4-scout (onomeo)",
+        "free": true,
+        "free_conditions": "Free models: 30 requests/5h per account (90 after top-up), no card required; shared pool.",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "mimo-v2.6-flash": {
+        "id": "mimo-v2.6-flash",
+        "name": "mimo-v2.6-flash (onomeo)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "mimo-v2.6-pro": {
+        "id": "mimo-v2.6-pro",
+        "name": "mimo-v2.6-pro (onomeo)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "minimax-h3": {
+        "id": "minimax-h3",
+        "name": "minimax-h3 (onomeo)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "mistral-large-4": {
+        "id": "mistral-large-4",
+        "name": "mistral-large-4 (onomeo)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "mistral-medium-3-5": {
+        "id": "mistral-medium-3-5",
+        "name": "mistral-medium-3-5 (onomeo)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "mistral-small-2603": {
+        "id": "mistral-small-2603",
+        "name": "mistral-small-2603 (onomeo)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "mistral-small-3.1": {
+        "id": "mistral-small-3.1",
+        "name": "mistral-small-3.1 (onomeo)",
+        "free": true,
+        "free_conditions": "Free models: 30 requests/5h per account (90 after top-up), no card required; shared pool.",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "muse-spark-open": {
+        "id": "muse-spark-open",
+        "name": "muse-spark-open (onomeo)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "muse-wonder-1.0": {
+        "id": "muse-wonder-1.0",
+        "name": "muse-wonder-1.0 (onomeo)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "nano-banana-2.1": {
+        "id": "nano-banana-2.1",
+        "name": "nano-banana-2.1 (onomeo)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "nano-banana-pro": {
+        "id": "nano-banana-pro",
+        "name": "nano-banana-pro (onomeo)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "qwen3.8-2.4t-a95b": {
+        "id": "qwen3.8-2.4t-a95b",
+        "name": "qwen3.8-2.4t-a95b (onomeo)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3.8-27b": {
+        "id": "qwen3.8-27b",
+        "name": "qwen3.8-27b (onomeo)",
+        "free": true,
+        "free_conditions": "Free models: 30 requests/5h per account (90 after top-up), no card required; shared pool.",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3.8-flash": {
+        "id": "qwen3.8-flash",
+        "name": "qwen3.8-flash (onomeo)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3.8-max": {
+        "id": "qwen3.8-max",
+        "name": "qwen3.8-max (onomeo)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "seed-2-1-turbo": {
+        "id": "seed-2-1-turbo",
+        "name": "seed-2-1-turbo (onomeo)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "seedance-2-0": {
+        "id": "seedance-2-0",
+        "name": "seedance-2-0 (onomeo)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "veo-3-1-fast": {
+        "id": "veo-3-1-fast",
+        "name": "veo-3-1-fast (onomeo)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "wan3-video": {
+        "id": "wan3-video",
+        "name": "wan3-video (onomeo)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "video"
+          ]
+        }
       }
     }
   },
@@ -380433,15 +382624,105 @@
     "models": {
       "plamo-3.0-fin-beta": {
         "id": "plamo-3.0-fin-beta",
-        "name": "plamo-3.0-fin-beta"
+        "name": "plamo-3.0-fin-beta",
+        "free": true,
+        "free_conditions": "Token fee 0 JPY on all plans.",
+        "limit": {
+          "context": 256000
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       },
       "plamo-3.0-prime": {
         "id": "plamo-3.0-prime",
-        "name": "plamo-3.0-prime"
+        "name": "plamo-3.0-prime",
+        "free": true,
+        "free_conditions": "Free plan available (0 JPY, usage/rate limits; inputs/outputs used for training on Free plan).",
+        "limit": {
+          "context": 262144,
+          "output": 20480
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "plamo-3.0-translate": {
+        "id": "plamo-3.0-translate",
+        "name": "plamo-3.0-translate (PLaMo)",
+        "free": true,
+        "free_conditions": "Free plan available (0 JPY, usage/rate limits; inputs/outputs used for training on Free plan).",
+        "limit": {
+          "context": 32768
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "plamo-3.0-translate-trial": {
+        "id": "plamo-3.0-translate-trial",
+        "name": "plamo-3.0-translate-trial (PLaMo)",
+        "free": true,
+        "free_until": "2027-01-31",
+        "free_conditions": "Free on all plans until 2027-01-31.",
+        "limit": {
+          "context": 32768
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       },
       "plamo-3.1-prime": {
         "id": "plamo-3.1-prime",
-        "name": "plamo-3.1-prime"
+        "name": "plamo-3.1-prime",
+        "free": true,
+        "free_conditions": "Free plan available (0 JPY, usage/rate limits; inputs/outputs used for training on Free plan).",
+        "limit": {
+          "context": 262144,
+          "output": 20480
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "plamo-3.1-prime-deep-research": {
+        "id": "plamo-3.1-prime-deep-research",
+        "name": "plamo-3.1-prime-deep-research (PLaMo)",
+        "free": true,
+        "free_conditions": "Free plan available (0 JPY, usage/rate limits; inputs/outputs used for training on Free plan).",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       }
     }
   },
@@ -465493,27 +467774,6 @@
             "text"
           ]
         }
-      },
-      "step-5-preview": {
-        "id": "step-5-preview",
-        "name": "Step 5 Preview",
-        "limit": {
-          "context": 1000000,
-          "input": 1000000,
-          "output": 65536
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "video"
-          ],
-          "output": [
-            "text"
-          ]
-        }
       }
     }
   },
@@ -465606,27 +467866,6 @@
       "step-5": {
         "id": "step-5",
         "name": "Step 5",
-        "limit": {
-          "context": 1000000,
-          "input": 1000000,
-          "output": 65536
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "video"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "step-5-preview": {
-        "id": "step-5-preview",
-        "name": "Step 5 Preview",
         "limit": {
           "context": 1000000,
           "input": 1000000,
@@ -470112,7 +472351,6 @@
           "input": 192000,
           "output": 128000
         },
-        "status": "deprecated",
         "tool_call": true,
         "reasoning": true,
         "modalities": {
@@ -470137,7 +472375,6 @@
           "output": 0.598865,
           "cache_read": 0.037429
         },
-        "status": "deprecated",
         "tool_call": true,
         "reasoning": true,
         "modalities": {
@@ -470211,7 +472448,6 @@
           "output": 4.05353306,
           "cache_read": 0.19517011
         },
-        "status": "deprecated",
         "tool_call": true,
         "reasoning": true,
         "modalities": {
@@ -471369,7 +473605,6 @@
           "output": 0.528,
           "cache_read": 0.033
         },
-        "status": "deprecated",
         "tool_call": true,
         "reasoning": true,
         "modalities": {
@@ -471443,7 +473678,6 @@
           "output": 3.566,
           "cache_read": 0.145
         },
-        "status": "deprecated",
         "tool_call": true,
         "reasoning": true,
         "modalities": {
@@ -471469,7 +473703,6 @@
           "output": 4,
           "cache_read": 0.19
         },
-        "status": "deprecated",
         "tool_call": true,
         "reasoning": true,
         "modalities": {
@@ -471495,7 +473728,6 @@
           "output": 8,
           "cache_read": 0.38
         },
-        "status": "deprecated",
         "tool_call": true,
         "reasoning": true,
         "modalities": {
@@ -471818,7 +474050,6 @@
           "output": 2.7,
           "cache_read": 0.05
         },
-        "status": "deprecated",
         "tool_call": true,
         "reasoning": true,
         "modalities": {
@@ -510137,9 +512368,12 @@
     "id": "veryfi",
     "name": "Veryfi",
     "api": "https://api.veryfi.com/api/v8",
+    "api_key_url": "https://www.veryfi.com/pricing/",
+    "doc": "https://www.veryfi.com/pricing/",
     "sources": [
       "overlay"
     ],
+    "free": true,
     "models": {}
   },
   "vettly": {
@@ -513413,6 +515647,29 @@
         "id": "voyage-law-2",
         "name": "Voyage Law 2",
         "type": "embedding"
+      },
+      "voyage-multimodal-3": {
+        "id": "voyage-multimodal-3",
+        "name": "Voyage Multimodal 3",
+        "free": true,
+        "free_conditions": "First 200M text tokens and 150B image pixels free per account (one-time).",
+        "limit": {
+          "context": 32000
+        },
+        "cost": {
+          "input": 0.12,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       },
       "voyage-multimodal-3.5": {
         "id": "voyage-multimodal-3.5",

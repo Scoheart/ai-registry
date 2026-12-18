@@ -71377,6 +71377,151 @@
       }
     }
   },
+  "bladecp": {
+    "id": "bladecp",
+    "name": "BladeCP AI Models",
+    "api": "https://api.bladecp.com/api/v1/inference/v1",
+    "api_key_url": "https://bladecp.com/ai-models",
+    "doc": "https://bladecp.com/ai-models",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "deepseek-ai/DeepSeek-V4-Flash": {
+        "id": "deepseek-ai/DeepSeek-V4-Flash",
+        "name": "DeepSeek V4 Flash (BladeCP)",
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 0.09,
+          "output": 0.18
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-ai/DeepSeek-V4.1-Flash-1017": {
+        "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "name": "DeepSeek V4.1 Flash 1017 (BladeCP)",
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 0.08,
+          "output": 0.48
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek/deepseek-v4.1-flash-1214": {
+        "id": "deepseek/deepseek-v4.1-flash-1214",
+        "name": "DeepSeek V4.1 Flash 1214 (BladeCP)",
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 0.27,
+          "output": 0.67
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "meta/muse-ember-1.1": {
+        "id": "meta/muse-ember-1.1",
+        "name": "Muse Ember 1.1 (BladeCP)",
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 0.09,
+          "output": 0.47
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "meta/muse-spark-1.1": {
+        "id": "meta/muse-spark-1.1",
+        "name": "Muse Spark 1.1 (BladeCP)",
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 1.68,
+          "output": 5.71
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "sakana/fugu-max": {
+        "id": "sakana/fugu-max",
+        "name": "Fugu Max (BladeCP)",
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 2.69,
+          "output": 8.06
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "tencent/hy4-flash": {
+        "id": "tencent/hy4-flash",
+        "name": "Hy4 Flash (BladeCP)",
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 0.07,
+          "output": 0.27
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "bland": {
     "id": "bland",
     "name": "Bland AI",
@@ -344817,6 +344962,33 @@
       }
     }
   },
+  "orchard": {
+    "id": "orchard",
+    "name": "Orchard",
+    "api": "https://api.orchardrun.com/v1",
+    "api_key_url": "https://orchardrun.com/docs",
+    "doc": "https://orchardrun.com/docs",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "orchard-stt-v1": {
+        "id": "orchard-stt-v1",
+        "name": "Orchard STT v1",
+        "free": true,
+        "free_conditions": "Free plan: 500 minutes/month (STT/TTS shared balance), no card required, 1 concurrency.",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "orq": {
     "id": "orq",
     "name": "Orq.ai",
@@ -346960,6 +347132,55 @@
       "zai-org/GLM-5.3-Flash": {
         "id": "zai-org/GLM-5.3-Flash",
         "name": "zai-org/GLM-5.3-Flash"
+      }
+    }
+  },
+  "pemius": {
+    "id": "pemius",
+    "name": "Pemius",
+    "api": "https://api.pemius.ru/v1",
+    "api_key_url": "https://pemius.com/en/blog/api-gpt-bez-vpn",
+    "doc": "https://pemius.com/en/blog/api-gpt-bez-vpn",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "gpt-4o": {
+        "id": "gpt-4o",
+        "name": "GPT-4o (Pemius)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-4o-mini": {
+        "id": "gpt-4o-mini",
+        "name": "GPT-4o Mini (Pemius)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "text-embedding-3-small": {
+        "id": "text-embedding-3-small",
+        "name": "Text Embedding 3 Small (Pemius)",
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "embedding"
+          ]
+        }
       }
     }
   },
@@ -408181,6 +408402,44 @@
       }
     }
   },
+  "shihab-voice": {
+    "id": "shihab-voice",
+    "name": "Shihab Voice",
+    "api": "https://api.shihab.co.uk/v1",
+    "api_key_url": "https://voice.shihab.co.uk/docs/pricing",
+    "doc": "https://voice.shihab.co.uk/docs/pricing",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "shihab-asr-v1": {
+        "id": "shihab-asr-v1",
+        "name": "Shihab ASR v1",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "shihab-tts-v1": {
+        "id": "shihab-tts-v1",
+        "name": "Shihab TTS v1",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      }
+    }
+  },
   "shisa": {
     "id": "shisa",
     "name": "Shisa AI",
@@ -440020,6 +440279,31 @@
         "id": "sync-3",
         "name": "Sync 3",
         "type": "video"
+      }
+    }
+  },
+  "synthcue": {
+    "id": "synthcue",
+    "name": "SynthCue",
+    "api": "https://api.synthcue.com/v1",
+    "api_key_url": "https://synthcue.com/guides/best-tts-api-for-developers",
+    "doc": "https://synthcue.com/guides/best-tts-api-for-developers",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "synthcue-v1": {
+        "id": "synthcue-v1",
+        "name": "SynthCue v1",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
       }
     }
   },

@@ -86653,6 +86653,57 @@
       }
     }
   },
+  "colossyan": {
+    "id": "colossyan",
+    "name": "Colossyan",
+    "api": "https://app.colossyan.com/api/v1",
+    "api_key_url": "https://docs.colossyan.com/",
+    "doc": "https://docs.colossyan.com/",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "legacy": {
+        "id": "legacy",
+        "name": "Colossyan Legacy",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "neo": {
+        "id": "neo",
+        "name": "Colossyan NEO",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "neo2": {
+        "id": "neo2",
+        "name": "Colossyan NEO2",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      }
+    }
+  },
   "cometapi": {
     "id": "cometapi",
     "name": "cometapi.com",
@@ -188158,6 +188209,23 @@
           ]
         }
       },
+      "muse-video-2": {
+        "id": "muse-video-2",
+        "name": "Muse Video 2 (Ideogram)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "video",
+            "audio"
+          ]
+        }
+      },
       "seed3d-3": {
         "id": "seed3d-3",
         "name": "Seed3D 3.0 (Ideogram 3D)",
@@ -221188,6 +221256,41 @@
       "seedream-5-5": {
         "id": "seedream-5-5",
         "name": "Seedream 5.5"
+      }
+    }
+  },
+  "levanto": {
+    "id": "levanto",
+    "name": "Levanto",
+    "api": "https://api.levanto.ai/v1",
+    "api_key_url": "https://docs.levanto.ai/openai-decisions",
+    "doc": "https://docs.levanto.ai/openai-decisions",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "levanto-sage-2": {
+        "id": "levanto-sage-2",
+        "name": "Levanto Sage 2",
+        "free": true,
+        "free_conditions": "Free plan includes $0.20 usage per month (about 2M input tokens), no rollover; card requirement not published.",
+        "limit": {
+          "context": 32768
+        },
+        "cost": {
+          "input": 0.1,
+          "output": 1
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       }
     }
   },
@@ -341109,6 +341212,31 @@
       }
     }
   },
+  "otari": {
+    "id": "otari",
+    "name": "Otari by Mozilla AI",
+    "api": "https://api.otari.ai/api/v1",
+    "api_key_url": "https://github.com/mozilla-ai/otari",
+    "doc": "https://github.com/mozilla-ai/otari",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "moonshotai/kimi-k2.6": {
+        "id": "moonshotai/kimi-k2.6",
+        "name": "Kimi K2.6 (Otari)",
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "outerlabs": {
     "id": "outerlabs",
     "name": "Outer Labs",
@@ -376279,7 +376407,80 @@
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "localization": {
+        "id": "localization",
+        "name": "Reverie Localization (Translation)",
+        "free": true,
+        "free_conditions": "Free tier (1 year): translation 10,000 characters; concurrency 5.",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "ocr": {
+        "id": "ocr",
+        "name": "Reverie OCR",
+        "free": true,
+        "free_conditions": "Free tier (1 year) with concurrency 5; OCR quota not separately published.",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "stt_file": {
+        "id": "stt_file",
+        "name": "Reverie STT File",
+        "free": true,
+        "free_conditions": "Free tier (1 year): STT file 5 hours and STT streaming 5 hours; concurrency 5.",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "transliteration": {
+        "id": "transliteration",
+        "name": "Reverie Transliteration",
+        "free": true,
+        "free_conditions": "Free tier (1 year): transliteration 10,000 characters; concurrency 5.",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "tts": {
+        "id": "tts",
+        "name": "Reverie TTS",
+        "free": true,
+        "free_conditions": "Free tier (1 year): TTS 10,000 characters; concurrency 5.",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      }
+    }
   },
   "rime": {
     "id": "rime",
@@ -386697,6 +386898,26 @@
         "id": "runware:101@1",
         "name": "FLUX.1 [dev]",
         "type": "image"
+      },
+      "typesafe:jev@1.16": {
+        "id": "typesafe:jev@1.16",
+        "name": "Jev 1.16 (Runware)",
+        "limit": {
+          "context": 262144
+        },
+        "cost": {
+          "input": 0.042,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       }
     }
   },
@@ -424738,6 +424959,162 @@
       "deepseek-chat": {
         "id": "deepseek-chat",
         "name": "deepseek-chat"
+      }
+    }
+  },
+  "snapedit": {
+    "id": "snapedit",
+    "name": "Snapedit API",
+    "api": "https://api.snapedit.app",
+    "api_key_url": "https://developer.snapedit.app/docs/quickstart",
+    "doc": "https://developer.snapedit.app/docs/quickstart",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "enhance-upscale-image": {
+        "id": "enhance-upscale-image",
+        "name": "Snapedit Enhance Upscale Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "enhance-upscale-image-pro": {
+        "id": "enhance-upscale-image-pro",
+        "name": "Snapedit Enhance Upscale Image Pro",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "expand-image-outpaint": {
+        "id": "expand-image-outpaint",
+        "name": "Snapedit Expand Image Outpaint",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "generate-background": {
+        "id": "generate-background",
+        "name": "Snapedit Generate Background",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "remove-background": {
+        "id": "remove-background",
+        "name": "Snapedit Remove Background",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "remove-background-graphic": {
+        "id": "remove-background-graphic",
+        "name": "Snapedit Remove Background Graphic",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "remove-background-video": {
+        "id": "remove-background-video",
+        "name": "Snapedit Remove Background Video",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "video"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "remove-object-gan": {
+        "id": "remove-object-gan",
+        "name": "Snapedit Remove Object GAN",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "remove-object-qwen": {
+        "id": "remove-object-qwen",
+        "name": "Snapedit Remove Object Qwen",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "remove-object-sd": {
+        "id": "remove-object-sd",
+        "name": "Snapedit Remove Object SD",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "remove-text": {
+        "id": "remove-text",
+        "name": "Snapedit Remove Text",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
       }
     }
   },

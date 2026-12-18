@@ -33106,6 +33106,31 @@
       }
     }
   },
+  "aixplain": {
+    "id": "aixplain",
+    "name": "aiXplain",
+    "api": "https://models.aixplain.com/api/v1",
+    "api_key_url": "https://www.aixplain.com/support/articles/call-athena-from-your-own-apps",
+    "doc": "https://www.aixplain.com/support/articles/call-athena-from-your-own-apps",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "aixplain/llm-router/aixplain": {
+        "id": "aixplain/llm-router/aixplain",
+        "name": "Athena LLM Router",
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "aixrouter": {
     "id": "aixrouter",
     "name": "AIXRouter",
@@ -57048,10 +57073,51 @@
       "overlay"
     ],
     "models": {
+      "cohere-embed-v5-fast": {
+        "id": "cohere-embed-v5-fast",
+        "name": "Cohere Embed v5 Fast",
+        "limit": {
+          "context": 131072
+        },
+        "cost": {
+          "input": 0.08,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "cohere-embed-v5-pro": {
         "id": "cohere-embed-v5-pro",
         "name": "Cohere Embed v5 Pro",
         "type": "embedding"
+      },
+      "cohere-rerank-v5-fast": {
+        "id": "cohere-rerank-v5-fast",
+        "name": "Cohere Rerank v5 Fast",
+        "limit": {
+          "context": 32768
+        },
+        "cost": {
+          "input": 0.02,
+          "output": 0
+        },
+        "type": "reranking",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       },
       "cohere-rerank-v5-pro": {
         "id": "cohere-rerank-v5-pro",
@@ -70566,6 +70632,123 @@
       "openai/gpt-6-astra:free": {
         "id": "openai/gpt-6-astra:free",
         "name": "GPT-6 Astra (Free)"
+      }
+    }
+  },
+  "blixild": {
+    "id": "blixild",
+    "name": "Blixild AI",
+    "api": "https://api.blixild.com/v1",
+    "api_key_url": "https://blixild.com/eu-llm-api-blixild-ai-beta.html",
+    "doc": "https://blixild.com/eu-llm-api-blixild-ai-beta.html",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "arete-27b": {
+        "id": "arete-27b",
+        "name": "Arete 27B",
+        "cost": {
+          "input": 0.1,
+          "output": 1.5
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "basal-2.0-4.5b": {
+        "id": "basal-2.0-4.5b",
+        "name": "Basal 2.0 4.5B",
+        "cost": {
+          "input": 0.1,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "basal-2.0-mini": {
+        "id": "basal-2.0-mini",
+        "name": "Basal 2.0 Mini",
+        "cost": {
+          "input": 0.05,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "bielik-11b-v3.2": {
+        "id": "bielik-11b-v3.2",
+        "name": "Bielik 11B v3.2",
+        "limit": {
+          "context": 32768
+        },
+        "cost": {
+          "input": 0.2,
+          "output": 0.5
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "bielik-11b-v3.2-decisions": {
+        "id": "bielik-11b-v3.2-decisions",
+        "name": "Bielik 11B v3.2 Decisions",
+        "cost": {
+          "input": 0.2,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3.8-27b": {
+        "id": "qwen3.8-27b",
+        "name": "Qwen3.8 27B (Blixild)",
+        "cost": {
+          "input": 0.2,
+          "output": 1.5
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       }
     }
   },
@@ -176807,6 +176990,21 @@
         "id": "default",
         "name": "Gradium TTS Default",
         "type": "speech"
+      },
+      "full-duplex-tts": {
+        "id": "full-duplex-tts",
+        "name": "Gradium Full-Duplex TTS",
+        "free": true,
+        "free_conditions": "0 credits on all plans including Free until 2026-12-31; from 2027-01-01, 1 credit per character per speaker.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
       },
       "s2s-translate": {
         "id": "s2s-translate",
@@ -303904,6 +304102,71 @@
     ],
     "models": {}
   },
+  "nunchux": {
+    "id": "nunchux",
+    "name": "Nunchux",
+    "api": "https://api.nunchux.com",
+    "api_key_url": "https://docs.nunchux.ai/nunchux-optimized/overview",
+    "doc": "https://docs.nunchux.ai/nunchux-optimized/overview",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "nunchux-flux.2-klein-4b": {
+        "id": "nunchux-flux.2-klein-4b",
+        "name": "FLUX.2 Klein 4B (Nunchux)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "nunchux-flux.3-image-klein": {
+        "id": "nunchux-flux.3-image-klein",
+        "name": "FLUX 3 Image Klein (Nunchux)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "nunchux-ltx-2.5-video": {
+        "id": "nunchux-ltx-2.5-video",
+        "name": "LTX 2.5 Video (Nunchux)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "nunchux-qwen-image-2.1": {
+        "id": "nunchux-qwen-image-2.1",
+        "name": "Qwen Image 2.1 (Nunchux)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      }
+    }
+  },
   "nusagate": {
     "id": "nusagate",
     "name": "NusaGate",
@@ -357717,10 +357980,111 @@
         "name": "P-Image-Try-On",
         "type": "image"
       },
+      "p-image-upscale": {
+        "id": "p-image-upscale",
+        "name": "P-Image-Upscale",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
       "p-video": {
         "id": "p-video",
         "name": "P-Video",
         "type": "video"
+      },
+      "p-video-2": {
+        "id": "p-video-2",
+        "name": "P-Video-2",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "p-video-2-pro": {
+        "id": "p-video-2-pro",
+        "name": "P-Video-2-Pro",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "p-video-2-pro-avatar": {
+        "id": "p-video-2-pro-avatar",
+        "name": "P-Video-2-Pro Avatar",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "text",
+            "audio"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "p-video-2-pro-lipsync": {
+        "id": "p-video-2-pro-lipsync",
+        "name": "P-Video-2-Pro Lipsync",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "video",
+            "audio"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "p-video-2-pro-reference": {
+        "id": "p-video-2-pro-reference",
+        "name": "P-Video-2-Pro Reference",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "p-video-2-pro-replace": {
+        "id": "p-video-2-pro-replace",
+        "name": "P-Video-2-Pro Replace",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "video",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
       }
     }
   },
@@ -364831,6 +365195,34 @@
         "id": "black-forest-labs/flux-schnell",
         "name": "FLUX.1 [schnell]",
         "type": "image"
+      },
+      "kwaivgi/kling-v4.5-preview": {
+        "id": "kwaivgi/kling-v4.5-preview",
+        "name": "Kling 4.5 Preview",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "pixverse/pixverse-v7": {
+        "id": "pixverse/pixverse-v7",
+        "name": "PixVerse V7",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
       }
     }
   },

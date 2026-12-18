@@ -79093,6 +79093,70 @@
       }
     }
   },
+  "clipdrop": {
+    "id": "clipdrop",
+    "name": "Clipdrop",
+    "api": "https://clipdrop-api.co",
+    "api_key_url": "https://clipdrop.co/apis",
+    "doc": "https://clipdrop.co/apis",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "cleanup": {
+        "id": "cleanup",
+        "name": "Cleanup (Clipdrop)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "image-upscaling": {
+        "id": "image-upscaling",
+        "name": "Image Upscaling (Clipdrop)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "remove-background": {
+        "id": "remove-background",
+        "name": "Remove Background (Clipdrop)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "text-to-image": {
+        "id": "text-to-image",
+        "name": "Text to Image (Clipdrop)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      }
+    }
+  },
   "clod": {
     "id": "clod",
     "name": "CLōD",
@@ -86442,6 +86506,63 @@
           ],
           "output": [
             "image"
+          ]
+        }
+      }
+    }
+  },
+  "cloudmersive": {
+    "id": "cloudmersive",
+    "name": "Cloudmersive",
+    "api": "https://api.cloudmersive.com",
+    "api_key_url": "https://api.cloudmersive.com/docs/ocr.asp",
+    "doc": "https://api.cloudmersive.com/docs/ocr.asp",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "ocr-image-advanced": {
+        "id": "ocr-image-advanced",
+        "name": "OCR Image Advanced (Cloudmersive)",
+        "free": true,
+        "free_conditions": "Free tier offers 600 API calls per month with no expiry; using the OCR endpoint on the free tier requires a credit card on file.",
+        "type": "extraction",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "ocr-image-basic": {
+        "id": "ocr-image-basic",
+        "name": "OCR Image Basic (Cloudmersive)",
+        "free": true,
+        "free_conditions": "Free tier offers 600 API calls per month with no expiry; using the OCR endpoint on the free tier requires a credit card on file.",
+        "type": "extraction",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "ocr-image-normal": {
+        "id": "ocr-image-normal",
+        "name": "OCR Image Normal (Cloudmersive)",
+        "free": true,
+        "free_conditions": "Free tier offers 600 API calls per month with no expiry; using the OCR endpoint on the free tier requires a credit card on file.",
+        "type": "extraction",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
           ]
         }
       }
@@ -105502,6 +105623,167 @@
             "text",
             "image",
             "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "contactboxtools": {
+    "id": "contactboxtools",
+    "name": "ContactBoxTools",
+    "api": "https://api.contactboxtools.me/v1",
+    "api_key_url": "https://api.contactboxtools.me/pricing",
+    "doc": "https://api.contactboxtools.me/pricing",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "claude-opus-5-5": {
+        "id": "claude-opus-5-5",
+        "name": "Claude Opus 5.5 (ContactBoxTools)",
+        "free": true,
+        "free_conditions": "New accounts receive $6 in prepaid credits (127 credits) with no credit card required; credits never expire. 1 credit buys $1 of family-rate usage.",
+        "cost": {
+          "input": 0.752,
+          "output": 3.76
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-sonnet-5": {
+        "id": "claude-sonnet-5",
+        "name": "Claude Sonnet 5 (ContactBoxTools)",
+        "free": true,
+        "free_conditions": "New accounts receive $6 in prepaid credits (127 credits) with no credit card required; credits never expire. 1 credit buys $1 of family-rate usage.",
+        "cost": {
+          "input": 0.376,
+          "output": 1.88
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4-flash": {
+        "id": "deepseek-v4-flash",
+        "name": "DeepSeek V4 Flash (ContactBoxTools)",
+        "free": true,
+        "free_conditions": "New accounts receive $6 in prepaid credits (127 credits) with no credit card required; credits never expire. 1 credit buys $1 of family-rate usage.",
+        "cost": {
+          "input": 0.067,
+          "output": 0.268
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4-pro": {
+        "id": "deepseek-v4-pro",
+        "name": "DeepSeek V4 Pro (ContactBoxTools)",
+        "free": true,
+        "free_conditions": "New accounts receive $6 in prepaid credits (127 credits) with no credit card required; credits never expire. 1 credit buys $1 of family-rate usage.",
+        "cost": {
+          "input": 0.295,
+          "output": 0.884
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.6-luna": {
+        "id": "gpt-5.6-luna",
+        "name": "GPT-5.6 Luna (ContactBoxTools)",
+        "free": true,
+        "free_conditions": "New accounts receive $6 in prepaid credits (127 credits) with no credit card required; credits never expire. 1 credit buys $1 of family-rate usage.",
+        "cost": {
+          "input": 0.0094,
+          "output": 0.0564
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.1-sol": {
+        "id": "gpt-6.1-sol",
+        "name": "GPT-6.1 Sol (ContactBoxTools)",
+        "free": true,
+        "free_conditions": "New accounts receive $6 in prepaid credits (127 credits) with no credit card required; credits never expire. 1 credit buys $1 of family-rate usage.",
+        "cost": {
+          "input": 0.094,
+          "output": 0.47
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.2-astra": {
+        "id": "gpt-6.2-astra",
+        "name": "GPT-6.2 Astra (ContactBoxTools)",
+        "free": true,
+        "free_conditions": "New accounts receive $6 in prepaid credits (127 credits) with no credit card required; credits never expire. 1 credit buys $1 of family-rate usage.",
+        "cost": {
+          "input": 0.376,
+          "output": 1.88
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "minimax-m3": {
+        "id": "minimax-m3",
+        "name": "MiniMax M3 (ContactBoxTools)",
+        "free": true,
+        "free_conditions": "New accounts receive $6 in prepaid credits (127 credits) with no credit card required; credits never expire. 1 credit buys $1 of family-rate usage.",
+        "cost": {
+          "input": 0.099,
+          "output": 0.395
+        },
+        "modalities": {
+          "input": [
+            "text"
           ],
           "output": [
             "text"
@@ -193450,6 +193732,50 @@
       }
     }
   },
+  "iloveapi": {
+    "id": "iloveapi",
+    "name": "iLoveAPI",
+    "api": "https://api.ilovepdf.com/v1",
+    "api_key_url": "https://www.iloveapi.com/docs/pdf-guides/ocr-pdf-api",
+    "doc": "https://www.iloveapi.com/docs/pdf-guides/ocr-pdf-api",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "pdfocr-advanced": {
+        "id": "pdfocr-advanced",
+        "name": "PDF OCR Advanced AI (iLoveAPI)",
+        "free": true,
+        "free_conditions": "Every account gets 2,500 free credits per month with no credit card required; advanced AI OCR costs 20 credits per page.",
+        "type": "extraction",
+        "modalities": {
+          "input": [
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "pdfocr-standard": {
+        "id": "pdfocr-standard",
+        "name": "PDF OCR Standard (iLoveAPI)",
+        "free": true,
+        "free_conditions": "Every account gets 2,500 free credits per month with no credit card required; standard OCR costs 5 credits per page.",
+        "type": "extraction",
+        "modalities": {
+          "input": [
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "imagga": {
     "id": "imagga",
     "name": "Imagga",
@@ -226234,6 +226560,44 @@
       }
     }
   },
+  "langsmith-gateway": {
+    "id": "langsmith-gateway",
+    "name": "LangSmith LLM Gateway",
+    "api": "https://gateway.smith.langchain.com/v1",
+    "api_key_url": "https://docs.langchain.com/langsmith/llm-gateway-api-formats",
+    "doc": "https://docs.langchain.com/langsmith/llm-gateway-api-formats",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "moonshotai/kimi-k2.6": {
+        "id": "moonshotai/kimi-k2.6",
+        "name": "Kimi K2.6 (LangSmith Gateway)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "moonshotai/kimi-k3": {
+        "id": "moonshotai/kimi-k3",
+        "name": "Kimi K3 (LangSmith Gateway)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "languageio": {
     "id": "languageio",
     "name": "Language IO",
@@ -226682,11 +227046,57 @@
   "lelapa": {
     "id": "lelapa",
     "name": "Lelapa AI",
-    "api": "https://api.lelapa.ai/v1/transcribe/sync",
+    "api": "https://api.lelapa.ai/v1",
+    "api_key_url": "https://docs.lelapa.ai/transcribe/sync",
+    "doc": "https://docs.lelapa.ai/transcribe/sync",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "transcribe-sync": {
+        "id": "transcribe-sync",
+        "name": "Vulavula Transcribe Sync (Lelapa AI)",
+        "free": true,
+        "free_conditions": "Free plan includes 100 API calls per month with no credit card required (60 requests/minute); new API keys are issued by the team on request.",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "translate": {
+        "id": "translate",
+        "name": "Vulavula Translate (Lelapa AI)",
+        "free": true,
+        "free_conditions": "Free plan includes 100 API calls per month with no credit card required (60 requests/minute); new API keys are issued by the team on request.",
+        "type": "translation",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "vulavula-live": {
+        "id": "vulavula-live",
+        "name": "Vulavula Live Realtime Transcription (Lelapa AI)",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   },
   "lemonfox": {
     "id": "lemonfox",
@@ -312632,6 +313042,72 @@
       "Hermes-4.3-36B": {
         "id": "Hermes-4.3-36B",
         "name": "Hermes 4.3 36B"
+      },
+      "mistralai/mistral-5-flash": {
+        "id": "mistralai/mistral-5-flash",
+        "name": "Mistral 5 Flash (Nous Portal)",
+        "cost": {
+          "input": 0.08,
+          "output": 0.24
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "mistralai/mistral-5-nano": {
+        "id": "mistralai/mistral-5-nano",
+        "name": "Mistral 5 Nano (Nous Portal)",
+        "cost": {
+          "input": 0.04,
+          "output": 0.12
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "upstage/solar-mini-4-5": {
+        "id": "upstage/solar-mini-4-5",
+        "name": "Solar Mini 4.5 (Nous Portal)",
+        "cost": {
+          "input": 0.03,
+          "output": 0.12
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "upstage/solar-mini-4-5:free": {
+        "id": "upstage/solar-mini-4-5:free",
+        "name": "Solar Mini 4.5 (free) (Nous Portal)",
+        "free": true,
+        "free_conditions": "Free on Nous Portal/Hermes until 2027-01-06 UTC per Upstage; the paid route is discounted 70% over the same period.",
+        "cost": {
+          "input": 0,
+          "output": 0
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       }
     }
   },
@@ -439545,11 +440021,44 @@
   "spitch": {
     "id": "spitch",
     "name": "Spitch",
-    "api": "https://api.spitch.app",
+    "api": "https://api.spitch.app/v1",
+    "api_key_url": "https://developers.spitch.app/docs/features/transcription",
+    "doc": "https://developers.spitch.app/docs/features/transcription",
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "speech": {
+        "id": "speech",
+        "name": "Spitch Speech (TTS)",
+        "free": true,
+        "free_conditions": "New accounts receive a one-time $1 API credit; Tier 1 allows 180 seconds of speech synthesis per minute.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "transcriptions": {
+        "id": "transcriptions",
+        "name": "Spitch Transcription",
+        "free": true,
+        "free_conditions": "New accounts receive a one-time $1 API credit; Tier 1 allows 180 seconds of transcription per minute.",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   },
   "squarecloud": {
     "id": "squarecloud",
@@ -479861,6 +480370,21 @@
           ]
         }
       },
+      "fish-audio/s3-pro": {
+        "id": "fish-audio/s3-pro",
+        "name": "Fish Audio S3 Pro (Vercel AI Gateway)",
+        "free": true,
+        "free_conditions": "Free on Vercel AI Gateway as a launch offer until 2026-12-31.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
       "fish-audio/transcribe-1": {
         "id": "fish-audio/transcribe-1",
         "name": "Transcribe-1",
@@ -479869,6 +480393,21 @@
         "status": "deprecated",
         "tool_call": false,
         "reasoning": false,
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "fish-audio/transcribe-2-pro": {
+        "id": "fish-audio/transcribe-2-pro",
+        "name": "Fish Audio Transcribe 2 Pro (Vercel AI Gateway)",
+        "free": true,
+        "free_conditions": "Free on Vercel AI Gateway as a launch offer until 2026-12-31.",
+        "type": "transcription",
         "modalities": {
           "input": [
             "audio"
@@ -480627,6 +481166,40 @@
             "text"
           ],
           "output": [
+            "text"
+          ]
+        }
+      },
+      "google/gemini-live-1": {
+        "id": "google/gemini-live-1",
+        "name": "Gemini Live 1 (Vercel AI Gateway)",
+        "cost": {
+          "input": 0.75,
+          "output": 4.5,
+          "cache_read": 0.04
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "audio",
+            "video"
+          ],
+          "output": [
+            "audio",
+            "text"
+          ]
+        }
+      },
+      "google/gemini-live-duplex-1": {
+        "id": "google/gemini-live-duplex-1",
+        "name": "Gemini Live Duplex 1 (Vercel AI Gateway)",
+        "modalities": {
+          "input": [
+            "audio",
+            "video"
+          ],
+          "output": [
+            "audio",
             "text"
           ]
         }
@@ -481698,6 +482271,34 @@
           ]
         }
       },
+      "meta/muse-image-2.0": {
+        "id": "meta/muse-image-2.0",
+        "name": "Muse Image 2.0 (Vercel AI Gateway)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "meta/muse-realtime-voice-1.0": {
+        "id": "meta/muse-realtime-voice-1.0",
+        "name": "Muse Realtime Voice 1.0 (Vercel AI Gateway)",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "audio",
+            "text"
+          ]
+        }
+      },
       "meta/muse-spark-1.1": {
         "id": "meta/muse-spark-1.1",
         "name": "Muse Spark 1.1",
@@ -481794,6 +482395,22 @@
           ],
           "output": [
             "text"
+          ]
+        }
+      },
+      "meta/muse-video-2.0": {
+        "id": "meta/muse-video-2.0",
+        "name": "Muse Video 2.0 (Vercel AI Gateway)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "video"
           ]
         }
       },

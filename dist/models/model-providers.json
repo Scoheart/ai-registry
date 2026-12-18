@@ -55920,6 +55920,33 @@
     ],
     "models": {}
   },
+  "apyhub": {
+    "id": "apyhub",
+    "name": "ApyHub",
+    "api": "https://api.eu.apyhub.com",
+    "api_key_url": "https://apyhub.com/apyhub/service/extract-text-from-image",
+    "doc": "https://apyhub.com/apyhub/service/extract-text-from-image",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "extract-text-from-image": {
+        "id": "extract-text-from-image",
+        "name": "Extract Text from Image (ApyHub)",
+        "free": true,
+        "free_conditions": "Starter: 3,000 atoms/month free, no card.",
+        "type": "ocr",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "aqua": {
     "id": "aqua",
     "name": "Aqua Voice",
@@ -120023,6 +120050,52 @@
       }
     }
   },
+  "diffio": {
+    "id": "diffio",
+    "name": "Diffio",
+    "api": "https://api.diffio.ai/v2",
+    "api_key_url": "https://diffio.ai/docs/llms-full.txt",
+    "doc": "https://diffio.ai/docs/llms-full.txt",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "diffio-4.7-flash": {
+        "id": "diffio-4.7-flash",
+        "name": "Diffio 4.7 Flash",
+        "free": true,
+        "free_conditions": "$5 one-time credit for new API accounts, no card.",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "audio",
+            "video"
+          ],
+          "output": [
+            "audio",
+            "video",
+            "text"
+          ]
+        }
+      },
+      "diffio-4.7-pro": {
+        "id": "diffio-4.7-pro",
+        "name": "Diffio 4.7 Pro",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "audio",
+            "video"
+          ],
+          "output": [
+            "audio",
+            "video",
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "digitalocean": {
     "id": "digitalocean",
     "name": "DigitalOcean",
@@ -132667,6 +132740,30 @@
           ],
           "output": [
             "video"
+          ]
+        }
+      }
+    }
+  },
+  "embellify": {
+    "id": "embellify",
+    "name": "Embellify",
+    "api": "https://app.embellify.com/api/v1",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "generations": {
+        "id": "generations",
+        "name": "Generations (Embellify)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
           ]
         }
       }
@@ -226515,6 +226612,138 @@
       }
     }
   },
+  "kuaiapi": {
+    "id": "kuaiapi",
+    "name": "KuaiAPI",
+    "api": "https://kuaiapi.net/v1",
+    "api_key_url": "https://kuaiapi.net/model-plaza/",
+    "doc": "https://kuaiapi.net/model-plaza/",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "claude-fable-5-1": {
+        "id": "claude-fable-5-1",
+        "name": "Claude Fable 5.1 (KuaiAPI)",
+        "free": true,
+        "free_conditions": "$0.30 trial credit for new users.",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-opus-5-5": {
+        "id": "claude-opus-5-5",
+        "name": "Claude Opus 5.5 (KuaiAPI)",
+        "free": true,
+        "free_conditions": "$0.30 trial credit for new users.",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4.1-flash": {
+        "id": "deepseek-v4.1-flash",
+        "name": "DeepSeek V4.1 Flash (KuaiAPI)",
+        "free": true,
+        "free_conditions": "$0.30 trial credit for new users.",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-4-neon": {
+        "id": "gemini-4-neon",
+        "name": "Gemini 4 Neon (KuaiAPI)",
+        "free": true,
+        "free_conditions": "$0.30 trial credit for new users.",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.3": {
+        "id": "glm-5.3",
+        "name": "GLM-5.3 (KuaiAPI)",
+        "free": true,
+        "free_conditions": "$0.30 trial credit for new users.",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6-astra": {
+        "id": "gpt-6-astra",
+        "name": "GPT-6 Astra (KuaiAPI)",
+        "free": true,
+        "free_conditions": "$0.30 trial credit for new users.",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.1-sol": {
+        "id": "gpt-6.1-sol",
+        "name": "GPT-6.1 Sol (KuaiAPI)",
+        "free": true,
+        "free_conditions": "$0.30 trial credit for new users.",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "grok-4.7": {
+        "id": "grok-4.7",
+        "name": "Grok 4.7 (KuaiAPI)",
+        "free": true,
+        "free_conditions": "$0.30 trial credit for new users.",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "kuaipao": {
     "id": "kuaipao",
     "name": "快跑API",
@@ -275102,6 +275331,35 @@
       }
     }
   },
+  "moderatehatespeech": {
+    "id": "moderatehatespeech",
+    "name": "ModerateHateSpeech",
+    "api": "https://api.moderatehatespeech.com/api/v1",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "moderate": {
+        "id": "moderate",
+        "name": "Moderate (ModerateHateSpeech)",
+        "free": true,
+        "free_conditions": "Permanently free (donation-funded nonprofit).",
+        "cost": {
+          "input": 0,
+          "output": 0
+        },
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "modular": {
     "id": "modular",
     "name": "Modular",
@@ -319358,6 +319616,159 @@
       }
     }
   },
+  "oceantoken": {
+    "id": "oceantoken",
+    "name": "OceanToken",
+    "api": "https://api.oceantoken.ai/v1",
+    "api_key_url": "https://docs.oceantoken.ai/faq",
+    "doc": "https://docs.oceantoken.ai/faq",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "deepseek/deepseek-v4-pro": {
+        "id": "deepseek/deepseek-v4-pro",
+        "name": "DeepSeek V4 Pro (OceanToken)",
+        "cost": {
+          "input": 1.056,
+          "output": 3.168
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "minimax/minimax-m3": {
+        "id": "minimax/minimax-m3",
+        "name": "MiniMax M3 (OceanToken)",
+        "cost": {
+          "input": 0.3,
+          "output": 1.2
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "moonshotai/kimi-k3.1-pro": {
+        "id": "moonshotai/kimi-k3.1-pro",
+        "name": "Kimi K3.1 Pro (OceanToken)",
+        "cost": {
+          "input": 1.6,
+          "output": 8
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
+        "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+        "name": "Nemotron 3 Nano Omni 30B A3B Reasoning Free (OceanToken)",
+        "free": true,
+        "free_conditions": ":free models permanently free (throughput-limited), usable at $0 balance.",
+        "cost": {
+          "input": 0,
+          "output": 0
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/gpt-6-astra": {
+        "id": "openai/gpt-6-astra",
+        "name": "GPT-6 Astra (OceanToken)",
+        "free": true,
+        "free_conditions": "$1 starter credit for new personal accounts, 14 days, no card; :free models free at $0 balance.",
+        "cost": {
+          "input": 9,
+          "output": 45,
+          "cache_read": 1
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen/qwen3.8-max-0902": {
+        "id": "qwen/qwen3.8-max-0902",
+        "name": "Qwen3.8 Max 0902 (OceanToken)",
+        "cost": {
+          "input": 1.8,
+          "output": 5.4
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "x-ai/grok-4.7": {
+        "id": "x-ai/grok-4.7",
+        "name": "Grok 4.7 (OceanToken)",
+        "cost": {
+          "input": 1.6,
+          "output": 4.8,
+          "cache_read": 0.5
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "z-ai/glm-5.3": {
+        "id": "z-ai/glm-5.3",
+        "name": "GLM-5.3 (OceanToken)",
+        "cost": {
+          "input": 0.98,
+          "output": 3.08
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "oci": {
     "id": "oci",
     "name": "OCI Generative AI",
@@ -335020,6 +335431,31 @@
       "ultra": {
         "id": "ultra",
         "name": "Ultra (fallback alias)"
+      }
+    }
+  },
+  "openmoderation": {
+    "id": "openmoderation",
+    "name": "OpenModeration",
+    "api": "https://api.openmoderation.com/v1",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "moderation": {
+        "id": "moderation",
+        "name": "Moderation (OpenModeration)",
+        "free": true,
+        "free_conditions": "1,000 requests/month free, no card.",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       }
     }
   },
@@ -359766,6 +360202,167 @@
       }
     }
   },
+  "phoeniqs": {
+    "id": "phoeniqs",
+    "name": "PHOENIQS AI Model Service",
+    "api": "https://maas.phoeniqs.com/v1",
+    "api_key_url": "https://documentation.kvant.cloud/en/maas/subscriptions",
+    "doc": "https://documentation.kvant.cloud/en/maas/subscriptions",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "inference-bge-m3": {
+        "id": "inference-bge-m3",
+        "name": "BGE-M3 (PHOENIQS)",
+        "free": true,
+        "free_conditions": "Evaluation plan: free 30 days, 1M tokens, full catalog, no card.",
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "inference-bge-reranker": {
+        "id": "inference-bge-reranker",
+        "name": "BGE Reranker (PHOENIQS)",
+        "free": true,
+        "free_conditions": "Evaluation plan: free 30 days, 1M tokens, full catalog, no card.",
+        "type": "rerank",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "inference-deepseek-ocr": {
+        "id": "inference-deepseek-ocr",
+        "name": "DeepSeek OCR (PHOENIQS)",
+        "free": true,
+        "free_conditions": "Evaluation plan: free 30 days, 1M tokens, full catalog, no card.",
+        "type": "ocr",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "inference-deepseek-v32": {
+        "id": "inference-deepseek-v32",
+        "name": "DeepSeek V3.2 (PHOENIQS)",
+        "free": true,
+        "free_conditions": "Evaluation plan: free 30 days, 1M tokens, full catalog, no card.",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "inference-deepseek-v4-flash": {
+        "id": "inference-deepseek-v4-flash",
+        "name": "DeepSeek V4 Flash (PHOENIQS)",
+        "free": true,
+        "free_conditions": "Evaluation plan: free 30 days, 1M tokens, full catalog, no card.",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "inference-gemma4-31b": {
+        "id": "inference-gemma4-31b",
+        "name": "Gemma 4 31B (PHOENIQS)",
+        "free": true,
+        "free_conditions": "Evaluation plan: free 30 days, 1M tokens, full catalog, no card.",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "inference-glm5": {
+        "id": "inference-glm5",
+        "name": "GLM-5.3 (PHOENIQS)",
+        "free": true,
+        "free_conditions": "Evaluation plan: free 30 days, 1M tokens, full catalog, no card.",
+        "limit": {
+          "context": 131072
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "inference-glm5-flash": {
+        "id": "inference-glm5-flash",
+        "name": "GLM-5 Flash (PHOENIQS)",
+        "free": true,
+        "free_conditions": "Evaluation plan: free 30 days, 1M tokens, full catalog, no card.",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "inference-llama4-maverick": {
+        "id": "inference-llama4-maverick",
+        "name": "Llama 4 Maverick (PHOENIQS)",
+        "free": true,
+        "free_conditions": "Evaluation plan: free 30 days, 1M tokens, full catalog, no card.",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "inference-qwen3-vl-235b": {
+        "id": "inference-qwen3-vl-235b",
+        "name": "Qwen3 VL 235B (PHOENIQS)",
+        "free": true,
+        "free_conditions": "Evaluation plan: free 30 days, 1M tokens, full catalog, no card.",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "phonetico": {
     "id": "phonetico",
     "name": "Phonetico",
@@ -380998,6 +381595,146 @@
       }
     }
   },
+  "relayrouter": {
+    "id": "relayrouter",
+    "name": "RelayRouter",
+    "api": "https://api.relayrouter.org/v1",
+    "api_key_url": "https://relayrouter.org/docs/models",
+    "doc": "https://relayrouter.org/docs/models",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "deepseek-v4.1-flash": {
+        "id": "deepseek-v4.1-flash",
+        "name": "DeepSeek V4.1 Flash (RelayRouter)",
+        "cost": {
+          "input": 0.016,
+          "output": 0.175
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.2": {
+        "id": "glm-5.2",
+        "name": "GLM-5.2 (RelayRouter)",
+        "cost": {
+          "input": 0.0021,
+          "output": 2.38
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.3": {
+        "id": "glm-5.3",
+        "name": "GLM-5.3 (RelayRouter)",
+        "cost": {
+          "input": 0.63,
+          "output": 1.98
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.3-flash": {
+        "id": "glm-5.3-flash",
+        "name": "GLM-5.3 Flash (RelayRouter)",
+        "cost": {
+          "input": 0.066,
+          "output": 0.22
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "kimi-k3": {
+        "id": "kimi-k3",
+        "name": "Kimi K3 (RelayRouter)",
+        "cost": {
+          "input": 0.067,
+          "output": 5.25
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai-gpt-oss-20b": {
+        "id": "openai-gpt-oss-20b",
+        "name": "GPT-OSS 20B (RelayRouter)",
+        "cost": {
+          "input": 0.0063,
+          "output": 0.032
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen-3-8-27b": {
+        "id": "qwen-3-8-27b",
+        "name": "Qwen3.8 27B (RelayRouter)",
+        "cost": {
+          "input": 0.014,
+          "output": 0.805
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3.8-flash": {
+        "id": "qwen3.8-flash",
+        "name": "Qwen3.8 Flash (RelayRouter)",
+        "cost": {
+          "input": 0.052,
+          "output": 0.164
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "reopenly": {
     "id": "reopenly",
     "name": "ReOpenly",
@@ -400652,6 +401389,100 @@
         "modalities": {
           "input": [
             "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "runbios": {
+    "id": "runbios",
+    "name": "Run BiOS",
+    "api": "https://api.runbios.ai/v1",
+    "api_key_url": "https://runbios.ai/models/gpt-6-luna/",
+    "doc": "https://runbios.ai/models/gpt-6-luna/",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "openai/gpt-6-astra": {
+        "id": "openai/gpt-6-astra",
+        "name": "GPT-6 Astra (Run BiOS)",
+        "limit": {
+          "context": 266000
+        },
+        "cost": {
+          "input": 10,
+          "output": 50,
+          "cache_read": 1
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/gpt-6-luna": {
+        "id": "openai/gpt-6-luna",
+        "name": "GPT-6 Luna (Run BiOS)",
+        "limit": {
+          "context": 266000
+        },
+        "cost": {
+          "input": 0.1,
+          "output": 0.5,
+          "cache_read": 0.01
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "tencent/hy4-flash": {
+        "id": "tencent/hy4-flash",
+        "name": "Hy4 Flash (Run BiOS)",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 0.07,
+          "output": 0.28
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "xiaomi/mimo-v2.6-pro": {
+        "id": "xiaomi/mimo-v2.6-pro",
+        "name": "MiMo V2.6 Pro (Run BiOS)",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 0.44,
+          "output": 0.87
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
           ],
           "output": [
             "text"
@@ -471142,6 +471973,35 @@
     ],
     "models": {}
   },
+  "turbopuffer": {
+    "id": "turbopuffer",
+    "name": "turbopuffer",
+    "api": "https://gcp-us-central1.turbopuffer.com",
+    "api_key_url": "https://turbopuffer.com/docs/embedding",
+    "doc": "https://turbopuffer.com/docs/embedding",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "nvidia/nemotron-3-embed-8b": {
+        "id": "nvidia/nemotron-3-embed-8b",
+        "name": "Nemotron 3 Embed 8B (turbopuffer)",
+        "cost": {
+          "input": 0.05,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "turkdeep": {
     "id": "turkdeep",
     "name": "turkdeep",
@@ -498127,6 +498987,115 @@
       }
     }
   },
+  "whisper-api": {
+    "id": "whisper-api",
+    "name": "WhisperAPI",
+    "api": "https://api.whisper-api.com",
+    "api_key_url": "https://whisper-api.com/docs/transcription-options/",
+    "doc": "https://whisper-api.com/docs/transcription-options/",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "base": {
+        "id": "base",
+        "name": "Whisper base (WhisperAPI)",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "large-v1": {
+        "id": "large-v1",
+        "name": "Whisper large-v1 (WhisperAPI)",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "large-v2": {
+        "id": "large-v2",
+        "name": "Whisper large-v2 (WhisperAPI)",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "large-v3": {
+        "id": "large-v3",
+        "name": "Whisper large-v3 (WhisperAPI)",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "medium": {
+        "id": "medium",
+        "name": "Whisper medium (WhisperAPI)",
+        "free": true,
+        "free_conditions": "Free tier model; 5 credits for new accounts, no card.",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "small": {
+        "id": "small",
+        "name": "Whisper small (WhisperAPI)",
+        "free": true,
+        "free_conditions": "Free tier model; 5 credits for new accounts, no card.",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "tiny": {
+        "id": "tiny",
+        "name": "Whisper tiny (WhisperAPI)",
+        "free": true,
+        "free_conditions": "Free tier model; 5 credits for new accounts, no card.",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "wiozen": {
     "id": "wiozen",
     "name": "Wiozen",
@@ -506191,6 +507160,91 @@
       "qwen3.8-27b": {
         "id": "qwen3.8-27b",
         "name": "qwen3.8-27b"
+      }
+    }
+  },
+  "youbot": {
+    "id": "youbot",
+    "name": "you.bot",
+    "api": "https://youbotapi.com/api/v1/generate",
+    "api_key_url": "https://youbotapi.com/updates",
+    "doc": "https://youbotapi.com/updates",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "gpt-6-2-sol": {
+        "id": "gpt-6-2-sol",
+        "name": "GPT-6.2 Sol (you.bot)",
+        "cost": {
+          "input": 0.54,
+          "output": 2.7
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6-3-astra": {
+        "id": "gpt-6-3-astra",
+        "name": "GPT-6.3 Astra (you.bot)",
+        "free": true,
+        "free_conditions": "50 free credits ($0.50) on signup, no card.",
+        "cost": {
+          "input": 2.24,
+          "output": 11.2,
+          "cache_read": 0.112
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6-astra": {
+        "id": "gpt-6-astra",
+        "name": "GPT-6 Astra (you.bot)",
+        "cost": {
+          "input": 2.75,
+          "output": 13.75
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6-sol": {
+        "id": "gpt-6-sol",
+        "name": "GPT-6 Sol (you.bot)",
+        "free": true,
+        "free_conditions": "50 free credits ($0.50) on signup, no card.",
+        "cost": {
+          "input": 0.9,
+          "output": 4.5
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       }
     }
   },

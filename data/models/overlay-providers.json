@@ -108324,5 +108324,1295 @@
         "type": "extraction"
       }
     }
+  },
+  "nexusify": {
+    "id": "nexusify",
+    "name": "Nexusify",
+    "api": "https://api.nexusify.co/v1",
+    "homepage": "https://nexusify.co",
+    "doc": "https://docs.nexusify.co/",
+    "models": {
+      "gpt-4": {
+        "name": "GPT-4 (Nexusify)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 30,
+          "output": 60
+        },
+        "free": true,
+        "free_conditions": "Weekly $25 free credits renewed Mondays, no credit card required; 130 RPM."
+      },
+      "grok-3": {
+        "name": "Grok 3 (Nexusify)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 3,
+          "output": 15
+        },
+        "free": true,
+        "free_conditions": "Weekly $25 free credits renewed Mondays, no credit card required; 130 RPM."
+      },
+      "llama-3.1-405b-instruct": {
+        "name": "Llama 3.1 405B Instruct (Nexusify)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 5,
+          "output": 15
+        },
+        "free": true,
+        "free_conditions": "Weekly $25 free credits renewed Mondays, no credit card required; 130 RPM."
+      },
+      "gemini-2.5-flash": {
+        "name": "Gemini 2.5 Flash (Nexusify)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.15,
+          "output": 0.6
+        },
+        "free": true,
+        "free_conditions": "Weekly $25 free credits renewed Mondays, no credit card required; 130 RPM."
+      },
+      "gpt-4o-mini": {
+        "name": "GPT-4o Mini (Nexusify)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.15,
+          "output": 0.6
+        },
+        "free": true,
+        "free_conditions": "Weekly $25 free credits renewed Mondays, no credit card required; 130 RPM."
+      },
+      "mistral-large-3": {
+        "name": "Mistral Large 3 (Nexusify)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 2,
+          "output": 6
+        },
+        "free": true,
+        "free_conditions": "Weekly $25 free credits renewed Mondays, no credit card required; 130 RPM."
+      },
+      "deepseek-v3.2": {
+        "name": "DeepSeek V3.2 (Nexusify)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.27,
+          "output": 1.1
+        },
+        "free": true,
+        "free_conditions": "Weekly $25 free credits renewed Mondays, no credit card required; 130 RPM."
+      },
+      "kimi-k2.5": {
+        "name": "Kimi K2.5 (Nexusify)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.8,
+          "output": 3
+        },
+        "free": true,
+        "free_conditions": "Weekly $25 free credits renewed Mondays, no credit card required; 130 RPM."
+      },
+      "qwen3-235b-a22b": {
+        "name": "Qwen3 235B A22B (Nexusify)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.2,
+          "output": 0.6
+        },
+        "free": true,
+        "free_conditions": "Weekly $25 free credits renewed Mondays, no credit card required; 130 RPM."
+      }
+    }
+  },
+  "modapi": {
+    "id": "modapi",
+    "name": "ModAPI",
+    "api": "https://modapi.ai/v1",
+    "homepage": "https://modapi.ai/",
+    "doc": "https://modapi.ai/pricing",
+    "models": {
+      "gpt-6.3-astra": {
+        "name": "GPT-6.3 Astra (ModAPI)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.2-sol": {
+        "name": "GPT-6.2 Sol (ModAPI)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.1-terra": {
+        "name": "GPT-6.1 Terra (ModAPI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-opus-5-5": {
+        "name": "Claude Opus 5.5 (ModAPI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-sonnet-5-5": {
+        "name": "Claude Sonnet 5.5 (ModAPI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-4-neon": {
+        "name": "Gemini 4 Neon (ModAPI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-4-carbon": {
+        "name": "Gemini 4 Carbon (ModAPI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.3-flash": {
+        "name": "GLM 5.3 Flash (ModAPI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4.1-flash-1017": {
+        "name": "DeepSeek V4.1 Flash 1017 (ModAPI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "kimi-k3.1-pro": {
+        "name": "Kimi K3.1 Pro (ModAPI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "MiniMax-M4": {
+        "name": "MiniMax M4 (ModAPI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen4-max": {
+        "name": "Qwen4 Max (ModAPI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "nexus": {
+    "id": "nexus",
+    "name": "Nexus",
+    "api": "https://api.nexus.inc/v1",
+    "homepage": "https://nexus.inc/",
+    "doc": "https://nexus.inc/pricing",
+    "models": {
+      "nexus/auto": {
+        "name": "Nexus Auto Router",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "free": true,
+        "free_conditions": "One-time $1 free start for new workspaces, expires after 30 days (eligible models)."
+      },
+      "gpt-oss-120b": {
+        "name": "GPT-OSS 120B (Nexus)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.105,
+          "output": 0.525
+        },
+        "free": true,
+        "free_conditions": "One-time $1 free start for new workspaces, expires after 30 days (eligible models)."
+      },
+      "gpt-oss-20b": {
+        "name": "GPT-OSS 20B (Nexus)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.0315,
+          "output": 0.1471
+        },
+        "free": true,
+        "free_conditions": "One-time $1 free start for new workspaces, expires after 30 days (eligible models)."
+      },
+      "DeepSeek-V4.1-Flash-20261214": {
+        "name": "DeepSeek V4.1 Flash 20261214 (Nexus)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.315,
+          "output": 1.26
+        },
+        "free": true,
+        "free_conditions": "One-time $1 free start for new workspaces, expires after 30 days (eligible models)."
+      },
+      "DeepSeek-V4-Flash": {
+        "name": "DeepSeek V4 Flash (Nexus)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.0945,
+          "output": 0.189
+        },
+        "free": true,
+        "free_conditions": "One-time $1 free start for new workspaces, expires after 30 days (eligible models)."
+      },
+      "GLM-5.3-Flash": {
+        "name": "GLM 5.3 Flash (Nexus)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.1575,
+          "output": 0.525
+        },
+        "free": true,
+        "free_conditions": "One-time $1 free start for new workspaces, expires after 30 days (eligible models)."
+      },
+      "Qwen3.8-27B": {
+        "name": "Qwen3.8 27B (Nexus)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.21,
+          "output": 2.625
+        },
+        "free": true,
+        "free_conditions": "One-time $1 free start for new workspaces, expires after 30 days (eligible models)."
+      },
+      "MiniMax-M3": {
+        "name": "MiniMax M3 (Nexus)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.2941,
+          "output": 1.1551
+        },
+        "free": true,
+        "free_conditions": "One-time $1 free start for new workspaces, expires after 30 days (eligible models)."
+      }
+    }
+  },
+  "nexus-ai-labs": {
+    "id": "nexus-ai-labs",
+    "name": "Nexus AI",
+    "api": "https://api.nexus-ai.com/v1",
+    "homepage": "https://nexusapilabs.com/",
+    "doc": "https://nexusapilabs.com/",
+    "models": {
+      "gpt-4o": {
+        "name": "GPT-4o (Nexus AI)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 128000
+        },
+        "free": true,
+        "free_conditions": "Free tier with credits to test models; no credit card required (amount not published)."
+      },
+      "claude-sonnet-4": {
+        "name": "Claude Sonnet 4 (Nexus AI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 200000
+        },
+        "free": true,
+        "free_conditions": "Free tier with credits to test models; no credit card required (amount not published)."
+      },
+      "gemini-2.5-pro": {
+        "name": "Gemini 2.5 Pro (Nexus AI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1000000
+        },
+        "free": true,
+        "free_conditions": "Free tier with credits to test models; no credit card required (amount not published)."
+      },
+      "llama-3.3-70b": {
+        "name": "Llama 3.3 70B (Nexus AI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 128000
+        },
+        "free": true,
+        "free_conditions": "Free tier with credits to test models; no credit card required (amount not published)."
+      },
+      "deepseek-r1": {
+        "name": "DeepSeek R1 (Nexus AI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 64000
+        },
+        "free": true,
+        "free_conditions": "Free tier with credits to test models; no credit card required (amount not published)."
+      },
+      "gpt-4o-mini": {
+        "name": "GPT-4o Mini (Nexus AI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 128000
+        },
+        "free": true,
+        "free_conditions": "Free tier with credits to test models; no credit card required (amount not published)."
+      },
+      "mistral-large": {
+        "name": "Mistral Large (Nexus AI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 128000
+        },
+        "free": true,
+        "free_conditions": "Free tier with credits to test models; no credit card required (amount not published)."
+      },
+      "claude-haiku-3.5": {
+        "name": "Claude Haiku 3.5 (Nexus AI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 200000
+        },
+        "free": true,
+        "free_conditions": "Free tier with credits to test models; no credit card required (amount not published)."
+      }
+    }
+  },
+  "apihub": {
+    "id": "apihub",
+    "name": "APIHub",
+    "api": "https://api.apihub.ltd",
+    "homepage": "https://apihub.ltd/en",
+    "doc": "https://apihub.ltd/en",
+    "models": {
+      "gpt-6.3-astra": {
+        "name": "GPT-6.3 Astra (APIHub)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 1.2,
+          "output": 6.0
+        },
+        "free": true,
+        "free_conditions": "Free trial credit on signup; no credit card required (amount not published)."
+      },
+      "gpt-6.2-sol": {
+        "name": "GPT-6.2 Sol (APIHub)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.3,
+          "output": 1.5
+        },
+        "free": true,
+        "free_conditions": "Free trial credit on signup; no credit card required (amount not published)."
+      },
+      "claude-opus-5-5": {
+        "name": "Claude Opus 5.5 (APIHub)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 1.6,
+          "output": 8.0
+        },
+        "free": true,
+        "free_conditions": "Free trial credit on signup; no credit card required (amount not published)."
+      },
+      "claude-fable-5-2": {
+        "name": "Claude Fable 5.2 (APIHub)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 4.0,
+          "output": 20.0
+        },
+        "free": true,
+        "free_conditions": "Free trial credit on signup; no credit card required (amount not published)."
+      },
+      "claude-sonnet-5-5": {
+        "name": "Claude Sonnet 5.5 (APIHub)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.8,
+          "output": 4.0
+        },
+        "free": true,
+        "free_conditions": "Free trial credit on signup; no credit card required (amount not published)."
+      },
+      "claude-haiku-5-5": {
+        "name": "Claude Haiku 5.5 (APIHub)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.07,
+          "output": 0.35
+        },
+        "free": true,
+        "free_conditions": "Free trial credit on signup; no credit card required (amount not published)."
+      },
+      "gemini-4-neon": {
+        "name": "Gemini 4 Neon (APIHub)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 1.5,
+          "output": 7.5
+        },
+        "free": true,
+        "free_conditions": "Free trial credit on signup; no credit card required (amount not published)."
+      },
+      "gemini-3.6-flash": {
+        "name": "Gemini 3.6 Flash (APIHub)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.75,
+          "output": 3.75
+        },
+        "free": true,
+        "free_conditions": "Free trial credit on signup; no credit card required (amount not published)."
+      },
+      "grok-4.7": {
+        "name": "Grok 4.7 (APIHub)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 1.5,
+          "output": 4.5
+        },
+        "free": true,
+        "free_conditions": "Free trial credit on signup; no credit card required (amount not published)."
+      },
+      "glm-5.3": {
+        "name": "GLM 5.3 (APIHub)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.684,
+          "output": 2.4
+        },
+        "free": true,
+        "free_conditions": "Free trial credit on signup; no credit card required (amount not published)."
+      },
+      "deepseek-v4-flash": {
+        "name": "DeepSeek V4 Flash (APIHub)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.232,
+          "output": 0.912
+        },
+        "free": true,
+        "free_conditions": "Free trial credit on signup; no credit card required (amount not published)."
+      },
+      "MiniMax-M3": {
+        "name": "MiniMax M3 (APIHub)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.36,
+          "output": 1.44
+        },
+        "free": true,
+        "free_conditions": "Free trial credit on signup; no credit card required (amount not published)."
+      },
+      "kimi-k3.1-pro": {
+        "name": "Kimi K3.1 Pro (APIHub)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 1.49,
+          "output": 7.77
+        },
+        "free": true,
+        "free_conditions": "Free trial credit on signup; no credit card required (amount not published)."
+      }
+    }
+  },
+  "nexusapi": {
+    "id": "nexusapi",
+    "name": "NexusAPI",
+    "api": "https://nexusapi.dev/v1",
+    "homepage": "https://docs.nexusapi.dev/en/models/llm/",
+    "doc": "https://docs.nexusapi.dev/en/models/llm/",
+    "models": {
+      "gpt-6-luna": {
+        "name": "GPT-6 Luna (NexusAPI)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6-sol": {
+        "name": "GPT-6 Sol (NexusAPI)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.1-sol": {
+        "name": "GPT-6.1 Sol (NexusAPI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-sonnet-5": {
+        "name": "Claude Sonnet 5 (NexusAPI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-sonnet-4.6": {
+        "name": "Claude Sonnet 4.6 (NexusAPI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-sonnet-5.5": {
+        "name": "Claude Sonnet 5.5 (NexusAPI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-opus-5": {
+        "name": "Claude Opus 5 (NexusAPI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-opus-5.5": {
+        "name": "Claude Opus 5.5 (NexusAPI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-fable-5": {
+        "name": "Claude Fable 5 (NexusAPI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.5": {
+        "name": "GPT-5.5 (NexusAPI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "flinq": {
+    "id": "flinq",
+    "name": "flinq",
+    "api": "https://api.flinq.ai/v1",
+    "homepage": "https://flinq.ai/",
+    "doc": "https://flinq.ai/docs/pricing/",
+    "models": {
+      "flinq-embed-2.0": {
+        "name": "flinq Embed 2.0",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "embedding"
+          ]
+        },
+        "type": "embedding",
+        "free": true,
+        "free_conditions": "EUR 5 free credit for new accounts, no credit card required."
+      },
+      "flinq-rerank-2.0": {
+        "name": "flinq Rerank 2.0",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "reranking",
+        "free": true,
+        "free_conditions": "EUR 5 free credit for new accounts, no credit card required."
+      },
+      "flinq-embed-1.5-beta": {
+        "name": "flinq Embed 1.5 Beta",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "embedding"
+          ]
+        },
+        "type": "embedding",
+        "free": true,
+        "free_conditions": "EUR 5 free credit for new accounts, no credit card required."
+      }
+    }
+  },
+  "perfect-corp": {
+    "id": "perfect-corp",
+    "name": "Perfect Corp",
+    "api": "https://yce-api-01.makeupar.com",
+    "homepage": "https://yce.perfectcorp.com/ai-api/contents/api-images",
+    "doc": "https://docs.perfectcorp.com/develop/introduction",
+    "models": {
+      "fitzpatrick-scale-analyzer": {
+        "name": "Fitzpatrick Scale Analyzer",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "image",
+        "free": true,
+        "free_conditions": "40 free trial units on first API key generation, no credit card required."
+      },
+      "body-reshape": {
+        "name": "Body Reshape",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        },
+        "type": "image",
+        "free": true,
+        "free_conditions": "40 free trial units on first API key generation, no credit card required."
+      },
+      "beard-style": {
+        "name": "Beard Style",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        },
+        "type": "image",
+        "free": true,
+        "free_conditions": "40 free trial units on first API key generation, no credit card required."
+      },
+      "sod": {
+        "name": "Background Removal (SOD)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        },
+        "type": "image",
+        "free": true,
+        "free_conditions": "40 free trial units on first API key generation, no credit card required."
+      },
+      "scarf": {
+        "name": "Scarf Try-On",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        },
+        "type": "image",
+        "free": true,
+        "free_conditions": "40 free trial units on first API key generation, no credit card required."
+      },
+      "ai-studio": {
+        "name": "AI Studio",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        },
+        "type": "image",
+        "free": true,
+        "free_conditions": "40 free trial units on first API key generation, no credit card required."
+      },
+      "ai-studio-single": {
+        "name": "AI Studio Single",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        },
+        "type": "image",
+        "free": true,
+        "free_conditions": "40 free trial units on first API key generation, no credit card required."
+      },
+      "cloth-v4": {
+        "name": "Cloth v4 Virtual Try-On",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        },
+        "type": "image",
+        "free": true,
+        "free_conditions": "40 free trial units on first API key generation, no credit card required."
+      },
+      "shoes-transfer": {
+        "name": "Shoes Transfer",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        },
+        "type": "image",
+        "free": true,
+        "free_conditions": "40 free trial units on first API key generation, no credit card required."
+      }
+    }
+  },
+  "chamelaion": {
+    "id": "chamelaion",
+    "name": "CHAMELAION",
+    "api": "https://api.chamelaion.com/api",
+    "homepage": "https://www.chamelaion.com/",
+    "doc": "https://docs.chamelaion.com/",
+    "models": {
+      "expressive": {
+        "name": "CHAMELAION Expressive",
+        "modalities": {
+          "input": [
+            "video"
+          ],
+          "output": [
+            "video",
+            "audio",
+            "text"
+          ]
+        },
+        "type": "video",
+        "free": true,
+        "free_conditions": "Free Starter tier (about 2 minutes, watermarked, no credit card required)."
+      },
+      "classic": {
+        "name": "CHAMELAION Classic",
+        "modalities": {
+          "input": [
+            "video"
+          ],
+          "output": [
+            "video",
+            "audio",
+            "text"
+          ]
+        },
+        "type": "video",
+        "free": true,
+        "free_conditions": "Free Starter tier (about 2 minutes, watermarked, no credit card required)."
+      }
+    }
+  },
+  "pixai": {
+    "id": "pixai",
+    "name": "PixAI",
+    "api": "https://api.pixai.art",
+    "homepage": "https://platform.pixai.art/en",
+    "doc": "https://platform.pixai.art/en/docs/references/models",
+    "models": {
+      "2084181602237314823": {
+        "name": "Tsubaki 3.5 (PixAI)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        },
+        "type": "image"
+      },
+      "2088487252071792482": {
+        "name": "Tsubaki 3.5 Flash (PixAI)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        },
+        "type": "image"
+      },
+      "2024383379556065549": {
+        "name": "Tsubaki.3 (PixAI)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        },
+        "type": "image"
+      },
+      "2050048243034896798": {
+        "name": "Tsubaki.3 Flash (PixAI)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        },
+        "type": "image"
+      },
+      "1983308862240288769": {
+        "name": "Tsubaki.2 (PixAI)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        },
+        "type": "image"
+      },
+      "1861558740588989558": {
+        "name": "Haruka v2 (PixAI)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        },
+        "type": "image"
+      },
+      "1954632828118619567": {
+        "name": "Hoshino v2 (PixAI)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        },
+        "type": "image"
+      },
+      "tbkv1.0.1": {
+        "name": "PixAI Video tbkv1.0.1",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        },
+        "type": "video"
+      },
+      "tbkv1.0": {
+        "name": "PixAI Video tbkv1.0",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        },
+        "type": "video"
+      }
+    }
   }
 }

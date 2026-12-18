@@ -171997,6 +171997,43 @@
       }
     }
   },
+  "fashn": {
+    "id": "fashn",
+    "name": "FASHN",
+    "api": "https://api.fashn.ai/v1",
+    "api_key_url": "https://docs.fashn.ai/api-reference/tryon-max",
+    "doc": "https://docs.fashn.ai/api-reference/tryon-max",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "tryon-max": {
+        "id": "tryon-max",
+        "name": "Try-On Max",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "tryon-v1.6": {
+        "id": "tryon-v1.6",
+        "name": "Virtual Try-On v1.6",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      }
+    }
+  },
   "fastinfra": {
     "id": "fastinfra",
     "name": "FastInfra",
@@ -306827,6 +306864,55 @@
       }
     }
   },
+  "miraiminds": {
+    "id": "miraiminds",
+    "name": "Mirai Minds (Voice Infra)",
+    "api": "https://sandbox.voice.miraiminds.co",
+    "api_key_url": "https://docs.miraiminds.co/v2/speech",
+    "doc": "https://docs.miraiminds.co/v2/speech",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "mira-llm": {
+        "id": "mira-llm",
+        "name": "Mira LLM (Gemma 4 26B)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "mira-stt": {
+        "id": "mira-stt",
+        "name": "Mira STT",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "mira-tts": {
+        "id": "mira-tts",
+        "name": "Mira TTS",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      }
+    }
+  },
   "mirelo": {
     "id": "mirelo",
     "name": "Mirelo",
@@ -377789,6 +377875,42 @@
       "claude-sonnet-5": {
         "id": "claude-sonnet-5",
         "name": "claude-sonnet-5"
+      }
+    }
+  },
+  "onfido": {
+    "id": "onfido",
+    "name": "Onfido (Entrust Identity Verification)",
+    "api": "https://api.eu.onfido.com/v3.6",
+    "api_key_url": "https://documentation.identity.entrust.com/api/latest",
+    "doc": "https://documentation.identity.entrust.com/api/latest",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "document": {
+        "id": "document",
+        "name": "Document report (report_names: document)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "document_video": {
+        "id": "document_video",
+        "name": "Document Video report (report_names: document_video)",
+        "modalities": {
+          "input": [
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       }
     }
   },
@@ -516895,6 +517017,31 @@
     ],
     "models": {}
   },
+  "tabbly": {
+    "id": "tabbly",
+    "name": "Tabbly",
+    "api": "https://api.tabbly.io",
+    "api_key_url": "https://docs.tabbly.io/tts-api/tts-livekit-integration",
+    "doc": "https://docs.tabbly.io/tts-api/tts-livekit-integration",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "tabbly-tts": {
+        "id": "tabbly-tts",
+        "name": "Tabbly TTS",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      }
+    }
+  },
   "tabscanner": {
     "id": "tabscanner",
     "name": "Tabscanner",
@@ -536640,6 +536787,32 @@
     ],
     "models": {}
   },
+  "twinword": {
+    "id": "twinword",
+    "name": "Twinword",
+    "api": "https://api.twinword.com/api",
+    "api_key_url": "https://www.twinword.com/blog/subscribe-consume-twinword-text-analysis-apis/",
+    "doc": "https://www.twinword.com/blog/subscribe-consume-twinword-text-analysis-apis/",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "word/associations/latest": {
+        "id": "word/associations/latest",
+        "name": "Word Associations API (GET /api/word/associations/latest/)",
+        "free": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "typesafe": {
     "id": "typesafe",
     "name": "TypeSafe AI",
@@ -542702,6 +542875,58 @@
           "output": [
             "audio",
             "text"
+          ]
+        }
+      }
+    }
+  },
+  "uthana": {
+    "id": "uthana",
+    "name": "Uthana",
+    "api": "https://uthana.com/graphql",
+    "api_key_url": "https://uthana.com/docs/api/capabilities/text-to-motion",
+    "doc": "https://uthana.com/docs/api/capabilities/text-to-motion",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "text-to-motion-3.0": {
+        "id": "text-to-motion-3.0",
+        "name": "Text-to-Motion 3.0",
+        "free": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "3d"
+          ]
+        }
+      },
+      "text-to-motion-3.0-lite": {
+        "id": "text-to-motion-3.0-lite",
+        "name": "Text-to-Motion 3.0 Lite",
+        "free": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "3d"
+          ]
+        }
+      },
+      "text-to-motion-3.0-mini": {
+        "id": "text-to-motion-3.0-mini",
+        "name": "Text-to-Motion 3.0 Mini",
+        "free": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "3d"
           ]
         }
       }
@@ -558823,6 +559048,31 @@
           ],
           "output": [
             "video"
+          ]
+        }
+      }
+    }
+  },
+  "vieneu": {
+    "id": "vieneu",
+    "name": "VieNeu",
+    "api": "https://api.vieneu.io/api/v1",
+    "api_key_url": "https://docs.vieneu.io/docs/cloud-api/overview",
+    "doc": "https://docs.vieneu.io/docs/cloud-api/overview",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "v4": {
+        "id": "v4",
+        "name": "VieNeu v4",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
           ]
         }
       }

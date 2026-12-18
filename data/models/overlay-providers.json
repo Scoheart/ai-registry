@@ -1020,7 +1020,7 @@
       "deepseek-v4-pro": {"name": "DeepSeek V4 Pro"},
       "gemini-3-flash-preview": {"name": "Gemini 3 Flash Preview"},
       "gemini-3.8-flash": {"name": "Gemini 3.8 Flash"},
-      "gemini-4-argon": {"name": "Gemini 4 Argon"},
+      "gemini-4-argon": {"name": "Gemini 4 Argon", "status": "deprecated"},
       "gemini-4-carbon": {"name": "Gemini 4 Carbon"},
       "gemini-4-hydrogen": {"name": "Gemini 4 Hydrogen"},
       "gemini-4-neon": {"name": "Gemini 4 Neon"},
@@ -1898,6 +1898,7 @@
       "Alibaba Cloud"
     ],
     "models": {
+      "qwen-audio-3.1-live": {"name": "Qwen-Audio-3.1-Live (Alibaba)", "modalities": {"input": ["text", "audio"], "output": ["text", "audio"]}, "type": "speech"},
       "wan2.6-t2v": {"name": "wan2.6 t2v", "type": "video", "modalities": {"input": ["text"], "output": ["video"]}},
       "wan2.6-i2v-flash": {"name": "wan2.6 i2v Flash", "type": "video", "modalities": {"input": ["image", "text"], "output": ["video"]}},
       "wan2.6-image": {"name": "wan2.6 Image", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}},
@@ -3096,6 +3097,7 @@
         }
       },
       "gemini-4-argon": {
+        "status": "deprecated",
         "name": "Gemini 4 Argon",
         "modalities": {
           "input": [
@@ -5552,9 +5554,9 @@
       "cohere/rerank-4-pro": {"name": "cohere/rerank-4-pro", "type": "reranking"},
       "claude-opus-5-5": {"name": "claude-opus-5-5", "modalities": {"input": ["text", "image"], "output": ["text"]}, "reasoning": true, "limit": {"context": 1000000}},
       "bee-tok/claude-opus-5-5": {"name": "bee-tok/claude-opus-5-5", "modalities": {"input": ["text", "image"], "output": ["text"]}, "reasoning": true, "limit": {"context": 1000000}},
-      "gemini-4-argon": {"name": "gemini-4-argon", "modalities": {"input": ["text", "image", "audio", "video"], "output": ["text"]}, "reasoning": true, "limit": {"context": 1048576}},
+      "gemini-4-argon": {"name": "gemini-4-argon", "modalities": {"input": ["text", "image", "audio", "video"], "output": ["text"]}, "reasoning": true, "limit": {"context": 1048576}, "status": "deprecated"},
       "bee-tok/gemini-4-carbon": {"name": "bee-tok/gemini-4-carbon", "modalities": {"input": ["text", "image", "audio", "video"], "output": ["text"]}, "reasoning": true, "limit": {"context": 1048576}},
-      "google/gemini-4-argon": {"name": "google/gemini-4-argon", "modalities": {"input": ["text", "image", "audio", "video"], "output": ["text"]}, "reasoning": true, "limit": {"context": 1048576}},
+      "google/gemini-4-argon": {"name": "google/gemini-4-argon", "modalities": {"input": ["text", "image", "audio", "video"], "output": ["text"]}, "reasoning": true, "limit": {"context": 1048576}, "status": "deprecated"},
       "google/gemini-4-carbon": {"name": "google/gemini-4-carbon", "modalities": {"input": ["text", "image", "audio", "video"], "output": ["text"]}, "reasoning": true, "limit": {"context": 1048576}},
       "bee/gpt-image-2": {"name": "bee/gpt-image-2", "type": "image"},
       "bee/gpt-image-1.5": {"name": "bee/gpt-image-1.5", "type": "image"},
@@ -6091,9 +6093,54 @@
   },
   "botnoi": {
     "id": "botnoi",
-    "name": "Botnoi Group",
-    "api": "https://api-voice.botnoi.ai/openapi/v1/generate_audio_v2",
-    "homepage": "https://voice.botnoi.ai"
+    "name": "Botnoi Voice",
+    "api": "https://api-voice.botnoi.ai",
+    "homepage": "https://voice.botnoi.ai/",
+    "doc": "https://voice.botnoi.ai/llms-full.txt",
+    "models": {
+      "generate_audio": {
+        "name": "Botnoi Voice V1 Classic",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        },
+        "type": "speech",
+        "free": true,
+        "free_conditions": "New accounts receive 2,000 free points (about 10,000 V2/V4 characters or 20,000 V1 characters)."
+      },
+      "generate_audio_v2": {
+        "name": "Botnoi Voice V2 Premium",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        },
+        "type": "speech",
+        "free": true,
+        "free_conditions": "New accounts receive 2,000 free points (about 10,000 V2/V4 characters or 20,000 V1 characters)."
+      },
+      "generate_audio_v4": {
+        "name": "Botnoi Voice V4 Expressive",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        },
+        "type": "speech",
+        "free": true,
+        "free_conditions": "New accounts receive 2,000 free points (about 10,000 V2/V4 characters or 20,000 V1 characters)."
+      }
+    }
   },
   "botscanner": {
     "id": "botscanner",
@@ -8396,6 +8443,7 @@
         "name": "gemini-3-8-flash"
       },
       "gemini-4-argon": {
+        "status": "deprecated",
         "name": "gemini-4-argon"
       },
       "gemini-4-carbon": {
@@ -10484,6 +10532,7 @@
         }
       },
       "google/gemini-4-argon": {
+        "status": "deprecated",
         "name": "Gemini 4 Argon",
         "modalities": {
           "input": [
@@ -17655,6 +17704,10 @@
     "homepage": "https://docs.d-id.com/",
     "doc": "https://docs.d-id.com/docs/llms-overview",
     "models": {
+      "talks": {"name": "D-ID Talks V2 Photo", "modalities": {"input": ["text", "image"], "output": ["video"]}, "type": "video", "free": true, "free_conditions": "14-day free trial with 3 minutes of offline video / 10 minutes streaming, watermarked, personal license."},
+      "clips": {"name": "D-ID Clips V3 Pro", "modalities": {"input": ["text", "image"], "output": ["video"]}, "type": "video", "free": true, "free_conditions": "14-day free trial with 3 minutes of offline video / 10 minutes streaming, watermarked, personal license."},
+      "scenes": {"name": "D-ID Scenes V3 Instant", "modalities": {"input": ["text", "image"], "output": ["video"]}, "type": "video", "free": true, "free_conditions": "14-day free trial with 3 minutes of offline video / 10 minutes streaming, watermarked, personal license."},
+      "agentic-videos": {"name": "D-ID Agentic Videos V4 Expressive", "modalities": {"input": ["text", "image"], "output": ["video"]}, "type": "video", "free": true, "free_conditions": "14-day free trial with 3 minutes of offline video / 10 minutes streaming, watermarked, personal license."},
       "gpt-4o-global": {"name": "GPT-4o Global", "modalities": {"input": ["text"], "output": ["text"]}},
       "gpt-4o-mini": {"name": "GPT-4o Mini", "modalities": {"input": ["text"], "output": ["text"]}},
       "gpt-4.1": {"name": "GPT-4.1", "modalities": {"input": ["text"], "output": ["text"]}},
@@ -18774,7 +18827,7 @@
       "gemini-3.7-flash-batch": {"name": "Gemini 3.7 Flash (batch)", "modalities": {"input": ["text", "image", "video", "pdf", "audio"], "output": ["text"]}, "tool_call": true, "reasoning": true, "limit": {"context": 1048576, "output": 65536}, "cost": {"input": 0.395625, "output": 1.978125, "cache_read": 0.0395625}},
       "gemini-3.8-flash": {"name": "Gemini 3.8 Flash", "modalities": {"input": ["text", "image", "video", "pdf", "audio"], "output": ["text"]}, "tool_call": true, "reasoning": true, "limit": {"context": 1048576, "output": 65536}, "cost": {"input": 0.75, "output": 3.75, "cache_read": 0.075}},
       "gemini-3.8-flash-batch": {"name": "Gemini 3.8 Flash (batch)", "modalities": {"input": ["text", "image", "video", "pdf", "audio"], "output": ["text"]}, "tool_call": true, "reasoning": true, "limit": {"context": 1048576, "output": 65536}, "cost": {"input": 0.395625, "output": 1.978125, "cache_read": 0.0395625}},
-      "gemini-4-argon": {"name": "Gemini 4 Argon", "modalities": {"input": ["text", "image", "video", "pdf", "audio"], "output": ["text"]}, "tool_call": true, "reasoning": true, "limit": {"context": 1048576, "output": 32768}, "cost": {"input": 2.0, "output": 10.0, "cache_read": 0.1, "cache_write": 2.0}},
+      "gemini-4-argon": {"name": "Gemini 4 Argon", "modalities": {"input": ["text", "image", "video", "pdf", "audio"], "output": ["text"]}, "tool_call": true, "reasoning": true, "limit": {"context": 1048576, "output": 32768}, "cost": {"input": 2.0, "output": 10.0, "cache_read": 0.1, "cache_write": 2.0}, "status": "deprecated"},
       "gemini-4-carbon": {"name": "Gemini 4 Carbon", "modalities": {"input": ["text", "image", "video", "pdf", "audio"], "output": ["text"]}, "tool_call": true, "reasoning": true, "limit": {"context": 1048576, "output": 65536}, "cost": {"input": 2.0, "output": 10.0, "cache_read": 0.1}},
       "gemini-4-hydrogen": {"name": "Gemini 4 Hydrogen", "modalities": {"input": ["text", "image", "video", "pdf", "audio"], "output": ["text"]}, "tool_call": true, "reasoning": true, "limit": {"context": 1048576, "output": 65536}, "cost": {"input": 1.5, "output": 7.5, "cache_read": 0.075}},
       "gemini-4-hydrogen-batch": {"name": "Gemini 4 Hydrogen Batch", "modalities": {"input": ["audio", "pdf", "image", "text", "video"], "output": ["text"]}, "tool_call": true, "reasoning": true, "limit": {"context": 1048576, "output": 943718}, "cost": {"input": 0.79125, "output": 3.95625, "cache_read": 0.0395625}},
@@ -19930,8 +19983,8 @@
       "nvidia/nemotron-3.5-super-vl": {"name": "NVIDIA: Nemotron 3.5 Super VL", "modalities": {"input": ["text", "image", "video"], "output": ["text"]}, "limit": {"context": 1048576}},
       "nvidia/nemotron-3.5-super-vl:free": {"name": "NVIDIA: Nemotron 3.5 Super VL (free)", "modalities": {"input": ["text", "image", "video"], "output": ["text"]}, "limit": {"context": 1000000}},
       "liquid/lfm-2.5-24b-a2b": {"name": "LiquidAI: LFM2.5-24B-A2B", "modalities": {"input": ["text"], "output": ["text"]}, "limit": {"context": 128000}},
-      "google/gemini-4-argon": {"name": "Google: Gemini 4 Argon", "modalities": {"input": ["audio", "file", "image", "text", "video"], "output": ["text"]}, "limit": {"context": 1048576}},
-      "google/gemini-4-argon:batch": {"name": "Google: Gemini 4 Argon (batch)", "modalities": {"input": ["audio", "file", "image", "text", "video"], "output": ["text"]}, "limit": {"context": 1048576}},
+      "google/gemini-4-argon": {"name": "Google: Gemini 4 Argon", "modalities": {"input": ["audio", "file", "image", "text", "video"], "output": ["text"]}, "limit": {"context": 1048576}, "status": "deprecated"},
+      "google/gemini-4-argon:batch": {"name": "Google: Gemini 4 Argon (batch)", "modalities": {"input": ["audio", "file", "image", "text", "video"], "output": ["text"]}, "limit": {"context": 1048576}, "status": "deprecated"},
       "scaledown/summarize": {"name": "ScaleDown: Summarize", "modalities": {"input": ["text", "image", "file"], "output": ["text"]}, "limit": {"context": 1000000}},
       "scaledown/extract": {"name": "ScaleDown: Extract", "modalities": {"input": ["text", "image", "file"], "output": ["text"]}, "limit": {"context": 1000000}},
       "meta/muse-wonder": {"name": "Meta: Muse Wonder", "modalities": {"input": ["text", "image", "video", "file", "audio"], "output": ["text"]}, "limit": {"context": 1048576}},
@@ -21485,6 +21538,7 @@
         }
       },
       "gemini-4-argon": {
+        "status": "deprecated",
         "name": "Gemini 4 Argon",
         "limit": {
           "context": 128000
@@ -25693,7 +25747,7 @@
       "gemini-4-neon": { "name": "Gemini 4 Neon" },
       "gemini-4-hydrogen": { "name": "Gemini 4 Hydrogen" },
       "gemini-4-carbon": { "name": "Gemini 4 Carbon" },
-      "gemini-4-argon": { "name": "Gemini 4 Argon" },
+      "gemini-4-argon": { "name": "Gemini 4 Argon" , "status": "deprecated"},
       "gemini-3.8-flash": { "name": "Gemini 3.8 Flash" },
       "claude-opus-5-5": { "name": "Claude Opus 5.5" },
       "claude-sonnet-5-5": { "name": "Claude Sonnet 5.5" },
@@ -25991,7 +26045,7 @@
       "gpt-6.2-astra": { "name": "GPT-6.2 Astra" },
       "grok-4.7": { "name": "Grok 4.7" },
       "grok-4.6": { "name": "Grok 4.6" },
-      "gemini-4-argon": { "name": "Gemini 4 Argon" },
+      "gemini-4-argon": { "name": "Gemini 4 Argon" , "status": "deprecated"},
       "gemini-4-neon": { "name": "Gemini 4 Neon" },
       "gemini-4-hydrogen": { "name": "Gemini 4 Hydrogen" },
       "gpt-6-sol": { "name": "GPT-6 Sol" },
@@ -27059,6 +27113,7 @@
         "tool_call": true
       },
       "gemini-4-argon": {
+        "status": "deprecated",
         "cost": {
           "cache_read": 0.05,
           "input": 0.3,
@@ -29588,7 +29643,7 @@
       "gpt-6-astra": {"name": "gpt-6-astra", "modalities": {"input": ["text"], "output": ["text"]}},
       "gpt-5.6-sol": {"name": "gpt-5.6-sol", "modalities": {"input": ["text"], "output": ["text"]}},
       "claude-opus-5": {"name": "claude-opus-5", "modalities": {"input": ["text"], "output": ["text"]}},
-      "[ais]gemini-4-argon": {"name": "[ais]gemini-4-argon", "modalities": {"input": ["text"], "output": ["text"]}},
+      "[ais]gemini-4-argon": {"name": "[ais]gemini-4-argon", "modalities": {"input": ["text"], "output": ["text"]}, "status": "deprecated"},
       "[ais]gemini-3.8-flash": {"name": "[ais]gemini-3.8-flash", "modalities": {"input": ["text"], "output": ["text"]}},
       "[ais]gemini-3.1-pro-preview": {"name": "[ais]gemini-3.1-pro-preview", "modalities": {"input": ["text"], "output": ["text"]}},
       "[AG2][按量]gemini-4-carbon": {"name": "[AG2][按量]gemini-4-carbon", "modalities": {"input": ["text"], "output": ["text"]}},
@@ -29606,15 +29661,15 @@
       "gpt-oss-120b-medium": {"name": "gpt-oss-120b-medium", "modalities": {"input": ["text"], "output": ["text"]}},
       "[a]gemini-4-carbon": {"name": "[a]gemini-4-carbon", "modalities": {"input": ["text"], "output": ["text"]}},
       "[AG-1028][按次]claude-opus-4-6": {"name": "[AG-1028][按次]claude-opus-4-6", "modalities": {"input": ["text"], "output": ["text"]}},
-      "[AG-Pool]gemini-4-argon": {"name": "[AG-Pool]gemini-4-argon", "modalities": {"input": ["text"], "output": ["text"]}},
+      "[AG-Pool]gemini-4-argon": {"name": "[AG-Pool]gemini-4-argon", "modalities": {"input": ["text"], "output": ["text"]}, "status": "deprecated"},
       "[AG-极][按量]gemini-4-carbon": {"name": "[AG-极][按量]gemini-4-carbon", "modalities": {"input": ["text"], "output": ["text"]}},
       "[AG2][按量]gemini-3.8-flash": {"name": "[AG2][按量]gemini-3.8-flash", "modalities": {"input": ["text"], "output": ["text"]}},
       "[AG2][按量]gemini-3.8-flash-high": {"name": "[AG2][按量]gemini-3.8-flash-high", "modalities": {"input": ["text"], "output": ["text"]}},
       "[AG2][按量]gemini-3.8-flash-low": {"name": "[AG2][按量]gemini-3.8-flash-low", "modalities": {"input": ["text"], "output": ["text"]}},
       "[AG2][按量]gemini-3.8-flash-medium": {"name": "[AG2][按量]gemini-3.8-flash-medium", "modalities": {"input": ["text"], "output": ["text"]}},
       "[AG2][按量]gemini-3.8-flash-tiered": {"name": "[AG2][按量]gemini-3.8-flash-tiered", "modalities": {"input": ["text"], "output": ["text"]}},
-      "[AG2][按量]gemini-4-argon": {"name": "[AG2][按量]gemini-4-argon", "modalities": {"input": ["text"], "output": ["text"]}},
-      "[AG2][按量]gemini-4-argon-high": {"name": "[AG2][按量]gemini-4-argon-high", "modalities": {"input": ["text"], "output": ["text"]}},
+      "[AG2][按量]gemini-4-argon": {"name": "[AG2][按量]gemini-4-argon", "modalities": {"input": ["text"], "output": ["text"]}, "status": "deprecated"},
+      "[AG2][按量]gemini-4-argon-high": {"name": "[AG2][按量]gemini-4-argon-high", "modalities": {"input": ["text"], "output": ["text"]}, "status": "deprecated"},
       "[AG2][按量]gemini-4-carbon-high": {"name": "[AG2][按量]gemini-4-carbon-high", "modalities": {"input": ["text"], "output": ["text"]}},
       "[AG2][按量]gemini-4-carbon-low": {"name": "[AG2][按量]gemini-4-carbon-low", "modalities": {"input": ["text"], "output": ["text"]}},
       "[AG2][按量]gemini-4-carbon-medium": {"name": "[AG2][按量]gemini-4-carbon-medium", "modalities": {"input": ["text"], "output": ["text"]}},
@@ -29632,10 +29687,10 @@
       "[AG2][按量]gemini-4-neon-medium": {"name": "[AG2][按量]gemini-4-neon-medium", "modalities": {"input": ["text"], "output": ["text"]}},
       "[AG2][按量]gemini-4-neon-xhigh": {"name": "[AG2][按量]gemini-4-neon-xhigh", "modalities": {"input": ["text"], "output": ["text"]}},
       "[AG][按次]gemini-3.8-flash-high": {"name": "[AG][按次]gemini-3.8-flash-high", "modalities": {"input": ["text"], "output": ["text"]}},
-      "[AG][按次]gemini-4-argon": {"name": "[AG][按次]gemini-4-argon", "modalities": {"input": ["text"], "output": ["text"]}},
+      "[AG][按次]gemini-4-argon": {"name": "[AG][按次]gemini-4-argon", "modalities": {"input": ["text"], "output": ["text"]}, "status": "deprecated"},
       "[AG][按量]gemini-3.8-flash-high": {"name": "[AG][按量]gemini-3.8-flash-high", "modalities": {"input": ["text"], "output": ["text"]}},
-      "[AG][按量]gemini-4-argon": {"name": "[AG][按量]gemini-4-argon", "modalities": {"input": ["text"], "output": ["text"]}},
-      "[ais]gemini-4-argon-search": {"name": "[ais]gemini-4-argon-search", "modalities": {"input": ["text"], "output": ["text"]}},
+      "[AG][按量]gemini-4-argon": {"name": "[AG][按量]gemini-4-argon", "modalities": {"input": ["text"], "output": ["text"]}, "status": "deprecated"},
+      "[ais]gemini-4-argon-search": {"name": "[ais]gemini-4-argon-search", "modalities": {"input": ["text"], "output": ["text"]}, "status": "deprecated"},
       "[ais]gemini-4-carbon": {"name": "[ais]gemini-4-carbon", "modalities": {"input": ["text"], "output": ["text"]}},
       "[ais]gemini-4-hydrogen": {"name": "[ais]gemini-4-hydrogen", "modalities": {"input": ["text"], "output": ["text"]}},
       "[ais]gemini-4-neon": {"name": "[ais]gemini-4-neon", "modalities": {"input": ["text"], "output": ["text"]}},
@@ -29695,23 +29750,23 @@
       "[代码克]claude-fable-5": {"name": "[代码克]claude-fable-5", "modalities": {"input": ["text"], "output": ["text"]}},
       "[代码克]claude-sonnet-5": {"name": "[代码克]claude-sonnet-5", "modalities": {"input": ["text"], "output": ["text"]}},
       "[抗截断][ais]gemini-3.8-flash": {"name": "[抗截断][ais]gemini-3.8-flash", "modalities": {"input": ["text"], "output": ["text"]}},
-      "[抗截断][ais]gemini-4-argon": {"name": "[抗截断][ais]gemini-4-argon", "modalities": {"input": ["text"], "output": ["text"]}},
+      "[抗截断][ais]gemini-4-argon": {"name": "[抗截断][ais]gemini-4-argon", "modalities": {"input": ["text"], "output": ["text"]}, "status": "deprecated"},
       "[抗截断][ais]gemini-4-carbon": {"name": "[抗截断][ais]gemini-4-carbon", "modalities": {"input": ["text"], "output": ["text"]}},
       "[抗截断][ais]gemini-4-hydrogen": {"name": "[抗截断][ais]gemini-4-hydrogen", "modalities": {"input": ["text"], "output": ["text"]}},
       "[抗截断][ais]gemini-4-neon": {"name": "[抗截断][ais]gemini-4-neon", "modalities": {"input": ["text"], "output": ["text"]}},
-      "[抗截断][特价纯血]gemini-4-argon": {"name": "[抗截断][特价纯血]gemini-4-argon", "modalities": {"input": ["text"], "output": ["text"]}},
-      "[拼好模]gemini-4-argon": {"name": "[拼好模]gemini-4-argon", "modalities": {"input": ["text"], "output": ["text"]}},
+      "[抗截断][特价纯血]gemini-4-argon": {"name": "[抗截断][特价纯血]gemini-4-argon", "modalities": {"input": ["text"], "output": ["text"]}, "status": "deprecated"},
+      "[拼好模]gemini-4-argon": {"name": "[拼好模]gemini-4-argon", "modalities": {"input": ["text"], "output": ["text"]}, "status": "deprecated"},
       "[按次]gemini-3.1-pro-high": {"name": "[按次]gemini-3.1-pro-high", "modalities": {"input": ["text"], "output": ["text"]}},
       "[按次]gemini-3.5-flash-high": {"name": "[按次]gemini-3.5-flash-high", "modalities": {"input": ["text"], "output": ["text"]}},
       "[按次]gemini-3.6-flash-high": {"name": "[按次]gemini-3.6-flash-high", "modalities": {"input": ["text"], "output": ["text"]}},
       "[按次]gemini-3.8-flash-high": {"name": "[按次]gemini-3.8-flash-high", "modalities": {"input": ["text"], "output": ["text"]}},
-      "[按次]gemini-4-argon": {"name": "[按次]gemini-4-argon", "modalities": {"input": ["text"], "output": ["text"]}},
-      "[按次]gemini-4-argon-high": {"name": "[按次]gemini-4-argon-high", "modalities": {"input": ["text"], "output": ["text"]}},
+      "[按次]gemini-4-argon": {"name": "[按次]gemini-4-argon", "modalities": {"input": ["text"], "output": ["text"]}, "status": "deprecated"},
+      "[按次]gemini-4-argon-high": {"name": "[按次]gemini-4-argon-high", "modalities": {"input": ["text"], "output": ["text"]}, "status": "deprecated"},
       "[新品]kimi-k3.1-pro": {"name": "[新品]kimi-k3.1-pro", "modalities": {"input": ["text"], "output": ["text"]}},
       "[特价]ac-claude-opus-4-6": {"name": "[特价]ac-claude-opus-4-6", "modalities": {"input": ["text"], "output": ["text"]}},
       "[神秘]gemini-3.1-pro": {"name": "[神秘]gemini-3.1-pro", "modalities": {"input": ["text"], "output": ["text"]}},
       "[神秘]gemini-3.6-flash": {"name": "[神秘]gemini-3.6-flash", "modalities": {"input": ["text"], "output": ["text"]}},
-      "[稳定][AG][按次]gemini-4-argon": {"name": "[稳定][AG][按次]gemini-4-argon", "modalities": {"input": ["text"], "output": ["text"]}},
+      "[稳定][AG][按次]gemini-4-argon": {"name": "[稳定][AG][按次]gemini-4-argon", "modalities": {"input": ["text"], "output": ["text"]}, "status": "deprecated"},
       "[超分]gpt-image-2": {"name": "[超分]gpt-image-2", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}},
       "[超分]gpt-image-2.5": {"name": "[超分]gpt-image-2.5", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}},
       "[超分]gpt-image-2.5-flare": {"name": "[超分]gpt-image-2.5-flare", "type": "image", "modalities": {"input": ["text", "image"], "output": ["image"]}},
@@ -30747,7 +30802,7 @@
     "models": {
       "gemini-4-neon": {"name":"gemini-4-neon","modalities":{"input":["text"],"output":["text"]}},
       "gemini-4-hydrogen": {"name":"gemini-4-hydrogen","modalities":{"input":["text"],"output":["text"]}},
-      "gemini-4-argon": {"name":"gemini-4-argon","modalities":{"input":["text"],"output":["text"]}},
+      "gemini-4-argon": {"name":"gemini-4-argon","modalities":{"input":["text"],"output":["text"]}, "status": "deprecated"},
       "gemini-4-carbon": {"name":"gemini-4-carbon","modalities":{"input":["text"],"output":["text"]}},
       "claude-fable-5.2": {"name":"claude-fable-5.2","modalities":{"input":["text"],"output":["text"]}},
       "claude-sonnet-5.5": {"name":"claude-sonnet-5.5","modalities":{"input":["text"],"output":["text"]}},
@@ -33920,8 +33975,34 @@
     }
   },
   "opper": {
-    "_existing_only": true,
-    "icon": "opper.png"
+    "id": "opper",
+    "name": "Opper",
+    "api": "https://api.opper.ai/v3/compat",
+    "homepage": "https://opper.ai/",
+    "doc": "https://opper.ai/aleph-alpha/bienenelfe-1-1",
+    "icon": "opper.png",
+    "models": {
+      "alephalpha/bienenelfe-1.1": {
+        "name": "Aleph Alpha: Bienenelfe 1.1 (Opper)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 262144
+        },
+        "cost": {
+          "input": 0.2,
+          "output": 0.39
+        },
+        "reasoning": true,
+        "tool_call": true
+      }
+    }
   },
   "optracloud": {
     "id": "optracloud",
@@ -34925,7 +35006,7 @@
       "google/gemini-4-carbon": {"name": "Gemini 4 Carbon", "modalities": {"input": ["text"], "output": ["text"]}},
       "google/gemini-4-neon": {"name": "Gemini 4 Neon", "modalities": {"input": ["text"], "output": ["text"]}},
       "google/gemini-4-hydrogen": {"name": "Gemini 4 Hydrogen", "modalities": {"input": ["text"], "output": ["text"]}},
-      "google/gemini-4-argon": {"name": "Gemini 4 Argon", "modalities": {"input": ["text"], "output": ["text"]}},
+      "google/gemini-4-argon": {"name": "Gemini 4 Argon", "modalities": {"input": ["text"], "output": ["text"]}, "status": "deprecated"},
       "google/gemini-3.8-flash": {"name": "Gemini 3.8 Flash", "modalities": {"input": ["text"], "output": ["text"]}},
       "google/gemini-3.7-flash": {"name": "Gemini 3.7 Flash", "modalities": {"input": ["text"], "output": ["text"]}},
       "google/gemini-3.6-flash": {"name": "Gemini 3.6 Flash", "modalities": {"input": ["text"], "output": ["text"]}},
@@ -35846,7 +35927,7 @@
     "models": {
       "anthropic/claude-fable-5.2": { "name": "Claude Fable 5.2" },
       "openai/gpt-6.3-astra": { "name": "GPT-6.3 Astra" },
-      "google/gemini-4-argon": { "name": "Gemini 4 Argon" },
+      "google/gemini-4-argon": { "name": "Gemini 4 Argon" , "status": "deprecated"},
       "x-ai/grok-4.7": { "name": "Grok 4.7" },
       "private/kimi-k3-1-pro": { "name": "Kimi K3.1 Pro (Private)" },
       "private/gpt-oss-120b": { "name": "gpt-oss-120b (Private)" },
@@ -36289,7 +36370,7 @@
       "gemini-3.7-flash": {"name": "gemini-3.7-flash", "modalities": {"input": ["text"], "output": ["text"]}, "cost": {"input": 0.15, "output": 0.6}},
       "gemini-3.8-flash": {"name": "gemini-3.8-flash", "modalities": {"input": ["text"], "output": ["text"]}, "cost": {"input": 0.15, "output": 0.9}},
       "gemini-3.8-flash-ci": {"name": "gemini-3.8-flash-ci", "modalities": {"input": ["text"], "output": ["text"]}},
-      "gemini-4-argon": {"name": "gemini-4-argon", "modalities": {"input": ["text"], "output": ["text"]}, "cost": {"input": 0.6, "output": 3.0}},
+      "gemini-4-argon": {"name": "gemini-4-argon", "modalities": {"input": ["text"], "output": ["text"]}, "cost": {"input": 0.6, "output": 3.0}, "status": "deprecated"},
       "gemini-4-carbon": {"name": "gemini-4-carbon", "modalities": {"input": ["text"], "output": ["text"]}, "cost": {"input": 0.6, "output": 3.0, "cache_read": 0.03}},
       "gemini-4-hydrogen": {"name": "gemini-4-hydrogen", "modalities": {"input": ["text"], "output": ["text"]}, "cost": {"input": 0.45, "output": 2.25, "cache_read": 0.045}},
       "gemini-4-neon": {"name": "gemini-4-neon", "modalities": {"input": ["text"], "output": ["text"]}, "cost": {"input": 1.5, "output": 7.5, "cache_read": 0.075}},
@@ -37020,7 +37101,7 @@
       "gemini-4-neon": {"name": "gemini-4-neon", "modalities": {"input": ["text"], "output": ["text"]}},
       "gemini-4-hydrogen": {"name": "gemini-4-hydrogen", "modalities": {"input": ["text"], "output": ["text"]}},
       "gemini-4-carbon": {"name": "gemini-4-carbon", "modalities": {"input": ["text"], "output": ["text"]}},
-      "gemini-4-argon": {"name": "gemini-4-argon", "modalities": {"input": ["text"], "output": ["text"]}},
+      "gemini-4-argon": {"name": "gemini-4-argon", "modalities": {"input": ["text"], "output": ["text"]}, "status": "deprecated"},
       "gpt-live-1": {"name": "GPT Live-1", "type": "audio", "modalities": {"input": ["audio", "text"], "output": ["audio", "text"]}},
       "gpt-live-1.1": {"name": "GPT Live-1.1", "type": "audio", "modalities": {"input": ["audio", "text"], "output": ["audio", "text"]}}
     }
@@ -37820,6 +37901,7 @@
         }
       },
       "gemini-4-argon": {
+        "status": "deprecated",
         "name": "Gemini 4 Argon",
         "limit": {
           "context": 1000000,
@@ -39950,7 +40032,7 @@
       "gemini-3.6-flash": {"name": "Gemini 3.6 Flash", "type": "text", "modalities": {"input": ["text"], "output": ["text"]}, "cost": {"input": 0.6, "output": 3.0}},
       "gemini-3.7-flash": {"name": "Gemini 3.7 Flash", "type": "text", "modalities": {"input": ["text"], "output": ["text"]}, "cost": {"input": 0.6, "output": 3.0}},
       "gemini-3.8-flash": {"name": "Gemini 3.8 Flash", "type": "text", "modalities": {"input": ["text"], "output": ["text"]}, "cost": {"input": 0.6, "output": 3.0}},
-      "gemini-4-argon": {"name": "Gemini 4 Argon", "type": "text", "modalities": {"input": ["text"], "output": ["text"]}, "cost": {"input": 3.2, "output": 16.0}},
+      "gemini-4-argon": {"name": "Gemini 4 Argon", "type": "text", "modalities": {"input": ["text"], "output": ["text"]}, "cost": {"input": 3.2, "output": 16.0}, "status": "deprecated"},
       "gemini-4-carbon": {"name": "Gemini 4 Carbon", "type": "text", "modalities": {"input": ["text"], "output": ["text"]}, "cost": {"input": 3.2, "output": 16.0}},
       "gemini-4-hydrogen": {"name": "Gemini 4 Hydrogen", "type": "text", "modalities": {"input": ["text"], "output": ["text"]}, "cost": {"input": 1.2, "output": 6.0}},
       "gemini-4-neon": {"name": "Gemini 4 Neon", "type": "text", "modalities": {"input": ["text"], "output": ["text"]}, "cost": {"input": 2.4, "output": 12.0}},
@@ -42844,6 +42926,7 @@
         }
       },
       "gemini-4-argon": {
+        "status": "deprecated",
         "name": "Gemini 4 Argon",
         "modalities": {
           "input": [
@@ -43894,6 +43977,7 @@
         }
       },
       "req/gemini-4-argon": {
+        "status": "deprecated",
         "name": "Gemini 4 Argon",
         "modalities": {
           "input": [
@@ -47692,7 +47776,7 @@
       "claude-opus-5": {"name": "claude-opus-5", "modalities": {"input": ["text", "image"], "output": ["text"]}},
       "gpt-6-astra": {"name": "gpt-6-astra", "modalities": {"input": ["text", "image"], "output": ["text"]}},
       "gpt-6.1-sol": {"name": "gpt-6.1-sol", "modalities": {"input": ["text", "image"], "output": ["text"]}},
-      "gemini-4-argon": {"name": "gemini-4-argon", "modalities": {"input": ["text", "image", "video", "audio"], "output": ["text"]}},
+      "gemini-4-argon": {"name": "gemini-4-argon", "modalities": {"input": ["text", "image", "video", "audio"], "output": ["text"]}, "status": "deprecated"},
       "kimi-k3.1-pro": {"name": "kimi-k3.1-pro", "modalities": {"input": ["text"], "output": ["text"]}},
       "mimo-v2.6-pro": {"name": "mimo-v2.6-pro", "modalities": {"input": ["text", "image", "video", "audio"], "output": ["text"]}},
       "hy4": {"name": "hy4", "modalities": {"input": ["text", "image"], "output": ["text"]}},
@@ -49110,7 +49194,7 @@
       "gpt-6.2-sol": {"name": "GPT-6.2 Sol"},
       "claude-sonnet-5-5": {"name": "Claude Sonnet 5.5"},
       "claude-opus-5-5": {"name": "Claude Opus 5.5"},
-      "gemini-4-argon": {"name": "Gemini 4 Argon"},
+      "gemini-4-argon": {"name": "Gemini 4 Argon", "status": "deprecated"},
       "jina-embeddings-v5-omni-small": {"name": "Jina Embeddings v5 Omni Small", "type": "embedding"},
       "jina-reranker-v2-base-multilingual": {"name": "Jina Reranker v2 Base Multilingual", "type": "reranking"},
       "image-fast": {"name": "Truo image-fast", "type": "image"},
@@ -49474,7 +49558,7 @@
       "google/gemini-3.7-flash": {"name": "Gemini 3.7 Flash", "modalities": {"input": ["text"], "output": ["text"]}},
       "google/gemini-3.8-flash": {"name": "Gemini 3.8 Flash", "modalities": {"input": ["text"], "output": ["text"]}},
       "google/gemini-4-neon": {"name": "Gemini 4 Neon", "modalities": {"input": ["text"], "output": ["text"]}},
-      "google/gemini-4-argon": {"name": "Gemini 4 Argon", "modalities": {"input": ["text"], "output": ["text"]}},
+      "google/gemini-4-argon": {"name": "Gemini 4 Argon", "modalities": {"input": ["text"], "output": ["text"]}, "status": "deprecated"},
       "google/gemini-4-carbon": {"name": "Gemini 4 Carbon", "modalities": {"input": ["text"], "output": ["text"]}},
       "google/gemini-4-hydrogen": {"name": "Gemini 4 Hydrogen", "modalities": {"input": ["text"], "output": ["text"]}},
       "xai/grok-4.5": {"name": "Grok 4.5", "modalities": {"input": ["text"], "output": ["text"]}},
@@ -51047,7 +51131,7 @@
       "claude-fable-5-2": { "name": "claude-fable-5-2" },
       "claude-opus-5-5": { "name": "claude-opus-5-5" },
       "claude-sonnet-5-5": { "name": "claude-sonnet-5-5" },
-      "gemini-4-argon": { "name": "gemini-4-argon" },
+      "gemini-4-argon": { "name": "gemini-4-argon" , "status": "deprecated"},
       "gemini-4-carbon": { "name": "gemini-4-carbon" },
       "grok-4.5": { "name": "grok-4.5" },
       "gpt-image-2.5": { "name": "gpt-image-2.5", "type": "image" },
@@ -51423,6 +51507,7 @@
         "limit": { "context": 1048576 }
       },
       "google/gemini-4-argon": {
+        "status": "deprecated",
         "name": "Gemini 4 Argon",
         "modalities": { "input": ["text", "image"], "output": ["text"] },
         "limit": { "context": 1048576 }
@@ -52130,7 +52215,7 @@
       "anthropic/claude-opus-5.5": { "name": "anthropic/claude-opus-5.5" },
       "anthropic/claude-sonnet-5.5": { "name": "anthropic/claude-sonnet-5.5" },
       "anthropic/claude-haiku-5.5": { "name": "anthropic/claude-haiku-5.5" },
-      "google/gemini-4-argon": { "name": "google/gemini-4-argon" },
+      "google/gemini-4-argon": { "name": "google/gemini-4-argon" , "status": "deprecated"},
       "google/gemini-3.8-flash": { "name": "google/gemini-3.8-flash" },
       "x-ai/grok-4.7": { "name": "x-ai/grok-4.7" },
       "deepseek/deepseek-v4.1-flash-economy": { "name": "deepseek/deepseek-v4.1-flash-economy" },
@@ -54177,6 +54262,7 @@
         }
       },
       "gemini-4-argon": {
+        "status": "deprecated",
         "name": "Gemini 4 Argon",
         "cost": {
           "input": 1.4,
@@ -54591,6 +54677,7 @@
         }
       },
       "gemini-4-argon": {
+        "status": "deprecated",
         "name": "Gemini 4 Argon",
         "limit": {
           "context": 1048576,
@@ -54759,6 +54846,7 @@
         }
       },
       "google/gemini-4-argon": {
+        "status": "deprecated",
         "name": "Gemini 4 Argon",
         "limit": {
           "context": 1048576
@@ -55751,6 +55839,7 @@
         }
       },
       "gemini-4-argon": {
+        "status": "deprecated",
         "name": "gemini-4-argon",
         "modalities": {
           "input": [
@@ -57730,6 +57819,7 @@
         "name": "GPT-6 Luna"
       },
       "gemini-4-argon": {
+        "status": "deprecated",
         "name": "Gemini 4 Argon"
       }
     }
@@ -58052,6 +58142,7 @@
         "name": "Claude Fable 5.2"
       },
       "gemini-4-argon": {
+        "status": "deprecated",
         "name": "Gemini 4 Argon"
       },
       "kimi-k3.1-pro": {
@@ -58663,17 +58754,17 @@
       "[A]gemini-3.1-pro": {"name": "[A]gemini-3.1-pro"},
       "[A]gemini-3.5-flash-lite": {"name": "[A]gemini-3.5-flash-lite"},
       "[A]gemini-3.6-flash": {"name": "[A]gemini-3.6-flash"},
-      "[A]gemini-4-argon": {"name": "[A]gemini-4-argon"},
+      "[A]gemini-4-argon": {"name": "[A]gemini-4-argon", "status": "deprecated"},
       "[A]gemini-4-hydrogen": {"name": "[A]gemini-4-hydrogen"},
       "[A]gemini-4-neon": {"name": "[A]gemini-4-neon"},
-      "[E]gemini-4-argon": {"name": "[E]gemini-4-argon"},
-      "[E]gemini-4-argon-search": {"name": "[E]gemini-4-argon-search"},
+      "[E]gemini-4-argon": {"name": "[E]gemini-4-argon", "status": "deprecated"},
+      "[E]gemini-4-argon-search": {"name": "[E]gemini-4-argon-search", "status": "deprecated"},
       "[E]gemini-4-carbon": {"name": "[E]gemini-4-carbon"},
       "[E]gemini-4-carbon-search": {"name": "[E]gemini-4-carbon-search"},
       "[E]gemini-4-hydrogen": {"name": "[E]gemini-4-hydrogen"},
       "[E]gemini-4-hydrogen-search": {"name": "[E]gemini-4-hydrogen-search"},
       "[M]gemini-3.8-flash": {"name": "[M]gemini-3.8-flash"},
-      "[M]gemini-4-argon": {"name": "[M]gemini-4-argon"},
+      "[M]gemini-4-argon": {"name": "[M]gemini-4-argon", "status": "deprecated"},
       "[M]gemini-4-hydrogen": {"name": "[M]gemini-4-hydrogen"},
       "[M]gemini-4-neon": {"name": "[M]gemini-4-neon"},
       "agnes-2.5-flash": {"name": "agnes-2.5-flash"},
@@ -58723,7 +58814,7 @@
       "gemini-3.6-flash": {"name": "gemini-3.6-flash"},
       "gemini-3.7-flash": {"name": "gemini-3.7-flash"},
       "gemini-3.8-flash": {"name": "gemini-3.8-flash"},
-      "gemini-4-argon": {"name": "gemini-4-argon"},
+      "gemini-4-argon": {"name": "gemini-4-argon", "status": "deprecated"},
       "gemini-4-carbon": {"name": "gemini-4-carbon"},
       "gemini-4-hydrogen": {"name": "gemini-4-hydrogen"},
       "gemini-4-neon": {"name": "gemini-4-neon"},
@@ -58969,10 +59060,10 @@
       "gemini-3.1-pro-preview": {"name": "gemini-3.1-pro-preview"},
       "gemini-3.5-flash": {"name": "gemini-3.5-flash"},
       "gemini-3.8-flash": {"name": "gemini-3.8-flash"},
-      "gemini-4-argon": {"name": "gemini-4-argon"},
-      "gemini-4-argon-high": {"name": "gemini-4-argon-high"},
-      "gemini-4-argon-low": {"name": "gemini-4-argon-low"},
-      "gemini-4-argon-medium": {"name": "gemini-4-argon-medium"},
+      "gemini-4-argon": {"name": "gemini-4-argon", "status": "deprecated"},
+      "gemini-4-argon-high": {"name": "gemini-4-argon-high", "status": "deprecated"},
+      "gemini-4-argon-low": {"name": "gemini-4-argon-low", "status": "deprecated"},
+      "gemini-4-argon-medium": {"name": "gemini-4-argon-medium", "status": "deprecated"},
       "gemini-4-hydrogen": {"name": "gemini-4-hydrogen"},
       "gemini-4-neon": {"name": "gemini-4-neon"},
       "glm-5": {"name": "glm-5"},
@@ -59140,7 +59231,7 @@
       "gemini-3.6-flash(按次)": {"name": "gemini-3.6-flash(按次)"},
       "gemini-3.7-flash(按次)": {"name": "gemini-3.7-flash(按次)"},
       "gemini-3.8-flash(按次)": {"name": "gemini-3.8-flash(按次)"},
-      "gemini-4-argon(按次)": {"name": "gemini-4-argon(按次)"},
+      "gemini-4-argon(按次)": {"name": "gemini-4-argon(按次)", "status": "deprecated"},
       "gemini-4-carbon(按次)": {"name": "gemini-4-carbon(按次)"},
       "gemini-4-hydrogen(按次)": {"name": "gemini-4-hydrogen(按次)"},
       "gemini-4-neon(按次)": {"name": "gemini-4-neon(按次)"},
@@ -59216,7 +59307,7 @@
       "gemini-2.5-pro": {"name": "gemini-2.5-pro"},
       "gemini-3-flash": {"name": "gemini-3-flash"},
       "gemini-3.1-pro": {"name": "gemini-3.1-pro"},
-      "gemini-4-argon": {"name": "gemini-4-argon"},
+      "gemini-4-argon": {"name": "gemini-4-argon", "status": "deprecated"},
       "glm-4.6": {"name": "glm-4.6"},
       "glm-4.7": {"name": "glm-4.7"},
       "glm-5": {"name": "glm-5"},
@@ -65780,6 +65871,7 @@
         "name": "gemini-3.8-flash"
       },
       "google/gemini-4-argon": {
+        "status": "deprecated",
         "cost": {
           "cache_read": 0.2,
           "input": 4.0,
@@ -67924,6 +68016,7 @@
         }
       },
       "gemini-4-argon": {
+        "status": "deprecated",
         "name": "Gemini 4 Argon",
         "modalities": {
           "input": [
@@ -70516,6 +70609,7 @@
         "name": "Gemini 3.8 Flash"
       },
       "gemini-4-argon": {
+        "status": "deprecated",
         "cost": {
           "input": 4.4,
           "output": 22.0
@@ -78114,6 +78208,7 @@
         "type": "speech"
       },
       "google/gemini-4-argon": {
+        "status": "deprecated",
         "cost": {
           "input": 3.800002,
           "output": 19.000008
@@ -92456,6 +92551,7 @@
         }
       },
       "google/gemini-4-argon": {
+        "status": "deprecated",
         "name": "Gemini 4 Argon",
         "modalities": {
           "input": [
@@ -98285,7 +98381,7 @@
       "gemini-3.8-flash": {"name": "gemini-3.8-flash", "modalities": {"input": ["text", "image", "audio", "video"], "output": ["text"]}, "limit": {"context": 1048576, "output": 65536}, "cost": {"input": 0.75, "output": 3.75, "cache_read": 0.075}},
       "gemini-3.8-flash-tts": {"name": "gemini-3.8-flash-tts", "type": "speech", "modalities": {"input": ["text"], "output": ["speech"]}, "cost": {"input": 0.5, "output": 9.0, "cache_read": 0.125}},
       "gemini-3.8-live": {"name": "gemini-3.8-live", "modalities": {"input": ["text", "image", "audio", "video"], "output": ["text", "audio"]}, "cost": {"input": 0.75, "output": 4.5}},
-      "gemini-4-argon": {"name": "gemini-4-argon", "modalities": {"input": ["text", "image", "audio", "video", "file"], "output": ["text"]}, "limit": {"context": 1048576, "output": 1048576}},
+      "gemini-4-argon": {"name": "gemini-4-argon", "modalities": {"input": ["text", "image", "audio", "video", "file"], "output": ["text"]}, "limit": {"context": 1048576, "output": 1048576}, "status": "deprecated"},
       "gemini-4-carbon": {"name": "gemini-4-carbon", "modalities": {"input": ["audio", "file", "image", "text", "video"], "output": ["text"]}, "tool_call": true, "reasoning": true, "limit": {"context": 1048576, "output": 1048576}},
       "gemini-4-hydrogen": {"name": "gemini-4-hydrogen", "modalities": {"input": ["text", "image", "audio", "video", "pdf"], "output": ["text"]}, "limit": {"context": 1000000, "output": 1000000}},
       "gemini-4-live": {"name": "gemini-4-live", "modalities": {"input": ["text", "image", "audio", "video"], "output": ["text", "audio"]}, "limit": {"context": 128000, "output": 64000}},
@@ -105620,6 +105716,7 @@
         }
       },
       "gemini-4-argon": {
+        "status": "deprecated",
         "name": "Gemini 4 Argon (Moyra)",
         "modalities": {
           "input": [
@@ -110560,6 +110657,7 @@
         "free_conditions": "Conditional free trial key via Telegram bot when offered (subscribe to news channel; revoked on unsubscribe); not a permanent free tier. Prices shown are USD conversions of RUB billing and float with exchange rate."
       },
       "gemini-4-argon": {
+        "status": "deprecated",
         "name": "gemini-4-argon (Nexus Hub)",
         "modalities": {
           "input": [
@@ -116783,6 +116881,1035 @@
         },
         "free": true,
         "free_conditions": "New accounts start with $20 in credits; pay-as-you-go thereafter, plus per-connection-minute audio pricing."
+      }
+    }
+  },
+  "tianji-ai": {
+    "id": "tianji-ai",
+    "name": "天机 AI",
+    "api": "https://api.tianji.cc.cd/v1",
+    "homepage": "https://api.tianji.cc.cd/",
+    "doc": "https://api.tianji.cc.cd/api/pricing",
+    "models": {
+      "muse-spark": {
+        "name": "Muse Spark (天机 AI)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.1,
+          "output": 0.2
+        },
+        "free": true,
+        "free_conditions": "Linux DO TL1+ invite registration grants 10 site credits; daily check-in adds $0.15-0.25. Limits: 3 concurrent, 20 requests/minute."
+      },
+      "deepseek-v4.1-flash": {
+        "name": "DeepSeek V4.1 Flash (天机 AI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.064,
+          "output": 0.24
+        },
+        "free": true,
+        "free_conditions": "Linux DO TL1+ invite registration grants 10 site credits; daily check-in adds $0.15-0.25. Limits: 3 concurrent, 20 requests/minute."
+      },
+      "z-ai/glm-5.3-flash": {
+        "name": "GLM-5.3 Flash (天机 AI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.15,
+          "output": 0.4
+        },
+        "free": true,
+        "free_conditions": "Linux DO TL1+ invite registration grants 10 site credits; daily check-in adds $0.15-0.25. Limits: 3 concurrent, 20 requests/minute."
+      },
+      "gpt-5.3-codex": {
+        "name": "GPT-5.3 Codex (天机 AI)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.15,
+          "output": 0.9
+        },
+        "free": true,
+        "free_conditions": "Linux DO TL1+ invite registration grants 10 site credits; daily check-in adds $0.15-0.25. Limits: 3 concurrent, 20 requests/minute."
+      },
+      "gpt-5.5": {
+        "name": "GPT-5.5 (天机 AI)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.3,
+          "output": 1.8
+        },
+        "free": true,
+        "free_conditions": "Linux DO TL1+ invite registration grants 10 site credits; daily check-in adds $0.15-0.25. Limits: 3 concurrent, 20 requests/minute."
+      },
+      "gpt-6.1-sol": {
+        "name": "GPT-6.1 Sol (天机 AI)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.6,
+          "output": 3.6
+        },
+        "free": true,
+        "free_conditions": "Linux DO TL1+ invite registration grants 10 site credits; daily check-in adds $0.15-0.25. Limits: 3 concurrent, 20 requests/minute."
+      },
+      "gpt-6-astra": {
+        "name": "GPT-6 Astra (天机 AI)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 1.5,
+          "output": 9.0
+        },
+        "free": true,
+        "free_conditions": "Linux DO TL1+ invite registration grants 10 site credits; daily check-in adds $0.15-0.25. Limits: 3 concurrent, 20 requests/minute."
+      },
+      "muse-image": {
+        "name": "Muse Image (天机 AI)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        },
+        "type": "image",
+        "free": true,
+        "free_conditions": "Linux DO TL1+ invite registration grants 10 site credits; daily check-in adds $0.15-0.25. Limits: 3 concurrent, 20 requests/minute."
+      },
+      "gpt-image-2": {
+        "name": "GPT Image 2 (天机 AI)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        },
+        "type": "image",
+        "free": true,
+        "free_conditions": "Linux DO TL1+ invite registration grants 10 site credits; daily check-in adds $0.15-0.25. Limits: 3 concurrent, 20 requests/minute."
+      }
+    }
+  },
+  "chongcheapi": {
+    "id": "chongcheapi",
+    "name": "崇澈 ChongChe Api",
+    "api": "https://chongcheapi.com/v1",
+    "homepage": "https://chongcheapi.com/",
+    "doc": "https://chongcheapi.com/api/pricing",
+    "models": {
+      "gpt-5.6-sol": {
+        "name": "GPT-5.6 Sol (ChongChe)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "free": true,
+        "free_conditions": "New users can receive up to $10 in trial credits via launch activities (reply/group/daily quotas)."
+      },
+      "grok-4.7": {
+        "name": "Grok 4.7 (ChongChe)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "free": true,
+        "free_conditions": "New users can receive up to $10 in trial credits via launch activities (reply/group/daily quotas)."
+      },
+      "mimo-v2.6-pro": {
+        "name": "MiMo V2.6 Pro (ChongChe)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "free": true,
+        "free_conditions": "New users can receive up to $10 in trial credits via launch activities (reply/group/daily quotas)."
+      },
+      "mimo-v2.6-flash": {
+        "name": "MiMo V2.6 Flash (ChongChe)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "free": true,
+        "free_conditions": "New users can receive up to $10 in trial credits via launch activities (reply/group/daily quotas)."
+      },
+      "glm-5.3-flash": {
+        "name": "GLM-5.3 Flash (ChongChe)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "free": true,
+        "free_conditions": "New users can receive up to $10 in trial credits via launch activities (reply/group/daily quotas)."
+      },
+      "minimax-m3.1-flash": {
+        "name": "MiniMax M3.1 Flash (ChongChe)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "free": true,
+        "free_conditions": "New users can receive up to $10 in trial credits via launch activities (reply/group/daily quotas)."
+      },
+      "claude-fable-5": {
+        "name": "Claude Fable 5 (ChongChe)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "free": true,
+        "free_conditions": "New users can receive up to $10 in trial credits via launch activities (reply/group/daily quotas)."
+      },
+      "deepseek-v4.1-flash-1017": {
+        "name": "DeepSeek V4.1 Flash 1017 (ChongChe)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "free": true,
+        "free_conditions": "New users can receive up to $10 in trial credits via launch activities (reply/group/daily quotas)."
+      },
+      "kling-4.0-flash": {
+        "name": "Kling 4.0 Flash (ChongChe)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        },
+        "type": "video",
+        "free": true,
+        "free_conditions": "New users can receive up to $10 in trial credits via launch activities."
+      },
+      "seedance-2.0": {
+        "name": "Seedance 2.0 (ChongChe)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        },
+        "type": "video",
+        "free": true,
+        "free_conditions": "New users can receive up to $10 in trial credits via launch activities."
+      },
+      "muse-video-2.0": {
+        "name": "Muse Video 2.0 (ChongChe)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        },
+        "type": "video",
+        "free": true,
+        "free_conditions": "New users can receive up to $10 in trial credits via launch activities."
+      },
+      "gpt-image-2.6-sunburst": {
+        "name": "GPT Image 2.6 Sunburst (ChongChe)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        },
+        "type": "image",
+        "free": true,
+        "free_conditions": "New users can receive up to $10 in trial credits via launch activities."
+      }
+    }
+  },
+  "apivale": {
+    "id": "apivale",
+    "name": "APIVALE",
+    "api": "https://api.apivale.com/v1",
+    "homepage": "https://apivale.com/",
+    "doc": "https://apivale.com/pricing",
+    "models": {
+      "glm-5.3-flash": {
+        "name": "GLM-5.3 Flash (APIVALE)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.16,
+          "output": 0.56
+        },
+        "free": true,
+        "free_conditions": "Registration grants $0.20 in credits with no credit card required; prepaid credits never expire."
+      },
+      "deepseek-v4.1-flash": {
+        "name": "DeepSeek V4.1 Flash (APIVALE)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.26,
+          "output": 1.04
+        },
+        "free": true,
+        "free_conditions": "Registration grants $0.20 in credits with no credit card required; prepaid credits never expire."
+      },
+      "MiniMax-M4": {
+        "name": "MiniMax M4 (APIVALE)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 1.0,
+          "output": 4.0
+        },
+        "free": true,
+        "free_conditions": "Registration grants $0.20 in credits with no credit card required; prepaid credits never expire."
+      },
+      "deepseek-v4-pro": {
+        "name": "DeepSeek V4 Pro (APIVALE)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 1.1,
+          "output": 3.3
+        },
+        "free": true,
+        "free_conditions": "Registration grants $0.20 in credits with no credit card required; prepaid credits never expire."
+      },
+      "qwen3.8-max": {
+        "name": "Qwen3.8 Max (APIVALE)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 2.3,
+          "output": 6.9
+        },
+        "free": true,
+        "free_conditions": "Registration grants $0.20 in credits with no credit card required; prepaid credits never expire."
+      },
+      "glm-5.4": {
+        "name": "GLM-5.4 (APIVALE)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 2.8,
+          "output": 8.82
+        },
+        "free": true,
+        "free_conditions": "Registration grants $0.20 in credits with no credit card required; prepaid credits never expire."
+      },
+      "kimi-k3": {
+        "name": "Kimi K3 (APIVALE)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 3.84,
+          "output": 19.2
+        },
+        "free": true,
+        "free_conditions": "Registration grants $0.20 in credits with no credit card required; prepaid credits never expire."
+      },
+      "claude-opus-5.5": {
+        "name": "Claude Opus 5.5 (APIVALE)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 6.0,
+          "output": 30.0
+        },
+        "free": true,
+        "free_conditions": "Registration grants $0.20 in credits with no credit card required; prepaid credits never expire."
+      }
+    }
+  },
+  "nrouter": {
+    "id": "nrouter",
+    "name": "nRouter",
+    "api": "https://api.nrouter.ai/v1",
+    "homepage": "https://nrouter.ai/",
+    "doc": "https://nrouter.ai/models",
+    "models": {
+      "nrouter/auto": {
+        "name": "nRouter Auto",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "alibaba/qwen-mt-flash": {
+        "name": "Qwen MT Flash (nRouter)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.16,
+          "output": 0.49
+        }
+      },
+      "alibaba/qwen3.8-max": {
+        "name": "Qwen3.8 Max (nRouter)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 2.0,
+          "output": 6.0
+        }
+      },
+      "openai/gpt-6-sol": {
+        "name": "GPT-6 Sol (nRouter)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 2.0,
+          "output": 10.0
+        }
+      },
+      "openai/text-embedding-3-large": {
+        "name": "Text Embedding 3 Large (nRouter)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "embedding"
+          ]
+        },
+        "cost": {
+          "input": 0.13,
+          "output": 0
+        },
+        "type": "embedding"
+      },
+      "anthropic/claude-opus-5-5": {
+        "name": "Claude Opus 5.5 (nRouter)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "google/gemini-4-neon": {
+        "name": "Gemini 4 Neon (nRouter)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "typesafe/jev": {
+        "name": "Jev (nRouter)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "66code": {
+    "id": "66code",
+    "name": "66code",
+    "api": "https://api.66code.cc/v1",
+    "homepage": "https://66code.cc/",
+    "doc": "https://66code.cc/en/developer-guide.html",
+    "models": {
+      "gpt-6.3-astra": {
+        "name": "GPT-6.3 Astra (66code)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "free": true,
+        "free_conditions": "GitHub/Google registration grants CNY 0.80 in credits that never expire."
+      },
+      "gpt-6.2-sol": {
+        "name": "GPT-6.2 Sol (66code)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "free": true,
+        "free_conditions": "GitHub/Google registration grants CNY 0.80 in credits that never expire."
+      },
+      "claude-sonnet-5-5": {
+        "name": "Claude Sonnet 5.5 (66code)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "free": true,
+        "free_conditions": "GitHub/Google registration grants CNY 0.80 in credits that never expire."
+      },
+      "claude-opus-5-5": {
+        "name": "Claude Opus 5.5 (66code)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "free": true,
+        "free_conditions": "GitHub/Google registration grants CNY 0.80 in credits that never expire."
+      },
+      "gemini-4-hydrogen": {
+        "name": "Gemini 4 Hydrogen (66code)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "free": true,
+        "free_conditions": "GitHub/Google registration grants CNY 0.80 in credits that never expire."
+      },
+      "deepseek-v4.1-flash": {
+        "name": "DeepSeek V4.1 Flash (66code)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "free": true,
+        "free_conditions": "GitHub/Google registration grants CNY 0.80 in credits that never expire."
+      },
+      "gpt-image-2.6-lite": {
+        "name": "GPT Image 2.6 Lite (66code)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        },
+        "type": "image",
+        "free": true,
+        "free_conditions": "GitHub/Google registration grants CNY 0.80 in credits that never expire."
+      },
+      "nano-banana-3": {
+        "name": "Nano Banana 3 (66code)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        },
+        "type": "image",
+        "free": true,
+        "free_conditions": "GitHub/Google registration grants CNY 0.80 in credits that never expire."
+      }
+    }
+  },
+  "onehop": {
+    "id": "onehop",
+    "name": "OneHop",
+    "api": "https://api.onehop.ai/v1",
+    "homepage": "https://onehop.ai/",
+    "doc": "https://onehop.ai/docs",
+    "models": {
+      "openai/gpt-6.3-astra": {
+        "name": "GPT-6.3 Astra (OneHop)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 6.4,
+          "output": 32.0
+        }
+      },
+      "openai/gpt-6.3-astra-eco": {
+        "name": "GPT-6.3 Astra Eco (OneHop)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 1.2,
+          "output": 6.0
+        }
+      },
+      "openai/gpt-5.5": {
+        "name": "GPT-5.5 (OneHop)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.3,
+          "output": 1.5
+        }
+      },
+      "openai/gpt-5.6-sol": {
+        "name": "GPT-5.6 Sol (OneHop)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.6,
+          "output": 3.0
+        }
+      },
+      "openai/gpt-5.6-luna": {
+        "name": "GPT-5.6 Luna (OneHop)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.1,
+          "output": 0.6
+        }
+      },
+      "zhipu/glm-5.2": {
+        "name": "GLM-5.2 (OneHop)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 1.12,
+          "output": 3.52
+        }
+      },
+      "moonshot/kimi-k2.6": {
+        "name": "Kimi K2.6 (OneHop)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 1.6,
+          "output": 8.0
+        }
+      }
+    }
+  },
+  "linkrra": {
+    "id": "linkrra",
+    "name": "Linkrra Pearl Pool",
+    "api": "https://pool.linkrra.com/v1",
+    "homepage": "https://pool.linkrra.com/",
+    "doc": "https://pool.linkrra.com/api",
+    "models": {
+      "team-planner": {
+        "name": "Team Planner (Linkrra)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.979,
+          "output": 1.736
+        }
+      },
+      "team-worker": {
+        "name": "Team Worker (Linkrra)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.068,
+          "output": 0.27
+        }
+      },
+      "meta/muse-glimmer-30b": {
+        "name": "Muse Glimmer 30B (Linkrra)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.24,
+          "output": 1.1
+        }
+      }
+    }
+  },
+  "anyformat": {
+    "id": "anyformat",
+    "name": "anyformat",
+    "api": "https://api.anyformat.ai",
+    "homepage": "https://anyformat.ai/",
+    "doc": "https://docs.anyformat.ai/concepts/how-credits-work",
+    "models": {
+      "parse-flash": {
+        "name": "Parse Flash (anyformat)",
+        "modalities": {
+          "input": [
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "extraction",
+        "free": true,
+        "free_conditions": "Registration grants 50,000 credits that never expire with no credit card required (about 2,000 standard parse pages); no monthly refill."
+      },
+      "parse-lite": {
+        "name": "Parse Lite (anyformat)",
+        "modalities": {
+          "input": [
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "extraction",
+        "free": true,
+        "free_conditions": "Registration grants 50,000 credits that never expire with no credit card required (about 2,000 standard parse pages); no monthly refill."
+      },
+      "parse-standard": {
+        "name": "Parse Standard (anyformat)",
+        "modalities": {
+          "input": [
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "extraction",
+        "free": true,
+        "free_conditions": "Registration grants 50,000 credits that never expire with no credit card required (about 2,000 standard parse pages); no monthly refill."
+      },
+      "parse-agentic": {
+        "name": "Parse Agentic (anyformat)",
+        "modalities": {
+          "input": [
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "extraction",
+        "free": true,
+        "free_conditions": "Registration grants 50,000 credits that never expire with no credit card required (about 2,000 standard parse pages); no monthly refill."
+      },
+      "extract-lite": {
+        "name": "Extract Lite (anyformat)",
+        "modalities": {
+          "input": [
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "extraction",
+        "free": true,
+        "free_conditions": "Registration grants 50,000 credits that never expire with no credit card required (about 2,000 standard parse pages); no monthly refill."
+      },
+      "extract-standard": {
+        "name": "Extract Standard (anyformat)",
+        "modalities": {
+          "input": [
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "extraction",
+        "free": true,
+        "free_conditions": "Registration grants 50,000 credits that never expire with no credit card required (about 2,000 standard parse pages); no monthly refill."
+      },
+      "extract-agentic": {
+        "name": "Extract Agentic (anyformat)",
+        "modalities": {
+          "input": [
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "extraction",
+        "free": true,
+        "free_conditions": "Registration grants 50,000 credits that never expire with no credit card required (about 2,000 standard parse pages); no monthly refill."
       }
     }
   }

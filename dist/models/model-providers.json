@@ -56200,6 +56200,32 @@
       }
     }
   },
+  "asklinus": {
+    "id": "asklinus",
+    "name": "AskLinus",
+    "api": "https://asklinus.ai/api/vdc/v1",
+    "api_key_url": "https://asklinus.ai/pricing",
+    "doc": "https://asklinus.ai/pricing",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "kimi-k3": {
+        "id": "kimi-k3",
+        "name": "Kimi K3 (AskLinus)",
+        "free": true,
+        "free_conditions": "$5 free credit for new accounts, no payment setup needed, does not expire.",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "aspose": {
     "id": "aspose",
     "name": "Aspose / Aspose.OCR",
@@ -121467,6 +121493,63 @@
       }
     }
   },
+  "dubverse": {
+    "id": "dubverse",
+    "name": "Dubverse",
+    "api": "https://macaque.dubverse.ai/api",
+    "api_key_url": "https://docs.dubverse.ai/models/overview",
+    "doc": "https://docs.dubverse.ai/models/overview",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "candy.two": {
+        "id": "candy.two",
+        "name": "Dubverse candy.two",
+        "free": true,
+        "free_conditions": "Free usage up to 5,000 characters (one-time trial allowance).",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "neo.one": {
+        "id": "neo.one",
+        "name": "Dubverse neo.one",
+        "free": true,
+        "free_conditions": "Free usage up to 5,000 characters (one-time trial allowance).",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "swift.call": {
+        "id": "swift.call",
+        "name": "Dubverse swift.call",
+        "free": true,
+        "free_conditions": "Free usage up to 5,000 characters (one-time trial allowance).",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      }
+    }
+  },
   "dxntdxtoken": {
     "id": "dxntdxtoken",
     "name": "DXNT / DX Token",
@@ -177470,6 +177553,54 @@
             "video",
             "audio",
             "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-robotics-er-2-preview": {
+        "id": "gemini-robotics-er-2-preview",
+        "name": "Gemini Robotics ER 2 Preview",
+        "free": true,
+        "free_conditions": "Free tier available; paid $1.00 input/$5.00 output per 1M tokens through 2026-12-31, rising to $2.00/$10.00 from 2027-01-01.",
+        "limit": {
+          "context": 131072
+        },
+        "cost": {
+          "input": 1,
+          "output": 5
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-robotics-er-2-streaming-preview": {
+        "id": "gemini-robotics-er-2-streaming-preview",
+        "name": "Gemini Robotics ER 2 Streaming Preview",
+        "free": true,
+        "free_conditions": "Free tier available; paid $1.00 input/$5.00 output per 1M tokens through 2026-12-31, rising to $2.00/$10.00 from 2027-01-01.",
+        "limit": {
+          "context": 131072
+        },
+        "cost": {
+          "input": 1,
+          "output": 5
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
           ],
           "output": [
             "text"
@@ -385258,6 +385389,292 @@
       "rota/resumo": {
         "id": "rota/resumo",
         "name": "rota/resumo"
+      }
+    }
+  },
+  "roteo": {
+    "id": "roteo",
+    "name": "Roteo",
+    "api": "https://api.roteo.ai/v1",
+    "api_key_url": "https://roteo.ai/docs/raw/models",
+    "doc": "https://roteo.ai/docs/raw/models",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "claude-fable-5-1": {
+        "id": "claude-fable-5-1",
+        "name": "Claude Fable 5.1 (Roteo)",
+        "limit": {
+          "context": 1048576
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-fable-5-2": {
+        "id": "claude-fable-5-2",
+        "name": "Claude Fable 5.2 (Roteo)",
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 1.45,
+          "output": 7.05,
+          "cache_read": 0.07
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-haiku-5-5": {
+        "id": "claude-haiku-5-5",
+        "name": "Claude Haiku 5.5 (Roteo)",
+        "limit": {
+          "context": 1048576
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-opus-5-5": {
+        "id": "claude-opus-5-5",
+        "name": "Claude Opus 5.5 (Roteo)",
+        "limit": {
+          "context": 1048576
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-sonnet-5-5": {
+        "id": "claude-sonnet-5-5",
+        "name": "Claude Sonnet 5.5 (Roteo)",
+        "limit": {
+          "context": 1048576
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4.1-flash-1017": {
+        "id": "deepseek-v4.1-flash-1017",
+        "name": "DeepSeek V4.1 Flash 1017 (Roteo)",
+        "limit": {
+          "context": 1048576
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-omni-1.1-flash": {
+        "id": "gemini-omni-1.1-flash",
+        "name": "Gemini Omni 1.1 Flash (Roteo)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "glm-5.3-flash": {
+        "id": "glm-5.3-flash",
+        "name": "GLM 5.3 Flash (Roteo)",
+        "limit": {
+          "context": 1048576
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6-luna": {
+        "id": "gpt-6-luna",
+        "name": "GPT-6 Luna (Roteo)",
+        "limit": {
+          "context": 1048576
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.2-astra": {
+        "id": "gpt-6.2-astra",
+        "name": "GPT-6.2 Astra (Roteo)",
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 0.56,
+          "output": 2.68,
+          "cache_read": 0.04
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.2-sol": {
+        "id": "gpt-6.2-sol",
+        "name": "GPT-6.2 Sol (Roteo)",
+        "limit": {
+          "context": 1048576
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-image-2.5": {
+        "id": "gpt-image-2.5",
+        "name": "GPT Image 2.5 (Roteo)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "kimi-k3": {
+        "id": "kimi-k3",
+        "name": "Kimi K3 (Roteo)",
+        "limit": {
+          "context": 1048576
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "nano-banana-2.1": {
+        "id": "nano-banana-2.1",
+        "name": "Nano Banana 2.1 (Roteo)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "qwen3.8-max": {
+        "id": "qwen3.8-max",
+        "name": "Qwen3.8 Max (Roteo)",
+        "limit": {
+          "context": 1048576
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "seedance-2.5": {
+        "id": "seedance-2.5",
+        "name": "Seedance 2.5 (Roteo)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "seedream-5.5": {
+        "id": "seedream-5.5",
+        "name": "Seedream 5.5 (Roteo)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "wan-3.0": {
+        "id": "wan-3.0",
+        "name": "Wan 3.0 (Roteo)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
       }
     }
   },

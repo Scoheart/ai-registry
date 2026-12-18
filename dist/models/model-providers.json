@@ -83074,7 +83074,6 @@
           "output": 1.2,
           "cache_read": 0.006
         },
-        "status": "deprecated",
         "tool_call": true,
         "reasoning": true,
         "modalities": {
@@ -145476,6 +145475,19 @@
         "name": "GPT Image 2",
         "type": "image"
       },
+      "pixelcut/expand": {
+        "id": "pixelcut/expand",
+        "name": "Pixelcut Expand (fal)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
       "pixverse/v7/image-to-video": {
         "id": "pixverse/v7/image-to-video",
         "name": "PixVerse V7 Image to Video (fal)",
@@ -196440,6 +196452,40 @@
       "meta-llama/Meta-Llama-3.1-8B-Instruct": {
         "id": "meta-llama/Meta-Llama-3.1-8B-Instruct",
         "name": "meta-llama/Meta-Llama-3.1-8B-Instruct"
+      }
+    }
+  },
+  "ironlane": {
+    "id": "ironlane",
+    "name": "Ironlane",
+    "api": "https://api.ironlane.ai/v1",
+    "api_key_url": "https://www.ironlane.ai/docs/api/conventions",
+    "doc": "https://www.ironlane.ai/docs/api/conventions",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "minimax/minimax-m4": {
+        "id": "minimax/minimax-m4",
+        "name": "MiniMax M4 (Ironlane)",
+        "limit": {
+          "context": 1000000,
+          "output": 524288
+        },
+        "cost": {
+          "input": 0.8,
+          "output": 3.1,
+          "cache_read": 0.05
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       }
     }
   },
@@ -262650,6 +262696,80 @@
       }
     }
   },
+  "minimax-us": {
+    "id": "minimax-us",
+    "name": "MiniMax (US)",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://api-us.minimax.io/v1",
+    "models_url": "https://api-us.minimax.io/v1/models",
+    "api_key_url": "https://platform.minimax.io/docs/guides/models-intro",
+    "doc": "https://platform.minimax.io/docs/guides/models-intro",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api-us.minimax.io/v1",
+        "auth_required": true
+      },
+      {
+        "protocol": "anthropic",
+        "base_url": "https://api-us.minimax.io/anthropic",
+        "auth_required": true
+      }
+    ],
+    "search_names": [
+      "MiniMax US",
+      "MiniMax United States"
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "MiniMax-M4": {
+        "id": "MiniMax-M4",
+        "name": "MiniMax M4 (US endpoint)",
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 1.2,
+          "output": 4.65,
+          "cache_read": 0.075
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "MiniMax-M4-Highspeed": {
+        "id": "MiniMax-M4-Highspeed",
+        "name": "MiniMax M4 Highspeed (US endpoint)",
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 2.4,
+          "output": 9.3,
+          "cache_read": 0.15
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "miraca": {
     "id": "miraca",
     "name": "miraca.fr",
@@ -298826,6 +298946,98 @@
       }
     }
   },
+  "niuron": {
+    "id": "niuron",
+    "name": "Niuron",
+    "npm": "@ai-sdk/openai-compatible",
+    "api": "https://api.niuron.ai/v1",
+    "models_url": "https://api.niuron.ai/v1/models",
+    "api_key_url": "https://niuron.ai/docs",
+    "doc": "https://niuron.ai/docs",
+    "connections": [
+      {
+        "protocol": "openai-compatible",
+        "base_url": "https://api.niuron.ai/v1",
+        "auth_required": true
+      },
+      {
+        "protocol": "anthropic",
+        "base_url": "https://api.niuron.ai",
+        "auth_required": true
+      }
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "niuron/agent": {
+        "id": "niuron/agent",
+        "name": "Niuron Agent (routing preset)",
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "niuron/auto": {
+        "id": "niuron/auto",
+        "name": "Niuron Auto (routing preset)",
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "niuron/code": {
+        "id": "niuron/code",
+        "name": "Niuron Code (routing preset)",
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "niuron/extract": {
+        "id": "niuron/extract",
+        "name": "Niuron Extract (routing preset)",
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "niuron/reason": {
+        "id": "niuron/reason",
+        "name": "Niuron Reason (routing preset)",
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "nivelva": {
     "id": "nivelva",
     "name": "nivelva.com",
@@ -324999,6 +325211,45 @@
           ],
           "output": [
             "text"
+          ]
+        }
+      },
+      "inworld-ai/inworld-stt-1": {
+        "id": "inworld-ai/inworld-stt-1",
+        "name": "Inworld STT 1 (OpenRouter)",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "inworld-ai/inworld-tts-2": {
+        "id": "inworld-ai/inworld-tts-2",
+        "name": "Inworld TTS 2 (OpenRouter)",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "inworld-ai/inworld-tts-2-flash": {
+        "id": "inworld-ai/inworld-tts-2-flash",
+        "name": "Inworld TTS 2 Flash (OpenRouter)",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
           ]
         }
       },
@@ -444390,6 +444641,27 @@
           "input": [
             "text",
             "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-ai/DeepSeek-V4.1-Flash-1214-fast": {
+        "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214-fast",
+        "name": "DeepSeek V4.1 Flash 1214 Fast (Together)",
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 0.48,
+          "output": 1.92,
+          "cache_read": 0.0096
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
           ],
           "output": [
             "text"

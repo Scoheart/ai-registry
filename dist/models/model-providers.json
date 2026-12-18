@@ -133807,6 +133807,31 @@
       }
     }
   },
+  "everypixel": {
+    "id": "everypixel",
+    "name": "Everypixel Labs",
+    "api": "https://api.everypixel.com/v1",
+    "api_key_url": "https://labs.everypixel.com/keywording/guide",
+    "doc": "https://labs.everypixel.com/keywording/guide",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "image_keywording": {
+        "id": "image_keywording",
+        "name": "Everypixel Image Keywording",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "evolvex": {
     "id": "evolvex",
     "name": "EvolveX",
@@ -182625,6 +182650,122 @@
       }
     }
   },
+  "hemmingway": {
+    "id": "hemmingway",
+    "name": "Hemmingway",
+    "api": "https://hemmingway.io/v1",
+    "api_key_url": "https://hemmingway.io/platform/",
+    "doc": "https://hemmingway.io/platform/",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "Hemmingway-Script": {
+        "id": "Hemmingway-Script",
+        "name": "Hemmingway Script",
+        "limit": {
+          "context": 262144,
+          "output": 32768
+        },
+        "cost": {
+          "input": 0.72,
+          "output": 2.7,
+          "cache_read": 0.072
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "hemmingway-1": {
+        "id": "hemmingway-1",
+        "name": "Hemmingway 1",
+        "limit": {
+          "context": 262144,
+          "output": 32768
+        },
+        "cost": {
+          "input": 0.72,
+          "output": 2.7,
+          "cache_read": 0.072
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "hemmingway-1.5": {
+        "id": "hemmingway-1.5",
+        "name": "Hemmingway 1.5",
+        "limit": {
+          "context": 262144,
+          "output": 32768
+        },
+        "cost": {
+          "input": 0.72,
+          "output": 2.7,
+          "cache_read": 0.072
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "hemmingway-cloud": {
+    "id": "hemmingway-cloud",
+    "name": "Hemmingway Cloud",
+    "api": "https://cloud.hemmingway.io/v1",
+    "api_key_url": "https://cloud.hemmingway.io/guides/cherry-studio/",
+    "doc": "https://cloud.hemmingway.io/guides/cherry-studio/",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "qwen4-35b": {
+        "id": "qwen4-35b",
+        "name": "Qwen4 35B (Hemmingway Cloud)",
+        "limit": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "cost": {
+          "input": 0.3,
+          "output": 1,
+          "cache_read": 0.06
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "hetzner": {
     "id": "hetzner",
     "name": "Hetzner AI Inference API",
@@ -202515,6 +202656,58 @@
           "input": [
             "text",
             "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "khaya-ai": {
+    "id": "khaya-ai",
+    "name": "Khaya AI",
+    "api": "https://api.khaya.ai",
+    "api_key_url": "https://docs.khaya.ai/authentication",
+    "doc": "https://docs.khaya.ai/authentication",
+    "search_names": [
+      "Khaya AI",
+      "Ghana NLP"
+    ],
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "eng-ewe": {
+        "id": "eng-ewe",
+        "name": "Khaya Translation English-Ewe",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "eng-twi": {
+        "id": "eng-twi",
+        "name": "Khaya Translation English-Twi",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "twi-eng": {
+        "id": "twi-eng",
+        "name": "Khaya Translation Twi-English",
+        "modalities": {
+          "input": [
+            "text"
           ],
           "output": [
             "text"
@@ -358679,6 +358872,44 @@
       }
     }
   },
+  "prodia": {
+    "id": "prodia",
+    "name": "Prodia",
+    "api": "https://inference.prodia.com",
+    "api_key_url": "https://docs.prodia.com/reference/inference/",
+    "doc": "https://docs.prodia.com/reference/inference/",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "inference.flux-2.klein.4b.txt2img.v1": {
+        "id": "inference.flux-2.klein.4b.txt2img.v1",
+        "name": "FLUX.2 Klein 4B txt2img (Prodia)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "inference.sdxl.txt2img.v1": {
+        "id": "inference.sdxl.txt2img.v1",
+        "name": "SDXL txt2img (Prodia)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      }
+    }
+  },
   "prompsit": {
     "id": "prompsit",
     "name": "Prompsit Language Engineering",
@@ -450898,7 +451129,62 @@
         "auth_required": true
       }
     ],
+    "sources": [
+      "models-dev",
+      "overlay"
+    ],
     "models": {
+      "deepseek/deepseek-v4.1-flash-1017-free": {
+        "id": "deepseek/deepseek-v4.1-flash-1017-free",
+        "name": "DeepSeek V4.1 Flash 1017 Free (TokenRouter)",
+        "cost": {
+          "input": 0,
+          "output": 0
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek/deepseek-v4.1-flash-1214-free": {
+        "id": "deepseek/deepseek-v4.1-flash-1214-free",
+        "name": "DeepSeek V4.1 Flash 1214 Free (TokenRouter)",
+        "cost": {
+          "input": 0,
+          "output": 0
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "z-ai/glm-5.3-flash-free": {
+        "id": "z-ai/glm-5.3-flash-free",
+        "name": "GLM 5.3 Flash Free (TokenRouter)",
+        "cost": {
+          "input": 0,
+          "output": 0
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "z-ai/glm-5.3-free": {
         "id": "z-ai/glm-5.3-free",
         "name": "GLM-5.3 (free)",
@@ -459240,6 +459526,31 @@
       "vectoree/auto": {
         "id": "vectoree/auto",
         "name": "vectoree/auto"
+      }
+    }
+  },
+  "vectorizer-ai": {
+    "id": "vectorizer-ai",
+    "name": "Vectorizer.AI",
+    "api": "https://api.vectorizer.ai/api/v1",
+    "api_key_url": "https://vectorizer.ai/api/documentation",
+    "doc": "https://vectorizer.ai/api/documentation",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "vectorize": {
+        "id": "vectorize",
+        "name": "Vectorizer.AI Vectorize",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
       }
     }
   },
@@ -477776,6 +478087,98 @@
         },
         "tool_call": true,
         "reasoning": true
+      }
+    }
+  },
+  "vynaris": {
+    "id": "vynaris",
+    "name": "Vynaris",
+    "api": "https://api.vynaris.com/v1",
+    "api_key_url": "https://vynaris.com/docs",
+    "doc": "https://vynaris.com/docs",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "vynaris/deepseek-v4-flash-uncensored": {
+        "id": "vynaris/deepseek-v4-flash-uncensored",
+        "name": "DeepSeek V4 Flash Uncensored (Vynaris)",
+        "limit": {
+          "context": 131072
+        },
+        "cost": {
+          "input": 2,
+          "output": 11
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "vynaris/glm-5.3-uncensored": {
+        "id": "vynaris/glm-5.3-uncensored",
+        "name": "GLM 5.3 Uncensored (Vynaris)",
+        "limit": {
+          "context": 131072
+        },
+        "cost": {
+          "input": 5,
+          "output": 20
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "vynaris/qwen3.6-35b-a3b-uncensored": {
+        "id": "vynaris/qwen3.6-35b-a3b-uncensored",
+        "name": "Qwen3.6 35B A3B Uncensored (Vynaris)",
+        "limit": {
+          "context": 131072
+        },
+        "cost": {
+          "input": 1,
+          "output": 5
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "vynaris/qwen3.8-27b-uncensored": {
+        "id": "vynaris/qwen3.8-27b-uncensored",
+        "name": "Qwen3.8 27B Uncensored (Vynaris)",
+        "limit": {
+          "context": 131072
+        },
+        "cost": {
+          "input": 1,
+          "output": 7
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       }
     }
   },

@@ -88791,6 +88791,63 @@
       }
     }
   },
+  "checkstep": {
+    "id": "checkstep",
+    "name": "Checkstep",
+    "api": "https://api.checkstep.com/api/v2",
+    "api_key_url": "https://docs.checkstep.com/standard/",
+    "doc": "https://docs.checkstep.com/standard/",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "content": {
+        "id": "content",
+        "name": "Content Ingestion (POST /content)",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "content/bulk": {
+        "id": "content/bulk",
+        "name": "Bulk Content Ingestion (POST /content/bulk)",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "content/sync": {
+        "id": "content/sync",
+        "name": "Synchronous Content Ingestion (POST /content/sync)",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "chinaapi": {
     "id": "chinaapi",
     "name": "ChinaAPI",
@@ -104539,6 +104596,18 @@
           ]
         }
       },
+      "cohere-transcribe-03-2026": {
+        "id": "cohere-transcribe-03-2026",
+        "name": "Cohere Transcribe",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "cohere-transcribe-2.0": {
         "id": "cohere-transcribe-2.0",
         "name": "Cohere Transcribe 2.0",
@@ -104560,6 +104629,18 @@
         "free": true,
         "free_conditions": "Trial API key: Audio Transcriptions limited to 20 requests/min and 1,000 requests/month; production via Model Vault or sales.",
         "type": "audio",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "cohere-transcribe-arabic-07-2026": {
+        "id": "cohere-transcribe-arabic-07-2026",
+        "name": "Cohere Transcribe Arabic",
         "modalities": {
           "input": [
             "audio"
@@ -202118,7 +202199,7 @@
           "output": 10
         },
         "type": "speech",
-        "status": "beta",
+        "status": "deprecated",
         "tool_call": false,
         "reasoning": false,
         "modalities": {
@@ -202169,7 +202250,7 @@
           "output": 20
         },
         "type": "speech",
-        "status": "beta",
+        "status": "deprecated",
         "tool_call": false,
         "reasoning": false,
         "modalities": {
@@ -202361,7 +202442,7 @@
           "output": 20
         },
         "type": "speech",
-        "status": "beta",
+        "status": "deprecated",
         "tool_call": false,
         "reasoning": true,
         "modalities": {
@@ -217510,6 +217591,72 @@
       "overlay"
     ],
     "models": {}
+  },
+  "idenfy": {
+    "id": "idenfy",
+    "name": "iDenfy",
+    "api": "https://ivs.idenfy.com/api/v2",
+    "api_key_url": "https://documentation.idenfy.com/environments",
+    "doc": "https://documentation.idenfy.com/environments",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "address-verification": {
+        "id": "address-verification",
+        "name": "Address Verification (POST /api/v2/address-verification)",
+        "free": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "full": {
+        "id": "full",
+        "name": "Get Full Verification Result (POST /api/v2/full)",
+        "free": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "poa-checks": {
+        "id": "poa-checks",
+        "name": "AI Proof of Address (POST /api/v2/poa-checks/)",
+        "free": true,
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "token": {
+        "id": "token",
+        "name": "Identity Verification Session (POST /api/v2/token)",
+        "free": true,
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   },
   "ideogram": {
     "id": "ideogram",
@@ -256014,9 +256161,33 @@
     ],
     "free": true,
     "models": {
+      "claude-opus-5-5": {
+        "id": "claude-opus-5-5",
+        "name": "Claude Opus 5.5 (Langdock)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "claude-sonnet-4-6-default": {
         "id": "claude-sonnet-4-6-default",
         "name": "Claude Sonnet 4.6 (Langdock default route)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-sonnet-5-5": {
+        "id": "claude-sonnet-5-5",
+        "name": "Claude Sonnet 5.5 (Langdock)",
         "modalities": {
           "input": [
             "text"
@@ -256296,6 +256467,51 @@
       "v3-pro": {
         "id": "v3-pro",
         "name": "LarVoice v3 Pro"
+      }
+    }
+  },
+  "lasso-moderation": {
+    "id": "lasso-moderation",
+    "name": "Lasso Moderation",
+    "api": "https://api.lassomoderation.com/api/v1",
+    "api_key_url": "https://www.lassomoderation.com/migration/community-sift/",
+    "doc": "https://www.lassomoderation.com/migration/community-sift/",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "content": {
+        "id": "content",
+        "name": "Content Moderation (POST /api/v1/content)",
+        "free": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "content/sync": {
+        "id": "content/sync",
+        "name": "Synchronous Content Moderation (POST /api/v1/content/sync)",
+        "free": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       }
     }
   },
@@ -296895,6 +297111,97 @@
       "qwen-3.7-flash": {
         "id": "qwen-3.7-flash",
         "name": "Qwen 3.7 Flash (MayuAI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "meaningcloud": {
+    "id": "meaningcloud",
+    "name": "MeaningCloud",
+    "api": "https://api.meaningcloud.com",
+    "api_key_url": "https://www.meaningcloud.com/developer/apis",
+    "doc": "https://www.meaningcloud.com/developer/apis",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "class-2.0": {
+        "id": "class-2.0",
+        "name": "Text Classification",
+        "free": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepcategorization-1.0": {
+        "id": "deepcategorization-1.0",
+        "name": "Deep Categorization",
+        "free": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "lang-2.0": {
+        "id": "lang-2.0",
+        "name": "Language Identification",
+        "free": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "parser-2.0": {
+        "id": "parser-2.0",
+        "name": "Parser",
+        "free": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "sentiment-2.1": {
+        "id": "sentiment-2.1",
+        "name": "Sentiment Analysis",
+        "free": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "topics-2.0": {
+        "id": "topics-2.0",
+        "name": "Topics Extraction",
+        "free": true,
         "modalities": {
           "input": [
             "text"
@@ -483088,6 +483395,46 @@
       }
     }
   },
+  "shufti": {
+    "id": "shufti",
+    "name": "Shufti",
+    "api": "https://api.shuftipro.com",
+    "api_key_url": "https://docs.shuftipro.com/docs/user_identification_authentication/facial_biometrics/quickstart",
+    "doc": "https://docs.shuftipro.com/docs/user_identification_authentication/facial_biometrics/quickstart",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "document": {
+        "id": "document",
+        "name": "Document Verification (POST / with document object)",
+        "free": true,
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "face": {
+        "id": "face",
+        "name": "Face Verification / Liveness (POST / with face object)",
+        "free": true,
+        "modalities": {
+          "input": [
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "shunya": {
     "id": "shunya",
     "name": "Shunya Labs",
@@ -504270,6 +504617,92 @@
       "deepseek-chat": {
         "id": "deepseek-chat",
         "name": "deepseek-chat"
+      }
+    }
+  },
+  "smile-id": {
+    "id": "smile-id",
+    "name": "Smile ID",
+    "api": "https://api.smileidentity.com",
+    "api_key_url": "https://docs.usesmileid.com/developer-resources/sdks/web/web-components/submitting-payloads",
+    "doc": "https://docs.usesmileid.com/developer-resources/sdks/web/web-components/submitting-payloads",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "v3/authentication": {
+        "id": "v3/authentication",
+        "name": "SmartSelfie Authentication",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "v3/biometric_kyc": {
+        "id": "v3/biometric_kyc",
+        "name": "Biometric KYC",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "v3/document_verification": {
+        "id": "v3/document_verification",
+        "name": "Document Verification",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "v3/enhanced_document_verification": {
+        "id": "v3/enhanced_document_verification",
+        "name": "Enhanced Document Verification",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "v3/registration": {
+        "id": "v3/registration",
+        "name": "SmartSelfie Registration",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "v3/residency_document_verification": {
+        "id": "v3/residency_document_verification",
+        "name": "Residency Document Verification",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       }
     }
   },
@@ -534649,6 +535082,31 @@
         "id": "voice-v3",
         "name": "Truo voice-v3",
         "type": "speech"
+      }
+    }
+  },
+  "truora": {
+    "id": "truora",
+    "name": "Truora",
+    "api": "https://api.validations.truora.com/v1",
+    "api_key_url": "https://dev.truora.com/guides/api_integration_guide/",
+    "doc": "https://dev.truora.com/guides/api_integration_guide/",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "validations": {
+        "id": "validations",
+        "name": "Document / Facial Recognition Validation (POST /v1/validations)",
+        "modalities": {
+          "input": [
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       }
     }
   },

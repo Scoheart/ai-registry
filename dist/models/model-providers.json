@@ -35845,6 +35845,32 @@
       }
     }
   },
+  "akismet": {
+    "id": "akismet",
+    "name": "Akismet",
+    "api": "https://rest.akismet.com",
+    "api_key_url": "https://akismet.com/developers/",
+    "doc": "https://akismet.com/developers/",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "1.1/comment-check": {
+        "id": "1.1/comment-check",
+        "name": "Spam Check (POST /1.1/comment-check)",
+        "free": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "akool": {
     "id": "akool",
     "name": "Akool",
@@ -36104,6 +36130,11 @@
             "text"
           ]
         }
+      },
+      "gte-rerank-v2": {
+        "id": "gte-rerank-v2",
+        "name": "GTE Rerank v2",
+        "type": "reranking"
       },
       "happyoyster-1.0-acting": {
         "id": "happyoyster-1.0-acting",
@@ -36928,6 +36959,11 @@
           ]
         }
       },
+      "qwen3-vl-rerank": {
+        "id": "qwen3-vl-rerank",
+        "name": "Qwen3 VL Rerank",
+        "type": "reranking"
+      },
       "qwen3.5-122b-a10b": {
         "id": "qwen3.5-122b-a10b",
         "name": "Qwen3.5 122B-A10B",
@@ -37412,7 +37448,16 @@
       "qwen3.7-text-embedding": {
         "id": "qwen3.7-text-embedding",
         "name": "Qwen3.7 Text Embedding",
+        "cost": {
+          "input": 0.07,
+          "output": 0
+        },
         "type": "embedding"
+      },
+      "qwen3.7-text-rerank": {
+        "id": "qwen3.7-text-rerank",
+        "name": "Qwen3.7 Text Rerank",
+        "type": "reranking"
       },
       "qwen3.8-flash": {
         "id": "qwen3.8-flash",
@@ -37547,9 +37592,18 @@
           ]
         }
       },
+      "text-embedding-v3": {
+        "id": "text-embedding-v3",
+        "name": "Text Embedding v3",
+        "type": "embedding"
+      },
       "text-embedding-v4": {
         "id": "text-embedding-v4",
         "name": "Text Embedding v4",
+        "cost": {
+          "input": 0.07,
+          "output": 0
+        },
         "type": "embedding"
       },
       "tongyi-embedding-vision-plus": {
@@ -84215,6 +84269,30 @@
       }
     }
   },
+  "bodyguard": {
+    "id": "bodyguard",
+    "name": "Bodyguard.ai",
+    "api": "https://api.bodyguard.ai",
+    "api_key_url": "https://docs.bodyguard.ai/en/api-reference/introduction",
+    "doc": "https://docs.bodyguard.ai/en/api-reference/introduction",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "/analyze/v1/text": {
+        "id": "/analyze/v1/text",
+        "name": "Text moderation (POST /analyze/v1/text)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "bolna": {
     "id": "bolna",
     "name": "Bolna",
@@ -125150,6 +125228,83 @@
     "free": true,
     "models": {}
   },
+  "creatify": {
+    "id": "creatify",
+    "name": "Creatify",
+    "api": "https://api.creatify.ai",
+    "api_key_url": "https://docs.creatify.ai/api-documentation/aurora/aurora",
+    "doc": "https://docs.creatify.ai/api-documentation/aurora/aurora",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "aurora_v1": {
+        "id": "aurora_v1",
+        "name": "Aurora 1.0 (model_version, POST /api/aurora/)",
+        "modalities": {
+          "input": [
+            "image",
+            "audio"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "aurora_v1_fast": {
+        "id": "aurora_v1_fast",
+        "name": "Aurora 1.0 Fast (model_version, POST /api/aurora/)",
+        "modalities": {
+          "input": [
+            "image",
+            "audio"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "aurora_v2": {
+        "id": "aurora_v2",
+        "name": "Aurora 2.0 (model_version, POST /api/aurora/)",
+        "modalities": {
+          "input": [
+            "image",
+            "audio"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "boreal": {
+        "id": "boreal",
+        "name": "Boreal (model_version, POST /api/lipsyncs_v2/)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "standard": {
+        "id": "standard",
+        "name": "AI Avatar standard (model_version, POST /api/lipsyncs_v2/)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      }
+    }
+  },
   "creativly": {
     "id": "creativly",
     "name": "Creativly",
@@ -143081,6 +143236,33 @@
         "modalities": {
           "input": [
             "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "docparser": {
+    "id": "docparser",
+    "name": "Docparser",
+    "api": "https://api.docparser.com",
+    "api_key_url": "https://docparser.com/api//",
+    "doc": "https://docparser.com/api//",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "v1/document/upload": {
+        "id": "v1/document/upload",
+        "name": "Upload Document (POST /v1/document/upload/{parser_id})",
+        "free": true,
+        "modalities": {
+          "input": [
+            "image",
+            "pdf"
           ],
           "output": [
             "text"
@@ -230935,6 +231117,45 @@
       }
     }
   },
+  "ispeech": {
+    "id": "ispeech",
+    "name": "iSpeech",
+    "api": null,
+    "api_key_url": "https://www.ispeech.org/api/",
+    "doc": "https://www.ispeech.org/api/",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "api/rest?action=convert": {
+        "id": "api/rest?action=convert",
+        "name": "Text to Speech (POST /api/rest?action=convert)",
+        "free": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "api/rest?action=recognize": {
+        "id": "api/rest?action=recognize",
+        "name": "Speech Recognition (POST /api/rest?action=recognize)",
+        "free": true,
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "iteracompute": {
     "id": "iteracompute",
     "name": "IteraCompute",
@@ -233435,6 +233656,18 @@
       "overlay"
     ],
     "models": {
+      "ReaderLM-v2": {
+        "id": "ReaderLM-v2",
+        "name": "ReaderLM v2",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "jina-clip-v2": {
         "id": "jina-clip-v2",
         "name": "Jina Clip V2",
@@ -233505,6 +233738,18 @@
         "name": "Jina Embeddings v5 Text Small",
         "type": "embedding"
       },
+      "jina-ocr-v1": {
+        "id": "jina-ocr-v1",
+        "name": "Jina OCR v1",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "jina-reranker-m0": {
         "id": "jina-reranker-m0",
         "name": "Jina Reranker M0",
@@ -233524,6 +233769,19 @@
         "id": "jina-reranker-v3.5",
         "name": "Jina Reranker v3.5",
         "type": "reranking"
+      },
+      "jina-vlm": {
+        "id": "jina-vlm",
+        "name": "Jina VLM",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       }
     }
   },
@@ -234380,6 +234638,30 @@
       "kado-overflow": {
         "id": "kado-overflow",
         "name": "Kado Overflow (DeepSeek-V4-Flash)"
+      }
+    }
+  },
+  "kaedim": {
+    "id": "kaedim",
+    "name": "Kaedim",
+    "api": "https://api.kaedim3d.com",
+    "api_key_url": "https://docs.kaedim3d.com/enterprise-features/custom-integrations/apis/web-api.md",
+    "doc": "https://docs.kaedim3d.com/enterprise-features/custom-integrations/apis/web-api.md",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "/api/v1/process": {
+        "id": "/api/v1/process",
+        "name": "Image to 3D process (POST /api/v1/process)",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "3d"
+          ]
+        }
       }
     }
   },
@@ -257079,6 +257361,43 @@
           "input": 0.17,
           "output": 0.56
         },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "lecto": {
+    "id": "lecto",
+    "name": "Lecto Translation",
+    "api": "https://api.lecto.ai",
+    "api_key_url": "https://dashboard.lecto.ai/docs",
+    "doc": "https://dashboard.lecto.ai/docs",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "/v1/translate/text": {
+        "id": "/v1/translate/text",
+        "name": "Translate text (POST /v1/translate/text)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "/v2/translate/text": {
+        "id": "/v2/translate/text",
+        "name": "LLM-powered translate text (POST /v2/translate/text)",
         "modalities": {
           "input": [
             "text"
@@ -381421,6 +381740,18 @@
           ]
         }
       },
+      "gpt-realtime-whisper": {
+        "id": "gpt-realtime-whisper",
+        "name": "GPT-Realtime-Whisper",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "gpt-transcribe": {
         "id": "gpt-transcribe",
         "name": "GPT Transcribe",
@@ -419786,6 +420117,70 @@
         "id": "picsart-sod-v8-2",
         "name": "Picsart Remove Background",
         "type": "image"
+      }
+    }
+  },
+  "pictory": {
+    "id": "pictory",
+    "name": "Pictory",
+    "api": "https://api.pictory.ai/pictoryapis",
+    "api_key_url": "https://docs.pictory.ai/api-reference/ai-studio/generate-video",
+    "doc": "https://docs.pictory.ai/api-reference/ai-studio/generate-video",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "omni-flash": {
+        "id": "omni-flash",
+        "name": "omni-flash",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "pixverse5.6": {
+        "id": "pixverse5.6",
+        "name": "pixverse5.6",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "pixverse6": {
+        "id": "pixverse6",
+        "name": "pixverse6",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "veo3.1": {
+        "id": "veo3.1",
+        "name": "veo3.1",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
       }
     }
   },
@@ -543257,6 +543652,31 @@
       }
     }
   },
+  "uwear": {
+    "id": "uwear",
+    "name": "Uwear",
+    "api": "https://api.uwear.ai",
+    "api_key_url": "https://platform.uwear.ai/api/introduction",
+    "doc": "https://platform.uwear.ai/api/introduction",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "nano-banana-2": {
+        "id": "nano-banana-2",
+        "name": "nano-banana-2 (model_slug, POST /generation)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      }
+    }
+  },
   "uzbekvoice": {
     "id": "uzbekvoice",
     "name": "UzbekVoice",
@@ -559254,6 +559674,46 @@
       }
     }
   },
+  "vidnoz": {
+    "id": "vidnoz",
+    "name": "Vidnoz",
+    "api": "https://devapi.vidnoz.com",
+    "api_key_url": "https://www.vidnoz.com/aitools/talkinghead.html",
+    "doc": "https://www.vidnoz.com/aitools/talkinghead.html",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "/v2/task/generate-talking-head": {
+        "id": "/v2/task/generate-talking-head",
+        "name": "Talking Avatar (POST /v2/task/generate-talking-head)",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "/v2/task/preview": {
+        "id": "/v2/task/preview",
+        "name": "Talking Avatar preview / TTS (POST /v2/task/preview)",
+        "modalities": {
+          "input": [
+            "text",
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      }
+    }
+  },
   "vidu": {
     "id": "vidu",
     "name": "Vidu",
@@ -561071,6 +561531,110 @@
         "id": "lison-v2-live",
         "name": "Lison v2 Live",
         "type": "speech"
+      }
+    }
+  },
+  "voicely": {
+    "id": "voicely",
+    "name": "Voicely",
+    "api": "https://api.tryvoicely.com",
+    "api_key_url": "https://tryvoicely.com/developers/api",
+    "doc": "https://tryvoicely.com/developers/api",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "voicely-flash-v1": {
+        "id": "voicely-flash-v1",
+        "name": "Voicely Classic",
+        "free": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "voicely-tts-classic-lite-v1": {
+        "id": "voicely-tts-classic-lite-v1",
+        "name": "Voicely Classic Lite (Preview)",
+        "free": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "voicely-tts-classic-pro-v1": {
+        "id": "voicely-tts-classic-pro-v1",
+        "name": "Voicely Classic Pro",
+        "free": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "voicely-tts-hd-v1": {
+        "id": "voicely-tts-hd-v1",
+        "name": "Voicely HD",
+        "free": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "voicely-tts-narration-lite-v1": {
+        "id": "voicely-tts-narration-lite-v1",
+        "name": "Voicely Narration Lite",
+        "free": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "voicely-tts-narration-v1": {
+        "id": "voicely-tts-narration-v1",
+        "name": "Voicely Narration",
+        "free": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "voicely-tts-preview-v1": {
+        "id": "voicely-tts-preview-v1",
+        "name": "Voicely Speech Preview",
+        "free": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
       }
     }
   },

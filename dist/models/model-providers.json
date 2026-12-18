@@ -7509,6 +7509,29 @@
           ]
         }
       },
+      "abacusai/Smaug-Flash": {
+        "id": "abacusai/Smaug-Flash",
+        "name": "Smaug Flash",
+        "limit": {
+          "context": 1000000,
+          "output": 384000
+        },
+        "cost": {
+          "input": 0.1,
+          "output": 0.4,
+          "cache_read": 0.005
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "claude-fable-5": {
         "id": "claude-fable-5",
         "name": "Claude Fable 5",
@@ -8192,6 +8215,32 @@
           "input": 0.75,
           "output": 3.75,
           "cache_read": 0.075
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-4-argon": {
+        "id": "gemini-4-argon",
+        "name": "Gemini 4 Argon",
+        "limit": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "cost": {
+          "input": 4,
+          "output": 20,
+          "cache_read": 0.2
         },
         "tool_call": true,
         "reasoning": true,
@@ -55262,6 +55311,33 @@
           "output": 0.4
         },
         "tool_call": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "apione": {
+    "id": "apione",
+    "name": "APIONE",
+    "api": "https://api.apione.ai/v1",
+    "api_key_url": "https://apione.ai/docs/en/getting-started/protocol-selection",
+    "doc": "https://apione.ai/docs/en/getting-started/protocol-selection",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "claude-opus-5-5": {
+        "id": "claude-opus-5-5",
+        "name": "Claude Opus 5.5 (APIONE)",
+        "free": true,
+        "free_conditions": "$5 free credit for new users.",
         "modalities": {
           "input": [
             "text",
@@ -132710,6 +132786,21 @@
         "name": "Eleven Multilingual v2",
         "type": "speech"
       },
+      "eleven_text_to_sound_v3": {
+        "id": "eleven_text_to_sound_v3",
+        "name": "Eleven Text to Sound v3",
+        "free": true,
+        "free_conditions": "Usable on free plan (10,000 credits/month, no commercial license).",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
       "eleven_ttv_v4": {
         "id": "eleven_ttv_v4",
         "name": "Eleven Voice Design v4",
@@ -139452,6 +139543,99 @@
           ],
           "output": [
             "text"
+          ]
+        }
+      },
+      "inftalk": {
+        "id": "inftalk",
+        "name": "InfTalk Lipsync (Everypixel)",
+        "free": true,
+        "free_conditions": "Free trial quota on eligible models (shared, non-renewing, no card).",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "audio"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "inspyrenet": {
+        "id": "inspyrenet",
+        "name": "InSPyReNet Background Removal (Everypixel)",
+        "free": true,
+        "free_conditions": "Free trial quota on eligible models (shared, non-renewing, no card).",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "ltx23": {
+        "id": "ltx23",
+        "name": "LTX 2.3 Lipsync (Everypixel)",
+        "free": true,
+        "free_conditions": "Free trial quota on eligible models (shared, non-renewing, no card).",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "audio"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "minimax-h3-turbo": {
+        "id": "minimax-h3-turbo",
+        "name": "MiniMax H3 Turbo Lipsync (Everypixel)",
+        "free": true,
+        "free_conditions": "Free trial quota on eligible models (shared, non-renewing, no card).",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "audio"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "recraft-vectorize": {
+        "id": "recraft-vectorize",
+        "name": "Recraft Vectorize (Everypixel)",
+        "free": true,
+        "free_conditions": "Free trial quota on eligible models (shared, non-renewing, no card).",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "seedvr2": {
+        "id": "seedvr2",
+        "name": "SeedVR2 Image Upscale (Everypixel)",
+        "free": true,
+        "free_conditions": "Free trial quota on eligible models (shared, non-renewing, no card).",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
           ]
         }
       }
@@ -184056,6 +184240,40 @@
       }
     }
   },
+  "gpuwerk": {
+    "id": "gpuwerk",
+    "name": "GPUwerk",
+    "api": "https://api.gpuwerk.com/inference/v1",
+    "api_key_url": "https://gpuwerk.com/docs/inference-api/",
+    "doc": "https://gpuwerk.com/docs/inference-api/",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "qwen4-35b-a3b": {
+        "id": "qwen4-35b-a3b",
+        "name": "Qwen4 35B A3B (GPUwerk)",
+        "limit": {
+          "context": 131072,
+          "output": 8192
+        },
+        "cost": {
+          "input": 0.024,
+          "output": 0.144,
+          "cache_read": 0.002
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "gradium": {
     "id": "gradium",
     "name": "Gradium",
@@ -189904,7 +190122,7 @@
     "id": "hive",
     "name": "Hive",
     "npm": "@ai-sdk/openai-compatible",
-    "api": "https://api-cdn.thehive.ai/api/v3",
+    "api": "https://api.thehive.ai/api/v3",
     "models_url": "https://api-cdn.thehive.ai/api/v3/models",
     "api_key_url": "https://docs.thehive.ai/docs/chat-completions-openai-compatible-llms",
     "doc": "https://docs.thehive.ai/docs/chat-completions-openai-compatible-llms",
@@ -189925,6 +190143,22 @@
         "name": "DeepSeek 4.1 Flash 1017",
         "limit": {
           "context": 1000000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "hive/vision-language-model": {
+        "id": "hive/vision-language-model",
+        "name": "Hive Vision Language Model",
+        "limit": {
+          "output": 2048
         },
         "modalities": {
           "input": [
@@ -274720,6 +274954,122 @@
       }
     }
   },
+  "modeldatabase": {
+    "id": "modeldatabase",
+    "name": "Model Database",
+    "api": "https://modeldatabase.com/v1",
+    "api_key_url": "https://www.modeldatabase.com/docs.html",
+    "doc": "https://www.modeldatabase.com/docs.html",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "anthropic/claude-opus-4.8": {
+        "id": "anthropic/claude-opus-4.8",
+        "name": "anthropic/claude-opus-4.8 (Model Database)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "anthropic/claude-sonnet-4-6": {
+        "id": "anthropic/claude-sonnet-4-6",
+        "name": "anthropic/claude-sonnet-4-6 (Model Database)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek/deepseek-chat": {
+        "id": "deepseek/deepseek-chat",
+        "name": "deepseek/deepseek-chat (Model Database)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "google/gemini-2.0-flash": {
+        "id": "google/gemini-2.0-flash",
+        "name": "google/gemini-2.0-flash (Model Database)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "meta-llama/llama-3.3-70b-instruct": {
+        "id": "meta-llama/llama-3.3-70b-instruct",
+        "name": "meta-llama/llama-3.3-70b-instruct (Model Database)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "mistralai/mistral-large": {
+        "id": "mistralai/mistral-large",
+        "name": "mistralai/mistral-large (Model Database)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/gpt-4o": {
+        "id": "openai/gpt-4o",
+        "name": "openai/gpt-4o (Model Database)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/gpt-4o-mini": {
+        "id": "openai/gpt-4o-mini",
+        "name": "openai/gpt-4o-mini (Model Database)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "modelflare": {
     "id": "modelflare",
     "name": "Modelflare",
@@ -275037,6 +275387,205 @@
             "text",
             "image",
             "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "modeliso": {
+    "id": "modeliso",
+    "name": "ModelISO",
+    "api": "https://api.modeliso.com/v1",
+    "api_key_url": "https://modeliso.com/en/docs/getting-started/",
+    "doc": "https://modeliso.com/en/docs/getting-started/",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "claude-fable-5-2": {
+        "id": "claude-fable-5-2",
+        "name": "claude-fable-5-2 (ModelISO)",
+        "cost": {
+          "input": 2,
+          "output": 10
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-haiku-5-5": {
+        "id": "claude-haiku-5-5",
+        "name": "claude-haiku-5-5 (ModelISO)",
+        "cost": {
+          "input": 0.15,
+          "output": 0.75
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-opus-5-5": {
+        "id": "claude-opus-5-5",
+        "name": "claude-opus-5-5 (ModelISO)",
+        "cost": {
+          "input": 1.2,
+          "output": 6
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-sonnet-5-5": {
+        "id": "claude-sonnet-5-5",
+        "name": "claude-sonnet-5-5 (ModelISO)",
+        "cost": {
+          "input": 0.6,
+          "output": 3
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4.1-flash-1214": {
+        "id": "deepseek-v4.1-flash-1214",
+        "name": "deepseek-v4.1-flash-1214 (ModelISO)",
+        "cost": {
+          "input": 0.06,
+          "output": 0.2
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-3.8-flash": {
+        "id": "gemini-3.8-flash",
+        "name": "gemini-3.8-flash (ModelISO)",
+        "cost": {
+          "input": 0.225,
+          "output": 1.125
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6-luna": {
+        "id": "gpt-6-luna",
+        "name": "gpt-6-luna (ModelISO)",
+        "cost": {
+          "input": 0.01,
+          "output": 0.1
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.2-sol": {
+        "id": "gpt-6.2-sol",
+        "name": "gpt-6.2-sol (ModelISO)",
+        "cost": {
+          "input": 0.3,
+          "output": 1
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.3-astra": {
+        "id": "gpt-6.3-astra",
+        "name": "gpt-6.3-astra (ModelISO)",
+        "cost": {
+          "input": 1,
+          "output": 5
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "kimi-k3.1-pro": {
+        "id": "kimi-k3.1-pro",
+        "name": "kimi-k3.1-pro (ModelISO)",
+        "cost": {
+          "input": 0.6,
+          "output": 3
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3.8-flash": {
+        "id": "qwen3.8-flash",
+        "name": "qwen3.8-flash (ModelISO)",
+        "cost": {
+          "input": 0.045,
+          "output": 0.141
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
           ],
           "output": [
             "text"
@@ -275539,6 +276088,130 @@
           "input": [
             "text",
             "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "modelsell": {
+    "id": "modelsell",
+    "name": "Modelsell",
+    "api": "https://api.modelsell.cc/v1",
+    "api_key_url": "https://www.modelsell.com/docs/api-reference/gemini-decisions/integration",
+    "doc": "https://www.modelsell.com/docs/api-reference/gemini-decisions/integration",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "deepseek-v4-flash": {
+        "id": "deepseek-v4-flash",
+        "name": "DeepSeek V4 Flash (Modelsell)",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 0.198,
+          "output": 0.5985
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4-flash-0731": {
+        "id": "deepseek-v4-flash-0731",
+        "name": "DeepSeek V4 Flash 0731 (Modelsell)",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 0.198,
+          "output": 0.5985
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4-pro": {
+        "id": "deepseek-v4-pro",
+        "name": "DeepSeek V4 Pro (Modelsell)",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 0.5985,
+          "output": 1.8
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4-pro-0813": {
+        "id": "deepseek-v4-pro-0813",
+        "name": "DeepSeek V4 Pro 0813 (Modelsell)",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 0.5985,
+          "output": 1.8
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-decision-1": {
+        "id": "gemini-decision-1",
+        "name": "Gemini Decision 1 (Modelsell)",
+        "limit": {
+          "context": 262144
+        },
+        "cost": {
+          "input": 0.1,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "typesafe/jev": {
+        "id": "typesafe/jev",
+        "name": "Jev (Modelsell)",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
           ],
           "output": [
             "text"
@@ -318954,6 +319627,26 @@
           ]
         }
       },
+      "nvidia/nemotron-3.5-parse": {
+        "id": "nvidia/nemotron-3.5-parse",
+        "name": "Nemotron 3.5 Parse (NVIDIA)",
+        "free": true,
+        "free_conditions": "Free API trial on NVIDIA Build (trial terms, non-production).",
+        "limit": {
+          "context": 16384,
+          "output": 8744
+        },
+        "type": "ocr",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "nvidia/nemotron-3.5-rerank-8b": {
         "id": "nvidia/nemotron-3.5-rerank-8b",
         "name": "Nemotron 3.5 Rerank 8B",
@@ -319308,6 +320001,122 @@
       "overlay"
     ],
     "models": {}
+  },
+  "oairegbox": {
+    "id": "oairegbox",
+    "name": "OAIREGBOX",
+    "api": "https://api.oairegbox.cc/v1",
+    "api_key_url": "https://docs.oairegbox.cc/",
+    "doc": "https://docs.oairegbox.cc/",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "claude-fable-5-2": {
+        "id": "claude-fable-5-2",
+        "name": "claude-fable-5-2 (OAIREGBOX)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-haiku-5-5": {
+        "id": "claude-haiku-5-5",
+        "name": "claude-haiku-5-5 (OAIREGBOX)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-opus-5-5": {
+        "id": "claude-opus-5-5",
+        "name": "claude-opus-5-5 (OAIREGBOX)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-sonnet-4-6": {
+        "id": "claude-sonnet-4-6",
+        "name": "claude-sonnet-4-6 (OAIREGBOX)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-sonnet-5-5": {
+        "id": "claude-sonnet-5-5",
+        "name": "claude-sonnet-5-5 (OAIREGBOX)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-4-carbon": {
+        "id": "gemini-4-carbon",
+        "name": "gemini-4-carbon (OAIREGBOX)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-4-hydrogen": {
+        "id": "gemini-4-hydrogen",
+        "name": "gemini-4-hydrogen (OAIREGBOX)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-4-neon": {
+        "id": "gemini-4-neon",
+        "name": "gemini-4-neon (OAIREGBOX)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   },
   "oatda": {
     "id": "oatda",
@@ -327407,6 +328216,26 @@
           ],
           "output": [
             "image"
+          ]
+        }
+      },
+      "omni-moderation-latest": {
+        "id": "omni-moderation-latest",
+        "name": "Omni Moderation Latest",
+        "free": true,
+        "free_conditions": "Free moderation endpoint; free tier 250 RPM / 5,000 RPD.",
+        "cost": {
+          "input": 0,
+          "output": 0
+        },
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
           ]
         }
       },
@@ -407051,6 +407880,30 @@
           ]
         }
       },
+      "deepseek-v4.1-flash-1214": {
+        "id": "deepseek-v4.1-flash-1214",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "limit": {
+          "context": 1000000,
+          "output": 384000
+        },
+        "cost": {
+          "input": 0.2472,
+          "output": 0.9888,
+          "cache_read": 0.004944
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "deepseek-v4.1-flash-1214-tee": {
         "id": "deepseek-v4.1-flash-1214-tee",
         "name": "DeepSeek V4.1 Flash 1214 TEE",
@@ -462880,7 +463733,8 @@
         "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214-fast",
         "name": "DeepSeek V4.1 Flash 1214 Fast (Together)",
         "limit": {
-          "context": 1048576
+          "context": 1048576,
+          "output": 384000
         },
         "cost": {
           "input": 0.48,
@@ -462888,6 +463742,7 @@
           "cache_read": 0.0096
         },
         "tool_call": true,
+        "reasoning": true,
         "modalities": {
           "input": [
             "text"
@@ -469888,6 +470743,162 @@
           "output": 11
         },
         "tool_call": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "tokenso": {
+    "id": "tokenso",
+    "name": "Tokenso",
+    "api": "https://api.tokenso.top/v1",
+    "api_key_url": "https://www.tokenso.top/docs",
+    "doc": "https://www.tokenso.top/docs",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "claude-opus-4": {
+        "id": "claude-opus-4",
+        "name": "claude-opus-4 (Tokenso)",
+        "free": true,
+        "free_conditions": "1M free tokens on signup, no card (one-time vs periodic not stated); free plan 5 req/min.",
+        "limit": {
+          "context": 200000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-sonnet-4": {
+        "id": "claude-sonnet-4",
+        "name": "claude-sonnet-4 (Tokenso)",
+        "free": true,
+        "free_conditions": "1M free tokens on signup, no card (one-time vs periodic not stated); free plan 5 req/min.",
+        "limit": {
+          "context": 200000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-chat": {
+        "id": "deepseek-chat",
+        "name": "deepseek-chat (Tokenso)",
+        "free": true,
+        "free_conditions": "1M free tokens on signup, no card (one-time vs periodic not stated); free plan 5 req/min.",
+        "limit": {
+          "context": 128000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-2.5-flash": {
+        "id": "gemini-2.5-flash",
+        "name": "gemini-2.5-flash (Tokenso)",
+        "free": true,
+        "free_conditions": "1M free tokens on signup, no card (one-time vs periodic not stated); free plan 5 req/min.",
+        "limit": {
+          "context": 1000000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-2.5-pro": {
+        "id": "gemini-2.5-pro",
+        "name": "gemini-2.5-pro (Tokenso)",
+        "free": true,
+        "free_conditions": "1M free tokens on signup, no card (one-time vs periodic not stated); free plan 5 req/min.",
+        "limit": {
+          "context": 1000000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-4o": {
+        "id": "gpt-4o",
+        "name": "gpt-4o (Tokenso)",
+        "free": true,
+        "free_conditions": "1M free tokens on signup, no card (one-time vs periodic not stated); free plan 5 req/min.",
+        "limit": {
+          "context": 128000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-4o-mini": {
+        "id": "gpt-4o-mini",
+        "name": "gpt-4o-mini (Tokenso)",
+        "free": true,
+        "free_conditions": "1M free tokens on signup, no card (one-time vs periodic not stated); free plan 5 req/min.",
+        "limit": {
+          "context": 128000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen-max": {
+        "id": "qwen-max",
+        "name": "qwen-max (Tokenso)",
+        "free": true,
+        "free_conditions": "1M free tokens on signup, no card (one-time vs periodic not stated); free plan 5 req/min.",
+        "limit": {
+          "context": 32000
+        },
         "modalities": {
           "input": [
             "text",
@@ -487696,6 +488707,19 @@
         "type": "transcription",
         "tool_call": false,
         "reasoning": false,
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "microsoft/mai-transcribe-2.5": {
+        "id": "microsoft/mai-transcribe-2.5",
+        "name": "MAI-Transcribe-2.5 (Vercel AI Gateway)",
+        "type": "transcription",
         "modalities": {
           "input": [
             "audio"

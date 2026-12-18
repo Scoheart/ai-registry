@@ -20792,6 +20792,8 @@
       "gemini-nano-banana-3": {"name": "Gemini Nano Banana 3", "modalities": {"input": ["text", "image", "video"], "output": ["text", "image"]}, "type": "image", "limit": {"context": 131072, "output": 65536}, "cost": {"input": 1.5, "output": 7.5}},
       "gemini-4-live-translate": {"name": "Gemini 4 Live Translate", "modalities": {"input": ["audio"], "output": ["audio"]}, "type": "audio", "cost": {"input": 3.5, "output": 21}, "free": true, "free_conditions": "Free tier in Google AI Studio; paid audio input $3.50/1M tokens, output $21/1M tokens."},
       "gemini-4-live": {"name": "Gemini 4 Live", "modalities": {"input": ["text", "image", "video", "audio"], "output": ["text", "audio"]}, "type": "audio", "cost": {"input": 0.75, "output": 4.5}, "free": true, "free_conditions": "Free tier in Google AI Studio; paid text input $0.75/output $4.50 per 1M tokens, audio input $3.00/output $12.00, image/video input $1.00."},
+      "gemini-robotics-er-2-preview": {"name": "Gemini Robotics ER 2 Preview", "modalities": {"input": ["text", "image", "video", "audio"], "output": ["text"]}, "limit": {"context": 131072}, "cost": {"input": 1.0, "output": 5.0}, "free": true, "free_conditions": "Free tier available; paid $1.00 input/$5.00 output per 1M tokens through 2026-12-31, rising to $2.00/$10.00 from 2027-01-01."},
+      "gemini-robotics-er-2-streaming-preview": {"name": "Gemini Robotics ER 2 Streaming Preview", "modalities": {"input": ["text", "image", "video", "audio"], "output": ["text"]}, "limit": {"context": 131072}, "cost": {"input": 1.0, "output": 5.0}, "free": true, "free_conditions": "Free tier available; paid $1.00 input/$5.00 output per 1M tokens through 2026-12-31, rising to $2.00/$10.00 from 2027-01-01."},
       "gemini-3.1-flash-lite": {
         "_existing_only": true,
         "free": true,
@@ -110751,6 +110753,344 @@
         },
         "free": true,
         "free_conditions": "30-day trial with $400 credits; AI features require adding a payment method to enable (trial continues)."
+      }
+    }
+  },
+  "dubverse": {
+    "id": "dubverse",
+    "name": "Dubverse",
+    "api": "https://macaque.dubverse.ai/api",
+    "homepage": "https://dubverse.ai/",
+    "doc": "https://docs.dubverse.ai/models/overview",
+    "models": {
+      "neo.one": {
+        "name": "Dubverse neo.one",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        },
+        "type": "audio",
+        "free": true,
+        "free_conditions": "Free usage up to 5,000 characters (one-time trial allowance)."
+      },
+      "candy.two": {
+        "name": "Dubverse candy.two",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        },
+        "type": "audio",
+        "free": true,
+        "free_conditions": "Free usage up to 5,000 characters (one-time trial allowance)."
+      },
+      "swift.call": {
+        "name": "Dubverse swift.call",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        },
+        "type": "audio",
+        "free": true,
+        "free_conditions": "Free usage up to 5,000 characters (one-time trial allowance)."
+      }
+    }
+  },
+  "roteo": {
+    "id": "roteo",
+    "name": "Roteo",
+    "api": "https://api.roteo.ai/v1",
+    "homepage": "https://www.roteo.ai/",
+    "doc": "https://roteo.ai/docs/raw/models",
+    "models": {
+      "claude-fable-5-1": {
+        "name": "Claude Fable 5.1 (Roteo)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1048576
+        }
+      },
+      "claude-opus-5-5": {
+        "name": "Claude Opus 5.5 (Roteo)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1048576
+        }
+      },
+      "claude-sonnet-5-5": {
+        "name": "Claude Sonnet 5.5 (Roteo)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1048576
+        }
+      },
+      "claude-haiku-5-5": {
+        "name": "Claude Haiku 5.5 (Roteo)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1048576
+        }
+      },
+      "gpt-6.2-sol": {
+        "name": "GPT-6.2 Sol (Roteo)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1048576
+        }
+      },
+      "gpt-6-luna": {
+        "name": "GPT-6 Luna (Roteo)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1048576
+        }
+      },
+      "deepseek-v4.1-flash-1017": {
+        "name": "DeepSeek V4.1 Flash 1017 (Roteo)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1048576
+        }
+      },
+      "qwen3.8-max": {
+        "name": "Qwen3.8 Max (Roteo)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1048576
+        }
+      },
+      "kimi-k3": {
+        "name": "Kimi K3 (Roteo)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1048576
+        }
+      },
+      "glm-5.3-flash": {
+        "name": "GLM 5.3 Flash (Roteo)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1048576
+        }
+      },
+      "claude-fable-5-2": {
+        "name": "Claude Fable 5.2 (Roteo)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 1.45,
+          "output": 7.05,
+          "cache_read": 0.07
+        }
+      },
+      "gpt-6.2-astra": {
+        "name": "GPT-6.2 Astra (Roteo)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 0.56,
+          "output": 2.68,
+          "cache_read": 0.04
+        }
+      },
+      "gpt-image-2.5": {
+        "name": "GPT Image 2.5 (Roteo)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        },
+        "type": "image"
+      },
+      "nano-banana-2.1": {
+        "name": "Nano Banana 2.1 (Roteo)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        },
+        "type": "image"
+      },
+      "seedream-5.5": {
+        "name": "Seedream 5.5 (Roteo)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        },
+        "type": "image"
+      },
+      "seedance-2.5": {
+        "name": "Seedance 2.5 (Roteo)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        },
+        "type": "video"
+      },
+      "wan-3.0": {
+        "name": "Wan 3.0 (Roteo)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        },
+        "type": "video"
+      },
+      "gemini-omni-1.1-flash": {
+        "name": "Gemini Omni 1.1 Flash (Roteo)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        },
+        "type": "video"
+      }
+    }
+  },
+  "asklinus": {
+    "id": "asklinus",
+    "name": "AskLinus",
+    "api": "https://asklinus.ai/api/vdc/v1",
+    "homepage": "https://asklinus.ai/virtual-data-center",
+    "doc": "https://asklinus.ai/pricing",
+    "models": {
+      "kimi-k3": {
+        "name": "Kimi K3 (AskLinus)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "free": true,
+        "free_conditions": "$5 free credit for new accounts, no payment setup needed, does not expire."
       }
     }
   }

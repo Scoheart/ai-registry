@@ -103399,5 +103399,374 @@
         }
       }
     }
+  },
+  "tokenrouter": {
+    "id": "tokenrouter",
+    "name": "TokenRouter",
+    "api": "https://api.tokenrouter.com/v1",
+    "homepage": "https://www.tokenrouter.com/",
+    "doc": "https://www.tokenrouter.com/docs/tokenrouter-feature-guide/",
+    "models": {
+      "deepseek/deepseek-v4.1-flash-1214-free": {
+        "name": "DeepSeek V4.1 Flash 1214 Free (TokenRouter)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true,
+        "cost": {
+          "input": 0,
+          "output": 0
+        }
+      },
+      "deepseek/deepseek-v4.1-flash-1017-free": {
+        "name": "DeepSeek V4.1 Flash 1017 Free (TokenRouter)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true,
+        "cost": {
+          "input": 0,
+          "output": 0
+        }
+      },
+      "z-ai/glm-5.3-flash-free": {
+        "name": "GLM 5.3 Flash Free (TokenRouter)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true,
+        "cost": {
+          "input": 0,
+          "output": 0
+        }
+      }
+    }
+  },
+  "hemmingway": {
+    "id": "hemmingway",
+    "name": "Hemmingway",
+    "api": "https://hemmingway.io/v1",
+    "homepage": "https://hemmingway.io/platform/",
+    "doc": "https://hemmingway.io/platform/",
+    "models": {
+      "hemmingway-1.5": {
+        "name": "Hemmingway 1.5",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true,
+        "cost": {
+          "input": 0.72,
+          "output": 2.7,
+          "cache_read": 0.072
+        },
+        "limit": {
+          "context": 262144,
+          "output": 32768
+        }
+      },
+      "hemmingway-1": {
+        "name": "Hemmingway 1",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true,
+        "cost": {
+          "input": 0.72,
+          "output": 2.7,
+          "cache_read": 0.072
+        },
+        "limit": {
+          "context": 262144,
+          "output": 32768
+        }
+      },
+      "Hemmingway-Script": {
+        "name": "Hemmingway Script",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true,
+        "cost": {
+          "input": 0.72,
+          "output": 2.7,
+          "cache_read": 0.072
+        },
+        "limit": {
+          "context": 262144,
+          "output": 32768
+        }
+      }
+    }
+  },
+  "hemmingway-cloud": {
+    "id": "hemmingway-cloud",
+    "name": "Hemmingway Cloud",
+    "api": "https://cloud.hemmingway.io/v1",
+    "homepage": "https://cloud.hemmingway.io/guides/cherry-studio/",
+    "doc": "https://cloud.hemmingway.io/guides/cherry-studio/",
+    "models": {
+      "qwen4-35b": {
+        "name": "Qwen4 35B (Hemmingway Cloud)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true,
+        "cost": {
+          "input": 0.3,
+          "output": 1.0,
+          "cache_read": 0.06
+        },
+        "limit": {
+          "context": 1048576,
+          "output": 65536
+        }
+      }
+    }
+  },
+  "vynaris": {
+    "id": "vynaris",
+    "name": "Vynaris",
+    "api": "https://api.vynaris.com/v1",
+    "homepage": "https://vynaris.com/models",
+    "doc": "https://vynaris.com/docs",
+    "models": {
+      "vynaris/qwen3.6-35b-a3b-uncensored": {
+        "name": "Qwen3.6 35B A3B Uncensored (Vynaris)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true,
+        "cost": {
+          "input": 1,
+          "output": 5
+        },
+        "limit": {
+          "context": 131072
+        }
+      },
+      "vynaris/qwen3.8-27b-uncensored": {
+        "name": "Qwen3.8 27B Uncensored (Vynaris)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true,
+        "cost": {
+          "input": 1,
+          "output": 7
+        },
+        "limit": {
+          "context": 131072
+        }
+      },
+      "vynaris/deepseek-v4-flash-uncensored": {
+        "name": "DeepSeek V4 Flash Uncensored (Vynaris)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true,
+        "cost": {
+          "input": 2,
+          "output": 11
+        },
+        "limit": {
+          "context": 131072
+        }
+      },
+      "vynaris/glm-5.3-uncensored": {
+        "name": "GLM 5.3 Uncensored (Vynaris)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "tool_call": true,
+        "cost": {
+          "input": 5,
+          "output": 20
+        },
+        "limit": {
+          "context": 131072
+        }
+      }
+    }
+  },
+  "khaya-ai": {
+    "id": "khaya-ai",
+    "name": "Khaya AI",
+    "api": "https://api.khaya.ai",
+    "homepage": "https://www.khaya.ai/solutions",
+    "doc": "https://docs.khaya.ai/authentication",
+    "search_names": [
+      "Khaya AI",
+      "Ghana NLP"
+    ],
+    "models": {
+      "eng-twi": {
+        "name": "Khaya Translation English-Twi",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "twi-eng": {
+        "name": "Khaya Translation Twi-English",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "eng-ewe": {
+        "name": "Khaya Translation English-Ewe",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "prodia": {
+    "id": "prodia",
+    "name": "Prodia",
+    "api": "https://inference.prodia.com",
+    "homepage": "https://docs.prodia.com/",
+    "doc": "https://docs.prodia.com/reference/inference/",
+    "models": {
+      "inference.sdxl.txt2img.v1": {
+        "name": "SDXL txt2img (Prodia)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "inference.flux-2.klein.4b.txt2img.v1": {
+        "name": "FLUX.2 Klein 4B txt2img (Prodia)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      }
+    }
+  },
+  "vectorizer-ai": {
+    "id": "vectorizer-ai",
+    "name": "Vectorizer.AI",
+    "api": "https://api.vectorizer.ai/api/v1",
+    "homepage": "https://vectorizer.ai/pricing",
+    "doc": "https://vectorizer.ai/api/documentation",
+    "models": {
+      "vectorize": {
+        "name": "Vectorizer.AI Vectorize",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      }
+    }
+  },
+  "everypixel": {
+    "id": "everypixel",
+    "name": "Everypixel Labs",
+    "api": "https://api.everypixel.com/v1/",
+    "homepage": "https://labs.everypixel.com/keywording",
+    "doc": "https://labs.everypixel.com/keywording/guide",
+    "models": {
+      "image_keywording": {
+        "name": "Everypixel Image Keywording",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   }
 }

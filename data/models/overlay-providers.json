@@ -19002,6 +19002,7 @@
       "blackforestlabs/flux-3.1/fast/text-to-video": {"name": "FLUX 3.1 Fast Text-to-Video (fal)", "modalities": {"input": ["text"], "output": ["video"]}, "type": "video"},
       "meshy/t3-preview/image-to-3d": {"name": "Meshy T3 Preview Image-to-3D (fal)", "modalities": {"input": ["image"], "output": ["3d"]}, "type": "3d"},
       "meshy/t3-preview/text-to-3d": {"name": "Meshy T3 Preview Text-to-3D (fal)", "modalities": {"input": ["text"], "output": ["3d"]}, "type": "3d"},
+      "google/gemini-3.8-flash-tts": {"name": "Gemini 3.8 Flash TTS (fal)", "modalities": {"input": ["text"], "output": ["audio"]}, "limit": {"context": 8192}, "type": "speech"},
       "fal-ai/flux/schnell": {
         "name": "FLUX.1 [schnell]",
         "type": "image"
@@ -20661,7 +20662,9 @@
     "models": {
       "evon-v3.5": {
         "name": "evon-v3.5"
-      }
+      },
+      "prisma-v3.0": {"name": "Prisma v3.0", "modalities": {"input": ["audio"], "output": ["text"]}, "type": "transcription", "free": true, "free_conditions": "New accounts receive 5,000 free credits (1 credit = 1 INR) on signup; trial credit, not a recurring free tier. Free and pay-as-you-go plans are limited to 1 request/second and 20 concurrent WebSocket connections."},
+      "timbre-v3.0": {"name": "Timbre v3.0", "modalities": {"input": ["text"], "output": ["audio"]}, "type": "speech", "free": true, "free_conditions": "New accounts receive 5,000 free credits (1 credit = 1 INR) on signup; trial credit, not a recurring free tier. Free and pay-as-you-go plans are limited to 1 request/second and 20 concurrent WebSocket connections."}
     }
   },
   "go2llm": {
@@ -50374,7 +50377,11 @@
       }
     ],
     "api_key_url": "https://console.x.ai/",
-    "icon": "xai.png"
+    "icon": "xai.png",
+    "models": {
+      "grok-imagine-image-2.0": {"name": "Grok Imagine Image 2.0", "modalities": {"input": ["text", "image"], "output": ["image"]}, "type": "image"},
+      "grok-voice-3.0": {"name": "Grok Voice 3.0", "modalities": {"input": ["text", "audio"], "output": ["audio", "text"]}, "type": "audio"}
+    }
   },
   "xhuoapi": {
     "id": "xhuoapi",
@@ -111179,6 +111186,813 @@
       "seedance2-5": {"name": "Seedance 2.5 (Kinovi)", "modalities": {"input": ["text"], "output": ["video"]}, "type": "video"},
       "flux.3-image-klein-instant": {"name": "FLUX.3 Image Klein Instant (Kinovi)", "modalities": {"input": ["text", "image"], "output": ["image"]}, "type": "image"},
       "gpt-image-2.6-sunburst": {"name": "GPT Image 2.6 Sunburst (Kinovi)", "modalities": {"input": ["text", "image"], "output": ["image"]}, "type": "image"}
+    }
+  },
+  "kt-token-factory": {
+    "id": "kt-token-factory",
+    "name": "KT Token Factory",
+    "api": "https://api.tokenfactory.kt.com/v1",
+    "homepage": "https://tokenfactory.kt.com",
+    "doc": "https://tokenfactory.kt.com/docs",
+    "models": {
+      "kt/midm-k-3.0-pro": {
+        "name": "Mi:dm K 3.0 Pro (Preview)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 261795
+        },
+        "cost": {
+          "input": 0.2,
+          "output": 0.8,
+          "cache_read": 0.04
+        }
+      }
+    }
+  },
+  "yzapi": {
+    "id": "yzapi",
+    "name": "CloudArkAPI",
+    "api": "https://api.yzapi.dev/v1",
+    "homepage": "https://yzapi.dev/",
+    "doc": "https://yzapi.dev/docs",
+    "models": {
+      "gpt-6.3-astra": {
+        "name": "GPT-6.3 Astra (CloudArkAPI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.2-sol": {
+        "name": "GPT-6.2 Sol (CloudArkAPI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-fable-5-2": {
+        "name": "Claude Fable 5.2 (CloudArkAPI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-opus-5-5": {
+        "name": "Claude Opus 5.5 (CloudArkAPI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-4-neon": {
+        "name": "Gemini 4 Neon (CloudArkAPI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4.1-flash-1214": {
+        "name": "DeepSeek V4.1 Flash 1214 (CloudArkAPI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.4": {
+        "name": "GLM 5.4 (CloudArkAPI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "kimi-k3.1-pro": {
+        "name": "Kimi K3.1 Pro (CloudArkAPI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-image-2.6": {
+        "name": "GPT Image 2.6 (CloudArkAPI)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        },
+        "type": "image"
+      }
+    }
+  },
+  "api-foo": {
+    "id": "api-foo",
+    "name": "api.foo",
+    "api": "https://api.foo/v1",
+    "homepage": "https://api.foo/",
+    "doc": "https://api.foo/pricing",
+    "models": {
+      "gpt-6.3-astra": {
+        "name": "GPT-6.3 Astra (api.foo)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-fable-5-2": {
+        "name": "Claude Fable 5.2 (api.foo)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-opus-5-5": {
+        "name": "Claude Opus 5.5 (api.foo)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-4-neon": {
+        "name": "Gemini 4 Neon (api.foo)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4.1-flash-1214": {
+        "name": "DeepSeek V4.1 Flash 1214 (api.foo)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.4": {
+        "name": "GLM 5.4 (api.foo)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "kimi-k3.1-pro": {
+        "name": "Kimi K3.1 Pro (api.foo)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-image-2.6": {
+        "name": "GPT Image 2.6 (api.foo)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        },
+        "type": "image"
+      }
+    }
+  },
+  "cscxigua": {
+    "id": "cscxigua",
+    "name": "Fruit AI Relay",
+    "api": "https://api.cscxigua.com/v1",
+    "homepage": "https://www.cscxigua.com/",
+    "doc": "https://www.cscxigua.com/en/",
+    "models": {
+      "deepseek-v4.1-flash-eco": {
+        "name": "DeepSeek V4.1 Flash Eco (Fruit AI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.036,
+          "output": 0.144,
+          "cache_read": 0.00072
+        }
+      },
+      "gpt-6.2-sol": {
+        "name": "GPT-6.2 Sol (Fruit AI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.228,
+          "output": 1.14
+        }
+      },
+      "gpt-6.3-astra": {
+        "name": "GPT-6.3 Astra (Fruit AI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.912,
+          "output": 4.56
+        }
+      },
+      "gemini-4-hydrogen": {
+        "name": "Gemini 4 Hydrogen (Fruit AI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.48,
+          "output": 2.4
+        }
+      },
+      "gemini-4-neon": {
+        "name": "Gemini 4 Neon (Fruit AI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.72,
+          "output": 3.6
+        }
+      },
+      "gemini-4-carbon": {
+        "name": "Gemini 4 Carbon (Fruit AI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 1.92,
+          "output": 9.6
+        }
+      },
+      "claude-sonnet-5-5": {
+        "name": "Claude Sonnet 5.5 (Fruit AI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.36,
+          "output": 1.8
+        }
+      },
+      "claude-opus-5-5": {
+        "name": "Claude Opus 5.5 (Fruit AI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.47952,
+          "output": 2.39784
+        }
+      }
+    }
+  },
+  "bestrelay": {
+    "id": "bestrelay",
+    "name": "BestRelay",
+    "api": "https://api.bestapirelay.com/v1",
+    "homepage": "https://bestapirelay.com/",
+    "doc": "https://bestapirelay.com/i/en/integration",
+    "models": {
+      "gpt-6.1-sol": {
+        "name": "GPT-6.1 Sol (BestRelay)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.2083,
+          "output": 1.11,
+          "cache_read": 0.0431
+        }
+      },
+      "gpt-6-astra": {
+        "name": "GPT-6 Astra (BestRelay)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.7639,
+          "output": 3.96
+        }
+      },
+      "gemini-2.5-flash": {
+        "name": "Gemini 2.5 Flash (BestRelay)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.2778,
+          "output": 2.08
+        }
+      },
+      "gemini-3.8-flash": {
+        "name": "Gemini 3.8 Flash (BestRelay)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 1.25,
+          "output": 5.56
+        }
+      },
+      "gemini-3.1-pro": {
+        "name": "Gemini 3.1 Pro (BestRelay)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 1.74,
+          "output": 9.93
+        }
+      }
+    }
+  },
+  "4sapi": {
+    "id": "4sapi",
+    "name": "4SAPI",
+    "api": "https://4sapi.com/v1",
+    "homepage": "https://blog.4sapi.com/",
+    "doc": "https://4sapi.apifox.cn/",
+    "models": {
+      "claude-sonnet-4-5-20250929": {
+        "name": "Claude Sonnet 4.5 (4SAPI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.3": {
+        "name": "GPT-5.3 (4SAPI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4": {
+        "name": "DeepSeek V4 (4SAPI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "humain-voice": {
+    "id": "humain-voice",
+    "name": "HUMAIN Voice",
+    "api": "https://api.voice.humain.com/v1",
+    "homepage": "https://voice.humain.com/",
+    "doc": "https://docs.voice.humain.com/en/models",
+    "models": {
+      "bayan_cs_ar_en": {
+        "name": "Bayan Arabic-English Code-Switch",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "transcription",
+        "free": true,
+        "free_conditions": "Free tier with 5,000 credits, no card required; service terms restrict eligible use to within Saudi Arabia."
+      },
+      "bayan_cs_ar_en_v2": {
+        "name": "Bayan Arabic-English Code-Switch v2",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "transcription",
+        "free": true,
+        "free_conditions": "Free tier with 5,000 credits, no card required; service terms restrict eligible use to within Saudi Arabia."
+      },
+      "bayan_ar": {
+        "name": "Bayan Arabic",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "transcription",
+        "free": true,
+        "free_conditions": "Free tier with 5,000 credits, no card required; service terms restrict eligible use to within Saudi Arabia."
+      },
+      "nida_8k_ar": {
+        "name": "Nida Arabic Telephony 8kHz",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "transcription",
+        "free": true,
+        "free_conditions": "Free tier with 5,000 credits, no card required; service terms restrict eligible use to within Saudi Arabia."
+      },
+      "bayan_auto": {
+        "name": "Bayan Auto",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "transcription",
+        "free": true,
+        "free_conditions": "Free tier with 5,000 credits, no card required; service terms restrict eligible use to within Saudi Arabia."
+      },
+      "nida_ar": {
+        "name": "Nida Arabic",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "transcription",
+        "free": true,
+        "free_conditions": "Free tier with 5,000 credits, no card required; service terms restrict eligible use to within Saudi Arabia."
+      },
+      "fast_en": {
+        "name": "Fast English",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "transcription",
+        "free": true,
+        "free_conditions": "Free tier with 5,000 credits, no card required; service terms restrict eligible use to within Saudi Arabia."
+      },
+      "nebula": {
+        "name": "Nebula",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        },
+        "type": "speech",
+        "free": true,
+        "free_conditions": "Free tier with 5,000 credits, no card required; service terms restrict eligible use to within Saudi Arabia."
+      }
+    }
+  },
+  "nutrient": {
+    "id": "nutrient",
+    "name": "Nutrient",
+    "api": "https://api.nutrient.io",
+    "homepage": "https://www.nutrient.io/",
+    "doc": "https://www.nutrient.io/api/image-to-text-api/",
+    "models": {
+      "text": {
+        "name": "Nutrient Parse Text",
+        "modalities": {
+          "input": [
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "extraction",
+        "free": true,
+        "free_conditions": "Free plan includes $5 of usage every month, no credit card required; 100 requests/minute per organization."
+      },
+      "structure": {
+        "name": "Nutrient Parse Structure",
+        "modalities": {
+          "input": [
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "extraction",
+        "free": true,
+        "free_conditions": "Free plan includes $5 of usage every month, no credit card required; 100 requests/minute per organization."
+      },
+      "understand": {
+        "name": "Nutrient Parse Understand",
+        "modalities": {
+          "input": [
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "extraction",
+        "free": true,
+        "free_conditions": "Free plan includes $5 of usage every month, no credit card required; 100 requests/minute per organization."
+      },
+      "agentic": {
+        "name": "Nutrient Parse Agentic",
+        "modalities": {
+          "input": [
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "extraction",
+        "free": true,
+        "free_conditions": "Free plan includes $5 of usage every month, no credit card required; 100 requests/minute per organization."
+      }
+    }
+  },
+  "datalab": {
+    "id": "datalab",
+    "name": "Datalab",
+    "api": "https://www.datalab.to/api/v1",
+    "homepage": "https://www.datalab.to/",
+    "doc": "https://docs.datalab.to/docs/welcome/api",
+    "models": {
+      "lite": {
+        "name": "Datalab Convert Lite",
+        "modalities": {
+          "input": [
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "extraction",
+        "free": true,
+        "free_conditions": "One-time free credit, no card required to sign up: $10 with a work email ($5 personal), plus the same amount again when adding a card; credit does not expire; free accounts limited to 25 requests/minute."
+      },
+      "fast": {
+        "name": "Datalab Convert Fast",
+        "modalities": {
+          "input": [
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "extraction",
+        "free": true,
+        "free_conditions": "One-time free credit, no card required to sign up: $10 with a work email ($5 personal), plus the same amount again when adding a card; credit does not expire; free accounts limited to 25 requests/minute."
+      },
+      "balanced": {
+        "name": "Datalab Convert Balanced",
+        "modalities": {
+          "input": [
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "extraction",
+        "free": true,
+        "free_conditions": "One-time free credit, no card required to sign up: $10 with a work email ($5 personal), plus the same amount again when adding a card; credit does not expire; free accounts limited to 25 requests/minute."
+      },
+      "accurate": {
+        "name": "Datalab Convert Accurate",
+        "modalities": {
+          "input": [
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "extraction",
+        "free": true,
+        "free_conditions": "One-time free credit, no card required to sign up: $10 with a work email ($5 personal), plus the same amount again when adding a card; credit does not expire; free accounts limited to 25 requests/minute."
+      }
+    }
+  },
+  "llamaparse": {
+    "id": "llamaparse",
+    "name": "LlamaParse",
+    "api": "https://api.cloud.llamaindex.ai",
+    "homepage": "https://www.llamaindex.ai/",
+    "doc": "https://developers.llamaindex.ai/reference/resources/parsing/methods/create/",
+    "models": {
+      "cost_effective": {
+        "name": "LlamaParse Cost Effective",
+        "modalities": {
+          "input": [
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "extraction",
+        "free": true,
+        "free_conditions": "Pay-as-you-go plan is $0/month with 10,000 free credits every month."
+      },
+      "agentic": {
+        "name": "LlamaParse Agentic",
+        "modalities": {
+          "input": [
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "extraction",
+        "free": true,
+        "free_conditions": "Pay-as-you-go plan is $0/month with 10,000 free credits every month."
+      },
+      "agentic_plus": {
+        "name": "LlamaParse Agentic Plus",
+        "modalities": {
+          "input": [
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "extraction",
+        "free": true,
+        "free_conditions": "Pay-as-you-go plan is $0/month with 10,000 free credits every month."
+      }
     }
   }
 }

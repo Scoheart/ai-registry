@@ -50005,6 +50005,49 @@
       }
     }
   },
+  "anubis-router": {
+    "id": "anubis-router",
+    "name": "Anubis Router",
+    "api": "https://api.anubisrouter.com/v1",
+    "api_key_url": "https://anubisrouter.com/articles/openrouter-alternative-brazil",
+    "doc": "https://anubisrouter.com/articles/openrouter-alternative-brazil",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "anthropic/claude-sonnet-5.5": {
+        "id": "anthropic/claude-sonnet-5.5",
+        "name": "Claude Sonnet 5.5 (Anubis Router)",
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/gpt-5.5": {
+        "id": "openai/gpt-5.5",
+        "name": "GPT-5.5 (Anubis Router)",
+        "cost": {
+          "input": 1.5,
+          "output": 9
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "anyapi": {
     "id": "anyapi",
     "name": "AnyAPI",
@@ -53782,6 +53825,54 @@
       }
     }
   },
+  "apipedia": {
+    "id": "apipedia",
+    "name": "APIPedia",
+    "api": "https://api.apipedia.id/v1/ai",
+    "api_key_url": "https://apipedia.id/docs/ai-gateway",
+    "doc": "https://apipedia.id/docs/ai-gateway",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "meta-llama/llama-3.3-70b-instruct:free": {
+        "id": "meta-llama/llama-3.3-70b-instruct:free",
+        "name": "Llama 3.3 70B Instruct (free)",
+        "free": true,
+        "free_conditions": "Free models cost no credits; default limit 10 requests/user/day across free models, resets 00:00 WIB; free model lineup may rotate.",
+        "cost": {
+          "input": 0,
+          "output": 0
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/gpt-4o-mini": {
+        "id": "openai/gpt-4o-mini",
+        "name": "GPT-4o Mini (APIPedia)",
+        "cost": {
+          "input": 0.15,
+          "output": 0.6
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "apipod": {
     "id": "apipod",
     "name": "APIPod",
@@ -57010,6 +57101,121 @@
             "text",
             "image",
             "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "aurora-inference": {
+    "id": "aurora-inference",
+    "name": "Aurora Inference",
+    "api": "https://ai.aur.lu/v1",
+    "api_key_url": "https://docs.aur.lu/docs/inference/integrations",
+    "doc": "https://docs.aur.lu/docs/inference/integrations",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "deepseek/deepseek-v4-pro-0813": {
+        "id": "deepseek/deepseek-v4-pro-0813",
+        "name": "DeepSeek V4 Pro 0813 (Aurora)",
+        "cost": {
+          "input": 1.32,
+          "output": 3.96
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek/deepseek-v4.1-flash-1214": {
+        "id": "deepseek/deepseek-v4.1-flash-1214",
+        "name": "DeepSeek V4.1 Flash 1214 (Aurora)",
+        "cost": {
+          "input": 0.2,
+          "output": 0.6,
+          "cache_read": 0.006
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "moonshotai/kimi-k3.1-pro": {
+        "id": "moonshotai/kimi-k3.1-pro",
+        "name": "Kimi K3.1 Pro (Aurora)",
+        "cost": {
+          "input": 2,
+          "output": 10
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "z-ai/glm-5.2": {
+        "id": "z-ai/glm-5.2",
+        "name": "GLM-5.2 (Aurora)",
+        "cost": {
+          "input": 1,
+          "output": 3
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "z-ai/glm-5.3": {
+        "id": "z-ai/glm-5.3",
+        "name": "GLM-5.3 (Aurora)",
+        "cost": {
+          "input": 1.4,
+          "output": 4.4
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "z-ai/glm-5.3-flash": {
+        "id": "z-ai/glm-5.3-flash",
+        "name": "GLM-5.3 Flash (Aurora)",
+        "cost": {
+          "input": 0.15,
+          "output": 0.5
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
           ],
           "output": [
             "text"
@@ -73736,6 +73942,151 @@
     ],
     "models": {}
   },
+  "cerit-sc-aiaas": {
+    "id": "cerit-sc-aiaas",
+    "name": "CERIT-SC AIaaS (e-INFRA CZ)",
+    "api": "https://llm.ai.e-infra.cz/v1",
+    "api_key_url": "https://docs.cerit.io/en/docs/ai-as-a-service/llm-models",
+    "doc": "https://docs.cerit.io/en/docs/ai-as-a-service/llm-models",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "deepseek-v4.1-flash": {
+        "id": "deepseek-v4.1-flash",
+        "name": "DeepSeek V4.1 Flash (CERIT-SC)",
+        "free": true,
+        "free_conditions": "Free for Czech research/academic community only; MetaCentrum or Masaryk University account required; research use only; max 4 parallel requests per account.",
+        "cost": {
+          "input": 0,
+          "output": 0
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.3": {
+        "id": "glm-5.3",
+        "name": "GLM-5.3 (CERIT-SC)",
+        "free": true,
+        "free_conditions": "Free for Czech research/academic community only; MetaCentrum or Masaryk University account required; research use only; max 4 parallel requests per account.",
+        "cost": {
+          "input": 0,
+          "output": 0
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.3-flash": {
+        "id": "glm-5.3-flash",
+        "name": "GLM-5.3 Flash (CERIT-SC)",
+        "free": true,
+        "free_conditions": "Free for Czech research/academic community only; MetaCentrum or Masaryk University account required; research use only; max 4 parallel requests per account.",
+        "cost": {
+          "input": 0,
+          "output": 0
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-oss-120b": {
+        "id": "gpt-oss-120b",
+        "name": "GPT-OSS 120B (CERIT-SC)",
+        "free": true,
+        "free_conditions": "Free for Czech research/academic community only; MetaCentrum or Masaryk University account required; research use only; max 4 parallel requests per account.",
+        "cost": {
+          "input": 0,
+          "output": 0
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3-embedding-4b": {
+        "id": "qwen3-embedding-4b",
+        "name": "Qwen3 Embedding 4B (CERIT-SC)",
+        "free": true,
+        "free_conditions": "Free for Czech research/academic community only; MetaCentrum or Masaryk University account required; research use only; max 4 parallel requests per account.",
+        "cost": {
+          "input": 0,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "embedding"
+          ]
+        }
+      },
+      "qwen4-35b-a3b": {
+        "id": "qwen4-35b-a3b",
+        "name": "Qwen4 35B A3B (CERIT-SC)",
+        "free": true,
+        "free_conditions": "Free for Czech research/academic community only; MetaCentrum or Masaryk University account required; research use only; max 4 parallel requests per account.",
+        "cost": {
+          "input": 0,
+          "output": 0
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "whisper-large-v3": {
+        "id": "whisper-large-v3",
+        "name": "Whisper Large v3 (CERIT-SC)",
+        "free": true,
+        "free_conditions": "Free for Czech research/academic community only; MetaCentrum or Masaryk University account required; research use only; max 4 parallel requests per account.",
+        "cost": {
+          "input": 0,
+          "output": 0
+        },
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "cheapaimodel": {
     "id": "cheapaimodel",
     "name": "cheapaimodel",
@@ -85784,6 +86135,31 @@
     ],
     "models": {}
   },
+  "cognariai": {
+    "id": "cognariai",
+    "name": "CognariAI",
+    "api": "https://api.cognariai.com/v1",
+    "api_key_url": "https://www.cognariai.com/developers",
+    "doc": "https://www.cognariai.com/developers",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "scribe_africa_v2": {
+        "id": "scribe_africa_v2",
+        "name": "Scribe Africa v2",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "cohere": {
     "id": "cohere",
     "name": "Cohere",
@@ -91744,6 +92120,29 @@
         },
         "cost": {
           "input": 0.042,
+          "output": 0
+        },
+        "type": "decision",
+        "tool_call": false,
+        "reasoning": false,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "jev-1.16.0": {
+        "id": "jev-1.16.0",
+        "name": "Jev 1.16",
+        "limit": {
+          "context": 64000
+        },
+        "cost": {
+          "input": 0.021,
           "output": 0
         },
         "type": "decision",
@@ -119327,6 +119726,31 @@
       "z-ai/glm-5.3-flash": {
         "id": "z-ai/glm-5.3-flash",
         "name": "GLM 5.3 Flash"
+      }
+    }
+  },
+  "easyvoice-ae": {
+    "id": "easyvoice-ae",
+    "name": "EasyVoice",
+    "api": "https://easyvoice.ae/api/v1",
+    "api_key_url": "https://easyvoice.ae/arabic-tts-api",
+    "doc": "https://easyvoice.ae/arabic-tts-api",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "tts-1": {
+        "id": "tts-1",
+        "name": "EasyVoice TTS-1 (Arabic)",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
       }
     }
   },
@@ -154597,9 +155021,9 @@
       },
       "accounts/fireworks/models/minimax-m4": {
         "id": "accounts/fireworks/models/minimax-m4",
-        "name": "MiniMax-M4",
+        "name": "MiniMax M4 (Fireworks)",
         "limit": {
-          "context": 1048576,
+          "context": 1040000,
           "output": 262144
         },
         "cost": {
@@ -177432,6 +177856,101 @@
       }
     }
   },
+  "gravity-inference": {
+    "id": "gravity-inference",
+    "name": "Gravity Inference",
+    "api": "https://inference.trygravity.ai/v1",
+    "api_key_url": "https://docs.trygravity.com/ai-platforms/inference",
+    "doc": "https://docs.trygravity.com/ai-platforms/inference",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "@cf/deepseek-ai/deepseek-v4.1-flash-1017": {
+        "id": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+        "name": "DeepSeek V4.1 Flash 1017 (Gravity)",
+        "free": true,
+        "free_conditions": "Ad-subsidized pilot: $0 only for conversation turns that requested an ad; account approval required; end users limited to US/Canada; session_id, email_hash and end-user IP required per request.",
+        "cost": {
+          "input": 0,
+          "output": 0
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "@cf/deepseek-ai/deepseek-v4.1-flash-1214": {
+        "id": "@cf/deepseek-ai/deepseek-v4.1-flash-1214",
+        "name": "DeepSeek V4.1 Flash 1214 (Gravity)",
+        "free": true,
+        "free_conditions": "Ad-subsidized pilot: $0 only for conversation turns that requested an ad; account approval required; end users limited to US/Canada; session_id, email_hash and end-user IP required per request.",
+        "cost": {
+          "input": 0,
+          "output": 0
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "@cf/zai-org/glm-5.3-flash": {
+        "id": "@cf/zai-org/glm-5.3-flash",
+        "name": "GLM-5.3 Flash (Gravity)",
+        "free": true,
+        "free_conditions": "Ad-subsidized pilot: $0 only for conversation turns that requested an ad; account approval required; end users limited to US/Canada; session_id, email_hash and end-user IP required per request.",
+        "cost": {
+          "input": 0,
+          "output": 0
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "gray": {
+    "id": "gray",
+    "name": "Gray (MEGA)",
+    "api": "https://api.gray.ai/v1",
+    "api_key_url": "https://gray.ai/",
+    "doc": "https://gray.ai/",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "anthropic/claude-haiku-5.5": {
+        "id": "anthropic/claude-haiku-5.5",
+        "name": "Claude Haiku 5.5 (Gray)",
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "greennode-maas": {
     "id": "greennode-maas",
     "name": "GreenNode MaaS",
@@ -182748,7 +183267,7 @@
         "id": "deepseek-v4.1-flash",
         "name": "DeepSeek V4.1 Flash",
         "limit": {
-          "context": 1000000,
+          "context": 1048576,
           "output": 393216
         },
         "cost": {
@@ -184534,7 +185053,7 @@
         "cost": {
           "input": 0.076,
           "output": 0.112,
-          "cache_read": 0.069
+          "cache_read": 0.068
         },
         "tool_call": true,
         "reasoning": true,
@@ -185464,8 +185983,9 @@
           "output": 128000
         },
         "cost": {
-          "input": 0.1,
-          "output": 0.32
+          "input": 0.22,
+          "output": 0.5,
+          "cache_read": 0.11
         },
         "tool_call": true,
         "reasoning": false,
@@ -203139,12 +203659,12 @@
         "id": "deepseek/deepseek-chat",
         "name": "DeepSeek Chat",
         "limit": {
-          "context": 128000,
-          "output": 16000
+          "context": 163840,
+          "output": 16384
         },
         "cost": {
-          "input": 0.2574,
-          "output": 1.0287
+          "input": 0.32,
+          "output": 0.89
         },
         "tool_call": true,
         "reasoning": false,
@@ -205679,32 +206199,6 @@
           ]
         }
       },
-      "meta/muse-spark-1.2-contributor": {
-        "id": "meta/muse-spark-1.2-contributor",
-        "name": "Meta: Muse Spark 1.2 Contributor",
-        "limit": {
-          "context": 1048576,
-          "output": 943718
-        },
-        "cost": {
-          "input": 0.1,
-          "output": 0.2,
-          "cache_read": 0.002
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "video",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
       "meta/muse-spark-1.3": {
         "id": "meta/muse-spark-1.3",
         "name": "Muse Spark 1.3",
@@ -205716,32 +206210,6 @@
           "input": 1.25,
           "output": 4.25,
           "cache_read": 0.15
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "video",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "meta/muse-spark-1.3-contributor": {
-        "id": "meta/muse-spark-1.3-contributor",
-        "name": "Meta: Muse Spark 1.3 Contributor",
-        "limit": {
-          "context": 1048576,
-          "output": 943718
-        },
-        "cost": {
-          "input": 0.1,
-          "output": 0.2,
-          "cache_read": 0.002
         },
         "tool_call": true,
         "reasoning": true,
@@ -210185,9 +210653,9 @@
           "output": 40960
         },
         "cost": {
-          "input": 0.0425,
-          "output": 0.0625,
-          "cache_read": 0.03825
+          "input": 0.042,
+          "output": 0.062,
+          "cache_read": 0.038
         },
         "status": "deprecated",
         "tool_call": true,
@@ -210389,8 +210857,8 @@
         },
         "cost": {
           "input": 0.05,
-          "output": 0.375,
-          "cache_read": 0.045
+          "output": 0.7,
+          "cache_read": 0.025
         },
         "tool_call": true,
         "reasoning": true,
@@ -210559,8 +211027,8 @@
         "id": "qwen/qwen3.8-27b",
         "name": "Qwen3.8 27B",
         "limit": {
-          "context": 262144,
-          "output": 65536
+          "context": 1000000,
+          "output": 131072
         },
         "cost": {
           "input": 0.035,
@@ -212421,9 +212889,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.4,
-          "output": 1.75,
-          "cache_read": 0.08
+          "input": 0.6,
+          "output": 2.2,
+          "cache_read": 0.11
         },
         "tool_call": true,
         "reasoning": true,
@@ -224169,6 +224637,30 @@
           "input": 0.1,
           "output": 0.4,
           "cache_read": 0.0025
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4.1-flash-1214-abliterated": {
+        "id": "deepseek-v4.1-flash-1214-abliterated",
+        "name": "DeepSeek V4.1 Flash 1214 Abliterated",
+        "limit": {
+          "context": 1048576,
+          "output": 1048576
+        },
+        "cost": {
+          "input": 0.3,
+          "output": 1.2,
+          "cache_read": 0.03
         },
         "tool_call": true,
         "reasoning": true,
@@ -237357,6 +237849,30 @@
           ]
         }
       },
+      "morph/deepseek-v4.1-flash-1214-abliterated": {
+        "id": "morph/deepseek-v4.1-flash-1214-abliterated",
+        "name": "DeepSeek V4.1 Flash 1214 Abliterated (morph)",
+        "limit": {
+          "context": 1048576,
+          "output": 393216
+        },
+        "cost": {
+          "input": 0.3,
+          "output": 1.2,
+          "cache_read": 0.03
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "morph/deepseek-v4.1-flash-abliterated": {
         "id": "morph/deepseek-v4.1-flash-abliterated",
         "name": "DeepSeek V4.1 Flash Abliterated (morph)",
@@ -239265,53 +239781,6 @@
           ]
         }
       },
-      "runware/deepseek-v4-pro": {
-        "id": "runware/deepseek-v4-pro",
-        "name": "DeepSeek V4 Pro (Runware)",
-        "limit": {
-          "context": 1048576,
-          "output": 384000
-        },
-        "cost": {
-          "input": 0.961,
-          "output": 1.922,
-          "cache_read": 0.079
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "runware/deepseek-v4.1-flash": {
-        "id": "runware/deepseek-v4.1-flash",
-        "name": "DeepSeek V4.1 Flash (Runware)",
-        "limit": {
-          "context": 1048576,
-          "output": 393216
-        },
-        "cost": {
-          "input": 0.15,
-          "output": 0.6,
-          "cache_read": 0.01
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
       "runware/deepseek-v4.1-flash-1017": {
         "id": "runware/deepseek-v4.1-flash-1017",
         "name": "DeepSeek V4.1 Flash 1017 (runware)",
@@ -239330,6 +239799,52 @@
           "input": [
             "text",
             "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "runware/deepseek-v4.1-flash-1214": {
+        "id": "runware/deepseek-v4.1-flash-1214",
+        "name": "DeepSeek V4.1 Flash 1214 (runware)",
+        "limit": {
+          "context": 1048576,
+          "output": 393216
+        },
+        "cost": {
+          "input": 0.15,
+          "output": 0.6,
+          "cache_read": 0.003
+        },
+        "tool_call": false,
+        "reasoning": false,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "runware/deepseek-v4.1-flash-latest": {
+        "id": "runware/deepseek-v4.1-flash-latest",
+        "name": "DeepSeek V4.1 Flash Latest (runware)",
+        "limit": {
+          "context": 1048576,
+          "output": 393216
+        },
+        "cost": {
+          "input": 0.15,
+          "output": 0.6,
+          "cache_read": 0.003
+        },
+        "tool_call": false,
+        "reasoning": false,
+        "modalities": {
+          "input": [
+            "text"
           ],
           "output": [
             "text"
@@ -239426,31 +239941,6 @@
             "image",
             "video",
             "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "runware/kimi-k3": {
-        "id": "runware/kimi-k3",
-        "name": "Kimi K3 (Runware)",
-        "limit": {
-          "context": 1048576,
-          "output": 1048576
-        },
-        "cost": {
-          "input": 3,
-          "output": 15,
-          "cache_read": 0.3
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "video"
           ],
           "output": [
             "text"
@@ -282146,9 +282636,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.07,
-          "output": 0.24,
-          "cache_read": 0.046
+          "input": 0.0765,
+          "output": 0.2295,
+          "cache_read": 0.03825
         },
         "tool_call": true,
         "reasoning": true,
@@ -288943,9 +289433,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.15,
-          "output": 1.875,
-          "cache_read": 0.0375
+          "input": 0.2,
+          "output": 2.5,
+          "cache_read": 0.05
         },
         "tool_call": true,
         "reasoning": true,
@@ -322684,11 +323174,11 @@
         "name": "DeepSeek Chat",
         "limit": {
           "context": 163840,
-          "output": 16000
+          "output": 16384
         },
         "cost": {
-          "input": 0.2574,
-          "output": 1.0287
+          "input": 0.32,
+          "output": 0.89
         },
         "tool_call": true,
         "reasoning": false,
@@ -322914,8 +323404,8 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.84347,
-          "output": 1.5381,
+          "input": 0.888188,
+          "output": 1.5082,
           "cache_read": 0.2
         },
         "tool_call": true,
@@ -324041,9 +324531,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.09,
-          "output": 0.27,
-          "cache_read": 0.045
+          "input": 0.0765,
+          "output": 0.2295,
+          "cache_read": 0.03825
         },
         "tool_call": true,
         "reasoning": true,
@@ -325092,32 +325582,6 @@
           ]
         }
       },
-      "meta/muse-spark-1.2-contributor": {
-        "id": "meta/muse-spark-1.2-contributor",
-        "name": "Muse Spark 1.2 Contributor",
-        "limit": {
-          "context": 1048576,
-          "output": 943718
-        },
-        "cost": {
-          "input": 0.1,
-          "output": 0.2,
-          "cache_read": 0.002
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "video",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
       "meta/muse-spark-1.3": {
         "id": "meta/muse-spark-1.3",
         "name": "Muse Spark 1.3",
@@ -325129,32 +325593,6 @@
           "input": 1.25,
           "output": 4.25,
           "cache_read": 0.15
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "video",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "meta/muse-spark-1.3-contributor": {
-        "id": "meta/muse-spark-1.3-contributor",
-        "name": "Muse Spark 1.3 Contributor",
-        "limit": {
-          "context": 1048576,
-          "output": 943718
-        },
-        "cost": {
-          "input": 0.1,
-          "output": 0.2,
-          "cache_read": 0.002
         },
         "tool_call": true,
         "reasoning": true,
@@ -325528,7 +325966,7 @@
       },
       "mistralai/mistral-5-flash": {
         "id": "mistralai/mistral-5-flash",
-        "name": "Mistral 5 Flash",
+        "name": "Mistral 5 Flash (OpenRouter)",
         "limit": {
           "context": 1048576,
           "output": 262144
@@ -325552,7 +325990,7 @@
       },
       "mistralai/mistral-5-nano": {
         "id": "mistralai/mistral-5-nano",
-        "name": "Mistral 5 Nano",
+        "name": "Mistral 5 Nano (OpenRouter)",
         "limit": {
           "context": 1048576,
           "output": 262144
@@ -329714,12 +330152,12 @@
         "name": "Qwen3.8 27B",
         "limit": {
           "context": 1024000,
-          "output": 65536
+          "output": 131072
         },
         "cost": {
-          "input": 0.04,
-          "output": 1.35,
-          "cache_read": 0.018
+          "input": 0.45,
+          "output": 3,
+          "cache_read": 0.1
         },
         "tool_call": true,
         "reasoning": true,
@@ -330741,9 +331179,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.075,
-          "output": 0.3,
-          "cache_read": 0.015
+          "input": 0.06,
+          "output": 0.24,
+          "cache_read": 0.012
         },
         "tool_call": true,
         "reasoning": true,
@@ -331560,10 +331998,11 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.4,
-          "output": 1.75,
-          "cache_read": 0.08
+          "input": 0.6,
+          "output": 2.2,
+          "cache_read": 0.11
         },
+        "status": "deprecated",
         "tool_call": true,
         "reasoning": true,
         "modalities": {
@@ -450216,7 +450655,7 @@
     "id": "tokens-bangladesh",
     "name": "Tokens Bangladesh",
     "npm": "@ai-sdk/openai-compatible",
-    "api": "https://tokens.bd/v1",
+    "api": "https://api.tokens.bd/v1",
     "models_url": "https://tokens.bd/v1/models",
     "api_key_url": "https://tokens.bd/",
     "doc": "https://tokens.bd/",
@@ -450235,7 +450674,21 @@
     "models": {
       "anthropic/claude-sonnet-5.5": {
         "id": "anthropic/claude-sonnet-5.5",
-        "name": "anthropic/claude-sonnet-5.5"
+        "name": "Claude Sonnet 5.5 (tokens.bd)",
+        "cost": {
+          "input": 2.2,
+          "output": 11
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       }
     }
   },
@@ -468189,30 +468642,6 @@
         "modalities": {
           "input": [
             "text"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "nace-ai/drex-max-v1.2": {
-        "id": "nace-ai/drex-max-v1.2",
-        "name": "Drex Max v1.2",
-        "limit": {
-          "context": 262144
-        },
-        "cost": {
-          "input": 0.04,
-          "output": 0
-        },
-        "type": "decision",
-        "status": "deprecated",
-        "tool_call": false,
-        "reasoning": false,
-        "modalities": {
-          "input": [
-            "text",
-            "image"
           ],
           "output": [
             "text"
@@ -487701,6 +488130,322 @@
             "image",
             "video",
             "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "zdr-router": {
+    "id": "zdr-router",
+    "name": "HelloCloud ZDR Router",
+    "api": "https://api.router.hello.ai/v1",
+    "api_key_url": "https://router.hello.ai/",
+    "doc": "https://router.hello.ai/",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "clef-2": {
+        "id": "clef-2",
+        "name": "Clef 2 (ZDR Router)",
+        "limit": {
+          "context": 16384
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "clef-flash": {
+        "id": "clef-flash",
+        "name": "Clef Flash (ZDR Router)",
+        "limit": {
+          "context": 16384
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4.1-flash-1017": {
+        "id": "deepseek-v4.1-flash-1017",
+        "name": "DeepSeek V4.1 Flash 1017 (ZDR Router)",
+        "limit": {
+          "context": 1048576
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4.1-flash-1017-uncensored": {
+        "id": "deepseek-v4.1-flash-1017-uncensored",
+        "name": "DeepSeek V4.1 Flash 1017 Uncensored (ZDR Router)",
+        "limit": {
+          "context": 1000000
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4.1-flash-1214": {
+        "id": "deepseek-v4.1-flash-1214",
+        "name": "DeepSeek V4.1 Flash 1214 (ZDR Router)",
+        "limit": {
+          "context": 1048576
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4.1-flash-1214-uncensored": {
+        "id": "deepseek-v4.1-flash-1214-uncensored",
+        "name": "DeepSeek V4.1 Flash 1214 Uncensored (ZDR Router)",
+        "limit": {
+          "context": 1048576
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemma-4-31b-it": {
+        "id": "gemma-4-31b-it",
+        "name": "Gemma 4 31B IT (ZDR Router)",
+        "limit": {
+          "context": 262144
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.3": {
+        "id": "glm-5.3",
+        "name": "GLM-5.3 (ZDR Router)",
+        "limit": {
+          "context": 1000000
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.3-flash": {
+        "id": "glm-5.3-flash",
+        "name": "GLM-5.3 Flash (ZDR Router)",
+        "limit": {
+          "context": 1000000
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.3-flash-uncensored": {
+        "id": "glm-5.3-flash-uncensored",
+        "name": "GLM-5.3 Flash Uncensored (ZDR Router)",
+        "limit": {
+          "context": 1000000
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.3-uncensored": {
+        "id": "glm-5.3-uncensored",
+        "name": "GLM-5.3 Uncensored (ZDR Router)",
+        "limit": {
+          "context": 1000000
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "llm-jp-4.1-33b-thinking": {
+        "id": "llm-jp-4.1-33b-thinking",
+        "name": "LLM-JP 4.1 33B Thinking (ZDR Router)",
+        "limit": {
+          "context": 65536
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "plamo-3-translate": {
+        "id": "plamo-3-translate",
+        "name": "PLaMo 3 Translate (ZDR Router)",
+        "limit": {
+          "context": 32768
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3-embedding-8b": {
+        "id": "qwen3-embedding-8b",
+        "name": "Qwen3 Embedding 8B (ZDR Router)",
+        "limit": {
+          "context": 32000
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "embedding"
+          ]
+        }
+      },
+      "qwen3.8-27b-uncensored": {
+        "id": "qwen3.8-27b-uncensored",
+        "name": "Qwen3.8 27B Uncensored (ZDR Router)",
+        "limit": {
+          "context": 245760
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3.8-flash-next": {
+        "id": "qwen3.8-flash-next",
+        "name": "Qwen3.8 Flash Next (ZDR Router)",
+        "limit": {
+          "context": 262144
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3.8-flash-next-uncensored": {
+        "id": "qwen3.8-flash-next-uncensored",
+        "name": "Qwen3.8 Flash Next Uncensored (ZDR Router)",
+        "limit": {
+          "context": 245760
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen4-35b-a3b": {
+        "id": "qwen4-35b-a3b",
+        "name": "Qwen4 35B A3B (ZDR Router)",
+        "limit": {
+          "context": 1015808
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen4-35b-a3b-uncensored": {
+        "id": "qwen4-35b-a3b-uncensored",
+        "name": "Qwen4 35B A3B Uncensored (ZDR Router)",
+        "limit": {
+          "context": 1015808
+        },
+        "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
           ],
           "output": [
             "text"

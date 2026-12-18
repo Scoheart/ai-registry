@@ -19004,6 +19004,10 @@
       "meshy/t3-preview/text-to-3d": {"name": "Meshy T3 Preview Text-to-3D (fal)", "modalities": {"input": ["text"], "output": ["3d"]}, "type": "3d"},
       "google/gemini-3.8-flash-tts": {"name": "Gemini 3.8 Flash TTS (fal)", "modalities": {"input": ["text"], "output": ["audio"]}, "limit": {"context": 8192}, "type": "speech"},
       "google/gemini-3.8-flash-lite-tts": {"name": "Gemini 3.8 Flash Lite TTS (fal)", "modalities": {"input": ["text"], "output": ["audio"]}, "limit": {"context": 8192}, "type": "speech"},
+      "kotoba-technologies/kotoba-tts/v2/tts/ws": {"name": "Kotoba TTS v2 (fal)", "modalities": {"input": ["text"], "output": ["audio"]}, "type": "speech"},
+      "kotoba-technologies/kotoba-stt/v1/speech-to-text": {"name": "Kotoba STT v1 (fal)", "modalities": {"input": ["audio"], "output": ["text"]}, "type": "transcription"},
+      "kotoba-technologies/kotoba-streaming-stt/v1/realtime": {"name": "Kotoba Streaming STT v1 (fal)", "modalities": {"input": ["audio"], "output": ["text"]}, "type": "transcription"},
+      "kotoba-technologies/kotoba-sts/v1/realtime_voice": {"name": "Kotoba STS v1 Realtime Voice (fal)", "modalities": {"input": ["audio"], "output": ["audio"]}, "type": "speech"},
       "fal-ai/flux/schnell": {
         "name": "FLUX.1 [schnell]",
         "type": "image"
@@ -112977,6 +112981,1208 @@
           ]
         },
         "type": "embedding"
+      }
+    }
+  },
+  "xishuapi": {
+    "id": "xishuapi",
+    "name": "熙数 API",
+    "api": "https://www.xishuapi.com/v1",
+    "homepage": "https://www.xishuapi.com/",
+    "doc": "https://www.xishuapi.com/",
+    "models": {
+      "gpt-6-astra": {
+        "name": "GPT-6 Astra (熙数API)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "omnikey-alpha": {
+    "id": "omnikey-alpha",
+    "name": "OmniKey",
+    "api": "https://omnikey-alpha.vercel.app/v1",
+    "homepage": "https://omnikey-alpha.vercel.app/",
+    "doc": "https://omnikey-alpha.vercel.app/",
+    "models": {
+      "auto": {
+        "name": "OmniKey Auto Router",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "free": true,
+        "free_conditions": "Free tier: $0, no card and no subscription required per official site; rate limits not publicly specified. Alpha deployment."
+      }
+    }
+  },
+  "42api": {
+    "id": "42api",
+    "name": "42 API",
+    "api": "https://api.42x.shop/v1",
+    "homepage": "https://api.42x.shop/",
+    "doc": "https://api.42x.shop/",
+    "models": {
+      "glm-5.2": {
+        "name": "GLM-5.2 (42 API)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "free": true,
+        "free_conditions": "Free 'complimentary' group at 0x multiplier (no balance deduction) per official announcement; other groups are paid."
+      }
+    }
+  },
+  "tokns": {
+    "id": "tokns",
+    "name": "Tokns",
+    "api": "https://api.tokns.in/v1",
+    "homepage": "https://tokns.in/",
+    "doc": "https://tokns.in/docs/quickstart",
+    "models": {
+      "posiden/deepseek-v4-flash": {
+        "name": "DeepSeek V4 Flash (Tokns)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "free": true,
+        "free_conditions": "Verified accounts can use free models per official docs; details not publicly specified. Paid usage is prepaid credits."
+      }
+    }
+  },
+  "singularityapi": {
+    "id": "singularityapi",
+    "name": "SingularityAPI",
+    "api": "https://api.singularityapi.dev/v1",
+    "homepage": "https://singularityapi.dev",
+    "doc": "https://docs.singularityapi.dev/get-started/models-pricing",
+    "models": {
+      "deepseek-v4.1-flash": {
+        "name": "DeepSeek V4.1 Flash (SingularityAPI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 0.13,
+          "output": 0.5
+        }
+      },
+      "deepseek-v4-pro": {
+        "name": "DeepSeek V4 Pro (SingularityAPI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 0.392,
+          "output": 0.783
+        }
+      },
+      "kimi-k3": {
+        "name": "Kimi K3 (SingularityAPI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 2.5,
+          "output": 14.0
+        }
+      },
+      "glm-5.3": {
+        "name": "GLM-5.3 (SingularityAPI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1048573
+        },
+        "cost": {
+          "input": 1.17,
+          "output": 3.96
+        }
+      },
+      "gpt-6.1-sol": {
+        "name": "GPT-6.1 Sol (SingularityAPI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 2.0,
+          "output": 10.0
+        }
+      },
+      "claude-opus-5-5": {
+        "name": "Claude Opus 5.5 (SingularityAPI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 4.0,
+          "output": 20.0
+        }
+      },
+      "claude-haiku-5-5": {
+        "name": "Claude Haiku 5.5 (SingularityAPI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 0.1,
+          "output": 0.5
+        }
+      },
+      "flux-1-schnell": {
+        "name": "FLUX.1 Schnell (SingularityAPI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        },
+        "type": "image"
+      }
+    }
+  },
+  "y-api": {
+    "id": "y-api",
+    "name": "Y-API",
+    "api": "https://api.y-api.bestvirtualgoods.com/v1",
+    "homepage": "https://y-api.bestvirtualgoods.com/",
+    "doc": "https://y-api.bestvirtualgoods.com/",
+    "models": {
+      "deepseek/deepseek-v4-flash": {
+        "name": "DeepSeek V4 Flash (Y-API)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0,
+          "output": 0
+        },
+        "free": true,
+        "free_conditions": "Currently $0 on Y-API (upstream-dependent, may be withdrawn). New accounts get $1 trial credit, no card required; trial limited to 100 requests/day."
+      },
+      "minimax/minimax-m2.7": {
+        "name": "MiniMax M2.7 (Y-API)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0,
+          "output": 0
+        },
+        "free": true,
+        "free_conditions": "Currently $0 on Y-API (upstream-dependent, may be withdrawn). New accounts get $1 trial credit, no card required; trial limited to 100 requests/day."
+      },
+      "tencent/hy3": {
+        "name": "Hy3 (Y-API)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0,
+          "output": 0
+        },
+        "free": true,
+        "free_conditions": "Currently $0 on Y-API (upstream-dependent, may be withdrawn). New accounts get $1 trial credit, no card required; trial limited to 100 requests/day."
+      },
+      "xiaomi/mimo-v2.5": {
+        "name": "MiMo V2.5 (Y-API)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0,
+          "output": 0
+        },
+        "free": true,
+        "free_conditions": "Currently $0 on Y-API (upstream-dependent, may be withdrawn). New accounts get $1 trial credit, no card required; trial limited to 100 requests/day."
+      },
+      "qwen/qwen3.8-max": {
+        "name": "Qwen3.8 Max (Y-API)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "z-ai/glm-5.1": {
+        "name": "GLM-5.1 (Y-API)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "moonshotai/kimi-k3": {
+        "name": "Kimi K3 (Y-API)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "anthropic/claude-fable-5.1": {
+        "name": "Claude Fable 5.1 (Y-API)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "google/gemini-4-neon": {
+        "name": "Gemini 4 Neon (Y-API)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/gpt-5.5-pro": {
+        "name": "GPT-5.5 Pro (Y-API)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "hackrouter": {
+    "id": "hackrouter",
+    "name": "hackrouter",
+    "api": "https://api.hackrouter.ai/v1",
+    "homepage": "https://hackrouter.ai",
+    "doc": "https://hackrouter.ai/models",
+    "models": {
+      "deepseek-v4.1-flash": {
+        "name": "DeepSeek V4.1 Flash (hackrouter)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 0.24,
+          "output": 1.05
+        },
+        "free": true,
+        "free_conditions": "New accounts get $1 free credit (once per email); prepaid top-up afterwards."
+      },
+      "deepseek-v4.1-flash-uncensored": {
+        "name": "DeepSeek V4.1 Flash Uncensored (hackrouter)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 0.24,
+          "output": 1.05
+        },
+        "free": true,
+        "free_conditions": "New accounts get $1 free credit (once per email); prepaid top-up afterwards."
+      },
+      "glm-5.3-flash": {
+        "name": "GLM-5.3 Flash (hackrouter)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 200000
+        },
+        "cost": {
+          "input": 0.24,
+          "output": 1.26
+        },
+        "free": true,
+        "free_conditions": "New accounts get $1 free credit (once per email); prepaid top-up afterwards."
+      },
+      "kimi-k3.1-pro": {
+        "name": "Kimi K3.1 Pro (hackrouter)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 5.4,
+          "output": 12.0
+        },
+        "free": true,
+        "free_conditions": "New accounts get $1 free credit (once per email); prepaid top-up afterwards."
+      },
+      "glm-5.3-uncensored": {
+        "name": "GLM-5.3 Uncensored (hackrouter)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 2.7,
+          "output": 5.4
+        },
+        "free": true,
+        "free_conditions": "New accounts get $1 free credit (once per email); prepaid top-up afterwards."
+      },
+      "qwen4-35b-uncensored": {
+        "name": "Qwen4 35B Uncensored (hackrouter)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 0.135,
+          "output": 0.45
+        },
+        "free": true,
+        "free_conditions": "New accounts get $1 free credit (once per email); prepaid top-up afterwards."
+      },
+      "kimi-k3.1-pro-uncensored": {
+        "name": "Kimi K3.1 Pro Uncensored (hackrouter)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 3.5,
+          "output": 7.0
+        },
+        "free": true,
+        "free_conditions": "New accounts get $1 free credit (once per email); prepaid top-up afterwards."
+      }
+    }
+  },
+  "tapix-ai": {
+    "id": "tapix-ai",
+    "name": "Tapix AI",
+    "api": "https://tapixai.com/v1",
+    "homepage": "https://tapixai.com/",
+    "doc": "https://tapixai.com/docs",
+    "models": {
+      "gpt-5.5": {
+        "name": "GPT-5.5 (Tapix AI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 3.5,
+          "output": 21.0
+        },
+        "free": true,
+        "free_conditions": "New accounts get $1 free credit, no card required; minimum top-up $10 afterwards."
+      },
+      "gemini-3-flash": {
+        "name": "Gemini 3 Flash (Tapix AI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.35,
+          "output": 2.1
+        },
+        "free": true,
+        "free_conditions": "New accounts get $1 free credit, no card required; minimum top-up $10 afterwards."
+      },
+      "claude-opus-5-5": {
+        "name": "Claude Opus 5.5 (Tapix AI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "free": true,
+        "free_conditions": "New accounts get $1 free credit, no card required; minimum top-up $10 afterwards."
+      },
+      "claude-fable-5": {
+        "name": "Claude Fable 5 (Tapix AI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "free": true,
+        "free_conditions": "New accounts get $1 free credit, no card required; minimum top-up $10 afterwards."
+      },
+      "claude-haiku-5-5": {
+        "name": "Claude Haiku 5.5 (Tapix AI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "free": true,
+        "free_conditions": "New accounts get $1 free credit, no card required; minimum top-up $10 afterwards."
+      }
+    }
+  },
+  "cocodot": {
+    "id": "cocodot",
+    "name": "cocodot",
+    "api": "https://cocodot.co/api/ai/v1",
+    "homepage": "https://cocodot.co",
+    "doc": "https://cocodot.co/docs?lang=en",
+    "models": {
+      "claude-opus-5-5": {
+        "name": "Claude Opus 5.5 (cocodot)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 3.6,
+          "output": 18.0
+        },
+        "free": true,
+        "free_conditions": "Email verification grants $0.5 trial credit, usable after first top-up, valid 7 days, budget models only; no permanent free tier."
+      },
+      "claude-sonnet-5": {
+        "name": "Claude Sonnet 5 (cocodot)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 1.8,
+          "output": 9.0
+        },
+        "free": true,
+        "free_conditions": "Email verification grants $0.5 trial credit, usable after first top-up, valid 7 days, budget models only; no permanent free tier."
+      },
+      "claude-fable-5": {
+        "name": "Claude Fable 5 (cocodot)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 8.5,
+          "output": 42.5
+        },
+        "free": true,
+        "free_conditions": "Email verification grants $0.5 trial credit, usable after first top-up, valid 7 days, budget models only; no permanent free tier."
+      },
+      "gpt-5.5": {
+        "name": "GPT-5.5 (cocodot)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 4.5,
+          "output": 27.0
+        },
+        "free": true,
+        "free_conditions": "Email verification grants $0.5 trial credit, usable after first top-up, valid 7 days, budget models only; no permanent free tier."
+      },
+      "gemini-3-flash": {
+        "name": "Gemini 3 Flash (cocodot)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.45,
+          "output": 2.7
+        },
+        "free": true,
+        "free_conditions": "Email verification grants $0.5 trial credit, usable after first top-up, valid 7 days, budget models only; no permanent free tier."
+      },
+      "glm-5.3": {
+        "name": "GLM-5.3 (cocodot)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 1.053,
+          "output": 3.687
+        },
+        "free": true,
+        "free_conditions": "Email verification grants $0.5 trial credit, usable after first top-up, valid 7 days, budget models only; no permanent free tier."
+      },
+      "deepseek-v4.1-flash": {
+        "name": "DeepSeek V4.1 Flash (cocodot)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.248,
+          "output": 0.992
+        },
+        "free": true,
+        "free_conditions": "Email verification grants $0.5 trial credit, usable after first top-up, valid 7 days, budget models only; no permanent free tier."
+      },
+      "qwen3.7-plus": {
+        "name": "Qwen3.7 Plus (cocodot)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.294,
+          "output": 1.177
+        },
+        "free": true,
+        "free_conditions": "Email verification grants $0.5 trial credit, usable after first top-up, valid 7 days, budget models only; no permanent free tier."
+      },
+      "kimi-k2.7-code": {
+        "name": "Kimi K2.7 Code (cocodot)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.957,
+          "output": 3.974
+        },
+        "free": true,
+        "free_conditions": "Email verification grants $0.5 trial credit, usable after first top-up, valid 7 days, budget models only; no permanent free tier."
+      }
+    }
+  },
+  "bee-heossi": {
+    "id": "bee-heossi",
+    "name": "Bee: Quantum Intelligence",
+    "api": "https://api.bee.heossi.com/bee",
+    "homepage": "https://bee.heossi.com",
+    "doc": "https://bee.heossi.com/docs",
+    "models": {
+      "bee-cell": {
+        "name": "Bee Cell",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 131000
+        },
+        "cost": {
+          "input": 0.3,
+          "output": 1.2
+        },
+        "free": true,
+        "free_conditions": "Free tier available without a card per official docs; quota/period not publicly specified."
+      },
+      "bee-brood": {
+        "name": "Bee Brood",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 262000
+        },
+        "cost": {
+          "input": 0.6,
+          "output": 2.4
+        },
+        "free": true,
+        "free_conditions": "Free tier available without a card per official docs; quota/period not publicly specified."
+      },
+      "bee-comb": {
+        "name": "Bee Comb",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 262000
+        },
+        "cost": {
+          "input": 1.25,
+          "output": 5.0
+        },
+        "free": true,
+        "free_conditions": "Free tier available without a card per official docs; quota/period not publicly specified."
+      },
+      "bee-buzz": {
+        "name": "Bee Buzz",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 262000
+        },
+        "cost": {
+          "input": 2.5,
+          "output": 10.0
+        },
+        "free": true,
+        "free_conditions": "Free tier available without a card per official docs; quota/period not publicly specified."
+      },
+      "bee-hive": {
+        "name": "Bee Hive",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 262000
+        },
+        "cost": {
+          "input": 5.0,
+          "output": 20.0
+        },
+        "free": true,
+        "free_conditions": "Free tier available without a card per official docs; quota/period not publicly specified."
+      },
+      "bee-swarm": {
+        "name": "Bee Swarm",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 25.0,
+          "output": 150.0
+        },
+        "free": true,
+        "free_conditions": "Free tier available without a card per official docs; quota/period not publicly specified."
+      }
+    }
+  },
+  "chatanywhere": {
+    "id": "chatanywhere",
+    "name": "ChatAnywhere",
+    "api": "https://api.chatanywhere.tech/v1",
+    "homepage": "https://chatanywhere.tech/",
+    "doc": "https://github.com/chatanywhere/GPT_API_free",
+    "models": {
+      "gpt-5.2": {
+        "name": "GPT-5.2 (ChatAnywhere)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "free": true,
+        "free_conditions": "Free tier with GitHub binding: 50,000 points/week plus 100 requests/day, personal non-commercial use only."
+      },
+      "gpt-6.1-sol": {
+        "name": "GPT-6.1 Sol (ChatAnywhere)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "free": true,
+        "free_conditions": "Free tier with GitHub binding: 50,000 points/week plus 100 requests/day, personal non-commercial use only."
+      },
+      "deepseek-v4.1-flash": {
+        "name": "DeepSeek V4.1 Flash (ChatAnywhere)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "free": true,
+        "free_conditions": "Free tier with GitHub binding: 50,000 points/week plus 100 requests/day, personal non-commercial use only."
+      },
+      "deepseek-v4-pro": {
+        "name": "DeepSeek V4 Pro (ChatAnywhere)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "free": true,
+        "free_conditions": "Free tier with GitHub binding: 50,000 points/week plus 100 requests/day, personal non-commercial use only."
+      },
+      "qwen3.8-max": {
+        "name": "Qwen3.8 Max (ChatAnywhere)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "free": true,
+        "free_conditions": "Free tier with GitHub binding: 50,000 points/week plus 100 requests/day, personal non-commercial use only."
+      },
+      "kimi-k3": {
+        "name": "Kimi K3 (ChatAnywhere)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "free": true,
+        "free_conditions": "Free tier with GitHub binding: 50,000 points/week plus 100 requests/day, personal non-commercial use only."
+      },
+      "glm-5.3": {
+        "name": "GLM-5.3 (ChatAnywhere)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "free": true,
+        "free_conditions": "Free tier with GitHub binding: 50,000 points/week plus 100 requests/day, personal non-commercial use only."
+      },
+      "minimax-m2.7": {
+        "name": "MiniMax M2.7 (ChatAnywhere)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "free": true,
+        "free_conditions": "Free tier with GitHub binding: 50,000 points/week plus 100 requests/day, personal non-commercial use only."
+      }
+    }
+  },
+  "docode": {
+    "id": "docode",
+    "name": "DoCode",
+    "api": "https://docode.cc/v1",
+    "homepage": "https://docode.cc/",
+    "doc": "https://docode.cc/",
+    "models": {
+      "gpt-5.5": {
+        "name": "GPT-5.5 (DoCode)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "free": true,
+        "free_conditions": "Signup grants $50 site credit ($100 with invite code) per official homepage; credit-denominated, not a permanent free tier."
+      }
+    }
+  },
+  "docsumo": {
+    "id": "docsumo",
+    "name": "Docsumo",
+    "api": "https://app.docsumo.com",
+    "homepage": "https://www.docsumo.com",
+    "doc": "https://www.docsumo.com/pricing",
+    "models": {
+      "standard-extraction": {
+        "name": "Docsumo Standard Extraction",
+        "modalities": {
+          "input": [
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "extraction",
+        "free": true,
+        "free_conditions": "Pay-as-you-go plan includes 5,000 credits valid 30 days, no card required (standard extraction 4 credits/page)."
+      },
+      "advanced-extraction": {
+        "name": "Docsumo Advanced Extraction",
+        "modalities": {
+          "input": [
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "extraction",
+        "free": true,
+        "free_conditions": "Pay-as-you-go plan includes 5,000 credits valid 30 days, no card required (standard extraction 4 credits/page)."
+      }
+    }
+  },
+  "parseur": {
+    "id": "parseur",
+    "name": "Parseur",
+    "api": "https://api.parseur.com",
+    "homepage": "https://parseur.com",
+    "doc": "https://api.parseur.com/openapi.json",
+    "models": {
+      "parseur-ai-engine-v4": {
+        "name": "Parseur AI Engine v4",
+        "modalities": {
+          "input": [
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "extraction",
+        "free": true,
+        "free_conditions": "Free plan: 20 pages/month. Paid plans from $49/month."
+      }
+    }
+  },
+  "nanonets": {
+    "id": "nanonets",
+    "name": "Nanonets",
+    "api": "https://app.nanonets.com/api/v4",
+    "homepage": "https://nanonets.com",
+    "doc": "https://docs.nanonets.com/docs/model-families",
+    "models": {
+      "spark-ocr-3": {
+        "name": "Nanonets Spark OCR 3",
+        "modalities": {
+          "input": [
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "extraction",
+        "free": true,
+        "free_conditions": "New accounts get $50 credits, no card required, credits do not expire."
+      }
+    }
+  },
+  "murmel": {
+    "id": "murmel",
+    "name": "Murmel",
+    "api": "https://api.murmel.eu/v1",
+    "homepage": "https://murmel.nl",
+    "doc": "https://murmel.nl/en/functies/api",
+    "models": {
+      "murmel-flash": {
+        "name": "Murmel Flash",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "transcription"
+      }
+    }
+  },
+  "auphonic": {
+    "id": "auphonic",
+    "name": "Auphonic",
+    "api": "https://auphonic.com/api",
+    "homepage": "https://auphonic.com",
+    "doc": "https://auphonic.com/help/api/details.html",
+    "models": {
+      "studio-voice": {
+        "name": "Auphonic Studio Voice",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        },
+        "type": "audio",
+        "free": true,
+        "free_conditions": "Free plan: 2 hours of processing/month, email only, no card required (free productions carry an Auphonic jingle)."
+      },
+      "speech-isolation": {
+        "name": "Auphonic Speech Isolation",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        },
+        "type": "audio",
+        "free": true,
+        "free_conditions": "Free plan: 2 hours of processing/month, email only, no card required (free productions carry an Auphonic jingle)."
+      }
+    }
+  },
+  "asprise": {
+    "id": "asprise",
+    "name": "Asprise Receipt OCR",
+    "api": "https://ocr.asprise.com/api/v1",
+    "homepage": "https://asprise.com",
+    "doc": "https://asprise.com/receipt-ocr/blog-US-united-states-receipt-ocr",
+    "models": {
+      "receipt": {
+        "name": "Asprise Receipt OCR",
+        "modalities": {
+          "input": [
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "extraction",
+        "free": true,
+        "free_conditions": "Free trial without registration per official page; production pricing/terms require contacting Asprise."
       }
     }
   }

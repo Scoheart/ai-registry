@@ -1898,6 +1898,9 @@
       "Alibaba Cloud"
     ],
     "models": {
+      "qwen-audio-3.1-asr-flash": {"name": "Qwen-Audio-3.1-ASR-Flash (Alibaba)", "modalities": {"input": ["audio"], "output": ["text"]}, "cost": {"input": 0.15, "output": 0.47}, "type": "transcription"},
+      "qwen-audio-3.1-tts-flash": {"name": "Qwen-Audio-3.1-TTS-Flash (Alibaba)", "modalities": {"input": ["text"], "output": ["audio"]}, "cost": {"input": 0.23, "output": 1.87}, "type": "speech"},
+      "qwen-audio-3.1-realtime-flash": {"name": "Qwen-Audio-3.1-Realtime-Flash (Alibaba)", "modalities": {"input": ["text", "audio"], "output": ["text", "audio"]}, "cost": {"input": 0.93, "output": 1.87}, "type": "speech"},
       "qwen-audio-3.1-live": {"name": "Qwen-Audio-3.1-Live (Alibaba)", "modalities": {"input": ["text", "audio"], "output": ["text", "audio"]}, "type": "speech"},
       "wan2.6-t2v": {"name": "wan2.6 t2v", "type": "video", "modalities": {"input": ["text"], "output": ["video"]}},
       "wan2.6-i2v-flash": {"name": "wan2.6 i2v Flash", "type": "video", "modalities": {"input": ["image", "text"], "output": ["video"]}},
@@ -18135,6 +18138,7 @@
     "homepage": "https://elevenlabs.io/docs/overview",
     "doc": "https://elevenlabs.docs.buildwithfern.com/docs/overview/models",
     "models": {
+      "eleven_voice_changer_v2": {"name": "Eleven Voice Changer v2", "modalities": {"input": ["audio"], "output": ["audio"]}, "type": "speech"},
       "eleven_lipsync_v1": {"name": "Eleven Lipsync", "type": "video", "modalities": {"input": ["video", "audio"], "output": ["video"]}},
       "eleven_ttv_v4": {"name": "Eleven Voice Design v4", "type": "speech", "modalities": {"input": ["text"], "output": ["audio"]}},
       "dubbing_v2.5": {"name": "Eleven Dubbing v2.5", "type": "audio", "modalities": {"input": ["audio", "video"], "output": ["audio", "video"]}},
@@ -117910,6 +117914,682 @@
         "type": "extraction",
         "free": true,
         "free_conditions": "Registration grants 50,000 credits that never expire with no credit card required (about 2,000 standard parse pages); no monthly refill."
+      }
+    }
+  },
+  "apibox-cc": {
+    "id": "apibox-cc",
+    "name": "APIBox",
+    "api": "https://api.apibox.cc/v1",
+    "homepage": "https://apibox.cc/",
+    "doc": "https://apibox.cc/pricing/",
+    "models": {
+      "gpt-6-astra": {
+        "name": "GPT-6 Astra (APIBox)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 1.0,
+          "output": 5.0
+        }
+      },
+      "gpt-5.6-terra": {
+        "name": "GPT-5.6 Terra (APIBox)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.2,
+          "output": 1.2
+        }
+      },
+      "gpt-5.4-mini": {
+        "name": "GPT-5.4 Mini (APIBox)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.075,
+          "output": 0.45
+        }
+      },
+      "gemini-3.8-flash": {
+        "name": "Gemini 3.8 Flash (APIBox)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.3,
+          "output": 1.5
+        }
+      },
+      "gemini-3.1-flash-lite": {
+        "name": "Gemini 3.1 Flash Lite (APIBox)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.05,
+          "output": 0.3
+        }
+      },
+      "claude-sonnet-5": {
+        "name": "Claude Sonnet 5 (APIBox)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.6,
+          "output": 3.0
+        }
+      },
+      "claude-opus-5": {
+        "name": "Claude Opus 5 (APIBox)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 1.5,
+          "output": 7.5
+        }
+      },
+      "claude-sonnet-4-6": {
+        "name": "Claude Sonnet 4.6 (APIBox)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.9,
+          "output": 4.5
+        }
+      }
+    }
+  },
+  "infere": {
+    "id": "infere",
+    "name": "Infere",
+    "api": "https://api.infere.com/v1",
+    "homepage": "https://infere.com/",
+    "doc": "https://infere.com/pricing/",
+    "models": {
+      "gpt-5.6-luna": {
+        "name": "GPT-5.6 Luna (Infere)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.2,
+          "output": 1.2
+        }
+      },
+      "gpt-5.4": {
+        "name": "GPT-5.4 (Infere)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 2.5,
+          "output": 15.0
+        }
+      },
+      "o3": {
+        "name": "o3 (Infere)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 2.0,
+          "output": 8.0
+        }
+      },
+      "claude-sonnet-5": {
+        "name": "Claude Sonnet 5 (Infere)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 2.0,
+          "output": 10.0
+        }
+      },
+      "gemma-4-31B-it": {
+        "name": "Gemma 4 31B IT (Infere)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.2,
+          "output": 0.35
+        }
+      },
+      "gpt-oss-120b": {
+        "name": "GPT-OSS 120B (Infere)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.22,
+          "output": 0.59
+        }
+      }
+    }
+  },
+  "novaapi-lbase": {
+    "id": "novaapi-lbase",
+    "name": "NovaAPI (lbase)",
+    "api": "https://api.lbase.com/v1",
+    "homepage": "https://novaapi.lbase.com/",
+    "doc": "https://novaapi.lbase.com/models.html",
+    "models": {
+      "deepseek-v4.1-flash-1017": {
+        "name": "DeepSeek V4.1 Flash 1017 (NovaAPI)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "free": true,
+        "free_conditions": "New accounts get $0.50 free credit, no card required."
+      },
+      "deepseek-v4-pro": {
+        "name": "DeepSeek V4 Pro (NovaAPI)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "free": true,
+        "free_conditions": "New accounts get $0.50 free credit, no card required."
+      },
+      "glm-5.3": {
+        "name": "GLM-5.3 (NovaAPI)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "free": true,
+        "free_conditions": "New accounts get $0.50 free credit, no card required."
+      },
+      "glm-5.3-flash": {
+        "name": "GLM-5.3 Flash (NovaAPI)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "free": true,
+        "free_conditions": "New accounts get $0.50 free credit, no card required."
+      },
+      "kimi-k3.1-pro": {
+        "name": "Kimi K3.1 Pro (NovaAPI)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "free": true,
+        "free_conditions": "New accounts get $0.50 free credit, no card required."
+      },
+      "qwen3.8-max": {
+        "name": "Qwen3.8 Max (NovaAPI)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "free": true,
+        "free_conditions": "New accounts get $0.50 free credit, no card required."
+      },
+      "minimax-m3.1-flash": {
+        "name": "MiniMax M3.1 Flash (NovaAPI)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "free": true,
+        "free_conditions": "New accounts get $0.50 free credit, no card required."
+      }
+    }
+  },
+  "sinogate": {
+    "id": "sinogate",
+    "name": "SinoGate",
+    "api": "https://api.sinogate.ai/v1",
+    "homepage": "https://sinogate.ai/",
+    "doc": "https://sinogate.ai/models",
+    "models": {
+      "deepseek-v4-1-flash-261214": {
+        "name": "DeepSeek V4.1 Flash 261214 (SinoGate)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4-pro-ga-260813": {
+        "name": "DeepSeek V4 Pro GA (SinoGate)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.4": {
+        "name": "GLM-5.4 (SinoGate)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "kimi-k3.1-pro": {
+        "name": "Kimi K3.1 Pro (SinoGate)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen4-max": {
+        "name": "Qwen4 Max (SinoGate)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "MiniMax-M3": {
+        "name": "MiniMax M3 (SinoGate)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "teleai/xing4.1-preview:free": {
+        "name": "Xing 4.1 Preview Free (SinoGate)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0,
+          "output": 0
+        },
+        "free": true,
+        "free_conditions": "Free model in the public catalog."
+      },
+      "wan3.0-video": {
+        "name": "Wan 3.0 Video (SinoGate)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        },
+        "type": "video"
+      }
+    }
+  },
+  "tokenmix": {
+    "id": "tokenmix",
+    "name": "TokenMix",
+    "api": "https://api.tokenmix.ai/v1",
+    "homepage": "https://www.tokenmix.ai/",
+    "doc": "https://www.tokenmix.ai/models",
+    "models": {
+      "gpt-6.2-sol": {
+        "name": "GPT-6.2 Sol (TokenMix)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 1.9,
+          "output": 9.5
+        }
+      },
+      "claude-sonnet-5-5": {
+        "name": "Claude Sonnet 5.5 (TokenMix)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 1.96,
+          "output": 9.8
+        }
+      },
+      "claude-opus-5-5": {
+        "name": "Claude Opus 5.5 (TokenMix)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 3.92,
+          "output": 19.6
+        }
+      },
+      "claude-haiku-5-5": {
+        "name": "Claude Haiku 5.5 (TokenMix)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.098,
+          "output": 0.49
+        }
+      },
+      "gemini-3.8-flash": {
+        "name": "Gemini 3.8 Flash (TokenMix)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.7275,
+          "output": 3.6375
+        }
+      },
+      "deepseek-v4-flash": {
+        "name": "DeepSeek V4.1 Flash (TokenMix)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.3268,
+          "output": 1.3072
+        }
+      },
+      "kimi-k3": {
+        "name": "Kimi K3 (TokenMix)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 2.6471,
+          "output": 13.2353
+        }
+      },
+      "glm-5.3": {
+        "name": "GLM-5.3 (TokenMix)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 1.1176,
+          "output": 3.9118
+        }
+      }
+    }
+  },
+  "tabscanner": {
+    "id": "tabscanner",
+    "name": "Tabscanner",
+    "api": "https://api.tabscanner.com",
+    "homepage": "https://tabscanner.com/",
+    "doc": "https://docs.tabscanner.com/",
+    "models": {
+      "harajuku": {
+        "name": "Tabscanner Harajuku",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "extraction",
+        "free": true,
+        "free_conditions": "Free tier: 200 credits/month, no card required."
+      },
+      "harajuku-pro": {
+        "name": "Tabscanner Harajuku Pro",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "extraction",
+        "free": true,
+        "free_conditions": "Free tier: 200 credits/month, no card required."
+      }
+    }
+  },
+  "aivax": {
+    "id": "aivax",
+    "name": "AIVAX",
+    "api": "https://inference.aivax.net/v1",
+    "homepage": "https://aivax.net/",
+    "doc": "https://docs.aivax.net/docs/overview",
+    "models": {
+      "@aivax/reflex-v1": {
+        "name": "Reflex V1 (AIVAX)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.015,
+          "output": 0
+        },
+        "type": "rerank",
+        "free": true,
+        "free_conditions": "Free tier: 2,000 rerank tokens/day."
+      },
+      "@supersonic-labs/julia-1": {
+        "name": "Julia 1 (AIVAX)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "free": true,
+        "free_conditions": "Free tier with daily quotas for embeddings, rerank and OCR/fetch."
       }
     }
   }

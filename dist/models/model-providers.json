@@ -16251,6 +16251,613 @@
       }
     }
   },
+  "aicreator": {
+    "id": "aicreator",
+    "name": "AI Creator API",
+    "api": "https://api.aicreator.app/v1",
+    "api_key_url": "https://llm.aicreator.app/en/docs/how-it-works/",
+    "doc": "https://llm.aicreator.app/en/docs/how-it-works/",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "claude-fable-5": {
+        "id": "claude-fable-5",
+        "name": "claude-fable-5 (AI Creator API)",
+        "cost": {
+          "input": 0.953,
+          "output": 4.765
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-fable-5-1": {
+        "id": "claude-fable-5-1",
+        "name": "claude-fable-5-1 (AI Creator API)",
+        "cost": {
+          "input": 0.431,
+          "output": 2.155
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-fable-5-2": {
+        "id": "claude-fable-5-2",
+        "name": "claude-fable-5-2 (AI Creator API)",
+        "cost": {
+          "input": 2.25,
+          "output": 11.25
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-haiku-4-5": {
+        "id": "claude-haiku-4-5",
+        "name": "claude-haiku-4-5 (AI Creator API)",
+        "cost": {
+          "input": 0.17,
+          "output": 0.849
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-haiku-5-5": {
+        "id": "claude-haiku-5-5",
+        "name": "claude-haiku-5-5 (AI Creator API)",
+        "cost": {
+          "input": 0.13,
+          "output": 0.734
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-opus-4-6": {
+        "id": "claude-opus-4-6",
+        "name": "claude-opus-4-6 (AI Creator API)",
+        "cost": {
+          "input": 0.304,
+          "output": 1.52
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-opus-4-7": {
+        "id": "claude-opus-4-7",
+        "name": "claude-opus-4-7 (AI Creator API)",
+        "cost": {
+          "input": 0.243,
+          "output": 1.213
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-opus-4-8": {
+        "id": "claude-opus-4-8",
+        "name": "claude-opus-4-8 (AI Creator API)",
+        "cost": {
+          "input": 0.255,
+          "output": 1.275
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-opus-5": {
+        "id": "claude-opus-5",
+        "name": "claude-opus-5 (AI Creator API)",
+        "cost": {
+          "input": 0.212,
+          "output": 1.059
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-opus-5-5": {
+        "id": "claude-opus-5-5",
+        "name": "claude-opus-5-5 (AI Creator API)",
+        "cost": {
+          "input": 0.222,
+          "output": 1.106
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-sonnet-4-6": {
+        "id": "claude-sonnet-4-6",
+        "name": "claude-sonnet-4-6 (AI Creator API)",
+        "cost": {
+          "input": 0.126,
+          "output": 0.63
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-sonnet-5": {
+        "id": "claude-sonnet-5",
+        "name": "claude-sonnet-5 (AI Creator API)",
+        "cost": {
+          "input": 0.133,
+          "output": 0.662
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-sonnet-5-5": {
+        "id": "claude-sonnet-5-5",
+        "name": "claude-sonnet-5-5 (AI Creator API)",
+        "cost": {
+          "input": 0.182,
+          "output": 0.908
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4-pro": {
+        "id": "deepseek-v4-pro",
+        "name": "deepseek-v4-pro (AI Creator API)",
+        "cost": {
+          "input": 0.079,
+          "output": 0.158
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4.1-flash": {
+        "id": "deepseek-v4.1-flash",
+        "name": "deepseek-v4.1-flash (AI Creator API)",
+        "cost": {
+          "input": 0.039,
+          "output": 0.155
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4.1-flash-uncensored": {
+        "id": "deepseek-v4.1-flash-uncensored",
+        "name": "deepseek-v4.1-flash-uncensored (AI Creator API)",
+        "cost": {
+          "input": 0.645,
+          "output": 2.578
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-3.8-flash": {
+        "id": "gemini-3.8-flash",
+        "name": "gemini-3.8-flash (AI Creator API)",
+        "cost": {
+          "input": 0.098,
+          "output": 0.489
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-4-argon": {
+        "id": "gemini-4-argon",
+        "name": "gemini-4-argon (AI Creator API)",
+        "cost": {
+          "input": 0.501,
+          "output": 2.504
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.3": {
+        "id": "glm-5.3",
+        "name": "glm-5.3 (AI Creator API)",
+        "cost": {
+          "input": 0.051,
+          "output": 0.159
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.3-uncensored": {
+        "id": "glm-5.3-uncensored",
+        "name": "glm-5.3-uncensored (AI Creator API)",
+        "cost": {
+          "input": 0.809,
+          "output": 2.466
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.5": {
+        "id": "gpt-5.5",
+        "name": "gpt-5.5 (AI Creator API)",
+        "cost": {
+          "input": 0.15,
+          "output": 0.895
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.6-luna": {
+        "id": "gpt-5.6-luna",
+        "name": "gpt-5.6-luna (AI Creator API)",
+        "cost": {
+          "input": 0.038,
+          "output": 0.227
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.6-sol": {
+        "id": "gpt-5.6-sol",
+        "name": "gpt-5.6-sol (AI Creator API)",
+        "cost": {
+          "input": 0.087,
+          "output": 0.433
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.6-terra": {
+        "id": "gpt-5.6-terra",
+        "name": "gpt-5.6-terra (AI Creator API)",
+        "cost": {
+          "input": 0.093,
+          "output": 0.556
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6-astra": {
+        "id": "gpt-6-astra",
+        "name": "gpt-6-astra (AI Creator API)",
+        "cost": {
+          "input": 0.265,
+          "output": 1.324
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6-luna": {
+        "id": "gpt-6-luna",
+        "name": "gpt-6-luna (AI Creator API)",
+        "cost": {
+          "input": 0.028,
+          "output": 0.138
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6-sol": {
+        "id": "gpt-6-sol",
+        "name": "gpt-6-sol (AI Creator API)",
+        "cost": {
+          "input": 0.075,
+          "output": 0.372
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.1-sol": {
+        "id": "gpt-6.1-sol",
+        "name": "gpt-6.1-sol (AI Creator API)",
+        "cost": {
+          "input": 0.08,
+          "output": 0.398
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.1-terra": {
+        "id": "gpt-6.1-terra",
+        "name": "gpt-6.1-terra (AI Creator API)",
+        "cost": {
+          "input": 0.077,
+          "output": 0.384
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.2-astra": {
+        "id": "gpt-6.2-astra",
+        "name": "gpt-6.2-astra (AI Creator API)",
+        "cost": {
+          "input": 0.742,
+          "output": 3.706
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.2-sol": {
+        "id": "gpt-6.2-sol",
+        "name": "gpt-6.2-sol (AI Creator API)",
+        "cost": {
+          "input": 0.72,
+          "output": 3.6
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "grok-4.6": {
+        "id": "grok-4.6",
+        "name": "grok-4.6 (AI Creator API)",
+        "cost": {
+          "input": 0.053,
+          "output": 0.159
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "grok-4.7": {
+        "id": "grok-4.7",
+        "name": "grok-4.7 (AI Creator API)",
+        "cost": {
+          "input": 0.03,
+          "output": 0.09
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "kimi-k3": {
+        "id": "kimi-k3",
+        "name": "kimi-k3 (AI Creator API)",
+        "cost": {
+          "input": 0.125,
+          "output": 0.621
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "kimi-k3.1-pro": {
+        "id": "kimi-k3.1-pro",
+        "name": "kimi-k3.1-pro (AI Creator API)",
+        "cost": {
+          "input": 0.295,
+          "output": 1.471
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "aicredits": {
     "id": "aicredits",
     "name": "AICredits",
@@ -54025,6 +54632,108 @@
       }
     }
   },
+  "apikey-fan": {
+    "id": "apikey-fan",
+    "name": "APIKEY.FAN",
+    "api": "https://api.apikey.fan/v1",
+    "api_key_url": "https://www.apikey.fun/docs/api-scripts",
+    "doc": "https://www.apikey.fun/docs/api-scripts",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "claude-opus-5-5": {
+        "id": "claude-opus-5-5",
+        "name": "claude-opus-5-5 (APIKEY.FAN)",
+        "limit": {
+          "context": 1000000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "file"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "doubao-seedream-5-5-261028": {
+        "id": "doubao-seedream-5-5-261028",
+        "name": "doubao-seedream-5-5-261028 (APIKEY.FAN)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "gpt-6.2-sol": {
+        "id": "gpt-6.2-sol",
+        "name": "gpt-6.2-sol (APIKEY.FAN)",
+        "limit": {
+          "context": 1050000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-image-2": {
+        "id": "gpt-image-2",
+        "name": "gpt-image-2 (APIKEY.FAN)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "grok-imagine-video": {
+        "id": "grok-imagine-video",
+        "name": "grok-imagine-video (APIKEY.FAN)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "seedream-5-5": {
+        "id": "seedream-5-5",
+        "name": "seedream-5-5 (APIKEY.FAN)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      }
+    }
+  },
   "apiko": {
     "id": "apiko",
     "name": "APIKO",
@@ -75005,6 +75714,201 @@
       "boltz-2.1": {
         "id": "boltz-2.1",
         "name": "Boltz-2.1"
+      }
+    }
+  },
+  "bookmyhost": {
+    "id": "bookmyhost",
+    "name": "BookMyHost",
+    "api": "https://api.bookmyhost.com/v1",
+    "api_key_url": "https://bookmyhost.com/ai-api",
+    "doc": "https://bookmyhost.com/ai-api",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "all-minilm-l6-v2": {
+        "id": "all-minilm-l6-v2",
+        "name": "all-minilm-l6-v2 (BookMyHost)",
+        "free": true,
+        "free_conditions": "New accounts start with INR 200 free credit (trial credit; card requirement not stated).",
+        "limit": {
+          "context": 256
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "bge-m3": {
+        "id": "bge-m3",
+        "name": "bge-m3 (BookMyHost)",
+        "free": true,
+        "free_conditions": "New accounts start with INR 200 free credit (trial credit; card requirement not stated).",
+        "limit": {
+          "context": 8192
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "flux.2-klein-4b": {
+        "id": "flux.2-klein-4b",
+        "name": "flux.2-klein-4b (BookMyHost)",
+        "free": true,
+        "free_conditions": "New accounts start with INR 200 free credit (trial credit; card requirement not stated).",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "indic-parler-tts": {
+        "id": "indic-parler-tts",
+        "name": "indic-parler-tts (BookMyHost)",
+        "free": true,
+        "free_conditions": "New accounts start with INR 200 free credit (trial credit; card requirement not stated).",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "llama-3.1-8b": {
+        "id": "llama-3.1-8b",
+        "name": "llama-3.1-8b (BookMyHost)",
+        "free": true,
+        "free_conditions": "New accounts start with INR 200 free credit (trial credit; card requirement not stated).",
+        "limit": {
+          "context": 98304
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "llama-3.3-70b": {
+        "id": "llama-3.3-70b",
+        "name": "llama-3.3-70b (BookMyHost)",
+        "free": true,
+        "free_conditions": "New accounts start with INR 200 free credit (trial credit; card requirement not stated).",
+        "limit": {
+          "context": 131072
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen2.5-vl-7b-instruct": {
+        "id": "qwen2.5-vl-7b-instruct",
+        "name": "qwen2.5-vl-7b-instruct (BookMyHost)",
+        "free": true,
+        "free_conditions": "New accounts start with INR 200 free credit (trial credit; card requirement not stated).",
+        "limit": {
+          "context": 98304
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3-8b": {
+        "id": "qwen3-8b",
+        "name": "qwen3-8b (BookMyHost)",
+        "free": true,
+        "free_conditions": "New accounts start with INR 200 free credit (trial credit; card requirement not stated).",
+        "limit": {
+          "context": 40960
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3-coder-30b": {
+        "id": "qwen3-coder-30b",
+        "name": "qwen3-coder-30b (BookMyHost)",
+        "free": true,
+        "free_conditions": "New accounts start with INR 200 free credit (trial credit; card requirement not stated).",
+        "limit": {
+          "context": 65536
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "whisper-hinglish": {
+        "id": "whisper-hinglish",
+        "name": "whisper-hinglish (BookMyHost)",
+        "free": true,
+        "free_conditions": "New accounts start with INR 200 free credit (trial credit; card requirement not stated).",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "whisper-large-v3": {
+        "id": "whisper-large-v3",
+        "name": "whisper-large-v3 (BookMyHost)",
+        "free": true,
+        "free_conditions": "New accounts start with INR 200 free credit (trial credit; card requirement not stated).",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       }
     }
   },
@@ -121733,6 +122637,536 @@
       }
     }
   },
+  "decisionapi-net": {
+    "id": "decisionapi-net",
+    "name": "DecisionsApi",
+    "api": "https://decisionapi.net",
+    "api_key_url": "https://decisionapi.net/docs",
+    "doc": "https://decisionapi.net/docs",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "antdigital/lingdt-decision-fast-1.0:free": {
+        "id": "antdigital/lingdt-decision-fast-1.0:free",
+        "name": "antdigital/lingdt-decision-fast-1.0:free (DecisionsApi)",
+        "free": true,
+        "free_conditions": "Zero-credit models listed at 0 credits/1M input; testing credits mentioned, amount unspecified.",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "baseten/bison-1": {
+        "id": "baseten/bison-1",
+        "name": "baseten/bison-1 (DecisionsApi)",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "baseten/elephant-1": {
+        "id": "baseten/elephant-1",
+        "name": "baseten/elephant-1 (DecisionsApi)",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "baseten/groundhog-1": {
+        "id": "baseten/groundhog-1",
+        "name": "baseten/groundhog-1 (DecisionsApi)",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "baseten/joey-1": {
+        "id": "baseten/joey-1",
+        "name": "baseten/joey-1 (DecisionsApi)",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "baseten/mammoth-1": {
+        "id": "baseten/mammoth-1",
+        "name": "baseten/mammoth-1 (DecisionsApi)",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "cloudflare/clef": {
+        "id": "cloudflare/clef",
+        "name": "cloudflare/clef (DecisionsApi)",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "cloudflare/clef-flash": {
+        "id": "cloudflare/clef-flash",
+        "name": "cloudflare/clef-flash (DecisionsApi)",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "cloudflare/clef-omni": {
+        "id": "cloudflare/clef-omni",
+        "name": "cloudflare/clef-omni (DecisionsApi)",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "google/gemini-decision-1": {
+        "id": "google/gemini-decision-1",
+        "name": "google/gemini-decision-1 (DecisionsApi)",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "heygen/heygen-decision-1": {
+        "id": "heygen/heygen-decision-1",
+        "name": "heygen/heygen-decision-1 (DecisionsApi)",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "heygen/heygen-decision-1-turbo": {
+        "id": "heygen/heygen-decision-1-turbo",
+        "name": "heygen/heygen-decision-1-turbo (DecisionsApi)",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "jaredpalmer/kev-4b": {
+        "id": "jaredpalmer/kev-4b",
+        "name": "jaredpalmer/kev-4b (DecisionsApi)",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "liquid/d1-ultra": {
+        "id": "liquid/d1-ultra",
+        "name": "liquid/d1-ultra (DecisionsApi)",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "liquid/d1.2": {
+        "id": "liquid/d1.2",
+        "name": "liquid/d1.2 (DecisionsApi)",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "liquid/d1.2-ultra": {
+        "id": "liquid/d1.2-ultra",
+        "name": "liquid/d1.2-ultra (DecisionsApi)",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "microsoft/microsoft-decision-1": {
+        "id": "microsoft/microsoft-decision-1",
+        "name": "microsoft/microsoft-decision-1 (DecisionsApi)",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "microsoft/microsoft-decision-1.1": {
+        "id": "microsoft/microsoft-decision-1.1",
+        "name": "microsoft/microsoft-decision-1.1 (DecisionsApi)",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "morph/reflex": {
+        "id": "morph/reflex",
+        "name": "morph/reflex (DecisionsApi)",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "nace-ai/drex-max": {
+        "id": "nace-ai/drex-max",
+        "name": "nace-ai/drex-max (DecisionsApi)",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "nace-ai/drex-max-finance": {
+        "id": "nace-ai/drex-max-finance",
+        "name": "nace-ai/drex-max-finance (DecisionsApi)",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "nace-ai/drex-v1.5": {
+        "id": "nace-ai/drex-v1.5",
+        "name": "nace-ai/drex-v1.5 (DecisionsApi)",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "nace-ai/drex-v2.0": {
+        "id": "nace-ai/drex-v2.0",
+        "name": "nace-ai/drex-v2.0 (DecisionsApi)",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/gpt-6-luna-decisions": {
+        "id": "openai/gpt-6-luna-decisions",
+        "name": "openai/gpt-6-luna-decisions (DecisionsApi)",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "parallel/decisions-fast": {
+        "id": "parallel/decisions-fast",
+        "name": "parallel/decisions-fast (DecisionsApi)",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "perplexity/pplx-decider-flash-v1.2": {
+        "id": "perplexity/pplx-decider-flash-v1.2",
+        "name": "perplexity/pplx-decider-flash-v1.2 (DecisionsApi)",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "perplexity/pplx-decider-flash-v1.3:free": {
+        "id": "perplexity/pplx-decider-flash-v1.3:free",
+        "name": "perplexity/pplx-decider-flash-v1.3:free (DecisionsApi)",
+        "free": true,
+        "free_conditions": "Zero-credit models listed at 0 credits/1M input; testing credits mentioned, amount unspecified.",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "perplexity/pplx-decider-v1.2": {
+        "id": "perplexity/pplx-decider-v1.2",
+        "name": "perplexity/pplx-decider-v1.2 (DecisionsApi)",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "perplexity/pplx-decider-v1.3:free": {
+        "id": "perplexity/pplx-decider-v1.3:free",
+        "name": "perplexity/pplx-decider-v1.3:free (DecisionsApi)",
+        "free": true,
+        "free_conditions": "Zero-credit models listed at 0 credits/1M input; testing credits mentioned, amount unspecified.",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "respan/span-01": {
+        "id": "respan/span-01",
+        "name": "respan/span-01 (DecisionsApi)",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "respan/span-01-lite": {
+        "id": "respan/span-01-lite",
+        "name": "respan/span-01-lite (DecisionsApi)",
+        "free": true,
+        "free_conditions": "Zero-credit models listed at 0 credits/1M input; testing credits mentioned, amount unspecified.",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "respan/span-01-lite:free": {
+        "id": "respan/span-01-lite:free",
+        "name": "respan/span-01-lite:free (DecisionsApi)",
+        "free": true,
+        "free_conditions": "Zero-credit models listed at 0 credits/1M input; testing credits mentioned, amount unspecified.",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "respan/span-02": {
+        "id": "respan/span-02",
+        "name": "respan/span-02 (DecisionsApi)",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "scaledown/classify-1": {
+        "id": "scaledown/classify-1",
+        "name": "scaledown/classify-1 (DecisionsApi)",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "togethercomputer/tev1-4b-experimental": {
+        "id": "togethercomputer/tev1-4b-experimental",
+        "name": "togethercomputer/tev1-4b-experimental (DecisionsApi)",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "typesafe/jev-1.13": {
+        "id": "typesafe/jev-1.13",
+        "name": "typesafe/jev-1.13 (DecisionsApi)",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "typesafe/jev-1.14": {
+        "id": "typesafe/jev-1.14",
+        "name": "typesafe/jev-1.14 (DecisionsApi)",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "upstage/solar-decide": {
+        "id": "upstage/solar-decide",
+        "name": "upstage/solar-decide (DecisionsApi)",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "upstage/solar-decide-flash": {
+        "id": "upstage/solar-decide-flash",
+        "name": "upstage/solar-decide-flash (DecisionsApi)",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "decisionmodels": {
     "id": "decisionmodels",
     "name": "Decision Models",
@@ -121869,6 +123303,533 @@
           "input": [
             "text",
             "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "decisions-api-dev": {
+    "id": "decisions-api-dev",
+    "name": "Decisions API",
+    "api": "https://decisions-api.dev",
+    "api_key_url": "https://decisions-api.dev/",
+    "doc": "https://decisions-api.dev/",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "baseten/bison-1": {
+        "id": "baseten/bison-1",
+        "name": "baseten/bison-1 (Decisions API)",
+        "free": true,
+        "free_conditions": "100 welcome credits once for new accounts (trial credit).",
+        "limit": {
+          "context": 32768
+        },
+        "cost": {
+          "input": 0.15,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "baseten/elephant-1": {
+        "id": "baseten/elephant-1",
+        "name": "baseten/elephant-1 (Decisions API)",
+        "free": true,
+        "free_conditions": "100 welcome credits once for new accounts (trial credit).",
+        "limit": {
+          "context": 16384
+        },
+        "cost": {
+          "input": 0.05,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "baseten/groundhog-1": {
+        "id": "baseten/groundhog-1",
+        "name": "baseten/groundhog-1 (Decisions API)",
+        "free": true,
+        "free_conditions": "100 welcome credits once for new accounts (trial credit).",
+        "limit": {
+          "context": 16384
+        },
+        "cost": {
+          "input": 0.05,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "baseten/joey-1": {
+        "id": "baseten/joey-1",
+        "name": "baseten/joey-1 (Decisions API)",
+        "free": true,
+        "free_conditions": "100 welcome credits once for new accounts (trial credit).",
+        "limit": {
+          "context": 16384
+        },
+        "cost": {
+          "input": 0.02,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "baseten/mammoth-1": {
+        "id": "baseten/mammoth-1",
+        "name": "baseten/mammoth-1 (Decisions API)",
+        "free": true,
+        "free_conditions": "100 welcome credits once for new accounts (trial credit).",
+        "limit": {
+          "context": 16384
+        },
+        "cost": {
+          "input": 0.15,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "google/gemini-decision-1": {
+        "id": "google/gemini-decision-1",
+        "name": "google/gemini-decision-1 (Decisions API)",
+        "free": true,
+        "free_conditions": "100 welcome credits once for new accounts (trial credit).",
+        "limit": {
+          "context": 262144
+        },
+        "cost": {
+          "input": 0.15,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "heygen/heygen-decision-1": {
+        "id": "heygen/heygen-decision-1",
+        "name": "heygen/heygen-decision-1 (Decisions API)",
+        "free": true,
+        "free_conditions": "100 welcome credits once for new accounts (trial credit).",
+        "limit": {
+          "context": 131072
+        },
+        "cost": {
+          "input": 0.2,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "heygen/heygen-decision-1-turbo": {
+        "id": "heygen/heygen-decision-1-turbo",
+        "name": "heygen/heygen-decision-1-turbo (Decisions API)",
+        "free": true,
+        "free_conditions": "100 welcome credits once for new accounts (trial credit).",
+        "limit": {
+          "context": 262144
+        },
+        "cost": {
+          "input": 0.13,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "jaredpalmer/kev-4b": {
+        "id": "jaredpalmer/kev-4b",
+        "name": "jaredpalmer/kev-4b (Decisions API)",
+        "free": true,
+        "free_conditions": "100 welcome credits once for new accounts (trial credit).",
+        "limit": {
+          "context": 8192
+        },
+        "cost": {
+          "input": 0.06,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "liquid/d1-ultra": {
+        "id": "liquid/d1-ultra",
+        "name": "liquid/d1-ultra (Decisions API)",
+        "free": true,
+        "free_conditions": "100 welcome credits once for new accounts (trial credit).",
+        "limit": {
+          "context": 32768
+        },
+        "cost": {
+          "input": 0.06,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "liquid/d1.1": {
+        "id": "liquid/d1.1",
+        "name": "liquid/d1.1 (Decisions API)",
+        "free": true,
+        "free_conditions": "100 welcome credits once for new accounts (trial credit).",
+        "limit": {
+          "context": 65536
+        },
+        "cost": {
+          "input": 0.03,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "liquid/d1.2": {
+        "id": "liquid/d1.2",
+        "name": "liquid/d1.2 (Decisions API)",
+        "free": true,
+        "free_conditions": "100 welcome credits once for new accounts (trial credit).",
+        "limit": {
+          "context": 65536
+        },
+        "cost": {
+          "input": 0.03,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "liquid/d1.2-ultra": {
+        "id": "liquid/d1.2-ultra",
+        "name": "liquid/d1.2-ultra (Decisions API)",
+        "free": true,
+        "free_conditions": "100 welcome credits once for new accounts (trial credit).",
+        "limit": {
+          "context": 65536
+        },
+        "cost": {
+          "input": 0.06,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "microsoft/microsoft-decision-1.1": {
+        "id": "microsoft/microsoft-decision-1.1",
+        "name": "microsoft/microsoft-decision-1.1 (Decisions API)",
+        "free": true,
+        "free_conditions": "100 welcome credits once for new accounts (trial credit).",
+        "limit": {
+          "context": 32768
+        },
+        "cost": {
+          "input": 0.06,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "morph/reflex": {
+        "id": "morph/reflex",
+        "name": "morph/reflex (Decisions API)",
+        "free": true,
+        "free_conditions": "100 welcome credits once for new accounts (trial credit).",
+        "limit": {
+          "context": 65536
+        },
+        "cost": {
+          "input": 0.06,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "nace-ai/drex-max": {
+        "id": "nace-ai/drex-max",
+        "name": "nace-ai/drex-max (Decisions API)",
+        "free": true,
+        "free_conditions": "100 welcome credits once for new accounts (trial credit).",
+        "limit": {
+          "context": 262144
+        },
+        "cost": {
+          "input": 0.09,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "nace-ai/drex-max-finance": {
+        "id": "nace-ai/drex-max-finance",
+        "name": "nace-ai/drex-max-finance (Decisions API)",
+        "free": true,
+        "free_conditions": "100 welcome credits once for new accounts (trial credit).",
+        "limit": {
+          "context": 262144
+        },
+        "cost": {
+          "input": 0.18,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "parallel/decisions-fast": {
+        "id": "parallel/decisions-fast",
+        "name": "parallel/decisions-fast (Decisions API)",
+        "free": true,
+        "free_conditions": "100 welcome credits once for new accounts (trial credit).",
+        "limit": {
+          "context": 32000
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "perplexity/pplx-decider-flash-v1.2": {
+        "id": "perplexity/pplx-decider-flash-v1.2",
+        "name": "perplexity/pplx-decider-flash-v1.2 (Decisions API)",
+        "free": true,
+        "free_conditions": "100 welcome credits once for new accounts (trial credit).",
+        "limit": {
+          "context": 262144
+        },
+        "cost": {
+          "input": 0.02,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "perplexity/pplx-decider-v1.2": {
+        "id": "perplexity/pplx-decider-v1.2",
+        "name": "perplexity/pplx-decider-v1.2 (Decisions API)",
+        "free": true,
+        "free_conditions": "100 welcome credits once for new accounts (trial credit).",
+        "limit": {
+          "context": 262144
+        },
+        "cost": {
+          "input": 0.03,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "respan/span-01-lite": {
+        "id": "respan/span-01-lite",
+        "name": "respan/span-01-lite (Decisions API)",
+        "free": true,
+        "free_conditions": "100 welcome credits once for new accounts (trial credit).",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "respan/span-02": {
+        "id": "respan/span-02",
+        "name": "respan/span-02 (Decisions API)",
+        "free": true,
+        "free_conditions": "100 welcome credits once for new accounts (trial credit).",
+        "limit": {
+          "context": 131072
+        },
+        "cost": {
+          "input": 0.02,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "typesafe/jev-1.13": {
+        "id": "typesafe/jev-1.13",
+        "name": "typesafe/jev-1.13 (Decisions API)",
+        "free": true,
+        "free_conditions": "100 welcome credits once for new accounts (trial credit).",
+        "cost": {
+          "input": 0.06,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "typesafe/jev-1.14": {
+        "id": "typesafe/jev-1.14",
+        "name": "typesafe/jev-1.14 (Decisions API)",
+        "free": true,
+        "free_conditions": "100 welcome credits once for new accounts (trial credit).",
+        "limit": {
+          "context": 262144
+        },
+        "cost": {
+          "input": 0.06,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
           ],
           "output": [
             "text"
@@ -209825,6 +211786,327 @@
       "overlay"
     ],
     "models": {
+      "anthropic/claude-fable-5": {
+        "id": "anthropic/claude-fable-5",
+        "name": "anthropic/claude-fable-5 (infer farm)",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 10,
+          "output": 50
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "anthropic/claude-fable-5.1": {
+        "id": "anthropic/claude-fable-5.1",
+        "name": "anthropic/claude-fable-5.1 (infer farm)",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 10,
+          "output": 50
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "anthropic/claude-fable-5.2": {
+        "id": "anthropic/claude-fable-5.2",
+        "name": "anthropic/claude-fable-5.2 (infer farm)",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 8,
+          "output": 40
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "anthropic/claude-haiku-4.5": {
+        "id": "anthropic/claude-haiku-4.5",
+        "name": "anthropic/claude-haiku-4.5 (infer farm)",
+        "limit": {
+          "context": 200000
+        },
+        "cost": {
+          "input": 1,
+          "output": 5
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "anthropic/claude-haiku-5.5": {
+        "id": "anthropic/claude-haiku-5.5",
+        "name": "anthropic/claude-haiku-5.5 (infer farm)",
+        "limit": {
+          "context": 100000
+        },
+        "cost": {
+          "input": 0.1,
+          "output": 0.5
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "anthropic/claude-opus-4.5": {
+        "id": "anthropic/claude-opus-4.5",
+        "name": "anthropic/claude-opus-4.5 (infer farm)",
+        "limit": {
+          "context": 200000
+        },
+        "cost": {
+          "input": 5,
+          "output": 25
+        },
+        "status": "deprecated",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "anthropic/claude-opus-4.6": {
+        "id": "anthropic/claude-opus-4.6",
+        "name": "anthropic/claude-opus-4.6 (infer farm)",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 5,
+          "output": 25
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "anthropic/claude-opus-4.7": {
+        "id": "anthropic/claude-opus-4.7",
+        "name": "anthropic/claude-opus-4.7 (infer farm)",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 5,
+          "output": 25
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "anthropic/claude-opus-4.8": {
+        "id": "anthropic/claude-opus-4.8",
+        "name": "anthropic/claude-opus-4.8 (infer farm)",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 5,
+          "output": 25
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "anthropic/claude-opus-5": {
+        "id": "anthropic/claude-opus-5",
+        "name": "anthropic/claude-opus-5 (infer farm)",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 5,
+          "output": 25
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "anthropic/claude-opus-5.5": {
+        "id": "anthropic/claude-opus-5.5",
+        "name": "anthropic/claude-opus-5.5 (infer farm)",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 4,
+          "output": 20
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "anthropic/claude-sonnet-4.6": {
+        "id": "anthropic/claude-sonnet-4.6",
+        "name": "anthropic/claude-sonnet-4.6 (infer farm)",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 3,
+          "output": 15
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "anthropic/claude-sonnet-5": {
+        "id": "anthropic/claude-sonnet-5",
+        "name": "anthropic/claude-sonnet-5 (infer farm)",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 2,
+          "output": 10
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "anthropic/claude-sonnet-5.5": {
+        "id": "anthropic/claude-sonnet-5.5",
+        "name": "anthropic/claude-sonnet-5.5 (infer farm)",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 2,
+          "output": 10
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "ifarm/deepseek-v4.1-flash-1017": {
+        "id": "ifarm/deepseek-v4.1-flash-1017",
+        "name": "ifarm/deepseek-v4.1-flash-1017 (infer farm)",
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 0.097,
+          "output": 0.39
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "ifarm/deepseek-v4.1-flash-1017-abliterated": {
+        "id": "ifarm/deepseek-v4.1-flash-1017-abliterated",
+        "name": "ifarm/deepseek-v4.1-flash-1017-abliterated (infer farm)",
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 0.24,
+          "output": 0.96
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "ifarm/deepseek-v4.1-flash-1214": {
         "id": "ifarm/deepseek-v4.1-flash-1214",
         "name": "ifarm/deepseek-v4.1-flash-1214 (infer farm)",
@@ -209845,6 +212127,65 @@
           ]
         }
       },
+      "ifarm/deepseek-v4.1-flash-1214-abliterated": {
+        "id": "ifarm/deepseek-v4.1-flash-1214-abliterated",
+        "name": "ifarm/deepseek-v4.1-flash-1214-abliterated (infer farm)",
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 0.16,
+          "output": 0.48
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "ifarm/deepseek-v4.1-flash-abliterated": {
+        "id": "ifarm/deepseek-v4.1-flash-abliterated",
+        "name": "ifarm/deepseek-v4.1-flash-abliterated (infer farm)",
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 0.24,
+          "output": 0.96
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "ifarm/deepseek-v4.1-flash-nvfp4": {
+        "id": "ifarm/deepseek-v4.1-flash-nvfp4",
+        "name": "ifarm/deepseek-v4.1-flash-nvfp4 (infer farm)",
+        "limit": {
+          "context": 131072
+        },
+        "cost": {
+          "input": 0.23,
+          "output": 0.85
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "ifarm/ergo": {
         "id": "ifarm/ergo",
         "name": "ifarm/ergo (infer farm)",
@@ -209859,6 +212200,25 @@
           "input": [
             "text",
             "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "ifarm/ergo-cyber": {
+        "id": "ifarm/ergo-cyber",
+        "name": "ifarm/ergo-cyber (infer farm)",
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 0.765,
+          "output": 2.295
+        },
+        "modalities": {
+          "input": [
+            "text"
           ],
           "output": [
             "text"
@@ -209905,6 +212265,26 @@
           ]
         }
       },
+      "ifarm/glm-5.3-flash-abliterated": {
+        "id": "ifarm/glm-5.3-flash-abliterated",
+        "name": "ifarm/glm-5.3-flash-abliterated (infer farm)",
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 0.116,
+          "output": 0.385
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "ifarm/inkling-2-mini": {
         "id": "ifarm/inkling-2-mini",
         "name": "ifarm/inkling-2-mini (infer farm)",
@@ -209925,6 +212305,44 @@
           ]
         }
       },
+      "ifarm/inkling-2-mini-abliterated": {
+        "id": "ifarm/inkling-2-mini-abliterated",
+        "name": "ifarm/inkling-2-mini-abliterated (infer farm)",
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 0.13,
+          "output": 0.33
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "ifarm/inkling-2-mini-pi-adapted": {
+        "id": "ifarm/inkling-2-mini-pi-adapted",
+        "name": "ifarm/inkling-2-mini-pi-adapted (infer farm)",
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 0.034,
+          "output": 0.135
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "ifarm/kimi-k3.1-pro": {
         "id": "ifarm/kimi-k3.1-pro",
         "name": "ifarm/kimi-k3.1-pro (infer farm)",
@@ -209934,6 +212352,26 @@
         "cost": {
           "input": 0.788,
           "output": 3.94
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "ifarm/kimi-k3.1-pro-abliterated": {
+        "id": "ifarm/kimi-k3.1-pro-abliterated",
+        "name": "ifarm/kimi-k3.1-pro-abliterated (infer farm)",
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 3,
+          "output": 12
         },
         "modalities": {
           "input": [
@@ -209984,6 +212422,25 @@
             "text"
           ]
         }
+      },
+      "ifarm/qwen4-35b-a3b-uncensored": {
+        "id": "ifarm/qwen4-35b-a3b-uncensored",
+        "name": "ifarm/qwen4-35b-a3b-uncensored (infer farm)",
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 0.043,
+          "output": 0.26
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       }
     }
   },
@@ -209997,6 +212454,70 @@
       "overlay"
     ],
     "models": {
+      "infer/claude-fable-5-1:low-cost": {
+        "id": "infer/claude-fable-5-1:low-cost",
+        "name": "infer/claude-fable-5-1:low-cost (Infer by Flow7)",
+        "cost": {
+          "input": 4.91,
+          "output": 24.53
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/claude-fable-5-2:low-cost": {
+        "id": "infer/claude-fable-5-2:low-cost",
+        "name": "infer/claude-fable-5-2:low-cost (Infer by Flow7)",
+        "cost": {
+          "input": 3.93,
+          "output": 19.62
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/claude-fable-5:low-cost": {
+        "id": "infer/claude-fable-5:low-cost",
+        "name": "infer/claude-fable-5:low-cost (Infer by Flow7)",
+        "cost": {
+          "input": 4.91,
+          "output": 24.53
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/claude-haiku-4-5:low-cost": {
+        "id": "infer/claude-haiku-4-5:low-cost",
+        "name": "infer/claude-haiku-4-5:low-cost (Infer by Flow7)",
+        "cost": {
+          "input": 0.5,
+          "output": 2.46
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "infer/claude-haiku-5-5:official": {
         "id": "infer/claude-haiku-5-5:official",
         "name": "infer/claude-haiku-5-5:official (Infer by Flow7)",
@@ -210008,6 +212529,89 @@
           "input": [
             "text",
             "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/claude-opus-4-5:official": {
+        "id": "infer/claude-opus-4-5:official",
+        "name": "infer/claude-opus-4-5:official (Infer by Flow7)",
+        "cost": {
+          "input": 6.25,
+          "output": 31.25
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/claude-opus-4-6:low-cost": {
+        "id": "infer/claude-opus-4-6:low-cost",
+        "name": "infer/claude-opus-4-6:low-cost (Infer by Flow7)",
+        "cost": {
+          "input": 2.46,
+          "output": 12.27
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/claude-opus-4-7:low-cost": {
+        "id": "infer/claude-opus-4-7:low-cost",
+        "name": "infer/claude-opus-4-7:low-cost (Infer by Flow7)",
+        "cost": {
+          "input": 2.46,
+          "output": 12.27
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/claude-opus-4-8:low-cost": {
+        "id": "infer/claude-opus-4-8:low-cost",
+        "name": "infer/claude-opus-4-8:low-cost (Infer by Flow7)",
+        "cost": {
+          "input": 2.46,
+          "output": 12.27
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/claude-opus-5-5:balanced": {
+        "id": "infer/claude-opus-5-5:balanced",
+        "name": "infer/claude-opus-5-5:balanced (Infer by Flow7)",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 2.55,
+          "output": 12.72
+        },
+        "modalities": {
+          "input": [
+            "text"
           ],
           "output": [
             "text"
@@ -210031,6 +212635,232 @@
           ]
         }
       },
+      "infer/claude-opus-5-5:official": {
+        "id": "infer/claude-opus-5-5:official",
+        "name": "infer/claude-opus-5-5:official (Infer by Flow7)",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 5,
+          "output": 25
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/claude-opus-5-5:stable": {
+        "id": "infer/claude-opus-5-5:stable",
+        "name": "infer/claude-opus-5-5:stable (Infer by Flow7)",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 3.5,
+          "output": 17.48
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/claude-opus-5:low-cost": {
+        "id": "infer/claude-opus-5:low-cost",
+        "name": "infer/claude-opus-5:low-cost (Infer by Flow7)",
+        "cost": {
+          "input": 2.46,
+          "output": 12.27
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/claude-sonnet-4-6:official": {
+        "id": "infer/claude-sonnet-4-6:official",
+        "name": "infer/claude-sonnet-4-6:official (Infer by Flow7)",
+        "cost": {
+          "input": 3.75,
+          "output": 18.75
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/claude-sonnet-5-5:balanced": {
+        "id": "infer/claude-sonnet-5-5:balanced",
+        "name": "infer/claude-sonnet-5-5:balanced (Infer by Flow7)",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 1.28,
+          "output": 6.36
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/claude-sonnet-5-5:low-cost": {
+        "id": "infer/claude-sonnet-5-5:low-cost",
+        "name": "infer/claude-sonnet-5-5:low-cost (Infer by Flow7)",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 0.99,
+          "output": 4.91
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/claude-sonnet-5-5:official": {
+        "id": "infer/claude-sonnet-5-5:official",
+        "name": "infer/claude-sonnet-5-5:official (Infer by Flow7)",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 2.5,
+          "output": 12.5
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/claude-sonnet-5-5:stable": {
+        "id": "infer/claude-sonnet-5-5:stable",
+        "name": "infer/claude-sonnet-5-5:stable (Infer by Flow7)",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 1.75,
+          "output": 8.74
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/claude-sonnet-5:low-cost": {
+        "id": "infer/claude-sonnet-5:low-cost",
+        "name": "infer/claude-sonnet-5:low-cost (Infer by Flow7)",
+        "cost": {
+          "input": 0.99,
+          "output": 4.91
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/codex-auto-review:low-cost": {
+        "id": "infer/codex-auto-review:low-cost",
+        "name": "infer/codex-auto-review:low-cost (Infer by Flow7)",
+        "cost": {
+          "input": 0.15,
+          "output": 0.89
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/deepseek-v4-flash:low-cost": {
+        "id": "infer/deepseek-v4-flash:low-cost",
+        "name": "infer/deepseek-v4-flash:low-cost (Infer by Flow7)",
+        "cost": {
+          "input": 0.36,
+          "output": 1.42
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/deepseek-v4-pro-0813:official": {
+        "id": "infer/deepseek-v4-pro-0813:official",
+        "name": "infer/deepseek-v4-pro-0813:official (Infer by Flow7)",
+        "cost": {
+          "input": 0.825,
+          "output": 2.475
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/deepseek-v4-pro:low-cost": {
+        "id": "infer/deepseek-v4-pro:low-cost",
+        "name": "infer/deepseek-v4-pro:low-cost (Infer by Flow7)",
+        "cost": {
+          "input": 1.6,
+          "output": 4.79
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "infer/deepseek-v4.1-flash:low-cost": {
         "id": "infer/deepseek-v4.1-flash:low-cost",
         "name": "infer/deepseek-v4.1-flash:low-cost (Infer by Flow7)",
@@ -210042,6 +212872,390 @@
           "input": [
             "text",
             "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/gemini-2.5-flash-image:official": {
+        "id": "infer/gemini-2.5-flash-image:official",
+        "name": "infer/gemini-2.5-flash-image:official (Infer by Flow7)",
+        "cost": {
+          "input": 0.375,
+          "output": 3.125
+        },
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "infer/gemini-3-flash-preview:official": {
+        "id": "infer/gemini-3-flash-preview:official",
+        "name": "infer/gemini-3-flash-preview:official (Infer by Flow7)",
+        "cost": {
+          "input": 0.625,
+          "output": 3.75
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/gemini-3-pro-image:official": {
+        "id": "infer/gemini-3-pro-image:official",
+        "name": "infer/gemini-3-pro-image:official (Infer by Flow7)",
+        "cost": {
+          "input": 2.5,
+          "output": 15
+        },
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "infer/gemini-3.1-flash-image:official": {
+        "id": "infer/gemini-3.1-flash-image:official",
+        "name": "infer/gemini-3.1-flash-image:official (Infer by Flow7)",
+        "cost": {
+          "input": 0.625,
+          "output": 3.75
+        },
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "infer/gemini-3.1-flash-lite-image:official": {
+        "id": "infer/gemini-3.1-flash-lite-image:official",
+        "name": "infer/gemini-3.1-flash-lite-image:official (Infer by Flow7)",
+        "cost": {
+          "input": 0.3125,
+          "output": 1.875
+        },
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "infer/gemini-3.1-flash-lite:official": {
+        "id": "infer/gemini-3.1-flash-lite:official",
+        "name": "infer/gemini-3.1-flash-lite:official (Infer by Flow7)",
+        "cost": {
+          "input": 0.3125,
+          "output": 1.875
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/gemini-3.1-pro-preview:official": {
+        "id": "infer/gemini-3.1-pro-preview:official",
+        "name": "infer/gemini-3.1-pro-preview:official (Infer by Flow7)",
+        "cost": {
+          "input": 2.5,
+          "output": 15
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/gemini-3.5-flash-lite:low-cost": {
+        "id": "infer/gemini-3.5-flash-lite:low-cost",
+        "name": "infer/gemini-3.5-flash-lite:low-cost (Infer by Flow7)",
+        "cost": {
+          "input": 0.09,
+          "output": 0.74
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/gemini-3.5-flash:official": {
+        "id": "infer/gemini-3.5-flash:official",
+        "name": "infer/gemini-3.5-flash:official (Infer by Flow7)",
+        "cost": {
+          "input": 1.875,
+          "output": 11.25
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/gemini-3.6-flash:official": {
+        "id": "infer/gemini-3.6-flash:official",
+        "name": "infer/gemini-3.6-flash:official (Infer by Flow7)",
+        "cost": {
+          "input": 0.9375,
+          "output": 4.6875
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/gemini-3.7-flash:official": {
+        "id": "infer/gemini-3.7-flash:official",
+        "name": "infer/gemini-3.7-flash:official (Infer by Flow7)",
+        "cost": {
+          "input": 0.9375,
+          "output": 4.6875
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/gemini-3.8-flash-high:low-cost": {
+        "id": "infer/gemini-3.8-flash-high:low-cost",
+        "name": "infer/gemini-3.8-flash-high:low-cost (Infer by Flow7)",
+        "cost": {
+          "input": 0.45,
+          "output": 2.21
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/gemini-3.8-flash:low-cost": {
+        "id": "infer/gemini-3.8-flash:low-cost",
+        "name": "infer/gemini-3.8-flash:low-cost (Infer by Flow7)",
+        "cost": {
+          "input": 0.45,
+          "output": 2.21
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/gemini-4-argon:official": {
+        "id": "infer/gemini-4-argon:official",
+        "name": "infer/gemini-4-argon:official (Infer by Flow7)",
+        "cost": {
+          "input": 5,
+          "output": 25
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/gemini-4-carbon:balanced": {
+        "id": "infer/gemini-4-carbon:balanced",
+        "name": "infer/gemini-4-carbon:balanced (Infer by Flow7)",
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 1.53,
+          "output": 7.64
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/gemini-4-carbon:low-cost": {
+        "id": "infer/gemini-4-carbon:low-cost",
+        "name": "infer/gemini-4-carbon:low-cost (Infer by Flow7)",
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 1.18,
+          "output": 5.89
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/gemini-4-carbon:official": {
+        "id": "infer/gemini-4-carbon:official",
+        "name": "infer/gemini-4-carbon:official (Infer by Flow7)",
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 5,
+          "output": 25
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/gemini-4-carbon:stable": {
+        "id": "infer/gemini-4-carbon:stable",
+        "name": "infer/gemini-4-carbon:stable (Infer by Flow7)",
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 1.67,
+          "output": 8.33
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/gemini-4-hydrogen:balanced": {
+        "id": "infer/gemini-4-hydrogen:balanced",
+        "name": "infer/gemini-4-hydrogen:balanced (Infer by Flow7)",
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 0.58,
+          "output": 2.87
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/gemini-4-hydrogen:low-cost": {
+        "id": "infer/gemini-4-hydrogen:low-cost",
+        "name": "infer/gemini-4-hydrogen:low-cost (Infer by Flow7)",
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 0.45,
+          "output": 2.21
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/gemini-4-hydrogen:official": {
+        "id": "infer/gemini-4-hydrogen:official",
+        "name": "infer/gemini-4-hydrogen:official (Infer by Flow7)",
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 1.875,
+          "output": 9.375
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/gemini-4-hydrogen:stable": {
+        "id": "infer/gemini-4-hydrogen:stable",
+        "name": "infer/gemini-4-hydrogen:stable (Infer by Flow7)",
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 0.63,
+          "output": 3.13
+        },
+        "modalities": {
+          "input": [
+            "text"
           ],
           "output": [
             "text"
@@ -210065,6 +213279,157 @@
           ]
         }
       },
+      "infer/gemini-nano-banana-2.1:official": {
+        "id": "infer/gemini-nano-banana-2.1:official",
+        "name": "infer/gemini-nano-banana-2.1:official (Infer by Flow7)",
+        "cost": {
+          "input": 1.875,
+          "output": 9.375
+        },
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "infer/gemini-nano-banana-3:official": {
+        "id": "infer/gemini-nano-banana-3:official",
+        "name": "infer/gemini-nano-banana-3:official (Infer by Flow7)",
+        "cost": {
+          "input": 1.875,
+          "output": 9.375
+        },
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "infer/gpt-5.4:official": {
+        "id": "infer/gpt-5.4:official",
+        "name": "infer/gpt-5.4:official (Infer by Flow7)",
+        "cost": {
+          "input": 3.125,
+          "output": 18.75
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/gpt-5.5:low-cost": {
+        "id": "infer/gpt-5.5:low-cost",
+        "name": "infer/gpt-5.5:low-cost (Infer by Flow7)",
+        "cost": {
+          "input": 0.3,
+          "output": 1.77
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/gpt-5.6-luna:official": {
+        "id": "infer/gpt-5.6-luna:official",
+        "name": "infer/gpt-5.6-luna:official (Infer by Flow7)",
+        "cost": {
+          "input": 0.25,
+          "output": 1.5
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/gpt-5.6-sol:low-cost": {
+        "id": "infer/gpt-5.6-sol:low-cost",
+        "name": "infer/gpt-5.6-sol:low-cost (Infer by Flow7)",
+        "cost": {
+          "input": 0.59,
+          "output": 2.65
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/gpt-5.6-terra:low-cost": {
+        "id": "infer/gpt-5.6-terra:low-cost",
+        "name": "infer/gpt-5.6-terra:low-cost (Infer by Flow7)",
+        "cost": {
+          "input": 0.24,
+          "output": 1.06
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/gpt-6-astra:low-cost": {
+        "id": "infer/gpt-6-astra:low-cost",
+        "name": "infer/gpt-6-astra:low-cost (Infer by Flow7)",
+        "cost": {
+          "input": 1.18,
+          "output": 4.42
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/gpt-6-luna:balanced": {
+        "id": "infer/gpt-6-luna:balanced",
+        "name": "infer/gpt-6-luna:balanced (Infer by Flow7)",
+        "limit": {
+          "context": 271999
+        },
+        "cost": {
+          "input": 0.04,
+          "output": 0.15
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "infer/gpt-6-luna:low-cost": {
         "id": "infer/gpt-6-luna:low-cost",
         "name": "infer/gpt-6-luna:low-cost (Infer by Flow7)",
@@ -210076,6 +213441,184 @@
           "input": [
             "text",
             "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/gpt-6-luna:official": {
+        "id": "infer/gpt-6-luna:official",
+        "name": "infer/gpt-6-luna:official (Infer by Flow7)",
+        "limit": {
+          "context": 271999
+        },
+        "cost": {
+          "input": 0.125,
+          "output": 0.625
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/gpt-6-sol:low-cost": {
+        "id": "infer/gpt-6-sol:low-cost",
+        "name": "infer/gpt-6-sol:low-cost (Infer by Flow7)",
+        "cost": {
+          "input": 0.24,
+          "output": 0.89
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/gpt-6.1-sol:low-cost": {
+        "id": "infer/gpt-6.1-sol:low-cost",
+        "name": "infer/gpt-6.1-sol:low-cost (Infer by Flow7)",
+        "cost": {
+          "input": 0.24,
+          "output": 0.89
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/gpt-6.1-terra:balanced": {
+        "id": "infer/gpt-6.1-terra:balanced",
+        "name": "infer/gpt-6.1-terra:balanced (Infer by Flow7)",
+        "limit": {
+          "context": 271999
+        },
+        "cost": {
+          "input": 0.16,
+          "output": 0.58
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/gpt-6.1-terra:low-cost": {
+        "id": "infer/gpt-6.1-terra:low-cost",
+        "name": "infer/gpt-6.1-terra:low-cost (Infer by Flow7)",
+        "limit": {
+          "context": 271999
+        },
+        "cost": {
+          "input": 0.12,
+          "output": 0.45
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/gpt-6.1-terra:official": {
+        "id": "infer/gpt-6.1-terra:official",
+        "name": "infer/gpt-6.1-terra:official (Infer by Flow7)",
+        "limit": {
+          "context": 271999
+        },
+        "cost": {
+          "input": 1.25,
+          "output": 6.25
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/gpt-6.1-terra:stable": {
+        "id": "infer/gpt-6.1-terra:stable",
+        "name": "infer/gpt-6.1-terra:stable (Infer by Flow7)",
+        "limit": {
+          "context": 271999
+        },
+        "cost": {
+          "input": 0.45,
+          "output": 1.67
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/gpt-6.2-astra:low-cost": {
+        "id": "infer/gpt-6.2-astra:low-cost",
+        "name": "infer/gpt-6.2-astra:low-cost (Infer by Flow7)",
+        "cost": {
+          "input": 0.95,
+          "output": 3.54
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/gpt-6.2-sol:low-cost": {
+        "id": "infer/gpt-6.2-sol:low-cost",
+        "name": "infer/gpt-6.2-sol:low-cost (Infer by Flow7)",
+        "cost": {
+          "input": 0.24,
+          "output": 0.89
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/gpt-6.3-astra:balanced": {
+        "id": "infer/gpt-6.3-astra:balanced",
+        "name": "infer/gpt-6.3-astra:balanced (Infer by Flow7)",
+        "limit": {
+          "context": 271999
+        },
+        "cost": {
+          "input": 1.23,
+          "output": 4.58
+        },
+        "modalities": {
+          "input": [
+            "text"
           ],
           "output": [
             "text"
@@ -210099,6 +213642,44 @@
           ]
         }
       },
+      "infer/gpt-6.3-astra:official": {
+        "id": "infer/gpt-6.3-astra:official",
+        "name": "infer/gpt-6.3-astra:official (Infer by Flow7)",
+        "limit": {
+          "context": 271999
+        },
+        "cost": {
+          "input": 10,
+          "output": 50
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/gpt-6.3-astra:stable": {
+        "id": "infer/gpt-6.3-astra:stable",
+        "name": "infer/gpt-6.3-astra:stable (Infer by Flow7)",
+        "limit": {
+          "context": 271999
+        },
+        "cost": {
+          "input": 3.56,
+          "output": 13.32
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "infer/gpt-image-2:stable": {
         "id": "infer/gpt-image-2:stable",
         "name": "infer/gpt-image-2:stable (Infer by Flow7)",
@@ -210110,6 +213691,130 @@
           ],
           "output": [
             "image"
+          ]
+        }
+      },
+      "infer/grok-4.5:low-cost": {
+        "id": "infer/grok-4.5:low-cost",
+        "name": "infer/grok-4.5:low-cost (Infer by Flow7)",
+        "cost": {
+          "input": 0.44,
+          "output": 1.3
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/grok-4.6:low-cost": {
+        "id": "infer/grok-4.6:low-cost",
+        "name": "infer/grok-4.6:low-cost (Infer by Flow7)",
+        "cost": {
+          "input": 0.44,
+          "output": 1.3
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/grok-4.7:balanced": {
+        "id": "infer/grok-4.7:balanced",
+        "name": "infer/grok-4.7:balanced (Infer by Flow7)",
+        "limit": {
+          "context": 199999
+        },
+        "cost": {
+          "input": 0.56,
+          "output": 1.68
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/grok-4.7:low-cost": {
+        "id": "infer/grok-4.7:low-cost",
+        "name": "infer/grok-4.7:low-cost (Infer by Flow7)",
+        "limit": {
+          "context": 199999
+        },
+        "cost": {
+          "input": 0.44,
+          "output": 1.3
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/grok-4.7:official": {
+        "id": "infer/grok-4.7:official",
+        "name": "infer/grok-4.7:official (Infer by Flow7)",
+        "limit": {
+          "context": 199999
+        },
+        "cost": {
+          "input": 2.5,
+          "output": 7.5
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/grok-4.7:stable": {
+        "id": "infer/grok-4.7:stable",
+        "name": "infer/grok-4.7:stable (Infer by Flow7)",
+        "limit": {
+          "context": 199999
+        },
+        "cost": {
+          "input": 0.62,
+          "output": 1.84
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "infer/kimi-k2.7-code:official": {
+        "id": "infer/kimi-k2.7-code:official",
+        "name": "infer/kimi-k2.7-code:official (Infer by Flow7)",
+        "cost": {
+          "input": 1.1875,
+          "output": 5
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
           ]
         }
       },
@@ -210130,6 +213835,22 @@
           ]
         }
       },
+      "infer/kimi-k3:official": {
+        "id": "infer/kimi-k3:official",
+        "name": "infer/kimi-k3:official (Infer by Flow7)",
+        "cost": {
+          "input": 3.75,
+          "output": 18.75
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "infer/kling-3.0:stable": {
         "id": "infer/kling-3.0:stable",
         "name": "infer/kling-3.0:stable (Infer by Flow7)",
@@ -210142,6 +213863,22 @@
           ],
           "output": [
             "video"
+          ]
+        }
+      },
+      "infer/qwen3.8-max:low-cost": {
+        "id": "infer/qwen3.8-max:low-cost",
+        "name": "infer/qwen3.8-max:low-cost (Infer by Flow7)",
+        "cost": {
+          "input": 2.84,
+          "output": 8.51
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
           ]
         }
       },
@@ -240596,6 +244333,75 @@
       "v3-pro": {
         "id": "v3-pro",
         "name": "LarVoice v3 Pro"
+      }
+    }
+  },
+  "layahost": {
+    "id": "layahost",
+    "name": "layahost",
+    "api": "https://layahost.com",
+    "api_key_url": "https://layahost.com/",
+    "doc": "https://layahost.com/",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "clef": {
+        "id": "clef",
+        "name": "clef (layahost)",
+        "free": true,
+        "free_conditions": "$1 free credit after email verification, no card required (one-time trial credit).",
+        "limit": {
+          "context": 64000
+        },
+        "cost": {
+          "input": 0.5,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "clef-flash": {
+        "id": "clef-flash",
+        "name": "clef-flash (layahost)",
+        "free": true,
+        "free_conditions": "$1 free credit after email verification, no card required (one-time trial credit).",
+        "cost": {
+          "input": 0.1,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "laya-english": {
+        "id": "laya-english",
+        "name": "laya-english (layahost)",
+        "free": true,
+        "free_conditions": "$1 free credit after email verification, no card required (one-time trial credit).",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       }
     }
   },
@@ -284448,6 +288254,48 @@
           ],
           "output": [
             "audio"
+          ]
+        }
+      }
+    }
+  },
+  "mirage": {
+    "id": "mirage",
+    "name": "Mirage",
+    "api": "https://api.mirage.app/v1",
+    "api_key_url": "https://help.mirage.app/api-reference/videos/create-video",
+    "doc": "https://help.mirage.app/api-reference/videos/create-video",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "mirage-avatar-x": {
+        "id": "mirage-avatar-x",
+        "name": "Mirage Avatar X",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "audio",
+            "image",
+            "video"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "mirage-video-1-latest": {
+        "id": "mirage-video-1-latest",
+        "name": "Mirage Video 1 (latest)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "audio",
+            "image",
+            "video"
+          ],
+          "output": [
+            "video"
           ]
         }
       }
@@ -333863,6 +337711,123 @@
       "overlay"
     ],
     "models": {
+      "aion-labs/aion-2.0": {
+        "id": "aion-labs/aion-2.0",
+        "name": "aion-labs/aion-2.0 (OceanToken)",
+        "limit": {
+          "context": 131072
+        },
+        "cost": {
+          "input": 0.8,
+          "output": 1.6
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "aion-labs/aion-3.0-mini": {
+        "id": "aion-labs/aion-3.0-mini",
+        "name": "aion-labs/aion-3.0-mini (OceanToken)",
+        "limit": {
+          "context": 131072
+        },
+        "cost": {
+          "input": 0.7,
+          "output": 1.4
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "aion-labs/aion-3.5": {
+        "id": "aion-labs/aion-3.5",
+        "name": "aion-labs/aion-3.5 (OceanToken)",
+        "limit": {
+          "context": 262144
+        },
+        "cost": {
+          "input": 3,
+          "output": 6
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "aion-labs/aion-3.5-mini": {
+        "id": "aion-labs/aion-3.5-mini",
+        "name": "aion-labs/aion-3.5-mini (OceanToken)",
+        "limit": {
+          "context": 262144
+        },
+        "cost": {
+          "input": 0.7,
+          "output": 1.4
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "aion-labs/aion-rp-llama-3.1-8b": {
+        "id": "aion-labs/aion-rp-llama-3.1-8b",
+        "name": "aion-labs/aion-rp-llama-3.1-8b (OceanToken)",
+        "limit": {
+          "context": 32768
+        },
+        "cost": {
+          "input": 0.8,
+          "output": 1.6
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "amazon/nova-2-lite-v1": {
+        "id": "amazon/nova-2-lite-v1",
+        "name": "amazon/nova-2-lite-v1 (OceanToken)",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 0.3,
+          "output": 2.5
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "file"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "amazon/nova-lite-v1": {
         "id": "amazon/nova-lite-v1",
         "name": "amazon/nova-lite-v1 (OceanToken)",
@@ -333903,6 +337868,26 @@
           ]
         }
       },
+      "amazon/nova-pro-v1": {
+        "id": "amazon/nova-pro-v1",
+        "name": "amazon/nova-pro-v1 (OceanToken)",
+        "limit": {
+          "context": 300000
+        },
+        "cost": {
+          "input": 0.8,
+          "output": 3.2
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "amazon/titan-embed-text-v2": {
         "id": "amazon/titan-embed-text-v2",
         "name": "amazon/titan-embed-text-v2 (OceanToken)",
@@ -333917,6 +337902,67 @@
         "modalities": {
           "input": [
             "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "anthracite-org/magnum-v4-72b": {
+        "id": "anthracite-org/magnum-v4-72b",
+        "name": "anthracite-org/magnum-v4-72b (OceanToken)",
+        "limit": {
+          "context": 32768
+        },
+        "cost": {
+          "input": 2.5,
+          "output": 5
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "anthropic/claude-fable-5": {
+        "id": "anthropic/claude-fable-5",
+        "name": "anthropic/claude-fable-5 (OceanToken)",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 9,
+          "output": 45
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "file"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "anthropic/claude-fable-5.1": {
+        "id": "anthropic/claude-fable-5.1",
+        "name": "anthropic/claude-fable-5.1 (OceanToken)",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 9,
+          "output": 45
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "file"
           ],
           "output": [
             "text"
@@ -333943,6 +337989,27 @@
           ]
         }
       },
+      "anthropic/claude-haiku-4.5": {
+        "id": "anthropic/claude-haiku-4.5",
+        "name": "anthropic/claude-haiku-4.5 (OceanToken)",
+        "limit": {
+          "context": 200000
+        },
+        "cost": {
+          "input": 0.9,
+          "output": 4.5
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "file"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "anthropic/claude-haiku-5.5": {
         "id": "anthropic/claude-haiku-5.5",
         "name": "anthropic/claude-haiku-5.5 (OceanToken)",
@@ -333957,6 +338024,111 @@
           "input": [
             "text",
             "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "anthropic/claude-opus-4.1": {
+        "id": "anthropic/claude-opus-4.1",
+        "name": "anthropic/claude-opus-4.1 (OceanToken)",
+        "limit": {
+          "context": 200000
+        },
+        "cost": {
+          "input": 15,
+          "output": 75
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "file"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "anthropic/claude-opus-4.5": {
+        "id": "anthropic/claude-opus-4.5",
+        "name": "anthropic/claude-opus-4.5 (OceanToken)",
+        "limit": {
+          "context": 200000
+        },
+        "cost": {
+          "input": 4.5,
+          "output": 22.5
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "file"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "anthropic/claude-opus-4.6": {
+        "id": "anthropic/claude-opus-4.6",
+        "name": "anthropic/claude-opus-4.6 (OceanToken)",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 4.5,
+          "output": 22.5
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "file"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "anthropic/claude-opus-4.7": {
+        "id": "anthropic/claude-opus-4.7",
+        "name": "anthropic/claude-opus-4.7 (OceanToken)",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 4.5,
+          "output": 22.5
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "file"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "anthropic/claude-opus-4.8": {
+        "id": "anthropic/claude-opus-4.8",
+        "name": "anthropic/claude-opus-4.8 (OceanToken)",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 4.5,
+          "output": 22.5
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "file"
           ],
           "output": [
             "text"
@@ -333997,6 +338169,27 @@
           "input": [
             "text",
             "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "anthropic/claude-sonnet-4.6": {
+        "id": "anthropic/claude-sonnet-4.6",
+        "name": "anthropic/claude-sonnet-4.6 (OceanToken)",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 2.7,
+          "output": 13.5
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "file"
           ],
           "output": [
             "text"
@@ -334057,6 +338250,48 @@
         "modalities": {
           "input": [
             "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "bytedance-seed/seed-2-1-turbo": {
+        "id": "bytedance-seed/seed-2-1-turbo",
+        "name": "bytedance-seed/seed-2-1-turbo (OceanToken)",
+        "limit": {
+          "context": 262144
+        },
+        "cost": {
+          "input": 0.5,
+          "output": 2.5
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "bytedance-seed/seed-2.0-lite": {
+        "id": "bytedance-seed/seed-2.0-lite",
+        "name": "bytedance-seed/seed-2.0-lite (OceanToken)",
+        "limit": {
+          "context": 262144
+        },
+        "cost": {
+          "input": 0.25,
+          "output": 2
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
           ],
           "output": [
             "text"
@@ -373679,6 +377914,80 @@
           ],
           "output": [
             "text"
+          ]
+        }
+      }
+    }
+  },
+  "pdf-co": {
+    "id": "pdf-co",
+    "name": "PDF.co",
+    "api": "https://api.pdf.co/v1",
+    "api_key_url": "https://developer.pdf.co/api",
+    "doc": "https://developer.pdf.co/api",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "ai-invoice-parser": {
+        "id": "ai-invoice-parser",
+        "name": "AI Invoice Parser (PDF.co)",
+        "free": true,
+        "free_conditions": "10,000 trial credits on signup, no card required (one-time trial).",
+        "type": "ocr",
+        "modalities": {
+          "input": [
+            "pdf",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "classifier": {
+        "id": "classifier",
+        "name": "Document Classifier (PDF.co)",
+        "free": true,
+        "free_conditions": "10,000 trial credits on signup, no card required (one-time trial).",
+        "type": "extraction",
+        "modalities": {
+          "input": [
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "documentparser": {
+        "id": "documentparser",
+        "name": "Document Parser (PDF.co)",
+        "free": true,
+        "free_conditions": "10,000 trial credits on signup, no card required (one-time trial).",
+        "type": "extraction",
+        "modalities": {
+          "input": [
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "makesearchable": {
+        "id": "makesearchable",
+        "name": "Make Text Searchable / OCR (PDF.co)",
+        "free": true,
+        "free_conditions": "10,000 trial credits on signup, no card required (one-time trial).",
+        "type": "ocr",
+        "modalities": {
+          "input": [
+            "pdf"
+          ],
+          "output": [
+            "pdf"
           ]
         }
       }
@@ -533778,6 +538087,70 @@
             "image",
             "video",
             "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "znbcode": {
+    "id": "znbcode",
+    "name": "znbcode",
+    "api": "https://znbcode.com/v1",
+    "api_key_url": "https://www.znbcode.com/docs/cherry-studio/setup",
+    "doc": "https://www.znbcode.com/docs/cherry-studio/setup",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "claude-sonnet-5-5": {
+        "id": "claude-sonnet-5-5",
+        "name": "claude-sonnet-5-5 (znbcode)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4.1-flash": {
+        "id": "deepseek-v4.1-flash",
+        "name": "deepseek-v4.1-flash (znbcode)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-3.8-flash": {
+        "id": "gemini-3.8-flash",
+        "name": "gemini-3.8-flash (znbcode)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.1-sol": {
+        "id": "gpt-6.1-sol",
+        "name": "gpt-6.1-sol (znbcode)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
           ],
           "output": [
             "text"

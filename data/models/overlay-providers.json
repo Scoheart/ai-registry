@@ -18989,6 +18989,11 @@
     "homepage": "https://fal.ai/",
     "doc": "https://fal.ai/docs/documentation/model-apis/models",
     "models": {
+      "blackforestlabs/flux-3.1/fast/reference-to-video": {"name": "FLUX 3.1 Fast Reference-to-Video (fal)", "modalities": {"input": ["text", "image"], "output": ["video"]}, "type": "video"},
+      "blackforestlabs/flux-3.1/fast/image-to-video": {"name": "FLUX 3.1 Fast Image-to-Video (fal)", "modalities": {"input": ["image"], "output": ["video"]}, "type": "video"},
+      "blackforestlabs/flux-3.1/fast/text-to-video": {"name": "FLUX 3.1 Fast Text-to-Video (fal)", "modalities": {"input": ["text"], "output": ["video"]}, "type": "video"},
+      "meshy/t3-preview/image-to-3d": {"name": "Meshy T3 Preview Image-to-3D (fal)", "modalities": {"input": ["image"], "output": ["3d"]}, "type": "3d"},
+      "meshy/t3-preview/text-to-3d": {"name": "Meshy T3 Preview Text-to-3D (fal)", "modalities": {"input": ["text"], "output": ["3d"]}, "type": "3d"},
       "fal-ai/flux/schnell": {
         "name": "FLUX.1 [schnell]",
         "type": "image"
@@ -20776,9 +20781,9 @@
       "Google AI Studio"
     ],
     "models": {
-      "gemini-nano-banana-3": {"name": "Gemini Nano Banana 3", "modalities": {"input": ["text", "image"], "output": ["image"]}, "type": "image"},
-      "gemini-4-live-translate": {"name": "Gemini 4 Live Translate", "modalities": {"input": ["audio"], "output": ["audio"]}, "type": "audio"},
-      "gemini-4-live": {"name": "Gemini 4 Live", "modalities": {"input": ["text", "audio", "video"], "output": ["audio"]}, "type": "audio"},
+      "gemini-nano-banana-3": {"name": "Gemini Nano Banana 3", "modalities": {"input": ["text", "image", "video"], "output": ["text", "image"]}, "type": "image", "limit": {"context": 131072, "output": 65536}, "cost": {"input": 1.5, "output": 7.5}},
+      "gemini-4-live-translate": {"name": "Gemini 4 Live Translate", "modalities": {"input": ["audio"], "output": ["audio"]}, "type": "audio", "cost": {"input": 3.5, "output": 21}, "free": true, "free_conditions": "Free tier in Google AI Studio; paid audio input $3.50/1M tokens, output $21/1M tokens."},
+      "gemini-4-live": {"name": "Gemini 4 Live", "modalities": {"input": ["text", "image", "video", "audio"], "output": ["text", "audio"]}, "type": "audio", "cost": {"input": 0.75, "output": 4.5}, "free": true, "free_conditions": "Free tier in Google AI Studio; paid text input $0.75/output $4.50 per 1M tokens, audio input $3.00/output $12.00, image/video input $1.00."},
       "gemini-3.1-flash-lite": {
         "_existing_only": true,
         "free": true,
@@ -105792,6 +105797,443 @@
             "text"
           ]
         }
+      }
+    }
+  },
+  "lightcanvas-ai": {
+    "id": "lightcanvas-ai",
+    "name": "LightCanvas AI",
+    "api": "https://lightcanvasai.com/v1",
+    "homepage": "https://lightcanvasai.com/",
+    "doc": "https://lightcanvasai.com/en/image-generation-api/",
+    "models": {
+      "ming-image-0.2-design": {
+        "name": "Ming-Image 0.2 Design (LightCanvas AI)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        },
+        "type": "image",
+        "free": true,
+        "free_conditions": "Verified accounts get 10 free standard images per day (text-to-image and image-to-image combined, resets 00:00 UTC), no card required; HD images are paid per image."
+      }
+    }
+  },
+  "lebrel": {
+    "id": "lebrel",
+    "name": "Lebrel",
+    "api": "https://attested.lebrel.ai/v1",
+    "homepage": "https://www.lebrel.ai/",
+    "doc": "https://www.lebrel.ai/docs",
+    "models": {
+      "lebrel/deepseek-v4.1-flash-uncensored": {
+        "name": "DeepSeek V4.1 Flash Uncensored (Lebrel)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1048544
+        },
+        "cost": {
+          "input": 0.33,
+          "output": 1.32
+        }
+      },
+      "deepseek/deepseek-v4-pro": {
+        "name": "DeepSeek V4 Pro (Lebrel)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.792,
+          "output": 2.376
+        }
+      },
+      "deepseek/deepseek-v4.1-flash": {
+        "name": "DeepSeek V4.1 Flash (Lebrel)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.15,
+          "output": 0.6
+        }
+      },
+      "moonshotai/kimi-k3": {
+        "name": "Kimi K3 (Lebrel)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 3.3,
+          "output": 16.5
+        }
+      },
+      "moonshotai/kimi-k3.1-pro": {
+        "name": "Kimi K3.1 Pro (Lebrel)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 1.95,
+          "output": 9.75
+        }
+      },
+      "qwen/qwen3.8-flash": {
+        "name": "Qwen3.8 Flash (Lebrel)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.15,
+          "output": 0.49
+        }
+      },
+      "qwen/qwen3.8-max": {
+        "name": "Qwen3.8 Max (Lebrel)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 2.0,
+          "output": 6.0
+        }
+      },
+      "qwen/qwen4-max": {
+        "name": "Qwen4 Max (Lebrel)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 1.4,
+          "output": 4.2
+        }
+      },
+      "z-ai/glm-5.3": {
+        "name": "GLM 5.3 (Lebrel)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 1.26,
+          "output": 3.96
+        }
+      },
+      "z-ai/glm-5.3-flash": {
+        "name": "GLM 5.3 Flash (Lebrel)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.17,
+          "output": 0.56
+        }
+      },
+      "lebrel/chroma1-hd": {
+        "name": "Chroma1 HD (Lebrel)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        },
+        "type": "image"
+      },
+      "qwen/qwen-image-3.0-pro": {
+        "name": "Qwen Image 3.0 Pro (Lebrel)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        },
+        "type": "image"
+      },
+      "wan/wan-3.0": {
+        "name": "Wan 3.0 (Lebrel)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        },
+        "type": "video"
+      },
+      "wan/wan-3.0-turbo": {
+        "name": "Wan 3.0 Turbo (Lebrel)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        },
+        "type": "video"
+      }
+    }
+  },
+  "netslim": {
+    "id": "netslim",
+    "name": "Netslim",
+    "api": "https://netslim.nl/ai/v1",
+    "homepage": "https://netslim.nl/en/ai-api/",
+    "doc": "https://netslim.nl/en/ai-api/",
+    "models": {
+      "netslim-fast": {
+        "name": "Netslim Fast",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "netslim-pro": {
+        "name": "Netslim Pro",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "netslim-code": {
+        "name": "Netslim Code",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "netslim-vision": {
+        "name": "Netslim Vision",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limit": {
+          "context": 1048576
+        }
+      },
+      "netslim-eu": {
+        "name": "Netslim EU",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "netslim-embed": {
+        "name": "Netslim Embed",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "embedding"
+      }
+    }
+  },
+  "mayuai": {
+    "id": "mayuai",
+    "name": "MayuAI",
+    "api": "https://api.mayuai.com/v1",
+    "homepage": "https://mayuai.com/",
+    "doc": "https://mayuai.com/docs",
+    "models": {
+      "crouton-alpha": {
+        "name": "Crouton Alpha (MayuAI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0,
+          "output": 0
+        },
+        "free": true,
+        "free_conditions": "Zero rate on all plans in the official MayuAI model table; free plan includes 50 credits expiring 7 days after signup."
+      },
+      "gemini-3.5-flash-lite": {
+        "name": "Gemini 3.5 Flash Lite (MayuAI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-oss-120b": {
+        "name": "GPT-OSS 120B (MayuAI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen-3.7-flash": {
+        "name": "Qwen 3.7 Flash (MayuAI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "glianalabs": {
+    "id": "glianalabs",
+    "name": "GlianaAI",
+    "api": "https://api.glianalabs.com/v1",
+    "homepage": "https://ai.glianalabs.com/",
+    "doc": "https://ai.glianalabs.com/llms-full.txt",
+    "models": {
+      "glm-5.3-flash": {
+        "name": "GLM 5.3 Flash (GlianaAI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.0236,
+          "output": 0.0788
+        }
+      },
+      "deepseek-v4.1-flash": {
+        "name": "DeepSeek V4.1 Flash (GlianaAI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "cost": {
+          "input": 0.315,
+          "output": 1.26
+        }
+      },
+      "grok-stt": {
+        "name": "Grok STT (GlianaAI)",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "type": "transcription"
+      },
+      "eleven-v3": {
+        "name": "Eleven v3 (GlianaAI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        },
+        "type": "speech"
       }
     }
   }

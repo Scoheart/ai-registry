@@ -72555,6 +72555,33 @@
       }
     }
   },
+  "bolna": {
+    "id": "bolna",
+    "name": "Bolna",
+    "api": "https://api.bolna.ai",
+    "api_key_url": "https://www.bolna.ai/docs/quickstarts/api",
+    "doc": "https://www.bolna.ai/docs/quickstarts/api",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "syl": {
+        "id": "syl",
+        "name": "Bolna syl",
+        "free": true,
+        "free_conditions": "$5 free credits for new accounts; syl is selectable as the transcriber model (provider bolna) in Bolna voice agents, billed per call minute.",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "boltz": {
     "id": "boltz",
     "name": "Boltz",
@@ -218335,6 +218362,72 @@
       }
     }
   },
+  "kinovi": {
+    "id": "kinovi",
+    "name": "Kinovi",
+    "api": "https://kinovi.ai/api/v1",
+    "api_key_url": "https://dev.kinovi.ai/docs/models/wan3.0-text-to-video",
+    "doc": "https://dev.kinovi.ai/docs/models/wan3.0-text-to-video",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "flux.3-image-klein-instant": {
+        "id": "flux.3-image-klein-instant",
+        "name": "FLUX.3 Image Klein Instant (Kinovi)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "gpt-image-2.6-sunburst": {
+        "id": "gpt-image-2.6-sunburst",
+        "name": "GPT Image 2.6 Sunburst (Kinovi)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "seedance2-5": {
+        "id": "seedance2-5",
+        "name": "Seedance 2.5 (Kinovi)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "wan3.0-text-to-video": {
+        "id": "wan3.0-text-to-video",
+        "name": "Wan 3.0 Text to Video (Kinovi)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      }
+    }
+  },
   "kiosapi": {
     "id": "kiosapi",
     "name": "Kiosapi.id",
@@ -314076,6 +314169,46 @@
       }
     }
   },
+  "ocrrouter": {
+    "id": "ocrrouter",
+    "name": "OCRRouter",
+    "api": "https://api.ocrrouter.ai/v1",
+    "api_key_url": "https://ocrrouter.ai/docs",
+    "doc": "https://ocrrouter.ai/docs",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "mistral/mistral-ocr": {
+        "id": "mistral/mistral-ocr",
+        "name": "Mistral OCR (OCRRouter)",
+        "modalities": {
+          "input": [
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "tesseract/tesseract": {
+        "id": "tesseract/tesseract",
+        "name": "Tesseract (OCRRouter)",
+        "free": true,
+        "free_conditions": "Free tier: 50,000 pages/month per account, no card required.",
+        "modalities": {
+          "input": [
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "octen": {
     "id": "octen",
     "name": "Octen",
@@ -330784,6 +330917,28 @@
           ]
         }
       },
+      "deepseek/deepseek-v4.1-flash-1214:free": {
+        "id": "deepseek/deepseek-v4.1-flash-1214:free",
+        "name": "DeepSeek V4.1 Flash 1214 (free, OpenRouter)",
+        "free": true,
+        "free_conditions": "Free endpoint, rate-limited.",
+        "limit": {
+          "context": 1048576
+        },
+        "cost": {
+          "input": 0,
+          "output": 0
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "deepseek/deepseek-v4.1-flash-1214:tee": {
         "id": "deepseek/deepseek-v4.1-flash-1214:tee",
         "name": "DeepSeek V4.1 Flash 1214 (TEE)",
@@ -336214,6 +336369,28 @@
         "type": "decision",
         "tool_call": false,
         "reasoning": false,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "perplexity/guardian-1-decider:free": {
+        "id": "perplexity/guardian-1-decider:free",
+        "name": "Perplexity Guardian 1 Decider (free, OpenRouter)",
+        "free": true,
+        "free_conditions": "Free endpoint, rate-limited; Decisions API model.",
+        "limit": {
+          "context": 262144
+        },
+        "cost": {
+          "input": 0,
+          "output": 0
+        },
         "modalities": {
           "input": [
             "text",
@@ -366349,6 +366526,278 @@
       }
     }
   },
+  "privatebyte": {
+    "id": "privatebyte",
+    "name": "PrivateByte",
+    "api": "https://my.privatebyte.com/api/v1/ai",
+    "api_key_url": "https://privatebyte.com/docs/inference-quickstart",
+    "doc": "https://privatebyte.com/docs/inference-quickstart",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "anthropic/claude-haiku-5.5": {
+        "id": "anthropic/claude-haiku-5.5",
+        "name": "Claude Haiku 5.5 (PrivateByte)",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 0.13,
+          "output": 0.65,
+          "cache_read": 0.015
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "anthropic/claude-sonnet-5.5": {
+        "id": "anthropic/claude-sonnet-5.5",
+        "name": "Claude Sonnet 5.5 (PrivateByte)",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 2.45,
+          "output": 12.25,
+          "cache_read": 0.13
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek/deepseek-v4-pro": {
+        "id": "deepseek/deepseek-v4-pro",
+        "name": "DeepSeek V4 Pro (PrivateByte)",
+        "limit": {
+          "context": 1050000
+        },
+        "cost": {
+          "input": 1.05,
+          "output": 3.25,
+          "cache_read": 0.14
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek/deepseek-v4.1-flash": {
+        "id": "deepseek/deepseek-v4.1-flash",
+        "name": "DeepSeek V4.1 Flash (PrivateByte)",
+        "limit": {
+          "context": 1050000
+        },
+        "cost": {
+          "input": 0.07,
+          "output": 0.35,
+          "cache_read": 0.005
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek/deepseek-v4.1-flash-1214": {
+        "id": "deepseek/deepseek-v4.1-flash-1214",
+        "name": "DeepSeek V4.1 Flash 1214 (PrivateByte)",
+        "limit": {
+          "context": 1050000
+        },
+        "cost": {
+          "input": 0.04,
+          "output": 0.56,
+          "cache_read": 0.005
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "google/gemini-4-neon": {
+        "id": "google/gemini-4-neon",
+        "name": "Gemini 4 Neon (PrivateByte)",
+        "limit": {
+          "context": 1050000
+        },
+        "cost": {
+          "input": 3.7,
+          "output": 18.45,
+          "cache_read": 0.19
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "moonshotai/kimi-k3.1-pro": {
+        "id": "moonshotai/kimi-k3.1-pro",
+        "name": "Kimi K3.1 Pro (PrivateByte)",
+        "limit": {
+          "context": 1050000
+        },
+        "cost": {
+          "input": 0.95,
+          "output": 9.95,
+          "cache_read": 0.22
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "nousresearch/hermes-4-405b": {
+        "id": "nousresearch/hermes-4-405b",
+        "name": "Hermes 4 405B (PrivateByte)",
+        "limit": {
+          "context": 131072
+        },
+        "cost": {
+          "input": 1.4,
+          "output": 4.2,
+          "cache_read": 0.25
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/gpt-6.3-astra": {
+        "id": "openai/gpt-6.3-astra",
+        "name": "GPT-6.3 Astra (PrivateByte)",
+        "limit": {
+          "context": 1050000
+        },
+        "cost": {
+          "input": 9.8,
+          "output": 49,
+          "cache_read": 0.5
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "privatebyte/auto": {
+        "id": "privatebyte/auto",
+        "name": "PrivateByte Auto",
+        "limit": {
+          "context": 262144
+        },
+        "cost": {
+          "input": 0.29,
+          "output": 0.89,
+          "cache_read": 0.04
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen/qwen4-35b-a3b": {
+        "id": "qwen/qwen4-35b-a3b",
+        "name": "Qwen4 35B A3B (PrivateByte)",
+        "limit": {
+          "context": 1050000
+        },
+        "cost": {
+          "input": 0.08,
+          "output": 0.45,
+          "cache_read": 0.01
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "z-ai/glm-5.3-flash": {
+        "id": "z-ai/glm-5.3-flash",
+        "name": "GLM-5.3 Flash (PrivateByte)",
+        "limit": {
+          "context": 1050000
+        },
+        "cost": {
+          "input": 0.14,
+          "output": 0.45,
+          "cache_read": 0.025
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "z-ai/glm-5.4": {
+        "id": "z-ai/glm-5.4",
+        "name": "GLM-5.4 (PrivateByte)",
+        "limit": {
+          "context": 1050000
+        },
+        "cost": {
+          "input": 1.75,
+          "output": 5.45,
+          "cache_read": 0.32
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "privatemode-ai": {
     "id": "privatemode-ai",
     "name": "Privatemode",
@@ -385726,6 +386175,173 @@
         "id": "xai/grok-video",
         "name": "Grok Video",
         "type": "video"
+      }
+    }
+  },
+  "routemux": {
+    "id": "routemux",
+    "name": "RouteMux",
+    "api": "https://api.routemux.com/v1",
+    "api_key_url": "https://routemux.com/models",
+    "doc": "https://routemux.com/models",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "moonshot/kimi-k3.1-pro": {
+        "id": "moonshot/kimi-k3.1-pro",
+        "name": "Kimi K3.1 Pro (RouteMux)",
+        "limit": {
+          "context": 1000000,
+          "output": 1000000
+        },
+        "cost": {
+          "input": 1.6,
+          "output": 8,
+          "cache_read": 0.16
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/gpt-5.6-terra": {
+        "id": "openai/gpt-5.6-terra",
+        "name": "GPT-5.6 Terra (RouteMux)",
+        "limit": {
+          "context": 1050000,
+          "output": 128000
+        },
+        "cost": {
+          "input": 0.3,
+          "output": 1.8,
+          "cache_read": 0.03
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/gpt-6-luna": {
+        "id": "openai/gpt-6-luna",
+        "name": "GPT-6 Luna (RouteMux)",
+        "limit": {
+          "context": 1050000,
+          "output": 128000
+        },
+        "cost": {
+          "input": 0.05,
+          "output": 0.25,
+          "cache_read": 0.005
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/gpt-6-sol": {
+        "id": "openai/gpt-6-sol",
+        "name": "GPT-6 Sol (RouteMux)",
+        "limit": {
+          "context": 1050000,
+          "output": 128000
+        },
+        "cost": {
+          "input": 0.3,
+          "output": 1.5,
+          "cache_read": 0.03
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/gpt-6.2-astra": {
+        "id": "openai/gpt-6.2-astra",
+        "name": "GPT-6.2 Astra (RouteMux)",
+        "limit": {
+          "context": 1050000,
+          "output": 128000
+        },
+        "cost": {
+          "input": 1.2,
+          "output": 6,
+          "cache_read": 0.06
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/gpt-6.3-astra": {
+        "id": "openai/gpt-6.3-astra",
+        "name": "GPT-6.3 Astra (RouteMux)",
+        "limit": {
+          "context": 1050000,
+          "output": 128000
+        },
+        "cost": {
+          "input": 1.2,
+          "output": 6,
+          "cache_read": 0.06
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen/qwen3.8-max": {
+        "id": "qwen/qwen3.8-max",
+        "name": "Qwen3.8 Max (RouteMux)",
+        "limit": {
+          "context": 1000000,
+          "output": 128000
+        },
+        "cost": {
+          "input": 1.6,
+          "output": 4.8,
+          "cache_read": 0.2
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       }
     }
   },
@@ -489106,6 +489722,66 @@
           "context": 200000
         },
         "type": "text"
+      }
+    }
+  },
+  "weio": {
+    "id": "weio",
+    "name": "Weio",
+    "api": "https://api.weio.ai/v1",
+    "api_key_url": "https://weio.ai/help/openai-compatible-api",
+    "doc": "https://weio.ai/help/openai-compatible-api",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "auto": {
+        "id": "auto",
+        "name": "Weio auto",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "low": {
+        "id": "low",
+        "name": "Weio low",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "mid": {
+        "id": "mid",
+        "name": "Weio mid",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "pro": {
+        "id": "pro",
+        "name": "Weio pro",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       }
     }
   },

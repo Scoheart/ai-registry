@@ -54753,6 +54753,130 @@
       }
     }
   },
+  "arcads": {
+    "id": "arcads",
+    "name": "Arcads",
+    "api": "https://external-api.arcads.ai",
+    "api_key_url": "https://www.arcads.ai/blog/ai-video-generation-api-multiple-models",
+    "doc": "https://www.arcads.ai/blog/ai-video-generation-api-multiple-models",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "grok-video": {
+        "id": "grok-video",
+        "name": "grok-video (Arcads)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "kling-3.0": {
+        "id": "kling-3.0",
+        "name": "kling-3.0 (Arcads)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "kling-4.0": {
+        "id": "kling-4.0",
+        "name": "kling-4.0 (Arcads)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "kling-4.0-flash": {
+        "id": "kling-4.0-flash",
+        "name": "kling-4.0-flash (Arcads)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "minimax-h3": {
+        "id": "minimax-h3",
+        "name": "minimax-h3 (Arcads)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "minimax-h3-max": {
+        "id": "minimax-h3-max",
+        "name": "minimax-h3-max (Arcads)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "seedance-2.5": {
+        "id": "seedance-2.5",
+        "name": "seedance-2.5 (Arcads)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "veo31": {
+        "id": "veo31",
+        "name": "veo31 (Arcads)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      }
+    }
+  },
   "arcee": {
     "id": "arcee",
     "name": "Arcee",
@@ -111877,17 +112001,21 @@
   },
   "databricks": {
     "id": "databricks",
-    "name": "Databricks",
+    "name": "Databricks Foundation Model APIs",
     "npm": "@ai-sdk/openai-compatible",
     "api": null,
-    "api_key_url": "https://docs.databricks.com/aws/en/machine-learning/foundation-models/",
-    "doc": "https://docs.databricks.com/aws/en/machine-learning/foundation-models/",
+    "api_key_url": "https://docs.databricks.com/aws/en/machine-learning/foundation-model-apis/supported-models",
+    "doc": "https://docs.databricks.com/aws/en/machine-learning/foundation-model-apis/supported-models",
     "connections": [
       {
         "protocol": "openai-compatible",
         "base_url": null,
         "auth_required": true
       }
+    ],
+    "sources": [
+      "models-dev",
+      "overlay"
     ],
     "models": {
       "databricks-claude-fable-5": {
@@ -112568,6 +112696,21 @@
             "image",
             "video",
             "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "databricks-gemini-4-neon": {
+        "id": "databricks-gemini-4-neon",
+        "name": "Gemini 4 Neon (Databricks)",
+        "free": true,
+        "free_conditions": "14-day trial up to $400 credits, no credit card required; no recurring free tier for Foundation Model APIs.",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
           ],
           "output": [
             "text"
@@ -113407,6 +113550,21 @@
           ]
         }
       },
+      "databricks-gte-large-en": {
+        "id": "databricks-gte-large-en",
+        "name": "GTE Large EN (Databricks)",
+        "free": true,
+        "free_conditions": "14-day trial up to $400 credits, no credit card required; no recurring free tier for Foundation Model APIs.",
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "embedding"
+          ]
+        }
+      },
       "databricks-kimi-k3": {
         "id": "databricks-kimi-k3",
         "name": "Kimi K3",
@@ -113481,7 +113639,9 @@
       },
       "databricks-llama-4-maverick": {
         "id": "databricks-llama-4-maverick",
-        "name": "Llama 4 Maverick 17B Instruct",
+        "name": "Llama 4 Maverick (Databricks)",
+        "free": true,
+        "free_conditions": "14-day trial up to $400 credits, no credit card required; no recurring free tier for Foundation Model APIs.",
         "limit": {
           "context": 1000000,
           "output": 8192
@@ -113504,7 +113664,9 @@
       },
       "databricks-meta-llama-3-1-8b-instruct": {
         "id": "databricks-meta-llama-3-1-8b-instruct",
-        "name": "Llama-3.1-8B-Instruct",
+        "name": "Llama 3.1 8B Instruct (Databricks)",
+        "free": true,
+        "free_conditions": "14-day trial up to $400 credits, no credit card required; no recurring free tier for Foundation Model APIs.",
         "limit": {
           "context": 128000,
           "output": 8192
@@ -113526,7 +113688,9 @@
       },
       "databricks-meta-llama-3-3-70b-instruct": {
         "id": "databricks-meta-llama-3-3-70b-instruct",
-        "name": "Llama-3.3-70B-Instruct",
+        "name": "Llama 3.3 70B Instruct (Databricks)",
+        "free": true,
+        "free_conditions": "14-day trial up to $400 credits, no credit card required; no recurring free tier for Foundation Model APIs.",
         "limit": {
           "context": 128000,
           "output": 8192
@@ -125378,10 +125542,11 @@
         "reasoning": true,
         "modalities": {
           "input": [
-            "text",
-            "image",
             "pdf",
-            "audio"
+            "image",
+            "text",
+            "audio",
+            "video"
           ],
           "output": [
             "text"
@@ -126119,8 +126284,8 @@
           "output": 262144
         },
         "cost": {
-          "input": 0.64224,
-          "output": 3.211201
+          "input": 0.64266,
+          "output": 3.213299
         },
         "tool_call": true,
         "reasoning": true,
@@ -126757,8 +126922,8 @@
           "output": 100000
         },
         "cost": {
-          "input": 0.32112,
-          "output": 0.42816
+          "input": 0.32133,
+          "output": 0.42844
         },
         "tool_call": true,
         "reasoning": false,
@@ -126810,6 +126975,54 @@
         },
         "tool_call": true,
         "reasoning": false,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "mistral-5-flash": {
+        "id": "mistral-5-flash",
+        "name": "Mistral 5 Flash",
+        "limit": {
+          "context": 1048576,
+          "output": 262144
+        },
+        "cost": {
+          "input": 0.084,
+          "output": 0.24,
+          "cache_read": 0.01
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "mistral-5-nano": {
+        "id": "mistral-5-nano",
+        "name": "Mistral 5 Nano",
+        "limit": {
+          "context": 1048576,
+          "output": 262144
+        },
+        "cost": {
+          "input": 0.042,
+          "output": 0.12,
+          "cache_read": 0.005
+        },
+        "tool_call": true,
+        "reasoning": true,
         "modalities": {
           "input": [
             "text",
@@ -127772,8 +127985,8 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.16056,
-          "output": 0.85632
+          "input": 0.160665,
+          "output": 0.85688
         },
         "tool_call": true,
         "reasoning": false,
@@ -128811,10 +129024,11 @@
         "reasoning": true,
         "modalities": {
           "input": [
-            "text",
-            "image",
             "pdf",
-            "audio"
+            "image",
+            "text",
+            "audio",
+            "video"
           ],
           "output": [
             "text"
@@ -132268,6 +132482,258 @@
       "epithre-nala": {
         "id": "epithre-nala",
         "name": "epithre-nala"
+      }
+    }
+  },
+  "epochllm": {
+    "id": "epochllm",
+    "name": "EpochLLM",
+    "api": "https://epochllm.com/v1",
+    "api_key_url": "https://epochllm.com/docs",
+    "doc": "https://epochllm.com/docs",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "claude-fable-5.2": {
+        "id": "claude-fable-5.2",
+        "name": "claude-fable-5.2 (EpochLLM)",
+        "cost": {
+          "input": 4.52,
+          "output": 22.6
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-haiku-5.5": {
+        "id": "claude-haiku-5.5",
+        "name": "claude-haiku-5.5 (EpochLLM)",
+        "cost": {
+          "input": 0.061,
+          "output": 0.305
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-opus-5.5": {
+        "id": "claude-opus-5.5",
+        "name": "claude-opus-5.5 (EpochLLM)",
+        "cost": {
+          "input": 1.6,
+          "output": 8
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-sonnet-5.5": {
+        "id": "claude-sonnet-5.5",
+        "name": "claude-sonnet-5.5 (EpochLLM)",
+        "cost": {
+          "input": 0.736,
+          "output": 3.68
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4-pro": {
+        "id": "deepseek-v4-pro",
+        "name": "deepseek-v4-pro (EpochLLM)",
+        "cost": {
+          "input": 0.4753,
+          "output": 0.9506
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4.1-flash": {
+        "id": "deepseek-v4.1-flash",
+        "name": "deepseek-v4.1-flash (EpochLLM)",
+        "cost": {
+          "input": 0.05544,
+          "output": 0.22176
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.3": {
+        "id": "glm-5.3",
+        "name": "glm-5.3 (EpochLLM)",
+        "cost": {
+          "input": 0.33,
+          "output": 1.11804
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.3-flash": {
+        "id": "glm-5.3-flash",
+        "name": "glm-5.3-flash (EpochLLM)",
+        "cost": {
+          "input": 0.04407,
+          "output": 0.1695
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6-luna": {
+        "id": "gpt-6-luna",
+        "name": "gpt-6-luna (EpochLLM)",
+        "cost": {
+          "input": 0.0152,
+          "output": 0.076
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.2-astra": {
+        "id": "gpt-6.2-astra",
+        "name": "gpt-6.2-astra (EpochLLM)",
+        "cost": {
+          "input": 1.288,
+          "output": 6.44
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.2-sol": {
+        "id": "gpt-6.2-sol",
+        "name": "gpt-6.2-sol (EpochLLM)",
+        "cost": {
+          "input": 0.338,
+          "output": 1.69
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "llama-3.3-70b-instruct": {
+        "id": "llama-3.3-70b-instruct",
+        "name": "llama-3.3-70b-instruct (EpochLLM)",
+        "cost": {
+          "input": 0.088193,
+          "output": 0.21371
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "mistral-small-3.2-24b-instruct": {
+        "id": "mistral-small-3.2-24b-instruct",
+        "name": "mistral-small-3.2-24b-instruct (EpochLLM)",
+        "cost": {
+          "input": 0.06375,
+          "output": 0.17
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai-gpt-oss-120b": {
+        "id": "openai-gpt-oss-120b",
+        "name": "openai-gpt-oss-120b (EpochLLM)",
+        "cost": {
+          "input": 0.01757,
+          "output": 0.0753
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3-next-80b-a3b-instruct": {
+        "id": "qwen3-next-80b-a3b-instruct",
+        "name": "qwen3-next-80b-a3b-instruct (EpochLLM)",
+        "cost": {
+          "input": 0.024605,
+          "output": 0.2849
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       }
     }
   },
@@ -187486,9 +187952,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.076,
-          "output": 0.112,
-          "cache_read": 0.068
+          "input": 0.085,
+          "output": 0.125,
+          "cache_read": 0.0765
         },
         "tool_call": true,
         "reasoning": true,
@@ -187533,9 +187999,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.1,
-          "output": 0.89,
-          "cache_read": 0.035
+          "input": 0.12,
+          "output": 0.9,
+          "cache_read": 0.108
         },
         "tool_call": true,
         "reasoning": true,
@@ -187744,9 +188210,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.14,
+          "input": 0.35,
           "output": 0.28,
-          "cache_read": 0.0028
+          "cache_read": 0.06
         },
         "tool_call": true,
         "reasoning": true,
@@ -187976,8 +188442,8 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.84347,
-          "output": 1.5381,
+          "input": 0.888188,
+          "output": 1.5082,
           "cache_read": 0.2
         },
         "tool_call": true,
@@ -188232,9 +188698,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.34,
-          "output": 0.1,
-          "cache_read": 0.1
+          "input": 0.096,
+          "output": 0.288,
+          "cache_read": 0.08
         },
         "tool_call": true,
         "reasoning": true,
@@ -188418,9 +188884,8 @@
           "output": 128000
         },
         "cost": {
-          "input": 0.22,
-          "output": 0.5,
-          "cache_read": 0.11
+          "input": 0.1,
+          "output": 0.32
         },
         "tool_call": true,
         "reasoning": false,
@@ -190323,6 +190788,91 @@
           "context": 65536
         },
         "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "ibm-watsonx": {
+    "id": "ibm-watsonx",
+    "name": "IBM watsonx.ai",
+    "api": "https://us-south.ml.cloud.ibm.com",
+    "api_key_url": "https://www.ibm.com/docs/en/watsonx/saas?topic=solutions-supported-models",
+    "doc": "https://www.ibm.com/docs/en/watsonx/saas?topic=solutions-supported-models",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "granite-embedding-278m-multilingual": {
+        "id": "granite-embedding-278m-multilingual",
+        "name": "Granite Embedding 278M Multilingual (watsonx)",
+        "free": true,
+        "free_conditions": "Free Toolbox: foundation models up to 300,000 tokens/month.",
+        "cost": {
+          "input": 0.106,
+          "output": 0.106
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "embedding"
+          ]
+        }
+      },
+      "granite-guardian-3-8b": {
+        "id": "granite-guardian-3-8b",
+        "name": "Granite Guardian 3 8B (watsonx)",
+        "free": true,
+        "free_conditions": "Free Toolbox: foundation models up to 300,000 tokens/month.",
+        "cost": {
+          "input": 0.212,
+          "output": 0.212
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "ibm/granite-4-h-small": {
+        "id": "ibm/granite-4-h-small",
+        "name": "IBM Granite 4 H Small (watsonx)",
+        "free": true,
+        "free_conditions": "Free Toolbox: foundation models up to 300,000 tokens/month.",
+        "cost": {
+          "input": 0.0636,
+          "output": 0.265
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "ibm/granite-8b-code-instruct": {
+        "id": "ibm/granite-8b-code-instruct",
+        "name": "IBM Granite 8B Code Instruct (watsonx)",
+        "free": true,
+        "free_conditions": "Free Toolbox: foundation models up to 300,000 tokens/month.",
+        "cost": {
+          "input": 0.636,
+          "output": 0.636
+        },
         "modalities": {
           "input": [
             "text"
@@ -204828,10 +205378,7 @@
         "reasoning": true,
         "modalities": {
           "input": [
-            "image",
-            "pdf",
-            "text",
-            "video"
+            "text"
           ],
           "output": [
             "text"
@@ -204880,10 +205427,7 @@
         "reasoning": true,
         "modalities": {
           "input": [
-            "image",
-            "pdf",
-            "text",
-            "video"
+            "text"
           ],
           "output": [
             "text"
@@ -205531,7 +206075,7 @@
         "id": "amazon/ergo-1.0",
         "name": "Ergo 1.0",
         "limit": {
-          "context": 1048568,
+          "context": 1048576,
           "output": 131072
         },
         "cost": {
@@ -205559,9 +206103,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.6375,
-          "output": 1.9875,
-          "cache_read": 0.021356
+          "input": 0.85,
+          "output": 2.65,
+          "cache_read": 0.028475
         },
         "tool_call": true,
         "reasoning": true,
@@ -206819,8 +207363,8 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.84347,
-          "output": 1.5381,
+          "input": 0.888188,
+          "output": 1.5082,
           "cache_read": 0.2
         },
         "tool_call": true,
@@ -206842,9 +207386,9 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.66,
-          "output": 1.98,
-          "cache_read": 0.022
+          "input": 1.32,
+          "output": 3.96,
+          "cache_read": 0.044
         },
         "tool_call": true,
         "reasoning": true,
@@ -206990,6 +207534,55 @@
           "input": 0.034,
           "output": 0.46,
           "cache_read": 0.009
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek/deepseek-v4.1-flash-1214-fast": {
+        "id": "deepseek/deepseek-v4.1-flash-1214-fast",
+        "name": "DeepSeek: DeepSeek V4.1 Flash 1214 Fast",
+        "limit": {
+          "context": 1048576,
+          "output": 262144
+        },
+        "cost": {
+          "input": 0.5,
+          "output": 2,
+          "reasoning": 0,
+          "cache_read": 0.01
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek/deepseek-v4.1-flash-1214:tee": {
+        "id": "deepseek/deepseek-v4.1-flash-1214:tee",
+        "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
+        "limit": {
+          "context": 1048576,
+          "output": 384000
+        },
+        "cost": {
+          "input": 0.6,
+          "output": 1.45,
+          "cache_read": 0.01
         },
         "tool_call": true,
         "reasoning": true,
@@ -208050,9 +208643,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.032,
-          "output": 0.117,
-          "cache_read": 0.00864
+          "input": 0.032878,
+          "output": 0.120553,
+          "cache_read": 0.009225
         },
         "tool_call": true,
         "reasoning": true,
@@ -208075,9 +208668,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.032,
-          "output": 0.117,
-          "cache_read": 0.00864
+          "input": 0.04,
+          "output": 0.146,
+          "cache_read": 0.0108
         },
         "tool_call": true,
         "reasoning": true,
@@ -208101,8 +208694,8 @@
         },
         "cost": {
           "input": 0.12,
-          "output": 0.37,
-          "cache_read": 0.0708
+          "output": 0.36,
+          "cache_read": 0.1
         },
         "tool_call": true,
         "reasoning": true,
@@ -209286,9 +209879,9 @@
           "output": 524288
         },
         "cost": {
-          "input": 0.15,
-          "output": 0.6,
-          "cache_read": 0.015
+          "input": 0.09,
+          "output": 0.45,
+          "cache_read": 0.0075
         },
         "tool_call": true,
         "reasoning": true,
@@ -213337,7 +213930,7 @@
         "id": "qwen/qwen3-vl-235b-a22b-instruct",
         "name": "Qwen3 VL 235B A22B Instruct",
         "limit": {
-          "context": 131072,
+          "context": 262144,
           "output": 32768
         },
         "cost": {
@@ -213436,9 +214029,8 @@
           "output": 81920
         },
         "cost": {
-          "input": 0.18,
-          "output": 1.5,
-          "cache_read": 0.045
+          "input": 0.195,
+          "output": 1.56
         },
         "tool_call": true,
         "reasoning": true,
@@ -213461,9 +214053,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.18,
-          "output": 1.5,
-          "cache_read": 0.045
+          "input": 0.225,
+          "output": 1.88,
+          "cache_read": 0.05625
         },
         "tool_call": true,
         "reasoning": true,
@@ -213536,9 +214128,9 @@
           "output": 40960
         },
         "cost": {
-          "input": 0.042,
-          "output": 0.062,
-          "cache_read": 0.038
+          "input": 0.0425,
+          "output": 0.0625,
+          "cache_read": 0.03825
         },
         "status": "deprecated",
         "tool_call": true,
@@ -213689,9 +214281,8 @@
           "output": 81920
         },
         "cost": {
-          "input": 0.249,
-          "output": 2.43,
-          "cache_read": 0.09462
+          "input": 0.256,
+          "output": 2.56
         },
         "tool_call": true,
         "reasoning": true,
@@ -213714,9 +214305,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.249,
-          "output": 2.43,
-          "cache_read": 0.09462
+          "input": 0.31,
+          "output": 3.04,
+          "cache_read": 0.1178
         },
         "tool_call": true,
         "reasoning": true,
@@ -213910,8 +214501,8 @@
         "id": "qwen/qwen3.8-27b",
         "name": "Qwen3.8 27B",
         "limit": {
-          "context": 1000000,
-          "output": 131072
+          "context": 262144,
+          "output": 65536
         },
         "cost": {
           "input": 0.035,
@@ -213939,9 +214530,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.06,
-          "output": 1.25,
-          "cache_read": 0.01632
+          "input": 0.075,
+          "output": 1.56,
+          "cache_read": 0.0204
         },
         "tool_call": true,
         "reasoning": true,
@@ -214090,7 +214681,7 @@
         "id": "qwen/qwen4-35b-a3b",
         "name": "Qwen: Qwen4 35B A3B",
         "limit": {
-          "context": 500000,
+          "context": 1048576,
           "output": 65536
         },
         "cost": {
@@ -214118,9 +214709,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.029,
-          "output": 0.175,
-          "cache_read": 0.00145
+          "input": 0.036,
+          "output": 0.22,
+          "cache_read": 0.0018
         },
         "tool_call": true,
         "reasoning": true,
@@ -215035,9 +215626,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.0241,
-          "output": 0.0965,
-          "cache_read": 0.011399
+          "input": 0.02475,
+          "output": 0.099,
+          "cache_read": 0.01176
         },
         "tool_call": true,
         "reasoning": true,
@@ -215059,9 +215650,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.0241,
-          "output": 0.0965,
-          "cache_read": 0.011399
+          "input": 0.06,
+          "output": 0.24,
+          "cache_read": 0.02838
         },
         "tool_call": true,
         "reasoning": true,
@@ -216350,9 +216941,9 @@
           "output": 943718
         },
         "cost": {
-          "input": 0.3,
-          "output": 1.2,
-          "cache_read": 0.006
+          "input": 0.6,
+          "output": 1.45,
+          "cache_read": 0.01
         },
         "tool_call": true,
         "reasoning": true,
@@ -216374,9 +216965,9 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.66,
-          "output": 1.98,
-          "cache_read": 0.022
+          "input": 1.32,
+          "output": 3.96,
+          "cache_read": 0.044
         },
         "tool_call": true,
         "reasoning": true,
@@ -216792,7 +217383,7 @@
         "name": "Z.ai: GLM Flash Latest",
         "limit": {
           "context": 1048576,
-          "output": 943718
+          "output": 131072
         },
         "cost": {
           "input": 0.15,
@@ -231379,6 +231970,54 @@
           ]
         }
       },
+      "mistral-5-flash": {
+        "id": "mistral-5-flash",
+        "name": "Mistral 5 Flash",
+        "limit": {
+          "context": 1048576,
+          "output": 262144
+        },
+        "cost": {
+          "input": 0.21,
+          "output": 0.6,
+          "cache_read": 0.025
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "mistral-5-nano": {
+        "id": "mistral-5-nano",
+        "name": "Mistral 5 Nano",
+        "limit": {
+          "context": 1048576,
+          "output": 262144
+        },
+        "cost": {
+          "input": 0.105,
+          "output": 0.3,
+          "cache_read": 0.0125
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "mistral-large-2512": {
         "id": "mistral-large-2512",
         "name": "Mistral Large 3",
@@ -231466,6 +232105,28 @@
           "input": [
             "text",
             "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "mistral-nemo": {
+        "id": "mistral-nemo",
+        "name": "Mistral Nemo",
+        "limit": {
+          "context": 131072,
+          "output": 128000
+        },
+        "cost": {
+          "input": 0.029,
+          "output": 0.03
+        },
+        "tool_call": true,
+        "reasoning": false,
+        "modalities": {
+          "input": [
+            "text"
           ],
           "output": [
             "text"
@@ -237971,6 +238632,28 @@
           ]
         }
       },
+      "deepinfra/mistral-nemo": {
+        "id": "deepinfra/mistral-nemo",
+        "name": "Mistral Nemo (DeepInfra)",
+        "limit": {
+          "context": 131072,
+          "output": 131072
+        },
+        "cost": {
+          "input": 0.029,
+          "output": 0.03
+        },
+        "tool_call": true,
+        "reasoning": false,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "deepinfra/muse-glimmer-30b": {
         "id": "deepinfra/muse-glimmer-30b",
         "name": "Muse Glimmer 30B (DeepInfra)",
@@ -240662,6 +241345,54 @@
           ]
         }
       },
+      "mistral/mistral-5-flash": {
+        "id": "mistral/mistral-5-flash",
+        "name": "Mistral 5 Flash (Mistral AI)",
+        "limit": {
+          "context": 1048576,
+          "output": 262144
+        },
+        "cost": {
+          "input": 0.21,
+          "output": 0.6,
+          "cache_read": 0.025
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "mistral/mistral-5-nano": {
+        "id": "mistral/mistral-5-nano",
+        "name": "Mistral 5 Nano (Mistral AI)",
+        "limit": {
+          "context": 1048576,
+          "output": 262144
+        },
+        "cost": {
+          "input": 0.105,
+          "output": 0.3,
+          "cache_read": 0.0125
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "mistral/mistral-large-2512": {
         "id": "mistral/mistral-large-2512",
         "name": "Mistral Large 3 (Mistral AI)",
@@ -242717,6 +243448,54 @@
           ]
         }
       },
+      "reka-ai/deepseek-v4.1-flash-1214": {
+        "id": "reka-ai/deepseek-v4.1-flash-1214",
+        "name": "DeepSeek V4.1 Flash 1214 (reka-ai)",
+        "limit": {
+          "context": 1048576,
+          "output": 393216
+        },
+        "cost": {
+          "input": 0.15,
+          "output": 0.6,
+          "cache_read": 0.003
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "reka-ai/deepseek-v4.1-flash-latest": {
+        "id": "reka-ai/deepseek-v4.1-flash-latest",
+        "name": "DeepSeek V4.1 Flash Latest (reka-ai)",
+        "limit": {
+          "context": 1048576,
+          "output": 393216
+        },
+        "cost": {
+          "input": 0.15,
+          "output": 0.6,
+          "cache_read": 0.003
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "reka-ai/ergo-1.0": {
         "id": "reka-ai/ergo-1.0",
         "name": "Ergo 1.0 (reka-ai)",
@@ -243265,30 +244044,6 @@
             "text",
             "image",
             "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "sciforium/deepseek-v4.1-flash-1017": {
-        "id": "sciforium/deepseek-v4.1-flash-1017",
-        "name": "DeepSeek V4.1 Flash 1017 (sciforium)",
-        "limit": {
-          "context": 1048576,
-          "output": 393216
-        },
-        "cost": {
-          "input": 0.2,
-          "output": 0.8,
-          "cache_read": 0.004
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image"
           ],
           "output": [
             "text"
@@ -281788,6 +282543,123 @@
       }
     }
   },
+  "naija-speech": {
+    "id": "naija-speech",
+    "name": "Naija Speech API",
+    "api": "https://asr.naijallm.com/v1",
+    "api_key_url": "https://asr.naijallm.com/",
+    "doc": "https://asr.naijallm.com/",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "naija-translate": {
+        "id": "naija-translate",
+        "name": "Naija Translate",
+        "free": true,
+        "free_conditions": "Free for non-commercial use with daily limits; commercial use by email arrangement.",
+        "type": "translation",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "naija-tts": {
+        "id": "naija-tts",
+        "name": "Naija TTS",
+        "free": true,
+        "free_conditions": "Free for non-commercial use with daily limits; commercial use by email arrangement.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "ncair-asr": {
+        "id": "ncair-asr",
+        "name": "NCAIR ASR (Naija Speech)",
+        "free": true,
+        "free_conditions": "Free for non-commercial use with daily limits; commercial use by email arrangement.",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "ncair-asr-english": {
+        "id": "ncair-asr-english",
+        "name": "NCAIR ASR Nigerian English",
+        "free": true,
+        "free_conditions": "Free for non-commercial use with daily limits; commercial use by email arrangement.",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "ncair-asr-hausa": {
+        "id": "ncair-asr-hausa",
+        "name": "NCAIR ASR Hausa",
+        "free": true,
+        "free_conditions": "Free for non-commercial use with daily limits; commercial use by email arrangement.",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "ncair-asr-igbo": {
+        "id": "ncair-asr-igbo",
+        "name": "NCAIR ASR Igbo",
+        "free": true,
+        "free_conditions": "Free for non-commercial use with daily limits; commercial use by email arrangement.",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "ncair-asr-yoruba": {
+        "id": "ncair-asr-yoruba",
+        "name": "NCAIR ASR Yoruba",
+        "free": true,
+        "free_conditions": "Free for non-commercial use with daily limits; commercial use by email arrangement.",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "nan": {
     "id": "nan",
     "name": "NaN",
@@ -284924,34 +285796,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 2.6,
-          "output": 12.5,
-          "cache_read": 0.6
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "astorias/kimi-k3.1-pro-uncensored:non-zdr": {
-        "id": "astorias/kimi-k3.1-pro-uncensored:non-zdr",
-        "name": "Kimi K3.1 Pro Uncensored (Astorias, Non-ZDR)",
-        "limit": {
-          "context": 1048576,
-          "input": 1048576,
-          "output": 131072
-        },
-        "cost": {
-          "input": 1.8,
-          "output": 12,
-          "cache_read": 0.3
+          "input": 2,
+          "output": 10,
+          "cache_read": 0.4
         },
         "tool_call": true,
         "reasoning": true,
@@ -293314,9 +294161,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.18,
-          "output": 1.5,
-          "cache_read": 0.045
+          "input": 0.225,
+          "output": 1.88,
+          "cache_read": 0.05625
         },
         "tool_call": true,
         "reasoning": true,
@@ -293340,9 +294187,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.18,
-          "output": 1.5,
-          "cache_read": 0.045
+          "input": 0.225,
+          "output": 1.88,
+          "cache_read": 0.05625
         },
         "tool_call": true,
         "reasoning": true,
@@ -294734,30 +295581,6 @@
           ]
         }
       },
-      "ricursiveai/ripple-65b-preview": {
-        "id": "ricursiveai/ripple-65b-preview",
-        "name": "Ripple 65B Preview",
-        "limit": {
-          "context": 16384,
-          "input": 16384,
-          "output": 16384
-        },
-        "cost": {
-          "input": 0.2,
-          "output": 0.6,
-          "cache_read": 0.05
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
       "routerhub/gemma-4-26b-uncensored": {
         "id": "routerhub/gemma-4-26b-uncensored",
         "name": "Gemma 4 26B Uncensored (RouterHub)",
@@ -294848,82 +295671,6 @@
         "modalities": {
           "input": [
             "text"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "sakana/fugu-max": {
-        "id": "sakana/fugu-max",
-        "name": "Fugu Max",
-        "limit": {
-          "context": 1000000,
-          "input": 1000000,
-          "output": 128000
-        },
-        "cost": {
-          "input": 2,
-          "output": 6,
-          "cache_read": 0.25
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "pdf"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "sakana/fugu-ultra": {
-        "id": "sakana/fugu-ultra",
-        "name": "Fugu Ultra",
-        "limit": {
-          "context": 1000000,
-          "input": 1000000,
-          "output": 16384
-        },
-        "cost": {
-          "input": 5,
-          "output": 30,
-          "cache_read": 0.5
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "sakana/fugu-ultra-v1.1": {
-        "id": "sakana/fugu-ultra-v1.1",
-        "name": "Fugu Ultra v1.1",
-        "limit": {
-          "context": 1000000,
-          "input": 1000000,
-          "output": 16384
-        },
-        "cost": {
-          "input": 5,
-          "output": 30,
-          "cache_read": 0.5
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image"
           ],
           "output": [
             "text"
@@ -304518,6 +305265,216 @@
         "free_conditions": "Free tier with credits to test models; no credit card required (amount not published).",
         "limit": {
           "context": 128000
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "nexus-hub": {
+    "id": "nexus-hub",
+    "name": "Nexus Hub",
+    "api": "https://api.nexus-hub.tech/v1",
+    "api_key_url": "https://docs.nexus-hub.tech/api-reference/",
+    "doc": "https://docs.nexus-hub.tech/api-reference/",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "claude-fable-5-2": {
+        "id": "claude-fable-5-2",
+        "name": "claude-fable-5-2 (Nexus Hub)",
+        "free": true,
+        "free_conditions": "Conditional free trial key via Telegram bot when offered (subscribe to news channel; revoked on unsubscribe); not a permanent free tier. Prices shown are USD conversions of RUB billing and float with exchange rate.",
+        "cost": {
+          "input": 2.909994,
+          "output": 14.549968
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-haiku-5-5": {
+        "id": "claude-haiku-5-5",
+        "name": "claude-haiku-5-5 (Nexus Hub)",
+        "free": true,
+        "free_conditions": "Conditional free trial key via Telegram bot when offered (subscribe to news channel; revoked on unsubscribe); not a permanent free tier. Prices shown are USD conversions of RUB billing and float with exchange rate.",
+        "cost": {
+          "input": 0.064191,
+          "output": 0.320955
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-opus-5-5": {
+        "id": "claude-opus-5-5",
+        "name": "claude-opus-5-5 (Nexus Hub)",
+        "free": true,
+        "free_conditions": "Conditional free trial key via Telegram bot when offered (subscribe to news channel; revoked on unsubscribe); not a permanent free tier. Prices shown are USD conversions of RUB billing and float with exchange rate.",
+        "cost": {
+          "input": 0.513528,
+          "output": 2.567641
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-sonnet-5": {
+        "id": "claude-sonnet-5",
+        "name": "claude-sonnet-5 (Nexus Hub)",
+        "free": true,
+        "free_conditions": "Conditional free trial key via Telegram bot when offered (subscribe to news channel; revoked on unsubscribe); not a permanent free tier. Prices shown are USD conversions of RUB billing and float with exchange rate.",
+        "cost": {
+          "input": 0.256764,
+          "output": 1.283821
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-3.8-flash": {
+        "id": "gemini-3.8-flash",
+        "name": "gemini-3.8-flash (Nexus Hub)",
+        "free": true,
+        "free_conditions": "Conditional free trial key via Telegram bot when offered (subscribe to news channel; revoked on unsubscribe); not a permanent free tier. Prices shown are USD conversions of RUB billing and float with exchange rate.",
+        "cost": {
+          "input": 0.112334,
+          "output": 0.562741
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-4-argon": {
+        "id": "gemini-4-argon",
+        "name": "gemini-4-argon (Nexus Hub)",
+        "free": true,
+        "free_conditions": "Conditional free trial key via Telegram bot when offered (subscribe to news channel; revoked on unsubscribe); not a permanent free tier. Prices shown are USD conversions of RUB billing and float with exchange rate.",
+        "cost": {
+          "input": 0.299558,
+          "output": 1.497791
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.6-sol": {
+        "id": "gpt-5.6-sol",
+        "name": "gpt-5.6-sol (Nexus Hub)",
+        "free": true,
+        "free_conditions": "Conditional free trial key via Telegram bot when offered (subscribe to news channel; revoked on unsubscribe); not a permanent free tier. Prices shown are USD conversions of RUB billing and float with exchange rate.",
+        "cost": {
+          "input": 0.342352,
+          "output": 1.711761
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.6-terra": {
+        "id": "gpt-5.6-terra",
+        "name": "gpt-5.6-terra (Nexus Hub)",
+        "free": true,
+        "free_conditions": "Conditional free trial key via Telegram bot when offered (subscribe to news channel; revoked on unsubscribe); not a permanent free tier. Prices shown are USD conversions of RUB billing and float with exchange rate.",
+        "cost": {
+          "input": 0.171176,
+          "output": 1.027057
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6-astra": {
+        "id": "gpt-6-astra",
+        "name": "gpt-6-astra (Nexus Hub)",
+        "free": true,
+        "free_conditions": "Conditional free trial key via Telegram bot when offered (subscribe to news channel; revoked on unsubscribe); not a permanent free tier. Prices shown are USD conversions of RUB billing and float with exchange rate.",
+        "cost": {
+          "input": 0.85588,
+          "output": 4.279402
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6-sol": {
+        "id": "gpt-6-sol",
+        "name": "gpt-6-sol (Nexus Hub)",
+        "free": true,
+        "free_conditions": "Conditional free trial key via Telegram bot when offered (subscribe to news channel; revoked on unsubscribe); not a permanent free tier. Prices shown are USD conversions of RUB billing and float with exchange rate.",
+        "cost": {
+          "input": 0.171176,
+          "output": 0.85588
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "grok-4.6": {
+        "id": "grok-4.6",
+        "name": "grok-4.6 (Nexus Hub)",
+        "free": true,
+        "free_conditions": "Conditional free trial key via Telegram bot when offered (subscribe to news channel; revoked on unsubscribe); not a permanent free tier. Prices shown are USD conversions of RUB billing and float with exchange rate.",
+        "cost": {
+          "input": 0.128382,
+          "output": 0.385146
         },
         "modalities": {
           "input": [
@@ -328197,9 +329154,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 1,
-          "output": 3,
-          "cache_read": 0.03
+          "input": 0.78,
+          "output": 2.34,
+          "cache_read": 0.02574
         },
         "tool_call": true,
         "reasoning": true,
@@ -328220,9 +329177,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.6375,
-          "output": 1.9875,
-          "cache_read": 0.021356
+          "input": 0.85,
+          "output": 2.65,
+          "cache_read": 0.028475
         },
         "tool_call": true,
         "reasoning": true,
@@ -329696,6 +330653,30 @@
           ]
         }
       },
+      "deepseek/deepseek-v4.1-flash-1214:tee": {
+        "id": "deepseek/deepseek-v4.1-flash-1214:tee",
+        "name": "DeepSeek V4.1 Flash 1214 (TEE)",
+        "limit": {
+          "context": 1048576,
+          "output": 384000
+        },
+        "cost": {
+          "input": 0.6,
+          "output": 1.45,
+          "cache_read": 0.01
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "elorian/glimpse": {
         "id": "elorian/glimpse",
         "name": "Glimpse",
@@ -330689,9 +331670,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.0765,
-          "output": 0.2295,
-          "cache_read": 0.03825
+          "input": 0.032878,
+          "output": 0.120553,
+          "cache_read": 0.009225
         },
         "tool_call": true,
         "reasoning": true,
@@ -330738,9 +331719,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.032,
-          "output": 0.117,
-          "cache_read": 0.00864
+          "input": 0.04,
+          "output": 0.146,
+          "cache_read": 0.0108
         },
         "tool_call": true,
         "reasoning": true,
@@ -330811,9 +331792,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.096,
-          "output": 0.296,
-          "cache_read": 0.05664
+          "input": 0.12,
+          "output": 0.37,
+          "cache_read": 0.0708
         },
         "tool_call": true,
         "reasoning": true,
@@ -335853,9 +336834,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.18,
-          "output": 1.5,
-          "cache_read": 0.045
+          "input": 0.225,
+          "output": 1.88,
+          "cache_read": 0.05625
         },
         "tool_call": true,
         "reasoning": true,
@@ -336081,9 +337062,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.249,
-          "output": 2.43,
-          "cache_read": 0.09462
+          "input": 0.31,
+          "output": 3.04,
+          "cache_read": 0.1178
         },
         "tool_call": true,
         "reasoning": true,
@@ -336349,12 +337330,12 @@
         "name": "Qwen3.8 27B",
         "limit": {
           "context": 1024000,
-          "output": 131072
+          "output": 65536
         },
         "cost": {
-          "input": 0.45,
-          "output": 3,
-          "cache_read": 0.1
+          "input": 0.04,
+          "output": 1.35,
+          "cache_read": 0.018
         },
         "tool_call": true,
         "reasoning": true,
@@ -336377,9 +337358,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.06,
-          "output": 1.25,
-          "cache_read": 0.01632
+          "input": 0.075,
+          "output": 1.56,
+          "cache_read": 0.0204
         },
         "tool_call": true,
         "reasoning": true,
@@ -336505,8 +337486,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.02,
-          "output": 0.15
+          "input": 0.06,
+          "output": 0.36,
+          "cache_read": 0.003
         },
         "tool_call": true,
         "reasoning": true,
@@ -336529,9 +337511,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.029,
-          "output": 0.175,
-          "cache_read": 0.00145
+          "input": 0.036,
+          "output": 0.22,
+          "cache_read": 0.0018
         },
         "tool_call": true,
         "reasoning": true,
@@ -337376,9 +338358,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.06,
-          "output": 0.24,
-          "cache_read": 0.012
+          "input": 0.02475,
+          "output": 0.099,
+          "cache_read": 0.01176
         },
         "tool_call": true,
         "reasoning": true,
@@ -337400,9 +338382,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.0241,
-          "output": 0.0965,
-          "cache_read": 0.011399
+          "input": 0.06,
+          "output": 0.24,
+          "cache_read": 0.02838
         },
         "tool_call": true,
         "reasoning": true,
@@ -338379,9 +339361,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.042,
-          "output": 0.184,
-          "cache_read": 0.041
+          "input": 0.074,
+          "output": 0.24,
+          "cache_read": 0.02
         },
         "tool_call": true,
         "reasoning": true,
@@ -338714,9 +339696,9 @@
           "output": 943718
         },
         "cost": {
-          "input": 0.3,
-          "output": 1.2,
-          "cache_read": 0.006
+          "input": 0.6,
+          "output": 1.45,
+          "cache_read": 0.01
         },
         "tool_call": true,
         "reasoning": true,
@@ -339389,12 +340371,12 @@
         "name": "GLM Flash Latest",
         "limit": {
           "context": 1048576,
-          "output": 943718
+          "output": 131072
         },
         "cost": {
-          "input": 0.042,
-          "output": 0.184,
-          "cache_read": 0.041
+          "input": 0.074,
+          "output": 0.24,
+          "cache_read": 0.02
         },
         "tool_call": true,
         "reasoning": true,
@@ -341578,6 +342560,234 @@
           "context": 262144
         },
         "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "oracle-oci-generative-ai": {
+    "id": "oracle-oci-generative-ai",
+    "name": "Oracle OCI Generative AI",
+    "api": "https://inference.generativeai.us-chicago-1.oci.oraclecloud.com/openai/v1",
+    "api_key_url": "https://docs.oracle.com/en-us/iaas/Content/generative-ai/oci-openai.htm",
+    "doc": "https://docs.oracle.com/en-us/iaas/Content/generative-ai/oci-openai.htm",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "cohere.command-a-03-2025": {
+        "id": "cohere.command-a-03-2025",
+        "name": "cohere.command-a-03-2025 (OCI)",
+        "free": true,
+        "free_conditions": "OCI Free Trial: US$300 credits for 30 days (card verification in most regions); no Always Free tier for Generative AI.",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "cohere.command-a-reasoning": {
+        "id": "cohere.command-a-reasoning",
+        "name": "cohere.command-a-reasoning (OCI)",
+        "free": true,
+        "free_conditions": "OCI Free Trial: US$300 credits for 30 days (card verification in most regions); no Always Free tier for Generative AI.",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "cohere.command-a-vision": {
+        "id": "cohere.command-a-vision",
+        "name": "cohere.command-a-vision (OCI)",
+        "free": true,
+        "free_conditions": "OCI Free Trial: US$300 credits for 30 days (card verification in most regions); no Always Free tier for Generative AI.",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "cohere.embed-v4.0": {
+        "id": "cohere.embed-v4.0",
+        "name": "cohere.embed-v4.0 (OCI)",
+        "free": true,
+        "free_conditions": "OCI Free Trial: US$300 credits for 30 days (card verification in most regions); no Always Free tier for Generative AI.",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "embedding"
+          ]
+        }
+      },
+      "cohere.rerank-4.0-fast": {
+        "id": "cohere.rerank-4.0-fast",
+        "name": "cohere.rerank-4.0-fast (OCI)",
+        "free": true,
+        "free_conditions": "OCI Free Trial: US$300 credits for 30 days (card verification in most regions); no Always Free tier for Generative AI.",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "cohere.rerank-4.0-pro": {
+        "id": "cohere.rerank-4.0-pro",
+        "name": "cohere.rerank-4.0-pro (OCI)",
+        "free": true,
+        "free_conditions": "OCI Free Trial: US$300 credits for 30 days (card verification in most regions); no Always Free tier for Generative AI.",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "google.gemini-2.5-flash": {
+        "id": "google.gemini-2.5-flash",
+        "name": "google.gemini-2.5-flash (OCI)",
+        "free": true,
+        "free_conditions": "OCI Free Trial: US$300 credits for 30 days (card verification in most regions); no Always Free tier for Generative AI.",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "google.gemini-2.5-flash-lite": {
+        "id": "google.gemini-2.5-flash-lite",
+        "name": "google.gemini-2.5-flash-lite (OCI)",
+        "free": true,
+        "free_conditions": "OCI Free Trial: US$300 credits for 30 days (card verification in most regions); no Always Free tier for Generative AI.",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "google.gemini-2.5-pro": {
+        "id": "google.gemini-2.5-pro",
+        "name": "google.gemini-2.5-pro (OCI)",
+        "free": true,
+        "free_conditions": "OCI Free Trial: US$300 credits for 30 days (card verification in most regions); no Always Free tier for Generative AI.",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "meta.llama-3.3-70b-instruct": {
+        "id": "meta.llama-3.3-70b-instruct",
+        "name": "meta.llama-3.3-70b-instruct (OCI)",
+        "free": true,
+        "free_conditions": "OCI Free Trial: US$300 credits for 30 days (card verification in most regions); no Always Free tier for Generative AI.",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "meta.llama-4-maverick-17b-128e-instruct-fp8": {
+        "id": "meta.llama-4-maverick-17b-128e-instruct-fp8",
+        "name": "meta.llama-4-maverick-17b-128e-instruct-fp8 (OCI)",
+        "free": true,
+        "free_conditions": "OCI Free Trial: US$300 credits for 30 days (card verification in most regions); no Always Free tier for Generative AI.",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "meta.llama-4-scout-17b-16e-instruct": {
+        "id": "meta.llama-4-scout-17b-16e-instruct",
+        "name": "meta.llama-4-scout-17b-16e-instruct (OCI)",
+        "free": true,
+        "free_conditions": "OCI Free Trial: US$300 credits for 30 days (card verification in most regions); no Always Free tier for Generative AI.",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai.gpt-oss-120b": {
+        "id": "openai.gpt-oss-120b",
+        "name": "openai.gpt-oss-120b (OCI)",
+        "free": true,
+        "free_conditions": "OCI Free Trial: US$300 credits for 30 days (card verification in most regions); no Always Free tier for Generative AI.",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai.gpt-oss-20b": {
+        "id": "openai.gpt-oss-20b",
+        "name": "openai.gpt-oss-20b (OCI)",
+        "free": true,
+        "free_conditions": "OCI Free Trial: US$300 credits for 30 days (card verification in most regions); no Always Free tier for Generative AI.",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "xai.grok-4.3": {
+        "id": "xai.grok-4.3",
+        "name": "xai.grok-4.3 (OCI)",
+        "free": true,
+        "free_conditions": "OCI Free Trial: US$300 credits for 30 days (card verification in most regions); no Always Free tier for Generative AI.",
         "modalities": {
           "input": [
             "text"
@@ -396949,10 +398159,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 5.15,
-          "output": 25.75,
-          "cache_read": 0.515,
-          "cache_write": 6.4375
+          "input": 8.755,
+          "output": 43.775,
+          "cache_read": 0.8755,
+          "cache_write": 10.94375
         },
         "tool_call": true,
         "reasoning": true,
@@ -396975,10 +398185,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 9.785,
-          "output": 48.925,
-          "cache_read": 0.244625,
-          "cache_write": 12.23125
+          "input": 7.725,
+          "output": 38.625,
+          "cache_read": 0.193125,
+          "cache_write": 9.65625
         },
         "tool_call": true,
         "reasoning": true,
@@ -397001,10 +398211,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 7.828,
-          "output": 39.14,
-          "cache_read": 0.1957,
-          "cache_write": 9.785
+          "input": 7.004,
+          "output": 35.02,
+          "cache_read": 0.1751,
+          "cache_write": 8.755
         },
         "tool_call": true,
         "reasoning": true,
@@ -397027,10 +398237,10 @@
           "output": 64000
         },
         "cost": {
-          "input": 0.6695,
-          "output": 3.3475,
-          "cache_read": 0.06695,
-          "cache_write": 0.836875
+          "input": 0.7725,
+          "output": 3.8625,
+          "cache_read": 0.07725,
+          "cache_write": 0.965625
         },
         "tool_call": true,
         "reasoning": true,
@@ -397053,16 +398263,16 @@
           "output": 128000
         },
         "cost": {
-          "input": 0.09785,
-          "output": 0.48925,
-          "cache_read": 0.009785,
-          "cache_write": 0.1223125,
+          "input": 0.0515,
+          "output": 0.2575,
+          "cache_read": 0.00515,
+          "cache_write": 0.064375,
           "tiers": [
             {
-              "input": 0.48925,
-              "output": 2.44625,
-              "cache_read": 0.048925,
-              "cache_write": 0.6115625,
+              "input": 0.2575,
+              "output": 1.2875,
+              "cache_read": 0.02575,
+              "cache_write": 0.321875,
               "tier": {
                 "type": "context",
                 "size": 100000
@@ -397091,10 +398301,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 3.3475,
-          "output": 16.7375,
-          "cache_read": 0.33475,
-          "cache_write": 4.184375
+          "input": 4.3775,
+          "output": 21.8875,
+          "cache_read": 0.43775,
+          "cache_write": 5.471875
         },
         "tool_call": true,
         "reasoning": true,
@@ -397117,10 +398327,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 3.3475,
-          "output": 16.7375,
-          "cache_read": 0.33475,
-          "cache_write": 4.184375
+          "input": 4.3775,
+          "output": 21.8875,
+          "cache_read": 0.43775,
+          "cache_write": 5.471875
         },
         "tool_call": true,
         "reasoning": true,
@@ -397143,10 +398353,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 3.3475,
-          "output": 16.7375,
-          "cache_read": 0.33475,
-          "cache_write": 4.184375
+          "input": 4.3775,
+          "output": 21.8875,
+          "cache_read": 0.43775,
+          "cache_write": 5.471875
         },
         "tool_call": true,
         "reasoning": true,
@@ -397169,10 +398379,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 2.678,
-          "output": 13.39,
-          "cache_read": 0.1339,
-          "cache_write": 3.3475
+          "input": 3.502,
+          "output": 17.51,
+          "cache_read": 0.1751,
+          "cache_write": 4.3775
         },
         "tool_call": true,
         "reasoning": true,
@@ -397195,10 +398405,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 2.9355,
-          "output": 14.6775,
-          "cache_read": 0.29355,
-          "cache_write": 3.669375
+          "input": 2.3175,
+          "output": 11.5875,
+          "cache_read": 0.23175,
+          "cache_write": 2.896875
         },
         "tool_call": true,
         "reasoning": true,
@@ -397221,10 +398431,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 1.339,
-          "output": 6.695,
-          "cache_read": 0.1339,
-          "cache_write": 1.67375
+          "input": 1.545,
+          "output": 7.725,
+          "cache_read": 0.1545,
+          "cache_write": 1.93125
         },
         "tool_call": true,
         "reasoning": true,
@@ -397247,10 +398457,10 @@
           "output": 128000
         },
         "cost": {
-          "input": 1.957,
-          "output": 9.785,
-          "cache_read": 0.09785,
-          "cache_write": 2.44625
+          "input": 1.751,
+          "output": 8.755,
+          "cache_read": 0.08755,
+          "cache_write": 2.18875
         },
         "tool_call": true,
         "reasoning": true,
@@ -431743,7 +432953,7 @@
   },
   "snowflake-cortex": {
     "id": "snowflake-cortex",
-    "name": "Snowflake Cortex",
+    "name": "Snowflake Cortex AI",
     "npm": "@ai-sdk/openai-compatible",
     "api": null,
     "api_key_url": "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-rest-api",
@@ -431754,6 +432964,10 @@
         "base_url": null,
         "auth_required": true
       }
+    ],
+    "sources": [
+      "models-dev",
+      "overlay"
     ],
     "models": {
       "claude-fable-5": {
@@ -431784,7 +432998,9 @@
       },
       "claude-haiku-4-5": {
         "id": "claude-haiku-4-5",
-        "name": "Claude Haiku 4.5 (latest)",
+        "name": "claude-haiku-4-5 (Snowflake Cortex)",
+        "free": true,
+        "free_conditions": "30-day trial with $400 credits; AI features require adding a payment method to enable (trial continues).",
         "limit": {
           "context": 200000,
           "output": 64000
@@ -431799,8 +433015,7 @@
         "reasoning": true,
         "modalities": {
           "input": [
-            "text",
-            "image"
+            "text"
           ],
           "output": [
             "text"
@@ -431934,7 +433149,9 @@
       },
       "claude-sonnet-4-5": {
         "id": "claude-sonnet-4-5",
-        "name": "Claude Sonnet 4.5 (latest)",
+        "name": "claude-sonnet-4-5 (Snowflake Cortex)",
+        "free": true,
+        "free_conditions": "30-day trial with $400 credits; AI features require adding a payment method to enable (trial continues).",
         "limit": {
           "context": 200000,
           "output": 64000
@@ -431949,8 +433166,7 @@
         "reasoning": true,
         "modalities": {
           "input": [
-            "text",
-            "image"
+            "text"
           ],
           "output": [
             "text"
@@ -432048,9 +433264,81 @@
           ]
         }
       },
+      "gemma-4-31b": {
+        "id": "gemma-4-31b",
+        "name": "gemma-4-31b (Snowflake Cortex)",
+        "free": true,
+        "free_conditions": "30-day trial with $400 credits; AI features require adding a payment method to enable (trial continues).",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "llama3.1-8b": {
+        "id": "llama3.1-8b",
+        "name": "llama3.1-8b (Snowflake Cortex)",
+        "free": true,
+        "free_conditions": "30-day trial with $400 credits; AI features require adding a payment method to enable (trial continues).",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "llama3.3-70b": {
+        "id": "llama3.3-70b",
+        "name": "llama3.3-70b (Snowflake Cortex)",
+        "free": true,
+        "free_conditions": "30-day trial with $400 credits; AI features require adding a payment method to enable (trial continues).",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "llama4-maverick": {
+        "id": "llama4-maverick",
+        "name": "llama4-maverick (Snowflake Cortex)",
+        "free": true,
+        "free_conditions": "30-day trial with $400 credits; AI features require adding a payment method to enable (trial continues).",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "mistral-7b": {
+        "id": "mistral-7b",
+        "name": "mistral-7b (Snowflake Cortex)",
+        "free": true,
+        "free_conditions": "30-day trial with $400 credits; AI features require adding a payment method to enable (trial continues).",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "mistral-large2": {
         "id": "mistral-large2",
-        "name": "Mistral Large 2407",
+        "name": "mistral-large2 (Snowflake Cortex)",
+        "free": true,
+        "free_conditions": "30-day trial with $400 credits; AI features require adding a payment method to enable (trial continues).",
         "limit": {
           "context": 128000,
           "output": 8192
@@ -432072,7 +433360,9 @@
       },
       "openai-gpt-4.1": {
         "id": "openai-gpt-4.1",
-        "name": "GPT-4.1",
+        "name": "openai-gpt-4.1 (Snowflake Cortex)",
+        "free": true,
+        "free_conditions": "30-day trial with $400 credits; AI features require adding a payment method to enable (trial continues).",
         "limit": {
           "context": 128000,
           "output": 32000
@@ -432086,8 +433376,7 @@
         "reasoning": false,
         "modalities": {
           "input": [
-            "text",
-            "image"
+            "text"
           ],
           "output": [
             "text"
@@ -473317,9 +474606,9 @@
           "output": 262144
         },
         "cost": {
-          "input": 0.3,
-          "output": 1.2,
-          "cache_read": 0.007
+          "input": 0.25,
+          "output": 1,
+          "cache_read": 0.005
         },
         "tool_call": true,
         "reasoning": true,
@@ -473328,6 +474617,30 @@
             "text",
             "image",
             "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek/deepseek-v4.1-flash-1214-fast": {
+        "id": "deepseek/deepseek-v4.1-flash-1214-fast",
+        "name": "DeepSeek V4.1 Flash 1214 Fast",
+        "limit": {
+          "context": 1048576,
+          "output": 262144
+        },
+        "cost": {
+          "input": 0.5,
+          "output": 2,
+          "cache_read": 0.01
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
           ],
           "output": [
             "text"

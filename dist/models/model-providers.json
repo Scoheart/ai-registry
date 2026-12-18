@@ -57745,6 +57745,19 @@
             "text"
           ]
         }
+      },
+      "2.5_full": {
+        "id": "2.5_full",
+        "name": "2.5_full (asticaVision)",
+        "type": "ocr",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       }
     }
   },
@@ -58886,6 +58899,63 @@
       "overlay"
     ],
     "models": {}
+  },
+  "audd": {
+    "id": "audd",
+    "name": "AudD",
+    "api": "https://api.audd.io",
+    "api_key_url": "https://audd.io/pricing/",
+    "doc": "https://audd.io/pricing/",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "music-recognition": {
+        "id": "music-recognition",
+        "name": "music-recognition (AudD)",
+        "free": true,
+        "free_conditions": "300 free requests/14 days for new accounts, no card where available.",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "music-recognition-enterprise": {
+        "id": "music-recognition-enterprise",
+        "name": "music-recognition-enterprise (AudD)",
+        "free": true,
+        "free_conditions": "300 free requests/14 days for new accounts, no card where available.",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "stream-monitoring": {
+        "id": "stream-monitoring",
+        "name": "stream-monitoring (AudD)",
+        "free": true,
+        "free_conditions": "300 free requests/14 days for new accounts, no card where available.",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   },
   "audexum": {
     "id": "audexum",
@@ -117877,6 +117947,36 @@
         "name": "creative-upscale",
         "type": "image"
       },
+      "deblur": {
+        "id": "deblur",
+        "name": "deblur (Deep-Image.ai)",
+        "free": true,
+        "free_conditions": "10 free credits for new accounts.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "denoise": {
+        "id": "denoise",
+        "name": "denoise (Deep-Image.ai)",
+        "free": true,
+        "free_conditions": "10 free credits for new accounts.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
       "image-editor": {
         "id": "image-editor",
         "name": "image-editor",
@@ -117887,6 +117987,36 @@
         "name": "image-replace",
         "type": "image"
       },
+      "light-color": {
+        "id": "light-color",
+        "name": "light-color (Deep-Image.ai)",
+        "free": true,
+        "free_conditions": "10 free credits for new accounts.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "remove-background": {
+        "id": "remove-background",
+        "name": "remove-background (Deep-Image.ai)",
+        "free": true,
+        "free_conditions": "10 free credits for new accounts.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
       "text2img": {
         "id": "text2img",
         "name": "text2img",
@@ -117896,6 +118026,21 @@
         "id": "torch-srgan",
         "name": "torch-srgan",
         "type": "image"
+      },
+      "upscale": {
+        "id": "upscale",
+        "name": "upscale (Deep-Image.ai)",
+        "free": true,
+        "free_conditions": "10 free credits for new accounts.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
       },
       "waifu2x": {
         "id": "waifu2x",
@@ -117942,9 +118087,609 @@
       "overlay"
     ],
     "models": {
+      "aura-2-amalthea-en": {
+        "id": "aura-2-amalthea-en",
+        "name": "aura-2-amalthea-en (Deepgram)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "aura-2-andromeda-en": {
+        "id": "aura-2-andromeda-en",
+        "name": "aura-2-andromeda-en (Deepgram)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "aura-2-apollo-en": {
+        "id": "aura-2-apollo-en",
+        "name": "aura-2-apollo-en (Deepgram)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "aura-2-arcas-en": {
+        "id": "aura-2-arcas-en",
+        "name": "aura-2-arcas-en (Deepgram)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "aura-2-aries-en": {
+        "id": "aura-2-aries-en",
+        "name": "aura-2-aries-en (Deepgram)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "aura-2-asteria-en": {
+        "id": "aura-2-asteria-en",
+        "name": "aura-2-asteria-en (Deepgram)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "aura-2-athena-en": {
+        "id": "aura-2-athena-en",
+        "name": "aura-2-athena-en (Deepgram)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "aura-2-atlas-en": {
+        "id": "aura-2-atlas-en",
+        "name": "aura-2-atlas-en (Deepgram)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "aura-2-aurora-en": {
+        "id": "aura-2-aurora-en",
+        "name": "aura-2-aurora-en (Deepgram)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "aura-2-callista-en": {
+        "id": "aura-2-callista-en",
+        "name": "aura-2-callista-en (Deepgram)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "aura-2-cora-en": {
+        "id": "aura-2-cora-en",
+        "name": "aura-2-cora-en (Deepgram)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "aura-2-cordelia-en": {
+        "id": "aura-2-cordelia-en",
+        "name": "aura-2-cordelia-en (Deepgram)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "aura-2-delia-en": {
+        "id": "aura-2-delia-en",
+        "name": "aura-2-delia-en (Deepgram)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "aura-2-draco-en": {
+        "id": "aura-2-draco-en",
+        "name": "aura-2-draco-en (Deepgram)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "aura-2-electra-en": {
+        "id": "aura-2-electra-en",
+        "name": "aura-2-electra-en (Deepgram)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "aura-2-harmonia-en": {
+        "id": "aura-2-harmonia-en",
+        "name": "aura-2-harmonia-en (Deepgram)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "aura-2-helena-en": {
+        "id": "aura-2-helena-en",
+        "name": "aura-2-helena-en (Deepgram)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "aura-2-hera-en": {
+        "id": "aura-2-hera-en",
+        "name": "aura-2-hera-en (Deepgram)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "aura-2-hermes-en": {
+        "id": "aura-2-hermes-en",
+        "name": "aura-2-hermes-en (Deepgram)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "aura-2-hyperion-en": {
+        "id": "aura-2-hyperion-en",
+        "name": "aura-2-hyperion-en (Deepgram)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "aura-2-iris-en": {
+        "id": "aura-2-iris-en",
+        "name": "aura-2-iris-en (Deepgram)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "aura-2-janus-en": {
+        "id": "aura-2-janus-en",
+        "name": "aura-2-janus-en (Deepgram)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "aura-2-juno-en": {
+        "id": "aura-2-juno-en",
+        "name": "aura-2-juno-en (Deepgram)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "aura-2-jupiter-en": {
+        "id": "aura-2-jupiter-en",
+        "name": "aura-2-jupiter-en (Deepgram)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "aura-2-luna-en": {
+        "id": "aura-2-luna-en",
+        "name": "aura-2-luna-en (Deepgram)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "aura-2-mars-en": {
+        "id": "aura-2-mars-en",
+        "name": "aura-2-mars-en (Deepgram)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "aura-2-minerva-en": {
+        "id": "aura-2-minerva-en",
+        "name": "aura-2-minerva-en (Deepgram)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "aura-2-neptune-en": {
+        "id": "aura-2-neptune-en",
+        "name": "aura-2-neptune-en (Deepgram)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "aura-2-odysseus-en": {
+        "id": "aura-2-odysseus-en",
+        "name": "aura-2-odysseus-en (Deepgram)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "aura-2-ophelia-en": {
+        "id": "aura-2-ophelia-en",
+        "name": "aura-2-ophelia-en (Deepgram)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "aura-2-orion-en": {
+        "id": "aura-2-orion-en",
+        "name": "aura-2-orion-en (Deepgram)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "aura-2-orpheus-en": {
+        "id": "aura-2-orpheus-en",
+        "name": "aura-2-orpheus-en (Deepgram)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "aura-2-pandora-en": {
+        "id": "aura-2-pandora-en",
+        "name": "aura-2-pandora-en (Deepgram)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "aura-2-phoebe-en": {
+        "id": "aura-2-phoebe-en",
+        "name": "aura-2-phoebe-en (Deepgram)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "aura-2-pluto-en": {
+        "id": "aura-2-pluto-en",
+        "name": "aura-2-pluto-en (Deepgram)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "aura-2-saturn-en": {
+        "id": "aura-2-saturn-en",
+        "name": "aura-2-saturn-en (Deepgram)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "aura-2-selene-en": {
+        "id": "aura-2-selene-en",
+        "name": "aura-2-selene-en (Deepgram)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
       "aura-2-thalia-en": {
         "id": "aura-2-thalia-en",
         "name": "aura-2-thalia-en (Deepgram)",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "aura-2-theia-en": {
+        "id": "aura-2-theia-en",
+        "name": "aura-2-theia-en (Deepgram)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "aura-2-vesta-en": {
+        "id": "aura-2-vesta-en",
+        "name": "aura-2-vesta-en (Deepgram)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "aura-2-zeus-en": {
+        "id": "aura-2-zeus-en",
+        "name": "aura-2-zeus-en (Deepgram)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
         "type": "speech",
         "modalities": {
           "input": [
@@ -117968,6 +118713,51 @@
           ]
         }
       },
+      "flux-cliff-en": {
+        "id": "flux-cliff-en",
+        "name": "flux-cliff-en (Deepgram)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "flux-cole-en": {
+        "id": "flux-cole-en",
+        "name": "flux-cole-en (Deepgram)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "flux-florence-en": {
+        "id": "flux-florence-en",
+        "name": "flux-florence-en (Deepgram)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
       "flux-general-en": {
         "id": "flux-general-en",
         "name": "Flux General English",
@@ -117981,6 +118771,201 @@
       "flux-haley-en": {
         "id": "flux-haley-en",
         "name": "flux-haley-en (Deepgram)",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "flux-hannah-en": {
+        "id": "flux-hannah-en",
+        "name": "flux-hannah-en (Deepgram)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "flux-heather-en": {
+        "id": "flux-heather-en",
+        "name": "flux-heather-en (Deepgram)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "flux-jess-en": {
+        "id": "flux-jess-en",
+        "name": "flux-jess-en (Deepgram)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "flux-jordan-en": {
+        "id": "flux-jordan-en",
+        "name": "flux-jordan-en (Deepgram)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "flux-kai-en": {
+        "id": "flux-kai-en",
+        "name": "flux-kai-en (Deepgram)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "flux-maeve-en": {
+        "id": "flux-maeve-en",
+        "name": "flux-maeve-en (Deepgram)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "flux-rohan-en": {
+        "id": "flux-rohan-en",
+        "name": "flux-rohan-en (Deepgram)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "flux-ross-en": {
+        "id": "flux-ross-en",
+        "name": "flux-ross-en (Deepgram)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "flux-sasha-en": {
+        "id": "flux-sasha-en",
+        "name": "flux-sasha-en (Deepgram)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "flux-sean-en": {
+        "id": "flux-sean-en",
+        "name": "flux-sean-en (Deepgram)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "flux-sienna-en": {
+        "id": "flux-sienna-en",
+        "name": "flux-sienna-en (Deepgram)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "flux-tegan-en": {
+        "id": "flux-tegan-en",
+        "name": "flux-tegan-en (Deepgram)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "flux-warren-en": {
+        "id": "flux-warren-en",
+        "name": "flux-warren-en (Deepgram)",
+        "free": true,
+        "free_conditions": "$200 credit for new accounts, no card.",
         "type": "speech",
         "modalities": {
           "input": [
@@ -157736,6 +158721,216 @@
       }
     }
   },
+  "fastino": {
+    "id": "fastino",
+    "name": "Fastino",
+    "api": "https://api.fastino.ai/v1",
+    "api_key_url": "https://docs.fastino.ai/pricing",
+    "doc": "https://docs.fastino.ai/pricing",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "fastino/GLiDE": {
+        "id": "fastino/GLiDE",
+        "name": "GLiDE (Fastino)",
+        "limit": {
+          "context": 65536
+        },
+        "cost": {
+          "input": 0.04,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "fastino/GLiDE-0.8B": {
+        "id": "fastino/GLiDE-0.8B",
+        "name": "GLiDE-0.8B (Fastino)",
+        "cost": {
+          "input": 0.01,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "fastino/GLiDE-2B": {
+        "id": "fastino/GLiDE-2B",
+        "name": "GLiDE-2B (Fastino)",
+        "cost": {
+          "input": 0.02,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "fastino/GLiNER-2.5-Decide": {
+        "id": "fastino/GLiNER-2.5-Decide",
+        "name": "GLiNER-2.5-Decide (Fastino)",
+        "limit": {
+          "context": 8192
+        },
+        "cost": {
+          "input": 0.03,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "fastino/gliner2-base-v1": {
+        "id": "fastino/gliner2-base-v1",
+        "name": "gliner2-base-v1 (Fastino)",
+        "limit": {
+          "context": 2048
+        },
+        "cost": {
+          "input": 0.03,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "fastino/gliner2-large-v1": {
+        "id": "fastino/gliner2-large-v1",
+        "name": "gliner2-large-v1 (Fastino)",
+        "cost": {
+          "input": 0.03,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "fastino/gliner2-multi-large-v1": {
+        "id": "fastino/gliner2-multi-large-v1",
+        "name": "gliner2-multi-large-v1 (Fastino)",
+        "limit": {
+          "context": 8192
+        },
+        "cost": {
+          "input": 0.03,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "fastino/gliner2-multi-v1": {
+        "id": "fastino/gliner2-multi-v1",
+        "name": "gliner2-multi-v1 (Fastino)",
+        "cost": {
+          "input": 0.03,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "fastino/gliner2.5-base-v1": {
+        "id": "fastino/gliner2.5-base-v1",
+        "name": "gliner2.5-base-v1 (Fastino)",
+        "limit": {
+          "context": 4096
+        },
+        "cost": {
+          "input": 0.03,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "fastino/gliner2.5-multi-v1": {
+        "id": "fastino/gliner2.5-multi-v1",
+        "name": "gliner2.5-multi-v1 (Fastino)",
+        "limit": {
+          "context": 4096
+        },
+        "cost": {
+          "input": 0.03,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "fastmetal": {
     "id": "fastmetal",
     "name": "FastMetal",
@@ -175845,6 +177040,22 @@
           ]
         }
       },
+      "deepseek-ai/deepseek-v4-pro-0813": {
+        "id": "deepseek-ai/deepseek-v4-pro-0813",
+        "name": "deepseek-ai/deepseek-v4-pro-0813 (FreshToken)",
+        "cost": {
+          "input": 0.66,
+          "output": 1.98
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "deepseek-ai/deepseek-v4.1-flash": {
         "id": "deepseek-ai/deepseek-v4.1-flash",
         "name": "deepseek-ai/deepseek-v4.1-flash (FreshToken)",
@@ -175859,6 +177070,22 @@
           "input": [
             "text",
             "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-ai/deepseek-v4.1-flash-1017": {
+        "id": "deepseek-ai/deepseek-v4.1-flash-1017",
+        "name": "deepseek-ai/deepseek-v4.1-flash-1017 (FreshToken)",
+        "cost": {
+          "input": 0.148969,
+          "output": 0.595877
+        },
+        "modalities": {
+          "input": [
+            "text"
           ],
           "output": [
             "text"
@@ -175899,6 +177126,22 @@
           ]
         }
       },
+      "minimax/minimax-m2.5": {
+        "id": "minimax/minimax-m2.5",
+        "name": "minimax/minimax-m2.5 (FreshToken)",
+        "cost": {
+          "input": 0.312835,
+          "output": 1.25134
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "minimax/minimax-m3": {
         "id": "minimax/minimax-m3",
         "name": "minimax/minimax-m3 (FreshToken)",
@@ -175913,6 +177156,86 @@
           "input": [
             "text",
             "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "minimax/minimax-m3.1-flash": {
+        "id": "minimax/minimax-m3.1-flash",
+        "name": "minimax/minimax-m3.1-flash (FreshToken)",
+        "cost": {
+          "input": 0.148969,
+          "output": 0.595877
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "moonshotai/kimi-k2.6": {
+        "id": "moonshotai/kimi-k2.6",
+        "name": "moonshotai/kimi-k2.6 (FreshToken)",
+        "cost": {
+          "input": 0.9682,
+          "output": 4.0221
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "moonshotai/kimi-k2.7-code": {
+        "id": "moonshotai/kimi-k2.7-code",
+        "name": "moonshotai/kimi-k2.7-code (FreshToken)",
+        "cost": {
+          "input": 0.9682,
+          "output": 4.0221
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "moonshotai/kimi-k2.7-code-highspeed": {
+        "id": "moonshotai/kimi-k2.7-code-highspeed",
+        "name": "moonshotai/kimi-k2.7-code-highspeed (FreshToken)",
+        "cost": {
+          "input": 1.9365,
+          "output": 8.0443
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "moonshotai/kimi-k2.8-preview": {
+        "id": "moonshotai/kimi-k2.8-preview",
+        "name": "moonshotai/kimi-k2.8-preview (FreshToken)",
+        "cost": {
+          "input": 0.9682,
+          "output": 4.0221
+        },
+        "modalities": {
+          "input": [
+            "text"
           ],
           "output": [
             "text"
@@ -175959,6 +177282,67 @@
           ]
         }
       },
+      "moonshotai/kimi-k3.1-pro-highspeed": {
+        "id": "moonshotai/kimi-k3.1-pro-highspeed",
+        "name": "moonshotai/kimi-k3.1-pro-highspeed (FreshToken)",
+        "cost": {
+          "input": 3.8731,
+          "output": 20.2598
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "nvidia/cosmos3-super-text2image": {
+        "id": "nvidia/cosmos3-super-text2image",
+        "name": "Cosmos3 Super Text2Image (FreshToken)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "qwen/gui-plus": {
+        "id": "qwen/gui-plus",
+        "name": "qwen/gui-plus (FreshToken)",
+        "cost": {
+          "input": 0.2234,
+          "output": 0.6703
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen/qwen-flash-character": {
+        "id": "qwen/qwen-flash-character",
+        "name": "qwen/qwen-flash-character (FreshToken)",
+        "cost": {
+          "input": 0.0372,
+          "output": 0.2234
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "qwen/qwen-image-2512": {
         "id": "qwen/qwen-image-2512",
         "name": "qwen/qwen-image-2512 (FreshToken)",
@@ -175973,6 +177357,166 @@
           ]
         }
       },
+      "qwen/qwen-mt-flash": {
+        "id": "qwen/qwen-mt-flash",
+        "name": "qwen/qwen-mt-flash (FreshToken)",
+        "cost": {
+          "input": 0.1042,
+          "output": 0.2904
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen/qwen-mt-lite": {
+        "id": "qwen/qwen-mt-lite",
+        "name": "qwen/qwen-mt-lite (FreshToken)",
+        "cost": {
+          "input": 0.0893,
+          "output": 0.2383
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen/qwen-mt-plus": {
+        "id": "qwen/qwen-mt-plus",
+        "name": "qwen/qwen-mt-plus (FreshToken)",
+        "cost": {
+          "input": 0.2681,
+          "output": 0.8044
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen/qwen-plus-character": {
+        "id": "qwen/qwen-plus-character",
+        "name": "qwen/qwen-plus-character (FreshToken)",
+        "cost": {
+          "input": 0.1191,
+          "output": 0.2979
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen/qwen-vl-ocr": {
+        "id": "qwen/qwen-vl-ocr",
+        "name": "qwen/qwen-vl-ocr (FreshToken)",
+        "cost": {
+          "input": 0.0446,
+          "output": 0.0744
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen/qwen3.5-ocr": {
+        "id": "qwen/qwen3.5-ocr",
+        "name": "qwen/qwen3.5-ocr (FreshToken)",
+        "cost": {
+          "input": 0.0744,
+          "output": 0.2979
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen/qwen3.5-omni-plus": {
+        "id": "qwen/qwen3.5-omni-plus",
+        "name": "qwen/qwen3.5-omni-plus (FreshToken)",
+        "cost": {
+          "input": 1.0427,
+          "output": 5.9587
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen/qwen3.7-flash": {
+        "id": "qwen/qwen3.7-flash",
+        "name": "qwen/qwen3.7-flash (FreshToken)",
+        "cost": {
+          "input": 0.0297,
+          "output": 0.1191
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen/qwen3.7-max": {
+        "id": "qwen/qwen3.7-max",
+        "name": "qwen/qwen3.7-max (FreshToken)",
+        "cost": {
+          "input": 1.5876,
+          "output": 5.3628
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen/qwen3.7-plus": {
+        "id": "qwen/qwen3.7-plus",
+        "name": "qwen/qwen3.7-plus (FreshToken)",
+        "cost": {
+          "input": 0.2383,
+          "output": 0.9534
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "qwen/qwen3.7-text-embedding-flash": {
         "id": "qwen/qwen3.7-text-embedding-flash",
         "name": "qwen/qwen3.7-text-embedding-flash (FreshToken)",
@@ -175984,6 +177528,22 @@
           "output": 0
         },
         "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen/qwen3.8-2.4t-a95b": {
+        "id": "qwen/qwen3.8-2.4t-a95b",
+        "name": "qwen/qwen3.8-2.4t-a95b (FreshToken)",
+        "cost": {
+          "input": 1.7876,
+          "output": 5.3628
+        },
         "modalities": {
           "input": [
             "text"
@@ -176033,6 +177593,22 @@
           ]
         }
       },
+      "qwen/qwen3.8-omni-flash": {
+        "id": "qwen/qwen3.8-omni-flash",
+        "name": "qwen/qwen3.8-omni-flash (FreshToken)",
+        "cost": {
+          "input": 0.1191,
+          "output": 0.4022
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "qwen/qwen4-max": {
         "id": "qwen/qwen4-max",
         "name": "qwen/qwen4-max (FreshToken)",
@@ -176047,6 +177623,38 @@
           "input": [
             "text",
             "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen/tongyi-xiaomi-analysis-flash": {
+        "id": "qwen/tongyi-xiaomi-analysis-flash",
+        "name": "qwen/tongyi-xiaomi-analysis-flash (FreshToken)",
+        "cost": {
+          "input": 0.0297,
+          "output": 0.0595
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen/tongyi-xiaomi-analysis-pro": {
+        "id": "qwen/tongyi-xiaomi-analysis-pro",
+        "name": "qwen/tongyi-xiaomi-analysis-pro (FreshToken)",
+        "cost": {
+          "input": 0.148969,
+          "output": 0.4022
+        },
+        "modalities": {
+          "input": [
+            "text"
           ],
           "output": [
             "text"
@@ -176073,6 +177681,102 @@
           ]
         }
       },
+      "tencent/hy-mt2-lite": {
+        "id": "tencent/hy-mt2-lite",
+        "name": "tencent/hy-mt2-lite (FreshToken)",
+        "cost": {
+          "input": 0.0446,
+          "output": 0.1787
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "tencent/hy-mt2-plus": {
+        "id": "tencent/hy-mt2-plus",
+        "name": "tencent/hy-mt2-plus (FreshToken)",
+        "cost": {
+          "input": 0.0744,
+          "output": 0.2979
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "tencent/hy-mt2-pro": {
+        "id": "tencent/hy-mt2-pro",
+        "name": "tencent/hy-mt2-pro (FreshToken)",
+        "cost": {
+          "input": 0.0744,
+          "output": 0.2979
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "tencent/hy-role": {
+        "id": "tencent/hy-role",
+        "name": "tencent/hy-role (FreshToken)",
+        "cost": {
+          "input": 0.3575,
+          "output": 1.4301
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "tencent/hy-role-latest": {
+        "id": "tencent/hy-role-latest",
+        "name": "tencent/hy-role-latest (FreshToken)",
+        "cost": {
+          "input": 0.3575,
+          "output": 1.4301
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "tencent/hy3": {
+        "id": "tencent/hy3",
+        "name": "tencent/hy3 (FreshToken)",
+        "cost": {
+          "input": 0.148969,
+          "output": 0.595877
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "tencent/hy4": {
         "id": "tencent/hy4",
         "name": "tencent/hy4 (FreshToken)",
@@ -176087,6 +177791,38 @@
           "input": [
             "text",
             "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "tencent/hy4-flash": {
+        "id": "tencent/hy4-flash",
+        "name": "tencent/hy4-flash (FreshToken)",
+        "cost": {
+          "input": 0.0744,
+          "output": 0.2979
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "xiaomi/mimo-v2.6-flash": {
+        "id": "xiaomi/mimo-v2.6-flash",
+        "name": "xiaomi/mimo-v2.6-flash (FreshToken)",
+        "cost": {
+          "input": 0.148969,
+          "output": 0.2979
+        },
+        "modalities": {
+          "input": [
+            "text"
           ],
           "output": [
             "text"
@@ -176133,6 +177869,70 @@
           ]
         }
       },
+      "zai-org/glm-5": {
+        "id": "zai-org/glm-5",
+        "name": "zai-org/glm-5 (FreshToken)",
+        "cost": {
+          "input": 0.595877,
+          "output": 2.6814
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "zai-org/glm-5-turbo": {
+        "id": "zai-org/glm-5-turbo",
+        "name": "zai-org/glm-5-turbo (FreshToken)",
+        "cost": {
+          "input": 0.7448,
+          "output": 3.2773
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "zai-org/glm-5.1": {
+        "id": "zai-org/glm-5.1",
+        "name": "zai-org/glm-5.1 (FreshToken)",
+        "cost": {
+          "input": 0.8938,
+          "output": 3.5752
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "zai-org/glm-5.2": {
+        "id": "zai-org/glm-5.2",
+        "name": "zai-org/glm-5.2 (FreshToken)",
+        "cost": {
+          "input": 1.1917,
+          "output": 4.1711
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "zai-org/glm-5.3": {
         "id": "zai-org/glm-5.3",
         "name": "zai-org/glm-5.3 (FreshToken)",
@@ -176167,6 +177967,38 @@
           "input": [
             "text",
             "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "zai-org/glm-5.3-flashx": {
+        "id": "zai-org/glm-5.3-flashx",
+        "name": "zai-org/glm-5.3-flashx (FreshToken)",
+        "cost": {
+          "input": 0.2979,
+          "output": 1.0427
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "zai-org/glm-5.3-flashx-legal": {
+        "id": "zai-org/glm-5.3-flashx-legal",
+        "name": "zai-org/glm-5.3-flashx-legal (FreshToken)",
+        "cost": {
+          "input": 0.2979,
+          "output": 1.0427
+        },
+        "modalities": {
+          "input": [
+            "text"
           ],
           "output": [
             "text"
@@ -191298,6 +193130,86 @@
       }
     }
   },
+  "hopscotch": {
+    "id": "hopscotch",
+    "name": "Hopscotch",
+    "api": "https://api.hopscotchlabs.ai/v1",
+    "api_key_url": "https://docs.hopscotchlabs.ai/features/models",
+    "doc": "https://docs.hopscotchlabs.ai/features/models",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "anthropic/claude-opus-4-5": {
+        "id": "anthropic/claude-opus-4-5",
+        "name": "Claude Opus 4.5 (Hopscotch)",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "byteplus/glm-5-4-261123": {
+        "id": "byteplus/glm-5-4-261123",
+        "name": "GLM-5.4 261123 (Hopscotch)",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 1.4,
+          "output": 4.4
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "cerebras/gpt-oss-120b": {
+        "id": "cerebras/gpt-oss-120b",
+        "name": "GPT-OSS 120B (Hopscotch)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "hopscotch/auto": {
+        "id": "hopscotch/auto",
+        "name": "hopscotch/auto",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "tencent/hy4": {
+        "id": "tencent/hy4",
+        "name": "Hy4 (Hopscotch)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "hostinger-router": {
     "id": "hostinger-router",
     "name": "Hostinger Router",
@@ -191656,6 +193568,92 @@
           "input": [
             "text",
             "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "hostyourai": {
+    "id": "hostyourai",
+    "name": "HostYourAI",
+    "api": "https://hostyourai.com/api/v1",
+    "api_key_url": "https://www.hostyourai.com/pricing",
+    "doc": "https://www.hostyourai.com/pricing",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "Qwen/Qwen3-Embedding-8B": {
+        "id": "Qwen/Qwen3-Embedding-8B",
+        "name": "Qwen3 Embedding 8B (HostYourAI)",
+        "limit": {
+          "context": 40960
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-ai/DeepSeek-V4-Flash": {
+        "id": "deepseek-ai/DeepSeek-V4-Flash",
+        "name": "DeepSeek V4 Flash (HostYourAI)",
+        "limit": {
+          "context": 1048576
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-ai/DeepSeek-V4.1-Flash-1017": {
+        "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "name": "DeepSeek V4.1 Flash 1017 (HostYourAI)",
+        "limit": {
+          "context": 1048576
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "hyai/auto": {
+        "id": "hyai/auto",
+        "name": "hyai/auto (HostYourAI)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/gpt-oss-120b": {
+        "id": "openai/gpt-oss-120b",
+        "name": "GPT-OSS 120B (HostYourAI)",
+        "limit": {
+          "context": 128000
+        },
+        "modalities": {
+          "input": [
+            "text"
           ],
           "output": [
             "text"
@@ -256280,6 +258278,49 @@
       }
     }
   },
+  "lunaroute": {
+    "id": "lunaroute",
+    "name": "LunaRoute",
+    "api": "https://gw.lunaroute.com/v1",
+    "api_key_url": "https://docs.lunaroute.com/models/",
+    "doc": "https://docs.lunaroute.com/models/",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "deepseek-4.1-flash": {
+        "id": "deepseek-4.1-flash",
+        "name": "DeepSeek 4.1 Flash (LunaRoute)",
+        "limit": {
+          "context": 1000000
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.3": {
+        "id": "glm-5.3",
+        "name": "GLM-5.3 (LunaRoute)",
+        "limit": {
+          "context": 512000
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "luxand": {
     "id": "luxand",
     "name": "Luxand",
@@ -276915,6 +278956,22 @@
       "overlay"
     ],
     "models": {
+      "claude-fable-5-1": {
+        "id": "claude-fable-5-1",
+        "name": "claude-fable-5-1 (ModelISO)",
+        "cost": {
+          "input": 3,
+          "output": 10
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "claude-fable-5-2": {
         "id": "claude-fable-5-2",
         "name": "claude-fable-5-2 (ModelISO)",
@@ -276949,6 +279006,70 @@
           ]
         }
       },
+      "claude-opus-4-6": {
+        "id": "claude-opus-4-6",
+        "name": "claude-opus-4-6 (ModelISO)",
+        "cost": {
+          "input": 1.5,
+          "output": 7.5
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-opus-4-7": {
+        "id": "claude-opus-4-7",
+        "name": "claude-opus-4-7 (ModelISO)",
+        "cost": {
+          "input": 1.5,
+          "output": 7.5
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-opus-4-8": {
+        "id": "claude-opus-4-8",
+        "name": "claude-opus-4-8 (ModelISO)",
+        "cost": {
+          "input": 1.5,
+          "output": 7.5
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-opus-5": {
+        "id": "claude-opus-5",
+        "name": "claude-opus-5 (ModelISO)",
+        "cost": {
+          "input": 1.5,
+          "output": 7.5
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "claude-opus-5-5": {
         "id": "claude-opus-5-5",
         "name": "claude-opus-5-5 (ModelISO)",
@@ -276960,6 +279081,38 @@
           "input": [
             "text",
             "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-sonnet-4-6": {
+        "id": "claude-sonnet-4-6",
+        "name": "claude-sonnet-4-6 (ModelISO)",
+        "cost": {
+          "input": 0.9,
+          "output": 4.5
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-sonnet-5": {
+        "id": "claude-sonnet-5",
+        "name": "claude-sonnet-5 (ModelISO)",
+        "cost": {
+          "input": 0.6,
+          "output": 3
+        },
+        "modalities": {
+          "input": [
+            "text"
           ],
           "output": [
             "text"
@@ -276983,6 +279136,54 @@
           ]
         }
       },
+      "deepseek-v4-flash": {
+        "id": "deepseek-v4-flash",
+        "name": "deepseek-v4-flash (ModelISO)",
+        "cost": {
+          "input": 0.03,
+          "output": 0.2
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4-pro": {
+        "id": "deepseek-v4-pro",
+        "name": "deepseek-v4-pro (ModelISO)",
+        "cost": {
+          "input": 0.2,
+          "output": 1
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4.1-flash": {
+        "id": "deepseek-v4.1-flash",
+        "name": "deepseek-v4.1-flash (ModelISO)",
+        "cost": {
+          "input": 0.06,
+          "output": 0.2
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "deepseek-v4.1-flash-1214": {
         "id": "deepseek-v4.1-flash-1214",
         "name": "deepseek-v4.1-flash-1214 (ModelISO)",
@@ -276994,6 +279195,22 @@
           "input": [
             "text",
             "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-3.1-pro": {
+        "id": "gemini-3.1-pro",
+        "name": "gemini-3.1-pro (ModelISO)",
+        "cost": {
+          "input": 0.6,
+          "output": 3.6
+        },
+        "modalities": {
+          "input": [
+            "text"
           ],
           "output": [
             "text"
@@ -277017,6 +279234,99 @@
           ]
         }
       },
+      "glm-5.3": {
+        "id": "glm-5.3",
+        "name": "glm-5.3 (ModelISO)",
+        "cost": {
+          "input": 0.42,
+          "output": 1.32
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.3-flash": {
+        "id": "glm-5.3-flash",
+        "name": "glm-5.3-flash (ModelISO)",
+        "cost": {
+          "input": 0.045,
+          "output": 0.15
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-4o-transcribe": {
+        "id": "gpt-4o-transcribe",
+        "name": "gpt-4o-transcribe (ModelISO)",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.6-sol": {
+        "id": "gpt-5.6-sol",
+        "name": "gpt-5.6-sol (ModelISO)",
+        "cost": {
+          "input": 0.5,
+          "output": 3
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.6-terra": {
+        "id": "gpt-5.6-terra",
+        "name": "gpt-5.6-terra (ModelISO)",
+        "cost": {
+          "input": 0.2,
+          "output": 1.2
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6-astra": {
+        "id": "gpt-6-astra",
+        "name": "gpt-6-astra (ModelISO)",
+        "cost": {
+          "input": 1,
+          "output": 5
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "gpt-6-luna": {
         "id": "gpt-6-luna",
         "name": "gpt-6-luna (ModelISO)",
@@ -277028,6 +279338,54 @@
           "input": [
             "text",
             "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6-sol": {
+        "id": "gpt-6-sol",
+        "name": "gpt-6-sol (ModelISO)",
+        "cost": {
+          "input": 0.3,
+          "output": 1
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.1-sol": {
+        "id": "gpt-6.1-sol",
+        "name": "gpt-6.1-sol (ModelISO)",
+        "cost": {
+          "input": 0.3,
+          "output": 2
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.2-astra": {
+        "id": "gpt-6.2-astra",
+        "name": "gpt-6.2-astra (ModelISO)",
+        "cost": {
+          "input": 1,
+          "output": 4
+        },
+        "modalities": {
+          "input": [
+            "text"
           ],
           "output": [
             "text"
@@ -277068,6 +279426,108 @@
           ]
         }
       },
+      "gpt-image-2": {
+        "id": "gpt-image-2",
+        "name": "gpt-image-2 (ModelISO)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "gpt-image-2.5-flare": {
+        "id": "gpt-image-2.5-flare",
+        "name": "gpt-image-2.5-flare (ModelISO)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "gpt-image-2.5-sunburst": {
+        "id": "gpt-image-2.5-sunburst",
+        "name": "gpt-image-2.5-sunburst (ModelISO)",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "grok-imagine-video": {
+        "id": "grok-imagine-video",
+        "name": "grok-imagine-video (ModelISO)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "grok-imagine-video-1.5": {
+        "id": "grok-imagine-video-1.5",
+        "name": "grok-imagine-video-1.5 (ModelISO)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "kimi-k2.7-code": {
+        "id": "kimi-k2.7-code",
+        "name": "kimi-k2.7-code (ModelISO)",
+        "cost": {
+          "input": 0.57,
+          "output": 2.4
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "kimi-k3": {
+        "id": "kimi-k3",
+        "name": "kimi-k3 (ModelISO)",
+        "cost": {
+          "input": 0.9,
+          "output": 4.5
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "kimi-k3.1-pro": {
         "id": "kimi-k3.1-pro",
         "name": "kimi-k3.1-pro (ModelISO)",
@@ -277085,6 +279545,54 @@
           ]
         }
       },
+      "mimo-v2.6-flash": {
+        "id": "mimo-v2.6-flash",
+        "name": "mimo-v2.6-flash (ModelISO)",
+        "cost": {
+          "input": 0.042,
+          "output": 0.084
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "mimo-v2.6-pro": {
+        "id": "mimo-v2.6-pro",
+        "name": "mimo-v2.6-pro (ModelISO)",
+        "cost": {
+          "input": 0.1305,
+          "output": 0.261
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "minimax-m3.1-flash": {
+        "id": "minimax-m3.1-flash",
+        "name": "minimax-m3.1-flash (ModelISO)",
+        "cost": {
+          "input": 0.045,
+          "output": 0.18
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "qwen3.8-flash": {
         "id": "qwen3.8-flash",
         "name": "qwen3.8-flash (ModelISO)",
@@ -277092,6 +279600,34 @@
           "input": 0.045,
           "output": 0.141
         },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "text-embedding-3-large": {
+        "id": "text-embedding-3-large",
+        "name": "text-embedding-3-large (ModelISO)",
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "text-embedding-3-small": {
+        "id": "text-embedding-3-small",
+        "name": "text-embedding-3-small (ModelISO)",
+        "type": "embedding",
         "modalities": {
           "input": [
             "text",
@@ -281463,6 +283999,41 @@
       "nex-n2.6": {
         "id": "nex-n2.6",
         "name": "nex-n2.6"
+      }
+    }
+  },
+  "mouse": {
+    "id": "mouse",
+    "name": "Mouse",
+    "api": "https://api.mouse.dev/v1",
+    "api_key_url": "https://www.mouse.dev/docs/reference/pricing",
+    "doc": "https://www.mouse.dev/docs/reference/pricing",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "mouse-1": {
+        "id": "mouse-1",
+        "name": "Mouse 1",
+        "free": true,
+        "free_conditions": "$5 starter credits at signup, no card.",
+        "limit": {
+          "context": 16384
+        },
+        "cost": {
+          "input": 0.1,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       }
     }
   },
@@ -329804,6 +332375,22 @@
           ]
         }
       },
+      "gpt-live-1.2": {
+        "id": "gpt-live-1.2",
+        "name": "GPT-Live 1.2",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "text",
+            "audio",
+            "video"
+          ],
+          "output": [
+            "text",
+            "audio"
+          ]
+        }
+      },
       "omni-moderation-latest": {
         "id": "omni-moderation-latest",
         "name": "Omni Moderation Latest",
@@ -359567,6 +362154,46 @@
       }
     }
   },
+  "paxmod": {
+    "id": "paxmod",
+    "name": "Paxmod",
+    "api": "https://www.paxmod.com/api/v1",
+    "api_key_url": "https://www.paxmod.com/pricing",
+    "doc": "https://www.paxmod.com/pricing",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "image-moderation": {
+        "id": "image-moderation",
+        "name": "Image Moderation (Paxmod)",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "text-moderation": {
+        "id": "text-moderation",
+        "name": "Text Moderation (Paxmod)",
+        "free": true,
+        "free_conditions": "Agent key: 100 messages/72h, no registration or card.",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "pearl-research": {
     "id": "pearl-research",
     "name": "Pearl Research",
@@ -363172,7 +365799,39 @@
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "image-editing": {
+        "id": "image-editing",
+        "name": "Image Editing (Photoroom)",
+        "free": true,
+        "free_conditions": "Sandbox: 1,000 calls/month with watermark, no card.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "remove-background": {
+        "id": "remove-background",
+        "name": "Remove Background (Photoroom)",
+        "free": true,
+        "free_conditions": "Sandbox: 1,000 calls/month with watermark, no card; 10 production calls for new accounts.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      }
+    }
   },
   "piapi-ai": {
     "id": "piapi-ai",
@@ -384378,12 +387037,188 @@
       "overlay"
     ],
     "models": {
+      "deepseek-v3.2": {
+        "id": "deepseek-v3.2",
+        "name": "deepseek-v3.2 (RelayRouter)",
+        "cost": {
+          "input": 0.091,
+          "output": 0.133
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4-flash-0731": {
+        "id": "deepseek-v4-flash-0731",
+        "name": "deepseek-v4-flash-0731 (RelayRouter)",
+        "cost": {
+          "input": 0.04165,
+          "output": 0.0833
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "deepseek-v4.1-flash": {
         "id": "deepseek-v4.1-flash",
         "name": "DeepSeek V4.1 Flash (RelayRouter)",
         "cost": {
           "input": 0.016,
           "output": 0.175
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4.1-flash-1017": {
+        "id": "deepseek-v4.1-flash-1017",
+        "name": "deepseek-v4.1-flash-1017 (RelayRouter)",
+        "cost": {
+          "input": 0.135,
+          "output": 0.54
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4.1-flash-1017-cyber": {
+        "id": "deepseek-v4.1-flash-1017-cyber",
+        "name": "deepseek-v4.1-flash-1017-cyber (RelayRouter)",
+        "cost": {
+          "input": 0.135,
+          "output": 0.540045
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4.1-flash-1214": {
+        "id": "deepseek-v4.1-flash-1214",
+        "name": "deepseek-v4.1-flash-1214 (RelayRouter)",
+        "cost": {
+          "input": 0.0675,
+          "output": 0.27
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4.1-flash-1214-abliterated": {
+        "id": "deepseek-v4.1-flash-1214-abliterated",
+        "name": "deepseek-v4.1-flash-1214-abliterated (RelayRouter)",
+        "cost": {
+          "input": 0.2,
+          "output": 0.25
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4.1-flash-1214-cyber": {
+        "id": "deepseek-v4.1-flash-1214-cyber",
+        "name": "deepseek-v4.1-flash-1214-cyber (RelayRouter)",
+        "cost": {
+          "input": 0.0675,
+          "output": 0.27
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4.1-flash-cyber": {
+        "id": "deepseek-v4.1-flash-cyber",
+        "name": "deepseek-v4.1-flash-cyber (RelayRouter)",
+        "cost": {
+          "input": 0.0675,
+          "output": 0.27
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "fast/deepseek-v4.1-flash-1017": {
+        "id": "fast/deepseek-v4.1-flash-1017",
+        "name": "fast/deepseek-v4.1-flash-1017 (RelayRouter)",
+        "cost": {
+          "input": 0.135,
+          "output": 0.54
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "fast/deepseek-v4.1-flash-1017-cyber": {
+        "id": "fast/deepseek-v4.1-flash-1017-cyber",
+        "name": "fast/deepseek-v4.1-flash-1017-cyber (RelayRouter)",
+        "cost": {
+          "input": 0.135,
+          "output": 0.54
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5": {
+        "id": "glm-5",
+        "name": "glm-5 (RelayRouter)",
+        "cost": {
+          "input": 0.35,
+          "output": 1.12
         },
         "modalities": {
           "input": [
@@ -384432,6 +387267,22 @@
         "cost": {
           "input": 0.066,
           "output": 0.22
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "kimi-k2.7-code": {
+        "id": "kimi-k2.7-code",
+        "name": "kimi-k2.7-code (RelayRouter)",
+        "cost": {
+          "input": 0.21,
+          "output": 1.225
         },
         "modalities": {
           "input": [
@@ -384496,6 +387347,22 @@
         "cost": {
           "input": 0.052,
           "output": 0.164
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen4-35b-a3b": {
+        "id": "qwen4-35b-a3b",
+        "name": "qwen4-35b-a3b (RelayRouter)",
+        "cost": {
+          "input": 0.065,
+          "output": 0.169
         },
         "modalities": {
           "input": [
@@ -444096,6 +446963,123 @@
       }
     }
   },
+  "slazzer": {
+    "id": "slazzer",
+    "name": "Slazzer",
+    "api": "https://api.slazzer.com/v2.0",
+    "api_key_url": "https://www.slazzer.com/api",
+    "doc": "https://www.slazzer.com/api",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "ai-de-oldify": {
+        "id": "ai-de-oldify",
+        "name": "ai-de-oldify (Slazzer)",
+        "free": true,
+        "free_conditions": "2 free credits for new accounts.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "ai-enhance": {
+        "id": "ai-enhance",
+        "name": "ai-enhance (Slazzer)",
+        "free": true,
+        "free_conditions": "2 free credits for new accounts.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "ai-relighting": {
+        "id": "ai-relighting",
+        "name": "ai-relighting (Slazzer)",
+        "free": true,
+        "free_conditions": "2 free credits for new accounts.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "ai-shadow": {
+        "id": "ai-shadow",
+        "name": "ai-shadow (Slazzer)",
+        "free": true,
+        "free_conditions": "2 free credits for new accounts.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "ai-sky-replacement": {
+        "id": "ai-sky-replacement",
+        "name": "ai-sky-replacement (Slazzer)",
+        "free": true,
+        "free_conditions": "2 free credits for new accounts.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "ai-upscale": {
+        "id": "ai-upscale",
+        "name": "ai-upscale (Slazzer)",
+        "free": true,
+        "free_conditions": "2 free credits for new accounts.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "remove-image-background": {
+        "id": "remove-image-background",
+        "name": "remove-image-background (Slazzer)",
+        "free": true,
+        "free_conditions": "2 free credits for new accounts.",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      }
+    }
+  },
   "sloyd": {
     "id": "sloyd",
     "name": "Sloyd",
@@ -480368,6 +483352,42 @@
       "overlay"
     ],
     "models": {
+      "deepseek/deepseek-chat-v3-0324": {
+        "id": "deepseek/deepseek-chat-v3-0324",
+        "name": "deepseek/deepseek-chat-v3-0324 (UomiRouter)",
+        "free": true,
+        "free_conditions": "$0.50 credit for new accounts, no card.",
+        "cost": {
+          "input": 0.2625,
+          "output": 1.05
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek/deepseek-chat-v3.1": {
+        "id": "deepseek/deepseek-chat-v3.1",
+        "name": "deepseek/deepseek-chat-v3.1 (UomiRouter)",
+        "free": true,
+        "free_conditions": "$0.50 credit for new accounts, no card.",
+        "cost": {
+          "input": 0.2835,
+          "output": 1.05
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "deepseek/deepseek-v3.2": {
         "id": "deepseek/deepseek-v3.2",
         "name": "deepseek/deepseek-v3.2 (UomiRouter)",
@@ -480402,6 +483422,240 @@
           ]
         }
       },
+      "deepseek/deepseek-v4-flash-0731": {
+        "id": "deepseek/deepseek-v4-flash-0731",
+        "name": "deepseek/deepseek-v4-flash-0731 (UomiRouter)",
+        "free": true,
+        "free_conditions": "$0.50 credit for new accounts, no card.",
+        "cost": {
+          "input": 0.10563,
+          "output": 0.28644
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek/deepseek-v4-flash-vision-exp": {
+        "id": "deepseek/deepseek-v4-flash-vision-exp",
+        "name": "deepseek/deepseek-v4-flash-vision-exp (UomiRouter)",
+        "free": true,
+        "free_conditions": "$0.50 credit for new accounts, no card.",
+        "cost": {
+          "input": 0.249018,
+          "output": 0.747054
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek/deepseek-v4-pro": {
+        "id": "deepseek/deepseek-v4-pro",
+        "name": "deepseek/deepseek-v4-pro (UomiRouter)",
+        "free": true,
+        "free_conditions": "$0.50 credit for new accounts, no card.",
+        "cost": {
+          "input": 1.410574,
+          "output": 2.808022
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek/deepseek-v4-pro-0813": {
+        "id": "deepseek/deepseek-v4-pro-0813",
+        "name": "deepseek/deepseek-v4-pro-0813 (UomiRouter)",
+        "free": true,
+        "free_conditions": "$0.50 credit for new accounts, no card.",
+        "cost": {
+          "input": 1.45635,
+          "output": 3.9396
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek/deepseek-v4.1-flash": {
+        "id": "deepseek/deepseek-v4.1-flash",
+        "name": "deepseek/deepseek-v4.1-flash (UomiRouter)",
+        "free": true,
+        "free_conditions": "$0.50 credit for new accounts, no card.",
+        "cost": {
+          "input": 0.249957,
+          "output": 1.008162
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek/deepseek-v4.1-flash-1017": {
+        "id": "deepseek/deepseek-v4.1-flash-1017",
+        "name": "deepseek/deepseek-v4.1-flash-1017 (UomiRouter)",
+        "free": true,
+        "free_conditions": "$0.50 credit for new accounts, no card.",
+        "cost": {
+          "input": 0.197633,
+          "output": 0.82814
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek/deepseek-v4.1-flash-1214": {
+        "id": "deepseek/deepseek-v4.1-flash-1214",
+        "name": "deepseek/deepseek-v4.1-flash-1214 (UomiRouter)",
+        "free": true,
+        "free_conditions": "$0.50 credit for new accounts, no card.",
+        "cost": {
+          "input": 0.183209,
+          "output": 0.738675
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "google/gemma-4-26b-a4b-it": {
+        "id": "google/gemma-4-26b-a4b-it",
+        "name": "google/gemma-4-26b-a4b-it (UomiRouter)",
+        "free": true,
+        "free_conditions": "$0.50 credit for new accounts, no card.",
+        "cost": {
+          "input": 0.0945,
+          "output": 0.35
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "google/gemma-4-31B-it": {
+        "id": "google/gemma-4-31B-it",
+        "name": "google/gemma-4-31B-it (UomiRouter)",
+        "free": true,
+        "free_conditions": "$0.50 credit for new accounts, no card.",
+        "cost": {
+          "input": 0.26985,
+          "output": 0.514894
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "inclusionai/ling-3.0-flash": {
+        "id": "inclusionai/ling-3.0-flash",
+        "name": "inclusionai/ling-3.0-flash (UomiRouter)",
+        "free": true,
+        "free_conditions": "$0.50 credit for new accounts, no card.",
+        "cost": {
+          "input": 0.02205,
+          "output": 0.06615
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "minimax/minimax-m3.1-flash": {
+        "id": "minimax/minimax-m3.1-flash",
+        "name": "minimax/minimax-m3.1-flash (UomiRouter)",
+        "free": true,
+        "free_conditions": "$0.50 credit for new accounts, no card.",
+        "cost": {
+          "input": 0.1575,
+          "output": 0.63
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "mistralai/mistral-large-4-0": {
+        "id": "mistralai/mistral-large-4-0",
+        "name": "mistralai/mistral-large-4-0 (UomiRouter)",
+        "free": true,
+        "free_conditions": "$0.50 credit for new accounts, no card.",
+        "cost": {
+          "input": 0.735,
+          "output": 2.205
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "mistralai/mistral-nemo": {
+        "id": "mistralai/mistral-nemo",
+        "name": "mistralai/mistral-nemo (UomiRouter)",
+        "free": true,
+        "free_conditions": "$0.50 credit for new accounts, no card.",
+        "cost": {
+          "input": 0.028927,
+          "output": 0.029925
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "moonshotai/kimi-k3": {
         "id": "moonshotai/kimi-k3",
         "name": "moonshotai/kimi-k3 (UomiRouter)",
@@ -480409,6 +483663,78 @@
         "free_conditions": "$0.50 signup credit, no card required (trial credit).",
         "limit": {
           "context": 1000000
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "moonshotai/kimi-k3.1-pro": {
+        "id": "moonshotai/kimi-k3.1-pro",
+        "name": "moonshotai/kimi-k3.1-pro (UomiRouter)",
+        "free": true,
+        "free_conditions": "$0.50 credit for new accounts, no card.",
+        "cost": {
+          "input": 1.88685,
+          "output": 10.728375
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "nvidia/nemotron-3-super-120b-a12b": {
+        "id": "nvidia/nemotron-3-super-120b-a12b",
+        "name": "nvidia/nemotron-3-super-120b-a12b (UomiRouter)",
+        "free": true,
+        "free_conditions": "$0.50 credit for new accounts, no card.",
+        "cost": {
+          "input": 0.07875,
+          "output": 0.42
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "nvidia/nemotron-3-ultra-550b-a55b": {
+        "id": "nvidia/nemotron-3-ultra-550b-a55b",
+        "name": "nvidia/nemotron-3-ultra-550b-a55b (UomiRouter)",
+        "free": true,
+        "free_conditions": "$0.50 credit for new accounts, no card.",
+        "cost": {
+          "input": 0.315,
+          "output": 1.26
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "nvidia/nemotron-3.5-super-vl": {
+        "id": "nvidia/nemotron-3.5-super-vl",
+        "name": "nvidia/nemotron-3.5-super-vl (UomiRouter)",
+        "free": true,
+        "free_conditions": "$0.50 credit for new accounts, no card.",
+        "cost": {
+          "input": 0.1575,
+          "output": 0.4935
         },
         "modalities": {
           "input": [
@@ -480453,6 +483779,24 @@
           ]
         }
       },
+      "qwen/qwen3-235b-a22b-2507": {
+        "id": "qwen/qwen3-235b-a22b-2507",
+        "name": "qwen/qwen3-235b-a22b-2507 (UomiRouter)",
+        "free": true,
+        "free_conditions": "$0.50 credit for new accounts, no card.",
+        "cost": {
+          "input": 0.114713,
+          "output": 0.686438
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "qwen/qwen3.5-397b-a17b": {
         "id": "qwen/qwen3.5-397b-a17b",
         "name": "qwen/qwen3.5-397b-a17b (UomiRouter)",
@@ -480460,6 +483804,24 @@
         "free_conditions": "$0.50 signup credit, no card required (trial credit).",
         "limit": {
           "context": 262000
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen/qwen3.6-27b": {
+        "id": "qwen/qwen3.6-27b",
+        "name": "qwen/qwen3.6-27b (UomiRouter)",
+        "free": true,
+        "free_conditions": "$0.50 credit for new accounts, no card.",
+        "cost": {
+          "input": 0.34986,
+          "output": 3.528
         },
         "modalities": {
           "input": [
@@ -480487,6 +483849,258 @@
           ]
         }
       },
+      "qwen/qwen3.8-2.4t-a95b": {
+        "id": "qwen/qwen3.8-2.4t-a95b",
+        "name": "qwen/qwen3.8-2.4t-a95b (UomiRouter)",
+        "free": true,
+        "free_conditions": "$0.50 credit for new accounts, no card.",
+        "cost": {
+          "input": 2.1,
+          "output": 6.3
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen/qwen3.8-27b": {
+        "id": "qwen/qwen3.8-27b",
+        "name": "qwen/qwen3.8-27b (UomiRouter)",
+        "free": true,
+        "free_conditions": "$0.50 credit for new accounts, no card.",
+        "cost": {
+          "input": 0.201277,
+          "output": 2.009781
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen/qwen3.8-flash": {
+        "id": "qwen/qwen3.8-flash",
+        "name": "qwen/qwen3.8-flash (UomiRouter)",
+        "free": true,
+        "free_conditions": "$0.50 credit for new accounts, no card.",
+        "cost": {
+          "input": 0.1575,
+          "output": 0.4935
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen/qwen4-35b-a3b": {
+        "id": "qwen/qwen4-35b-a3b",
+        "name": "qwen/qwen4-35b-a3b (UomiRouter)",
+        "free": true,
+        "free_conditions": "$0.50 credit for new accounts, no card.",
+        "cost": {
+          "input": 0.05775,
+          "output": 0.356767
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "stepfun/step-3.7-flash": {
+        "id": "stepfun/step-3.7-flash",
+        "name": "stepfun/step-3.7-flash (UomiRouter)",
+        "free": true,
+        "free_conditions": "$0.50 credit for new accounts, no card.",
+        "cost": {
+          "input": 0.21,
+          "output": 1.2075
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "tencent/hy4": {
+        "id": "tencent/hy4",
+        "name": "tencent/hy4 (UomiRouter)",
+        "free": true,
+        "free_conditions": "$0.50 credit for new accounts, no card.",
+        "cost": {
+          "input": 0.8757,
+          "output": 2.62605
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "tencent/hy4-flash": {
+        "id": "tencent/hy4-flash",
+        "name": "tencent/hy4-flash (UomiRouter)",
+        "free": true,
+        "free_conditions": "$0.50 credit for new accounts, no card.",
+        "cost": {
+          "input": 0.063,
+          "output": 0.2527
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "tencent/hy4-preview": {
+        "id": "tencent/hy4-preview",
+        "name": "tencent/hy4-preview (UomiRouter)",
+        "free": true,
+        "free_conditions": "$0.50 credit for new accounts, no card.",
+        "cost": {
+          "input": 0.8757,
+          "output": 2.62605
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "thinkingmachines/inkling-2-mini": {
+        "id": "thinkingmachines/inkling-2-mini",
+        "name": "thinkingmachines/inkling-2-mini (UomiRouter)",
+        "free": true,
+        "free_conditions": "$0.50 credit for new accounts, no card.",
+        "cost": {
+          "input": 0.025988,
+          "output": 0.10395
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "thinkingmachines/inkling-2-small": {
+        "id": "thinkingmachines/inkling-2-small",
+        "name": "thinkingmachines/inkling-2-small (UomiRouter)",
+        "free": true,
+        "free_conditions": "$0.50 credit for new accounts, no card.",
+        "cost": {
+          "input": 0.1575,
+          "output": 0.525
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "thinkingmachines/inkling-small": {
+        "id": "thinkingmachines/inkling-small",
+        "name": "thinkingmachines/inkling-small (UomiRouter)",
+        "free": true,
+        "free_conditions": "$0.50 credit for new accounts, no card.",
+        "cost": {
+          "input": 0.4725,
+          "output": 1.26
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "xiaomi/mimo-v2.6-flash": {
+        "id": "xiaomi/mimo-v2.6-flash",
+        "name": "xiaomi/mimo-v2.6-flash (UomiRouter)",
+        "free": true,
+        "free_conditions": "$0.50 credit for new accounts, no card.",
+        "cost": {
+          "input": 0.231,
+          "output": 0.4305
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "xiaomi/mimo-v2.6-pro": {
+        "id": "xiaomi/mimo-v2.6-pro",
+        "name": "xiaomi/mimo-v2.6-pro (UomiRouter)",
+        "free": true,
+        "free_conditions": "$0.50 credit for new accounts, no card.",
+        "cost": {
+          "input": 0.8421,
+          "output": 1.68735
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "z-ai/glm-5": {
+        "id": "z-ai/glm-5",
+        "name": "z-ai/glm-5 (UomiRouter)",
+        "free": true,
+        "free_conditions": "$0.50 credit for new accounts, no card.",
+        "cost": {
+          "input": 0.853125,
+          "output": 2.601375
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "z-ai/glm-5.1": {
         "id": "z-ai/glm-5.1",
         "name": "z-ai/glm-5.1 (UomiRouter)",
@@ -480494,6 +484108,60 @@
         "free_conditions": "$0.50 signup credit, no card required (trial credit).",
         "limit": {
           "context": 205000
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "z-ai/glm-5.2": {
+        "id": "z-ai/glm-5.2",
+        "name": "z-ai/glm-5.2 (UomiRouter)",
+        "free": true,
+        "free_conditions": "$0.50 credit for new accounts, no card.",
+        "cost": {
+          "input": 1.470241,
+          "output": 4.620756
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "z-ai/glm-5.3": {
+        "id": "z-ai/glm-5.3",
+        "name": "z-ai/glm-5.3 (UomiRouter)",
+        "free": true,
+        "free_conditions": "$0.50 credit for new accounts, no card.",
+        "cost": {
+          "input": 1.0794,
+          "output": 3.63615
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "z-ai/glm-5.3-flash": {
+        "id": "z-ai/glm-5.3-flash",
+        "name": "z-ai/glm-5.3-flash (UomiRouter)",
+        "free": true,
+        "free_conditions": "$0.50 credit for new accounts, no card.",
+        "cost": {
+          "input": 0.137142,
+          "output": 0.48825
         },
         "modalities": {
           "input": [
@@ -496880,6 +500548,63 @@
       "overlay"
     ],
     "models": {}
+  },
+  "vettly": {
+    "id": "vettly",
+    "name": "Vettly",
+    "api": "https://api.vettly.dev/v1",
+    "api_key_url": "https://vettly.dev/pricing",
+    "doc": "https://vettly.dev/pricing",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "image-moderation": {
+        "id": "image-moderation",
+        "name": "Image Moderation (Vettly)",
+        "free": true,
+        "free_conditions": "Free plan: 15,000 text + 1,000 image + 250 video decisions/month, no card.",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "text-moderation": {
+        "id": "text-moderation",
+        "name": "Text Moderation (Vettly)",
+        "free": true,
+        "free_conditions": "Free plan: 15,000 text + 1,000 image + 250 video decisions/month, no card.",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "video-moderation": {
+        "id": "video-moderation",
+        "name": "Video Moderation (Vettly)",
+        "free": true,
+        "free_conditions": "Free plan: 15,000 text + 1,000 image + 250 video decisions/month, no card.",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   },
   "vgenv": {
     "id": "vgenv",

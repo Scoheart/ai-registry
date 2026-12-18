@@ -35254,6 +35254,40 @@
           ]
         }
       },
+      "qwen-audio-3.1-asr-flash-filetrans": {
+        "id": "qwen-audio-3.1-asr-flash-filetrans",
+        "name": "Qwen-Audio-3.1-ASR-Flash-Filetrans (Alibaba)",
+        "cost": {
+          "input": 0.15,
+          "output": 0.47
+        },
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen-audio-3.1-asr-flash-message": {
+        "id": "qwen-audio-3.1-asr-flash-message",
+        "name": "Qwen-Audio-3.1-ASR-Flash-Message (Alibaba)",
+        "cost": {
+          "input": 0.93,
+          "output": 0.7
+        },
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "qwen-audio-3.1-live": {
         "id": "qwen-audio-3.1-live",
         "name": "Qwen-Audio-3.1-Live (Alibaba)",
@@ -55407,6 +55441,38 @@
           "output": 0
         },
         "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "apisfreellm": {
+    "id": "apisfreellm",
+    "name": "APIsFreeLLM",
+    "api": "https://api.apisfreellm.com/v1",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "free-ai": {
+        "id": "free-ai",
+        "name": "Free AI (APIsFreeLLM)",
+        "free": true,
+        "free_conditions": "Free, no key/signup: 10,000 requests or 10M tokens/day per IP.",
+        "limit": {
+          "context": 32000,
+          "output": 16000
+        },
+        "cost": {
+          "input": 0,
+          "output": 0
+        },
         "modalities": {
           "input": [
             "text"
@@ -84265,6 +84331,30 @@
           ]
         }
       },
+      "deepseek/deepseek-v4.1-flash-1214": {
+        "id": "deepseek/deepseek-v4.1-flash-1214",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "limit": {
+          "context": 1048576,
+          "output": 384000
+        },
+        "cost": {
+          "input": 0.3,
+          "output": 1.2,
+          "cache_read": 0.006
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "fireworks/ember-1": {
         "id": "fireworks/ember-1",
         "name": "Ember-1",
@@ -86191,10 +86281,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 1.68,
-          "output": 5.28,
-          "cache_read": 0.312,
-          "cache_write": 2.1
+          "input": 1.4,
+          "output": 4.4,
+          "cache_read": 0.26
         },
         "tool_call": true,
         "reasoning": true,

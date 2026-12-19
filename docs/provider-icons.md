@@ -58,3 +58,22 @@ git grep -inF "$id" -- data/models/icons/SOURCES.md data/models/providers
 2. 检查 Git 差异和来源表。只提交源文件、必要的测试、文档和工具。由 Registry 的 refresh 工作流生成 dist。等产物提交落到 main，再在该提交执行离线审计，比较缺口和摘要。审计命令读取仓库 dist，不会把临时构建当作已发布版本。
 3. 确认网关使用新快照。在 Providers 内置页抽查新增官网图、共享图、库图和保留空值的项目，核对图像确实加载、名称正确且没有退回字母。新图出错时先区分发布延迟、资源请求失败和图像不可解码。只有资源返回 200 仍不足以证明页面显示正常。
 4. 回退时仅撤回出错的绑定，核对其他 ID 的引用后再移除孤立文件。保留异常原因和来源记录，重新生成快照并复查消费者。
+
+## 2026-12-20 查证记录
+
+基线为 `9b8d0449`。2,216 个 Provider 中 599 个已有图，1,617 个需要核对。此表记录会影响后续判断的案例。每次更新前重新看官网，排除的是具体素材，不永久封禁某个品牌。逐图来源和校验值见 [SOURCES.md](../data/models/icons/SOURCES.md)。
+
+| 对象 | 证据与选择 | 再查条件 |
+| --- | --- | --- |
+| Scenario、Pika API Club | [Scenario 官方组织](https://github.com/scenario-labs) 验证了 scenario.com。[Pika 组织](https://github.com/Pika-Labs) 指回 pika.art，[产品公告](https://pika.art/blog/pika-api-club) 确认 API Club 属于该品牌。网站取图失败后，采用各自的组织头像 | 官网发布独立品牌包或组织迁移 |
+| Runpod | [品牌页](https://www.runpod.io/brandkit) 显式链接了两个尺寸的站点图标。选清晰的大图，保留 CDN 地址与声明页面 | 视觉识别系统更新 |
+| Rapid Router、Hemmingway | 核对产品域与实际图片。相同品牌的不同 ID 得到一致的原图，一份资产供多个引用 | 有独立子产品标识时重新判断 |
+| Aqua、Hive、RelayGPU、Rime、Fathom | 公开库中同名或缩写的条目可能属于别的产品。核对 aquavoice.com、thehive.ai、relaygpu.com、rime.ai、fathom.global，拒绝名称匹配单独作为证据 | 图标库上游出处能指回对应品牌 |
+| Evolvex、nRouter、Monid、Meldport | 页面引用了 OpenAI、Kling 或 Kimi 的图。只说明下游模型可用 | 站方提供自有图标 |
+| Genomic Intelligence、Tilde、Proto.cx | partners 目录、EuropeanCommission 字标、Bank of Rwanda 属于合作方或客户 | 独立站点标识或可信的官方组织头像 |
+| Beeknoee | [公开平台](https://platform.beeknoee.com/) 请求返回 403 和 HTML，无法取得合规原图 | 公开品牌页可用时再试，不绕过登录或挑战 |
+| Azure AI Content Safety、Translator | 查到的文档用图有用途限制，本轮未采用。仓库历史 ICO 在白底小尺寸预览中不清晰 | 有适用于产品列表的清晰官方素材 |
+| Clod、Docparser、Jevmodel、Sjinn | 曾遇到 JPEG。当前端到端只接受 PNG、SVG、WebP、ICO | 找到支持的原始格式，或另行评估转换规则 |
+| 多个无关站点 | 通用星形、闪电、三角和建站平台默认图会以不同文件名反复出现。缓存服务也会返回这些图 | 提供独立证据，定向查一项。无需批量重跑缓存服务 |
+
+图标库本轮核对版本为 [LobeHub 1.107.0](https://www.npmjs.com/package/@lobehub/icons-static-svg/v/1.107.0) 和 [Simple Icons 16.41.0](https://www.npmjs.com/package/simple-icons/v/16.41.0)。相关声明见 [LobeHub MIT](licenses/lobehub-MIT.txt)、[Simple Icons CC0](licenses/simple-icons-CC0.md) 和 [Simple Icons 免责声明](licenses/simple-icons-DISCLAIMER.md)。Models.dev 滚动更新，复查时请比对当时的 SHA-256。

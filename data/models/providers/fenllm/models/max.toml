@@ -1,0 +1,13 @@
+schema = 2
+name = "FenLLM Max"
+type = "chat"
+
+[cost.text.input]
+price = 1.6
+
+[cost.text.output]
+price = 13
+
+[modalities]
+input = [ "text", "image", "audio" ]
+output = [ "text" ]

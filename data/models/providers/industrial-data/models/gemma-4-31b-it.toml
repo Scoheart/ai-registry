@@ -1,0 +1,13 @@
+schema = 2
+name = "Gemma 4 31B IT"
+type = "chat"
+
+[cost.text.input]
+price = 0.825
+
+[cost.text.output]
+price = 1.265
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]

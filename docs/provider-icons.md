@@ -101,3 +101,20 @@ git grep -inF "$id" -- data/models/icons/SOURCES.md data/models/providers
 | 产品名与品牌名不同 | 先找厂商官方产品页，再回查图标库的具体品牌和版本。核对图案、归属与原始资源，避免把同集团其他产品的图标拿来代替 | [腾讯云机器翻译](https://cloud.tencent.com/product/tmt) 与 [LangSmith LLM Gateway](https://www.langchain.com/langsmith/llm-gateway) 分别核对到 Tencent Cloud 和 LangSmith，使用前述固定版本的 LobeHub 素材 |
 
 后续优先重查 Maxlayer 的静态品牌资源、FastInfra 独立标识、COCO API 的白底版本和 reAPI 的官方产品图。只要站点还是相同的通用模板、同一份无效响应或同一张缺乏归属证据的图，就保留空值。发布后用上述代表样本核对图片是否可见，再用一个暂缓采纳的条目确认字母回退。
+
+## 第三轮复查（2026-12-20）
+
+从 `f15079e8` 的 488 个空缺开始。本轮确认 242 个绑定，覆盖 1,165 条供应商模型记录，同一模型在不同平台分别计数。按固定输入，覆盖从 1,728 / 2,216 增至 1,970 / 2,216，仍有 246 项留空。95% 需要 2,106 个已核实的绑定。自建模板和没有合格素材的条目仍计入分母，禁止用框架图、模型作者标识、临时字母或人工合成图充数。
+
+### 本轮有效的查找办法
+
+- **检查被采集规则误排除的公开图标**。先比对站点最终域、声明位置和文件签名。带版本号的 Next.js 资源、独立 CDN、Mintlify 的租户定制图和页面内嵌的 data URI 也能提供证据。保留引用页面和最终资源地址。若域名、证书、访问权限或签名参数无法核实，只记录缺口。
+- **复查原始站点与公开文档**。上次导出的 CSV 为保护隐私过滤过部分网址，遇到空地址时应回到公开 Registry 数据核对主页或文档。无法从页面确认用途的 API、用户后台和认证地址不作采集入口。使用产品文档的触屏图、清单和页头标志交叉印证。TextRazor 的红色文件标记看起来像模板，但官网完整字标含有同样的红色折角和齿轮。相反，GitBook 默认图以及模型示例里的厂商图一律排除。
+- **扩展到提供商自己的代码和模型组织**。核对组织身份、反向域名与项目产品线。例如 [World Labs](https://huggingface.co/worldlabs) 和 [Miðeind](https://huggingface.co/mideind) 的组织资料可与品牌官网相互核对。检查头像的实际格式，有些 .jpeg 或 .png 地址返回 WebP。遇到名称相似却指向不同厂商的组织，保留空值。例如 [Union AI 服务](https://europeanailab.eu/) 与 union.ai 不能仅凭名称相配。
+- **按具体服务判断能否共享**。[Magnific 官方更名公告](https://www.magnific.com/ai/docs/freepik-is-now-magnific) 证实 Freepik 与 Magnific 的关系，已有图即来自 Magnific 文档。两个 Tartu 条目使用 [TartuNLP 同一翻译服务](https://github.com/TartuNLP/translation-api)。复用时核对真实服务地址和摘要，不把母集团所有产品自动映射成同一个标识。
+
+### 文件格式与显示
+
+本轮有 16 项仅转换文件格式，原始摘要和转换方式记在 [来源台账](../data/models/icons/SOURCES.md)。原始 JPEG 按原尺寸解码为 PNG，逐像素对比解码数据。对受系统配色影响、在固定白底可能不可见的独立 SVG，先检查没有活动内容和外部依赖，再通过 sharp / librsvg 以默认浅色、内在尺寸导出 PNG，不修改路径、不重绘、不裁切。COCO API 的原始 SVG 由产品页内嵌，台账记录声明页面及解码后的原始摘要。原图与输出文件的摘要分别用于核对来源和验证发布。
+
+复查时优先处理仍然缺少图标且模型数较多的供应商。Maxlayer 的公开入口存在 TLS 握手问题，FastInfra 尚缺独立品牌标识，reAPI 的同名个人账号不能作为组织证据。只有找到新的厂商资料或原入口恢复后再尝试。每轮按同一份上游输入比较模型与连接字段，并在发布后抽查图片实际显示及未入选项的字母回退。

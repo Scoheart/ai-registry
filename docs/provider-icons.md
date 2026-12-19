@@ -77,3 +77,9 @@ git grep -inF "$id" -- data/models/icons/SOURCES.md data/models/providers
 | 多个无关站点 | 通用星形、闪电、三角和建站平台默认图会以不同文件名反复出现。缓存服务也会返回这些图 | 提供独立证据，定向查一项。无需批量重跑缓存服务 |
 
 图标库本轮核对版本为 [LobeHub 1.107.0](https://www.npmjs.com/package/@lobehub/icons-static-svg/v/1.107.0) 和 [Simple Icons 16.41.0](https://www.npmjs.com/package/simple-icons/v/16.41.0)。相关声明见 [LobeHub MIT](licenses/lobehub-MIT.txt)、[Simple Icons CC0](licenses/simple-icons-CC0.md) 和 [Simple Icons 免责声明](licenses/simple-icons-DISCLAIMER.md)。Models.dev 滚动更新，复查时请比对当时的 SHA-256。
+
+## 2026-12-20 扩展结果
+
+基线 `9b8d0449` 共 2,216 个 Provider，已有图标 599 个。此次采纳 1,011 个绑定，涉及 998 个新增资产，其余复用已验证的资产。完成后覆盖 1,610 个 Provider，剩余 606 个，其中 400 个无候选，206 个有候选但未采纳。未采纳项保留字母回退，后续按上表的证据条件复查。
+
+用同一份 Models.dev 输入（SHA-256 `2d12c4f40c72938036c7d05f2a617b466afe0521e1c4a8545261009fbefbeae9`）比较前后目录。Provider 和模型数量保持 2,216 和 33,902。37 个原先没有本地覆盖的条目按现有编译规则新增 `sources` 中的 `overlay` 标记，其余非图标字段一致。完整性检查无损坏，历史格式提示 10 个，本轮无新增。逐项来源、资源地址和摘要见 [SOURCES.md](../data/models/icons/SOURCES.md)。

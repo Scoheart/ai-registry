@@ -11,7 +11,8 @@
     "build:mcps": "node scripts/build-mcps.ts",
     "test": "node --test",
     "lint": "node scripts/lint-models.ts",
-    "catalog:submit": "node scripts/submit-model-provider.ts"
+    "catalog:submit": "node scripts/submit-model-provider.ts",
+    "audit:icons": "node scripts/audit-icons.ts"
   },
   "dependencies": {
     "smol-toml": "1.9.1",

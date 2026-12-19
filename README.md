@@ -122,6 +122,10 @@ Edit [`data/mcps/servers.json`](https://github.com/Scoheart/ai-registry/edit/mai
 - Reserve `_meta["com.scoheart/catalog"]` for details the standard descriptor cannot express. Gateway hints can specify `auth`, a preferred `remote` index among multiple endpoints or a fallback `transport` when no remote or package is available. Long descriptions and Arca installation recipes stay in the extension. For remote Arca entries, select a `server.remotes` index with `arca.remote`. Do not add a directory source label.
 - Keep credential values, private endpoints and user settings in the consuming apps. Declare required inputs using placeholders.
 
+## Provider icons
+
+See the [provider icon research and review guide](docs/provider-icons.md) and [source attribution](data/models/icons/SOURCES.md). Run `npm run audit:icons` for a read-only, offline audit of the verified V2 snapshot, or `npm run --silent audit:icons -- --json` for JSON. Findings are ordered by model count. Broken references or checksums return a nonzero exit status. Format mismatches and potentially active SVG features are reported separately as review hints.
+
 ## Build and publish
 
 Use Node.js 24.11.0 or newer.

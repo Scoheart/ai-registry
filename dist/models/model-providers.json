@@ -52491,6 +52491,52 @@
       }
     }
   },
+  "answira": {
+    "id": "answira",
+    "name": "Answira",
+    "api": "https://answira.ai/api/v1",
+    "api_key_url": "https://www.answira.ai/inference/docs",
+    "doc": "https://www.answira.ai/inference/docs",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "qwen/qwen3-coder-next": {
+        "id": "qwen/qwen3-coder-next",
+        "name": "Qwen3 Coder Next",
+        "cost": {
+          "input": 0.07,
+          "output": 0.3
+        },
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "zai-org/GLM-4.7-FP8": {
+        "id": "zai-org/GLM-4.7-FP8",
+        "name": "GLM-4.7 FP8",
+        "cost": {
+          "input": 0.475,
+          "output": 2
+        },
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "antdigital-dtmaas": {
     "id": "antdigital-dtmaas",
     "name": "Ant Digital DTMaaS (蚂蚁数科)",
@@ -60395,6 +60441,188 @@
         "modalities": {
           "input": [
             "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "aperture-ai": {
+    "id": "aperture-ai",
+    "name": "Aperture",
+    "api": "https://aperture-ai.run/api/v1",
+    "api_key_url": "https://aperture-ai.run/developers/docs.html",
+    "doc": "https://aperture-ai.run/developers/docs.html",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "anthropic/claude-haiku-5.5": {
+        "id": "anthropic/claude-haiku-5.5",
+        "name": "claude-haiku-5.5",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "anthropic/claude-opus-5.5": {
+        "id": "anthropic/claude-opus-5.5",
+        "name": "claude-opus-5.5",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "anthropic/claude-sonnet-5.5": {
+        "id": "anthropic/claude-sonnet-5.5",
+        "name": "claude-sonnet-5.5",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek/deepseek-v4-pro": {
+        "id": "deepseek/deepseek-v4-pro",
+        "name": "deepseek-v4-pro",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek/deepseek-v4.1-flash": {
+        "id": "deepseek/deepseek-v4.1-flash",
+        "name": "deepseek-v4.1-flash",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "google/gemini-4-argon": {
+        "id": "google/gemini-4-argon",
+        "name": "gemini-4-argon",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "google/gemini-4-hydrogen": {
+        "id": "google/gemini-4-hydrogen",
+        "name": "gemini-4-hydrogen",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/gpt-6-luna": {
+        "id": "openai/gpt-6-luna",
+        "name": "gpt-6-luna",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/gpt-6.2-astra": {
+        "id": "openai/gpt-6.2-astra",
+        "name": "gpt-6.2-astra",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/gpt-6.2-sol": {
+        "id": "openai/gpt-6.2-sol",
+        "name": "gpt-6.2-sol",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen/qwen3.7-max": {
+        "id": "qwen/qwen3.7-max",
+        "name": "qwen3.7-max",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen/qwen3.7-plus": {
+        "id": "qwen/qwen3.7-plus",
+        "name": "qwen3.7-plus",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "x-ai/grok-4.3": {
+        "id": "x-ai/grok-4.3",
+        "name": "grok-4.3",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
           ],
           "output": [
             "text"
@@ -68720,6 +68948,48 @@
         "id": "assetfeed/assetfeed-rerank-v1",
         "name": "AssetFeed Rerank v1",
         "type": "reranking"
+      }
+    }
+  },
+  "assisters": {
+    "id": "assisters",
+    "name": "Assisters",
+    "api": "https://api.assisters.dev/v1",
+    "api_key_url": "https://www.assisters.dev/docs/models/assisters-code-v1",
+    "doc": "https://www.assisters.dev/docs/models/assisters-code-v1",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "assisters-code-v1": {
+        "id": "assisters-code-v1",
+        "name": "Code v1",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "assisters-embed-v1": {
+        "id": "assisters-embed-v1",
+        "name": "assisters-embed-v1",
+        "cost": {
+          "input": 0.4,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       }
     }
   },
@@ -85833,6 +86103,74 @@
       }
     }
   },
+  "bithuman": {
+    "id": "bithuman",
+    "name": "bitHuman",
+    "api": "https://api.bithuman.ai",
+    "api_key_url": "https://docs.bithuman.ai/api/video.md",
+    "doc": "https://docs.bithuman.ai/api/video.md",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "essence-1": {
+        "id": "essence-1",
+        "name": "Essence 1",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "audio",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "essence-2": {
+        "id": "essence-2",
+        "name": "Essence 2",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "audio",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "expression-1": {
+        "id": "expression-1",
+        "name": "Expression 1",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "audio",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "expression-2": {
+        "id": "expression-2",
+        "name": "Expression 2",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "audio",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      }
+    }
+  },
   "bizimzeka": {
     "id": "bizimzeka",
     "name": "BizimZeka",
@@ -89969,7 +90307,22 @@
     "sources": [
       "overlay"
     ],
-    "models": {}
+    "models": {
+      "speak": {
+        "id": "speak",
+        "name": "CereVoice Cloud TTS (POST /v2/speak)",
+        "free": true,
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      }
+    }
   },
   "cerit-sc-aiaas": {
     "id": "cerit-sc-aiaas",
@@ -90108,6 +90461,216 @@
         "modalities": {
           "input": [
             "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "chainmind": {
+    "id": "chainmind",
+    "name": "ChainMind",
+    "api": "https://api.chainmind.com.ng/v1",
+    "api_key_url": "https://chainmind.com.ng/docs.php",
+    "doc": "https://chainmind.com.ng/docs.php",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "bakllava": {
+        "id": "bakllava",
+        "name": "BakLLaVA",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "codellama": {
+        "id": "codellama",
+        "name": "Code Llama",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-coder": {
+        "id": "deepseek-coder",
+        "name": "DeepSeek Coder",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "llama3.1:70b": {
+        "id": "llama3.1:70b",
+        "name": "Llama 3.1 70B",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "llama3.1:8b": {
+        "id": "llama3.1:8b",
+        "name": "Llama 3.1 8B",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "llama3.2:3b": {
+        "id": "llama3.2:3b",
+        "name": "Llama 3.2 3B",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "llava": {
+        "id": "llava",
+        "name": "LLaVA",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "mistral": {
+        "id": "mistral",
+        "name": "Mistral",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "mixtral:8x7b": {
+        "id": "mixtral:8x7b",
+        "name": "Mixtral 8x7B",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "mxbai-embed-large": {
+        "id": "mxbai-embed-large",
+        "name": "mxbai Embed Large",
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "nomic-embed-text": {
+        "id": "nomic-embed-text",
+        "name": "Nomic Embed Text",
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "phi3:mini": {
+        "id": "phi3:mini",
+        "name": "Phi-3 Mini",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen2.5-coder": {
+        "id": "qwen2.5-coder",
+        "name": "Qwen2.5 Coder",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen2:0.5b": {
+        "id": "qwen2:0.5b",
+        "name": "Qwen2 0.5B",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "tinyllama": {
+        "id": "tinyllama",
+        "name": "TinyLlama",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
           ],
           "output": [
             "text"
@@ -147225,7 +147788,22 @@
       "overlay"
     ],
     "free": true,
-    "models": {}
+    "models": {
+      "document_capturing": {
+        "id": "document_capturing",
+        "name": "Doxis AI.dp Document Capturing / OCR",
+        "type": "ocr",
+        "modalities": {
+          "input": [
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   },
   "dreamprompting": {
     "id": "dreamprompting",
@@ -159071,6 +159649,185 @@
           "input": [
             "text",
             "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "entailabs": {
+    "id": "entailabs",
+    "name": "Entai Labs Inference",
+    "api": "https://entailabs.ai/openai/v1",
+    "api_key_url": "https://entailabs.ai/inference",
+    "doc": "https://entailabs.ai/inference",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "anthropic/claude-sonnet-4.5": {
+        "id": "anthropic/claude-sonnet-4.5",
+        "name": "claude-sonnet-4.5",
+        "cost": {
+          "input": 3,
+          "output": 15
+        },
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek/deepseek-v3.2": {
+        "id": "deepseek/deepseek-v3.2",
+        "name": "deepseek-v3.2",
+        "cost": {
+          "input": 0.28,
+          "output": 0.42
+        },
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "entai-moe": {
+        "id": "entai-moe",
+        "name": "Entai MoE Autorouter",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "google/gemini-2.5-pro": {
+        "id": "google/gemini-2.5-pro",
+        "name": "gemini-2.5-pro",
+        "cost": {
+          "input": 1.25,
+          "output": 10
+        },
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "meta-llama/llama-4-maverick": {
+        "id": "meta-llama/llama-4-maverick",
+        "name": "llama-4-maverick",
+        "cost": {
+          "input": 0.2,
+          "output": 0.6
+        },
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "meta-llama/llama-4-scout": {
+        "id": "meta-llama/llama-4-scout",
+        "name": "llama-4-scout",
+        "cost": {
+          "input": 0.11,
+          "output": 0.34
+        },
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "mistralai/mistral-large": {
+        "id": "mistralai/mistral-large",
+        "name": "mistral-large",
+        "cost": {
+          "input": 2,
+          "output": 6
+        },
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/gpt-4.1": {
+        "id": "openai/gpt-4.1",
+        "name": "gpt-4.1",
+        "cost": {
+          "input": 2,
+          "output": 8
+        },
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/gpt-4.1-mini": {
+        "id": "openai/gpt-4.1-mini",
+        "name": "gpt-4.1-mini",
+        "cost": {
+          "input": 0.4,
+          "output": 1.6
+        },
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen/qwen3-235b": {
+        "id": "qwen/qwen3-235b",
+        "name": "qwen3-235b",
+        "cost": {
+          "input": 0.25,
+          "output": 1
+        },
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
           ],
           "output": [
             "text"
@@ -215903,6 +216660,20 @@
         "name": "HeyGen Avatar 6",
         "type": "video"
       },
+      "heygen-avatar-6-turbo": {
+        "id": "heygen-avatar-6-turbo",
+        "name": "HeyGen Avatar 6 Turbo",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "audio"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
       "heygen-video-1": {
         "id": "heygen-video-1",
         "name": "HeyGen Video 1",
@@ -226369,6 +227140,162 @@
       "openai/gpt-6-luna": {
         "id": "openai/gpt-6-luna",
         "name": "openai/gpt-6-luna"
+      }
+    }
+  },
+  "indos": {
+    "id": "indos",
+    "name": "Indos",
+    "api": "https://api.indos.tech/v1",
+    "api_key_url": "https://indos.tech/docs",
+    "doc": "https://indos.tech/docs",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "anthropic/claude-fable-5": {
+        "id": "anthropic/claude-fable-5",
+        "name": "claude-fable-5",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek/deepseek-v4-flash": {
+        "id": "deepseek/deepseek-v4-flash",
+        "name": "deepseek-v4-flash",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek/deepseek-v4-pro": {
+        "id": "deepseek/deepseek-v4-pro",
+        "name": "deepseek-v4-pro",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini/gemini-2.5-pro": {
+        "id": "gemini/gemini-2.5-pro",
+        "name": "gemini-2.5-pro",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gnani/timbre-v2.5": {
+        "id": "gnani/timbre-v2.5",
+        "name": "timbre-v2.5",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "openai/gpt-4o-mini-tts": {
+        "id": "openai/gpt-4o-mini-tts",
+        "name": "gpt-4o-mini-tts",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "openai/gpt-5.5": {
+        "id": "openai/gpt-5.5",
+        "name": "gpt-5.5",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/tts-1": {
+        "id": "openai/tts-1",
+        "name": "tts-1",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "qwen/qwen3-max-thinking": {
+        "id": "qwen/qwen3-max-thinking",
+        "name": "qwen3-max-thinking",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "sarvam/sarvam-105b": {
+        "id": "sarvam/sarvam-105b",
+        "name": "sarvam-105b",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "sarvam/sarvam-105b-conversations": {
+        "id": "sarvam/sarvam-105b-conversations",
+        "name": "sarvam-105b-conversations",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       }
     }
   },
@@ -264136,6 +265063,47 @@
           ],
           "output": [
             "text"
+          ]
+        }
+      }
+    }
+  },
+  "liveavatar": {
+    "id": "liveavatar",
+    "name": "LiveAvatar by HeyGen",
+    "api": "https://api.liveavatar.com/v1",
+    "api_key_url": "https://docs.liveavatar.com/",
+    "doc": "https://docs.liveavatar.com/",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "FULL": {
+        "id": "FULL",
+        "name": "LiveAvatar FULL (managed agent)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "audio"
+          ],
+          "output": [
+            "video",
+            "audio"
+          ]
+        }
+      },
+      "LITE": {
+        "id": "LITE",
+        "name": "LiveAvatar LITE (bring your own agent)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "video"
           ]
         }
       }
@@ -313074,6 +314042,44 @@
       }
     }
   },
+  "misar": {
+    "id": "misar",
+    "name": "Misar",
+    "api": "https://api.misar.io/coder/v1",
+    "api_key_url": "https://docs.misar.io/dev/api-reference/completions",
+    "doc": "https://docs.misar.io/dev/api-reference/completions",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "misar-flash": {
+        "id": "misar-flash",
+        "name": "misar-flash",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "misar-pro": {
+        "id": "misar-pro",
+        "name": "misar-pro",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "mistral": {
     "id": "mistral",
     "name": "Mistral",
@@ -323380,6 +324386,45 @@
       "hans-2": {
         "id": "hans-2",
         "name": "Hans 2.0"
+      }
+    }
+  },
+  "mozout": {
+    "id": "mozout",
+    "name": "MozOut AI Gateway",
+    "api": "https://api.mozout.co.mz/v1",
+    "api_key_url": "https://www.mozout.co.mz/en/ai-gateway",
+    "doc": "https://www.mozout.co.mz/en/ai-gateway",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "deepseek-ai/deepseek-v4-flash": {
+        "id": "deepseek-ai/deepseek-v4-flash",
+        "name": "DeepSeek V4 Flash",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "moonshotai/kimi-k2.6": {
+        "id": "moonshotai/kimi-k2.6",
+        "name": "Kimi K2.6",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       }
     }
   },
@@ -361382,6 +362427,44 @@
       }
     }
   },
+  "netways-nws": {
+    "id": "netways-nws",
+    "name": "NETWAYS Web Services (NWS)",
+    "api": "https://api.ai.nws.netways.de",
+    "api_key_url": "https://nws.netways.de/en/blog/2026/02/25/new-managed-ai-models/",
+    "doc": "https://nws.netways.de/en/blog/2026/02/25/new-managed-ai-models/",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "BAAI/bge-m3": {
+        "id": "BAAI/bge-m3",
+        "name": "BAAI/bge-m3",
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "BAAI/bge-reranker-v2-m3": {
+        "id": "BAAI/bge-reranker-v2-m3",
+        "name": "BAAI/bge-reranker-v2-m3",
+        "type": "reranking",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "neuphonic": {
     "id": "neuphonic",
     "name": "Neuphonic",
@@ -384438,6 +385521,96 @@
       }
     }
   },
+  "omevai": {
+    "id": "omevai",
+    "name": "OmevAI",
+    "api": "https://llmapi.omev.be",
+    "api_key_url": "https://usage.omev.be/docs/api/nlp/",
+    "doc": "https://usage.omev.be/docs/api/nlp/",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "analyzeEntities": {
+        "id": "analyzeEntities",
+        "name": "Entities",
+        "type": "extraction",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "analyzeEntitySentiment": {
+        "id": "analyzeEntitySentiment",
+        "name": "Entity sentiment",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "analyzeSentiment": {
+        "id": "analyzeSentiment",
+        "name": "Sentiment",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "annotateText": {
+        "id": "annotateText",
+        "name": "Annotate text",
+        "type": "extraction",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "classifyText": {
+        "id": "classifyText",
+        "name": "Classify text",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "moderateText": {
+        "id": "moderateText",
+        "name": "Moderation",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "omicx": {
     "id": "omicx",
     "name": "OMICX",
@@ -396655,6 +397828,35 @@
       }
     }
   },
+  "openrelay": {
+    "id": "openrelay",
+    "name": "OpenRelay",
+    "api": "https://inference.openrelay.inc/v1",
+    "api_key_url": "https://docs.openrelay.inc/docs/inference/embeddings",
+    "doc": "https://docs.openrelay.inc/docs/inference/embeddings",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "openrelay/bge-m3": {
+        "id": "openrelay/bge-m3",
+        "name": "BGE-M3 (OpenRelay)",
+        "cost": {
+          "input": 0.013,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "openrouter": {
     "id": "openrouter",
     "name": "OpenRouter",
@@ -408807,6 +410009,188 @@
           "input": [
             "text",
             "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "opentoken-kr": {
+    "id": "opentoken-kr",
+    "name": "OpenToken",
+    "api": "https://api.opentoken.kr/v1",
+    "api_key_url": "https://opentoken.kr/docs/models",
+    "doc": "https://opentoken.kr/docs/models",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "anthropic/claude-haiku-4-5": {
+        "id": "anthropic/claude-haiku-4-5",
+        "name": "claude-haiku-4-5",
+        "cost": {
+          "input": 1,
+          "output": 5
+        },
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "anthropic/claude-opus-4-6": {
+        "id": "anthropic/claude-opus-4-6",
+        "name": "claude-opus-4-6",
+        "cost": {
+          "input": 5,
+          "output": 25
+        },
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "anthropic/claude-opus-4-7": {
+        "id": "anthropic/claude-opus-4-7",
+        "name": "claude-opus-4-7",
+        "cost": {
+          "input": 5,
+          "output": 25
+        },
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "anthropic/claude-sonnet-4-5": {
+        "id": "anthropic/claude-sonnet-4-5",
+        "name": "claude-sonnet-4-5",
+        "cost": {
+          "input": 3,
+          "output": 15
+        },
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "anthropic/claude-sonnet-4-6": {
+        "id": "anthropic/claude-sonnet-4-6",
+        "name": "claude-sonnet-4-6",
+        "cost": {
+          "input": 3,
+          "output": 15
+        },
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "google/gemini-2.5-pro": {
+        "id": "google/gemini-2.5-pro",
+        "name": "gemini-2.5-pro",
+        "cost": {
+          "input": 1.25,
+          "output": 10
+        },
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "google/gemini-3-flash": {
+        "id": "google/gemini-3-flash",
+        "name": "gemini-3-flash",
+        "cost": {
+          "input": 0.5,
+          "output": 3
+        },
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "google/gemini-3.1-flash-lite": {
+        "id": "google/gemini-3.1-flash-lite",
+        "name": "gemini-3.1-flash-lite",
+        "cost": {
+          "input": 0.25,
+          "output": 1.5
+        },
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "google/gemini-3.1-pro": {
+        "id": "google/gemini-3.1-pro",
+        "name": "gemini-3.1-pro",
+        "cost": {
+          "input": 2,
+          "output": 12
+        },
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "google/text-embedding-004": {
+        "id": "google/text-embedding-004",
+        "name": "Text Embedding 004",
+        "cost": {
+          "input": 0.025,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
           ],
           "output": [
             "text"
@@ -425788,6 +427172,35 @@
           ],
           "output": [
             "audio"
+          ]
+        }
+      }
+    }
+  },
+  "peryn": {
+    "id": "peryn",
+    "name": "Peryn",
+    "api": "https://api.peryn.ai/v1",
+    "api_key_url": "https://docs.peryn.ai/",
+    "doc": "https://docs.peryn.ai/",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "llama-3.1-8b-instruct": {
+        "id": "llama-3.1-8b-instruct",
+        "name": "Llama 3.1 8B Instruct",
+        "cost": {
+          "input": 0.014,
+          "output": 0.028
+        },
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
           ]
         }
       }
@@ -525474,6 +526887,58 @@
       }
     }
   },
+  "tabularis-ai": {
+    "id": "tabularis-ai",
+    "name": "Tabularis.AI",
+    "api": "https://api.tabularis.ai/v1",
+    "api_key_url": "https://tabularis.ai/sentiment-analysis/",
+    "doc": "https://tabularis.ai/sentiment-analysis/",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "analyze": {
+        "id": "analyze",
+        "name": "Analyze (sentiment + emotion)",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "emotions": {
+        "id": "emotions",
+        "name": "Emotions",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "sentiment": {
+        "id": "sentiment",
+        "name": "Sentiment",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "taggun": {
     "id": "taggun",
     "name": "Taggun",
@@ -530735,6 +532200,171 @@
           ],
           "output": [
             "image"
+          ]
+        }
+      }
+    }
+  },
+  "tensorfactory": {
+    "id": "tensorfactory",
+    "name": "TensorFactory",
+    "api": "https://api.tensorfactory.ai/v1",
+    "api_key_url": "https://tensorfactory.ai/docs/guides/embeddings/",
+    "doc": "https://tensorfactory.ai/docs/guides/embeddings/",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "baai/bge-m3": {
+        "id": "baai/bge-m3",
+        "name": "BGE-M3",
+        "cost": {
+          "input": 0.0125,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "google/embeddinggemma-2": {
+        "id": "google/embeddinggemma-2",
+        "name": "EmbeddingGemma 2",
+        "cost": {
+          "input": 0.0063,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "nvidia/nemotron-3.5-embed-1b": {
+        "id": "nvidia/nemotron-3.5-embed-1b",
+        "name": "Nemotron 3.5 Embed 1B",
+        "cost": {
+          "input": 0.0188,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "nvidia/nemotron-3.5-embed-8b": {
+        "id": "nvidia/nemotron-3.5-embed-8b",
+        "name": "Nemotron 3.5 Embed 8B",
+        "cost": {
+          "input": 0.0438,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "perplexity/pplx-embed-v2-context-0.6b": {
+        "id": "perplexity/pplx-embed-v2-context-0.6b",
+        "name": "PPLX Embed v2 Context 0.6B",
+        "cost": {
+          "input": 0.025,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "perplexity/pplx-embed-v2-context-9b": {
+        "id": "perplexity/pplx-embed-v2-context-9b",
+        "name": "PPLX Embed v2 Context 9B",
+        "cost": {
+          "input": 0.15,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen/qwen3-embedding-0.6b": {
+        "id": "qwen/qwen3-embedding-0.6b",
+        "name": "Qwen3 Embedding 0.6B",
+        "cost": {
+          "input": 0.0125,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen/qwen3-embedding-4b": {
+        "id": "qwen/qwen3-embedding-4b",
+        "name": "Qwen3 Embedding 4B",
+        "cost": {
+          "input": 0.025,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen/qwen3-embedding-8b": {
+        "id": "qwen/qwen3-embedding-8b",
+        "name": "Qwen3 Embedding 8B",
+        "cost": {
+          "input": 0.0125,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
           ]
         }
       }
@@ -550135,6 +551765,116 @@
       }
     }
   },
+  "unified-ng": {
+    "id": "unified-ng",
+    "name": "Unified NG",
+    "api": "https://api.unified.ng/v1",
+    "api_key_url": "https://unified.ng/",
+    "doc": "https://unified.ng/",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "deepseek-v4-flash-0731": {
+        "id": "deepseek-v4-flash-0731",
+        "name": "deepseek-v4-flash-0731",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4-pro-0813": {
+        "id": "deepseek-v4-pro-0813",
+        "name": "deepseek-v4-pro-0813",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4.1-flash-1017": {
+        "id": "deepseek-v4.1-flash-1017",
+        "name": "deepseek-v4.1-flash-1017",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemma-3-12b-it": {
+        "id": "gemma-3-12b-it",
+        "name": "Gemma 3 12B IT",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.2": {
+        "id": "glm-5.2",
+        "name": "glm-5.2",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.3": {
+        "id": "glm-5.3",
+        "name": "glm-5.3",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.3-flash": {
+        "id": "glm-5.3-flash",
+        "name": "glm-5.3-flash",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "unifyllm": {
     "id": "unifyllm",
     "name": "UnifyLLM",
@@ -557069,6 +558809,57 @@
         "id": "verbatik/speech-lite",
         "name": "Speech Lite",
         "type": "speech"
+      }
+    }
+  },
+  "verbio": {
+    "id": "verbio",
+    "name": "Verbio Speech Center",
+    "api": "https://us.rest.speechcenter.verbio.com/api/v1",
+    "api_key_url": "https://doc.speechcenter.verbio.com/",
+    "doc": "https://doc.speechcenter.verbio.com/",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "recognize": {
+        "id": "recognize",
+        "name": "Speech-to-Text Pre-Recorded (POST /api/v1/recognize)",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "recognize_grammars": {
+        "id": "recognize_grammars",
+        "name": "Speech-to-Text Grammars (POST /api/v1/recognize_grammars)",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "synthesize": {
+        "id": "synthesize",
+        "name": "Text-to-Speech (POST /api/v1/synthesize)",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
       }
     }
   },
@@ -585997,6 +587788,44 @@
             "image",
             "video",
             "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "zanii-llm": {
+    "id": "zanii-llm",
+    "name": "Zanii LLM",
+    "api": "https://llm.zanii.agency/v1",
+    "api_key_url": "https://llm.zanii.agency/",
+    "doc": "https://llm.zanii.agency/",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "glm-4.7-flash": {
+        "id": "glm-4.7-flash",
+        "name": "GLM-4.7 Flash",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3.8-27b": {
+        "id": "qwen3.8-27b",
+        "name": "Qwen3.8 27B",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
           ],
           "output": [
             "text"

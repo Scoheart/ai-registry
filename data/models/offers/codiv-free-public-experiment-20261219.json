@@ -1,0 +1,44 @@
+{
+  "id": "codiv-free-public-experiment-20261219",
+  "title": "Codiv 免费公开实验：5M tokens/天、50M/月，60 RPM，免绑卡",
+  "platform": "Codiv",
+  "provider_id": "codiv",
+  "model_ids": [
+    "pplx-decider-v1.3",
+    "diffusiongemma-26b"
+  ],
+  "summary": "据 Codiv 官网 2026-12-19 核实：免费公开实验期间每账号 5M tokens/天、50M tokens/月，60 请求/分钟，免绑卡，额度由 System One 读取与文本生成共享。模型 pplx-decider-v1.3 为 decision 模型，经 POST /v1/systemone 与 /v1/decisions 调用，不在 /v1/chat/completions 生成文本；diffusiongemma-26b 可经 OpenAI 兼容 /v1/chat/completions 生成文本。两者上下文均 32,768。Base URL https://api.codiv.ai/v1。实验结束时间未公布。",
+  "free_terms": "5M tokens/day and 50M tokens/month per account while the free public experiment runs; 60 RPM; no card required; shared by System One reads and text generation.",
+  "url": "https://codiv.ai/",
+  "collected_at": "2026-12-19T18:59:00Z",
+  "deadline": null,
+  "expired": false,
+  "claim_guide": [
+    {
+      "step": "打开官网",
+      "detail": "确认仍写免费公开实验 5M/天、50M/月、免绑卡。",
+      "url": "https://codiv.ai/"
+    },
+    {
+      "step": "注册并创建 API Key",
+      "detail": "用 Google/GitHub/邮箱登录后创建 Key（最多 10 把）。若要求绑卡请停止。"
+    },
+    {
+      "step": "配置接口",
+      "detail": "Base URL https://api.codiv.ai/v1；文本生成用 diffusiongemma-26b 调 /v1/chat/completions，decision 用 pplx-decider-v1.3 调 /v1/systemone 或 /v1/decisions。"
+    }
+  ],
+  "product": "Codiv API",
+  "model": "pplx-decider-v1.3、diffusiongemma-26b",
+  "type": "免费实验",
+  "category": "providers",
+  "section": "provider",
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-19 核实官网 https://codiv.ai/ 及文档 docs/guides/text-generation、docs/api-reference/chat-completions、docs/guides/jev-compatibility。"
+}

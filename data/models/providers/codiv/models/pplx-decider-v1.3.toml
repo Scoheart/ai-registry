@@ -1,0 +1,16 @@
+schema = 2
+name = "Perplexity Decider v1.3"
+type = "decision"
+
+[limit]
+context = 32768
+
+[cost.text.input]
+price = 0
+
+[cost.text.output]
+price = 0
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]

@@ -1,0 +1,25 @@
+schema = 2
+name = "Upstage: Solar Pro 4 Contributor"
+
+[cost.text.input]
+price = 0.1
+
+[cost.text.input.cache]
+read = 0.02
+
+[cost.text.output]
+price = 0.39
+
+[limit]
+context = 524288
+output = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.reasoning]
+supported = true
+
+[capabilities.tools]
+supported = true

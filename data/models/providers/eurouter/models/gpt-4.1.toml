@@ -1,0 +1,17 @@
+schema = 2
+name = "GPT-4.1"
+
+[limit]
+context = 1047576
+
+[cost.text.input]
+price = 2.2
+
+[cost.text.input.cache]
+read = 0.55
+
+[cost.text.output]
+price = 8.8
+
+[capabilities.tools]
+supported = true

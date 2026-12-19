@@ -1,0 +1,22 @@
+version = 1
+_existing_only = true
+api_key_url = "https://cheapllm.shop/signup"
+icon = "cheapllm-shop.png"
+aliases = [ "cheapllm-shop" ]
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://cheapllm.shop/v1"
+auth_required = true
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://cheapllm.shop/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://cheapllm.shop/v1"
+auth_required = true
+catalog_pricing = false

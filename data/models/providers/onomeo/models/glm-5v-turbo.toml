@@ -1,0 +1,15 @@
+schema = 2
+name = "glm-5v-turbo (onomeo)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 1.8
+
+[cost.text.input.cache]
+read = 0.36
+
+[cost.text.output]
+price = 6

@@ -1,0 +1,15 @@
+schema = 2
+name = "Anthropic: Claude Haiku 4.5 (batch)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.55
+
+[cost.text.output]
+price = 2.75
+
+[limit]
+context = 200000

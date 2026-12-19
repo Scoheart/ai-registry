@@ -1,0 +1,22 @@
+schema = 2
+name = "TNG: DeepSeek R1T2 Chimera"
+
+[cost.text.input]
+price = 1.08
+
+[cost.text.input.cache]
+read = 0.02
+
+[cost.text.output]
+price = 2.84
+
+[limit]
+context = 131072
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.reasoning]
+supported = true

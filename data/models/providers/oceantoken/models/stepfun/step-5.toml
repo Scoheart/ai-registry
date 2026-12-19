@@ -1,0 +1,13 @@
+schema = 2
+base_model = "stepfun/step-5"
+base_model_omit = [ "reasoning", "tool_call", "limit.input", "limit.output" ]
+name = "stepfun/step-5 (OceanToken)"
+
+[cost.text.input]
+price = 1
+
+[cost.text.output]
+price = 2.7
+
+[limit]
+context = 1050000

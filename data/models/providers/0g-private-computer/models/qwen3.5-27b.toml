@@ -1,0 +1,12 @@
+schema = 2
+name = "Qwen3.5-27B"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 262144
+
+[capabilities.tools]
+supported = true

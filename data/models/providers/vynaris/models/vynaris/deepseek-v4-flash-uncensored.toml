@@ -1,0 +1,18 @@
+schema = 2
+name = "DeepSeek V4 Flash Uncensored (Vynaris)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 2
+
+[cost.text.output]
+price = 11
+
+[limit]
+context = 131072
+
+[capabilities.tools]
+supported = true

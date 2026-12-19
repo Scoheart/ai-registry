@@ -1,0 +1,15 @@
+schema = 2
+name = "MiniMax: MiniMax M3 (batch)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.2464
+
+[cost.text.output]
+price = 0.968
+
+[limit]
+context = 524288

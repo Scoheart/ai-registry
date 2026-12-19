@@ -1,0 +1,14 @@
+version = 1
+_existing_only = true
+icon = "klokintegration.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api-gw.klok.ipaas.se/proxy/kloker-key/v1"
+auth_required = true
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://ai.klok.ipaas.se/proxy/kloker-key/v1"
+auth_required = true
+catalog_pricing = false

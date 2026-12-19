@@ -1,0 +1,16 @@
+schema = 2
+name = "Tencent HY4"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 1024000
+output = 64000
+
+[cost.text.input]
+price = 0.42
+
+[cost.text.output]
+price = 1.25

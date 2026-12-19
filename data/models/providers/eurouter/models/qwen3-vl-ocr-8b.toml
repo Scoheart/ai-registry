@@ -1,0 +1,12 @@
+schema = 2
+name = "Qwen3 VL OCR 8B"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 65536
+
+[capabilities.tools]
+supported = true

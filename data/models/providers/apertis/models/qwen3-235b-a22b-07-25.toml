@@ -1,0 +1,15 @@
+schema = 2
+name = "Qwen3 235B A22B 2507 (Apertis AI)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.3
+
+[cost.text.output]
+price = 1.7
+
+[limit]
+context = 262000

@@ -1,0 +1,16 @@
+version = 1
+_existing_only = true
+api_key_url = "https://console.volcengine.com/ark/region:ark%2Bcn-beijing/apiKey"
+icon = "volcengine.png"
+search_names = [ "Volcengine Ark (火山方舟)" ]
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://ark.cn-beijing.volces.com/api/v3"
+auth_required = true
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://ark.cn-beijing.volces.com/api/v3"
+auth_required = true
+catalog_pricing = false

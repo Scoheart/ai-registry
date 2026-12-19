@@ -1,0 +1,18 @@
+schema = 2
+name = "SentX-3"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 500000
+
+[cost.text.input]
+price = 3
+
+[cost.text.output]
+price = 10
+
+[capabilities.tools]
+supported = true

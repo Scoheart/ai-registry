@@ -1,0 +1,15 @@
+schema = 2
+name = "gemini-3.8-flash (ChinaAPI)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.75
+
+[cost.text.output]
+price = 3.75
+
+[limit]
+context = 1000000

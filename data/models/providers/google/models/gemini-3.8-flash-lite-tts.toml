@@ -1,0 +1,16 @@
+schema = 2
+name = "Gemini 3.8 Flash Lite TTS"
+type = "speech"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]
+
+[limit]
+context = 8192
+
+[cost.text.input]
+price = 0.5
+
+[cost.text.output]
+price = 6

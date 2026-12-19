@@ -1,0 +1,21 @@
+schema = 2
+name = "Seed 2.1 Turbo"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 262000
+
+[cost.text.input]
+price = 0.92
+
+[cost.text.output]
+price = 0.92
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

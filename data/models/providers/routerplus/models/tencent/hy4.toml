@@ -1,0 +1,16 @@
+schema = 2
+base_model = "tencent/hy4"
+base_model_omit = [ "reasoning", "tool_call", "limit.input", "limit.output" ]
+name = "Hy4 (RouterPlus)"
+
+[limit]
+context = 1000000
+
+[cost.text.input]
+price = 0.417
+
+[cost.text.input.cache]
+read = 0.021
+
+[cost.text.output]
+price = 1.2505

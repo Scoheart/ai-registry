@@ -1,0 +1,22 @@
+schema = 2
+name = "OpenAI: GPT-4o-mini (2024-07-18)"
+
+[modalities]
+input = [ "text", "image", "application/pdf" ]
+output = [ "text" ]
+
+[limit]
+context = 128000
+output = 16384
+
+[cost.text.input]
+price = 0.15
+
+[cost.text.input.cache]
+read = 0.075
+
+[cost.text.output]
+price = 0.6
+
+[capabilities.tools]
+supported = true

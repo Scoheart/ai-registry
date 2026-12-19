@@ -1,0 +1,15 @@
+schema = 2
+name = "Llama 3.3 70B Wayfarer"
+
+[cost.text.input]
+price = 0.665
+
+[cost.text.output]
+price = 0.665
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

@@ -1,0 +1,10 @@
+schema = 2
+base_model = "meta/muse-glimmer-30b"
+base_model_omit = [ "reasoning", "tool_call", "limit" ]
+name = "Muse Glimmer 30B (Linkrra)"
+
+[cost.text.input]
+price = 0.24
+
+[cost.text.output]
+price = 1.1

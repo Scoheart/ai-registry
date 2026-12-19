@@ -1,0 +1,15 @@
+schema = 2
+name = "Perplexity: Sonar Pro Search"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 3.4182
+
+[cost.text.output]
+price = 17.091
+
+[limit]
+context = 200000

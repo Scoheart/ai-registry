@@ -1,0 +1,19 @@
+schema = 2
+name = "GPT-4 Turbo (Batch)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 128000
+output = 4096
+
+[cost.text.input]
+price = 5
+
+[cost.text.output]
+price = 15
+
+[capabilities.tools]
+supported = true

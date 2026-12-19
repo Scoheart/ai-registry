@@ -1,0 +1,22 @@
+schema = 2
+name = "TokenWatt Qwen3.8 27B"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 262144
+output = 65536
+
+[cost.text.input]
+price = 0.06
+
+[cost.text.input.cache]
+read = 0.03
+
+[cost.text.output]
+price = 2
+
+[capabilities.tools]
+supported = true

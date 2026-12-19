@@ -1,0 +1,19 @@
+schema = 2
+name = "DeepSeek R1"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+output = 65536
+
+[cost.text.input]
+price = 0.55
+
+[cost.text.output]
+price = 2.19
+
+[capabilities.reasoning]
+supported = true

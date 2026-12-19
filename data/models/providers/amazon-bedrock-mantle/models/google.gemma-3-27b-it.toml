@@ -1,0 +1,23 @@
+schema = 2
+name = "Gemma 3 27B IT"
+status = "deprecated"
+
+[limit]
+context = 131072
+output = 8192
+
+[cost.text.input]
+price = 0.23
+
+[cost.text.output]
+price = 0.38
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = false
+
+[capabilities.reasoning]
+supported = false

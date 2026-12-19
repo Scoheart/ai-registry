@@ -1,0 +1,18 @@
+schema = 2
+name = "LongCat 2.0"
+
+[cost.text.input]
+price = 0.7125
+
+[cost.text.output]
+price = 2.850001
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

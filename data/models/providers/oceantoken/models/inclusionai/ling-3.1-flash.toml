@@ -1,0 +1,10 @@
+schema = 2
+base_model = "inclusionai/ling-3.1-flash"
+base_model_omit = [ "reasoning", "tool_call", "limit" ]
+name = "inclusionai/ling-3.1-flash (OceanToken)"
+
+[cost.text.input]
+price = 0.3
+
+[cost.text.output]
+price = 0.9

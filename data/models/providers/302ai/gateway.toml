@@ -1,0 +1,16 @@
+version = 1
+_existing_only = true
+api_key_url = "https://doc.302.ai/"
+icon = "302-ai.ico"
+aliases = [ "302-ai" ]
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.302.ai/v1"
+auth_required = true
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.302ai.com/v1"
+auth_required = true
+catalog_pricing = false

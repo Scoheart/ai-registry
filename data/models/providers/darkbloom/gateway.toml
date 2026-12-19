@@ -1,0 +1,22 @@
+version = 1
+id = "darkbloom"
+api_key_url = "https://console.darkbloom.dev/api-console"
+icon = "darkbloom.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.darkbloom.dev/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://api.darkbloom.dev/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://api.darkbloom.dev/v1"
+auth_required = true
+catalog_pricing = false

@@ -1,0 +1,18 @@
+schema = 2
+name = "o4-mini"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 200000
+
+[cost.text.input]
+price = 1.1
+
+[cost.text.input.cache]
+read = 0.275
+
+[cost.text.output]
+price = 4.4

@@ -1,0 +1,10 @@
+schema = 2
+base_model = "google/gemini-flash-lite-latest"
+base_model_omit = [ "reasoning", "limit.output" ]
+name = "google/gemini-flash-lite-latest"
+
+[cost.text.input]
+price = 0.285
+
+[cost.text.output]
+price = 2.375001

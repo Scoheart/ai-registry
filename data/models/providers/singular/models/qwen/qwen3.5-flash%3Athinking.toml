@@ -1,0 +1,15 @@
+schema = 2
+name = "Qwen3.5 Flash Thinking"
+
+[cost.text.input]
+price = 0.095
+
+[cost.text.output]
+price = 0.38
+
+[limit]
+context = 991808
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]

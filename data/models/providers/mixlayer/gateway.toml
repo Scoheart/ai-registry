@@ -1,0 +1,14 @@
+version = 1
+_existing_only = true
+icon = "mixlayer.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://models.mixlayer.ai/v1"
+auth_required = true
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://mixlayer.ai/v1"
+auth_required = true
+catalog_pricing = false

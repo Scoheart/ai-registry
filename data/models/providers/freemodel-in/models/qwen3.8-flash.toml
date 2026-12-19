@@ -1,0 +1,15 @@
+schema = 2
+name = "Qwen 3.8 Flash"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.03181
+
+[cost.text.output]
+price = 0.06361
+
+[capabilities.tools]
+supported = true

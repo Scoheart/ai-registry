@@ -1,0 +1,15 @@
+schema = 2
+name = "DeepSeek R1 Distill Llama 70B (Apertis AI)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.23
+
+[cost.text.output]
+price = 0.69
+
+[limit]
+context = 131000

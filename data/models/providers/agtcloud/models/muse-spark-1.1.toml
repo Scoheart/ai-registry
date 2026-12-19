@@ -1,0 +1,25 @@
+schema = 2
+name = "muse-spark-1.1"
+
+[modalities]
+input = [ "text", "image", "application/pdf", "video" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+output = 32000
+
+[cost.text.input]
+price = 1.25
+
+[cost.text.input.cache]
+read = 0.15
+
+[cost.text.output]
+price = 4.25
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

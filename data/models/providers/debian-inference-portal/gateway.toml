@@ -1,0 +1,14 @@
+version = 1
+id = "debian-inference-portal"
+icon = "debian-inference-portal.png"
+api_key_url = "https://inference.debian.net"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://inference.debian.net/v1"
+auth_required = true
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://inference.debian.net/v1"
+auth_required = true

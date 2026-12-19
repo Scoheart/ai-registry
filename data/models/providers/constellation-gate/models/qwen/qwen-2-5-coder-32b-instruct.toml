@@ -1,0 +1,16 @@
+schema = 2
+name = "Qwen2.5-Coder-32B-Instruct"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 32768
+output = 8192
+
+[cost.text.input]
+price = 0.726
+
+[cost.text.output]
+price = 1.1

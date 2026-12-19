@@ -1,0 +1,13 @@
+schema = 2
+base_model = "google/gemini-4-neon"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "google/gemini-4-neon (OceanToken)"
+
+[cost.text.input]
+price = 2.7
+
+[cost.text.output]
+price = 13.5
+
+[limit]
+context = 1050000

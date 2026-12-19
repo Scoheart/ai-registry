@@ -1,0 +1,16 @@
+schema = 2
+name = "mistralai/codestral-embed-2505 (OceanToken)"
+type = "embedding"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.15
+
+[cost.text.output]
+price = 0
+
+[limit]
+context = 8192

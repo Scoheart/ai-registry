@@ -1,0 +1,12 @@
+schema = 2
+name = "Mistral Small 3.2 24B"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 131072
+
+[capabilities.tools]
+supported = true

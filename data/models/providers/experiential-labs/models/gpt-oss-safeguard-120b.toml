@@ -1,0 +1,19 @@
+schema = 2
+name = "Gpt Oss Safeguard 120b"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 131072
+output = 131072
+
+[cost.text.input]
+price = 0.15
+
+[cost.text.output]
+price = 0.6
+
+[capabilities.tools]
+supported = true

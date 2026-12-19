@@ -1,0 +1,19 @@
+schema = 2
+name = "Muse-Spark-Open-816B-A42B"
+
+[cost.text.input]
+price = 1.35
+
+[cost.text.input.cache]
+read = 0.16
+
+[cost.text.output]
+price = 4.59
+
+[limit]
+context = 32768
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

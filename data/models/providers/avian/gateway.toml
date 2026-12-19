@@ -1,0 +1,10 @@
+version = 1
+id = "avian"
+icon = "avian.png"
+models_url = "https://api.avian.io/v1/models"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.avian.io/v1"
+auth_required = true
+catalog_pricing = false

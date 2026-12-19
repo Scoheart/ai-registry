@@ -1,0 +1,13 @@
+schema = 2
+name = "infer/gemini-2.5-flash-image:official (Infer by Flow7)"
+type = "image"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "image" ]
+
+[cost.text.input]
+price = 0.375
+
+[cost.text.output]
+price = 3.125

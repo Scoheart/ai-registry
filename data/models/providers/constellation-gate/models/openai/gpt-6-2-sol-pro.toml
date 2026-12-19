@@ -1,0 +1,22 @@
+schema = 2
+name = "GPT-6.2 Sol Pro"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 1050000
+output = 128000
+
+[cost.text.input]
+price = 2.2
+
+[cost.text.input.cache]
+read = 0.11
+
+[cost.text.output]
+price = 11
+
+[capabilities.tools]
+supported = true

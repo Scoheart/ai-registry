@@ -1,0 +1,12 @@
+schema = 2
+name = "codex-auto-review"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 1.5
+
+[cost.text.output]
+price = 9

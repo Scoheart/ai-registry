@@ -1,0 +1,16 @@
+schema = 2
+name = "Extract"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+output = 900000
+
+[cost.text.input]
+price = 0.044
+
+[cost.text.output]
+price = 0

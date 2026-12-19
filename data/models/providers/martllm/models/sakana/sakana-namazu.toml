@@ -1,0 +1,12 @@
+schema = 2
+base_model = "sakana/sakana-namazu"
+
+[cost.text.input]
+price = 1.9
+
+[cost.text.input.cache]
+read = 0.3
+write = 2.375
+
+[cost.text.output]
+price = 6

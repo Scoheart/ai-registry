@@ -1,0 +1,23 @@
+schema = 2
+name = "Grok 4.20 Multi-Agent Beta"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 2000000
+output = 128000
+
+[cost.text.input]
+price = 0.78125
+
+[cost.text.input.cache]
+read = 0.125
+write = 0.78125
+
+[cost.text.output]
+price = 1.5625
+
+[capabilities.reasoning]
+supported = true

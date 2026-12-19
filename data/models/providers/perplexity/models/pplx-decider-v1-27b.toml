@@ -1,0 +1,13 @@
+schema = 2
+name = "PPLX Decider v1 27B"
+type = "decision"
+
+[cost.text.input]
+price = 0.02
+
+[cost.text.output]
+price = 0
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]

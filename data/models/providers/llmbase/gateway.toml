@@ -1,0 +1,9 @@
+version = 1
+id = "llmbase"
+homepage = "https://llmbase.ai"
+models_url = "https://api.llmbase.ai/v1/models"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.llmbase.ai/v1"
+auth_required = true

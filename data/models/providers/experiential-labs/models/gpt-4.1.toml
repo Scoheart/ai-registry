@@ -1,0 +1,22 @@
+schema = 2
+name = "GPT-4.1"
+
+[modalities]
+input = [ "text", "application/pdf" ]
+output = [ "text" ]
+
+[limit]
+context = 1047576
+output = 32768
+
+[cost.text.input]
+price = 2
+
+[cost.text.input.cache]
+read = 0.5
+
+[cost.text.output]
+price = 8
+
+[capabilities.tools]
+supported = true

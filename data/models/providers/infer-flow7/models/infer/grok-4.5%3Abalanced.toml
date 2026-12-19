@@ -1,0 +1,15 @@
+schema = 2
+name = "infer/grok-4.5:balanced (Infer by Flow7)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.56
+
+[cost.text.input.cache]
+read = 0.14
+
+[cost.text.output]
+price = 1.68

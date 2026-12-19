@@ -1,0 +1,13 @@
+schema = 2
+name = "gpt-4.1-mini-t4"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 1047576
+output = 32768
+
+[capabilities.tools]
+supported = true

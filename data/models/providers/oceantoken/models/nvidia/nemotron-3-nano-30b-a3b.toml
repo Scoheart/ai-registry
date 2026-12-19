@@ -1,0 +1,13 @@
+schema = 2
+base_model = "nvidia/nemotron-3-nano-30b-a3b"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "nvidia/nemotron-3-nano-30b-a3b (OceanToken)"
+
+[cost.text.input]
+price = 0.06
+
+[cost.text.output]
+price = 0.24
+
+[limit]
+context = 262000

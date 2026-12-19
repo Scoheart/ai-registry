@@ -1,0 +1,22 @@
+schema = 2
+name = "Llama 3.1 8B"
+
+[cost.text.input]
+price = 0.18
+
+[cost.text.input.cache]
+read = 0.18
+
+[cost.text.output]
+price = 0.18
+
+[limit]
+context = 131072
+output = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

@@ -1,0 +1,15 @@
+schema = 2
+name = "Claude Sonnet 4.6 (Apertis AI)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 3
+
+[cost.text.output]
+price = 15
+
+[limit]
+context = 1000000

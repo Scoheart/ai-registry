@@ -1,0 +1,18 @@
+schema = 2
+name = "Qwen4 Uncensored Roleplay (RouterHub)"
+
+[cost.text.input]
+price = 0.2375
+
+[cost.text.output]
+price = 1.425001
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

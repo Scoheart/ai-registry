@@ -1,0 +1,15 @@
+schema = 2
+name = "OpenAI: GPT Mini Latest (Nebula AI Router)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.825
+
+[cost.text.output]
+price = 4.95
+
+[limit]
+context = 400000

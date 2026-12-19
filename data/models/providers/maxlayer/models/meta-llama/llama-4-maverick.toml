@@ -1,0 +1,15 @@
+schema = 2
+name = "Meta: Llama 4 Maverick"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.39879
+
+[cost.text.output]
+price = 1.1394
+
+[limit]
+context = 524288

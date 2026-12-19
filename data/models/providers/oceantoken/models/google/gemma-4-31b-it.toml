@@ -1,0 +1,13 @@
+schema = 2
+base_model = "google/gemma-4-31b-it"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "gemma-4-31b-it (OceanToken)"
+
+[cost.text.input]
+price = 0.15
+
+[cost.text.output]
+price = 0.4
+
+[limit]
+context = 262000

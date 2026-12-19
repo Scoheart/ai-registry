@@ -1,0 +1,28 @@
+version = 1
+id = "ucloud-modelverse"
+api_key_url = "https://console.ucloud.cn/modelverse/experience/api-keys"
+icon = "ucloud-modelverse.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.modelverse.cn/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://api.modelverse.cn/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://api.modelverse.cn/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "gemini"
+base_url = "https://api.modelverse.cn/v1beta"
+auth_required = true
+catalog_pricing = false

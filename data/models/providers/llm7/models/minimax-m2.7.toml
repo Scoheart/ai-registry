@@ -1,0 +1,21 @@
+schema = 2
+name = "MiniMax M2.7"
+
+[cost.text.input]
+price = 0.03
+
+[cost.text.output]
+price = 0.05
+
+[limit]
+context = 180000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.reasoning]
+supported = true
+
+[capabilities.tools]
+supported = true

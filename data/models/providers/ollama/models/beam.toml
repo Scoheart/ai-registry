@@ -1,0 +1,12 @@
+schema = 2
+name = "beam"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.125
+
+[cost.text.output]
+price = 0.4

@@ -1,0 +1,24 @@
+schema = 2
+name = "gpt-6.1-terra"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+
+[cost.text.input]
+price = 1
+
+[cost.text.input.cache]
+read = 0.05
+
+[cost.text.output]
+price = 5
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

@@ -1,0 +1,15 @@
+schema = 2
+name = "Nova Premier 1.0 (Apertis AI)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 3.13
+
+[cost.text.output]
+price = 15.63
+
+[limit]
+context = 1000000

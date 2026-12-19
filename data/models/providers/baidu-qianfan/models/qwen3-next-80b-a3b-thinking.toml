@@ -1,0 +1,12 @@
+schema = 2
+name = "Qwen3-NEXT-80B-A3B-THINKING"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 128000
+
+[capabilities.reasoning]
+supported = true

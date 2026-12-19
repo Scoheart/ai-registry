@@ -1,0 +1,16 @@
+schema = 2
+name = "Llama-3.3-70B-Instruct-Turbo"
+
+[cost.text.input]
+price = 1.12
+
+[cost.text.output]
+price = 1.12
+
+[limit]
+context = 32768
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

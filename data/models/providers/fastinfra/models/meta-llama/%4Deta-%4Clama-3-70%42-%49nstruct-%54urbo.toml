@@ -1,0 +1,16 @@
+schema = 2
+name = "Meta-Llama-3-70B-Instruct-Turbo"
+
+[cost.text.input]
+price = 0.95
+
+[cost.text.output]
+price = 0.95
+
+[limit]
+context = 32768
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

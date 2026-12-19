@@ -1,0 +1,16 @@
+schema = 2
+name = "Kimi-K2.5"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 256000
+output = 16000
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

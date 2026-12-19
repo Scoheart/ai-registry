@@ -1,0 +1,15 @@
+schema = 2
+base_model = "inference-net/schematron-v2-small"
+base_model_omit = [ "reasoning", "tool_call" ]
+
+[limit]
+output = 8192
+
+[cost.text.input]
+price = 0.055
+
+[cost.text.input.cache]
+read = 0.055
+
+[cost.text.output]
+price = 0.253

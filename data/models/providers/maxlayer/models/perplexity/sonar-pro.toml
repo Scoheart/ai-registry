@@ -1,0 +1,10 @@
+schema = 2
+base_model = "perplexity/sonar-pro"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "Perplexity: Sonar Pro"
+
+[cost.text.input]
+price = 3.4182
+
+[cost.text.output]
+price = 17.091

@@ -1,0 +1,26 @@
+schema = 2
+name = "Claude Opus 4.6"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+output = 128000
+
+[cost.text.input]
+price = 2.684806
+
+[cost.text.input.cache]
+read = 0.268481
+write = 3.356008
+
+[cost.text.output]
+price = 13.424031
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

@@ -1,0 +1,13 @@
+schema = 2
+name = "Jina ColBERT V1 EN (Apertis AI)"
+type = "embedding"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.05
+
+[cost.text.output]
+price = 0

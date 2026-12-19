@@ -1,0 +1,10 @@
+schema = 2
+base_model = "meta/muse-spark-1.1"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "Muse Spark 1.1 (BladeCP)"
+
+[cost.text.input]
+price = 1.68
+
+[cost.text.output]
+price = 5.71

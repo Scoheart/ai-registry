@@ -1,0 +1,10 @@
+schema = 2
+base_model = "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "Venice: Uncensored"
+
+[cost.text.input]
+price = 0.22788
+
+[cost.text.output]
+price = 1.02546

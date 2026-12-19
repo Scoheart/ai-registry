@@ -1,0 +1,14 @@
+schema = 2
+name = "Gemini 3.1 Flash TTS Preview"
+type = "speech"
+status = "deprecated"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]
+
+[cost.text.input]
+price = 1
+
+[cost.text.output]
+price = 20

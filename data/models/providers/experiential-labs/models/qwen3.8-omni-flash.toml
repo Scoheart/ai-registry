@@ -1,0 +1,25 @@
+schema = 2
+name = "Qwen3.8 Omni Flash"
+
+[modalities]
+input = [ "text", "image", "audio", "video" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+output = 131072
+
+[cost.text.input]
+price = 0.15825
+
+[cost.text.input.cache]
+read = 0.01688
+
+[cost.text.output]
+price = 0.49585
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

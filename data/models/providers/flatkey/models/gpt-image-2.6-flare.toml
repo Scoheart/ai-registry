@@ -1,0 +1,16 @@
+schema = 2
+name = "gpt-image-2.6-flare"
+type = "image"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "image" ]
+
+[cost.text.input]
+price = 4
+
+[cost.text.input.cache]
+read = 1
+
+[cost.text.output]
+price = 24

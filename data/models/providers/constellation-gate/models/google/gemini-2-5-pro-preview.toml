@@ -1,0 +1,22 @@
+schema = 2
+name = "Gemini 2.5 Pro Preview 06-05"
+
+[modalities]
+input = [ "text", "image", "audio" ]
+output = [ "text" ]
+
+[limit]
+context = 1048576
+output = 65536
+
+[cost.text.input]
+price = 1.375
+
+[cost.text.input.cache]
+read = 0.1375
+
+[cost.text.output]
+price = 11
+
+[capabilities.tools]
+supported = true

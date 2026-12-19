@@ -1,0 +1,13 @@
+schema = 2
+base_model = "moonshotai/kimi-k2.6"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "kimi-k2.6 (OceanToken)"
+
+[cost.text.input]
+price = 0.95
+
+[cost.text.output]
+price = 4
+
+[limit]
+context = 262000

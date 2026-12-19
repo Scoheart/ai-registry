@@ -1,0 +1,10 @@
+schema = 2
+base_model = "anthropic/claude-sonnet-5-5"
+base_model_omit = [ "limit.output" ]
+name = "Claude sonnet 5 5"
+
+[cost.text.input]
+price = 0.8
+
+[cost.text.output]
+price = 2.4

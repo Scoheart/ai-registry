@@ -1,0 +1,12 @@
+schema = 2
+base_model = "sakana/fugu-max"
+
+[cost.text.input]
+price = 1.725
+
+[cost.text.input.cache]
+read = 0.215625
+write = 1.725
+
+[cost.text.output]
+price = 5.175

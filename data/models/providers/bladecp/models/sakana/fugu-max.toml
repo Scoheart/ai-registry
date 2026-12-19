@@ -1,0 +1,13 @@
+schema = 2
+base_model = "sakana/fugu-max"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "Fugu Max (BladeCP)"
+
+[limit]
+context = 1048576
+
+[cost.text.input]
+price = 2.69
+
+[cost.text.output]
+price = 8.06

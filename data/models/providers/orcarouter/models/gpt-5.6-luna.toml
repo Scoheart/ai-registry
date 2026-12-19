@@ -1,0 +1,25 @@
+schema = 2
+name = "gpt-5.6-luna"
+
+[modalities]
+input = [ "text", "image", "application/pdf" ]
+output = [ "text" ]
+
+[limit]
+context = 1050000
+output = 128000
+
+[cost.text.input]
+price = 0.2
+
+[cost.text.input.cache]
+read = 0.02
+
+[cost.text.output]
+price = 1.2
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

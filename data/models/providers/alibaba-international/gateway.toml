@@ -1,0 +1,12 @@
+version = 1
+id = "alibaba-international"
+api_key_url = "https://bailian.console.alibabacloud.com/?apiKey=1"
+icon = "alibaba.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://dashscope-intl.aliyuncs.com/compatible-mode/v1"
+auth_required = true
+catalog_pricing = false
+
+[models]

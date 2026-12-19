@@ -1,0 +1,12 @@
+schema = 2
+name = "GigaChat 2 Lite"
+
+[modalities]
+input = [ "text" ]
+output = [ "text", "image" ]
+
+[limit]
+context = 128000
+
+[capabilities.tools]
+supported = true

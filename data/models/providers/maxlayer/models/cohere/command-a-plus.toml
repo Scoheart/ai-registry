@@ -1,0 +1,15 @@
+schema = 2
+name = "Cohere: Command A+"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.34182
+
+[cost.text.output]
+price = 1.7091
+
+[limit]
+context = 192000

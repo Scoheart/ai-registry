@@ -1,0 +1,17 @@
+schema = 2
+name = "Mistral Large 3"
+
+[limit]
+context = 262144
+
+[cost.text.input]
+price = 0.55
+
+[cost.text.input.cache]
+read = 0.055
+
+[cost.text.output]
+price = 1.65
+
+[capabilities.tools]
+supported = true

@@ -1,0 +1,25 @@
+schema = 2
+name = "Qwen4 35B Abliterated"
+
+[cost.text.input]
+price = 0.05
+
+[cost.text.input.cache]
+read = 0.0075
+
+[cost.text.output]
+price = 0.16
+
+[limit]
+context = 1048576
+output = 131072
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[capabilities.reasoning]
+supported = true
+
+[capabilities.tools]
+supported = true

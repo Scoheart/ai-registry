@@ -1,0 +1,10 @@
+schema = 2
+base_model = "inclusionai/ling-3.0-flash-sante"
+base_model_omit = [ "reasoning", "limit.output" ]
+name = "Ling-3.0-flash-Sante"
+
+[cost.text.input]
+price = 0.07125
+
+[cost.text.output]
+price = 0.209

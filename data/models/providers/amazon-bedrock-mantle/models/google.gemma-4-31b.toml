@@ -1,0 +1,22 @@
+schema = 2
+name = "Gemma 4 31B IT"
+
+[limit]
+context = 262144
+output = 32768
+
+[cost.text.input]
+price = 0.14
+
+[cost.text.output]
+price = 0.4
+
+[modalities]
+input = [ "text", "image", "video" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

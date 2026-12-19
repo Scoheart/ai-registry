@@ -1,0 +1,15 @@
+schema = 2
+name = "hy4-flash (Wokey)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.0196
+
+[cost.text.output]
+price = 0.07868
+
+[limit]
+context = 1048576

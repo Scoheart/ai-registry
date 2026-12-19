@@ -1,0 +1,15 @@
+schema = 2
+name = "Qwen2.5 72B Instruct (Nebula AI Router)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.396
+
+[cost.text.output]
+price = 0.44
+
+[limit]
+context = 32768

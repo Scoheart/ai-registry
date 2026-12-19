@@ -1,0 +1,18 @@
+schema = 2
+base_model = "deepseek/deepseek-v3.1"
+base_model_omit = [ "reasoning" ]
+name = "DeepSeek V3.1"
+
+[limit]
+context = 128000
+output = 8000
+
+[cost.text.input]
+price = 0.048425
+
+[cost.text.input.cache]
+read = 0.025181
+write = 0.048425
+
+[cost.text.output]
+price = 0.181594

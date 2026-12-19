@@ -1,0 +1,12 @@
+schema = 2
+name = "Cohere Embed v4"
+type = "embedding"
+
+[limit]
+context = 128000
+
+[cost.text.input]
+price = 0.12
+
+[cost.text.output]
+price = 0

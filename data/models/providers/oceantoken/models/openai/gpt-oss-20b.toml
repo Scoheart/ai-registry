@@ -1,0 +1,13 @@
+schema = 2
+base_model = "openai/gpt-oss-20b"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "openai/gpt-oss-20b (OceanToken)"
+
+[cost.text.input]
+price = 0.04
+
+[cost.text.output]
+price = 0.18
+
+[limit]
+context = 131000

@@ -1,0 +1,28 @@
+version = 1
+id = "respan"
+api_key_url = "https://platform.respan.ai/platform/gateway/api-keys"
+icon = "respan.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://gateway.respan.ai/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://gateway.respan.ai"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://gateway.respan.ai/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "gemini"
+base_url = "https://gateway.respan.ai/v1beta"
+auth_required = true
+catalog_pricing = false

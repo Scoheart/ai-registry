@@ -1,0 +1,22 @@
+version = 1
+id = "freeinference"
+api_key_url = "https://freeinference.org/signup"
+models_url = "https://freeinference.org/v1/models"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://freeinference.org/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://freeinference.org/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://freeinference.org/anthropic/v1"
+auth_required = true
+catalog_pricing = false

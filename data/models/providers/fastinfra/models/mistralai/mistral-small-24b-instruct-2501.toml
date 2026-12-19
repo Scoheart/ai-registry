@@ -1,0 +1,16 @@
+schema = 2
+name = "Mistral: Mistral Small 3"
+
+[cost.text.input]
+price = 0.05
+
+[cost.text.output]
+price = 0.09
+
+[limit]
+context = 32768
+output = 16384
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

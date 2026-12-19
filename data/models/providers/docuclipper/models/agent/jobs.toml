@@ -1,0 +1,8 @@
+schema = 2
+name = "DocuClipper Agent API Document Extraction (POST /agent/jobs)"
+type = "extraction"
+v2_only = true
+
+[modalities]
+input = [ "application/pdf", "image" ]
+output = [ "text" ]

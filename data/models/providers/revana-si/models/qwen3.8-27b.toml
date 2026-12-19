@@ -1,0 +1,15 @@
+schema = 2
+name = "Qwen3.8 27B"
+
+[limit]
+context = 983616
+output = 131072
+
+[cost.text.input]
+price = 0.6172
+
+[cost.text.input.cache]
+read = 0.1235
+
+[cost.text.output]
+price = 2.4686

@@ -1,0 +1,13 @@
+schema = 2
+name = "Llama 3.3 70B"
+type = "chat"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.15
+
+[cost.text.output]
+price = 0.48

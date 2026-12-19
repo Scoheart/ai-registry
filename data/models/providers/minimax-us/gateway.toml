@@ -1,0 +1,14 @@
+version = 1
+id = "minimax-us"
+homepage = "https://platform.minimax.io"
+search_names = [ "MiniMax US", "MiniMax United States" ]
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api-us.minimax.io/v1"
+auth_required = true
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://api-us.minimax.io/anthropic"
+auth_required = true

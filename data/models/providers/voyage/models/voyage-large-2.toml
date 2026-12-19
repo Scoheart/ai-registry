@@ -1,0 +1,13 @@
+schema = 2
+name = "Voyage Large 2"
+type = "embedding"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.12
+
+[cost.text.output]
+price = 0

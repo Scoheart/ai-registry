@@ -1,0 +1,22 @@
+schema = 2
+name = "Mistral 5 Flash"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+output = 262144
+
+[cost.text.input]
+price = 0.21
+
+[cost.text.input.cache]
+read = 0.025
+
+[cost.text.output]
+price = 0.6
+
+[capabilities.tools]
+supported = true

@@ -1,0 +1,24 @@
+version = 1
+id = "intern-inkstone"
+api_key_url = "https://discovery.intern-ai.org.cn/token-plan/home"
+icon = "intern-inkstone.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://discovery-api.intern-ai.org.cn/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://discovery-api.intern-ai.org.cn/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://discovery-api.intern-ai.org.cn/v1"
+auth_required = true
+catalog_pricing = false
+
+[models]

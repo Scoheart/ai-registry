@@ -1,0 +1,19 @@
+schema = 2
+name = "Qwen3 VL 30B A3B Instruct"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 262144
+output = 16384
+
+[cost.text.input]
+price = 0.165
+
+[cost.text.output]
+price = 0.66
+
+[capabilities.tools]
+supported = true

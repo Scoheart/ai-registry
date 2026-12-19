@@ -1,0 +1,15 @@
+schema = 2
+name = "meta-llama/llama-3.2-3b-instruct (OceanToken)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.05
+
+[cost.text.output]
+price = 0.33
+
+[limit]
+context = 131000

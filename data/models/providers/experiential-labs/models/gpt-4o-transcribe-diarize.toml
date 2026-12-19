@@ -1,0 +1,16 @@
+schema = 2
+name = "GPT-4o Transcribe Diarize"
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]
+
+[limit]
+context = 16000
+output = 2000
+
+[cost.text.input]
+price = 2.5
+
+[cost.text.output]
+price = 10

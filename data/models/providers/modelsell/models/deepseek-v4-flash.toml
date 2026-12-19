@@ -1,0 +1,15 @@
+schema = 2
+name = "DeepSeek V4 Flash (Modelsell)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.198
+
+[cost.text.output]
+price = 0.5985
+
+[limit]
+context = 1000000

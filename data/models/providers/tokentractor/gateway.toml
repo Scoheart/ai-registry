@@ -1,0 +1,13 @@
+version = 1
+id = "tokentractor"
+homepage = "https://tokentractor.com/"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.tokentractor.com/v1"
+auth_required = true
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://api.tokentractor.com"
+auth_required = true

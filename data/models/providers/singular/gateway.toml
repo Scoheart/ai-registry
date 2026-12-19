@@ -1,0 +1,10 @@
+version = 1
+homepage = "https://singular.impossibuild.ai/"
+id = "singular"
+models_url = "https://api.impossi.build/pricing.json"
+
+[[connections]]
+auth_required = true
+base_url = "https://api.impossi.build/v1"
+catalog_pricing = false
+protocol = "openai-compatible"

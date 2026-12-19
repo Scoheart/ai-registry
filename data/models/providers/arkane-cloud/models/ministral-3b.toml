@@ -1,0 +1,15 @@
+schema = 2
+name = "Ministral 3B (Arkane Cloud)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 32768
+
+[cost.text.input]
+price = 0
+
+[cost.text.output]
+price = 0

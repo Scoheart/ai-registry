@@ -1,0 +1,10 @@
+schema = 2
+base_model = "aion-labs/aion-rp-llama-3.1-8b"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "Llama 3.1 8b (uncensored)"
+
+[cost.text.input]
+price = 0.76
+
+[cost.text.output]
+price = 1.520001

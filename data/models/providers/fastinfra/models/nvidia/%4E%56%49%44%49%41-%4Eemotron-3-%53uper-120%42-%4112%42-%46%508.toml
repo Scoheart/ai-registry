@@ -1,0 +1,10 @@
+schema = 2
+name = "NVIDIA-Nemotron-3-Super-120B-A12B-FP8"
+
+[limit]
+context = 131072
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

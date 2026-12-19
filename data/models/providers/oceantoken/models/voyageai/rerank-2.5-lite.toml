@@ -1,0 +1,13 @@
+schema = 2
+name = "voyageai/rerank-2.5-lite (OceanToken)"
+type = "reranking"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.02
+
+[cost.text.output]
+price = 0

@@ -1,0 +1,15 @@
+schema = 2
+name = "qwen3.6-flash (OceanToken)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.188
+
+[cost.text.output]
+price = 1.125
+
+[limit]
+context = 984000

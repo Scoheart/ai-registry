@@ -1,0 +1,15 @@
+schema = 2
+name = "Claude Opus 5.5 (ModelPop)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 1.25
+
+[cost.text.output]
+price = 6.25
+
+[capabilities.tools]
+supported = true

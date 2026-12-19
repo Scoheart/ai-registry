@@ -1,0 +1,25 @@
+schema = 2
+name = "DeepSeek V4 Flash E2EE"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+output = 8192
+
+[cost.text.input]
+price = 0.06825
+
+[cost.text.input.cache]
+read = 0.01425
+
+[cost.text.output]
+price = 0.139875
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

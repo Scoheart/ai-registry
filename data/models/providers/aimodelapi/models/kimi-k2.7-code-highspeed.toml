@@ -1,0 +1,19 @@
+schema = 2
+name = "Kimi K2.7 Code (Highspeed)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 256000
+output = 32768
+
+[cost.text.input]
+price = 0.95
+
+[cost.text.output]
+price = 4
+
+[capabilities.reasoning]
+supported = true

@@ -1,0 +1,13 @@
+schema = 2
+name = "Command A"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 256000
+output = 8192
+
+[capabilities.tools]
+supported = true

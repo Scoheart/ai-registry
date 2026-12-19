@@ -1,0 +1,15 @@
+schema = 2
+name = "Grok 4 1 Fast Non Reasoning"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.2
+
+[cost.text.input.cache]
+read = 0.05
+
+[cost.text.output]
+price = 0.5

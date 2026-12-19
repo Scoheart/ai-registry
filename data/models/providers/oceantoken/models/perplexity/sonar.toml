@@ -1,0 +1,13 @@
+schema = 2
+base_model = "perplexity/sonar"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "sonar (OceanToken)"
+
+[cost.text.input]
+price = 1
+
+[cost.text.output]
+price = 1
+
+[limit]
+context = 127000

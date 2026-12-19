@@ -1,0 +1,28 @@
+version = 1
+id = "token360"
+api_key_url = "https://www.token360.ai/en-US"
+icon = "token360.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.token360.ai/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://api.token360.ai/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://api.token360.ai/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "gemini"
+base_url = "https://api.token360.ai/v1beta"
+auth_required = true
+catalog_pricing = false

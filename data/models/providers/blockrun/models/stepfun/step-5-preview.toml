@@ -1,0 +1,8 @@
+schema = 2
+base_model = "stepfun/step-5-preview"
+base_model_omit = [ "tool_call", "modalities", "limit.input" ]
+name = "StepFun Step 5 Preview"
+
+[limit]
+context = 1048576
+output = 32768

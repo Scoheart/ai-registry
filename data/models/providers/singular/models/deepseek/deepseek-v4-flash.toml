@@ -1,0 +1,12 @@
+schema = 2
+base_model = "deepseek/deepseek-v4-flash"
+base_model_omit = [ "reasoning", "limit.output" ]
+
+[cost.text.input]
+price = 0.133
+
+[cost.text.output]
+price = 0.266
+
+[limit]
+context = 1048576

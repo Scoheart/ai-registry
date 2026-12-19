@@ -1,0 +1,13 @@
+schema = 2
+name = "qwen3-30b-a3b"
+
+[limit]
+context = 40960
+output = 16384
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = false

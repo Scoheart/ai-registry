@@ -1,0 +1,8 @@
+schema = 2
+base_model = "google/gemini-3.1-flash-image"
+base_model_omit = [ "type", "reasoning", "tool_call", "limit" ]
+name = "Nano Banana (Gemini 3.1 Flash Image)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

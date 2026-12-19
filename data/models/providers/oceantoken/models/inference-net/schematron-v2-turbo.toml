@@ -1,0 +1,10 @@
+schema = 2
+base_model = "inference-net/schematron-v2-turbo"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "schematron-v2-turbo (OceanToken)"
+
+[cost.text.input]
+price = 0.03
+
+[cost.text.output]
+price = 0.15

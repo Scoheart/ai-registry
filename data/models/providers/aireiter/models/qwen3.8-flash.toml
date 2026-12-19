@@ -1,0 +1,15 @@
+schema = 2
+name = "Qwen3.8 Flash (AIReiter)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.057
+
+[cost.text.output]
+price = 0.193
+
+[capabilities.tools]
+supported = true

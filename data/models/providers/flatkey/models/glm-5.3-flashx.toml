@@ -1,0 +1,15 @@
+schema = 2
+name = "glm-5.3-flashx"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.296
+
+[cost.text.input.cache]
+read = 0.06
+
+[cost.text.output]
+price = 1

@@ -1,0 +1,22 @@
+schema = 2
+name = "Muse Spark Open"
+
+[limit]
+context = 1048576
+output = 524288
+
+[cost.text.input]
+price = 1.073124
+
+[cost.text.input.cache]
+read = 0.128775
+write = 1.073124
+
+[cost.text.output]
+price = 3.64862
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

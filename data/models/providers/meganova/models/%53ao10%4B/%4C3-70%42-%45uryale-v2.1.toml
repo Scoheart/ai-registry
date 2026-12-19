@@ -1,0 +1,12 @@
+schema = 2
+name = "L3-70B-Euryale-v2.1"
+
+[limit]
+context = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = false

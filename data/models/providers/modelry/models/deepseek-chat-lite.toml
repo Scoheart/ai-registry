@@ -1,0 +1,15 @@
+schema = 2
+name = "deepseek-chat-lite (Modelry)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.2
+
+[cost.text.output]
+price = 0.85
+
+[limit]
+context = 1000000

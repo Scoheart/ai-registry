@@ -1,0 +1,10 @@
+version = 1
+id = "nscale"
+api_key_url = "https://console.nscale.com/"
+icon = "nscale.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://inference.api.nscale.com/v1"
+auth_required = true
+catalog_pricing = false

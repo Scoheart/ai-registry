@@ -1,0 +1,15 @@
+schema = 2
+name = "ui-tars-1.5-7b (OceanToken)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.1
+
+[cost.text.output]
+price = 0.2
+
+[limit]
+context = 128000

@@ -1,0 +1,10 @@
+schema = 2
+base_model = "deepseek/deepseek-v4.1-flash"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "DeepSeek V4.1 Flash (Tokenator)"
+
+[cost.text.input]
+price = 0.00135
+
+[cost.text.output]
+price = 0.0054

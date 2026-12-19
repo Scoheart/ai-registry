@@ -1,0 +1,10 @@
+version = 1
+id = "bot-hosting"
+models_url = "https://bot-hosting.net/api/ai/v1/models"
+homepage = "https://bot-hosting.net/ai-api"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://bot-hosting.net/api/ai/v1"
+auth_required = true
+catalog_pricing = false

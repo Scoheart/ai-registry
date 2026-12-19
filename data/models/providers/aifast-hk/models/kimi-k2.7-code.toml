@@ -1,0 +1,21 @@
+schema = 2
+name = "kimi-k2.7-code"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 262144
+
+[cost.text.input]
+price = 0.95
+
+[cost.text.input.cache]
+read = 0.19
+
+[cost.text.output]
+price = 4
+
+[capabilities.tools]
+supported = true

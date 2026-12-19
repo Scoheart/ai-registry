@@ -1,0 +1,18 @@
+schema = 2
+name = "gpt-chat-latest"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 131072
+
+[cost.text.input]
+price = 5
+
+[cost.text.output]
+price = 30
+
+[capabilities.tools]
+supported = true

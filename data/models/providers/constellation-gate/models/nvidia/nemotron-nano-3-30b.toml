@@ -1,0 +1,19 @@
+schema = 2
+name = "NVIDIA Nemotron Nano 3 30B"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 262144
+output = 8192
+
+[cost.text.input]
+price = 0.06
+
+[cost.text.output]
+price = 0.24
+
+[capabilities.tools]
+supported = true

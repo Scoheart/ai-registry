@@ -1,0 +1,23 @@
+schema = 2
+name = "Mistral Large 3"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 256000
+output = 32000
+
+[cost.text.input]
+price = 0.09375
+
+[cost.text.input.cache]
+read = 0.009375
+write = 0.09375
+
+[cost.text.output]
+price = 0.28125
+
+[capabilities.tools]
+supported = true

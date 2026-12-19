@@ -1,0 +1,23 @@
+schema = 2
+name = "mistral-large-3-675b-instruct-t4"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 256000
+output = 32000
+
+[cost.text.input]
+price = 0.5
+
+[cost.text.input.cache]
+read = 0.5
+write = 1
+
+[cost.text.output]
+price = 1.5
+
+[capabilities.tools]
+supported = true

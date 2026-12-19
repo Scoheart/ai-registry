@@ -1,0 +1,22 @@
+version = 1
+id = "martllm"
+models_url = "https://api.martllm.com/v1/models"
+homepage = "https://martllm.com/"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.martllm.com/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://api.martllm.com/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://api.martllm.com"
+auth_required = true
+catalog_pricing = false

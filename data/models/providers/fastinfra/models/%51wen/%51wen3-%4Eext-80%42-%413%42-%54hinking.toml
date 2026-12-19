@@ -1,0 +1,16 @@
+schema = 2
+name = "Qwen3-Next-80B-A3B-Thinking"
+
+[cost.text.input]
+price = 0.16
+
+[cost.text.output]
+price = 1.62
+
+[limit]
+context = 32768
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

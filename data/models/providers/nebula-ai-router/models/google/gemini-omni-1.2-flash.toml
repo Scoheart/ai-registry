@@ -1,0 +1,16 @@
+schema = 2
+name = "Google: Gemini Omni 1.2 Flash (Nebula AI Router)"
+type = "video"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "video" ]
+
+[cost.text.input]
+price = 1.65
+
+[cost.text.output]
+price = 9.9
+
+[limit]
+context = 131072

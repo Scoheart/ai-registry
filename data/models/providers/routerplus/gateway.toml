@@ -1,0 +1,13 @@
+version = 1
+id = "routerplus"
+homepage = "https://routerplus.com/"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.routerplus.com/v1"
+auth_required = true
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://api.routerplus.com"
+auth_required = true

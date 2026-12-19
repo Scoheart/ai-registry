@@ -1,0 +1,15 @@
+schema = 2
+name = "Gemini Decision 1"
+
+[modalities]
+input = [ "text", "image", "video", "audio", "application/pdf" ]
+output = [ "text" ]
+
+[limit]
+context = 262144
+
+[cost.text.input]
+price = 0.1
+
+[cost.text.output]
+price = 0

@@ -1,0 +1,20 @@
+schema = 2
+name = "Text Embedding 3 Large"
+type = "embedding"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 8192
+
+[cost.text.input]
+price = 0.13
+
+[cost.text.input.cache]
+read = 0.13
+write = 0.1625
+
+[cost.text.output]
+price = 0

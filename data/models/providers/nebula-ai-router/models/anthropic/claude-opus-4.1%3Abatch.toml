@@ -1,0 +1,15 @@
+schema = 2
+name = "Anthropic: Claude Opus 4.1 (batch)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 8.25
+
+[cost.text.output]
+price = 41.25
+
+[limit]
+context = 200000

@@ -1,0 +1,10 @@
+schema = 2
+base_model = "google/gemini-4-neon"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "Google: Gemini 4 Neon (Nebula AI Router)"
+
+[cost.text.input]
+price = 3.3
+
+[cost.text.output]
+price = 16.5

@@ -1,0 +1,15 @@
+schema = 2
+name = "minimax/minimax-m3 (FreshToken)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.313
+
+[cost.text.output]
+price = 1.251
+
+[limit]
+context = 1000000

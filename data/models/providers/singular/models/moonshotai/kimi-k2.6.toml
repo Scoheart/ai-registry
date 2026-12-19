@@ -1,0 +1,12 @@
+schema = 2
+base_model = "moonshotai/kimi-k2.6"
+base_model_omit = [ "reasoning", "limit.output" ]
+
+[cost.text.input]
+price = 0.76
+
+[cost.text.output]
+price = 3.515001
+
+[limit]
+context = 256000

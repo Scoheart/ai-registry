@@ -1,0 +1,23 @@
+schema = 2
+name = "Gemma 4 E2B"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 128000
+output = 64000
+
+[cost.text.input]
+price = 0.00045
+
+[cost.text.input.cache]
+read = 0.000068
+write = 0.00045
+
+[cost.text.output]
+price = 0.0009
+
+[capabilities.tools]
+supported = true

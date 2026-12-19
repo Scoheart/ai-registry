@@ -1,0 +1,23 @@
+schema = 2
+name = "GPT-4.1 (Batch)"
+
+[modalities]
+input = [ "image", "text", "application/pdf" ]
+output = [ "text" ]
+
+[limit]
+context = 1047576
+output = 32768
+
+[cost.text.input]
+price = 1
+
+[cost.text.input.cache]
+read = 0.25
+write = 1.25
+
+[cost.text.output]
+price = 4
+
+[capabilities.tools]
+supported = true

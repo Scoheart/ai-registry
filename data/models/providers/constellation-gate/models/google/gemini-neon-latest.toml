@@ -1,0 +1,22 @@
+schema = 2
+name = "Gemini Neon Latest"
+
+[modalities]
+input = [ "text", "image", "audio", "video" ]
+output = [ "text" ]
+
+[limit]
+context = 1048576
+output = 943718
+
+[cost.text.input]
+price = 3.3
+
+[cost.text.input.cache]
+read = 0.165
+
+[cost.text.output]
+price = 16.5
+
+[capabilities.tools]
+supported = true

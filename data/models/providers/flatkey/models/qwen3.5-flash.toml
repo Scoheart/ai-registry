@@ -1,0 +1,18 @@
+schema = 2
+name = "qwen3.5-flash"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 128000
+
+[cost.text.input]
+price = 0.08
+
+[cost.text.input.cache]
+read = 0.008
+
+[cost.text.output]
+price = 0.32

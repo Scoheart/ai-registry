@@ -1,0 +1,22 @@
+schema = 2
+name = "Kimi Pro Latest"
+
+[modalities]
+input = [ "text", "image", "video" ]
+output = [ "text" ]
+
+[limit]
+context = 1048576
+output = 693000
+
+[cost.text.input]
+price = 0.231
+
+[cost.text.input.cache]
+read = 0.198
+
+[cost.text.output]
+price = 8.91
+
+[capabilities.tools]
+supported = true

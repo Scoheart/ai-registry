@@ -1,0 +1,23 @@
+schema = 2
+name = "Qwen3-Coder 30B-A3B Instruct"
+status = "deprecated"
+
+[limit]
+context = 262144
+output = 131072
+
+[cost.text.input]
+price = 0.15
+
+[cost.text.output]
+price = 0.6
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = false

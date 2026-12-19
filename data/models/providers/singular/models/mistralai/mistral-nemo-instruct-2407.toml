@@ -1,0 +1,15 @@
+schema = 2
+name = "Mistral Nemo"
+
+[cost.text.input]
+price = 0.095285
+
+[cost.text.output]
+price = 0.114665
+
+[limit]
+context = 16384
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

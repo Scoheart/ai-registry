@@ -1,0 +1,15 @@
+schema = 2
+name = "qwen3-next-80b-a3b-instruct (OceanToken)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.1
+
+[cost.text.output]
+price = 1.1
+
+[limit]
+context = 262000

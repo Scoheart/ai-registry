@@ -1,0 +1,10 @@
+version = 1
+id = "kiosapi"
+api_key_url = "https://kiosapi.id/dashboard/keys"
+icon = "kiosapi.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.kiosapi.id/v1"
+auth_required = true
+catalog_pricing = false

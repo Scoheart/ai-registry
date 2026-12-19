@@ -1,0 +1,16 @@
+version = 1
+id = "fumolab"
+api_key_url = "https://fumolab.ai/en/dashboard/api-keys/"
+icon = "fumolab.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://capi.fumolab.ai/api/fusion/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://capi.fumolab.ai/api/fusion/v1"
+auth_required = true
+catalog_pricing = false

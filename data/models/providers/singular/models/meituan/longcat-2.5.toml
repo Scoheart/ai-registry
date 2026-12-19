@@ -1,0 +1,13 @@
+schema = 2
+base_model = "meituan/longcat-2.5"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "LongCat 2.5"
+
+[cost.text.input]
+price = 0.748125
+
+[cost.text.output]
+price = 2.942626
+
+[limit]
+context = 1048576

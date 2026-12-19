@@ -1,0 +1,15 @@
+schema = 2
+name = "seed-2-1-turbo (onomeo)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.75
+
+[cost.text.input.cache]
+read = 0.75
+
+[cost.text.output]
+price = 3.75

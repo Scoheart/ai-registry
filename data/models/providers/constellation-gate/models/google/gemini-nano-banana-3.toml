@@ -1,0 +1,19 @@
+schema = 2
+name = "Nano Banana 3"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 131072
+output = 65536
+
+[cost.text.input]
+price = 1.65
+
+[cost.text.output]
+price = 8.25
+
+[capabilities.tools]
+supported = true

@@ -1,0 +1,7 @@
+schema = 2
+base_model = "google/gemini-3.5-flash-lite"
+base_model_omit = [ "tool_call", "limit.output" ]
+name = "google/gemini-3.5-flash-lite"
+
+[limit]
+context = 1000000

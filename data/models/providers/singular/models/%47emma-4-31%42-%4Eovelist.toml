@@ -1,0 +1,18 @@
+schema = 2
+name = "Gemma 4 31B Novelist"
+
+[cost.text.input]
+price = 0.2907
+
+[cost.text.output]
+price = 0.2907
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

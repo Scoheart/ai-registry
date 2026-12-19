@@ -1,0 +1,15 @@
+schema = 2
+name = "LiquidAI: LFM3-1.7B (Nebula AI Router)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.088
+
+[cost.text.output]
+price = 0.22
+
+[limit]
+context = 262144

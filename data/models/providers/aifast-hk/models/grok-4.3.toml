@@ -1,0 +1,24 @@
+schema = 2
+name = "grok-4.3"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+
+[cost.text.input]
+price = 1.25
+
+[cost.text.input.cache]
+read = 0.2
+
+[cost.text.output]
+price = 2.5
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

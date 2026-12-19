@@ -1,0 +1,7 @@
+schema = 2
+base_model = "deepseek/deepseek-v4.1-flash"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "DeepSeek: DeepSeek V4.1 Flash"
+
+[limit]
+context = 1048576

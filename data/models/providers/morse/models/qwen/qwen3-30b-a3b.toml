@@ -1,0 +1,25 @@
+schema = 2
+name = "Qwen3 30B A3B"
+
+[cost.text.input]
+price = 0.2
+
+[cost.text.input.cache]
+read = 0.2
+
+[cost.text.output]
+price = 0.8
+
+[limit]
+context = 40960
+output = 16384
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.reasoning]
+supported = true
+
+[capabilities.tools]
+supported = true

@@ -1,0 +1,21 @@
+schema = 2
+name = "Aleph Alpha: Bienenelfe 1.1 (Opper)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 262144
+
+[cost.text.input]
+price = 0.2
+
+[cost.text.output]
+price = 0.39
+
+[capabilities.reasoning]
+supported = true
+
+[capabilities.tools]
+supported = true

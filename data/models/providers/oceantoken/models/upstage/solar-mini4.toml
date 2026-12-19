@@ -1,0 +1,10 @@
+schema = 2
+base_model = "upstage/solar-mini4"
+base_model_omit = [ "reasoning", "tool_call", "limit" ]
+name = "Solar Mini 4 (OceanToken)"
+
+[cost.text.input]
+price = 0.1
+
+[cost.text.output]
+price = 0.4

@@ -1,0 +1,15 @@
+schema = 2
+name = "Z.ai: GLM Flash Latest (TEE)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.088
+
+[cost.text.output]
+price = 0.55
+
+[limit]
+context = 1048576

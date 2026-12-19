@@ -1,0 +1,17 @@
+schema = 2
+name = "GPT-4o"
+
+[limit]
+context = 128000
+
+[cost.text.input]
+price = 2.75
+
+[cost.text.input.cache]
+read = 1.375
+
+[cost.text.output]
+price = 11
+
+[capabilities.tools]
+supported = true

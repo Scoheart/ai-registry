@@ -1,0 +1,15 @@
+schema = 2
+name = "ifarm/inkling-2-mini-pi-adapted (infer farm)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.034
+
+[cost.text.output]
+price = 0.135
+
+[limit]
+context = 1048576

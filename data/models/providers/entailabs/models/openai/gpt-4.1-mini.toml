@@ -1,0 +1,11 @@
+schema = 2
+base_model = "openai/gpt-4.1-mini"
+base_model_omit = [ "reasoning", "tool_call", "limit" ]
+name = "gpt-4.1-mini"
+type = "chat"
+
+[cost.text.input]
+price = 0.4
+
+[cost.text.output]
+price = 1.6

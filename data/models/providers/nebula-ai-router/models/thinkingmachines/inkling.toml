@@ -1,0 +1,10 @@
+schema = 2
+base_model = "thinkingmachines/inkling"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "Thinking Machines: Inkling (Nebula AI Router)"
+
+[cost.text.input]
+price = 1.32
+
+[cost.text.output]
+price = 5.5

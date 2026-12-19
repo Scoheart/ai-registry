@@ -1,0 +1,16 @@
+version = 1
+id = "hiapi"
+api_key_url = "https://console.hiapi.ai/en/dashboard/api-keys"
+icon = "hiapi.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.hiapi.ai/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://api.hiapi.ai/v1"
+auth_required = true
+catalog_pricing = false

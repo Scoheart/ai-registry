@@ -1,0 +1,10 @@
+schema = 2
+base_model = "cohere/command-r-08-2024"
+base_model_omit = [ "reasoning" ]
+name = "Cohere: Command R (08-2024)"
+
+[cost.text.input]
+price = 0.15
+
+[cost.text.output]
+price = 0.6

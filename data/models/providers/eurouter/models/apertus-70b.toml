@@ -1,0 +1,12 @@
+schema = 2
+name = "Apertus 70B Instruct"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 65536
+
+[capabilities.tools]
+supported = true

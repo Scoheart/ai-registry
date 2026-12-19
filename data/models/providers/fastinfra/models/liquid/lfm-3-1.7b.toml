@@ -1,0 +1,25 @@
+schema = 2
+name = "LiquidAI: LFM3-1.7B"
+
+[cost.text.input]
+price = 0.09
+
+[cost.text.input.cache]
+read = 0.02
+
+[cost.text.output]
+price = 0.22
+
+[limit]
+context = 262144
+output = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.reasoning]
+supported = true
+
+[capabilities.tools]
+supported = true

@@ -1,0 +1,10 @@
+schema = 2
+base_model = "inclusionai/ling-3.2-air"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "inclusionAI: Ling 3.2 Air (Nebula AI Router)"
+
+[cost.text.input]
+price = 0.55
+
+[cost.text.output]
+price = 1.1

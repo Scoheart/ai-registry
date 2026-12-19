@@ -1,0 +1,15 @@
+schema = 2
+name = "Qwen 4 Max (Moyra)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1048576
+
+[cost.text.input]
+price = 0.612
+
+[cost.text.output]
+price = 1.84

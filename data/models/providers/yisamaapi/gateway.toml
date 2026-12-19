@@ -1,0 +1,26 @@
+version = 1
+id = "yisamaapi"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.yisama.asia/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://api.yisama.asia/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://api.yisama.asia/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "gemini"
+base_url = "https://api.yisama.asia/v1"
+auth_required = true
+catalog_pricing = false

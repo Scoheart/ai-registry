@@ -1,0 +1,16 @@
+version = 1
+id = "sakura-ai-engine"
+api_key_url = "https://secure.sakura.ad.jp/cloud/?gastep=ai-engine"
+icon = "sakura-ai-engine.ico"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.ai.sakura.ad.jp/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://api.ai.sakura.ad.jp/v1"
+auth_required = true
+catalog_pricing = false

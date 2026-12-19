@@ -1,0 +1,13 @@
+schema = 2
+base_model = "writer/palmyra-x5"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "Writer: Palmyra X5"
+
+[cost.text.input]
+price = 0.68364
+
+[cost.text.output]
+price = 6.8364
+
+[limit]
+context = 1040000

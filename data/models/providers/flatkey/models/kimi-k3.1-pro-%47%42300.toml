@@ -1,0 +1,15 @@
+schema = 2
+name = "kimi-k3.1-pro-GB300"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 1.6
+
+[cost.text.input.cache]
+read = 0.16
+
+[cost.text.output]
+price = 8

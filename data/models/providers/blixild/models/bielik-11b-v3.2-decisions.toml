@@ -1,0 +1,13 @@
+schema = 2
+name = "Bielik 11B v3.2 Decisions"
+type = "decision"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.2
+
+[cost.text.output]
+price = 0

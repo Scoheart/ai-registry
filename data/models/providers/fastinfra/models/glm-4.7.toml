@@ -1,0 +1,22 @@
+schema = 2
+name = "Z.ai: GLM 4.7"
+
+[cost.text.input]
+price = 0.49
+
+[cost.text.output]
+price = 2.16
+
+[limit]
+context = 202752
+output = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.reasoning]
+supported = true
+
+[capabilities.tools]
+supported = true

@@ -1,0 +1,15 @@
+schema = 2
+name = "ByteDance Seed: Seed 2.1 Turbo"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.5697
+
+[cost.text.output]
+price = 2.8485
+
+[limit]
+context = 262144

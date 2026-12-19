@@ -1,0 +1,12 @@
+schema = 2
+name = "qwen3.5-397b"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 250000
+
+[capabilities.tools]
+supported = true

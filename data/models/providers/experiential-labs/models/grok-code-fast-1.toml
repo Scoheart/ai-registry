@@ -1,0 +1,19 @@
+schema = 2
+name = "Grok Code Fast 1"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 256000
+output = 10000
+
+[cost.text.input]
+price = 0.2
+
+[cost.text.input.cache]
+read = 0.2
+
+[cost.text.output]
+price = 1.5

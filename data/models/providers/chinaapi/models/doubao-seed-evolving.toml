@@ -1,0 +1,15 @@
+schema = 2
+name = "doubao-seed-evolving (ChinaAPI)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.888888
+
+[cost.text.output]
+price = 4.444444
+
+[limit]
+context = 1000000

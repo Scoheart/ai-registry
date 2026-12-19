@@ -1,0 +1,15 @@
+schema = 2
+name = "llama-2-70b"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 4096
+
+[cost.text.input]
+price = 2
+
+[cost.text.output]
+price = 2

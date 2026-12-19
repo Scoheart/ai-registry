@@ -1,0 +1,26 @@
+schema = 2
+name = "Qwen 3.8 Max"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+output = 131072
+
+[cost.text.input]
+price = 1.5625
+
+[cost.text.input.cache]
+read = 0.195313
+write = 1.953125
+
+[cost.text.output]
+price = 4.6875
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

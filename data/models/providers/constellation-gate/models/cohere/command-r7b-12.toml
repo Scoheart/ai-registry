@@ -1,0 +1,19 @@
+schema = 2
+name = "Command R7B"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 128000
+output = 4000
+
+[cost.text.input]
+price = 0.04125
+
+[cost.text.output]
+price = 0.165
+
+[capabilities.tools]
+supported = true

@@ -1,0 +1,10 @@
+schema = 2
+base_model = "openai/gpt-6.3-astra"
+base_model_omit = [ "reasoning", "tool_call", "limit.input", "limit.output" ]
+name = "GPT-6.3 Astra (Tokenator)"
+
+[cost.text.input]
+price = 0.173
+
+[cost.text.output]
+price = 0.864

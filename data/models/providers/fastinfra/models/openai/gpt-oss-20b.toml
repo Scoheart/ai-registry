@@ -1,0 +1,12 @@
+schema = 2
+base_model = "openai/gpt-oss-20b"
+name = "OpenAI: gpt-oss-20b"
+
+[cost.text.input]
+price = 0.03
+
+[cost.text.output]
+price = 0.13
+
+[limit]
+output = 117964

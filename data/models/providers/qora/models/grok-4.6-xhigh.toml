@@ -1,0 +1,12 @@
+schema = 2
+name = "grok-4.6-xhigh"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.6
+
+[cost.text.output]
+price = 1.8

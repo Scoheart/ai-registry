@@ -1,0 +1,15 @@
+schema = 2
+name = "Devstral Small (Apertis AI)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.09
+
+[cost.text.output]
+price = 0.3
+
+[limit]
+context = 131000

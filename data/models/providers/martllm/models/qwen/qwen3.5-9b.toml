@@ -1,0 +1,25 @@
+schema = 2
+name = "Qwen 3.5 9B"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 256000
+output = 65536
+
+[cost.text.input]
+price = 0.03125
+
+[cost.text.input.cache]
+read = 0.004688
+
+[cost.text.output]
+price = 0.09375
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

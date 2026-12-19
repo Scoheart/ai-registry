@@ -1,0 +1,15 @@
+schema = 2
+name = "Grok 4.7 (OceanToken)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 1.6
+
+[cost.text.input.cache]
+read = 0.5
+
+[cost.text.output]
+price = 4.8

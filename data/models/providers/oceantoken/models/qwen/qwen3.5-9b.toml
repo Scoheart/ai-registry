@@ -1,0 +1,15 @@
+schema = 2
+name = "qwen/qwen3.5-9b (OceanToken)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.1
+
+[cost.text.output]
+price = 0.15
+
+[limit]
+context = 262000

@@ -1,0 +1,15 @@
+schema = 2
+name = "Kimi K2.6 (Apertis AI)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.6
+
+[cost.text.output]
+price = 2.8
+
+[limit]
+context = 262000

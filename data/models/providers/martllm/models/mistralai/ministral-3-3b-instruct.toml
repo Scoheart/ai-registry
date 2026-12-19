@@ -1,0 +1,23 @@
+schema = 2
+name = "Ministral 3B"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 128000
+output = 8000
+
+[cost.text.input]
+price = 0.00125
+
+[cost.text.input.cache]
+read = 0.000125
+write = 0.00125
+
+[cost.text.output]
+price = 0.00125
+
+[capabilities.tools]
+supported = true

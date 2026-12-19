@@ -1,0 +1,21 @@
+schema = 2
+name = "Qwen3 8B"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 40960
+
+[cost.text.input]
+price = 0.4465
+
+[cost.text.input.cache]
+read = 0.22325
+
+[cost.text.output]
+price = 0.4465
+
+[capabilities.tools]
+supported = true

@@ -1,0 +1,14 @@
+version = 1
+_existing_only = true
+icon = "jiekou.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.jiekou.ai/openai"
+auth_required = true
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.highwayapi.ai/openai/v1"
+auth_required = true
+catalog_pricing = false

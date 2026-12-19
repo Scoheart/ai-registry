@@ -1,0 +1,15 @@
+version = 1
+id = "cheaptokens"
+homepage = "https://cheaptokens.dev/"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.cheaptokens.dev/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://api.cheaptokens.dev"
+auth_required = true
+catalog_pricing = false

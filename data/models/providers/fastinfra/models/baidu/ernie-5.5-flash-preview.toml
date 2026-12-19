@@ -1,0 +1,25 @@
+schema = 2
+name = "Baidu: ERNIE-5.5-Flash-Preview"
+
+[cost.text.input]
+price = 0.3
+
+[cost.text.input.cache]
+read = 0.03
+
+[cost.text.output]
+price = 1.22
+
+[limit]
+context = 1024000
+output = 921600
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.reasoning]
+supported = true
+
+[capabilities.tools]
+supported = true

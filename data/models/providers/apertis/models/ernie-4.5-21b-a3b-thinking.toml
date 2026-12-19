@@ -1,0 +1,15 @@
+schema = 2
+name = "ERNIE 4.5 21B A3B Thinking (Apertis AI)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.035
+
+[cost.text.output]
+price = 0.14
+
+[limit]
+context = 131000

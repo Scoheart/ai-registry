@@ -1,0 +1,13 @@
+schema = 2
+name = "GPT Image 2.6 Flare (OpenAI direct) (Apertis AI)"
+type = "image"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "image" ]
+
+[cost.text.input]
+price = 5
+
+[cost.text.output]
+price = 30

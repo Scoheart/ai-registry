@@ -1,0 +1,7 @@
+schema = 2
+base_model = "inclusionai/ling-3.1-flash"
+base_model_omit = [ "tool_call", "limit.output" ]
+name = "inclusionai/ling-3.1-flash"
+
+[limit]
+context = 1000000

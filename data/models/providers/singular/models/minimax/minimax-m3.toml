@@ -1,0 +1,18 @@
+schema = 2
+name = "minimax/minimax-m3"
+
+[cost.text.input]
+price = 0.24
+
+[cost.text.output]
+price = 0.96
+
+[limit]
+context = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

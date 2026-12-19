@@ -1,0 +1,12 @@
+schema = 2
+name = "LLM-JP 4.1 33B Thinking (ZDR Router)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 65536
+
+[capabilities.tools]
+supported = true

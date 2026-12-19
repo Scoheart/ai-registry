@@ -1,0 +1,18 @@
+schema = 2
+base_model = "thinkingmachines/inkling"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "inkling (OceanToken)"
+type = "video"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "video" ]
+
+[cost.text.input]
+price = 1
+
+[cost.text.output]
+price = 4.05
+
+[limit]
+context = 1050000

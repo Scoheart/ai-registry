@@ -1,0 +1,18 @@
+schema = 2
+name = "Lumo Lite"
+
+[cost.text.input]
+price = 0.25
+
+[cost.text.input.cache]
+read = 0.03
+
+[cost.text.output]
+price = 1
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

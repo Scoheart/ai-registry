@@ -1,0 +1,15 @@
+version = 1
+id = "inferray"
+icon = "inferray.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.inferray.com/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://api.inferray.com/v1"
+auth_required = true
+catalog_pricing = false

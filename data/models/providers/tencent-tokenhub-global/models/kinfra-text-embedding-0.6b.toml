@@ -1,0 +1,10 @@
+schema = 2
+name = "Kinfra-Text-Embedding-0.6b"
+type = "embedding"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 32000

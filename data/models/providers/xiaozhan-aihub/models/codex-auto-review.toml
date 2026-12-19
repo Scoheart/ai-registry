@@ -1,0 +1,18 @@
+schema = 2
+name = "Codex Auto Review (XiaoZhan AIhub)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 272000
+
+[cost.text.input]
+price = 0.06
+
+[cost.text.output]
+price = 0.36
+
+[capabilities.tools]
+supported = true

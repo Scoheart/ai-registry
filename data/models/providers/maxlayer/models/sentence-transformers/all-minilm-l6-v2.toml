@@ -1,0 +1,16 @@
+schema = 2
+name = "Sentence Transformers: all-MiniLM-L6-v2"
+type = "embedding"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.005697
+
+[cost.text.output]
+price = 0
+
+[limit]
+context = 512

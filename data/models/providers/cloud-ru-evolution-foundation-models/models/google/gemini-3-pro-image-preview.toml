@@ -1,0 +1,11 @@
+schema = 2
+base_model = "google/gemini-3-pro-image-preview"
+base_model_omit = [ "reasoning", "limit.output" ]
+name = "Gemini 3 Pro Image Preview"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image", "text" ]
+
+[capabilities.tools]
+supported = true

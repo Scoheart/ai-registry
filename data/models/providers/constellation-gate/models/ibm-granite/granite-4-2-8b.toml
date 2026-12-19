@@ -1,0 +1,22 @@
+schema = 2
+name = "Granite 4.2 8B"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 131072
+output = 117964
+
+[cost.text.input]
+price = 0.066
+
+[cost.text.input.cache]
+read = 0.0165
+
+[cost.text.output]
+price = 0.165
+
+[capabilities.tools]
+supported = true

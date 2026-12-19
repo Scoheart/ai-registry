@@ -1,0 +1,15 @@
+schema = 2
+name = "Bee Cell"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 131000
+
+[cost.text.input]
+price = 0.3
+
+[cost.text.output]
+price = 1.2

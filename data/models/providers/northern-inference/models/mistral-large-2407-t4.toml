@@ -1,0 +1,23 @@
+schema = 2
+name = "mistral-large-2407-t4"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 128000
+output = 8191
+
+[cost.text.input]
+price = 2
+
+[cost.text.input.cache]
+read = 2
+write = 4
+
+[cost.text.output]
+price = 6
+
+[capabilities.tools]
+supported = true

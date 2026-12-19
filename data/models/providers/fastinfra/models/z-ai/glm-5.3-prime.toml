@@ -1,0 +1,25 @@
+schema = 2
+name = "Z.ai: GLM 5.3 Prime"
+
+[cost.text.input]
+price = 1.81
+
+[cost.text.input.cache]
+read = 0.36
+
+[cost.text.output]
+price = 5.7
+
+[limit]
+context = 1000000
+output = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.reasoning]
+supported = true
+
+[capabilities.tools]
+supported = true

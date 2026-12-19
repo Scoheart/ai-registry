@@ -1,0 +1,17 @@
+version = 1
+_existing_only = true
+api_key_url = "https://notebooks.amd.com/tokenlab"
+icon = "amd-token-lab.png"
+aliases = [ "amd-token-lab" ]
+search_names = [ "AMD Token Lab" ]
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.tokenlab.amd.com/v1"
+auth_required = true
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://api.tokenlab.amd.com/v1"
+auth_required = true
+catalog_pricing = false

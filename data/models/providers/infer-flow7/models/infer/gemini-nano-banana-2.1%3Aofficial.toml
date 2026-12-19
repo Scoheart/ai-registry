@@ -1,0 +1,13 @@
+schema = 2
+name = "infer/gemini-nano-banana-2.1:official (Infer by Flow7)"
+type = "image"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "image" ]
+
+[cost.text.input]
+price = 1.875
+
+[cost.text.output]
+price = 9.375

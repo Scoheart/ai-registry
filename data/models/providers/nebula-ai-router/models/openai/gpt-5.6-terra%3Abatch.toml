@@ -1,0 +1,15 @@
+schema = 2
+name = "OpenAI: GPT-5.6 Terra (batch)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 1.1
+
+[cost.text.output]
+price = 6.6
+
+[limit]
+context = 1050000

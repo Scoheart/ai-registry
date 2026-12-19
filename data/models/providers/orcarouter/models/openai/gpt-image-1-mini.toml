@@ -1,0 +1,12 @@
+schema = 2
+name = "openai/gpt-image-1-mini"
+type = "image"
+
+[cost.text.input]
+price = 2
+
+[cost.text.input.cache]
+read = 0.2
+
+[cost.text.output]
+price = 8

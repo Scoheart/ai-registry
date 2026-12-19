@@ -1,0 +1,13 @@
+schema = 2
+base_model = "baai/bge-m3"
+base_model_omit = [ "reasoning", "tool_call" ]
+name = "baai/bge-m3 (OceanToken)"
+
+[cost.text.input]
+price = 0.01
+
+[cost.text.output]
+price = 0
+
+[limit]
+context = 8194

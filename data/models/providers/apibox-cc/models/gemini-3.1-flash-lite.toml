@@ -1,0 +1,12 @@
+schema = 2
+name = "Gemini 3.1 Flash Lite (APIBox)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.05
+
+[cost.text.output]
+price = 0.3

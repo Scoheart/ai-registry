@@ -1,9 +1,12 @@
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
-import { readFileSync, readdirSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { test } from 'node:test';
+import { isDeepStrictEqual } from 'node:util';
+import { LabMetadataV2, LabModelV2 } from '../src/models-dev/schema-v2.ts';
+import { ModelMetadata, Provider } from '../src/models-dev/schema.ts';
 import { checkSnapshot, compilePublicCatalog } from '../src/public-catalog.ts';
 
 const repoRoot = fileURLToPath(new URL('../', import.meta.url));
@@ -125,28 +128,28 @@ test('source data and public artifacts have separate, canonical locations', () =
   assert.deepEqual(files('data'), ['agents', 'mcps', 'models']);
   assert.deepEqual(files('data/agents'), ['offers']);
   assert.deepEqual(files('data/mcps'), ['offers', 'servers.json']);
-  assert.deepEqual(files('data/models'), ['icons', 'offers', 'overlay-providers.json']);
+  assert.deepEqual(files('data/models'), ['icons', 'labs', 'models', 'offers', 'providers']);
   assert.deepEqual(files('dist'), ['agents', 'mcps', 'models']);
   assert.deepEqual(files('dist/agents'), ['offers.json', 'offers.json.sha256']);
   assert.deepEqual(files('dist/mcps'), ['offers.json', 'offers.json.sha256', 'servers.json', 'servers.json.sha256']);
-  assert.deepEqual(files('dist/models'), ['icons', 'icons.sha256', 'model-providers.json', 'model-providers.json.sha256', 'offers.json', 'offers.json.sha256']);
+  for (const name of ['icons', 'icons.sha256', 'index.json', 'index.json.sha256', 'offers.json', 'offers.json.sha256']) {
+    assert(files('dist/models').includes(name));
+  }
   assert(!files('.').includes('icons'));
   assert(!files('.').includes('overlay-providers.json'));
 });
 
 test('publishes a checked model snapshot and every referenced source icon', () => {
-  for (const rel of ['data/models/overlay-providers.json', 'dist/models/model-providers.json']) {
-    const parsed = JSON.parse(readFileSync(join(repoRoot, rel), 'utf8')) as unknown;
-    assert.equal(typeof parsed === 'object' && parsed !== null && !Array.isArray(parsed), true, rel);
-    assert.equal(Object.hasOwn(parsed as object, 'version'), false, rel);
-    assert.equal(Object.hasOwn(parsed as object, 'providers'), false, rel);
-  }
   const published = join(repoRoot, 'dist', 'models');
-  const snapshotBytes = readFileSync(join(published, 'model-providers.json'));
+  const snapshotBytes = readFileSync(join(published, 'index.json'));
   const sha = createHash('sha256').update(snapshotBytes).digest('hex') + '\n';
-  assert.equal(readFileSync(join(published, 'model-providers.json.sha256'), 'utf8'), sha);
-  const snapshot = JSON.parse(snapshotBytes.toString('utf8')) as Record<string, { icon?: string }>;
-  const icons = [...new Set(Object.values(snapshot).flatMap(provider => provider.icon ? [provider.icon] : []))].sort();
+  assert.equal(readFileSync(join(published, 'index.json.sha256'), 'utf8'), sha);
+  const snapshot = JSON.parse(snapshotBytes.toString('utf8')) as { version: number; providers: Record<string, unknown> };
+  assert.equal(snapshot.version, 2);
+  const icons = [...new Set(Object.keys(snapshot.providers).flatMap(id => {
+    const provider = JSON.parse(readFileSync(join(published, 'providers', id + '.json'), 'utf8')) as { icon?: string };
+    return provider.icon ? [provider.icon] : [];
+  }))].sort();
   assert.deepEqual(readdirSync(join(published, 'icons')).sort(), icons);
   const manifest = icons.map(icon => {
     const iconBytes = readFileSync(join(published, 'icons', icon));
@@ -235,4 +238,97 @@ test('changing origin drops inherited provider terms and stale list URLs', () =>
   assert.equal(feed.x.free_until, undefined);
   assert.equal(feed.x.models_url, 'https://b.example.com/v1/models');
   assert.equal(feed.x.models.m.cost, undefined);
+});
+
+test('published identity catalogs and API snapshots are consistent', t => {
+  const published = join(repoRoot, 'dist', 'models');
+  if (!existsSync(join(published, 'api.json'))) {
+    t.skip('The standard model snapshots have not been generated.');
+    return;
+  }
+  const hash = (bytes: Buffer) => createHash('sha256').update(bytes).digest('hex');
+  const snapshot = (name: string) => {
+    const bytes = readFileSync(join(published, name));
+    assert.equal(readFileSync(join(published, name + '.sha256'), 'utf8'), hash(bytes) + '\n', name + ' checksum');
+    return JSON.parse(bytes.toString('utf8'));
+  };
+  // Boolean assertions keep failure output bounded even for the full catalog.
+  const same = (a: unknown, b: unknown, label: string) => assert(isDeepStrictEqual(a, b), label);
+  const api = snapshot('api.json');
+  const models = snapshot('models.json');
+  const catalog = snapshot('catalog.json');
+  const coverage = snapshot('coverage.json');
+  const index = snapshot('index.json');
+  const application = Object.fromEntries(Object.keys(index.providers).map(id =>
+    [id, JSON.parse(readFileSync(join(published, 'providers', id + '.json'), 'utf8'))]));
+  assert.equal(index.version, 2);
+  same(catalog.providers, api, 'Catalog providers differ from API');
+  same(catalog.models, models, 'Catalog models differ from models snapshot');
+
+  for (const [id, model] of Object.entries(models)) {
+    const result = ModelMetadata.safeParse(model);
+    assert(result.success, 'Invalid lab model: ' + id);
+    assert((model as { id: string }).id === id, 'Lab model ID mismatch: ' + id);
+  }
+  for (const [id, provider] of Object.entries(api)) {
+    const result = Provider.safeParse(provider);
+    assert(result.success, 'Invalid standard provider: ' + id);
+    assert(result.data.id === id, 'Standard provider ID mismatch: ' + id);
+    for (const model of Object.values(result.data.models)) {
+      if (model.canonical_model_id !== undefined) {
+        assert(Object.hasOwn(models, model.canonical_model_id), 'Unresolved standard model link: ' + id);
+      }
+    }
+  }
+
+  for (const [id, provider] of Object.entries(application) as [string, { models: Record<string, unknown> }][]) {
+    const gap = coverage[id];
+    if (!Object.hasOwn(api, id)) {
+      assert(Array.isArray(gap?.provider) && gap.provider.length > 0, 'Missing provider coverage: ' + id);
+    }
+    for (const key of Object.keys(provider.models)) {
+      if (!Object.hasOwn(api[id]?.models ?? {}, key)) {
+        assert((Array.isArray(gap?.provider) && gap.provider.length > 0) ||
+          (Array.isArray(gap?.models?.[key]) && gap.models[key].length > 0), 'Missing model coverage: ' + id);
+      }
+    }
+  }
+  const definitions = snapshot('definitions.json');
+  for (const [id, metadata] of Object.entries(definitions.labs)) {
+    assert(LabMetadataV2.safeParse(metadata).success, 'Invalid lab: ' + id);
+  }
+  const labIds = new Set(Object.keys(definitions.models));
+  for (const id of labIds) {
+    const model = definitions.models[id];
+    assert(model.id === id && LabModelV2.safeParse(model).success, 'Invalid lab definition: ' + id);
+    assert(Object.hasOwn(models, id) === !model.v2_only, 'Incorrect standard lab membership: ' + id);
+  }
+  same(Object.keys(index.providers).sort(), Object.keys(application).sort(), 'Index provider set differs from application');
+  same(readdirSync(join(published, 'providers')).sort(),
+    Object.keys(application).map(id => id + '.json').sort(), 'Unexpected provider shard set');
+  for (const [id, entry] of Object.entries(index.providers) as [string, {
+    id: string; name: string; doc?: string; hash: string; bytes: number; model_count: number; types: string[];
+  }][]) {
+    const bytes = readFileSync(join(published, 'providers', id + '.json'));
+    assert(entry.hash === hash(bytes) && entry.bytes === bytes.length, 'Shard checksum or size mismatch: ' + id);
+    const shard = JSON.parse(bytes.toString('utf8'));
+    assert(entry.id === id && entry.name === shard.name && entry.doc === shard.doc, 'Index metadata mismatch: ' + id);
+    const packedEntry = entry as typeof entry & { pack: string; aliases?: string[]; search_names?: string[] };
+    assert.equal(packedEntry.pack, createHash('sha256').update(id).digest('hex')[0], 'Pack mismatch: ' + id);
+    same(packedEntry.aliases ?? [], shard.aliases ?? [], 'Index aliases mismatch: ' + id);
+    same(packedEntry.search_names ?? [], shard.search_names ?? [], 'Index search names mismatch: ' + id);
+    assert(entry.model_count === Object.keys(shard.models).length, 'Index model count mismatch: ' + id);
+    same(entry.types, [...new Set(Object.values(shard.models).flatMap((model: any) =>
+      typeof model.type === 'string' ? [model.type] : []))].sort(), 'Index types mismatch: ' + id);
+    for (const model of Object.values(shard.models) as { canonical_model_id?: string }[]) {
+      if (model.canonical_model_id !== undefined) {
+        assert(labIds.has(model.canonical_model_id), 'Unresolved shard model link: ' + id);
+      }
+    }
+  }
+  for (const pack of '0123456789abcdef') {
+    const ids = Object.keys(index.providers).filter(id => index.providers[id].pack === pack).sort();
+    const expected = Buffer.concat(ids.map(id => readFileSync(join(published, 'providers', id + '.json'))));
+    assert(readFileSync(join(published, 'packs', pack + '.jsonl')).equals(expected), 'Pack content mismatch: ' + pack);
+  }
 });

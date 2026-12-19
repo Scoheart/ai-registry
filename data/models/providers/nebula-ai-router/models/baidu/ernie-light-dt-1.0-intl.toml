@@ -1,0 +1,15 @@
+schema = 2
+name = "Baidu: ERNIE-Light-DT-1.0 (Nebula AI Router)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 1.243
+
+[cost.text.output]
+price = 4.334
+
+[limit]
+context = 1024000

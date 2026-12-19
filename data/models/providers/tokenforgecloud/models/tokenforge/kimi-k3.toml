@@ -1,0 +1,15 @@
+schema = 2
+name = "tokenforge/kimi-k3 (Token Forge Cloud)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 2.1
+
+[cost.text.output]
+price = 10.5
+
+[limit]
+context = 1000000

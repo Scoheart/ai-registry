@@ -1,0 +1,13 @@
+schema = 2
+name = "ERNIE Light DT 1.0"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 524288
+output = 131072
+
+[capabilities.tools]
+supported = true

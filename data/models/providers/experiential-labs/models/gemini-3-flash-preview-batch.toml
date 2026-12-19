@@ -1,0 +1,25 @@
+schema = 2
+name = "Gemini 3 Flash Preview Batch"
+
+[modalities]
+input = [ "text", "image", "application/pdf", "audio", "video" ]
+output = [ "text" ]
+
+[limit]
+context = 1048576
+output = 65536
+
+[cost.text.input]
+price = 0.26375
+
+[cost.text.input.cache]
+read = 0.26375
+
+[cost.text.output]
+price = 1.5825
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

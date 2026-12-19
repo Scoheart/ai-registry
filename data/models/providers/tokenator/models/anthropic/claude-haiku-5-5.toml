@@ -1,0 +1,10 @@
+schema = 2
+base_model = "anthropic/claude-haiku-5-5"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "anthropic/claude-haiku-5-5 (Tokenator)"
+
+[cost.text.input]
+price = 0.0282
+
+[cost.text.output]
+price = 0.141

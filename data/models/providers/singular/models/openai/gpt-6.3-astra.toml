@@ -1,0 +1,13 @@
+schema = 2
+base_model = "openai/gpt-6.3-astra"
+base_model_omit = [ "reasoning", "limit.input", "limit.output" ]
+name = "GPT 6.3 Astra"
+
+[cost.text.input]
+price = 7.600003
+
+[cost.text.output]
+price = 38.000016
+
+[limit]
+context = 922000

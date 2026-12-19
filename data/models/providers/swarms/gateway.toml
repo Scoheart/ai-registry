@@ -1,0 +1,10 @@
+version = 1
+id = "swarms"
+api_key_url = "https://swarms.world/platform/api-keys"
+icon = "swarms.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.swarms.world/v1"
+auth_required = true
+catalog_pricing = false

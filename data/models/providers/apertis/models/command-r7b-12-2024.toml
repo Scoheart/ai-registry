@@ -1,0 +1,15 @@
+schema = 2
+name = "Command R7B (12-2024) (Apertis AI)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.0375
+
+[cost.text.output]
+price = 0.15
+
+[limit]
+context = 128000

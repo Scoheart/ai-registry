@@ -1,0 +1,13 @@
+schema = 2
+name = "GPT-6.1 Terra"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 922000
+output = 128000
+
+[capabilities.tools]
+supported = true

@@ -1,0 +1,25 @@
+schema = 2
+name = "Minimax M3.1 Flash"
+
+[cost.text.input]
+price = 0.15
+
+[cost.text.input.cache]
+read = 0.015
+
+[cost.text.output]
+price = 0.6
+
+[limit]
+context = 1048576
+output = 32768
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[capabilities.reasoning]
+supported = true
+
+[capabilities.tools]
+supported = true

@@ -1,0 +1,14 @@
+version = 1
+_existing_only = true
+icon = "adaption.png"
+api_key_url = "https://adaptionlabs.ai/app/settings?tab=api_keys"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.prod.adaptionlabs.ai/api/v1"
+auth_required = true
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://api.prod.adaptionlabs.ai/api/v1"
+auth_required = true

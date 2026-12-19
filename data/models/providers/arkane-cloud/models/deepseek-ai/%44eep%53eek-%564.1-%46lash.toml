@@ -1,0 +1,18 @@
+schema = 2
+name = "DeepSeek V4.1 Flash (Arkane Cloud)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1048576
+
+[cost.text.input]
+price = 0.3
+
+[cost.text.input.cache]
+read = 0.075
+
+[cost.text.output]
+price = 1.2

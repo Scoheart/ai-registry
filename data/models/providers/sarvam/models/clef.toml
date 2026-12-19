@@ -1,0 +1,16 @@
+schema = 2
+name = "Clef"
+type = "decision"
+
+[limit]
+context = 64000
+
+[cost.text.input]
+price = 0.212766
+
+[cost.text.output]
+price = 0
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]

@@ -1,0 +1,10 @@
+schema = 2
+base_model = "moonshotai/kimi-k3"
+base_model_omit = [ "reasoning", "tool_call", "limit" ]
+name = "Kimi K3 (Lebrel)"
+
+[cost.text.input]
+price = 3.3
+
+[cost.text.output]
+price = 16.5

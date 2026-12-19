@@ -1,0 +1,15 @@
+schema = 2
+name = "GPT-6.2 Sol"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 1050000
+
+[cost.text.input]
+price = 0.8
+
+[cost.text.output]
+price = 4

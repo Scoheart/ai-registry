@@ -1,0 +1,10 @@
+version = 1
+homepage = "https://www.fastinfra.ai/"
+id = "fastinfra"
+models_url = "https://api.fastinfra.ai/v1/models"
+
+[[connections]]
+auth_required = true
+base_url = "https://api.fastinfra.ai/v1"
+catalog_pricing = false
+protocol = "openai-compatible"

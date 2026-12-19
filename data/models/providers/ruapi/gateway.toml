@@ -1,0 +1,15 @@
+version = 1
+id = "ruapi"
+homepage = "https://www.ruapi.ai/"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://www.ruapi.ai/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://www.ruapi.ai"
+auth_required = true
+catalog_pricing = false

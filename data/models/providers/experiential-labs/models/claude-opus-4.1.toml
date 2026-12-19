@@ -1,0 +1,22 @@
+schema = 2
+name = "Claude Opus 4.1"
+
+[modalities]
+input = [ "text", "application/pdf" ]
+output = [ "text" ]
+
+[limit]
+context = 200000
+
+[cost.text.input]
+price = 15.825
+
+[cost.text.input.cache]
+read = 1.5825
+write = 19.78125
+
+[cost.text.output]
+price = 79.125
+
+[capabilities.tools]
+supported = true

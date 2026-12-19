@@ -1,0 +1,10 @@
+version = 1
+id = "esa-eve"
+api_key_url = "https://eve.philab.esa.int/chat/"
+icon = "esa-eve.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://eve-chat.chat/api/v1"
+auth_required = true
+catalog_pricing = false

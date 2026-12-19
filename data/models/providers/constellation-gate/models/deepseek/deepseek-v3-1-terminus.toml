@@ -1,0 +1,22 @@
+schema = 2
+name = "DeepSeek-V3.1-Terminus"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 163840
+output = 163840
+
+[cost.text.input]
+price = 0.297
+
+[cost.text.input.cache]
+read = 0.1485
+
+[cost.text.output]
+price = 1.1
+
+[capabilities.tools]
+supported = true

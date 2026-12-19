@@ -1,0 +1,15 @@
+schema = 2
+name = "Llama 3.3 70B Instruct (Nebula AI Router)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.649
+
+[cost.text.output]
+price = 0.869
+
+[limit]
+context = 131000

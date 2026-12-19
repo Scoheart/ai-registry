@@ -1,0 +1,12 @@
+schema = 2
+name = "Claude Fable 5 (reAPI)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 4
+
+[cost.text.output]
+price = 20

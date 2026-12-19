@@ -1,0 +1,15 @@
+schema = 2
+name = "Voxtral Small 24B 2507 (Apertis AI)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.125
+
+[cost.text.output]
+price = 0.375
+
+[limit]
+context = 32000

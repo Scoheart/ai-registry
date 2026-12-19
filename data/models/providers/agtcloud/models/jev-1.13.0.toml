@@ -1,0 +1,15 @@
+schema = 2
+name = "jev-1.13.0"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 32000
+
+[cost.text.input]
+price = 0.042
+
+[cost.text.output]
+price = 0

@@ -1,0 +1,15 @@
+schema = 2
+name = "Mistral: Ministral 3 3B 2512"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.11394
+
+[cost.text.output]
+price = 0.11394
+
+[limit]
+context = 131072

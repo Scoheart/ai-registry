@@ -1,0 +1,19 @@
+schema = 2
+name = "Gemini 3 Flash Preview No Thinking"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1048576
+output = 65536
+
+[cost.text.input]
+price = 0.378001
+
+[cost.text.input.cache]
+read = 0.0378
+
+[cost.text.output]
+price = 2.268007

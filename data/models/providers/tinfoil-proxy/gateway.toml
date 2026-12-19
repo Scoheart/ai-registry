@@ -1,0 +1,10 @@
+version = 1
+id = "tinfoil-proxy"
+api_key_url = "https://dash.tinfoil.sh/"
+icon = "tinfoil.png"
+
+[[connections]]
+protocol = "openai-compatible"
+auth_required = true
+catalog_pricing = false
+_clear = [ "base_url" ]

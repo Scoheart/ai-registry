@@ -1,0 +1,15 @@
+schema = 2
+name = "MiMo V2.6 Pro (Moyra)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1048576
+
+[cost.text.input]
+price = 0.3124
+
+[cost.text.output]
+price = 0.6248

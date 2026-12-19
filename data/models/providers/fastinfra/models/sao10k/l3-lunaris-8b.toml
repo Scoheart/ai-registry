@@ -1,0 +1,10 @@
+schema = 2
+base_model = "sao10k/l3-lunaris-8b"
+base_model_omit = [ "reasoning", "tool_call" ]
+name = "Sao10K: Llama 3 8B Lunaris"
+
+[cost.text.input]
+price = 0.04
+
+[cost.text.output]
+price = 0.05

@@ -1,0 +1,12 @@
+schema = 2
+name = "Qwen3.5 397B A17B FP8"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 200000
+
+[capabilities.tools]
+supported = true

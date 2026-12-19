@@ -1,0 +1,20 @@
+schema = 2
+name = "Qwen 2.5 7B E2EE"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 32000
+output = 4096
+
+[cost.text.input]
+price = 0.03125
+
+[cost.text.input.cache]
+read = 0.004688
+write = 0.03125
+
+[cost.text.output]
+price = 0.08125

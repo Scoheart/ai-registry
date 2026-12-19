@@ -1,0 +1,15 @@
+schema = 2
+name = "Nvidia Nemotron 70b"
+
+[cost.text.input]
+price = 0.33915
+
+[cost.text.output]
+price = 0.3876
+
+[limit]
+context = 16384
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

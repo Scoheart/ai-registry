@@ -1,0 +1,12 @@
+schema = 2
+base_model = "openai/gpt-6.2-astra"
+base_model_omit = [ "limit.input" ]
+
+[cost.text.input]
+price = 8
+
+[cost.text.input.cache]
+read = 0.4
+
+[cost.text.output]
+price = 40

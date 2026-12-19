@@ -1,0 +1,14 @@
+schema = 2
+base_model = "openai/gpt-4o-mini"
+base_model_omit = [ "reasoning" ]
+name = "GPT-4o Mini"
+
+[cost.text.input]
+price = 0.031875
+
+[cost.text.input.cache]
+read = 0.015938
+write = 0.031875
+
+[cost.text.output]
+price = 0.1275

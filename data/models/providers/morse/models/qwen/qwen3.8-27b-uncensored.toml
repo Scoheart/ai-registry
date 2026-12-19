@@ -1,0 +1,25 @@
+schema = 2
+name = "Qwen3.8 27B Uncensored"
+
+[cost.text.input]
+price = 0.35
+
+[cost.text.input.cache]
+read = 0.0625
+
+[cost.text.output]
+price = 1.75
+
+[limit]
+context = 1000000
+output = 65536
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[capabilities.reasoning]
+supported = true
+
+[capabilities.tools]
+supported = true

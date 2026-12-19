@@ -1,0 +1,18 @@
+schema = 2
+name = "Z.ai:GLM-5.4"
+
+[modalities]
+input = [ "text", "image", "video" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+
+[cost.text.input]
+price = 1.4
+
+[cost.text.input.cache]
+read = 0.26
+
+[cost.text.output]
+price = 4.4

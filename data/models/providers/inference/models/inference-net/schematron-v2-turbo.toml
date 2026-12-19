@@ -1,0 +1,13 @@
+schema = 2
+name = "inference-net/schematron-v2-turbo"
+
+[limit]
+context = 128000
+output = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = false

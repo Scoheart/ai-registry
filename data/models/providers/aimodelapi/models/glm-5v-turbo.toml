@@ -1,0 +1,19 @@
+schema = 2
+name = "GLM-5V-Turbo"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 200000
+output = 128000
+
+[cost.text.input]
+price = 1.4
+
+[cost.text.output]
+price = 4.4
+
+[capabilities.reasoning]
+supported = true

@@ -1,0 +1,18 @@
+schema = 2
+name = "DeepSeek V4.1 Flash 1214 (Together)"
+
+[cost.text.input]
+price = 0.24
+
+[cost.text.input.cache]
+read = 0.0048
+
+[cost.text.output]
+price = 0.96
+
+[limit]
+context = 1048576
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

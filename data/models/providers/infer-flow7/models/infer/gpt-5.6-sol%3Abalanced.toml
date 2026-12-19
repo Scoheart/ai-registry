@@ -1,0 +1,15 @@
+schema = 2
+name = "infer/gpt-5.6-sol:balanced (Infer by Flow7)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.77
+
+[cost.text.input.cache]
+read = 0.08
+
+[cost.text.output]
+price = 3.44

@@ -1,0 +1,16 @@
+version = 1
+id = "gonka-broker"
+api_key_url = "https://app.gonkabroker.com/"
+icon = "gonka-broker.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://proxy.gonkabroker.com/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://proxy.gonkabroker.com/v1"
+auth_required = true
+catalog_pricing = false

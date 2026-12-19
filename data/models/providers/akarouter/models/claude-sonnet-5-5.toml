@@ -1,0 +1,15 @@
+schema = 2
+name = "Claude Sonnet 5.5"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 2.4
+
+[cost.text.output]
+price = 12
+
+[capabilities.tools]
+supported = true

@@ -1,0 +1,14 @@
+schema = 2
+name = "google/gemini-2.5-pro-preview-tts"
+type = "speech"
+status = "deprecated"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]
+
+[cost.text.input]
+price = 1
+
+[cost.text.output]
+price = 20

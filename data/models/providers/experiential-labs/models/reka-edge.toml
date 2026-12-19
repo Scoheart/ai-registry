@@ -1,0 +1,22 @@
+schema = 2
+name = "Reka Edge"
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "text" ]
+
+[limit]
+context = 16384
+output = 16384
+
+[cost.text.input]
+price = 0.1
+
+[cost.text.output]
+price = 0.1
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

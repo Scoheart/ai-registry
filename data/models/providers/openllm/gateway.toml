@@ -1,0 +1,9 @@
+version = 1
+id = "openllm"
+api_key_url = "https://www.openllm.sh/sign-in"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://www.openllm.sh/v1"
+auth_required = true
+catalog_pricing = false

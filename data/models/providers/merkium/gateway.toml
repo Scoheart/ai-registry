@@ -1,0 +1,10 @@
+version = 1
+id = "merkium"
+api_key_url = "https://chat.merkium.nl/"
+icon = "merkium.svg"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://chat.merkium.nl/api/v1"
+auth_required = true
+catalog_pricing = false

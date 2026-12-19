@@ -1,0 +1,15 @@
+schema = 2
+name = "DeepSeek V4 Pro"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 1.58
+
+[cost.text.output]
+price = 4.75
+
+[capabilities.tools]
+supported = true

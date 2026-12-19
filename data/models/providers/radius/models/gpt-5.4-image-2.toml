@@ -1,0 +1,13 @@
+schema = 2
+name = "gpt-5.4-image-2 (Radius)"
+type = "image"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "image" ]
+
+[cost.text.input]
+price = 8
+
+[cost.text.output]
+price = 30

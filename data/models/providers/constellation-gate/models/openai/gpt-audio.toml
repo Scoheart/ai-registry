@@ -1,0 +1,19 @@
+schema = 2
+name = "GPT-Audio"
+
+[modalities]
+input = [ "text", "audio" ]
+output = [ "text", "audio" ]
+
+[limit]
+context = 128000
+output = 16384
+
+[cost.text.input]
+price = 2.75
+
+[cost.text.output]
+price = 11
+
+[capabilities.tools]
+supported = true

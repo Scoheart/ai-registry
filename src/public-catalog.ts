@@ -1,3 +1,4 @@
+import { isTable, type BaseModels, type ModelLinks } from './model-inheritance.ts';
 import { isIP } from 'node:net';
 import { compileCatalogFeed, normalizeConnections, parseOverlayInput } from './compile.ts';
 import type { CatalogFeed, CatalogFeedModel, CatalogFeedProvider } from './compile.ts';
@@ -42,7 +43,7 @@ function numericMap(value: Record<string, unknown> | null | undefined) {
     typeof entry === 'number' && Number.isFinite(entry) && entry >= 0));
 }
 
-function publicLimit(limit: CatalogFeedModel['limit']) {
+export function publicLimit(limit: CatalogFeedModel['limit']) {
   if (limit == null) return limit;
   const { context, input, output } = limit;
   const valid = (n: unknown): n is number => typeof n === 'number' && Number.isSafeInteger(n) && n > 0;
@@ -140,8 +141,29 @@ function publicProvider(id: string, provider: CatalogFeedProvider): CatalogFeedP
 }
 
 export function compilePublicCatalog(primary: unknown, overlay: unknown): CatalogFeed {
-  const compiled = compileCatalogFeed(primary, parseOverlayInput(overlay));
+  return projectApplication(compileCatalogFeed(primary, parseOverlayInput(overlay)));
+}
+
+export function projectApplication(compiled: CatalogFeed): CatalogFeed {
   return Object.fromEntries(Object.entries(compiled).map(([id, provider]) => [id, publicProvider(id, provider)]));
+}
+
+// Keep the public feed stable for existing clients. Only the identity-aware
+// catalog and its shards expose a link to a published lab definition.
+export function linkedProviders(primary: unknown, feed: CatalogFeed, bases: BaseModels, links: ModelLinks) {
+  const providers: CatalogFeed = Object.create(null);
+  for (const [id, provider] of Object.entries(feed)) {
+    const upstream = isTable(primary) ? primary[id] : undefined;
+    const originals = isTable(upstream) && isTable(upstream.models) ? upstream.models : {};
+    const entries = Object.entries(provider.models).map(([key, model]) => {
+      const raw = originals[key];
+      const canonical = links[id]?.[key] ?? (isTable(raw) ? raw.canonical_model_id : undefined);
+      if (typeof canonical !== 'string' || !Object.hasOwn(bases, canonical)) return [key, model];
+      return [key, { ...model, canonical_model_id: canonical }];
+    });
+    providers[id] = { ...provider, models: Object.fromEntries(entries) };
+  }
+  return providers;
 }
 
 // Compare identities, not just totals: unrelated additions can hide a missing provider.

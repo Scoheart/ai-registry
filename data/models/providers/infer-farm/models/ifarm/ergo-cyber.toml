@@ -1,0 +1,15 @@
+schema = 2
+name = "ifarm/ergo-cyber (infer farm)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.765
+
+[cost.text.output]
+price = 2.295
+
+[limit]
+context = 1048576

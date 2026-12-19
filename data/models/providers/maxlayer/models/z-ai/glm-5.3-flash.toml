@@ -1,0 +1,15 @@
+schema = 2
+name = "Z.ai: GLM 5.3 Flash"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.084316
+
+[cost.text.output]
+price = 0.273456
+
+[limit]
+context = 1048576

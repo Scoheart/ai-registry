@@ -1,0 +1,15 @@
+schema = 2
+name = "LiquidAI: LFM2.5-24B-A2B (Nebula AI Router)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.055
+
+[cost.text.output]
+price = 0.77
+
+[limit]
+context = 128000

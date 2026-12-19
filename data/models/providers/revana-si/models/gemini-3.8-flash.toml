@@ -1,0 +1,15 @@
+schema = 2
+name = "Gemini 3.8 Flash"
+
+[limit]
+context = 1000000
+output = 64000
+
+[cost.text.input]
+price = 0.36
+
+[cost.text.input.cache]
+read = 0.036
+
+[cost.text.output]
+price = 1.8

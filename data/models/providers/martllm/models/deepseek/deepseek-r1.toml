@@ -1,0 +1,13 @@
+schema = 2
+base_model = "deepseek/deepseek-r1"
+base_model_omit = [ "tool_call" ]
+name = "DeepSeek R1"
+
+[limit]
+context = 160000
+
+[cost.text.input]
+price = 0.42336
+
+[cost.text.output]
+price = 1.69344

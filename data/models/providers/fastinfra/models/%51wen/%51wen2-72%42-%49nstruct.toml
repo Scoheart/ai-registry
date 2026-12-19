@@ -1,0 +1,16 @@
+schema = 2
+name = "Qwen2-72B-Instruct"
+
+[cost.text.input]
+price = 0.97
+
+[cost.text.output]
+price = 0.97
+
+[limit]
+context = 32768
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

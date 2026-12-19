@@ -1,0 +1,12 @@
+schema = 2
+name = "L3-8B-Stheno-v3.2"
+
+[limit]
+context = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = false

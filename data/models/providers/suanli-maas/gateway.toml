@@ -1,0 +1,10 @@
+version = 1
+id = "suanli-maas"
+api_key_url = "https://console.suanli.cn/models"
+icon = "suanli-maas.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.suanli.cn/v1"
+auth_required = true
+catalog_pricing = false

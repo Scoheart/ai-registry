@@ -1,0 +1,13 @@
+schema = 2
+base_model = "amazon/nova-lite"
+base_model_omit = [ "reasoning" ]
+name = "Nova Lite (EU)"
+
+[cost.text.input]
+price = 0.06
+
+[cost.text.input.cache]
+read = 0.015
+
+[cost.text.output]
+price = 0.24

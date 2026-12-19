@@ -1,0 +1,16 @@
+schema = 2
+base_model = "moonshotai/kimi-k2.6"
+
+[limit]
+context = 256000
+output = 65536
+
+[cost.text.input]
+price = 0.18151
+
+[cost.text.input.cache]
+read = 0.03057
+write = 0.18151
+
+[cost.text.output]
+price = 0.847049

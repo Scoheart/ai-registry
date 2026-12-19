@@ -1,0 +1,15 @@
+schema = 2
+name = "mistralai/ministral-3b-2512 (OceanToken)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.1
+
+[cost.text.output]
+price = 0.1
+
+[limit]
+context = 131000

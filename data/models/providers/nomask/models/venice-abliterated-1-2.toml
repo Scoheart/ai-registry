@@ -1,0 +1,19 @@
+schema = 2
+name = "Venice Abliterated 1.2"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 128000
+output = 8000
+
+[cost.text.input]
+price = 0.27
+
+[cost.text.output]
+price = 1.215
+
+[capabilities.tools]
+supported = true

@@ -1,0 +1,15 @@
+schema = 2
+name = "asi1-mini"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 128000
+
+[cost.text.input]
+price = 0
+
+[cost.text.output]
+price = 0

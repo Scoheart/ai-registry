@@ -1,0 +1,21 @@
+version = 1
+id = "septor-labs"
+homepage = "https://septorlabs.com/"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.septorlabs.com/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://api.septorlabs.com/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://api.septorlabs.com/anthropic"
+auth_required = true
+catalog_pricing = false

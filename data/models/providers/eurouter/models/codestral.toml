@@ -1,0 +1,18 @@
+schema = 2
+name = "Codestral"
+status = "deprecated"
+
+[limit]
+context = 256000
+
+[cost.text.input]
+price = 0.33
+
+[cost.text.input.cache]
+read = 0.033
+
+[cost.text.output]
+price = 0.99
+
+[capabilities.tools]
+supported = true

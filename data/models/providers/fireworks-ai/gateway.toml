@@ -1,0 +1,16 @@
+version = 1
+_existing_only = true
+api_key_url = "https://app.fireworks.ai/settings/users/api-keys"
+icon = "fireworks.png"
+aliases = [ "fireworks" ]
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.fireworks.ai/inference/v1"
+auth_required = true
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://api.fireworks.ai/inference/v1"
+auth_required = true
+catalog_pricing = false

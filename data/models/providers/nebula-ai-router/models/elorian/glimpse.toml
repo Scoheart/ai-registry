@@ -1,0 +1,15 @@
+schema = 2
+name = "Elorian: Glimpse (Nebula AI Router)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.66
+
+[cost.text.output]
+price = 3.3
+
+[limit]
+context = 262144

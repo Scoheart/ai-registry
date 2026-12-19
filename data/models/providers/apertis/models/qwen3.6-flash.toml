@@ -1,0 +1,15 @@
+schema = 2
+name = "Qwen3.6 Flash (Apertis AI)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.25
+
+[cost.text.output]
+price = 1.5
+
+[limit]
+context = 1000000

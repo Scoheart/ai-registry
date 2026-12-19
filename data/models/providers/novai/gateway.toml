@@ -1,0 +1,16 @@
+version = 1
+id = "novai"
+api_key_url = "https://aiapi-pro.com/dashboard"
+icon = "novai.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://aiapi-pro.com/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://aiapi-pro.com/v1"
+auth_required = true
+catalog_pricing = false

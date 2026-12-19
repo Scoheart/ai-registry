@@ -1,0 +1,23 @@
+version = 1
+id = "apiz"
+icon = "apiz.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.apiz.vn/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://api.apiz.vn/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://api.apiz.vn/v1"
+auth_required = true
+catalog_pricing = false
+
+[models]

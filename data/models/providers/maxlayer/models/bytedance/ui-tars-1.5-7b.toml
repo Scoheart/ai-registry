@@ -1,0 +1,15 @@
+schema = 2
+name = "ByteDance: UI-TARS 7B"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.11394
+
+[cost.text.output]
+price = 0.22788
+
+[limit]
+context = 128000

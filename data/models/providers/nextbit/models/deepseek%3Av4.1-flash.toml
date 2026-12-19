@@ -1,0 +1,21 @@
+schema = 2
+name = "deepseek:v4.1-flash"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1048576
+
+[cost.text.input]
+price = 0.21
+
+[cost.text.input.cache]
+read = 0.004
+
+[cost.text.output]
+price = 0.84
+
+[capabilities.tools]
+supported = true

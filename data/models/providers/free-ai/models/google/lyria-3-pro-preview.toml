@@ -1,0 +1,7 @@
+schema = 2
+base_model = "google/lyria-3-pro-preview"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "Google: Lyria 3 Pro Preview"
+
+[limit]
+context = 1048576

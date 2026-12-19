@@ -1,0 +1,19 @@
+schema = 2
+name = "Dialog RSN 1.1 (PolyAI)"
+type = "audio"
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "audio", "text" ]
+
+[limit]
+context = 32768
+
+[cost.text.input]
+price = 2
+
+[cost.text.input.cache]
+read = 0.2
+
+[cost.text.output]
+price = 5

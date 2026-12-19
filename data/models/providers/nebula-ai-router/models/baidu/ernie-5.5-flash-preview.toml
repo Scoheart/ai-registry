@@ -1,0 +1,15 @@
+schema = 2
+name = "Baidu: ERNIE-5.5-Flash-Preview (Nebula AI Router)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.308
+
+[cost.text.output]
+price = 1.243
+
+[limit]
+context = 1024000

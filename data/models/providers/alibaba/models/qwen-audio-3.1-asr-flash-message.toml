@@ -1,0 +1,13 @@
+schema = 2
+name = "Qwen-Audio-3.1-ASR-Flash-Message (Alibaba)"
+type = "transcription"
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.93
+
+[cost.text.output]
+price = 0.7

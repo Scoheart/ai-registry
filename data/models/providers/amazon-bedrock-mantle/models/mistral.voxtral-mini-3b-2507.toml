@@ -1,0 +1,23 @@
+schema = 2
+name = "Voxtral Mini 3B 2507"
+status = "deprecated"
+
+[limit]
+context = 32768
+output = 4096
+
+[cost.text.input]
+price = 0.04
+
+[cost.text.output]
+price = 0.04
+
+[modalities]
+input = [ "text", "audio" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = false

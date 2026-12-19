@@ -1,0 +1,27 @@
+version = 1
+_existing_only = true
+api_key_url = "https://longcat.chat/platform"
+icon = "longcat.svg"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.longcat.chat/openai"
+auth_required = true
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.longcat.chat/openai/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://api.longcat.chat/openai/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://api.longcat.chat/anthropic/v1"
+auth_required = true
+catalog_pricing = false

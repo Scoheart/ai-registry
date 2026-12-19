@@ -1,0 +1,18 @@
+schema = 2
+name = "Claude Sonnet 4.5"
+
+[cost.text.input]
+price = 2.850001
+
+[cost.text.output]
+price = 14.250006
+
+[limit]
+context = 200000
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

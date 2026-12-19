@@ -1,0 +1,12 @@
+schema = 2
+base_model = "google/gemma-4-26b-a4b-it"
+base_model_omit = [ "reasoning" ]
+
+[cost.text.input]
+price = 0.08415
+
+[cost.text.input.cache]
+read = 0.042075
+
+[cost.text.output]
+price = 0.25245

@@ -1,0 +1,15 @@
+schema = 2
+name = "infer/deepseek-v4-flash:balanced (Infer by Flow7)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.46
+
+[cost.text.input.cache]
+read = 0.01
+
+[cost.text.output]
+price = 1.84

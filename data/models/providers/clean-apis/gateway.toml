@@ -1,0 +1,12 @@
+version = 1
+id = "clean-apis"
+api_key_url = "https://cleanapis.com/dashboard/api-keys"
+icon = "clean-apis.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://cleanapis.com/v1"
+auth_required = true
+catalog_pricing = false
+
+[models]

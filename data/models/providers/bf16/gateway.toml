@@ -1,0 +1,21 @@
+version = 1
+id = "bf16"
+homepage = "https://bf16.ai"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.bf16.ai/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://api.bf16.ai/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://api.bf16.ai"
+auth_required = true
+catalog_pricing = false

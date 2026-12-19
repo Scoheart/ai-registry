@@ -1,0 +1,15 @@
+schema = 2
+name = "kimi-k3.1-pro-highspeed"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 3.2
+
+[cost.text.input.cache]
+read = 0.16
+
+[cost.text.output]
+price = 16

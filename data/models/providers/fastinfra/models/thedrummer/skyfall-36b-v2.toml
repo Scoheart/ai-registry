@@ -1,0 +1,13 @@
+schema = 2
+base_model = "thedrummer/skyfall-36b-v2"
+base_model_omit = [ "reasoning", "tool_call" ]
+name = "TheDrummer: Skyfall 36B V2"
+
+[cost.text.input]
+price = 0.59
+
+[cost.text.input.cache]
+read = 0.27
+
+[cost.text.output]
+price = 0.86

@@ -1,0 +1,15 @@
+version = 1
+id = "puter"
+icon = "puter.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.puter.com/puterai/openai/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://api.puter.com/puterai/anthropic/v1"
+auth_required = true
+catalog_pricing = false

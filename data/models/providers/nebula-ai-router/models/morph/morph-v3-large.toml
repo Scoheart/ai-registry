@@ -1,0 +1,10 @@
+schema = 2
+base_model = "morph/morph-v3-large"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "Morph: Morph V3 Large (Nebula AI Router)"
+
+[cost.text.input]
+price = 0.99
+
+[cost.text.output]
+price = 2.09

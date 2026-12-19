@@ -1,0 +1,16 @@
+version = 1
+id = "flonno"
+api_key_url = "https://www.flonno.com/dashboard/keys"
+icon = "flonno.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://www.flonno.com/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://www.flonno.com/v1"
+auth_required = true
+catalog_pricing = false

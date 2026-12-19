@@ -1,0 +1,24 @@
+schema = 2
+name = "Gemini 3.6 flash"
+
+[cost.text.input]
+price = 0.07
+
+[cost.text.input.cache]
+read = 0.02
+
+[cost.text.output]
+price = 0.33
+
+[limit]
+context = 512000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.reasoning]
+supported = true
+
+[capabilities.tools]
+supported = true

@@ -1,0 +1,15 @@
+schema = 2
+name = "Mistral: Codestral 2508 (batch)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.165
+
+[cost.text.output]
+price = 0.495
+
+[limit]
+context = 256000

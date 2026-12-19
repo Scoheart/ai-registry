@@ -1,0 +1,15 @@
+version = 1
+id = "ecohash"
+homepage = "https://ecohash.com/"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.coding.ecohash.com/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://api.coding.ecohash.com/anthropic"
+auth_required = true
+catalog_pricing = false

@@ -1,0 +1,10 @@
+version = 1
+id = "blazerail"
+api_key_url = "https://www.blazerail.com/dashboard/api-keys"
+icon = "blazerail.svg"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.blazerail.com/v1"
+auth_required = true
+catalog_pricing = false

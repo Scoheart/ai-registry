@@ -1,0 +1,22 @@
+schema = 2
+name = "Gemini Carbon Latest"
+
+[modalities]
+input = [ "text", "image", "audio", "video" ]
+output = [ "text" ]
+
+[limit]
+context = 1048576
+output = 943718
+
+[cost.text.input]
+price = 4.4
+
+[cost.text.input.cache]
+read = 0.22
+
+[cost.text.output]
+price = 22
+
+[capabilities.tools]
+supported = true

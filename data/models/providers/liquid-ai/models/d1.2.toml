@@ -1,0 +1,10 @@
+schema = 2
+name = "d1.2"
+type = "decision"
+
+[modalities]
+input = [ "text", "image", "audio" ]
+output = [ "text" ]
+
+[limit]
+context = 65536

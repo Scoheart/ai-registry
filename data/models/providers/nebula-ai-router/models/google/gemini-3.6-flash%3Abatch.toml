@@ -1,0 +1,15 @@
+schema = 2
+name = "Google: Gemini 3.6 Flash (batch)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.4125
+
+[cost.text.output]
+price = 2.0625
+
+[limit]
+context = 1048576

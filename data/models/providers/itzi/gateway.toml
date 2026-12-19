@@ -1,0 +1,22 @@
+version = 1
+id = "itzi"
+api_key_url = "https://itzi.app/app/api"
+icon = "itzi.png"
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://itzi.app/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://itzi.app/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://itzi.app/v1"
+auth_required = true
+catalog_pricing = false

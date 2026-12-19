@@ -1,0 +1,12 @@
+schema = 2
+name = "PLaMo 3 Translate (ZDR Router)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 32768
+
+[capabilities.tools]
+supported = true

@@ -1,0 +1,25 @@
+schema = 2
+name = "GLM 5.3 Uncensored"
+
+[cost.text.input]
+price = 1.75
+
+[cost.text.input.cache]
+read = 0.3
+
+[cost.text.output]
+price = 5
+
+[limit]
+context = 1048576
+output = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.reasoning]
+supported = true
+
+[capabilities.tools]
+supported = true

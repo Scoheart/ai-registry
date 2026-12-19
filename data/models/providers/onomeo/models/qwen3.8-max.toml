@@ -1,0 +1,15 @@
+schema = 2
+name = "qwen3.8-max (onomeo)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 3
+
+[cost.text.input.cache]
+read = 0.38
+
+[cost.text.output]
+price = 9

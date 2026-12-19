@@ -1,0 +1,16 @@
+schema = 2
+name = "EmbeddingGemma 2"
+type = "embedding"
+
+[limit]
+context = 8000
+
+[cost.text.input]
+price = 0.021277
+
+[cost.text.output]
+price = 0
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

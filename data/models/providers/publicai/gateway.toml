@@ -1,0 +1,10 @@
+version = 1
+id = "publicai"
+api_key_url = "https://platform.publicai.co/settings/api-keys"
+icon = "publicai.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.publicai.co/v1"
+auth_required = true
+catalog_pricing = false

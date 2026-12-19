@@ -1,0 +1,15 @@
+schema = 2
+name = "Claude Opus 4.6 (Thinking) (Apertis AI)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 5
+
+[cost.text.output]
+price = 25
+
+[limit]
+context = 1000000

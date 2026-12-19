@@ -1,0 +1,21 @@
+schema = 2
+name = "Step 3p7 Flash Nvfp4"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 262144
+
+[cost.text.input]
+price = 0.2
+
+[cost.text.input.cache]
+read = 0.04
+
+[cost.text.output]
+price = 1.15
+
+[capabilities.tools]
+supported = true

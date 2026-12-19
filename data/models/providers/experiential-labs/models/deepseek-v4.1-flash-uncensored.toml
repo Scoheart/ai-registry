@@ -1,0 +1,26 @@
+schema = 2
+name = "DeepSeek V4.1 Flash 1017 Uncensored"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1048576
+output = 393216
+
+[cost.text.input]
+price = 0.225
+
+[cost.text.input.cache]
+read = 0.0225
+write = 0.225
+
+[cost.text.output]
+price = 0.9
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

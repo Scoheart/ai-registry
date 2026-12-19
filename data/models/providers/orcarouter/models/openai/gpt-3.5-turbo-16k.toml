@@ -1,0 +1,19 @@
+schema = 2
+name = "OpenAI: GPT-3.5 Turbo 16k"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 16385
+output = 4096
+
+[cost.text.input]
+price = 3
+
+[cost.text.output]
+price = 4
+
+[capabilities.tools]
+supported = true

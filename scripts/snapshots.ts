@@ -1,17 +1,30 @@
-import { createHash } from 'node:crypto';
-import { mkdir, readFile, rename, writeFile } from 'node:fs/promises';
+import { createHash, randomUUID } from 'node:crypto';
+import { mkdir, open, readFile, rename, unlink } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { readOffers } from '../src/offers.ts';
 import { compileMcpCatalog } from '../src/mcp-catalog.ts';
+
+// Publish through an exclusively created file in the same directory. Existing
+// temporary names and destination symlinks are never followed.
+export async function writeAtomicFile(destination: string, content: string) {
+  const temporary = destination + '.tmp-' + randomUUID();
+  const handle = await open(temporary, 'wx');
+  try {
+    try { await handle.writeFile(content); }
+    finally { await handle.close(); }
+    await rename(temporary, destination);
+  } catch (error) {
+    await unlink(temporary).catch(() => {});
+    throw error;
+  }
+}
 
 export async function writeSnapshot(destination: string, json: string) {
   const sha = createHash('sha256').update(json).digest('hex');
   const checksum = destination + '.sha256';
   await mkdir(dirname(destination), { recursive: true });
-  await writeFile(destination + '.tmp', json);
-  await writeFile(checksum + '.tmp', sha + '\n');
-  await rename(destination + '.tmp', destination);
-  await rename(checksum + '.tmp', checksum);
+  await writeAtomicFile(destination, json);
+  await writeAtomicFile(checksum, sha + '\n');
   return sha;
 }
 

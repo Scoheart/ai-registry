@@ -1,0 +1,19 @@
+schema = 2
+name = "Llama 4 Scout 17B Instruct"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 10000000
+output = 8192
+
+[cost.text.input]
+price = 0.17
+
+[cost.text.output]
+price = 0.66
+
+[capabilities.tools]
+supported = true

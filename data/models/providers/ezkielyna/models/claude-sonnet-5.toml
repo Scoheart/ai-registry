@@ -1,0 +1,18 @@
+schema = 2
+name = "Claude Sonnet 5 (Ezkielyna)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.274
+
+[cost.text.input.cache]
+read = 0.0274
+
+[cost.text.output]
+price = 1.37
+
+[capabilities.tools]
+supported = true

@@ -1,0 +1,25 @@
+schema = 2
+name = "Qwen: Qwen3.8 2.4T A95B"
+
+[cost.text.input]
+price = 2.16
+
+[cost.text.input.cache]
+read = 0.27
+
+[cost.text.output]
+price = 6.48
+
+[limit]
+context = 1000000
+output = 900000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.reasoning]
+supported = true
+
+[capabilities.tools]
+supported = true

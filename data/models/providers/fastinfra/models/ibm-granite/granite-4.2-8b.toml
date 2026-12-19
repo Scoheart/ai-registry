@@ -1,0 +1,25 @@
+schema = 2
+name = "IBM: Granite 4.2 8B"
+
+[cost.text.input]
+price = 0.06
+
+[cost.text.input.cache]
+read = 0.02
+
+[cost.text.output]
+price = 0.16
+
+[limit]
+context = 131072
+output = 117964
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.reasoning]
+supported = true
+
+[capabilities.tools]
+supported = true

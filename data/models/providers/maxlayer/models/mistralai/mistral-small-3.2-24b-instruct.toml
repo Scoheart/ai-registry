@@ -1,0 +1,15 @@
+schema = 2
+name = "Mistral: Mistral Small 3.2 24B"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.085455
+
+[cost.text.output]
+price = 0.22788
+
+[limit]
+context = 131072

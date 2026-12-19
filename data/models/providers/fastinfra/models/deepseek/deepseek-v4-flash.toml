@@ -1,0 +1,16 @@
+schema = 2
+base_model = "deepseek/deepseek-v4-flash"
+name = "DeepSeek: DeepSeek V4 Flash 0423"
+
+[cost.text.input]
+price = 0.1
+
+[cost.text.input.cache]
+read = 0.02
+
+[cost.text.output]
+price = 0.19
+
+[limit]
+context = 1048576
+output = 393216

@@ -1,0 +1,8 @@
+schema = 2
+name = "Exabase Extract (POST /v2/extract)"
+type = "extraction"
+v2_only = true
+
+[modalities]
+input = [ "application/pdf", "image", "audio", "video", "text" ]
+output = [ "text" ]

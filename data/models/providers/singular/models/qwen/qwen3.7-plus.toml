@@ -1,0 +1,18 @@
+schema = 2
+name = "Qwen3.7 Plus"
+
+[cost.text.input]
+price = 0.38
+
+[cost.text.output]
+price = 1.520001
+
+[limit]
+context = 991808
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

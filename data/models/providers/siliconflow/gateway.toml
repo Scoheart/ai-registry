@@ -1,0 +1,10 @@
+version = 1
+_existing_only = true
+api_key_url = "https://cloud.siliconflow.com/"
+icon = "siliconflow.png"
+models_url = "https://api.siliconflow.com/v1/models"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.siliconflow.com/v1"
+auth_required = true

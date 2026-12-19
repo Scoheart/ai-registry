@@ -1,0 +1,26 @@
+schema = 2
+name = "Mercury 2"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 128000
+output = 50000
+
+[cost.text.input]
+price = 0.25
+
+[cost.text.input.cache]
+read = 0.025
+write = 0.25
+
+[cost.text.output]
+price = 0.75
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

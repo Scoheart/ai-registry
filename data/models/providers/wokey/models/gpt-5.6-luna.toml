@@ -1,0 +1,15 @@
+schema = 2
+name = "gpt-5.6-luna (Wokey)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.12
+
+[cost.text.output]
+price = 0.72
+
+[limit]
+context = 1050000

@@ -1,0 +1,15 @@
+schema = 2
+name = "ternary-bonsai-2-27b (OceanToken)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.075
+
+[cost.text.output]
+price = 0.5
+
+[limit]
+context = 262000

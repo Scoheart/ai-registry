@@ -1,0 +1,15 @@
+version = 1
+_existing_only = true
+api_key_url = "https://dash.cloudflare.com/profile/api-tokens"
+icon = "cloudflare-workers-ai.ico"
+
+[[connections]]
+protocol = "openai-compatible"
+auth_required = true
+_clear = [ "base_url" ]
+
+[[connections]]
+protocol = "openai-responses"
+auth_required = true
+catalog_pricing = false
+_clear = [ "base_url" ]

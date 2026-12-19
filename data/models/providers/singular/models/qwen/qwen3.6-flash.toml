@@ -1,0 +1,15 @@
+schema = 2
+name = "Qwen3.6 Flash"
+
+[cost.text.input]
+price = 0.1805
+
+[cost.text.output]
+price = 1.102
+
+[limit]
+context = 991808
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]

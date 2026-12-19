@@ -1,0 +1,15 @@
+schema = 2
+name = "GPT-6.1 Terra"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.07951
+
+[cost.text.output]
+price = 0.39757
+
+[capabilities.tools]
+supported = true

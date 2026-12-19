@@ -1,0 +1,19 @@
+schema = 2
+name = "GPT-5.5"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 256000
+output = 32768
+
+[cost.text.input]
+price = 2.375
+
+[cost.text.output]
+price = 9.5
+
+[capabilities.tools]
+supported = true

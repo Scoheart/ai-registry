@@ -1,0 +1,22 @@
+version = 1
+_existing_only = true
+api_key_url = "https://console.cloud.tencent.com/tokenhub/"
+icon = "tencent.png"
+search_names = [ "Tencent Cloud Token Plan (China)" ]
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://tokenhub.tencentmaas.com/plan/v3"
+auth_required = true
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://tokenhub.tencentmaas.com/plan/v3"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://tokenhub.tencentmaas.com/plan/anthropic/v1"
+auth_required = true
+catalog_pricing = false

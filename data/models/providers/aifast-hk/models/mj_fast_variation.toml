@@ -1,0 +1,12 @@
+schema = 2
+name = "mj_fast_variation"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "image" ]
+
+[cost.text.input]
+price = 75
+
+[cost.text.output]
+price = 75

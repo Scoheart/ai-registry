@@ -1,0 +1,15 @@
+version = 1
+_existing_only = true
+icon = "echo.png"
+search_names = [ "Echo by Tracer" ]
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://echo.tracerml.ai/v1"
+auth_required = true
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://app.tracerml.ai/v1"
+auth_required = true
+catalog_pricing = false

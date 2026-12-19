@@ -1,0 +1,22 @@
+schema = 2
+name = "Qwen 4 35B A3B"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+output = 262144
+
+[cost.text.input]
+price = 0.0264
+
+[cost.text.input.cache]
+read = 0.00132
+
+[cost.text.output]
+price = 0.1584
+
+[capabilities.tools]
+supported = true

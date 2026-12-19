@@ -1,0 +1,22 @@
+schema = 2
+name = "MiMo-V2.6-Flash-MOPD"
+
+[modalities]
+input = [ "text", "image", "audio", "video" ]
+output = [ "text" ]
+
+[limit]
+context = 1048576
+output = 32768
+
+[cost.text.input]
+price = 0.55
+
+[cost.text.input.cache]
+read = 0.055
+
+[cost.text.output]
+price = 1.1
+
+[capabilities.tools]
+supported = true

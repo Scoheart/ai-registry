@@ -1,0 +1,15 @@
+schema = 2
+name = "gpt-4o-2024-05-13"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 131072
+
+[cost.text.input]
+price = 5
+
+[cost.text.output]
+price = 15

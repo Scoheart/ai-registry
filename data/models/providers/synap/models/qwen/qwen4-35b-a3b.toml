@@ -1,0 +1,15 @@
+schema = 2
+name = "Qwen4 35B A3B (Synap)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 32768
+
+[cost.text.input]
+price = 0.022
+
+[cost.text.output]
+price = 0.13

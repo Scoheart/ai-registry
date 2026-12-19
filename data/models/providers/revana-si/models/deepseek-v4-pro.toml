@@ -1,0 +1,15 @@
+schema = 2
+name = "DeepSeek V4 Pro"
+
+[limit]
+context = 1000000
+output = 393220
+
+[cost.text.input]
+price = 0.6336
+
+[cost.text.input.cache]
+read = 0.0212
+
+[cost.text.output]
+price = 1.9008

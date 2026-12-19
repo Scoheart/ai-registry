@@ -1,0 +1,13 @@
+schema = 2
+name = "liv"
+
+[modalities]
+input = [ "text", "image", "audio" ]
+output = [ "text" ]
+
+[limit]
+context = 65000
+output = 16000
+
+[capabilities.reasoning]
+supported = true

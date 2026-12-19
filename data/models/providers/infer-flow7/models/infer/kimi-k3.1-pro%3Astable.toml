@@ -1,0 +1,15 @@
+schema = 2
+name = "infer/kimi-k3.1-pro:stable (Infer by Flow7)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 3.54
+
+[cost.text.input.cache]
+read = 0.36
+
+[cost.text.output]
+price = 18.47

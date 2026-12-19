@@ -1,0 +1,12 @@
+schema = 2
+name = "Cohere Embed Multilingual v3"
+type = "embedding"
+
+[limit]
+context = 512
+
+[cost.text.input]
+price = 0.1
+
+[cost.text.output]
+price = 0

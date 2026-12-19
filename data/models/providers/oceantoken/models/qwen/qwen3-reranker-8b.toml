@@ -1,0 +1,13 @@
+schema = 2
+name = "qwen/qwen3-reranker-8b (OceanToken)"
+type = "reranking"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.2
+
+[cost.text.output]
+price = 0

@@ -1,0 +1,15 @@
+schema = 2
+name = "GLM-5.3 Flash (hackrouter)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 200000
+
+[cost.text.input]
+price = 0.24
+
+[cost.text.output]
+price = 1.26

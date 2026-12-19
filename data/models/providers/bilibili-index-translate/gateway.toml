@@ -1,0 +1,17 @@
+version = 1
+id = "bilibili-index-translate"
+models_url = "https://index-translate.bilibili.com/v1/models"
+api_key_url = "https://index-translate.bilibili.com/"
+icon = "bilibili-index-translate.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://index-translate.bilibili.com/v1"
+auth_required = false
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://index-translate.bilibili.com/v1"
+auth_required = true
+catalog_pricing = false

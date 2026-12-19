@@ -1,0 +1,15 @@
+schema = 2
+name = "meta-llama/llama-guard-4-12b (OceanToken)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.18
+
+[cost.text.output]
+price = 0.18
+
+[limit]
+context = 164000

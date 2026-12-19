@@ -1,0 +1,15 @@
+schema = 2
+name = "infer/claude-sonnet-5-5:low-cost (Infer by Flow7)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.99
+
+[cost.text.output]
+price = 4.91
+
+[limit]
+context = 1000000

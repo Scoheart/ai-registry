@@ -1,0 +1,15 @@
+schema = 2
+name = "qwen3.7-plus (Wokey)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.08625
+
+[cost.text.output]
+price = 0.345
+
+[limit]
+context = 1000000

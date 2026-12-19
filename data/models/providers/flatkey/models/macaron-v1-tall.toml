@@ -1,0 +1,18 @@
+schema = 2
+name = "macaron-v1-tall"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 262000
+
+[cost.text.input]
+price = 1.44
+
+[cost.text.input.cache]
+read = 0.16
+
+[cost.text.output]
+price = 8

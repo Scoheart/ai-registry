@@ -1,0 +1,23 @@
+schema = 2
+name = "Devstral 2 123B"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 256000
+output = 32000
+
+[cost.text.input]
+price = 0.005
+
+[cost.text.input.cache]
+read = 0.00075
+write = 0.005
+
+[cost.text.output]
+price = 0.025
+
+[capabilities.tools]
+supported = true

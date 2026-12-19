@@ -1,0 +1,15 @@
+schema = 2
+name = "qwen3.5-omni-plus (ChinaAPI)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 1.4
+
+[cost.text.output]
+price = 8.3
+
+[limit]
+context = 65536

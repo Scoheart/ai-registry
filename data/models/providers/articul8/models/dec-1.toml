@@ -1,0 +1,13 @@
+schema = 2
+name = "Bivia dec-1"
+type = "decision"
+
+[modalities]
+input = [ "text", "image", "audio", "video", "application/pdf" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.042
+
+[cost.text.output]
+price = 0

@@ -1,0 +1,16 @@
+version = 1
+homepage = "https://trymorse.ai/"
+id = "morse"
+models_url = "https://inference.trymorse.ai/v1/models"
+
+[[connections]]
+auth_required = true
+base_url = "https://inference.trymorse.ai/v1"
+catalog_pricing = false
+protocol = "openai-compatible"
+
+[[connections]]
+auth_required = true
+base_url = "https://inference.trymorse.ai"
+catalog_pricing = false
+protocol = "anthropic"

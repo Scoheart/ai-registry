@@ -1,0 +1,15 @@
+schema = 2
+base_model = "stepfun/step-5-preview"
+base_model_omit = [ "limit.input" ]
+
+[limit]
+output = 64000
+
+[cost.text.input]
+price = 0.25
+
+[cost.text.input.cache]
+read = 0.0125
+
+[cost.text.output]
+price = 0.675

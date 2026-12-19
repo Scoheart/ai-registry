@@ -1,0 +1,12 @@
+schema = 2
+base_model = "nvidia/nemotron-3-nano-30b-a3b"
+base_model_omit = [ "reasoning" ]
+
+[cost.text.input]
+price = 0.066
+
+[cost.text.input.cache]
+read = 0.0132
+
+[cost.text.output]
+price = 0.264

@@ -1,0 +1,18 @@
+schema = 2
+name = "Kimi K2.5 Thinking"
+
+[cost.text.input]
+price = 0.595175
+
+[cost.text.output]
+price = 3.057766
+
+[limit]
+context = 256000
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

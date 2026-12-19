@@ -1,0 +1,6 @@
+schema = 2
+base_model = "moonshotai/kimi-k2.6"
+base_model_omit = [ "tool_call", "modalities" ]
+
+[capabilities.reasoning]
+supported = false

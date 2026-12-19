@@ -1,0 +1,18 @@
+schema = 2
+name = "OrcaCyber Inkling 2 Mini"
+
+[cost.text.input]
+price = 0.19
+
+[cost.text.output]
+price = 0.475
+
+[limit]
+context = 1048064
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

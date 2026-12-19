@@ -1,0 +1,22 @@
+schema = 2
+name = "MiniMax M4 (Ironlane)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.8
+
+[cost.text.input.cache]
+read = 0.05
+
+[cost.text.output]
+price = 3.1
+
+[limit]
+context = 1000000
+output = 524288
+
+[capabilities.tools]
+supported = true

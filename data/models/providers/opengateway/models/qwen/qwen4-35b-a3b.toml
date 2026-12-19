@@ -1,0 +1,18 @@
+schema = 2
+name = "qwen4-35b-a3b"
+
+[cost.text.input]
+price = 0.06
+
+[cost.text.input.cache]
+read = 0.003
+
+[cost.text.output]
+price = 0.36
+
+[limit]
+context = 983616
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]

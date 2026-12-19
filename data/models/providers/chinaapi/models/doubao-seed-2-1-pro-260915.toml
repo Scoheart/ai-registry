@@ -1,0 +1,15 @@
+schema = 2
+name = "doubao-seed-2-1-pro-260915 (ChinaAPI)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.9
+
+[cost.text.output]
+price = 4.5
+
+[limit]
+context = 1000000

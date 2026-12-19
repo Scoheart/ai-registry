@@ -1,0 +1,15 @@
+schema = 2
+name = "Qwen: Qwen3.8 27B (batch)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.176
+
+[cost.text.output]
+price = 2.2
+
+[limit]
+context = 262144

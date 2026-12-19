@@ -1,0 +1,13 @@
+schema = 2
+name = "GLM-4.7 FP8"
+type = "chat"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.475
+
+[cost.text.output]
+price = 2

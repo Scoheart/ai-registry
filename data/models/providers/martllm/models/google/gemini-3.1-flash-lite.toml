@@ -1,0 +1,12 @@
+schema = 2
+base_model = "google/gemini-3.1-flash-lite"
+
+[cost.text.input]
+price = 0.005906
+
+[cost.text.input.cache]
+read = 0.00059
+write = 0.001968
+
+[cost.text.output]
+price = 0.035438

@@ -1,0 +1,15 @@
+schema = 2
+name = "gpt-6.1-terra (Wokey)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.1
+
+[cost.text.output]
+price = 0.5
+
+[limit]
+context = 1050000

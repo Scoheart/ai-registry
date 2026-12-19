@@ -1,0 +1,15 @@
+version = 1
+id = "abliterator"
+homepage = "https://abliterator.ai/"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://abliterator.ai/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://abliterator.ai"
+auth_required = true
+catalog_pricing = false

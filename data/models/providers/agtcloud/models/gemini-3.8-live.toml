@@ -1,0 +1,12 @@
+schema = 2
+name = "gemini-3.8-live"
+
+[modalities]
+input = [ "text", "image", "audio", "video" ]
+output = [ "text", "audio" ]
+
+[cost.text.input]
+price = 0.75
+
+[cost.text.output]
+price = 4.5

@@ -1,0 +1,26 @@
+schema = 2
+name = "Claude Fable 5.1"
+
+[modalities]
+input = [ "text", "image", "application/pdf" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+output = 128000
+
+[cost.text.input]
+price = 10
+
+[cost.text.input.cache]
+read = 0.25
+write = 12.5
+
+[cost.text.output]
+price = 50
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

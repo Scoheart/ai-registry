@@ -1,0 +1,15 @@
+schema = 2
+name = "minimax/minimax-m4 (OceanToken)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.8
+
+[cost.text.output]
+price = 3.1
+
+[limit]
+context = 1000000

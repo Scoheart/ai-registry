@@ -1,0 +1,19 @@
+schema = 2
+name = "Qwen-MT Lite"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 16384
+output = 8192
+
+[cost.text.input]
+price = 0.12
+
+[cost.text.input.cache]
+read = 0.024
+
+[cost.text.output]
+price = 0.36

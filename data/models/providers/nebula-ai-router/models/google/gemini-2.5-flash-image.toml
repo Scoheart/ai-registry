@@ -1,0 +1,13 @@
+schema = 2
+base_model = "google/gemini-2.5-flash-image"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "Google: Nano Banana (Gemini 2.5 Flash Image)"
+
+[cost.text.input]
+price = 0.33
+
+[cost.text.output]
+price = 2.75
+
+[limit]
+context = 32768

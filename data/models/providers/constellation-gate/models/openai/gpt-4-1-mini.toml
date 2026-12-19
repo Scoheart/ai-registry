@@ -1,0 +1,22 @@
+schema = 2
+name = "GPT-4.1 mini"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 1047576
+output = 32768
+
+[cost.text.input]
+price = 0.44
+
+[cost.text.input.cache]
+read = 0.11
+
+[cost.text.output]
+price = 1.76
+
+[capabilities.tools]
+supported = true

@@ -1,0 +1,15 @@
+schema = 2
+name = "uncensored (LLM Gateway Open Source)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.15
+
+[cost.text.output]
+price = 0.5
+
+[limit]
+context = 100000

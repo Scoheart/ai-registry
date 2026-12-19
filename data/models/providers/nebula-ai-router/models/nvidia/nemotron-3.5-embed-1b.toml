@@ -1,0 +1,16 @@
+schema = 2
+name = "NVIDIA: Nemotron 3.5 Embed 1B (Nebula AI Router)"
+type = "embedding"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.0165
+
+[cost.text.output]
+price = 0
+
+[limit]
+context = 32768

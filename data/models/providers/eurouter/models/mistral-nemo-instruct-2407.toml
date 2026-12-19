@@ -1,0 +1,21 @@
+schema = 2
+name = "Mistral Nemo 12B"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 131072
+
+[cost.text.input]
+price = 0.023
+
+[cost.text.input.cache]
+read = 0.0034
+
+[cost.text.output]
+price = 0.03
+
+[capabilities.tools]
+supported = true

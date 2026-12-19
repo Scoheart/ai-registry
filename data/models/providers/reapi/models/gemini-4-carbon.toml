@@ -1,0 +1,12 @@
+schema = 2
+name = "Gemini 4 Carbon (reAPI)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 2
+
+[cost.text.output]
+price = 10

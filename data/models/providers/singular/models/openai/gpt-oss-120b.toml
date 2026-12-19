@@ -1,0 +1,12 @@
+schema = 2
+base_model = "openai/gpt-oss-120b"
+base_model_omit = [ "reasoning", "limit.output" ]
+
+[cost.text.input]
+price = 0.038
+
+[cost.text.output]
+price = 0.19
+
+[limit]
+context = 128000

@@ -1,0 +1,17 @@
+schema = 2
+name = "Lyria 3 Clip Preview"
+type = "audio"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "audio" ]
+
+[limit]
+context = 1048576
+output = 65536
+
+[cost.text.input]
+price = 0
+
+[cost.text.output]
+price = 0

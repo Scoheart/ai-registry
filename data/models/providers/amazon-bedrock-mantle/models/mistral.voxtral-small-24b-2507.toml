@@ -1,0 +1,23 @@
+schema = 2
+name = "Voxtral Small 24B 2507"
+status = "deprecated"
+
+[limit]
+context = 32768
+output = 8192
+
+[cost.text.input]
+price = 0.1
+
+[cost.text.output]
+price = 0.3
+
+[modalities]
+input = [ "text", "audio" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = false

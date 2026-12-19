@@ -1,0 +1,15 @@
+schema = 2
+name = "Qwen 3.8 27B (ParalonCloud)"
+
+[cost.text.input]
+price = 0.12
+
+[cost.text.output]
+price = 1.7
+
+[limit]
+context = 131072
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]

@@ -1,0 +1,16 @@
+schema = 2
+name = "GLiDE (Fastino)"
+type = "decision"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.04
+
+[cost.text.output]
+price = 0
+
+[limit]
+context = 65536

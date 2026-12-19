@@ -1,0 +1,16 @@
+schema = 2
+name = "Jev latest"
+type = "decision"
+
+[cost.text.input]
+price = 0.03
+
+[cost.text.output]
+price = 0
+
+[limit]
+context = 64000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

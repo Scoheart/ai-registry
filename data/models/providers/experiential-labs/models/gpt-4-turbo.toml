@@ -1,0 +1,22 @@
+schema = 2
+name = "GPT-4 Turbo"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 128000
+output = 4096
+
+[cost.text.input]
+price = 10.55
+
+[cost.text.input.cache]
+read = 10.55
+
+[cost.text.output]
+price = 31.65
+
+[capabilities.tools]
+supported = true

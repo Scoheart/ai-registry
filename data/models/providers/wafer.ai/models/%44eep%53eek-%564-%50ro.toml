@@ -1,0 +1,18 @@
+schema = 2
+name = "DeepSeek-V4-Pro (Wafer)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1048576
+
+[cost.text.input]
+price = 0.28
+
+[cost.text.input.cache]
+read = 0.04
+
+[cost.text.output]
+price = 3.96

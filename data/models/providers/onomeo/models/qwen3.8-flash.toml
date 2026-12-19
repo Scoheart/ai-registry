@@ -1,0 +1,15 @@
+schema = 2
+name = "qwen3.8-flash (onomeo)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.22
+
+[cost.text.input.cache]
+read = 0.024
+
+[cost.text.output]
+price = 0.7

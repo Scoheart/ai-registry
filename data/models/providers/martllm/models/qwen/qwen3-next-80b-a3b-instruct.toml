@@ -1,0 +1,23 @@
+schema = 2
+name = "Qwen3 Next 80B A3B"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 256000
+output = 16384
+
+[cost.text.input]
+price = 0.017813
+
+[cost.text.input.cache]
+read = 0.012469
+write = 0.017813
+
+[cost.text.output]
+price = 0.20625
+
+[capabilities.tools]
+supported = true

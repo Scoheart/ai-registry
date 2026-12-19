@@ -1,0 +1,22 @@
+schema = 2
+name = "Z.ai: GLM 5.3 Flash (TEE)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 1048576
+output = 943718
+
+[cost.text.input]
+price = 0.088
+
+[cost.text.input.cache]
+read = 0.0132
+
+[cost.text.output]
+price = 0.55
+
+[capabilities.tools]
+supported = true

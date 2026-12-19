@@ -1,0 +1,15 @@
+schema = 2
+name = "infer/qwen3.8-max:stable (Infer by Flow7)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 4.02
+
+[cost.text.input.cache]
+read = 0.51
+
+[cost.text.output]
+price = 12.04

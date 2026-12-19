@@ -1,0 +1,19 @@
+schema = 2
+name = "Qwen3.8-27B (Wafer)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 262144
+output = 120000
+
+[cost.text.input]
+price = 0.06
+
+[cost.text.input.cache]
+read = 0.05
+
+[cost.text.output]
+price = 1.96

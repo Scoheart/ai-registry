@@ -1,0 +1,16 @@
+schema = 2
+name = "Pareto Code Router"
+
+[limit]
+context = 2000000
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.reasoning]
+supported = true
+
+[capabilities.tools]
+supported = true

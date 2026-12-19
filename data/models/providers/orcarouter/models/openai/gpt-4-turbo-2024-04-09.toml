@@ -1,0 +1,19 @@
+schema = 2
+name = "openai/gpt-4-turbo-2024-04-09"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 128000
+output = 4096
+
+[cost.text.input]
+price = 10
+
+[cost.text.output]
+price = 30
+
+[capabilities.tools]
+supported = true

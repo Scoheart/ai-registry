@@ -1,0 +1,22 @@
+version = 1
+id = "aicodewith"
+models_url = "https://api.aicodewith.ai/v1/models"
+icon = "aicodewith.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.aicodewith.ai/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://api.aicodewith.ai/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://api.aicodewith.ai"
+auth_required = true
+catalog_pricing = false

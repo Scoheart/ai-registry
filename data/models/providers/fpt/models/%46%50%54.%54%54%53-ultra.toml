@@ -1,0 +1,16 @@
+schema = 2
+name = "FPT.TTS-ultra"
+type = "speech"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]
+
+[limit]
+context = 10000
+
+[cost.text.input]
+price = 50
+
+[cost.text.output]
+price = 0

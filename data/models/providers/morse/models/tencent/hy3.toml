@@ -1,0 +1,16 @@
+schema = 2
+base_model = "tencent/hy3"
+base_model_omit = [ "limit.input" ]
+
+[cost.text.input]
+price = 0.175
+
+[cost.text.input.cache]
+read = 0.04375
+
+[cost.text.output]
+price = 0.725
+
+[limit]
+context = 262144
+output = 262143

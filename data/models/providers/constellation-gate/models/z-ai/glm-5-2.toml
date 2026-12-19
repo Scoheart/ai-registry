@@ -1,0 +1,22 @@
+schema = 2
+name = "GLM-5.2"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+output = 131072
+
+[cost.text.input]
+price = 0.682
+
+[cost.text.input.cache]
+read = 0.154
+
+[cost.text.output]
+price = 2.662
+
+[capabilities.tools]
+supported = true

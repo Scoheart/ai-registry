@@ -1,0 +1,13 @@
+schema = 2
+name = "gemini-3.8-flash-tts"
+type = "speech"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]
+
+[cost.text.input]
+price = 0.5
+
+[cost.text.output]
+price = 9

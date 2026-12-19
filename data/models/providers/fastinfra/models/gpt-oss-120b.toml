@@ -1,0 +1,22 @@
+schema = 2
+name = "OpenAI: gpt-oss-120b"
+
+[cost.text.input]
+price = 0.03
+
+[cost.text.output]
+price = 0.19
+
+[limit]
+context = 131072
+output = 117964
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.reasoning]
+supported = true
+
+[capabilities.tools]
+supported = true

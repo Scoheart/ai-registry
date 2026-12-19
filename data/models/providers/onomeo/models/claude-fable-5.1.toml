@@ -1,0 +1,15 @@
+schema = 2
+name = "claude-fable-5.1 (onomeo)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 15
+
+[cost.text.input.cache]
+read = 0.38
+
+[cost.text.output]
+price = 75

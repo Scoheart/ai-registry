@@ -1,0 +1,10 @@
+schema = 2
+base_model = "google/gemini-3.8-flash"
+base_model_omit = [ "reasoning", "tool_call", "limit" ]
+type = "chat"
+
+[cost.text.input]
+price = 0.94
+
+[cost.text.output]
+price = 4.69

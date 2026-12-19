@@ -1,0 +1,15 @@
+schema = 2
+name = "free/nemotron-3-ultra-550b-a55b"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+
+[cost.text.input]
+price = 0
+
+[cost.text.output]
+price = 0

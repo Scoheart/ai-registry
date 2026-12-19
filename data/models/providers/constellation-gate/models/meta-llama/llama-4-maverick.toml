@@ -1,0 +1,22 @@
+schema = 2
+name = "Llama 4 Maverick"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 524288
+output = 32768
+
+[cost.text.input]
+price = 0.385
+
+[cost.text.input.cache]
+read = 0.187
+
+[cost.text.output]
+price = 1.1
+
+[capabilities.tools]
+supported = true

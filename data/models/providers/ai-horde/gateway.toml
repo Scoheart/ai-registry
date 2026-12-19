@@ -1,0 +1,10 @@
+version = 1
+id = "ai-horde"
+api_key_url = "https://aihorde.net/register"
+icon = "ai-horde.ico"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://oai.aihorde.net/v1"
+auth_required = true
+catalog_pricing = false

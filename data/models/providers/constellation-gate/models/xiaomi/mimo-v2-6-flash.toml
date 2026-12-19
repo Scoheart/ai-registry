@@ -1,0 +1,22 @@
+schema = 2
+name = "MiMo-V2.6-Flash"
+
+[modalities]
+input = [ "text", "image", "audio", "video" ]
+output = [ "text" ]
+
+[limit]
+context = 1048576
+output = 131072
+
+[cost.text.input]
+price = 0.154
+
+[cost.text.input.cache]
+read = 0.00308
+
+[cost.text.output]
+price = 0.308
+
+[capabilities.tools]
+supported = true

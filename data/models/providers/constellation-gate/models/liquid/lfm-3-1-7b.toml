@@ -1,0 +1,22 @@
+schema = 2
+name = "LFM3-1.7B (free)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 262144
+output = 8192
+
+[cost.text.input]
+price = 0.088
+
+[cost.text.input.cache]
+read = 0.022
+
+[cost.text.output]
+price = 0.22
+
+[capabilities.tools]
+supported = true

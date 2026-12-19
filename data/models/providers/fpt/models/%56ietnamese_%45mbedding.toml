@@ -1,0 +1,13 @@
+schema = 2
+name = "Vietnamese_Embedding"
+type = "embedding"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.011
+
+[cost.text.output]
+price = 0

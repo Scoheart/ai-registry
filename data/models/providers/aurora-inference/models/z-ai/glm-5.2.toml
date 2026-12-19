@@ -1,0 +1,15 @@
+schema = 2
+name = "GLM-5.2 (Aurora)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 1
+
+[cost.text.output]
+price = 3
+
+[capabilities.tools]
+supported = true

@@ -1,0 +1,19 @@
+schema = 2
+name = "Mistral: Mistral Nemo"
+
+[cost.text.input]
+price = 0.03
+
+[cost.text.output]
+price = 0.03
+
+[limit]
+context = 131072
+output = 16384
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

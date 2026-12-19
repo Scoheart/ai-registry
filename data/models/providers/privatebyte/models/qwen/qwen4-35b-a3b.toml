@@ -1,0 +1,18 @@
+schema = 2
+name = "Qwen4 35B A3B (PrivateByte)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1050000
+
+[cost.text.input]
+price = 0.08
+
+[cost.text.input.cache]
+read = 0.01
+
+[cost.text.output]
+price = 0.45

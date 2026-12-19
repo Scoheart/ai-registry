@@ -1,0 +1,22 @@
+schema = 2
+name = "GLM 5.3 (Koi)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+output = 131072
+
+[cost.text.input]
+price = 0.13
+
+[cost.text.input.cache]
+read = 0.03
+
+[cost.text.output]
+price = 0.48
+
+[capabilities.tools]
+supported = true

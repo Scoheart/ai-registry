@@ -1,0 +1,12 @@
+schema = 2
+name = "GLM-5.3 Flash (Entrim)"
+
+[modalities]
+input = [ "text", "image", "video" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.1
+
+[cost.text.output]
+price = 0.35

@@ -1,0 +1,24 @@
+schema = 2
+name = "Mistral Medium 3.5"
+
+[modalities]
+input = [ "text", "image", "application/pdf" ]
+output = [ "text" ]
+
+[limit]
+context = 262144
+
+[cost.text.input]
+price = 1.5
+
+[cost.text.input.cache]
+read = 1.5
+
+[cost.text.output]
+price = 7.5
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

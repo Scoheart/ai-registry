@@ -1,0 +1,11 @@
+version = 1
+id = "free-ai-full"
+api_key_url = "https://free.ai/account/?tab=api"
+icon = "free-ai.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.free.ai/v1"
+auth_required = true
+
+[models]

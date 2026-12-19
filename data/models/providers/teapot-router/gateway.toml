@@ -1,0 +1,23 @@
+version = 1
+id = "teapot-router"
+models_url = "https://api.teapotrouter.com/v1/models"
+api_key_url = "https://teapotrouter.com/docs"
+homepage = "https://teapotrouter.com"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.teapotrouter.com/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://api.teapotrouter.com/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://api.teapotrouter.com/v1"
+auth_required = true
+catalog_pricing = false

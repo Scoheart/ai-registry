@@ -1,0 +1,21 @@
+schema = 2
+name = "o3-2025-04-16"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 200000
+
+[cost.text.input]
+price = 2
+
+[cost.text.input.cache]
+read = 0.5
+
+[cost.text.output]
+price = 8
+
+[capabilities.reasoning]
+supported = true

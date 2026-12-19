@@ -1,0 +1,16 @@
+schema = 2
+name = "PPLX Decider v1.2"
+type = "decision"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 262144
+
+[cost.text.input]
+price = 0.02
+
+[cost.text.output]
+price = 0

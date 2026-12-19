@@ -1,0 +1,12 @@
+schema = 2
+name = "gemini-3.8-flash (ModelISO)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.225
+
+[cost.text.output]
+price = 1.125

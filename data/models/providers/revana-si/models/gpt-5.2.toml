@@ -1,0 +1,15 @@
+schema = 2
+name = "GPT-5.2"
+
+[limit]
+context = 128000
+output = 16000
+
+[cost.text.input]
+price = 2.52
+
+[cost.text.input.cache]
+read = 0.252
+
+[cost.text.output]
+price = 20.16

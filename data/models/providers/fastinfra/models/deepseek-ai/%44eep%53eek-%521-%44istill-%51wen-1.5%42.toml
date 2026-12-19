@@ -1,0 +1,16 @@
+schema = 2
+name = "DeepSeek-R1-Distill-Qwen-1.5B"
+
+[cost.text.input]
+price = 0.19
+
+[cost.text.output]
+price = 0.19
+
+[limit]
+context = 32768
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

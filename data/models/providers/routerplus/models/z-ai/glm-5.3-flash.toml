@@ -1,0 +1,18 @@
+schema = 2
+name = "GLM-5.3 Flash (RouterPlus)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1050000
+
+[cost.text.input]
+price = 0.15
+
+[cost.text.input.cache]
+read = 0.015
+
+[cost.text.output]
+price = 0.5

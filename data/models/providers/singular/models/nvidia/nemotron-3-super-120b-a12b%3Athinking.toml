@@ -1,0 +1,18 @@
+schema = 2
+name = "Nvidia Nemotron 3 Super 120B Thinking"
+
+[cost.text.input]
+price = 0.0475
+
+[cost.text.output]
+price = 0.2375
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

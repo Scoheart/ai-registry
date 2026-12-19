@@ -1,0 +1,15 @@
+schema = 2
+name = "Mistral Large 2407 (Apertis AI)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 6
+
+[cost.text.output]
+price = 18
+
+[limit]
+context = 131000

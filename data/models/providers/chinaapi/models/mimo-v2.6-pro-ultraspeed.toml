@@ -1,0 +1,15 @@
+schema = 2
+name = "mimo-v2.6-pro-ultraspeed (ChinaAPI)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 4.35
+
+[cost.text.output]
+price = 8.7
+
+[limit]
+context = 1000000

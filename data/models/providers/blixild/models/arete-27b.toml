@@ -1,0 +1,15 @@
+schema = 2
+name = "Arete 27B"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.1
+
+[cost.text.output]
+price = 1.5
+
+[capabilities.tools]
+supported = true

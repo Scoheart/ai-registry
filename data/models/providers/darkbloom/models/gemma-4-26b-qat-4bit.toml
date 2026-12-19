@@ -1,0 +1,15 @@
+schema = 2
+name = "gemma-4-26b-qat-4bit"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.032878
+
+[cost.text.input.cache]
+read = 0.009225
+
+[cost.text.output]
+price = 0.120553

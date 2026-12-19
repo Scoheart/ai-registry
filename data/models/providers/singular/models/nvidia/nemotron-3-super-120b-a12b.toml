@@ -1,0 +1,10 @@
+schema = 2
+base_model = "nvidia/nemotron-3-super-120b-a12b"
+base_model_omit = [ "reasoning", "limit.output" ]
+name = "Nvidia Nemotron 3 Super 120B"
+
+[cost.text.input]
+price = 0.0475
+
+[cost.text.output]
+price = 0.2375

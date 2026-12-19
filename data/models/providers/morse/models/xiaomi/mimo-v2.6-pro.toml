@@ -1,0 +1,15 @@
+schema = 2
+base_model = "xiaomi/mimo-v2.6-pro"
+name = "MiMo V2.6 Pro"
+
+[cost.text.input]
+price = 0.435
+
+[cost.text.input.cache]
+read = 0.0036
+
+[cost.text.output]
+price = 0.87
+
+[limit]
+output = 943718

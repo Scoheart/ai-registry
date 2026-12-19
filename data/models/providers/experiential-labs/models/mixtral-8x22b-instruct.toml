@@ -1,0 +1,21 @@
+schema = 2
+name = "Mixtral 8x22B Instruct"
+
+[modalities]
+input = [ "text", "application/pdf" ]
+output = [ "text" ]
+
+[limit]
+context = 65536
+
+[cost.text.input]
+price = 2.11
+
+[cost.text.input.cache]
+read = 0.211
+
+[cost.text.output]
+price = 6.33
+
+[capabilities.tools]
+supported = true

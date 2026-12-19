@@ -1,0 +1,15 @@
+schema = 2
+name = "ifarm/qwen4-35b-a3b-uncensored (infer farm)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.043
+
+[cost.text.output]
+price = 0.26
+
+[limit]
+context = 1048576

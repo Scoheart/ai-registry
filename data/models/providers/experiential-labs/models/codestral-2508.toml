@@ -1,0 +1,22 @@
+schema = 2
+name = "Codestral 2508"
+status = "deprecated"
+
+[modalities]
+input = [ "text", "application/pdf" ]
+output = [ "text" ]
+
+[limit]
+context = 256000
+
+[cost.text.input]
+price = 0.3
+
+[cost.text.input.cache]
+read = 0.3
+
+[cost.text.output]
+price = 0.9
+
+[capabilities.tools]
+supported = true

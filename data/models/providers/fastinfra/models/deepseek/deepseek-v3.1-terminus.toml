@@ -1,0 +1,12 @@
+schema = 2
+base_model = "deepseek/deepseek-v3.1-terminus"
+name = "DeepSeek: DeepSeek V3.1 Terminus"
+
+[cost.text.input]
+price = 0.29
+
+[cost.text.output]
+price = 1.08
+
+[limit]
+output = 147456

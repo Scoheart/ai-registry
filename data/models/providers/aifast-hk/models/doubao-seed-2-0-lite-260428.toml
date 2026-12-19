@@ -1,0 +1,21 @@
+schema = 2
+name = "doubao-seed-2-0-lite-260428"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 262144
+
+[cost.text.input]
+price = 0.09
+
+[cost.text.input.cache]
+read = 0.018
+
+[cost.text.output]
+price = 0.55
+
+[capabilities.tools]
+supported = true

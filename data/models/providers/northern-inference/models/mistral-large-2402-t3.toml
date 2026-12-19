@@ -1,0 +1,23 @@
+schema = 2
+name = "mistral-large-2402-t3"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 32000
+output = 8192
+
+[cost.text.input]
+price = 4.6
+
+[cost.text.input.cache]
+read = 4.6
+write = 9.2
+
+[cost.text.output]
+price = 13.8
+
+[capabilities.tools]
+supported = true

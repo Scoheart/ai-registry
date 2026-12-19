@@ -1,0 +1,15 @@
+schema = 2
+name = "Gemini 4 Carbon (Moyra)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1048576
+
+[cost.text.input]
+price = 1
+
+[cost.text.output]
+price = 5.01

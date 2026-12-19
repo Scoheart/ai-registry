@@ -1,0 +1,21 @@
+schema = 2
+name = "gemma4:26b-a4b"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 262144
+
+[cost.text.input]
+price = 0.09
+
+[cost.text.input.cache]
+read = 0.045
+
+[cost.text.output]
+price = 0.27
+
+[capabilities.tools]
+supported = true

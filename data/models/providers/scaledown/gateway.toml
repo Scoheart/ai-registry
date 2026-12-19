@@ -1,0 +1,10 @@
+version = 1
+id = "scaledown"
+api_key_url = "https://scaledown.ai/"
+icon = "scaledown.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.scaledown.ai/v1"
+auth_required = true
+catalog_pricing = false

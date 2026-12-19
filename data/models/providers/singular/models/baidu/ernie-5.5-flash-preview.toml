@@ -1,0 +1,18 @@
+schema = 2
+name = "ERNIE 5.5 Flash Preview"
+
+[cost.text.input]
+price = 0.304
+
+[cost.text.output]
+price = 1.235001
+
+[limit]
+context = 1024000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

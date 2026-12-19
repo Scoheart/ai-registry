@@ -1,0 +1,19 @@
+schema = 2
+name = "Morph V3 Fast"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 81920
+output = 38000
+
+[cost.text.input]
+price = 0.844
+
+[cost.text.input.cache]
+read = 0.844
+
+[cost.text.output]
+price = 1.266

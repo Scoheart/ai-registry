@@ -1,0 +1,16 @@
+schema = 2
+name = "morph/reflex (Decisions API)"
+type = "decision"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.06
+
+[cost.text.output]
+price = 0
+
+[limit]
+context = 65536

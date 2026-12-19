@@ -1,0 +1,10 @@
+schema = 2
+base_model = "morph/morph-v3-fast"
+base_model_omit = [ "reasoning", "tool_call" ]
+name = "Morph: Morph V3 Fast"
+
+[cost.text.input]
+price = 0.86
+
+[cost.text.output]
+price = 1.3

@@ -1,0 +1,19 @@
+schema = 2
+name = "Morph V3 Large (Batch)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 262144
+output = 131072
+
+[cost.text.input]
+price = 0.47475
+
+[cost.text.input.cache]
+read = 0.47475
+
+[cost.text.output]
+price = 1.00225

@@ -1,0 +1,23 @@
+schema = 2
+name = "Ministral 14B 3.0"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 128000
+output = 8000
+
+[cost.text.input]
+price = 0.025
+
+[cost.text.input.cache]
+read = 0.0025
+write = 0.025
+
+[cost.text.output]
+price = 0.025
+
+[capabilities.tools]
+supported = true

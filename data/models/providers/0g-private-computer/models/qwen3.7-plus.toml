@@ -1,0 +1,13 @@
+schema = 2
+name = "Qwen3.7-Plus"
+
+[modalities]
+input = [ "text", "image", "video" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+output = 65536
+
+[capabilities.tools]
+supported = true

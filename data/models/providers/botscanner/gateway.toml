@@ -1,0 +1,10 @@
+version = 1
+id = "botscanner"
+api_key_url = "https://botscanner.ai/api-keys"
+icon = "botscanner.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.autobench.org/v1"
+auth_required = true
+catalog_pricing = false

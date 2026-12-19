@@ -1,0 +1,15 @@
+schema = 2
+name = "kimi-k2.7-code (onomeo)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 1.42
+
+[cost.text.input.cache]
+read = 0.29
+
+[cost.text.output]
+price = 6

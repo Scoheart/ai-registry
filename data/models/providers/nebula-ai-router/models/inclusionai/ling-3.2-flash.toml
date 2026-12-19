@@ -1,0 +1,13 @@
+schema = 2
+base_model = "inclusionai/ling-3.2-flash"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "inclusionAI: Ling 3.2 Flash (Nebula AI Router)"
+
+[cost.text.input]
+price = 0.33
+
+[cost.text.output]
+price = 0.99
+
+[limit]
+context = 262144

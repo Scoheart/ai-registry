@@ -1,0 +1,19 @@
+schema = 2
+name = "Mistral Embed"
+type = "embedding"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 8192
+
+[cost.text.input]
+price = 0.1
+
+[cost.text.input.cache]
+read = 0.1
+
+[cost.text.output]
+price = 0

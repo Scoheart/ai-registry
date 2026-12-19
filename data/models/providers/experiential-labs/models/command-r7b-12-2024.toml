@@ -1,0 +1,22 @@
+schema = 2
+name = "Command R7B (12-2024)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 128000
+output = 4000
+
+[cost.text.input]
+price = 0.0395625
+
+[cost.text.input.cache]
+read = 0.0395625
+
+[cost.text.output]
+price = 0.15825
+
+[capabilities.tools]
+supported = true

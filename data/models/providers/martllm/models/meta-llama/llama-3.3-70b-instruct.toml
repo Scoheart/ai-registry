@@ -1,0 +1,23 @@
+schema = 2
+name = "Llama 3.3 70B Instruct"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 128000
+output = 4096
+
+[cost.text.input]
+price = 0.018375
+
+[cost.text.input.cache]
+read = 0.009188
+write = 0.018375
+
+[cost.text.output]
+price = 0.0588
+
+[capabilities.tools]
+supported = true

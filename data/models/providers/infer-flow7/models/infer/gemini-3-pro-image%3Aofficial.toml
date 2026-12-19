@@ -1,0 +1,13 @@
+schema = 2
+name = "infer/gemini-3-pro-image:official (Infer by Flow7)"
+type = "image"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "image" ]
+
+[cost.text.input]
+price = 2.5
+
+[cost.text.output]
+price = 15

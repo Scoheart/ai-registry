@@ -1,0 +1,26 @@
+schema = 2
+name = "Mistral Small 4"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 256000
+output = 32768
+
+[cost.text.input]
+price = 0.05625
+
+[cost.text.input.cache]
+read = 0.005625
+write = 0.05625
+
+[cost.text.output]
+price = 0.225
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

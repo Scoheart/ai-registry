@@ -1,0 +1,18 @@
+schema = 2
+name = "zai-org/glm-5.1"
+
+[cost.text.input]
+price = 0.7125
+
+[cost.text.output]
+price = 2.47
+
+[limit]
+context = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

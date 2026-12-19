@@ -1,0 +1,12 @@
+schema = 2
+name = "Claude Mythos 5.2"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 8
+
+[cost.text.output]
+price = 40

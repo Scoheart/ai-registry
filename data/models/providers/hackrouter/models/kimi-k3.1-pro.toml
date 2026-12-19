@@ -1,0 +1,15 @@
+schema = 2
+name = "Kimi K3.1 Pro (hackrouter)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+
+[cost.text.input]
+price = 5.4
+
+[cost.text.output]
+price = 12

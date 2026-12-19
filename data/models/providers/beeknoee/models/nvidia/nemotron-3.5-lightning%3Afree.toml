@@ -1,0 +1,12 @@
+schema = 2
+name = "nvidia/nemotron-3.5-lightning:free"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+
+[capabilities.reasoning]
+supported = true

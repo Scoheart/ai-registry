@@ -1,0 +1,15 @@
+schema = 2
+base_model = "sakana/fugu-ultra"
+base_model_omit = [ "reasoning" ]
+
+[limit]
+output = 1000000
+
+[cost.text.input]
+price = 5.5
+
+[cost.text.input.cache]
+read = 0.55
+
+[cost.text.output]
+price = 33

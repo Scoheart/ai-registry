@@ -1,0 +1,22 @@
+schema = 2
+name = "Solar Pro 4 Contributor"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 524288
+output = 131072
+
+[cost.text.input]
+price = 0.099
+
+[cost.text.input.cache]
+read = 0.0198
+
+[cost.text.output]
+price = 0.396
+
+[capabilities.tools]
+supported = true

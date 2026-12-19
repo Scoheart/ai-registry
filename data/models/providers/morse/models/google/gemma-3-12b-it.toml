@@ -1,0 +1,16 @@
+schema = 2
+base_model = "google/gemma-3-12b-it"
+base_model_omit = [ "reasoning" ]
+name = "Gemma 3 12B"
+
+[cost.text.input]
+price = 0.0625
+
+[cost.text.input.cache]
+read = 0.0625
+
+[cost.text.output]
+price = 0.1875
+
+[limit]
+output = 16384

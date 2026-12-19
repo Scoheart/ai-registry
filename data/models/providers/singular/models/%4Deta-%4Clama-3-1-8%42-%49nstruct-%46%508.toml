@@ -1,0 +1,15 @@
+schema = 2
+name = "Llama 3.1 8B (decentralized)"
+
+[cost.text.input]
+price = 0.019
+
+[cost.text.output]
+price = 0.0285
+
+[limit]
+context = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

@@ -1,0 +1,18 @@
+schema = 2
+base_model = "google/gemma-3-27b-it"
+base_model_omit = [ "reasoning", "tool_call" ]
+name = "Gemma 3 27B"
+
+[limit]
+context = 40000
+output = 4096
+
+[cost.text.input]
+price = 0.015
+
+[cost.text.input.cache]
+read = 0.00675
+write = 0.015
+
+[cost.text.output]
+price = 0.0375

@@ -1,0 +1,16 @@
+schema = 2
+base_model = "google/gemini-3.1-pro-preview"
+
+[limit]
+context = 1000000
+output = 32768
+
+[cost.text.input]
+price = 1
+
+[cost.text.input.cache]
+read = 0.1
+write = 0.1875
+
+[cost.text.output]
+price = 6

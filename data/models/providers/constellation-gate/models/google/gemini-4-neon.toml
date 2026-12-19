@@ -1,0 +1,12 @@
+schema = 2
+base_model = "google/gemini-4-neon"
+base_model_omit = [ "reasoning" ]
+
+[cost.text.input]
+price = 3
+
+[cost.text.input.cache]
+read = 0.15
+
+[cost.text.output]
+price = 15

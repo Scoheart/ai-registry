@@ -1,0 +1,9 @@
+version = 1
+id = "vlm-run"
+api_key_url = "https://app.vlm.run/dashboard/settings/api-keys"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://gateway.vlm.run/openai"
+auth_required = true
+catalog_pricing = false

@@ -1,0 +1,15 @@
+schema = 2
+name = "Grok 2 1212 (Apertis AI)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 6
+
+[cost.text.output]
+price = 30
+
+[limit]
+context = 131000

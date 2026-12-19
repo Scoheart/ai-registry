@@ -1,0 +1,21 @@
+schema = 2
+name = "Inkling 2 Small"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 128000
+
+[cost.text.input]
+price = 0.36
+
+[cost.text.input.cache]
+read = 0.036
+
+[cost.text.output]
+price = 1.21
+
+[capabilities.tools]
+supported = true

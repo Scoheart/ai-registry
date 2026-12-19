@@ -1,0 +1,16 @@
+schema = 2
+name = "deepseek-coder-33b-instruct"
+
+[cost.text.input]
+price = 0.86
+
+[cost.text.output]
+price = 0.86
+
+[limit]
+context = 32768
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

@@ -1,0 +1,15 @@
+version = 1
+id = "nagoya-router"
+homepage = "https://router.nagoyadigital.com/"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://router.nagoyadigital.com/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://router.nagoyadigital.com"
+auth_required = true
+catalog_pricing = false

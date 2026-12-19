@@ -1,0 +1,15 @@
+schema = 2
+base_model = "nvidia/nemotron-3.5-lightning"
+name = "Nemotron 3.5 Lightning"
+
+[cost.text.input]
+price = 0.075
+
+[cost.text.input.cache]
+read = 0.0375
+
+[cost.text.output]
+price = 0.2
+
+[limit]
+output = 32768

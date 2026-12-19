@@ -1,0 +1,10 @@
+version = 1
+id = "baichuan"
+api_key_url = "https://platform.baichuan-ai.com/"
+icon = "baichuan.ico"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.baichuan-ai.com/v1"
+auth_required = true
+catalog_pricing = false

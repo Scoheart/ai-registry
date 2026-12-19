@@ -1,0 +1,22 @@
+version = 1
+id = "arena-api"
+api_key_url = "https://platform.arena.ai/dashboard/keys"
+icon = "arena-api.svg"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.arena.ai/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://api.arena.ai/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://api.arena.ai"
+auth_required = true
+catalog_pricing = false

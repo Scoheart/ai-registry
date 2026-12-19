@@ -1,0 +1,13 @@
+schema = 2
+name = "gpt-4.1"
+
+[limit]
+context = 1047576
+output = 32768
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

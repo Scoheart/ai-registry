@@ -1,0 +1,22 @@
+version = 1
+id = "freemodel-in"
+models_url = "https://freemodel.in/v1/models"
+homepage = "https://freemodel.in/"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://freemodel.in/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://freemodel.in/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://freemodel.in"
+auth_required = true
+catalog_pricing = false

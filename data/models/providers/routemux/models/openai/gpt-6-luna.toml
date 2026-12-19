@@ -1,0 +1,13 @@
+schema = 2
+base_model = "openai/gpt-6-luna"
+base_model_omit = [ "reasoning", "tool_call", "limit.input" ]
+name = "GPT-6 Luna (RouteMux)"
+
+[cost.text.input]
+price = 0.05
+
+[cost.text.input.cache]
+read = 0.005
+
+[cost.text.output]
+price = 0.25

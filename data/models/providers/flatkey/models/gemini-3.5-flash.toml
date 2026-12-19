@@ -1,0 +1,18 @@
+schema = 2
+name = "gemini-3.5-flash"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+
+[cost.text.input]
+price = 0.96
+
+[cost.text.input.cache]
+read = 0.096
+
+[cost.text.output]
+price = 5.76

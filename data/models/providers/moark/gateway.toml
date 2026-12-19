@@ -1,0 +1,16 @@
+version = 1
+_existing_only = true
+api_key_url = "https://moark.com/settings/access-token"
+icon = "moark.png"
+search_names = [ "模力方舟（Moark）" ]
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://moark.com/v1"
+auth_required = true
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.moark.com/v1"
+auth_required = true
+catalog_pricing = false

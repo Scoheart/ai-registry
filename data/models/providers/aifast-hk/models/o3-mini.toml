@@ -1,0 +1,18 @@
+schema = 2
+name = "o3-mini"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 200000
+
+[cost.text.input]
+price = 1.1
+
+[cost.text.input.cache]
+read = 0.55
+
+[cost.text.output]
+price = 4.4

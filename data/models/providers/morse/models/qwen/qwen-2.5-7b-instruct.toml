@@ -1,0 +1,22 @@
+schema = 2
+name = "Qwen2.5 7B Instruct"
+
+[cost.text.input]
+price = 0.125
+
+[cost.text.input.cache]
+read = 0.125
+
+[cost.text.output]
+price = 0.25
+
+[limit]
+context = 32768
+output = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

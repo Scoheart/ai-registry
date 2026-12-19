@@ -1,0 +1,12 @@
+schema = 2
+base_model = "openai/gpt-4o-2024-11-20"
+base_model_omit = [ "reasoning" ]
+
+[cost.text.input]
+price = 1.89
+
+[cost.text.input.cache]
+read = 0.945
+
+[cost.text.output]
+price = 7.56

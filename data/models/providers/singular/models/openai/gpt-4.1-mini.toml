@@ -1,0 +1,10 @@
+schema = 2
+base_model = "openai/gpt-4.1-mini"
+base_model_omit = [ "reasoning", "limit.output" ]
+name = "GPT 4.1 Mini"
+
+[cost.text.input]
+price = 0.38
+
+[cost.text.output]
+price = 1.520001

@@ -1,0 +1,13 @@
+schema = 2
+base_model = "google/gemini-embedding-001"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "Google: Gemini Embedding 001"
+
+[cost.text.input]
+price = 0.17091
+
+[cost.text.output]
+price = 0
+
+[limit]
+context = 20000

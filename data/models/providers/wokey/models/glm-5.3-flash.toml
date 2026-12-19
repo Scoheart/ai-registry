@@ -1,0 +1,15 @@
+schema = 2
+name = "glm-5.3-flash (Wokey)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.075
+
+[cost.text.output]
+price = 0.25
+
+[limit]
+context = 1000000

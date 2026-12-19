@@ -1,0 +1,19 @@
+schema = 2
+name = "Seed 2.0 Mini"
+
+[modalities]
+input = [ "text", "image", "video" ]
+output = [ "text" ]
+
+[limit]
+context = 262144
+output = 131072
+
+[cost.text.input]
+price = 0.11
+
+[cost.text.output]
+price = 0.44
+
+[capabilities.tools]
+supported = true

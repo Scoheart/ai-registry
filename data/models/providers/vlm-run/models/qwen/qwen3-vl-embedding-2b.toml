@@ -1,0 +1,12 @@
+schema = 2
+name = "Qwen3-VL Embedding 2B"
+
+[limit]
+context = 8192
+output = 4096
+
+[cost.text.input]
+price = 0.02
+
+[cost.text.output]
+price = 0

@@ -1,0 +1,15 @@
+schema = 2
+name = "Z.ai: GLM 4.5V (Nebula AI Router)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.66
+
+[cost.text.output]
+price = 1.98
+
+[limit]
+context = 65536

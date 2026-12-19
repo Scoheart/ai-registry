@@ -1,0 +1,12 @@
+schema = 2
+name = "GreenL"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 128000
+
+[capabilities.tools]
+supported = true

@@ -1,0 +1,16 @@
+schema = 2
+name = "VoyageAI by MongoDB: voyage-4-large (Nebula AI Router)"
+type = "embedding"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.132
+
+[cost.text.output]
+price = 0
+
+[limit]
+context = 32000

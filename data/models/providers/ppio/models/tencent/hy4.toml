@@ -1,0 +1,7 @@
+schema = 2
+base_model = "tencent/hy4"
+base_model_omit = [ "limit.input" ]
+
+[limit]
+context = 1000000
+output = 64000

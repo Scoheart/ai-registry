@@ -1,0 +1,13 @@
+schema = 2
+name = "microsoft-decision-1.1 (Radius)"
+type = "decision"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.042
+
+[cost.text.output]
+price = 0

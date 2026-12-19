@@ -1,0 +1,22 @@
+schema = 2
+name = "Kimi Latest"
+
+[modalities]
+input = [ "text", "image", "video" ]
+output = [ "text" ]
+
+[limit]
+context = 1048576
+output = 943718
+
+[cost.text.input]
+price = 0.2112
+
+[cost.text.input.cache]
+read = 0.2002
+
+[cost.text.output]
+price = 17.49
+
+[capabilities.tools]
+supported = true

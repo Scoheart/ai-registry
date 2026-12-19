@@ -1,0 +1,24 @@
+schema = 2
+name = "doubao-seed-2-1-turbo-260628"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 262144
+
+[cost.text.input]
+price = 0.45
+
+[cost.text.input.cache]
+read = 0.09
+
+[cost.text.output]
+price = 2.25
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

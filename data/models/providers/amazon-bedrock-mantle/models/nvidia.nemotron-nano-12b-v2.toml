@@ -1,0 +1,23 @@
+schema = 2
+name = "NVIDIA Nemotron Nano 12B v2 VL BF16"
+status = "deprecated"
+
+[limit]
+context = 131072
+output = 8192
+
+[cost.text.input]
+price = 0.2
+
+[cost.text.output]
+price = 0.6
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = false

@@ -1,0 +1,15 @@
+schema = 2
+name = "GPT OSS 120B (Apertis AI)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.037
+
+[cost.text.output]
+price = 0.17
+
+[limit]
+context = 131000

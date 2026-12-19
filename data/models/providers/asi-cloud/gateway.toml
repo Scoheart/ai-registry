@@ -1,0 +1,10 @@
+version = 1
+id = "asi-cloud"
+api_key_url = "https://asicloud.cudos.org/"
+icon = "asi-cloud.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://inference.asicloud.cudos.org/v1"
+auth_required = true
+catalog_pricing = false

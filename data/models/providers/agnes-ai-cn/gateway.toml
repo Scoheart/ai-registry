@@ -1,0 +1,22 @@
+version = 1
+id = "agnes-ai-cn"
+api_key_url = "https://platform.agnes-ai.cn/"
+icon = "agnes-ai.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.agnes-ai.cn/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://api.agnes-ai.cn/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://api.agnes-ai.cn/v1"
+auth_required = true
+catalog_pricing = false

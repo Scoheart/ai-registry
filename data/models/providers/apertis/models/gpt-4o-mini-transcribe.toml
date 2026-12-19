@@ -1,0 +1,10 @@
+schema = 2
+name = "GPT-4o Mini Transcribe (Apertis AI)"
+type = "transcription"
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]
+
+[limit]
+context = 128000

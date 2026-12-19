@@ -1,0 +1,22 @@
+schema = 2
+name = "Qwen3 Coder Flash"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+output = 65536
+
+[cost.text.input]
+price = 0.205725
+
+[cost.text.input.cache]
+read = 0.041145
+
+[cost.text.output]
+price = 1.028625
+
+[capabilities.tools]
+supported = true

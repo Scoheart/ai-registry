@@ -1,0 +1,13 @@
+schema = 2
+name = "Kai"
+type = "decision"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.021
+
+[cost.text.output]
+price = 0

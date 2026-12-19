@@ -1,0 +1,25 @@
+schema = 2
+name = "Seed 2.0 Lite"
+
+[cost.text.input]
+price = 0.5
+
+[cost.text.input.cache]
+read = 0.1
+
+[cost.text.output]
+price = 4
+
+[limit]
+context = 262144
+output = 131072
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[capabilities.reasoning]
+supported = true
+
+[capabilities.tools]
+supported = true

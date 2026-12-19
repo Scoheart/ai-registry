@@ -1,0 +1,15 @@
+schema = 2
+name = "anthropic/claude-fable-5.2 (OceanToken)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 7.2
+
+[cost.text.output]
+price = 36
+
+[limit]
+context = 1000000

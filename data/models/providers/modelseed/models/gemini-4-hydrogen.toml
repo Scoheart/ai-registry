@@ -1,0 +1,15 @@
+schema = 2
+name = "gemini-4-hydrogen (Modelseed)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.167609
+
+[cost.text.output]
+price = 0.838045
+
+[limit]
+context = 1000000

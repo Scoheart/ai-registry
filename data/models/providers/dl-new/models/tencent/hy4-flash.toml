@@ -1,0 +1,7 @@
+schema = 2
+base_model = "tencent/hy4-flash"
+base_model_omit = [ "reasoning", "tool_call", "limit.input", "limit.output" ]
+name = "Hy4 Flash (dl.new)"
+
+[limit]
+context = 1000000

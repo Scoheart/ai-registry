@@ -1,0 +1,15 @@
+schema = 2
+name = "DeepSeek V4 Flash"
+
+[limit]
+context = 1000000
+output = 393216
+
+[cost.text.input]
+price = 0.6172
+
+[cost.text.input.cache]
+read = 0.0618
+
+[cost.text.output]
+price = 1.8515

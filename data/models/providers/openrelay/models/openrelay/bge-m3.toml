@@ -1,0 +1,13 @@
+schema = 2
+name = "BGE-M3 (OpenRelay)"
+type = "embedding"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.013
+
+[cost.text.output]
+price = 0

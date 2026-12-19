@@ -1,0 +1,18 @@
+schema = 2
+name = "GPT Terra Latest"
+
+[cost.text.input]
+price = 0.95
+
+[cost.text.output]
+price = 4.750002
+
+[limit]
+context = 1050000
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

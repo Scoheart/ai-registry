@@ -1,0 +1,23 @@
+schema = 2
+name = "gemini-4-neon-t4"
+
+[modalities]
+input = [ "text", "image", "audio", "video" ]
+output = [ "text" ]
+
+[limit]
+context = 1048576
+output = 65536
+
+[cost.text.input]
+price = 3
+
+[cost.text.input.cache]
+read = 0.15
+write = 6
+
+[cost.text.output]
+price = 15
+
+[capabilities.tools]
+supported = true

@@ -1,0 +1,11 @@
+version = 1
+_existing_only = true
+api_key_url = "https://deepinfra.com/dash/api_keys"
+icon = "deepinfra.png"
+search_names = [ "DeepInfra" ]
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.deepinfra.com/v1/openai"
+auth_required = true
+catalog_pricing = false

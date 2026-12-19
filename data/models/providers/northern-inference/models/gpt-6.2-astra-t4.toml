@@ -1,0 +1,23 @@
+schema = 2
+name = "gpt-6.2-astra-t4"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 922000
+output = 128000
+
+[cost.text.input]
+price = 8
+
+[cost.text.input.cache]
+read = 0.4
+write = 10
+
+[cost.text.output]
+price = 40
+
+[capabilities.tools]
+supported = true

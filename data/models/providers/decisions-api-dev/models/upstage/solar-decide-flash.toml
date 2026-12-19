@@ -1,0 +1,13 @@
+schema = 2
+name = "upstage/solar-decide-flash (Decisions API)"
+type = "decision"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.072
+
+[cost.text.output]
+price = 0

@@ -1,0 +1,15 @@
+schema = 2
+name = "mimo-v2.6-flash (ChinaAPI)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.14
+
+[cost.text.output]
+price = 0.28
+
+[limit]
+context = 1000000

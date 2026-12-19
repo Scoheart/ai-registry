@@ -1,0 +1,16 @@
+schema = 2
+name = "GPT Realtime 2.1 Mini"
+type = "audio"
+
+[modalities]
+input = [ "text", "audio", "image" ]
+output = [ "text", "audio" ]
+
+[cost.text.input]
+price = 0.6
+
+[cost.text.output]
+price = 2.4
+
+[limit]
+context = 128000

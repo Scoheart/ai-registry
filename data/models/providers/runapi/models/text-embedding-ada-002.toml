@@ -1,0 +1,13 @@
+schema = 2
+name = "Text Embedding Ada 002"
+type = "embedding"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.1
+
+[cost.text.output]
+price = 0

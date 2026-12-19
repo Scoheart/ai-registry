@@ -1,0 +1,15 @@
+schema = 2
+name = "Amazon Ergo (Moyra)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1048576
+
+[cost.text.input]
+price = 1.27
+
+[cost.text.output]
+price = 3.83

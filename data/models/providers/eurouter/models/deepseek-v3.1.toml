@@ -1,0 +1,15 @@
+schema = 2
+name = "DeepSeek V3.1"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 128000
+
+[cost.text.input]
+price = 0.58
+
+[cost.text.output]
+price = 1.68

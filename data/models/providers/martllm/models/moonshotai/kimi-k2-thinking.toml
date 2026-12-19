@@ -1,0 +1,16 @@
+schema = 2
+base_model = "moonshotai/kimi-k2-thinking"
+
+[limit]
+context = 256000
+output = 65536
+
+[cost.text.input]
+price = 0.1125
+
+[cost.text.input.cache]
+read = 0.016875
+write = 0.1125
+
+[cost.text.output]
+price = 0.46875

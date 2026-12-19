@@ -1,0 +1,19 @@
+schema = 2
+name = "GLM-5.1"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 200000
+output = 65536
+
+[cost.text.input]
+price = 1.4
+
+[cost.text.output]
+price = 4.4
+
+[capabilities.reasoning]
+supported = true

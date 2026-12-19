@@ -1,0 +1,13 @@
+schema = 2
+name = "deepseek-v3.2"
+
+[limit]
+context = 163840
+output = 65536
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = false

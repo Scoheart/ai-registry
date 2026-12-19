@@ -1,0 +1,13 @@
+schema = 2
+name = "gpt-image-2.6-flare (Radius)"
+type = "image"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "image" ]
+
+[cost.text.input]
+price = 8
+
+[cost.text.output]
+price = 30

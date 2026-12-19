@@ -1,0 +1,23 @@
+schema = 2
+name = "Qwen3 32B"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 32000
+output = 8000
+
+[cost.text.input]
+price = 0.0225
+
+[cost.text.input.cache]
+read = 0.014464
+write = 0.0225
+
+[cost.text.output]
+price = 0.075
+
+[capabilities.tools]
+supported = true

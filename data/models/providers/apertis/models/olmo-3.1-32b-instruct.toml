@@ -1,0 +1,15 @@
+schema = 2
+name = "Olmo 3.1 32B Instruct (Apertis AI)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.2
+
+[cost.text.output]
+price = 0.6
+
+[limit]
+context = 66000

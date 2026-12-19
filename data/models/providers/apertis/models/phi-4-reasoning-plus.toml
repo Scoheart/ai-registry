@@ -1,0 +1,15 @@
+schema = 2
+name = "Phi 4 Reasoning Plus (Apertis AI)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.07
+
+[cost.text.output]
+price = 0.35
+
+[limit]
+context = 33000

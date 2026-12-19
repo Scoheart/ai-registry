@@ -1,0 +1,9 @@
+schema = 2
+base_model = "particle-ai/particle-1"
+base_model_omit = [ "reasoning", "limit.output" ]
+
+[cost.text.input]
+price = 0.2375
+
+[cost.text.output]
+price = 0.95

@@ -1,0 +1,18 @@
+schema = 2
+name = "Grok 4.20 Non-Reasoning"
+
+[modalities]
+input = [ "text", "image", "application/pdf" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+
+[cost.text.input]
+price = 1.25
+
+[cost.text.output]
+price = 2.5
+
+[capabilities.tools]
+supported = true

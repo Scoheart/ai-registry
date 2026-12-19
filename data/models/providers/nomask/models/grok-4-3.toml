@@ -1,0 +1,25 @@
+schema = 2
+name = "Grok 4.3"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+output = 900000
+
+[cost.text.input]
+price = 1.375
+
+[cost.text.input.cache]
+read = 0.22
+
+[cost.text.output]
+price = 2.75
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

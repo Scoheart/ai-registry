@@ -1,0 +1,7 @@
+schema = 2
+base_model = "inclusionai/lingsante-3.1-air-vl"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "inclusionAI: LingSante 3.1 Air VL"
+
+[limit]
+context = 131072

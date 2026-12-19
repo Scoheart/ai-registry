@@ -1,0 +1,16 @@
+schema = 2
+name = "DeepSeek Chat"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+output = 32768
+
+[cost.text.input]
+price = 0.14
+
+[cost.text.output]
+price = 0.28

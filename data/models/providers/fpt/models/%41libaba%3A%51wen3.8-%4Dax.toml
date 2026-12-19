@@ -1,0 +1,18 @@
+schema = 2
+name = "Alibaba:Qwen3.8-Max"
+
+[modalities]
+input = [ "text", "image", "video" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+
+[cost.text.input]
+price = 2
+
+[cost.text.input.cache]
+read = 0.25
+
+[cost.text.output]
+price = 6

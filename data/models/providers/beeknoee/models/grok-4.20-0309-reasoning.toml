@@ -1,0 +1,12 @@
+schema = 2
+name = "grok-4.20-0309-reasoning"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+
+[capabilities.reasoning]
+supported = true

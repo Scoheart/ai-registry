@@ -1,0 +1,14 @@
+schema = 2
+name = "Voxtral Small 24B"
+
+[limit]
+context = 32000
+
+[cost.text.input]
+price = 0.11
+
+[cost.text.output]
+price = 0.33
+
+[capabilities.tools]
+supported = true

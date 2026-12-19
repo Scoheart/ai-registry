@@ -1,0 +1,15 @@
+schema = 2
+name = "zai-org/glm-5.3 (FreshToken)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 1.192
+
+[cost.text.output]
+price = 4.171
+
+[limit]
+context = 1020000

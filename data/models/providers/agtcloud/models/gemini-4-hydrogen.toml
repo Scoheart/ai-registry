@@ -1,0 +1,10 @@
+schema = 2
+name = "gemini-4-hydrogen"
+
+[modalities]
+input = [ "text", "image", "audio", "video", "application/pdf" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+output = 1000000

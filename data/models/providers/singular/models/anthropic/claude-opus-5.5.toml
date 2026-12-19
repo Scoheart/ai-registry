@@ -1,0 +1,18 @@
+schema = 2
+name = "Claude Opus 5.5"
+
+[cost.text.input]
+price = 3.800002
+
+[cost.text.output]
+price = 19.000008
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

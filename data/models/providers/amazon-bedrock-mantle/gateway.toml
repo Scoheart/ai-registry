@@ -1,0 +1,10 @@
+version = 1
+id = "amazon-bedrock-mantle"
+api_key_url = "https://console.aws.amazon.com/bedrock/home"
+icon = "amazon-bedrock-mantle.png"
+
+[[connections]]
+protocol = "openai-responses"
+auth_required = true
+catalog_pricing = false
+_clear = [ "base_url" ]

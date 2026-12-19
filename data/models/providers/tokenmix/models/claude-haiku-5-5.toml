@@ -1,0 +1,12 @@
+schema = 2
+name = "Claude Haiku 5.5 (TokenMix)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.098
+
+[cost.text.output]
+price = 0.49

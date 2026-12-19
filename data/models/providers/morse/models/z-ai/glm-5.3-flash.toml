@@ -1,0 +1,25 @@
+schema = 2
+name = "GLM 5.3 Flash"
+
+[cost.text.input]
+price = 0.15
+
+[cost.text.input.cache]
+read = 0.03
+
+[cost.text.output]
+price = 0.5
+
+[limit]
+context = 1048576
+output = 1048575
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[capabilities.reasoning]
+supported = true
+
+[capabilities.tools]
+supported = true

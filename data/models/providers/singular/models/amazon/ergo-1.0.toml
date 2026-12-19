@@ -1,0 +1,13 @@
+schema = 2
+base_model = "amazon/ergo-1.0"
+base_model_omit = [ "reasoning", "limit.output" ]
+name = "Amazon Ergo 1.0"
+
+[cost.text.input]
+price = 0.95
+
+[cost.text.output]
+price = 2.850001
+
+[limit]
+context = 1000000

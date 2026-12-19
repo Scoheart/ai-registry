@@ -1,0 +1,16 @@
+schema = 2
+base_model = "meituan/longcat-2.5"
+name = "LongCat 2.5"
+
+[limit]
+context = 1048576
+output = 131072
+
+[cost.text.input]
+price = 0.2625
+
+[cost.text.input.cache]
+read = 0.00525
+
+[cost.text.output]
+price = 1.05

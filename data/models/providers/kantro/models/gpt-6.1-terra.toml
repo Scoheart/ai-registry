@@ -1,0 +1,16 @@
+schema = 2
+name = "GPT-6.1 Terra"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 500000
+output = 128000
+
+[cost.text.input]
+price = 0.4
+
+[cost.text.output]
+price = 2

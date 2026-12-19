@@ -1,0 +1,12 @@
+schema = 2
+base_model = "gryphe/mythomax-l2-13b"
+base_model_omit = [ "reasoning", "tool_call" ]
+
+[cost.text.input]
+price = 0.088
+
+[cost.text.input.cache]
+read = 0.22
+
+[cost.text.output]
+price = 0.121

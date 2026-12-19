@@ -1,0 +1,22 @@
+schema = 2
+name = "gemini-3-pro-image"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text", "image" ]
+
+[limit]
+context = 65536
+output = 32768
+
+[cost.text.input]
+price = 2
+
+[cost.text.output]
+price = 12
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

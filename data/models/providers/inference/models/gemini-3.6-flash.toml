@@ -1,0 +1,13 @@
+schema = 2
+name = "gemini-3.6-flash"
+
+[limit]
+context = 1048576
+output = 65536
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

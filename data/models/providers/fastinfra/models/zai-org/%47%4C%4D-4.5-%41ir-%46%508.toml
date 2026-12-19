@@ -1,0 +1,16 @@
+schema = 2
+name = "GLM-4.5-Air-FP8"
+
+[cost.text.input]
+price = 0.22
+
+[cost.text.output]
+price = 1.19
+
+[limit]
+context = 32768
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

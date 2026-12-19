@@ -1,0 +1,21 @@
+schema = 2
+name = "Deepseek v4.1 flash uncensored"
+
+[cost.text.input]
+price = 0.4
+
+[cost.text.input.cache]
+read = 0.1
+
+[cost.text.output]
+price = 0.8
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.reasoning]
+supported = true
+
+[capabilities.tools]
+supported = true

@@ -1,0 +1,10 @@
+version = 1
+id = "dolphin"
+api_key_url = "https://app.dphn.ai/"
+icon = "dolphin.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://lighthouse.dphn.ai/run/text-v/v1"
+auth_required = true
+catalog_pricing = false

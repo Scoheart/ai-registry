@@ -1,0 +1,18 @@
+schema = 2
+name = "Kimi K2.8 (Ezkielyna)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.39
+
+[cost.text.input.cache]
+read = 0.078
+
+[cost.text.output]
+price = 1.64
+
+[capabilities.tools]
+supported = true

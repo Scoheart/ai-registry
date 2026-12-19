@@ -1,0 +1,18 @@
+schema = 2
+name = "GPT 6 Astra Pro"
+
+[cost.text.input]
+price = 9.500004
+
+[cost.text.output]
+price = 47.50002
+
+[limit]
+context = 1050000
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

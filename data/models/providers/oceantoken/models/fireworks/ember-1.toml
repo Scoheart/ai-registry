@@ -1,0 +1,13 @@
+schema = 2
+base_model = "fireworks/ember-1"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "ember-1 (OceanToken)"
+
+[cost.text.input]
+price = 3
+
+[cost.text.output]
+price = 15
+
+[limit]
+context = 1050000

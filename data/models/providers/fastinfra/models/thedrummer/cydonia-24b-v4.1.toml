@@ -1,0 +1,13 @@
+schema = 2
+base_model = "thedrummer/cydonia-24b-v4.1"
+base_model_omit = [ "reasoning", "tool_call" ]
+name = "TheDrummer: Cydonia 24B V4.1"
+
+[cost.text.input]
+price = 0.32
+
+[cost.text.input.cache]
+read = 0.16
+
+[cost.text.output]
+price = 0.54

@@ -1,0 +1,22 @@
+schema = 2
+name = "Qwen3 235B A22B Instruct 2507"
+
+[cost.text.input]
+price = 0.23
+
+[cost.text.input.cache]
+read = 0.23
+
+[cost.text.output]
+price = 0.92
+
+[limit]
+context = 262144
+output = 16384
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

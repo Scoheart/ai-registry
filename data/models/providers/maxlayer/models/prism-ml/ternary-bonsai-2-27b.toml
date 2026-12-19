@@ -1,0 +1,15 @@
+schema = 2
+name = "PrismML: Ternary Bonsai 2 27B"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.085455
+
+[cost.text.output]
+price = 0.5697
+
+[limit]
+context = 262144

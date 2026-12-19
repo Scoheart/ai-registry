@@ -1,0 +1,24 @@
+schema = 2
+name = "Gpt oss:120b"
+
+[cost.text.input]
+price = 0.09
+
+[cost.text.input.cache]
+read = 0.02
+
+[cost.text.output]
+price = 0.35
+
+[limit]
+context = 131000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.reasoning]
+supported = true
+
+[capabilities.tools]
+supported = true

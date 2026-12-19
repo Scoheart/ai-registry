@@ -1,0 +1,16 @@
+schema = 2
+name = "qwen3.5-omni-plus"
+
+[modalities]
+input = [ "text", "image", "video", "audio" ]
+output = [ "text", "audio" ]
+
+[limit]
+context = 983616
+output = 65536
+
+[cost.text.input]
+price = 1.4
+
+[cost.text.output]
+price = 8.3

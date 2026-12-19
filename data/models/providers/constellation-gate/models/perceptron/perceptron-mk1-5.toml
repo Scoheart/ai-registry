@@ -1,0 +1,19 @@
+schema = 2
+name = "Perceptron Mk1.5"
+
+[modalities]
+input = [ "text", "image", "audio", "video" ]
+output = [ "text" ]
+
+[limit]
+context = 36864
+output = 8192
+
+[cost.text.input]
+price = 0.165
+
+[cost.text.output]
+price = 1.65
+
+[capabilities.tools]
+supported = true

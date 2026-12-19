@@ -1,0 +1,10 @@
+schema = 2
+name = "grok-imagine-video-1.5"
+type = "video"
+
+[modalities]
+input = [ "text", "image", "audio" ]
+output = [ "video" ]
+
+[limit]
+context = 1024

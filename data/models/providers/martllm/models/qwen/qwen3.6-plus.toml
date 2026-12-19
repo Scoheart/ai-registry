@@ -1,0 +1,21 @@
+schema = 2
+name = "Qwen 3.6 Plus"
+
+[limit]
+context = 1000000
+output = 64000
+
+[cost.text.input]
+price = 0.216065
+
+[cost.text.input.cache]
+read = 0.043213
+
+[cost.text.output]
+price = 1.296389
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

@@ -1,0 +1,22 @@
+version = 1
+id = "infron"
+api_key_url = "https://infron.ai/dashboard/apiKeys"
+icon = "infron.png"
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://llm.onerouter.pro/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://llm.onerouter.pro/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://llm.onerouter.pro/v1"
+auth_required = true
+catalog_pricing = false

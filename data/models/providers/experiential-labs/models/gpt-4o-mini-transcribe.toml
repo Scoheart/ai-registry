@@ -1,0 +1,16 @@
+schema = 2
+name = "GPT-4o Mini Transcribe"
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]
+
+[limit]
+context = 16000
+output = 2000
+
+[cost.text.input]
+price = 1.25
+
+[cost.text.output]
+price = 5

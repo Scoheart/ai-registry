@@ -1,0 +1,13 @@
+schema = 2
+base_model = "undi95/remm-slerp-l2-13b"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "remm-slerp-l2-13b (OceanToken)"
+
+[cost.text.input]
+price = 0.3
+
+[cost.text.output]
+price = 0.5
+
+[limit]
+context = 6000

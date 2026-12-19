@@ -1,0 +1,15 @@
+schema = 2
+name = "HY4 Flash (Moyra)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1048576
+
+[cost.text.input]
+price = 0.021
+
+[cost.text.output]
+price = 0.0843

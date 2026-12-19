@@ -1,0 +1,12 @@
+schema = 2
+name = "llama-4-scout-17b-16e-instruct"
+
+[limit]
+context = 131000
+output = 8192
+
+[cost.text.input]
+price = 0.27
+
+[cost.text.output]
+price = 0.85

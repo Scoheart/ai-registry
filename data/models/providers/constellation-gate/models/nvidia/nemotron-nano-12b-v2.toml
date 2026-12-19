@@ -1,0 +1,19 @@
+schema = 2
+name = "NVIDIA Nemotron Nano 12B v2 VL BF16"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 131072
+output = 8192
+
+[cost.text.input]
+price = 0.2
+
+[cost.text.output]
+price = 0.6
+
+[capabilities.tools]
+supported = true

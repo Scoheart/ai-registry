@@ -1,0 +1,15 @@
+schema = 2
+base_model = "anthropic/claude-sonnet-5"
+
+[limit]
+output = 64000
+
+[cost.text.input]
+price = 0.585006
+
+[cost.text.input.cache]
+read = 0.0585
+write = 0.731258
+
+[cost.text.output]
+price = 2.925031

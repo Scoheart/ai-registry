@@ -1,0 +1,15 @@
+schema = 2
+name = "Qwen3 30B A3B"
+
+[cost.text.input]
+price = 0.114
+
+[cost.text.output]
+price = 0.475
+
+[limit]
+context = 41000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

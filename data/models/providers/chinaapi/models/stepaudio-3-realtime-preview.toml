@@ -1,0 +1,13 @@
+schema = 2
+name = "stepaudio-3-realtime-preview (ChinaAPI)"
+type = "audio"
+
+[modalities]
+input = [ "text", "audio" ]
+output = [ "audio" ]
+
+[cost.text.input]
+price = 0
+
+[cost.text.output]
+price = 0

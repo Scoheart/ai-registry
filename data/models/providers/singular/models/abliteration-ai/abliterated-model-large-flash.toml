@@ -1,0 +1,18 @@
+schema = 2
+name = "Abliterated Large Flash"
+
+[cost.text.input]
+price = 0.95
+
+[cost.text.output]
+price = 1.900001
+
+[limit]
+context = 1048576
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

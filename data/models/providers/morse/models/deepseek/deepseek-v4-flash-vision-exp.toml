@@ -1,0 +1,15 @@
+schema = 2
+base_model = "deepseek/deepseek-v4-flash-vision-exp"
+
+[cost.text.input]
+price = 0.55
+
+[cost.text.input.cache]
+read = 0.0175
+
+[cost.text.output]
+price = 1.65
+
+[limit]
+context = 1048576
+output = 262144

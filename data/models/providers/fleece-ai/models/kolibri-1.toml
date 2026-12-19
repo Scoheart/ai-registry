@@ -1,0 +1,12 @@
+schema = 2
+name = "kolibri-1"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 256000
+
+[capabilities.tools]
+supported = true

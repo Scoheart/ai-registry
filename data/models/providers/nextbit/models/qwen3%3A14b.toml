@@ -1,0 +1,18 @@
+schema = 2
+name = "qwen3:14b"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 40960
+
+[cost.text.input]
+price = 0.17
+
+[cost.text.output]
+price = 0.34
+
+[capabilities.tools]
+supported = true

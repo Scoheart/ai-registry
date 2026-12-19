@@ -1,0 +1,19 @@
+schema = 2
+name = "Ministral 3 3B"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 256000
+output = 8192
+
+[cost.text.input]
+price = 0.1
+
+[cost.text.output]
+price = 0.1
+
+[capabilities.tools]
+supported = true

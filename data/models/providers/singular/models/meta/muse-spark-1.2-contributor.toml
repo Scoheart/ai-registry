@@ -1,0 +1,18 @@
+schema = 2
+name = "Muse Spark 1.2 Contributor"
+
+[cost.text.input]
+price = 0.095
+
+[cost.text.output]
+price = 0.19
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

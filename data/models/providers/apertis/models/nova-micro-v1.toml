@@ -1,0 +1,15 @@
+schema = 2
+name = "Nova Micro 1.0 (Apertis AI)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.105
+
+[cost.text.output]
+price = 0.42
+
+[limit]
+context = 128000

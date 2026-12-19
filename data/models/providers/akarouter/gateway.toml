@@ -1,0 +1,13 @@
+version = 1
+id = "akarouter"
+homepage = "https://aka.ai.id/en"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://router.aka.ai.id/v1"
+auth_required = true
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://router.aka.ai.id"
+auth_required = true

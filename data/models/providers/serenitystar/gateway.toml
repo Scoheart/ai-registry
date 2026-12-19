@@ -1,0 +1,11 @@
+version = 1
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.serenitystar.ai/api/v2/inference"
+auth_required = true
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://api.serenitystar.ai/api/v2/inference"
+auth_required = true

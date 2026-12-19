@@ -1,0 +1,23 @@
+schema = 2
+name = "Qwen3 Coder Next"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 256000
+output = 16000
+
+[cost.text.input]
+price = 0.0225
+
+[cost.text.input.cache]
+read = 0.013125
+write = 0.0225
+
+[cost.text.output]
+price = 0.15
+
+[capabilities.tools]
+supported = true

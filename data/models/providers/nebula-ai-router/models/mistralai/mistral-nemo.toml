@@ -1,0 +1,15 @@
+schema = 2
+name = "Mistral: Mistral Nemo (Nebula AI Router)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.0319
+
+[cost.text.output]
+price = 0.033
+
+[limit]
+context = 131072

@@ -1,0 +1,17 @@
+schema = 2
+name = "Gemini Live 1"
+type = "audio"
+
+[modalities]
+input = [ "text", "image", "audio", "video" ]
+output = [ "text", "audio" ]
+
+[limit]
+context = 131072
+output = 65536
+
+[cost.text.input]
+price = 0.75
+
+[cost.text.output]
+price = 4.5

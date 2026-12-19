@@ -1,0 +1,15 @@
+schema = 2
+name = "hy3 (ChinaAPI)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.132
+
+[cost.text.output]
+price = 0.528
+
+[limit]
+context = 256000

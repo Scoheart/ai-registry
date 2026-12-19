@@ -1,0 +1,7 @@
+schema = 2
+base_model = "moonshotai/kimi-k3"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "moonshotai/kimi-k3 (UomiRouter)"
+
+[limit]
+context = 1000000

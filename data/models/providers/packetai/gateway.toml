@@ -1,0 +1,11 @@
+version = 1
+models_url = "https://api.packet.ai/v1/models"
+id = "packetai"
+api_key_url = "https://dash.packet.ai/"
+icon = "packetai.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.packet.ai/v1"
+auth_required = true
+catalog_pricing = false

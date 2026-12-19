@@ -1,0 +1,12 @@
+schema = 2
+name = "openai/gpt-6.1-terra-pro"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 1050000
+
+[capabilities.reasoning]
+supported = true

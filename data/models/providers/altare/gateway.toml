@@ -1,0 +1,10 @@
+version = 1
+id = "altare"
+icon = "altare.png"
+models_url = "https://inference.altare.global/v1/models"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://inference.altare.global/v1"
+auth_required = true
+catalog_pricing = false

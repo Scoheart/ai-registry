@@ -1,0 +1,25 @@
+schema = 2
+name = "DeepSeek V4 Pro 0813 (Batch)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1048576
+output = 393216
+
+[cost.text.input]
+price = 1.3926
+
+[cost.text.input.cache]
+read = 0.02321
+
+[cost.text.output]
+price = 4.1778
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

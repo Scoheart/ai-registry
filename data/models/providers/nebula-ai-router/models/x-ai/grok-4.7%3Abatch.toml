@@ -1,0 +1,15 @@
+schema = 2
+name = "SpaceXSI: Grok 4.7 (batch)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 1.76
+
+[cost.text.output]
+price = 5.28
+
+[limit]
+context = 500000

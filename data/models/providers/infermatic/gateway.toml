@@ -1,0 +1,15 @@
+version = 1
+id = "infermatic"
+icon = "infermatic.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.totalgpt.ai/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api-dev.totalgpt.ai/v1"
+auth_required = true
+catalog_pricing = false

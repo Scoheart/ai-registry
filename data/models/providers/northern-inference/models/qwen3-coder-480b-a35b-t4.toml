@@ -1,0 +1,23 @@
+schema = 2
+name = "qwen3-coder-480b-a35b-t4"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 262144
+output = 16384
+
+[cost.text.input]
+price = 0.45
+
+[cost.text.input.cache]
+read = 0.45
+write = 0.9
+
+[cost.text.output]
+price = 1.8
+
+[capabilities.tools]
+supported = true

@@ -1,0 +1,15 @@
+schema = 2
+name = "claude-haiku-5.5 (onomeo)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.15
+
+[cost.text.input.cache]
+read = 0.015
+
+[cost.text.output]
+price = 0.75

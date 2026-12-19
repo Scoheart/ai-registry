@@ -1,0 +1,16 @@
+schema = 2
+name = "GPT-6 Cyber"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 20
+
+[cost.text.input.cache]
+read = 2
+write = 25
+
+[cost.text.output]
+price = 100

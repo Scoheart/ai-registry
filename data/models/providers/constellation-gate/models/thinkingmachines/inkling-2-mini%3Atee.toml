@@ -1,0 +1,22 @@
+schema = 2
+name = "Inkling 2 Mini TEE"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 262144
+output = 65536
+
+[cost.text.input]
+price = 0.02651
+
+[cost.text.input.cache]
+read = 0.012539
+
+[cost.text.output]
+price = 0.10615
+
+[capabilities.tools]
+supported = true

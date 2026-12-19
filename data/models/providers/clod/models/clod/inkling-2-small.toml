@@ -1,0 +1,18 @@
+schema = 2
+name = "Inkling 2 Small"
+
+[cost.text.input]
+price = 0.3
+
+[cost.text.input.cache]
+read = 0.03
+
+[cost.text.output]
+price = 1
+
+[limit]
+context = 1048576
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]

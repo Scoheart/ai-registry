@@ -1,0 +1,10 @@
+schema = 2
+base_model = "amazon/nova-pro-v1"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "Amazon: Nova Pro 1.0"
+
+[cost.text.input]
+price = 0.91152
+
+[cost.text.output]
+price = 3.64608

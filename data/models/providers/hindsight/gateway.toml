@@ -1,0 +1,10 @@
+version = 1
+id = "hindsight"
+models_url = "https://inference.hindsight.ai/v1/models"
+homepage = "https://hindsight.ai/models"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://inference.hindsight.ai/v1"
+auth_required = true
+catalog_pricing = false

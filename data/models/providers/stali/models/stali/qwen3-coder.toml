@@ -1,0 +1,13 @@
+schema = 2
+name = "Qwen3 Coder"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 262144
+output = 65536
+
+[capabilities.tools]
+supported = true

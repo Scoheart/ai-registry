@@ -1,0 +1,16 @@
+schema = 2
+name = "perplexity/pplx-decider-flash-v1.2 (Decisions API)"
+type = "decision"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.02
+
+[cost.text.output]
+price = 0
+
+[limit]
+context = 262144

@@ -1,0 +1,10 @@
+schema = 2
+name = "Unlimited-OCR"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 32768
+output = 8192

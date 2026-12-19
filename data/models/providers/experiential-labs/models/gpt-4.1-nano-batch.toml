@@ -1,0 +1,23 @@
+schema = 2
+name = "GPT-4.1 Nano (Batch)"
+
+[modalities]
+input = [ "image", "text", "application/pdf" ]
+output = [ "text" ]
+
+[limit]
+context = 1047576
+output = 32768
+
+[cost.text.input]
+price = 0.05
+
+[cost.text.input.cache]
+read = 0.0125
+write = 0.0625
+
+[cost.text.output]
+price = 0.2
+
+[capabilities.tools]
+supported = true

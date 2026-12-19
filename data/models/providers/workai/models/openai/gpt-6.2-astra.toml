@@ -1,0 +1,7 @@
+schema = 2
+base_model = "openai/gpt-6.2-astra"
+base_model_omit = [ "reasoning", "tool_call", "modalities", "limit.input", "limit.output" ]
+name = "gpt-6.2-astra"
+
+[limit]
+context = 1000000

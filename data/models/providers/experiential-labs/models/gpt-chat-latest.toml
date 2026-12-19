@@ -1,0 +1,13 @@
+schema = 2
+name = "GPT Chat Latest"
+
+[modalities]
+input = [ "text", "image", "application/pdf" ]
+output = [ "text" ]
+
+[limit]
+context = 400000
+output = 128000
+
+[capabilities.tools]
+supported = true

@@ -1,0 +1,16 @@
+schema = 2
+name = "NVIDIA-Nemotron-Nano-9B-v2"
+
+[cost.text.input]
+price = 0.06
+
+[cost.text.output]
+price = 0.27
+
+[limit]
+context = 32768
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

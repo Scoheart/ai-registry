@@ -1,0 +1,15 @@
+schema = 2
+name = "gpt-6-astra (Wokey)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.55
+
+[cost.text.output]
+price = 2.75
+
+[limit]
+context = 1050000

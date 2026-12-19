@@ -1,0 +1,10 @@
+schema = 2
+base_model = "tencent/hy4"
+base_model_omit = [ "reasoning", "tool_call", "limit" ]
+name = "tencent/hy4 (UomiRouter)"
+
+[cost.text.input]
+price = 0.8757
+
+[cost.text.output]
+price = 2.62605

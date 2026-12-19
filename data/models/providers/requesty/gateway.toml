@@ -1,0 +1,15 @@
+version = 1
+_existing_only = true
+api_key_url = "https://app.requesty.ai/api-keys"
+icon = "requesty.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://router.requesty.ai/v1"
+auth_required = true
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://router.requesty.ai/v1"
+auth_required = true
+catalog_pricing = false

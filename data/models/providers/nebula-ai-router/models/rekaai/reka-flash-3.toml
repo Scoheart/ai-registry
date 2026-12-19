@@ -1,0 +1,10 @@
+schema = 2
+base_model = "rekaai/reka-flash-3"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "Reka Flash 3 (Nebula AI Router)"
+
+[cost.text.input]
+price = 0.11
+
+[cost.text.output]
+price = 0.22

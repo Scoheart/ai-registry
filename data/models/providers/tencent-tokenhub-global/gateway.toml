@@ -1,0 +1,22 @@
+version = 1
+id = "tencent-tokenhub-global"
+api_key_url = "https://console.intl.cloud.tencent.com/tokenhub"
+icon = "tencent.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://tokenhub-intl.tencentcloudmaas.com/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://tokenhub-intl.tencentcloudmaas.com/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://tokenhub-intl.tencentcloudmaas.com/v1"
+auth_required = true
+catalog_pricing = false

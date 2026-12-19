@@ -1,0 +1,12 @@
+schema = 2
+name = "Muse Glimmer 30B"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 131000
+
+[capabilities.tools]
+supported = true

@@ -1,0 +1,15 @@
+schema = 2
+name = "Doubao Seed Evolving (reAPI)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.61936
+
+[cost.text.output]
+price = 3.0968
+
+[limit]
+context = 1024000

@@ -1,0 +1,16 @@
+version = 1
+id = "mango-inference"
+api_key_url = "https://inference.mangoboost.io/"
+icon = "mango-inference.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.mangoboost.io/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://api.mangoboost.io/v1"
+auth_required = true
+catalog_pricing = false

@@ -1,0 +1,17 @@
+schema = 2
+name = "PPLX Decider Flash v1.2"
+type = "decision"
+status = "deprecated"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 262144
+
+[cost.text.input]
+price = 0.01
+
+[cost.text.output]
+price = 0

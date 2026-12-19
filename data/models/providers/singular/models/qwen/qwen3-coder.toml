@@ -1,0 +1,18 @@
+schema = 2
+name = "Qwen 3 Coder 480B"
+
+[cost.text.input]
+price = 0.285
+
+[cost.text.output]
+price = 0.95
+
+[limit]
+context = 262000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

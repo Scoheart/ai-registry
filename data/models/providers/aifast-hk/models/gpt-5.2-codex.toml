@@ -1,0 +1,15 @@
+schema = 2
+name = "gpt-5.2-codex"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 1.75
+
+[cost.text.input.cache]
+read = 0.175
+
+[cost.text.output]
+price = 14

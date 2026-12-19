@@ -1,0 +1,15 @@
+schema = 2
+name = "Claude Fable 5.2"
+
+[limit]
+context = 1000000
+output = 128000
+
+[cost.text.input]
+price = 4.48
+
+[cost.text.input.cache]
+read = 0.112
+
+[cost.text.output]
+price = 22.4

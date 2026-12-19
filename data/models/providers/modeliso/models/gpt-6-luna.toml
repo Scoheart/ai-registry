@@ -1,0 +1,12 @@
+schema = 2
+name = "gpt-6-luna (ModelISO)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.01
+
+[cost.text.output]
+price = 0.1

@@ -1,0 +1,10 @@
+version = 1
+id = "ollama"
+api_key_url = "https://docs.ollama.com/api/openai-compatibility"
+icon = "ollama.png"
+
+[[connections]]
+protocol = "openai-compatible"
+auth_required = false
+catalog_pricing = false
+_clear = [ "base_url" ]

@@ -1,0 +1,10 @@
+schema = 2
+base_model = "moonshotai/kimi-k2.8-preview"
+base_model_omit = [ "reasoning", "tool_call", "limit" ]
+name = "moonshotai/kimi-k2.8-preview (FreshToken)"
+
+[cost.text.input]
+price = 0.9682
+
+[cost.text.output]
+price = 4.0221

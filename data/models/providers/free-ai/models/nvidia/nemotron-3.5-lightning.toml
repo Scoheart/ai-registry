@@ -1,0 +1,7 @@
+schema = 2
+base_model = "nvidia/nemotron-3.5-lightning"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "NVIDIA: Nemotron 3.5 Lightning"
+
+[limit]
+context = 1048576

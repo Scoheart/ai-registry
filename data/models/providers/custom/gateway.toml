@@ -1,0 +1,10 @@
+version = 1
+id = "custom"
+
+[[connections]]
+protocol = "openai-responses"
+auth_required = true
+catalog_pricing = false
+_clear = [ "base_url" ]
+
+[models]

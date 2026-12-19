@@ -1,0 +1,18 @@
+schema = 2
+name = "MiMo V2.6 Flash"
+
+[cost.text.input]
+price = 0.15
+
+[cost.text.input.cache]
+read = 0.03
+
+[cost.text.output]
+price = 0.34
+
+[limit]
+context = 1024000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

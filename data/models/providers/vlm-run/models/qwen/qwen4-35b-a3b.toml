@@ -1,0 +1,12 @@
+schema = 2
+name = "Qwen4 35B A3B"
+
+[limit]
+context = 262144
+output = 32000
+
+[cost.text.input]
+price = 0.15
+
+[cost.text.output]
+price = 1.1

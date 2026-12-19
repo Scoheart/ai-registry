@@ -1,0 +1,15 @@
+schema = 2
+name = "mistral-small-2603 (onomeo)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.22
+
+[cost.text.input.cache]
+read = 0.22
+
+[cost.text.output]
+price = 0.9

@@ -1,0 +1,12 @@
+schema = 2
+name = "glm-5.4"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+
+[capabilities.tools]
+supported = true

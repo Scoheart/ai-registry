@@ -1,0 +1,10 @@
+version = 1
+id = "nabh-cloud"
+api_key_url = "https://app.nabh.cloud/api-keys"
+homepage = "https://nabh.cloud/"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.nabh.cloud/v1"
+auth_required = true
+catalog_pricing = false

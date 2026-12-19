@@ -1,0 +1,16 @@
+version = 1
+id = "antdigital-dtmaas"
+api_key_url = "https://maas.antdigital.com/"
+icon = "antdigital-dtmaas.ico"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://maas-api.antdigital.com/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://maas-api.antdigital.com/v1"
+auth_required = true
+catalog_pricing = false

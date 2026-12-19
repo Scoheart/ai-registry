@@ -1,0 +1,19 @@
+schema = 2
+name = "DeepSeek V4 Pro"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+output = 65536
+
+[cost.text.input]
+price = 0.5
+
+[cost.text.output]
+price = 1
+
+[capabilities.reasoning]
+supported = true

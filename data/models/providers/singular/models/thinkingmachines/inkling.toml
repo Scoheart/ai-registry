@@ -1,0 +1,12 @@
+schema = 2
+base_model = "thinkingmachines/inkling"
+base_model_omit = [ "reasoning", "limit.output" ]
+
+[cost.text.input]
+price = 0.95
+
+[cost.text.output]
+price = 3.847502
+
+[limit]
+context = 1040000

@@ -1,0 +1,22 @@
+schema = 2
+name = "Command R+ (08-2024)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 128000
+output = 4000
+
+[cost.text.input]
+price = 2.6375
+
+[cost.text.input.cache]
+read = 2.6375
+
+[cost.text.output]
+price = 10.55
+
+[capabilities.tools]
+supported = true

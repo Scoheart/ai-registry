@@ -1,0 +1,15 @@
+schema = 2
+base_model = "reflection/beam-1.0-501b-a23b"
+
+[limit]
+output = 524288
+
+[cost.text.input]
+price = 0.345
+
+[cost.text.input.cache]
+read = 0.0345
+write = 0.345
+
+[cost.text.output]
+price = 1.035

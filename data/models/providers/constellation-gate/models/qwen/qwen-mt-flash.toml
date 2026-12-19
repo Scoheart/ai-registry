@@ -1,0 +1,19 @@
+schema = 2
+name = "Qwen-MT Flash"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 16384
+output = 8192
+
+[cost.text.input]
+price = 0.16
+
+[cost.text.input.cache]
+read = 0.032
+
+[cost.text.output]
+price = 0.49

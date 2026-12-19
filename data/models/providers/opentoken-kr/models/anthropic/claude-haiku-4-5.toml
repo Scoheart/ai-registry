@@ -1,0 +1,11 @@
+schema = 2
+base_model = "anthropic/claude-haiku-4-5"
+base_model_omit = [ "reasoning", "tool_call", "limit" ]
+name = "claude-haiku-4-5"
+type = "chat"
+
+[cost.text.input]
+price = 1
+
+[cost.text.output]
+price = 5

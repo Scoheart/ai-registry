@@ -1,0 +1,22 @@
+schema = 2
+name = "Muse Spark 1.2"
+
+[limit]
+context = 1048576
+output = 524288
+
+[cost.text.input]
+price = 0.65997
+
+[cost.text.input.cache]
+read = 0.079196
+write = 0.65997
+
+[cost.text.output]
+price = 2.243899
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

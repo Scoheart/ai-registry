@@ -1,0 +1,16 @@
+schema = 2
+name = "Perplexity: Embed V2 Context 9B (Nebula AI Router)"
+type = "embedding"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.132
+
+[cost.text.output]
+price = 0
+
+[limit]
+context = 32000

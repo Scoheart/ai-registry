@@ -1,0 +1,16 @@
+schema = 2
+name = "grok-4.7"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 2
+
+[cost.text.input.cache]
+read = 0.5
+write = 2.5
+
+[cost.text.output]
+price = 6

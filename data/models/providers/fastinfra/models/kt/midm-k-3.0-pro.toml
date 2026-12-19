@@ -1,0 +1,25 @@
+schema = 2
+name = "KT: Mi:dm K 3.0 Pro"
+
+[cost.text.input]
+price = 0.22
+
+[cost.text.input.cache]
+read = 0.04
+
+[cost.text.output]
+price = 0.86
+
+[limit]
+context = 261795
+output = 235615
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.reasoning]
+supported = true
+
+[capabilities.tools]
+supported = true

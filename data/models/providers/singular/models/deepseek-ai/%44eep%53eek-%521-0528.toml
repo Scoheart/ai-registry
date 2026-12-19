@@ -1,0 +1,18 @@
+schema = 2
+name = "DeepSeek R1 0528"
+
+[cost.text.input]
+price = 0.475
+
+[cost.text.output]
+price = 2.042501
+
+[limit]
+context = 163840
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

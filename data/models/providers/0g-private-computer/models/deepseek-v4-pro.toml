@@ -1,0 +1,13 @@
+schema = 2
+name = "DeepSeek-V4-Pro"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1441792
+output = 393216
+
+[capabilities.tools]
+supported = true

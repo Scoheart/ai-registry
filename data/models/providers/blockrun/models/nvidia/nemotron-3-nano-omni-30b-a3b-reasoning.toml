@@ -1,0 +1,6 @@
+schema = 2
+base_model = "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+base_model_omit = [ "tool_call", "modalities" ]
+
+[limit]
+output = 16384

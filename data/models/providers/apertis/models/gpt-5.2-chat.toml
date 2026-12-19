@@ -1,0 +1,15 @@
+schema = 2
+name = "GPT-5.2 Chat (Apertis AI)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 1
+
+[cost.text.output]
+price = 8
+
+[limit]
+context = 128000

@@ -1,0 +1,15 @@
+schema = 2
+name = "Kimi K3.1 Pro (Moyra)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1048576
+
+[cost.text.input]
+price = 0.51
+
+[cost.text.output]
+price = 2.55

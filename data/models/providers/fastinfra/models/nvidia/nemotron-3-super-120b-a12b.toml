@@ -1,0 +1,12 @@
+schema = 2
+base_model = "nvidia/nemotron-3-super-120b-a12b"
+name = "NVIDIA: Nemotron 3 Super"
+
+[cost.text.input]
+price = 0.08
+
+[cost.text.output]
+price = 0.43
+
+[limit]
+output = 16384

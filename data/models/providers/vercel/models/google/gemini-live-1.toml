@@ -1,0 +1,15 @@
+schema = 2
+name = "Gemini Live 1 (Vercel AI Gateway)"
+
+[modalities]
+input = [ "text", "audio", "video" ]
+output = [ "audio", "text" ]
+
+[cost.text.input]
+price = 0.75
+
+[cost.text.input.cache]
+read = 0.04
+
+[cost.text.output]
+price = 4.5

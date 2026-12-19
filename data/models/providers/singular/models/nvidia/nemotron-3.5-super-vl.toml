@@ -1,0 +1,18 @@
+schema = 2
+name = "Nvidia Nemotron 3.5 Super VL"
+
+[cost.text.input]
+price = 0.1425
+
+[cost.text.output]
+price = 0.475
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

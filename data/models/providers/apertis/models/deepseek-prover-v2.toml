@@ -1,0 +1,15 @@
+schema = 2
+name = "DeepSeek Prover V2 (Apertis AI)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.7
+
+[cost.text.output]
+price = 2
+
+[limit]
+context = 131000

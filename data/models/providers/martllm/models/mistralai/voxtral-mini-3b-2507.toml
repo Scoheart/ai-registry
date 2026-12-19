@@ -1,0 +1,20 @@
+schema = 2
+name = "Voxtral Mini 3B 2507"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 32000
+output = 4096
+
+[cost.text.input]
+price = 0.004
+
+[cost.text.input.cache]
+read = 0.0006
+write = 0.004
+
+[cost.text.output]
+price = 0.004

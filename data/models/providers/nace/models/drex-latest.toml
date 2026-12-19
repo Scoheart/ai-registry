@@ -1,0 +1,13 @@
+schema = 2
+name = "Drex Latest"
+type = "decision"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.04
+
+[cost.text.output]
+price = 0

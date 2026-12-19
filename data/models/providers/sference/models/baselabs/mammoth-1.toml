@@ -1,0 +1,16 @@
+schema = 2
+name = "Mammoth 1 27B"
+type = "decision"
+
+[limit]
+context = 16384
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.1
+
+[cost.text.output]
+price = 0

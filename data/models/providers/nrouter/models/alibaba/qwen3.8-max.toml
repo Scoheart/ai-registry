@@ -1,0 +1,10 @@
+schema = 2
+base_model = "alibaba/qwen3.8-max"
+base_model_omit = [ "reasoning", "tool_call", "limit" ]
+name = "Qwen3.8 Max (nRouter)"
+
+[cost.text.input]
+price = 2
+
+[cost.text.output]
+price = 6

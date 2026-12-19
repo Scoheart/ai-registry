@@ -1,0 +1,22 @@
+version = 1
+id = "ppq"
+api_key_url = "https://ppq.ai/api-docs"
+icon = "ppq.png"
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://api.ppq.ai/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.ppq.ai/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://api.ppq.ai/v1"
+auth_required = true
+catalog_pricing = false

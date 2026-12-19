@@ -1,0 +1,15 @@
+schema = 2
+name = "z-ai/glm-5.4 (OceanToken)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 1.12
+
+[cost.text.output]
+price = 3.52
+
+[limit]
+context = 1050000

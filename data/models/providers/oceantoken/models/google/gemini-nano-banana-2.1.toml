@@ -1,0 +1,8 @@
+schema = 2
+base_model = "google/gemini-nano-banana-2.1"
+base_model_omit = [ "reasoning", "tool_call", "limit" ]
+name = "gemini-nano-banana-2.1 (OceanToken)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "image" ]

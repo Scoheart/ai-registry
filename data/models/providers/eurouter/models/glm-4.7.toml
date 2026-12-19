@@ -1,0 +1,15 @@
+schema = 2
+name = "GLM 4.7"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 202752
+
+[cost.text.input]
+price = 0.72
+
+[cost.text.output]
+price = 2.64

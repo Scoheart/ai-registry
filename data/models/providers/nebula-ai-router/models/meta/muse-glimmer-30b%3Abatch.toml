@@ -1,0 +1,15 @@
+schema = 2
+name = "Meta: Muse Glimmer 30B (batch)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.264
+
+[cost.text.output]
+price = 1.056
+
+[limit]
+context = 131072

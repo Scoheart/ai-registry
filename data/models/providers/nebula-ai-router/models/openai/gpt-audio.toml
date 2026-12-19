@@ -1,0 +1,16 @@
+schema = 2
+name = "OpenAI: GPT Audio (Nebula AI Router)"
+type = "audio"
+
+[modalities]
+input = [ "text", "audio" ]
+output = [ "text", "audio" ]
+
+[cost.text.input]
+price = 2.75
+
+[cost.text.output]
+price = 11
+
+[limit]
+context = 128000

@@ -1,0 +1,15 @@
+schema = 2
+name = "GLM-5.3"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 1.68
+
+[cost.text.output]
+price = 5.28
+
+[capabilities.tools]
+supported = true

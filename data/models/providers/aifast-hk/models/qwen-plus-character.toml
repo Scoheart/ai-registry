@@ -1,0 +1,15 @@
+schema = 2
+name = "qwen-plus-character"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 32768
+
+[cost.text.input]
+price = 0.5
+
+[cost.text.output]
+price = 1.4

@@ -1,0 +1,13 @@
+schema = 2
+name = "GPT 6.3 Astra"
+
+[modalities]
+input = [ "text", "image", "audio" ]
+output = [ "text" ]
+
+[limit]
+context = 1050000
+output = 128000
+
+[capabilities.tools]
+supported = true

@@ -1,0 +1,15 @@
+schema = 2
+name = "Gemini 3.5 Flash (Apertis AI)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 1.5
+
+[cost.text.output]
+price = 9
+
+[limit]
+context = 1000000

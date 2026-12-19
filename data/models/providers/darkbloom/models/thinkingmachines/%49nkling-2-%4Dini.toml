@@ -1,0 +1,15 @@
+schema = 2
+name = "thinkingmachines/Inkling-2-Mini"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.02475
+
+[cost.text.input.cache]
+read = 0.01176
+
+[cost.text.output]
+price = 0.099

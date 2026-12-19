@@ -1,0 +1,10 @@
+schema = 2
+base_model = "amazon/nova-2-lite-v1"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "Amazon: Nova 2 Lite"
+
+[cost.text.input]
+price = 0.376002
+
+[cost.text.output]
+price = 3.13335

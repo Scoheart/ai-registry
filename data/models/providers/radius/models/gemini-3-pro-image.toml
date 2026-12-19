@@ -1,0 +1,13 @@
+schema = 2
+name = "gemini-3-pro-image (Radius)"
+type = "image"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "image" ]
+
+[cost.text.input]
+price = 2
+
+[cost.text.output]
+price = 120

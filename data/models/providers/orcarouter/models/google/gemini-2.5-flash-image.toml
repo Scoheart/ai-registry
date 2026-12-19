@@ -1,0 +1,15 @@
+schema = 2
+name = "Google: Nano Banana (Gemini 2.5 Flash Image)"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image", "text" ]
+
+[limit]
+context = 32768
+
+[cost.text.input]
+price = 0.3
+
+[cost.text.output]
+price = 30

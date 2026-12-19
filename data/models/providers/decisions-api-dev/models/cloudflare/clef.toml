@@ -1,0 +1,13 @@
+schema = 2
+name = "cloudflare/clef (Decisions API)"
+type = "decision"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.35
+
+[cost.text.output]
+price = 0

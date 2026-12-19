@@ -1,0 +1,7 @@
+schema = 2
+base_model = "openai/gpt-5.6-luna"
+base_model_omit = [ "tool_call", "limit.input", "limit.output" ]
+name = "openai/gpt-5.6-luna"
+
+[limit]
+context = 1000000

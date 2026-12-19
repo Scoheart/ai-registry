@@ -1,0 +1,9 @@
+schema = 2
+base_model = "thinkingmachines/inkling-2-mini"
+base_model_omit = [ "reasoning", "limit" ]
+
+[cost.text.input]
+price = 0.15
+
+[cost.text.output]
+price = 0.6

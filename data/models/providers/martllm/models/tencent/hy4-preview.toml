@@ -1,0 +1,15 @@
+schema = 2
+base_model = "tencent/hy4-preview"
+base_model_omit = [ "limit.input" ]
+
+[limit]
+output = 64000
+
+[cost.text.input]
+price = 1.02165
+
+[cost.text.input.cache]
+read = 0.05145
+
+[cost.text.output]
+price = 3.063725

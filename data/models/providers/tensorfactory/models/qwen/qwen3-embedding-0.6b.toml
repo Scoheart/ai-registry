@@ -1,0 +1,13 @@
+schema = 2
+name = "Qwen3 Embedding 0.6B"
+type = "embedding"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.0125
+
+[cost.text.output]
+price = 0

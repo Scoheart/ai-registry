@@ -1,0 +1,15 @@
+schema = 2
+name = "Meta: Llama Guard 4 12B (Nebula AI Router)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.198
+
+[cost.text.output]
+price = 0.198
+
+[limit]
+context = 163840

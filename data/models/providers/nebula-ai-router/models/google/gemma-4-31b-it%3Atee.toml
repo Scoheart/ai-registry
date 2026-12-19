@@ -1,0 +1,15 @@
+schema = 2
+name = "Google: Gemma 4 31B (TEE)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.1056
+
+[cost.text.output]
+price = 0.3256
+
+[limit]
+context = 131072

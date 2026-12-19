@@ -1,0 +1,15 @@
+schema = 2
+base_model = "openai/gpt-oss-safeguard-20b"
+name = "OpenAI: gpt-oss-safeguard-20b"
+
+[cost.text.input]
+price = 0.17
+
+[cost.text.input.cache]
+read = 0.09
+
+[cost.text.output]
+price = 0.36
+
+[limit]
+output = 65536

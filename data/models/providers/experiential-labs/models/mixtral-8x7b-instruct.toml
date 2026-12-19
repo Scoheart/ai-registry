@@ -1,0 +1,16 @@
+schema = 2
+name = "Mixtral 8x7b Instruct"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 32768
+output = 32768
+
+[cost.text.input]
+price = 0.45
+
+[cost.text.output]
+price = 0.7

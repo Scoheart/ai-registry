@@ -1,0 +1,18 @@
+schema = 2
+name = "Alibaba:Qwen3.8-Omni-Flash"
+
+[modalities]
+input = [ "text", "image", "audio", "video" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+
+[cost.text.input]
+price = 0.15
+
+[cost.text.input.cache]
+read = 0.016
+
+[cost.text.output]
+price = 0.47

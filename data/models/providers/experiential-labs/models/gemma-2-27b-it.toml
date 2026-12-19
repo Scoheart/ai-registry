@@ -1,0 +1,19 @@
+schema = 2
+name = "Gemma 2 27B IT"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 8192
+output = 2048
+
+[cost.text.input]
+price = 0.68575
+
+[cost.text.input.cache]
+read = 0.68575
+
+[cost.text.output]
+price = 0.68575

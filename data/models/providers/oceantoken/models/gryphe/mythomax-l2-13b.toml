@@ -1,0 +1,13 @@
+schema = 2
+base_model = "gryphe/mythomax-l2-13b"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "mythomax-l2-13b (OceanToken)"
+
+[cost.text.input]
+price = 0.08
+
+[cost.text.output]
+price = 0.11
+
+[limit]
+context = 4000

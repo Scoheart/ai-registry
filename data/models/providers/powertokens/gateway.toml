@@ -1,0 +1,22 @@
+version = 1
+id = "powertokens"
+api_key_url = "https://powertokens.ai/api-keys"
+icon = "powertokens.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.powertokens.ai/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://api.powertokens.ai/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://api.powertokens.ai/v1"
+auth_required = true
+catalog_pricing = false

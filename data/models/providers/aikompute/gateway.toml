@@ -1,0 +1,15 @@
+version = 1
+homepage = "https://api.aikompute.com/"
+id = "aikompute"
+
+[[connections]]
+auth_required = true
+base_url = "https://api.aikompute.com/v1"
+catalog_pricing = false
+protocol = "openai-compatible"
+
+[[connections]]
+auth_required = true
+base_url = "https://api.aikompute.com"
+catalog_pricing = false
+protocol = "anthropic"

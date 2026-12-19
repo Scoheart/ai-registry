@@ -1,0 +1,12 @@
+schema = 2
+name = "Claude Haiku 5.5 (Radius)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.1
+
+[cost.text.output]
+price = 0.5

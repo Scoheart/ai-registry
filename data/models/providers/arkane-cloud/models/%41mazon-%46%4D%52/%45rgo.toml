@@ -1,0 +1,18 @@
+schema = 2
+name = "Ergo (Arkane Cloud)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1048576
+
+[cost.text.input]
+price = 1
+
+[cost.text.input.cache]
+read = 0.03
+
+[cost.text.output]
+price = 3

@@ -1,0 +1,22 @@
+schema = 2
+name = "Aion 3.5"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 262144
+output = 32768
+
+[cost.text.input]
+price = 3.3
+
+[cost.text.input.cache]
+read = 0.825
+
+[cost.text.output]
+price = 6.6
+
+[capabilities.tools]
+supported = true

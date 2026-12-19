@@ -1,0 +1,18 @@
+schema = 2
+name = "Qwen3.8 27B Uncensored (Vynaris)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 1
+
+[cost.text.output]
+price = 7
+
+[limit]
+context = 131072
+
+[capabilities.tools]
+supported = true

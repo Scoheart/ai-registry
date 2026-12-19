@@ -1,0 +1,10 @@
+schema = 2
+base_model = "google/gemma-3-12b-it"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "Google: Gemma 3 12B (Nebula AI Router)"
+
+[cost.text.input]
+price = 0.055
+
+[cost.text.output]
+price = 0.165

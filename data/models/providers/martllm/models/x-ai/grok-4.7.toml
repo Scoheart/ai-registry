@@ -1,0 +1,22 @@
+schema = 2
+name = "Grok 4.7"
+
+[limit]
+context = 500000
+output = 250000
+
+[cost.text.input]
+price = 0.374994
+
+[cost.text.input.cache]
+read = 0.093749
+write = 0.425618
+
+[cost.text.output]
+price = 1.124981
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

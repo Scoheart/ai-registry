@@ -1,0 +1,22 @@
+version = 1
+_existing_only = true
+api_key_url = "https://platform.sensenova.cn/console/keys"
+icon = "sensenova.png"
+search_names = [ "SenseNova Token Plan (商汤日日新)" ]
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://token.sensenova.cn/v1"
+auth_required = true
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://token.sensenova.cn/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://token.sensenova.cn/v1"
+auth_required = true
+catalog_pricing = false

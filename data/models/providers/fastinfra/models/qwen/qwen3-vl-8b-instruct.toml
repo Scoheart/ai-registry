@@ -1,0 +1,19 @@
+schema = 2
+name = "Qwen: Qwen3 VL 8B Instruct"
+
+[cost.text.input]
+price = 0.19
+
+[cost.text.output]
+price = 0.73
+
+[limit]
+context = 262144
+output = 235929
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

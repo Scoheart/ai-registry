@@ -1,0 +1,10 @@
+version = 1
+models_url = "https://api.llm7.io/v1/models"
+id = "llm7"
+icon = "llm7.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.llm7.io/v1"
+auth_required = true
+catalog_pricing = false

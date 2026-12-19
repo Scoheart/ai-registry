@@ -1,0 +1,11 @@
+schema = 2
+base_model = "deepseek/deepseek-v3.2"
+base_model_omit = [ "reasoning", "tool_call", "limit" ]
+name = "deepseek-v3.2"
+type = "chat"
+
+[cost.text.input]
+price = 0.28
+
+[cost.text.output]
+price = 0.42

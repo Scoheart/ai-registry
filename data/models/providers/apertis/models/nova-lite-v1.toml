@@ -1,0 +1,15 @@
+schema = 2
+name = "Nova Lite 1.0 (Apertis AI)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.18
+
+[cost.text.output]
+price = 0.72
+
+[limit]
+context = 300000

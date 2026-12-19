@@ -1,0 +1,19 @@
+schema = 2
+name = "deepseek-pro-latest"
+
+[cost.text.input]
+price = 0.59
+
+[cost.text.input.cache]
+read = 0.32
+
+[cost.text.output]
+price = 2.16
+
+[limit]
+context = 32768
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

@@ -1,0 +1,10 @@
+schema = 2
+name = "gemini-4-live"
+
+[modalities]
+input = [ "text", "image", "audio", "video" ]
+output = [ "text", "audio" ]
+
+[limit]
+context = 128000
+output = 64000

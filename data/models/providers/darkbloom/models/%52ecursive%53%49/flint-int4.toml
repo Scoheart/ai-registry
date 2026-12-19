@@ -1,0 +1,15 @@
+schema = 2
+name = "RecursiveSI/flint-int4"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.05
+
+[cost.text.input.cache]
+read = 0.025
+
+[cost.text.output]
+price = 0.4

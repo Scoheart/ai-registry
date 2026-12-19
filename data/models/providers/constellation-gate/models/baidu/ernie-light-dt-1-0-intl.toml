@@ -1,0 +1,22 @@
+schema = 2
+name = "ERNIE-Light-DT-1.0"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1024000
+output = 131072
+
+[cost.text.input]
+price = 1.243
+
+[cost.text.input.cache]
+read = 0.1243
+
+[cost.text.output]
+price = 4.334
+
+[capabilities.tools]
+supported = true

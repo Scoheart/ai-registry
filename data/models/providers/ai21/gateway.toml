@@ -1,0 +1,10 @@
+version = 1
+id = "ai21"
+api_key_url = "https://studio.ai21.com/"
+icon = "ai21.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.ai21.com/studio/v1"
+auth_required = true
+catalog_pricing = false

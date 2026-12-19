@@ -1,0 +1,18 @@
+schema = 2
+name = "qwen3.7-max"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+
+[cost.text.input]
+price = 2
+
+[cost.text.input.cache]
+read = 0.4
+
+[cost.text.output]
+price = 6

@@ -1,0 +1,19 @@
+schema = 2
+name = "Claude Opus 4.7"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 200000
+output = 32000
+
+[cost.text.input]
+price = 4.75
+
+[cost.text.output]
+price = 23.75
+
+[capabilities.reasoning]
+supported = true

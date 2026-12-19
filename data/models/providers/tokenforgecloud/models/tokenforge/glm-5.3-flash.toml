@@ -1,0 +1,15 @@
+schema = 2
+name = "tokenforge/glm-5.3-flash (Token Forge Cloud)"
+
+[modalities]
+input = [ "text", "image", "video" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.105
+
+[cost.text.output]
+price = 0.35
+
+[limit]
+context = 1000000

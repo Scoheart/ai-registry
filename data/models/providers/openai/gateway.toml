@@ -1,0 +1,14 @@
+version = 1
+_existing_only = true
+api_key_url = "https://platform.openai.com/api-keys"
+icon = "openai.svg"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.openai.com/v1"
+auth_required = true
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://api.openai.com/v1"
+auth_required = true

@@ -1,0 +1,13 @@
+schema = 2
+name = "ERNIE-5.5-Flash-Preview"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+output = 1000000
+
+[capabilities.reasoning]
+supported = true

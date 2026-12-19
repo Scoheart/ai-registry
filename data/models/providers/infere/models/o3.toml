@@ -1,0 +1,12 @@
+schema = 2
+name = "o3 (Infere)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 2
+
+[cost.text.output]
+price = 8

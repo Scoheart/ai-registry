@@ -1,0 +1,23 @@
+schema = 2
+name = "NVIDIA Nemotron 3 Super 120B"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 256000
+output = 32000
+
+[cost.text.input]
+price = 0.000938
+
+[cost.text.input.cache]
+read = 0.000141
+write = 0.000938
+
+[cost.text.output]
+price = 0.005
+
+[capabilities.tools]
+supported = true

@@ -1,0 +1,43 @@
+schema = 2
+name = "GPT-6.2 Astra"
+
+[limit]
+context = 1050000
+input = 922000
+output = 128000
+
+[cost.text.input]
+price = 8.8
+
+[cost.text.input.cache]
+read = 0.44
+write = 11
+
+[[cost.text.input.overrides]]
+price = 17.6
+
+[cost.text.input.overrides.when.context]
+gt = 272000
+
+[cost.text.input.overrides.cache]
+read = 0.88
+write = 22
+
+[cost.text.output]
+price = 44
+
+[[cost.text.output.overrides]]
+price = 66
+
+[cost.text.output.overrides.when.context]
+gt = 272000
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

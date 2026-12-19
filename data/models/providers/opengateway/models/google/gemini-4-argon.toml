@@ -1,0 +1,14 @@
+schema = 2
+base_model = "google/gemini-4-argon"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+status = "deprecated"
+name = "gemini-4-argon"
+
+[cost.text.input]
+price = 4
+
+[cost.text.input.cache]
+read = 0.2
+
+[cost.text.output]
+price = 20

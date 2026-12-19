@@ -1,0 +1,6 @@
+schema = 2
+name = "Upload Document (POST /v1/document/upload/{parser_id})"
+
+[modalities]
+input = [ "image", "application/pdf" ]
+output = [ "text" ]

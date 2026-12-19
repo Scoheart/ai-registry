@@ -1,0 +1,18 @@
+schema = 2
+name = "alia-salamandra:40b"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 65536
+
+[cost.text.input]
+price = 0.3
+
+[cost.text.output]
+price = 0.6
+
+[capabilities.tools]
+supported = true

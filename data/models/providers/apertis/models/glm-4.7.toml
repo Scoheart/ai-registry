@@ -1,0 +1,15 @@
+schema = 2
+name = "GLM 4.7 (Apertis AI)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.3
+
+[cost.text.output]
+price = 1.25
+
+[limit]
+context = 203000

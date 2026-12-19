@@ -1,0 +1,13 @@
+schema = 2
+base_model = "nvidia/nemotron-3.5-lightning"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "NVIDIA: Nemotron 3.5 Lightning (Nebula AI Router)"
+
+[cost.text.input]
+price = 0.033
+
+[cost.text.output]
+price = 0.165
+
+[limit]
+context = 1048576

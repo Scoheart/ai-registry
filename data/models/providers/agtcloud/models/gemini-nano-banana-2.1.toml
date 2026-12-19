@@ -1,0 +1,15 @@
+schema = 2
+name = "gemini-nano-banana-2.1"
+
+[modalities]
+input = [ "text", "image", "application/pdf", "video" ]
+output = [ "text", "image" ]
+
+[limit]
+output = 32768
+
+[cost.text.input]
+price = 1.5
+
+[cost.text.output]
+price = 7.5

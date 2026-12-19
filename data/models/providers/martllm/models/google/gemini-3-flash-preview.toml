@@ -1,0 +1,15 @@
+schema = 2
+base_model = "google/gemini-3-flash-preview"
+
+[limit]
+context = 256000
+
+[cost.text.input]
+price = 0.01075
+
+[cost.text.input.cache]
+read = 0.001075
+write = 0.001791
+
+[cost.text.output]
+price = 0.0645

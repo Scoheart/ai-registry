@@ -1,0 +1,16 @@
+schema = 2
+name = "Qwen2.5-7B-Instruct-Turbo"
+
+[cost.text.input]
+price = 0.32
+
+[cost.text.output]
+price = 0.32
+
+[limit]
+context = 32768
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

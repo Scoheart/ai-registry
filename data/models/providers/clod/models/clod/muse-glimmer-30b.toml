@@ -1,0 +1,18 @@
+schema = 2
+name = "Muse Glimmer 30B"
+
+[cost.text.input]
+price = 0.35
+
+[cost.text.input.cache]
+read = 0.04
+
+[cost.text.output]
+price = 1.5
+
+[limit]
+context = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

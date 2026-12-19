@@ -1,0 +1,13 @@
+schema = 2
+name = "text-embedding-3-large (turbopuffer)"
+type = "embedding"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.13
+
+[cost.text.output]
+price = 0

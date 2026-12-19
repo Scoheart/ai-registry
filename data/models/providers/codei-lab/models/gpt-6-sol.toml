@@ -1,0 +1,15 @@
+schema = 2
+name = "GPT-6 Sol (CodeI Lab)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1050000
+
+[cost.text.input]
+price = 2
+
+[cost.text.output]
+price = 10

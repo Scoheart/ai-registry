@@ -1,0 +1,23 @@
+schema = 2
+name = "Magistral Small 2509"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 128000
+output = 40000
+
+[cost.text.input]
+price = 0.00625
+
+[cost.text.input.cache]
+read = 0.000938
+write = 0.00625
+
+[cost.text.output]
+price = 0.01875
+
+[capabilities.tools]
+supported = true

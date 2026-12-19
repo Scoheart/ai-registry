@@ -1,0 +1,19 @@
+schema = 2
+name = "gemma-4-31b-heretic"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 131072
+output = 65536
+
+[cost.text.input]
+price = 0.16
+
+[cost.text.input.cache]
+read = 0.025
+
+[cost.text.output]
+price = 0.49

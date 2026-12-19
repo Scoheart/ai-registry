@@ -1,0 +1,15 @@
+schema = 2
+name = "Codestral 2508 (Apertis AI)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.45
+
+[cost.text.output]
+price = 1.35
+
+[limit]
+context = 256000

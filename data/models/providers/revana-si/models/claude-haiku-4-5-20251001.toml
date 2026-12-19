@@ -1,0 +1,15 @@
+schema = 2
+name = "Claude Haiku 4.5"
+
+[limit]
+context = 128000
+output = 16000
+
+[cost.text.input]
+price = 1.44
+
+[cost.text.input.cache]
+read = 0.144
+
+[cost.text.output]
+price = 7.2

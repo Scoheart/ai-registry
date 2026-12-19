@@ -1,0 +1,16 @@
+schema = 2
+name = "Hy-MT2-1.8B"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 8192
+output = 4096
+
+[cost.text.input]
+price = 0.0484
+
+[cost.text.output]
+price = 0.1947

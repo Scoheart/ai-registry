@@ -1,0 +1,21 @@
+schema = 2
+name = "DeepSeek R1"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 164000
+
+[cost.text.input]
+price = 0.66
+
+[cost.text.input.cache]
+read = 0.165
+
+[cost.text.output]
+price = 2.6
+
+[capabilities.tools]
+supported = true

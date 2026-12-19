@@ -1,0 +1,10 @@
+version = 1
+_existing_only = true
+api_key_url = "https://cloud.cerebras.ai/"
+icon = "cerebras.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.cerebras.ai/v1"
+auth_required = true
+catalog_pricing = false

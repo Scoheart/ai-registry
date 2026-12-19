@@ -1,0 +1,13 @@
+schema = 2
+base_model = "openai/gpt-6.2-sol"
+base_model_omit = [ "limit.input" ]
+
+[cost.text.input]
+price = 0.004899
+
+[cost.text.input.cache]
+read = 0.000245
+write = 0.006124
+
+[cost.text.output]
+price = 0.024494

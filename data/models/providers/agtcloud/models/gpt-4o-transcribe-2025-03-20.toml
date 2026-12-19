@@ -1,0 +1,16 @@
+schema = 2
+name = "gpt-4o-transcribe-2025-03-20"
+type = "transcription"
+
+[limit]
+context = 16000
+output = 2000
+
+[cost.text.input]
+price = 2.5
+
+[cost.text.output]
+price = 10
+
+[capabilities.tools]
+supported = true

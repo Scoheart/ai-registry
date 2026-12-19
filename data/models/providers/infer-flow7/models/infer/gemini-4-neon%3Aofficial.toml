@@ -1,0 +1,18 @@
+schema = 2
+name = "infer/gemini-4-neon:official (Infer by Flow7)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 3.75
+
+[cost.text.input.cache]
+read = 0.1875
+
+[cost.text.output]
+price = 18.75
+
+[limit]
+context = 1048576

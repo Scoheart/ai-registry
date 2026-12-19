@@ -1,0 +1,12 @@
+version = 1
+id = "vllm"
+api_key_url = "https://docs.vllm.ai/en/latest/serving/online_serving/"
+icon = "vllm.svg"
+
+[[connections]]
+protocol = "openai-compatible"
+auth_required = false
+catalog_pricing = false
+_clear = [ "base_url" ]
+
+[models]

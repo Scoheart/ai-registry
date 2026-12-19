@@ -1,0 +1,26 @@
+schema = 2
+name = "GLM 5.3 Abliterated"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+output = 128000
+
+[cost.text.input]
+price = 2
+
+[cost.text.input.cache]
+read = 0.371429
+write = 4.375
+
+[cost.text.output]
+price = 7
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

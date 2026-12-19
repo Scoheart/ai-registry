@@ -1,0 +1,10 @@
+schema = 2
+base_model = "tencent/hy-mt2-1.8b"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "Tencent: Hy-MT2-1.8B"
+
+[cost.text.input]
+price = 0.050134
+
+[cost.text.output]
+price = 0.201674

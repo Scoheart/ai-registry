@@ -1,0 +1,13 @@
+schema = 2
+name = "Text Embedding 3 Small"
+type = "embedding"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.02
+
+[cost.text.output]
+price = 0

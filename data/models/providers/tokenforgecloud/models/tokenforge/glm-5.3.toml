@@ -1,0 +1,15 @@
+schema = 2
+name = "tokenforge/glm-5.3 (Token Forge Cloud)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.98
+
+[cost.text.output]
+price = 3.08
+
+[limit]
+context = 1000000

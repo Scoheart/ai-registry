@@ -1,0 +1,19 @@
+schema = 2
+name = "Mistral Small 3 2501"
+
+[cost.text.input]
+price = 0.1
+
+[cost.text.input.cache]
+read = 0.1
+
+[cost.text.output]
+price = 0.3
+
+[limit]
+context = 32768
+output = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

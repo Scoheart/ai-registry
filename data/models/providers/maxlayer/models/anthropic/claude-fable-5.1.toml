@@ -1,0 +1,15 @@
+schema = 2
+name = "Anthropic: Claude Fable 5.1"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 11.394
+
+[cost.text.output]
+price = 56.97
+
+[limit]
+context = 1000000

@@ -1,0 +1,15 @@
+schema = 2
+name = "Qwen: Qwen2.5 VL 72B Instruct"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.91152
+
+[cost.text.output]
+price = 1.1394
+
+[limit]
+context = 128000

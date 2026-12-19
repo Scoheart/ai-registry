@@ -1,0 +1,16 @@
+version = 1
+id = "optracloud"
+api_key_url = "https://optracloud.com/portal/apikeys"
+icon = "optracloud.svg"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.optracloud.com/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://api.optracloud.com"
+auth_required = true
+catalog_pricing = false

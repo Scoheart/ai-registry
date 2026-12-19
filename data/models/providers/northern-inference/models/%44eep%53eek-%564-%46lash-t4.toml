@@ -1,0 +1,23 @@
+schema = 2
+name = "DeepSeek-V4-Flash-t4"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+output = 384000
+
+[cost.text.input]
+price = 0.19
+
+[cost.text.input.cache]
+read = 0.028
+write = 0.38
+
+[cost.text.output]
+price = 0.51
+
+[capabilities.tools]
+supported = true

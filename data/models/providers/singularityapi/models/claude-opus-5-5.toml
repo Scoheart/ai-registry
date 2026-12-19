@@ -1,0 +1,15 @@
+schema = 2
+name = "Claude Opus 5.5 (SingularityAPI)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+
+[cost.text.input]
+price = 4
+
+[cost.text.output]
+price = 20

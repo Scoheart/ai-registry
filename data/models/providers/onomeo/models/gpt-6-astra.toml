@@ -1,0 +1,15 @@
+schema = 2
+name = "gpt-6-astra (onomeo)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 15
+
+[cost.text.input.cache]
+read = 1.5
+
+[cost.text.output]
+price = 75

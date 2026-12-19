@@ -1,0 +1,13 @@
+schema = 2
+base_model = "sao10k/l3.1-euryale-70b"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "l3.1-euryale-70b (OceanToken)"
+
+[cost.text.input]
+price = 0.85
+
+[cost.text.output]
+price = 0.85
+
+[limit]
+context = 131000

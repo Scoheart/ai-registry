@@ -1,0 +1,10 @@
+version = 1
+id = "featherless-ai"
+api_key_url = "https://featherless.ai/account/api-keys"
+icon = "featherless-ai.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.featherless.ai/v1"
+auth_required = true
+catalog_pricing = false

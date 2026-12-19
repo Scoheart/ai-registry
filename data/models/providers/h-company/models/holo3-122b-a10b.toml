@@ -1,0 +1,15 @@
+schema = 2
+name = "Holo3 122B-A10B"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 65536
+
+[cost.text.input]
+price = 0.4
+
+[cost.text.output]
+price = 3

@@ -1,0 +1,18 @@
+schema = 2
+name = "Gemma 4 26B A4B Thinking"
+
+[cost.text.input]
+price = 0.072675
+
+[cost.text.output]
+price = 0.218025
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

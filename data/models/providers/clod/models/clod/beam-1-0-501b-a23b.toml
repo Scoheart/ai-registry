@@ -1,0 +1,18 @@
+schema = 2
+name = "Beam 1.0 501B A23B"
+
+[cost.text.input]
+price = 0.4
+
+[cost.text.input.cache]
+read = 0.04
+
+[cost.text.output]
+price = 1.2
+
+[limit]
+context = 1048576
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

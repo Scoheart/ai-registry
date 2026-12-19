@@ -1,0 +1,15 @@
+schema = 2
+name = "glm-5-turbo (OceanToken)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 1.2
+
+[cost.text.output]
+price = 4
+
+[limit]
+context = 203000

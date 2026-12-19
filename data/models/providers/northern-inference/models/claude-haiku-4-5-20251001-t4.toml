@@ -1,0 +1,13 @@
+schema = 2
+name = "claude-haiku-4-5-20251001-t4"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 200000
+output = 64000
+
+[capabilities.tools]
+supported = true

@@ -1,0 +1,21 @@
+schema = 2
+name = "Claude fable 5"
+
+[cost.text.input]
+price = 4
+
+[cost.text.output]
+price = 11
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.reasoning]
+supported = true
+
+[capabilities.tools]
+supported = true

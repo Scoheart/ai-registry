@@ -1,0 +1,16 @@
+version = 1
+id = "oxion-ai"
+api_key_url = "https://oxionai.com/dashboard/api-keys"
+icon = "oxion-ai.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://www.oxionai.com/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://www.oxionai.com/v1"
+auth_required = true
+catalog_pricing = false

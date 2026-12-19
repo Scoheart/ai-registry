@@ -1,0 +1,15 @@
+schema = 2
+name = "anthropic/claude-fable-5.1 (infer farm)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 10
+
+[cost.text.output]
+price = 50
+
+[limit]
+context = 1000000

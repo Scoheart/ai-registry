@@ -1,0 +1,22 @@
+schema = 2
+name = "Qwen4 35B (Hemmingway Cloud)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.3
+
+[cost.text.input.cache]
+read = 0.06
+
+[cost.text.output]
+price = 1
+
+[limit]
+context = 1048576
+output = 65536
+
+[capabilities.tools]
+supported = true

@@ -1,0 +1,15 @@
+schema = 2
+name = "Bee Brood"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 262000
+
+[cost.text.input]
+price = 0.6
+
+[cost.text.output]
+price = 2.4

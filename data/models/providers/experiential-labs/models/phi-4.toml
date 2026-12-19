@@ -1,0 +1,19 @@
+schema = 2
+name = "Phi-4"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 16384
+output = 16384
+
+[cost.text.input]
+price = 0.07385
+
+[cost.text.input.cache]
+read = 0.07385
+
+[cost.text.output]
+price = 0.1477

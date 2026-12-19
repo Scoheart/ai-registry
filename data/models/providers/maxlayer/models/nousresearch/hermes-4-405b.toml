@@ -1,0 +1,10 @@
+schema = 2
+base_model = "nousresearch/hermes-4-405b"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "Nous: Hermes 4 405B"
+
+[cost.text.input]
+price = 1.1394
+
+[cost.text.output]
+price = 3.4182

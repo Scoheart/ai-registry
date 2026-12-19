@@ -1,0 +1,13 @@
+schema = 2
+base_model = "xiaomi/mimo-v2.6-pro"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "MiMo V2.6 Pro (Run BiOS)"
+
+[cost.text.input]
+price = 0.44
+
+[cost.text.output]
+price = 0.87
+
+[limit]
+context = 1000000

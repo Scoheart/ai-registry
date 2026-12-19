@@ -1,0 +1,7 @@
+schema = 2
+base_model = "tencent/hy4-preview"
+base_model_omit = [ "reasoning", "tool_call", "limit.input", "limit.output" ]
+name = "Hy4 Preview"
+
+[limit]
+context = 1000000

@@ -1,0 +1,10 @@
+version = 1
+id = "yeta"
+api_key_url = "https://platform.yeta.ai/keys"
+icon = "yeta.svg"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://platform.yeta.ai/v1"
+auth_required = true
+catalog_pricing = false

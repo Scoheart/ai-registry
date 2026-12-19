@@ -1,0 +1,21 @@
+schema = 2
+name = "Deepseek V3 0324"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 163840
+
+[cost.text.input]
+price = 1.055
+
+[cost.text.input.cache]
+read = 0.0211
+
+[cost.text.output]
+price = 2.769375
+
+[capabilities.tools]
+supported = true

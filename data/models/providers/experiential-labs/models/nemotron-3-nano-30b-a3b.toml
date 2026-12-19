@@ -1,0 +1,16 @@
+schema = 2
+name = "Nemotron 3 Nano 30B A3B"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 262144
+output = 262144
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

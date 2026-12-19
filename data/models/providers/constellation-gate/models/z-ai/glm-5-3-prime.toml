@@ -1,0 +1,22 @@
+schema = 2
+name = "GLM 5.3 Prime"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+output = 131072
+
+[cost.text.input]
+price = 1.848
+
+[cost.text.input.cache]
+read = 0.3696
+
+[cost.text.output]
+price = 5.808
+
+[capabilities.tools]
+supported = true

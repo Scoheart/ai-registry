@@ -1,0 +1,10 @@
+schema = 2
+base_model = "reflection/beam-1.0-501b-a23b"
+base_model_omit = [ "reasoning", "tool_call", "limit" ]
+name = "reflection/beam-1.0-501b-a23b (OceanToken)"
+
+[cost.text.input]
+price = 0.125
+
+[cost.text.output]
+price = 0.4

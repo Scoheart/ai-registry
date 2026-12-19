@@ -1,0 +1,15 @@
+schema = 2
+name = "ifarm/kimi-k3.1-pro (infer farm)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.788
+
+[cost.text.output]
+price = 3.94
+
+[limit]
+context = 1048576

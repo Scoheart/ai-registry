@@ -1,0 +1,12 @@
+schema = 2
+name = "E5-Mistral 7B Instruct"
+type = "embedding"
+
+[limit]
+context = 4096
+
+[cost.text.input]
+price = 0.14
+
+[cost.text.output]
+price = 0

@@ -1,0 +1,15 @@
+schema = 2
+name = "Qwen4-Max"
+
+[limit]
+context = 991808
+output = 131072
+
+[cost.text.input]
+price = 2.5715
+
+[cost.text.input.cache]
+read = 0.1286
+
+[cost.text.output]
+price = 7.7143

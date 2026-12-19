@@ -1,0 +1,12 @@
+schema = 2
+name = "gemini-3.8-live"
+
+[modalities]
+input = [ "text", "image", "audio", "video" ]
+output = [ "text" ]
+
+[limit]
+context = 131072
+
+[capabilities.reasoning]
+supported = true

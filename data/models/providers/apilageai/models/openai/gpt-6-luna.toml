@@ -1,0 +1,7 @@
+schema = 2
+base_model = "openai/gpt-6-luna"
+base_model_omit = [ "reasoning", "tool_call", "limit.input", "limit.output" ]
+name = "GPT 6 Luna (ApilageAI)"
+
+[limit]
+context = 131072

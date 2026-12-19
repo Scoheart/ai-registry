@@ -1,0 +1,21 @@
+schema = 2
+name = "claude-fable-5"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+
+[cost.text.input]
+price = 10
+
+[cost.text.input.cache]
+read = 1
+
+[cost.text.output]
+price = 50
+
+[capabilities.tools]
+supported = true

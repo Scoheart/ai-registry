@@ -1,0 +1,15 @@
+schema = 2
+name = "deepseek-v4.1-flash (onomeo)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.56
+
+[cost.text.input.cache]
+read = 0.012
+
+[cost.text.output]
+price = 2.25

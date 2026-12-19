@@ -1,0 +1,13 @@
+schema = 2
+base_model = "deepseek/deepseek-v4-flash-0731"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "DeepSeek V4 Flash 0731 (Synap)"
+
+[limit]
+context = 1048576
+
+[cost.text.input]
+price = 0.066
+
+[cost.text.output]
+price = 0.198

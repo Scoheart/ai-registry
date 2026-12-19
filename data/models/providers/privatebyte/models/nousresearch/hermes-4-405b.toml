@@ -1,0 +1,13 @@
+schema = 2
+base_model = "nousresearch/hermes-4-405b"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "Hermes 4 405B (PrivateByte)"
+
+[cost.text.input]
+price = 1.4
+
+[cost.text.input.cache]
+read = 0.25
+
+[cost.text.output]
+price = 4.2

@@ -1,0 +1,23 @@
+schema = 2
+name = "qwen3-235b-a22b-2507-t4"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 262144
+output = 8192
+
+[cost.text.input]
+price = 0.22
+
+[cost.text.input.cache]
+read = 0.22
+write = 0.44
+
+[cost.text.output]
+price = 0.88
+
+[capabilities.tools]
+supported = true

@@ -1,0 +1,15 @@
+schema = 2
+name = "qwen4-max"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 1.2
+
+[cost.text.input.cache]
+read = 0.06
+
+[cost.text.output]
+price = 3.6

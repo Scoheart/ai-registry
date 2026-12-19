@@ -1,0 +1,18 @@
+schema = 2
+name = "Mercury 2"
+
+[cost.text.input]
+price = 0.2375
+
+[cost.text.output]
+price = 0.7125
+
+[limit]
+context = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

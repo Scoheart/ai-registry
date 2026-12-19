@@ -1,0 +1,18 @@
+schema = 2
+name = "Alibaba:Kimi-K3.1-Pro"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+
+[cost.text.input]
+price = 2
+
+[cost.text.input.cache]
+read = 0.2
+
+[cost.text.output]
+price = 10

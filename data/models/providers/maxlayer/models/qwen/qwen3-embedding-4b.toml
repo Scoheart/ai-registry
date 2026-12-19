@@ -1,0 +1,16 @@
+schema = 2
+name = "Qwen: Qwen3 Embedding 4B"
+type = "embedding"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.022788
+
+[cost.text.output]
+price = 0
+
+[limit]
+context = 32768

@@ -1,0 +1,15 @@
+schema = 2
+name = "deepseek-reasoner (Modelry)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 1.1
+
+[cost.text.output]
+price = 4.75
+
+[limit]
+context = 1000000

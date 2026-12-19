@@ -1,0 +1,19 @@
+schema = 2
+name = "norefuse-smart-1m"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1048576
+output = 65536
+
+[cost.text.input]
+price = 0.07
+
+[cost.text.input.cache]
+read = 0.01
+
+[cost.text.output]
+price = 0.22

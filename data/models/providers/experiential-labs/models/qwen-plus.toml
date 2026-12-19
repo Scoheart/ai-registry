@@ -1,0 +1,22 @@
+schema = 2
+name = "Qwen Plus"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+output = 32768
+
+[cost.text.input]
+price = 0.2743
+
+[cost.text.input.cache]
+read = 0.05486
+
+[cost.text.output]
+price = 0.8229
+
+[capabilities.tools]
+supported = true

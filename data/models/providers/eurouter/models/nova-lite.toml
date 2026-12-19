@@ -1,0 +1,17 @@
+schema = 2
+name = "Amazon Nova Lite"
+
+[limit]
+context = 300000
+
+[cost.text.input]
+price = 0.078
+
+[cost.text.input.cache]
+read = 0.0195
+
+[cost.text.output]
+price = 0.312
+
+[capabilities.tools]
+supported = true

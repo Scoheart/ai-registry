@@ -1,0 +1,21 @@
+schema = 2
+name = "Reka Flash 3"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 65536
+
+[cost.text.input]
+price = 0.1055
+
+[cost.text.input.cache]
+read = 0.1055
+
+[cost.text.output]
+price = 0.211
+
+[capabilities.reasoning]
+supported = true

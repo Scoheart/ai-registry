@@ -1,0 +1,15 @@
+schema = 2
+name = "Gemini 4 Argon (Apertis AI)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 4
+
+[cost.text.output]
+price = 20
+
+[limit]
+context = 1000000

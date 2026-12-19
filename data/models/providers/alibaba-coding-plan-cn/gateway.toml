@@ -1,0 +1,15 @@
+version = 1
+_existing_only = true
+api_key_url = "https://bailian.console.aliyun.com/cn-beijing/subscription/coding-plan"
+icon = "alibaba.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://coding.dashscope.aliyuncs.com/v1"
+auth_required = true
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://coding.dashscope.aliyuncs.com/apps/anthropic/v1"
+auth_required = true
+catalog_pricing = false

@@ -1,0 +1,15 @@
+schema = 2
+base_model = "google/gemini-4-carbon"
+
+[limit]
+output = 524288
+
+[cost.text.input]
+price = 2.45
+
+[cost.text.input.cache]
+read = 0.1225
+write = 0.229688
+
+[cost.text.output]
+price = 12.25

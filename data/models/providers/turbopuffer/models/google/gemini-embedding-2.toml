@@ -1,0 +1,10 @@
+schema = 2
+base_model = "google/gemini-embedding-2"
+base_model_omit = [ "reasoning", "tool_call", "limit" ]
+name = "gemini-embedding-2 (turbopuffer)"
+
+[cost.text.input]
+price = 0.2
+
+[cost.text.output]
+price = 0

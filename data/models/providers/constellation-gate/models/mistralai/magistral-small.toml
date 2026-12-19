@@ -1,0 +1,19 @@
+schema = 2
+name = "Magistral Small 1.2"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 128000
+output = 40000
+
+[cost.text.input]
+price = 0.5
+
+[cost.text.output]
+price = 1.5
+
+[capabilities.tools]
+supported = true

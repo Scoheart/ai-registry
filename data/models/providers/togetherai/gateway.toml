@@ -1,0 +1,11 @@
+version = 1
+_existing_only = true
+api_key_url = "https://api.together.ai/settings/api-keys"
+icon = "together.png"
+aliases = [ "together" ]
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.together.ai/v1"
+auth_required = true
+catalog_pricing = false

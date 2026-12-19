@@ -1,0 +1,11 @@
+version = 1
+_existing_only = true
+api_key_url = "https://admin.mistral.ai/plateforme/api-keys"
+icon = "mistral.png"
+search_names = [ "Mistral AI" ]
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.mistral.ai/v1"
+auth_required = true
+catalog_pricing = false

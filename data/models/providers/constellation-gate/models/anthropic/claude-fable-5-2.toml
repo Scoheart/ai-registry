@@ -1,0 +1,12 @@
+schema = 2
+base_model = "anthropic/claude-fable-5-2"
+base_model_omit = [ "reasoning" ]
+
+[cost.text.input]
+price = 8
+
+[cost.text.input.cache]
+read = 0.2
+
+[cost.text.output]
+price = 40

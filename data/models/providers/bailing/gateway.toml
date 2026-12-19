@@ -1,0 +1,17 @@
+version = 1
+_existing_only = true
+api_key_url = "https://chat.ant-ling.com/open"
+icon = "ant-ling.ico"
+aliases = [ "ant-ling" ]
+search_names = [ "Ant Ling (蚂蚁百灵)" ]
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.ant-ling.com/v1"
+auth_required = true
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://api.ant-ling.com/anthropic/v1"
+auth_required = true
+catalog_pricing = false

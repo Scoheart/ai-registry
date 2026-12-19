@@ -1,0 +1,18 @@
+schema = 2
+name = "Claude Haiku 5.5 (PrivateByte)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+
+[cost.text.input]
+price = 0.13
+
+[cost.text.input.cache]
+read = 0.015
+
+[cost.text.output]
+price = 0.65

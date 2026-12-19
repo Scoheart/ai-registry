@@ -1,0 +1,10 @@
+version = 1
+id = "axforge"
+api_key_url = "https://console.axforge.ai/keys"
+icon = "axforge.svg"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.axforge.ai/v1"
+auth_required = true
+catalog_pricing = false

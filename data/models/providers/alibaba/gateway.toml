@@ -1,0 +1,16 @@
+version = 1
+_existing_only = true
+api_key_url = "https://bailian.console.aliyun.com/?apiKey=1"
+icon = "alibaba.png"
+search_names = [ "Alibaba Cloud" ]
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://dashscope-intl.aliyuncs.com/compatible-mode/v1"
+auth_required = true
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://dashscope.aliyuncs.com/compatible-mode/v1"
+auth_required = true
+catalog_pricing = false

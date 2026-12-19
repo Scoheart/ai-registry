@@ -1,0 +1,21 @@
+version = 1
+_existing_only = true
+api_key_url = "https://console.upstage.ai/"
+icon = "upstage.ico"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.upstage.ai/v1/solar"
+auth_required = true
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.upstage.ai/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://api.upstage.ai/v1"
+auth_required = true
+catalog_pricing = false

@@ -1,0 +1,13 @@
+schema = 2
+base_model = "deepseek/deepseek-v4-pro"
+base_model_omit = [ "reasoning", "limit" ]
+name = "DeepSeek V4 Pro (Ezkielyna)"
+
+[cost.text.input]
+price = 2.23
+
+[cost.text.input.cache]
+read = 0.0745
+
+[cost.text.output]
+price = 6.7

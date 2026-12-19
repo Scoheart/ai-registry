@@ -1,0 +1,22 @@
+version = 1
+id = "mara"
+api_key_url = "https://cloud.mara.com/apis"
+icon = "mara.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.cloud.mara.com/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://api.cloud.mara.com/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://api.cloud.mara.com/v1"
+auth_required = true
+catalog_pricing = false

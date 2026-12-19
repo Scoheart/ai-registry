@@ -1,0 +1,22 @@
+version = 1
+id = "eurouter"
+models_url = "https://api.eurouter.ai/api/v1/models"
+icon = "eurouter.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.eurouter.ai/api/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://api.eurouter.ai/api/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://api.eurouter.ai/api/v1"
+auth_required = true
+catalog_pricing = false

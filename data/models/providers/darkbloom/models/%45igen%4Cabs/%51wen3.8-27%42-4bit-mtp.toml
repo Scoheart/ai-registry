@@ -1,0 +1,15 @@
+schema = 2
+name = "EigenLabs/Qwen3.8-27B-4bit-mtp"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.035
+
+[cost.text.input.cache]
+read = 0.0175
+
+[cost.text.output]
+price = 1.5

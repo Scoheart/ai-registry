@@ -1,0 +1,18 @@
+schema = 2
+name = "GPT-6.1 Sol (Ezkielyna)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.371
+
+[cost.text.input.cache]
+read = 0.0184
+
+[cost.text.output]
+price = 1.84
+
+[capabilities.tools]
+supported = true

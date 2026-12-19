@@ -1,0 +1,19 @@
+schema = 2
+name = "Llama 4 Maverick 17B 128E Instruct"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 524288
+output = 8192
+
+[cost.text.input]
+price = 0.35
+
+[cost.text.output]
+price = 1.15
+
+[capabilities.tools]
+supported = true

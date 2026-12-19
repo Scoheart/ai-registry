@@ -1,0 +1,10 @@
+version = 1
+id = "opentyphoon"
+api_key_url = "https://playground.opentyphoon.ai/api-key"
+icon = "opentyphoon.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.opentyphoon.ai/v1"
+auth_required = true
+catalog_pricing = false

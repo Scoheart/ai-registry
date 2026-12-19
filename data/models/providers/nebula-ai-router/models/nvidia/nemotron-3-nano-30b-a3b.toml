@@ -1,0 +1,10 @@
+schema = 2
+base_model = "nvidia/nemotron-3-nano-30b-a3b"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "NVIDIA: Nemotron 3 Nano 30B A3B (Nebula AI Router)"
+
+[cost.text.input]
+price = 0.066
+
+[cost.text.output]
+price = 0.264

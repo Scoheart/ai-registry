@@ -1,0 +1,9 @@
+schema = 2
+base_model = "openai/gpt-5-pro"
+base_model_omit = [ "reasoning", "limit.input" ]
+
+[cost.text.input]
+price = 16.5
+
+[cost.text.output]
+price = 132

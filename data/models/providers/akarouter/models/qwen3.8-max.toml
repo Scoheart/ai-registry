@@ -1,0 +1,15 @@
+schema = 2
+name = "Qwen3.8 Max"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 1.2
+
+[cost.text.output]
+price = 3.6
+
+[capabilities.tools]
+supported = true

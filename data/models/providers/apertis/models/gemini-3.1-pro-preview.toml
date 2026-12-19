@@ -1,0 +1,15 @@
+schema = 2
+name = "Gemini 3.1 Pro Preview (Apertis AI)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 2
+
+[cost.text.output]
+price = 12
+
+[limit]
+context = 1000000

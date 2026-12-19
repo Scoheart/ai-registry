@@ -1,0 +1,15 @@
+schema = 2
+name = "DeepSeek V4.1 Flash 1214-abliterated (Moyra)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1048576
+
+[cost.text.input]
+price = 0.2525
+
+[cost.text.output]
+price = 1.01

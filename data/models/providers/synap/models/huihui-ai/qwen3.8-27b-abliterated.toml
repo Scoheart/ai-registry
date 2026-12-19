@@ -1,0 +1,15 @@
+schema = 2
+name = "Qwen3.8 27B Abliterated (Synap)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 65536
+
+[cost.text.input]
+price = 0.14
+
+[cost.text.output]
+price = 2.15

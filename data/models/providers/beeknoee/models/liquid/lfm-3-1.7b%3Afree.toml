@@ -1,0 +1,12 @@
+schema = 2
+name = "liquid/lfm-3-1.7b:free"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 262144
+
+[capabilities.reasoning]
+supported = true

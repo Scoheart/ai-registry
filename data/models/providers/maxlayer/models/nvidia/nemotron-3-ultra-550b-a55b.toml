@@ -1,0 +1,13 @@
+schema = 2
+base_model = "nvidia/nemotron-3-ultra-550b-a55b"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "NVIDIA: Nemotron 3 Ultra"
+
+[cost.text.input]
+price = 0.34182
+
+[cost.text.output]
+price = 1.36728
+
+[limit]
+context = 262144

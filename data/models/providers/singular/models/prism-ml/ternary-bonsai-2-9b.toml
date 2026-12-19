@@ -1,0 +1,18 @@
+schema = 2
+name = "Ternary Bonsai2 9B"
+
+[cost.text.input]
+price = 0.076
+
+[cost.text.output]
+price = 0.1235
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

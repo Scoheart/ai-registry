@@ -1,0 +1,15 @@
+schema = 2
+name = "SpaceXAI: Grok 4.20 Multi-Agent"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 1.42425
+
+[cost.text.output]
+price = 2.8485
+
+[limit]
+context = 2000000

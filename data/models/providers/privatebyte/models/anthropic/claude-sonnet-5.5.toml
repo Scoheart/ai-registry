@@ -1,0 +1,18 @@
+schema = 2
+name = "Claude Sonnet 5.5 (PrivateByte)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+
+[cost.text.input]
+price = 2.45
+
+[cost.text.input.cache]
+read = 0.13
+
+[cost.text.output]
+price = 12.25

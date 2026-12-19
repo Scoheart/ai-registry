@@ -1,0 +1,10 @@
+version = 1
+_existing_only = true
+api_key_url = "https://console.groq.com/keys"
+icon = "groq.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.groq.com/openai/v1"
+auth_required = true
+catalog_pricing = false

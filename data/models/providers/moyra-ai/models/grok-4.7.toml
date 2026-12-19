@@ -1,0 +1,15 @@
+schema = 2
+name = "Grok 4.7 (Moyra)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 500000
+
+[cost.text.input]
+price = 0.51
+
+[cost.text.output]
+price = 1.53

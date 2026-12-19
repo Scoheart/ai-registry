@@ -1,0 +1,15 @@
+schema = 2
+name = "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.055
+
+[cost.text.output]
+price = 0.22
+
+[limit]
+context = 1048576

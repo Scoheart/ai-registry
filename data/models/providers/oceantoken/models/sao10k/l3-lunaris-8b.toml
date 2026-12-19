@@ -1,0 +1,13 @@
+schema = 2
+base_model = "sao10k/l3-lunaris-8b"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "l3-lunaris-8b (OceanToken)"
+
+[cost.text.input]
+price = 0.04
+
+[cost.text.output]
+price = 0.05
+
+[limit]
+context = 8000

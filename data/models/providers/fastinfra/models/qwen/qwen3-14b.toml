@@ -1,0 +1,22 @@
+schema = 2
+name = "Qwen: Qwen3 14B"
+
+[cost.text.input]
+price = 0.13
+
+[cost.text.output]
+price = 0.26
+
+[limit]
+context = 40960
+output = 16384
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.reasoning]
+supported = true
+
+[capabilities.tools]
+supported = true

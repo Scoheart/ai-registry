@@ -1,0 +1,15 @@
+schema = 2
+name = "gpt-image-2.6-sunburst"
+type = "image"
+
+[limit]
+context = 400000
+
+[cost.text.input]
+price = 5
+
+[cost.text.input.cache]
+read = 1.25
+
+[cost.text.output]
+price = 30

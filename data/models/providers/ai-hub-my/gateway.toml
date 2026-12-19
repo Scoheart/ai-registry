@@ -1,0 +1,21 @@
+version = 1
+id = "ai-hub-my"
+homepage = "https://ai-hub.my/"
+
+[[connections]]
+auth_required = true
+base_url = "https://ai-hub.my/v1"
+catalog_pricing = false
+protocol = "openai-compatible"
+
+[[connections]]
+auth_required = true
+base_url = "https://ai-hub.my/v1"
+catalog_pricing = false
+protocol = "openai-responses"
+
+[[connections]]
+auth_required = true
+base_url = "https://ai-hub.my"
+catalog_pricing = false
+protocol = "anthropic"

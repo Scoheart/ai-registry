@@ -1,0 +1,15 @@
+schema = 2
+name = "Gemini 3 Pro Image"
+
+[cost.text.input]
+price = 1.900001
+
+[cost.text.output]
+price = 11.400005
+
+[limit]
+context = 65536
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]

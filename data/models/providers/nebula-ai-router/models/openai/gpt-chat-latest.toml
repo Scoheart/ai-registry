@@ -1,0 +1,15 @@
+schema = 2
+name = "OpenAI: GPT Chat Latest (Nebula AI Router)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 5.5
+
+[cost.text.output]
+price = 33
+
+[limit]
+context = 400000

@@ -1,0 +1,10 @@
+schema = 2
+base_model = "anthropic/claude-opus-5-5"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "Claude Opus 5.5 (TokenTractor)"
+
+[cost.text.input]
+price = 2
+
+[cost.text.output]
+price = 10

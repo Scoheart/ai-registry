@@ -1,0 +1,25 @@
+schema = 2
+name = "MiniMax M2.1"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 198000
+output = 32768
+
+[cost.text.input]
+price = 0.054375
+
+[cost.text.input.cache]
+read = 0.005625
+
+[cost.text.output]
+price = 0.178125
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

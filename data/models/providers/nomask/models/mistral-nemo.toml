@@ -1,0 +1,22 @@
+schema = 2
+name = "Mistral Nemo"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 131000
+output = 128000
+
+[cost.text.input]
+price = 0
+
+[cost.text.input.cache]
+read = 0
+
+[cost.text.output]
+price = 0
+
+[capabilities.tools]
+supported = true

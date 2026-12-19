@@ -1,0 +1,16 @@
+schema = 2
+name = "Meta: Llama 3.2 1B Instruct"
+
+[cost.text.input]
+price = 0.06
+
+[cost.text.output]
+price = 0.06
+
+[limit]
+context = 60000
+output = 54000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

@@ -1,0 +1,18 @@
+schema = 2
+name = "Qwen4 35B A3B Uncensored Fast by Heabsy"
+
+[cost.text.input]
+price = 0.17195
+
+[cost.text.output]
+price = 1.04044
+
+[limit]
+context = 1048576
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

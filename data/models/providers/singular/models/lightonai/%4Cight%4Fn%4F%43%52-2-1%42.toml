@@ -1,0 +1,18 @@
+schema = 2
+name = "LightOnOCR 2"
+
+[cost.text.input]
+price = 0.169575
+
+[cost.text.output]
+price = 0.329175
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

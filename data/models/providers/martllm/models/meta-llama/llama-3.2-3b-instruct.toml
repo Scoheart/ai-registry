@@ -1,0 +1,23 @@
+schema = 2
+name = "Llama 3.2 3B"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 128000
+output = 4096
+
+[cost.text.input]
+price = 0.003125
+
+[cost.text.input.cache]
+read = 0.000469
+write = 0.003125
+
+[cost.text.output]
+price = 0.020625
+
+[capabilities.tools]
+supported = true

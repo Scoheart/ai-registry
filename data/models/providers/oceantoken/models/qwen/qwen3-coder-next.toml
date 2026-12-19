@@ -1,0 +1,15 @@
+schema = 2
+name = "qwen3-coder-next (OceanToken)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.12
+
+[cost.text.output]
+price = 0.8
+
+[limit]
+context = 262000

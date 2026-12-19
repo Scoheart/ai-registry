@@ -1,0 +1,10 @@
+schema = 2
+base_model = "openai/gpt-oss-120b"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "OpenAI: gpt-oss-120b (Nebula AI Router)"
+
+[cost.text.input]
+price = 0.099
+
+[cost.text.output]
+price = 0.396

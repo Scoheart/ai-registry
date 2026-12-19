@@ -1,0 +1,13 @@
+schema = 2
+base_model = "google/gemini-3-pro-image"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "Google: Nano Banana Pro (Gemini 3 Pro Image)"
+
+[cost.text.input]
+price = 2.2
+
+[cost.text.output]
+price = 13.2
+
+[limit]
+context = 131072

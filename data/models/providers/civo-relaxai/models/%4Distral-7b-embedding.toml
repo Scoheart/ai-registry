@@ -1,0 +1,10 @@
+schema = 2
+name = "Mistral 7B Embedding"
+type = "embedding"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 32000

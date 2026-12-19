@@ -1,0 +1,10 @@
+schema = 2
+base_model = "anthropic/claude-fable-5-2"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "anthropic/claude-fable-5-2 (Tokenator)"
+
+[cost.text.input]
+price = 1.56
+
+[cost.text.output]
+price = 7.81

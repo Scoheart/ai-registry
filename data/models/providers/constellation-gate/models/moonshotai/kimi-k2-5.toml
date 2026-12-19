@@ -1,0 +1,22 @@
+schema = 2
+name = "Kimi K2.5"
+
+[modalities]
+input = [ "text", "image", "video" ]
+output = [ "text" ]
+
+[limit]
+context = 262144
+output = 262144
+
+[cost.text.input]
+price = 0.55
+
+[cost.text.input.cache]
+read = 0.165
+
+[cost.text.output]
+price = 2.75
+
+[capabilities.tools]
+supported = true

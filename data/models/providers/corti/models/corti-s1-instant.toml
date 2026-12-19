@@ -1,0 +1,18 @@
+schema = 2
+name = "Corti S1 Instant"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 2
+
+[cost.text.input.cache]
+read = 0.2
+
+[cost.text.output]
+price = 8
+
+[capabilities.reasoning]
+supported = false

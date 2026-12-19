@@ -1,0 +1,16 @@
+version = 1
+id = "iflytek-spark-x2"
+api_key_url = "https://console.xfyun.cn/"
+icon = "iflytek-spark-x2.ico"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://spark-api-open.xf-yun.com/agent/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://spark-api-open.xf-yun.com/anthropic/agent/v1"
+auth_required = true
+catalog_pricing = false

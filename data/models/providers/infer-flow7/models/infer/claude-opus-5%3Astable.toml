@@ -1,0 +1,15 @@
+schema = 2
+name = "infer/claude-opus-5:stable (Infer by Flow7)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 4.37
+
+[cost.text.input.cache]
+read = 0.44
+
+[cost.text.output]
+price = 21.85

@@ -1,0 +1,15 @@
+schema = 2
+name = "Qwen3.7 Max (Apertis AI)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 2.5
+
+[cost.text.output]
+price = 7.5
+
+[limit]
+context = 1000000

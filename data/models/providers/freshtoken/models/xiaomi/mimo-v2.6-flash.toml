@@ -1,0 +1,10 @@
+schema = 2
+base_model = "xiaomi/mimo-v2.6-flash"
+base_model_omit = [ "reasoning", "tool_call", "limit" ]
+name = "xiaomi/mimo-v2.6-flash (FreshToken)"
+
+[cost.text.input]
+price = 0.148969
+
+[cost.text.output]
+price = 0.2979

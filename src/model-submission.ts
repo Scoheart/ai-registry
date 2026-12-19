@@ -1,6 +1,8 @@
+import { isDeepStrictEqual } from 'node:util';
 import { z } from 'zod';
 import { normalizeConnections, parseOverlayInput, type CatalogOverlayMap } from './compile.ts';
 import { lintModelOverlay } from './model-lint.ts';
+import { isTable, resolveModel, type ModelLinks, type BaseModels } from './model-inheritance.ts';
 import { publicPageUrl } from './public-catalog.ts';
 
 const submission = z.strictObject({
@@ -9,7 +11,8 @@ const submission = z.strictObject({
   patch: z.record(z.string(), z.unknown()),
 });
 
-export function prepareModelSubmission(original: string, input: unknown) {
+export function prepareModelSubmission(existing: CatalogOverlayMap, input: unknown,
+  catalog?: { links: ModelLinks; bases: BaseModels }) {
   const parsed = submission.safeParse(input);
   if (!parsed.success) throw new Error('Expected a provider ID, public source URLs and one provider patch.');
   const { provider_id: requestedId, sources, patch } = parsed.data;
@@ -19,18 +22,43 @@ export function prepareModelSubmission(original: string, input: unknown) {
       throw new Error('Source links must be public HTTPS official documentation URLs without query data.');
     }
   }
-  lintModelOverlay(original);
-  const existing = JSON.parse(original) as CatalogOverlayMap;
   const aliases = Object.hasOwn(existing, requestedId) ? [] : Object.keys(existing)
     .filter(key => existing[key].aliases?.includes(requestedId));
   if (aliases.length > 1) throw new Error(`Provider alias "${requestedId}" matches multiple providers.`);
   const id = aliases[0] ?? requestedId;
-  const normalized = id !== requestedId && patch.id === requestedId ? { ...patch, id } : patch;
+  const normalized: Record<string, unknown> = { ...patch, ...(id !== requestedId && patch.id === requestedId ? { id } : {}) };
+  if (['constructor', 'prototype', '__proto__'].includes(id)) throw new Error('Reserved provider ID.');
+  const prior = existing[id];
+  const links: Record<string, string> = Object.assign(Object.create(null), catalog?.links[id]);
+  if (isTable(normalized.models)) {
+    const entries = { ...normalized.models };
+    for (const [key, model] of Object.entries(entries)) {
+      if (!isTable(model) || (!Object.hasOwn(model, 'base_model') && !Object.hasOwn(model, 'base_model_omit'))) continue;
+      if (Object.hasOwn(prior?.models ?? {}, key)) {
+        // An ordinary patch may not silently reparent a reviewed deployment or restore omitted fields.
+        if (typeof model.base_model !== 'string' || model.base_model !== links[key]) {
+          throw new Error('Edit the model TOML directly to change an existing base or omissions.');
+        }
+        const { base_model, base_model_omit, ...changes } = model;
+        if (base_model_omit !== undefined) {
+          const previous = prior!.models![key];
+          const resolved = resolveModel(model, catalog!.bases, key);
+          if (!isDeepStrictEqual(previous, resolved)) throw new Error('Review changes to omitted fields in TOML.');
+          entries[key] = resolved;
+          continue;
+        }
+        entries[key] = changes;
+      } else {
+        entries[key] = resolveModel(model, catalog?.bases ?? {}, id + '/' + key);
+        links[key] = model.base_model as string;
+      }
+    }
+    normalized.models = entries;
+  }
   const updates = parseOverlayInput({ [id]: normalized })[id];
   if (updates._disabled || Object.values(updates.models ?? {}).some(model => model._disabled)) {
     throw new Error('Provider submissions add or update records. Handle exclusions as reviewed catalog edits.');
   }
-  const prior = existing[id];
   if (prior?._disabled || Object.keys(updates.models ?? {}).some(key => prior?.models?.[key]?._disabled)) {
     throw new Error('Discovery cannot override a reviewed exclusion.');
   }
@@ -41,6 +69,7 @@ export function prepareModelSubmission(original: string, input: unknown) {
   }
   const models = { ...prior?.models };
   for (const [modelId, update] of Object.entries(updates.models ?? {})) {
+    if (['constructor', 'prototype', '__proto__'].includes(modelId)) throw new Error('Reserved model ID.');
     const model = models[modelId];
     models[modelId] = { ...model, ...update };
     for (const field of ['limit', 'cost'] as const) {
@@ -63,7 +92,6 @@ export function prepareModelSubmission(original: string, input: unknown) {
     ...(prior?.connections || updates.connections ? { connections } : {}),
     ...(prior?.models || updates.models ? { models } : {}),
   } };
-  const overlay = JSON.stringify(merged, null, 2) + '\n';
-  lintModelOverlay(overlay);
-  return { id, overlay, sources: [...new Set(sources)] };
+  const overlay = lintModelOverlay(merged);
+  return { id, overlay, links, sources: [...new Set(sources)] };
 }

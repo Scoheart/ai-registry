@@ -1,0 +1,15 @@
+schema = 2
+name = "grok-4.7 (ChinaAPI)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 2
+
+[cost.text.output]
+price = 6
+
+[limit]
+context = 500000

@@ -1,0 +1,19 @@
+schema = 2
+name = "Qwen3-Next 80B-A3B Instruct"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 262144
+output = 262000
+
+[cost.text.input]
+price = 0.14
+
+[cost.text.output]
+price = 1.2
+
+[capabilities.tools]
+supported = true

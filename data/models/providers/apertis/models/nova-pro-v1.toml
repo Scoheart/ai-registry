@@ -1,0 +1,15 @@
+schema = 2
+name = "Nova Pro 1.0 (Apertis AI)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 2.4
+
+[cost.text.output]
+price = 9.6
+
+[limit]
+context = 300000

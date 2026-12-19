@@ -1,0 +1,15 @@
+schema = 2
+name = "Qwen3 7 Max Us"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 2.5
+
+[cost.text.input.cache]
+read = 0.5
+
+[cost.text.output]
+price = 7.5

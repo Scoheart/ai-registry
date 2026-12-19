@@ -1,0 +1,15 @@
+schema = 2
+name = "gpt-oss-20b"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 131072
+
+[cost.text.input]
+price = 0.03
+
+[cost.text.output]
+price = 0.13

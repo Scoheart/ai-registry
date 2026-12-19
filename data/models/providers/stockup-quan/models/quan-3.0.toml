@@ -1,0 +1,15 @@
+schema = 2
+name = "Quan 3.0 Lite (StockUp)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.5
+
+[cost.text.output]
+price = 3
+
+[limit]
+output = 65536

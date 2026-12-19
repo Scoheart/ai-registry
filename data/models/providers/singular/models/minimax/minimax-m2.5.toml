@@ -1,0 +1,18 @@
+schema = 2
+name = "MiniMax M2.5"
+
+[cost.text.input]
+price = 0.285
+
+[cost.text.output]
+price = 1.14
+
+[limit]
+context = 204800
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

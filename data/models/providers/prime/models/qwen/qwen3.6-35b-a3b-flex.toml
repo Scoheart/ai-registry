@@ -1,0 +1,9 @@
+schema = 2
+name = "qwen/qwen3.6-35b-a3b-flex"
+
+[modalities]
+input = [ "text", "image", "video" ]
+output = [ "text" ]
+
+[limit]
+context = 262144

@@ -1,0 +1,16 @@
+version = 1
+id = "maximo-ai"
+api_key_url = "https://maximoai.co/platform/keys"
+icon = "maximo-ai.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.maximoai.co/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://api.maximoai.co/v1"
+auth_required = true
+catalog_pricing = false

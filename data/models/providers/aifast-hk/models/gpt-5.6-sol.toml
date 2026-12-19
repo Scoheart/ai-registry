@@ -1,0 +1,24 @@
+schema = 2
+name = "gpt-5.6-sol"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+
+[cost.text.input]
+price = 5
+
+[cost.text.input.cache]
+read = 0.5
+
+[cost.text.output]
+price = 30
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

@@ -1,0 +1,21 @@
+version = 1
+id = "acedatacloud"
+homepage = "https://platform.acedata.cloud/"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.acedata.cloud/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://api.acedata.cloud/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://api.acedata.cloud"
+auth_required = true
+catalog_pricing = false

@@ -1,0 +1,10 @@
+schema = 2
+name = "KB-Whisper Large"
+type = "transcription"
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]
+
+[limit]
+context = 1

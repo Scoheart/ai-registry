@@ -1,0 +1,15 @@
+schema = 2
+name = "Grok 4.6"
+
+[limit]
+context = 500000
+output = 12800
+
+[cost.text.input]
+price = 2.88
+
+[cost.text.input.cache]
+read = 0.72
+
+[cost.text.output]
+price = 8.64

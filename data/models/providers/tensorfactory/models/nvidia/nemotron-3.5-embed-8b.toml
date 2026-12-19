@@ -1,0 +1,13 @@
+schema = 2
+name = "Nemotron 3.5 Embed 8B"
+type = "embedding"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.0438
+
+[cost.text.output]
+price = 0

@@ -1,0 +1,15 @@
+version = 1
+id = "inferway"
+homepage = "https://inferway.ai/"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.inferway.ai/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://api.inferway.ai/v1"
+auth_required = true
+catalog_pricing = false

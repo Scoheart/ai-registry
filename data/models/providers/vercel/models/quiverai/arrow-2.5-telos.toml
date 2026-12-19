@@ -1,0 +1,21 @@
+schema = 2
+name = "Arrow 2.5 Telos (Vercel AI Gateway)"
+type = "image"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "image" ]
+
+[limit]
+context = 131072
+output = 125000
+
+[cost.text.input]
+price = 6
+
+[cost.text.input.cache]
+read = 0.6
+write = 7.5
+
+[cost.text.output]
+price = 30

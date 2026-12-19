@@ -1,0 +1,15 @@
+schema = 2
+name = "claude-opus-5.5 (onomeo)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 6
+
+[cost.text.input.cache]
+read = 0.3
+
+[cost.text.output]
+price = 30

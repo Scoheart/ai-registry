@@ -1,0 +1,15 @@
+schema = 2
+name = "LongCat-2.5 (ChinaAPI)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.33
+
+[cost.text.output]
+price = 1.32
+
+[limit]
+context = 1000000

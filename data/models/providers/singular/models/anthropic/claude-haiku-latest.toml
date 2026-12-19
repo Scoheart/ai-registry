@@ -1,0 +1,18 @@
+schema = 2
+name = "anthropic/claude-haiku-latest"
+
+[cost.text.input]
+price = 0.095
+
+[cost.text.output]
+price = 0.475
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

@@ -1,0 +1,12 @@
+schema = 2
+name = "ASAI Arc"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+output = 32768
+
+[capabilities.tools]
+supported = true

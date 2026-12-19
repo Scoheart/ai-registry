@@ -1,0 +1,16 @@
+schema = 2
+name = "Kimi-K2.5-fp4"
+
+[cost.text.input]
+price = 0.54
+
+[cost.text.output]
+price = 3.02
+
+[limit]
+context = 32768
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

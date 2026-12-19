@@ -1,0 +1,18 @@
+version = 1
+id = "larprouter"
+api_key_url = "https://lutheos.com/api-keys"
+icon = "larprouter.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://lutheos.com/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://lutheos.com/v1"
+auth_required = true
+catalog_pricing = false
+
+[models]

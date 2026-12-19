@@ -1,0 +1,13 @@
+schema = 2
+base_model = "openai/gpt-6-astra"
+base_model_omit = [ "reasoning", "tool_call", "limit" ]
+name = "GPT-6 Astra (OceanToken)"
+
+[cost.text.input]
+price = 9
+
+[cost.text.input.cache]
+read = 1
+
+[cost.text.output]
+price = 45

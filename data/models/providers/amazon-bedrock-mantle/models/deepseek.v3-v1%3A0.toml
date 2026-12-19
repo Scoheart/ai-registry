@@ -1,0 +1,23 @@
+schema = 2
+name = "DeepSeek-V3.1"
+status = "deprecated"
+
+[limit]
+context = 163840
+output = 81920
+
+[cost.text.input]
+price = 0.58
+
+[cost.text.output]
+price = 1.68
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

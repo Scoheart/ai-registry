@@ -1,0 +1,6 @@
+schema = 2
+base_model = "deepseek/deepseek-v4-pro"
+base_model_omit = [ "tool_call", "modalities" ]
+
+[limit]
+output = 393216

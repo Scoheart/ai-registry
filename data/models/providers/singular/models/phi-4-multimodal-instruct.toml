@@ -1,0 +1,15 @@
+schema = 2
+name = "Phi 4 Multimodal"
+
+[cost.text.input]
+price = 0.0665
+
+[cost.text.output]
+price = 0.1045
+
+[limit]
+context = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

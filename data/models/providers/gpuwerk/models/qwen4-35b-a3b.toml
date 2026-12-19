@@ -1,0 +1,22 @@
+schema = 2
+name = "Qwen4 35B A3B (GPUwerk)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.024
+
+[cost.text.input.cache]
+read = 0.002
+
+[cost.text.output]
+price = 0.144
+
+[limit]
+context = 131072
+output = 8192
+
+[capabilities.tools]
+supported = true

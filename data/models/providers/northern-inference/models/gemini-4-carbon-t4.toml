@@ -1,0 +1,23 @@
+schema = 2
+name = "gemini-4-carbon-t4"
+
+[modalities]
+input = [ "text", "image", "audio", "video" ]
+output = [ "text" ]
+
+[limit]
+context = 1048576
+output = 65536
+
+[cost.text.input]
+price = 4
+
+[cost.text.input.cache]
+read = 0.2
+write = 8
+
+[cost.text.output]
+price = 20
+
+[capabilities.tools]
+supported = true

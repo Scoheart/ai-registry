@@ -1,0 +1,16 @@
+version = 1
+id = "bytez"
+api_key_url = "https://bytez.com/api"
+icon = "bytez.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.bytez.com/models/v2/openai/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://api.bytez.com/models/v2/openai/v1"
+auth_required = true
+catalog_pricing = false

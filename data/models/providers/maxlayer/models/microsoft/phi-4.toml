@@ -1,0 +1,10 @@
+schema = 2
+base_model = "microsoft/phi-4"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "Microsoft: Phi 4"
+
+[cost.text.input]
+price = 0.079758
+
+[cost.text.output]
+price = 0.159516

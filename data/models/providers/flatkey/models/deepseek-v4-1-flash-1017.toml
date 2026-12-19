@@ -1,0 +1,15 @@
+schema = 2
+name = "deepseek-v4-1-flash-1017"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.082988
+
+[cost.text.input.cache]
+read = 0.00166
+
+[cost.text.output]
+price = 0.33195

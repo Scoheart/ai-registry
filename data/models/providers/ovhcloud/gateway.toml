@@ -1,0 +1,15 @@
+version = 1
+_existing_only = true
+api_key_url = "https://www.ovh.com/manager/"
+icon = "ovhcloud.svg"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1"
+auth_required = true
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1"
+auth_required = true
+catalog_pricing = false

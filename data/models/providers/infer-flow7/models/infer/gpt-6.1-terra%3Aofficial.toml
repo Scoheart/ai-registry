@@ -1,0 +1,15 @@
+schema = 2
+name = "infer/gpt-6.1-terra:official (Infer by Flow7)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 1.25
+
+[cost.text.output]
+price = 6.25
+
+[limit]
+context = 271999

@@ -1,0 +1,8 @@
+schema = 2
+base_model = "deepseek/deepseek-v3.2"
+base_model_omit = [ "tool_call", "modalities" ]
+name = "DeepSeek V3.2 (Legacy)"
+
+[limit]
+context = 163840
+output = 65536

@@ -1,0 +1,15 @@
+schema = 2
+name = "claude-sonnet-5"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.6
+
+[cost.text.input.cache]
+read = 0.06
+
+[cost.text.output]
+price = 3

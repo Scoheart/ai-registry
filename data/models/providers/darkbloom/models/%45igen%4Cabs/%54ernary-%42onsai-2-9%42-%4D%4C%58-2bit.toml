@@ -1,0 +1,15 @@
+schema = 2
+name = "EigenLabs/Ternary-Bonsai-2-9B-MLX-2bit"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.08
+
+[cost.text.input.cache]
+read = 0.04
+
+[cost.text.output]
+price = 0.13

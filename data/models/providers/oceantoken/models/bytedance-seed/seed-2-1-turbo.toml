@@ -1,0 +1,15 @@
+schema = 2
+name = "bytedance-seed/seed-2-1-turbo (OceanToken)"
+
+[modalities]
+input = [ "text", "image", "video" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.5
+
+[cost.text.output]
+price = 2.5
+
+[limit]
+context = 262144

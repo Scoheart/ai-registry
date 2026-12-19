@@ -1,0 +1,16 @@
+schema = 2
+name = "Clef Flash (AvalAI Cloudflare)"
+type = "decision"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 24576
+
+[cost.text.input]
+price = 0.038
+
+[cost.text.output]
+price = 0

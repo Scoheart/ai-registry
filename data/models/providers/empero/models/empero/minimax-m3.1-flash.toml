@@ -1,0 +1,15 @@
+schema = 2
+name = "MiniMax M3.1 Flash"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.05
+
+[cost.text.output]
+price = 0.2
+
+[capabilities.tools]
+supported = true

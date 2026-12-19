@@ -1,0 +1,13 @@
+schema = 2
+name = "llama-3.2-3b-instruct"
+
+[limit]
+context = 131072
+output = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = false

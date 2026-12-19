@@ -1,0 +1,22 @@
+schema = 2
+name = "Gemini Hydrogen Latest"
+
+[modalities]
+input = [ "text", "image", "audio", "video" ]
+output = [ "text" ]
+
+[limit]
+context = 1048576
+output = 943718
+
+[cost.text.input]
+price = 1.65
+
+[cost.text.input.cache]
+read = 0.0825
+
+[cost.text.output]
+price = 8.25
+
+[capabilities.tools]
+supported = true

@@ -1,0 +1,26 @@
+schema = 2
+name = "Qwen3.8 Flash"
+
+[modalities]
+input = [ "text", "image", "video" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+output = 131072
+
+[cost.text.input]
+price = 0.028471
+
+[cost.text.input.cache]
+read = 0.003038
+write = 0.037961
+
+[cost.text.output]
+price = 0.08921
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

@@ -1,0 +1,27 @@
+version = 1
+id = "agtcloud"
+homepage = "https://agtcloud.ai"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.agtcloud.ai/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://api.agtcloud.ai/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://api.agtcloud.ai"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "gemini"
+base_url = "https://api.agtcloud.ai/v1beta"
+auth_required = true
+catalog_pricing = false

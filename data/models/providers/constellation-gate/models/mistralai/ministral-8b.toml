@@ -1,0 +1,22 @@
+schema = 2
+name = "Ministral 3 8B (latest)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 262144
+output = 262144
+
+[cost.text.input]
+price = 0.165
+
+[cost.text.input.cache]
+read = 0.0165
+
+[cost.text.output]
+price = 0.165
+
+[capabilities.tools]
+supported = true

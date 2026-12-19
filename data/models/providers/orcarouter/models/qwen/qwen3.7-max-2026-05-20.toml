@@ -1,0 +1,19 @@
+schema = 2
+name = "Qwen3.7 Max (2026-05-20)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+output = 64000
+
+[cost.text.input]
+price = 1.25
+
+[cost.text.input.cache]
+read = 0.25
+
+[cost.text.output]
+price = 3.75

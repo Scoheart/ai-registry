@@ -1,0 +1,18 @@
+schema = 2
+name = "MiniMax-M2.7"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 200000
+
+[cost.text.input]
+price = 0.3
+
+[cost.text.output]
+price = 1.2
+
+[capabilities.tools]
+supported = true

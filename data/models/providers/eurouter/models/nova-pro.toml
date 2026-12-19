@@ -1,0 +1,17 @@
+schema = 2
+name = "Amazon Nova Pro"
+
+[limit]
+context = 300000
+
+[cost.text.input]
+price = 1.05
+
+[cost.text.input.cache]
+read = 0.2625
+
+[cost.text.output]
+price = 4.2
+
+[capabilities.tools]
+supported = true

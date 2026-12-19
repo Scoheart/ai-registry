@@ -1,0 +1,15 @@
+schema = 2
+name = "MiniMax M2 (Apertis AI)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.15
+
+[cost.text.output]
+price = 0.45
+
+[limit]
+context = 197000

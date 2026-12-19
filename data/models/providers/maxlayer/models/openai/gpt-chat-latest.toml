@@ -1,0 +1,15 @@
+schema = 2
+name = "OpenAI: GPT Chat Latest"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 5.697
+
+[cost.text.output]
+price = 34.182
+
+[limit]
+context = 400000

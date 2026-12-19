@@ -1,0 +1,15 @@
+schema = 2
+name = "DeepSeek R1 0528 (Apertis AI)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.5
+
+[cost.text.output]
+price = 2.18
+
+[limit]
+context = 164000

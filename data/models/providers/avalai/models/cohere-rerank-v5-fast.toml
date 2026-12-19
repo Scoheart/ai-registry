@@ -1,0 +1,16 @@
+schema = 2
+name = "Cohere Rerank v5 Fast"
+type = "reranking"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 32768
+
+[cost.text.input]
+price = 0.02
+
+[cost.text.output]
+price = 0

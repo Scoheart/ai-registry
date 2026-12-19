@@ -1,0 +1,18 @@
+schema = 2
+name = "Devstral 2 123B Instruct"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 200000
+
+[cost.text.input]
+price = 0.48
+
+[cost.text.output]
+price = 2.4
+
+[capabilities.tools]
+supported = true

@@ -1,0 +1,14 @@
+version = 1
+_existing_only = true
+icon = "nearai.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://cloud-api.near.ai/v1"
+auth_required = true
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://cloud-api.near.ai/v1"
+auth_required = true
+catalog_pricing = false

@@ -1,0 +1,15 @@
+schema = 2
+name = "Qwen4 35B A3B Obliterated (Moyra)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1048576
+
+[cost.text.input]
+price = 0.0587
+
+[cost.text.output]
+price = 0.2935

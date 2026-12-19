@@ -1,0 +1,13 @@
+schema = 2
+base_model = "perplexity/sonar"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "Perplexity: Sonar"
+
+[cost.text.input]
+price = 1.1394
+
+[cost.text.output]
+price = 1.1394
+
+[limit]
+context = 127072

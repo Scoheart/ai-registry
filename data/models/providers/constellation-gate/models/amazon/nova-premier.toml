@@ -1,0 +1,12 @@
+schema = 2
+base_model = "amazon/nova-premier"
+base_model_omit = [ "reasoning" ]
+
+[cost.text.input]
+price = 2.5
+
+[cost.text.input.cache]
+read = 0.625
+
+[cost.text.output]
+price = 12.5

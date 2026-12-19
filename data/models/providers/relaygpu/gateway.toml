@@ -1,0 +1,9 @@
+version = 1
+id = "relaygpu"
+api_key_url = "https://dashboard.relaygpu.com/auth"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://relaygpu.com/v2/openai/v1"
+auth_required = true
+catalog_pricing = false

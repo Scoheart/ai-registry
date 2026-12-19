@@ -1,0 +1,15 @@
+schema = 2
+name = "GPT 6 Astra (Moyra)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1048576
+
+[cost.text.input]
+price = 0.1981
+
+[cost.text.output]
+price = 0.9898

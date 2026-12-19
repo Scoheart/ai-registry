@@ -1,0 +1,15 @@
+schema = 2
+name = "hy4-preview (onomeo)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 1.25
+
+[cost.text.input.cache]
+read = 0.063
+
+[cost.text.output]
+price = 3.75

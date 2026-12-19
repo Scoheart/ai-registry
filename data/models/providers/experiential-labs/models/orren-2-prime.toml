@@ -1,0 +1,15 @@
+schema = 2
+name = "Orren 2 Prime"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.9
+
+[cost.text.input.cache]
+read = 0.008
+
+[cost.text.output]
+price = 2

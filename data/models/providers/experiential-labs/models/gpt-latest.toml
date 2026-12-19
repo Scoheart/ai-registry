@@ -1,0 +1,16 @@
+schema = 2
+name = "GPT Latest"
+
+[modalities]
+input = [ "application/pdf", "image", "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1050000
+output = 128000
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

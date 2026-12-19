@@ -1,0 +1,15 @@
+schema = 2
+name = "gemini-4-hydrogen"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.45
+
+[cost.text.input.cache]
+read = 0.045
+
+[cost.text.output]
+price = 2.25

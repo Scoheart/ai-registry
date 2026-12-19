@@ -1,0 +1,10 @@
+schema = 2
+base_model = "aion-labs/aion-rp-llama-3.1-8b"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "aion-labs/aion-rp-llama-3.1-8b (OceanToken)"
+
+[cost.text.input]
+price = 0.8
+
+[cost.text.output]
+price = 1.6

@@ -1,0 +1,12 @@
+schema = 2
+base_model = "xai/grok-4.3"
+base_model_omit = [ "reasoning", "tool_call", "modalities" ]
+
+[limit]
+output = 32768
+
+[cost.text.input]
+price = 1.25
+
+[cost.text.output]
+price = 2.5

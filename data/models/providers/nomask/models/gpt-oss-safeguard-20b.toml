@@ -1,0 +1,25 @@
+schema = 2
+name = "gpt-oss-safeguard-20b"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 131000
+output = 66000
+
+[cost.text.input]
+price = 0.21
+
+[cost.text.input.cache]
+read = 0.11
+
+[cost.text.output]
+price = 0.45
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

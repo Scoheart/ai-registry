@@ -1,0 +1,15 @@
+schema = 2
+name = "Gemma 3 4B (Apertis AI)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.02
+
+[cost.text.output]
+price = 0.04
+
+[limit]
+context = 131000

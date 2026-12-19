@@ -1,0 +1,13 @@
+schema = 2
+name = "eleven_flash_v2"
+type = "speech"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]
+
+[cost.text.input]
+price = 40
+
+[cost.text.output]
+price = 40

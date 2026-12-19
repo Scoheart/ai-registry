@@ -1,0 +1,18 @@
+schema = 2
+name = "Alibaba:DeepSeek-V4.1-Flash"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+
+[cost.text.input]
+price = 0.3
+
+[cost.text.input.cache]
+read = 0.03
+
+[cost.text.output]
+price = 1.2

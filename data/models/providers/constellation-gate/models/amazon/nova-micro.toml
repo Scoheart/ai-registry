@@ -1,0 +1,13 @@
+schema = 2
+base_model = "amazon/nova-micro"
+base_model_omit = [ "reasoning" ]
+name = "Nova Micro (APAC)"
+
+[cost.text.input]
+price = 0.035
+
+[cost.text.input.cache]
+read = 0.00875
+
+[cost.text.output]
+price = 0.14

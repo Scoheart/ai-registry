@@ -2,14 +2,17 @@ import { createHash } from 'node:crypto';
 import { access, mkdir, readdir, readFile, unlink, writeFile } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
 import { parseArgs } from 'node:util';
-import { lintModelOverlay } from '../src/model-lint.ts';
-import { checkSnapshot, compilePublicCatalog } from '../src/public-catalog.ts';
+import { readModelSnapshot, writeModelShards } from './model-shards.ts';
+import { readModelSources } from '../src/model-source.ts';
+import { compileCatalogFeed } from '../src/compile.ts';
+import { standardCatalog, verifyUpstream } from '../src/standard-catalog.ts';
+import { checkSnapshot, projectApplication, linkedProviders } from '../src/public-catalog.ts';
 import { writeMcpSnapshots, writeOfferSnapshots, writeSnapshot } from './snapshots.ts';
-import { iconsDir, overlayPath, root } from './paths.ts';
+import { iconsDir, providersDir, root } from './paths.ts';
 
 const modelsDev = 'https://models.dev/api.json?type=all';
-const { values: { source, output } } = parseArgs({
-  options: { source: { type: 'string' }, output: { type: 'string' } },
+const { values: { source, 'output-dir': outputDir } } = parseArgs({
+  options: { source: { type: 'string' }, 'output-dir': { type: 'string' } },
 });
 
 async function readPrimary() {
@@ -19,11 +22,14 @@ async function readPrimary() {
   return response.json();
 }
 
-const [primary, overlayProviders] = await Promise.all([
+const [primary, sources] = await Promise.all([
   readPrimary(),
-  readFile(join(root, overlayPath), 'utf8').then(lintModelOverlay),
+  readModelSources(providersDir),
 ]);
-const catalog = compilePublicCatalog(primary, overlayProviders);
+verifyUpstream(primary);
+const { overlay: overlayProviders, bases, links } = sources;
+const merged = compileCatalogFeed(primary, overlayProviders);
+const catalog = projectApplication(merged);
 
 const missingIcons: string[] = [];
 for (const [id, provider] of Object.entries(catalog)) {
@@ -38,19 +44,28 @@ if (missingIcons.length > 0) {
   throw new Error(`Missing icon files under data/models/icons/: ${missingIcons.slice(0, 10).join(', ')}`);
 }
 
-const json = JSON.stringify(catalog, null, 2) + '\n';
 const providers = Object.values(catalog);
-const modelDist = join(root, 'dist', 'models');
-const snapshot = join(modelDist, 'model-providers.json');
-const destination = output ? resolve(output) : snapshot;
-if (destination === snapshot) {
-  // Validate before writing any part of dist, including the MCP catalog and icons.
-  const previous = JSON.parse(await readFile(snapshot, 'utf8'));
+const published = join(root, 'dist', 'models');
+const modelDist = outputDir ? resolve(outputDir) : published;
+const previous = await readModelSnapshot(modelDist);
+if (previous) {
   const { warnings, ...comparison } = checkSnapshot(previous, catalog, overlayProviders);
   console.log('Compared with previous snapshot:', comparison);
   for (const warning of warnings) console.warn('Catalog change warning:', warning);
+} else {
+  checkSnapshot({}, catalog, overlayProviders);
+  console.log('No previous model index; creating the initial snapshot.');
 }
-if (!output) {
+const { catalog: combined, gaps } = standardCatalog(primary, merged, sources);
+const shards = linkedProviders(primary, catalog, bases, links);
+await writeModelShards(modelDist, shards);
+const definitions = { labs: sources.labs, models: sources.definitions };
+await writeSnapshot(join(modelDist, 'definitions.json'), JSON.stringify(definitions) + '\n');
+await writeSnapshot(join(modelDist, 'api.json'), JSON.stringify(combined.providers) + '\n');
+await writeSnapshot(join(modelDist, 'coverage.json'), JSON.stringify(gaps) + '\n');
+await writeSnapshot(join(modelDist, 'models.json'), JSON.stringify(combined.models) + '\n');
+await writeSnapshot(join(modelDist, 'catalog.json'), JSON.stringify(combined) + '\n');
+if (modelDist === published) {
   await writeOfferSnapshots(root);
   await writeMcpSnapshots(root);
   const publishedIcons = join(modelDist, 'icons');
@@ -66,6 +81,5 @@ if (!output) {
   await Promise.all(files.filter(file => file.isFile() && !icons.has(file.name))
     .map(file => unlink(join(publishedIcons, file.name))));
 }
-const sha = await writeSnapshot(destination, json);
 const models = providers.reduce((count, provider) => count + Object.keys(provider.models).length, 0);
-console.log(`Built ${providers.length} providers and ${models} models. SHA-256 ${sha}`);
+console.log(`Built ${providers.length} providers and ${models} models.`);

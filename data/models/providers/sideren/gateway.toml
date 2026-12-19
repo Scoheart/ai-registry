@@ -1,0 +1,21 @@
+version = 1
+id = "sideren"
+homepage = "https://www.sideren.io/"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.sideren.io/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://api.sideren.io/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://api.sideren.io"
+auth_required = true
+catalog_pricing = false

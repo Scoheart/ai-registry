@@ -1,0 +1,7 @@
+schema = 2
+base_model = "google/gemini-4-carbon"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "Gemini 4 Carbon (Rapid Router)"
+
+[limit]
+context = 1050000

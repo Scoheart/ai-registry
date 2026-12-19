@@ -1,0 +1,22 @@
+version = 1
+id = "krafton-raon"
+api_key_url = "https://raon-console.krafton.ai/api-keys"
+icon = "krafton-raon.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://raon-api.krafton.ai/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://raon-api.krafton.ai/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://raon-api.krafton.ai/v1"
+auth_required = true
+catalog_pricing = false

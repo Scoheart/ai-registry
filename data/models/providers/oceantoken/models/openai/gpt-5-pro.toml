@@ -1,0 +1,13 @@
+schema = 2
+base_model = "openai/gpt-5-pro"
+base_model_omit = [ "reasoning", "tool_call", "limit.input", "limit.output" ]
+name = "gpt-5-pro (OceanToken)"
+
+[cost.text.input]
+price = 13.5
+
+[cost.text.output]
+price = 108
+
+[limit]
+context = 272000

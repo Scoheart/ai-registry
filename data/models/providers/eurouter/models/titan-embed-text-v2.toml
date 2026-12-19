@@ -1,0 +1,12 @@
+schema = 2
+name = "Amazon Titan Embeddings v2"
+type = "embedding"
+
+[limit]
+context = 8000
+
+[cost.text.input]
+price = 0.2
+
+[cost.text.output]
+price = 0

@@ -1,0 +1,22 @@
+version = 1
+_existing_only = true
+api_key_url = "https://open.bigmodel.cn/usercenter/apikeys"
+icon = "zai.svg"
+search_names = [ "Zhipu AI Coding Plan (China)" ]
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://open.bigmodel.cn/api/coding/paas/v4"
+auth_required = true
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://open.bigmodel.cn/api/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://open.bigmodel.cn/api/anthropic/v1"
+auth_required = true
+catalog_pricing = false

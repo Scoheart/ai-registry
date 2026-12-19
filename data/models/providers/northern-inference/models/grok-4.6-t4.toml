@@ -1,0 +1,13 @@
+schema = 2
+name = "grok-4.6-t4"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 500000
+output = 500000
+
+[capabilities.tools]
+supported = true

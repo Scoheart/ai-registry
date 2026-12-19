@@ -1,0 +1,10 @@
+schema = 2
+base_model = "radixark/daisyrose-27b"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "RadixArk: DaisyRose 27B (Nebula AI Router)"
+
+[cost.text.input]
+price = 0.165
+
+[cost.text.output]
+price = 2.0625

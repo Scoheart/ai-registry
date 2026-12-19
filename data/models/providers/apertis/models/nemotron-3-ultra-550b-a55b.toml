@@ -1,0 +1,15 @@
+schema = 2
+name = "Nemotron 3 Ultra (Apertis AI)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.5
+
+[cost.text.output]
+price = 2.5
+
+[limit]
+context = 1000000

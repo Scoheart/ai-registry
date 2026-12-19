@@ -1,0 +1,15 @@
+schema = 2
+name = "aion-labs/aion-3.5-mini (OceanToken)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.7
+
+[cost.text.output]
+price = 1.4
+
+[limit]
+context = 262144

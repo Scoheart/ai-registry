@@ -1,0 +1,22 @@
+version = 1
+homepage = "https://openscale.so/"
+id = "openscale"
+models_url = "https://api.openscale.so/v1/models"
+
+[[connections]]
+auth_required = true
+base_url = "https://api.openscale.so/v1"
+catalog_pricing = false
+protocol = "openai-compatible"
+
+[[connections]]
+auth_required = true
+base_url = "https://api.openscale.so/v1"
+catalog_pricing = false
+protocol = "openai-responses"
+
+[[connections]]
+auth_required = true
+base_url = "https://api.openscale.so/anthropic"
+catalog_pricing = false
+protocol = "anthropic"

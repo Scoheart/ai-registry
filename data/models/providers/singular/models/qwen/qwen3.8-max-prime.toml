@@ -1,0 +1,18 @@
+schema = 2
+name = "Qwen3.8 Max Prime"
+
+[cost.text.input]
+price = 3.800002
+
+[cost.text.output]
+price = 11.400005
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

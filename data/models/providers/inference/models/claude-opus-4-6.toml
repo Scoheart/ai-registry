@@ -1,0 +1,13 @@
+schema = 2
+name = "claude-opus-4-6"
+
+[limit]
+context = 1000000
+output = 128000
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

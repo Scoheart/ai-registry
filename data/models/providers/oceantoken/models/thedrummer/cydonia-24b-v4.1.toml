@@ -1,0 +1,13 @@
+schema = 2
+base_model = "thedrummer/cydonia-24b-v4.1"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "cydonia-24b-v4.1 (OceanToken)"
+
+[cost.text.input]
+price = 0.3
+
+[cost.text.output]
+price = 0.5
+
+[limit]
+context = 131000

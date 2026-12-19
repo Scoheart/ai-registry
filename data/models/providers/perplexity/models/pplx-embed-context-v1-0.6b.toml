@@ -1,0 +1,13 @@
+schema = 2
+name = "PPLX Embed Context v1 0.6B"
+type = "embedding"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.008
+
+[cost.text.output]
+price = 0

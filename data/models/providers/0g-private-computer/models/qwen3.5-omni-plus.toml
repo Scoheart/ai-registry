@@ -1,0 +1,12 @@
+schema = 2
+name = "Qwen3.5-Omni-Plus"
+
+[modalities]
+input = [ "text", "audio", "image", "video" ]
+output = [ "text" ]
+
+[limit]
+context = 196608
+
+[capabilities.tools]
+supported = true

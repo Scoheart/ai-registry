@@ -1,0 +1,16 @@
+schema = 2
+name = "qwen/qwen3-embedding-8b (OceanToken)"
+type = "embedding"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.01
+
+[cost.text.output]
+price = 0
+
+[limit]
+context = 40960

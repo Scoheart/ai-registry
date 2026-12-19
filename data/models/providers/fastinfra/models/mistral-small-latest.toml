@@ -1,0 +1,10 @@
+schema = 2
+name = "mistral-small-latest"
+
+[limit]
+context = 32768
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

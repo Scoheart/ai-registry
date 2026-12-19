@@ -1,0 +1,9 @@
+version = 1
+id = "plugsky"
+api_key_url = "https://plugsky.com/dashboard"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.plugsky.com/v1"
+auth_required = true
+catalog_pricing = false

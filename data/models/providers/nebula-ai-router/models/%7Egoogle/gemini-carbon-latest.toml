@@ -1,0 +1,15 @@
+schema = 2
+name = "Google: Gemini Carbon Latest (Nebula AI Router)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 4.4
+
+[cost.text.output]
+price = 22
+
+[limit]
+context = 1048576

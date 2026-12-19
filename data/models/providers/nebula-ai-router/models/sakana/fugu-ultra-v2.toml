@@ -1,0 +1,10 @@
+schema = 2
+base_model = "sakana/fugu-ultra-v2"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "Sakana: Fugu Ultra v2 (Nebula AI Router)"
+
+[cost.text.input]
+price = 5.5
+
+[cost.text.output]
+price = 33

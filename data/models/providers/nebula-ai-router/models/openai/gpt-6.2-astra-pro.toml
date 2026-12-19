@@ -1,0 +1,15 @@
+schema = 2
+name = "OpenAI: GPT-6.2 Astra Pro (Nebula AI Router)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 8.8
+
+[cost.text.output]
+price = 44
+
+[limit]
+context = 1050000

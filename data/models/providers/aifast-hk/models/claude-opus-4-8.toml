@@ -1,0 +1,21 @@
+schema = 2
+name = "claude-opus-4-8"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+
+[cost.text.input]
+price = 5
+
+[cost.text.input.cache]
+read = 0.5
+
+[cost.text.output]
+price = 25
+
+[capabilities.tools]
+supported = true

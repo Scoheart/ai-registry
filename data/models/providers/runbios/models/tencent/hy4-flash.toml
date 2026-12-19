@@ -1,0 +1,13 @@
+schema = 2
+base_model = "tencent/hy4-flash"
+base_model_omit = [ "reasoning", "tool_call", "limit.input", "limit.output" ]
+name = "Hy4 Flash (Run BiOS)"
+
+[cost.text.input]
+price = 0.07
+
+[cost.text.output]
+price = 0.28
+
+[limit]
+context = 1000000

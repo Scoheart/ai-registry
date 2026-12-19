@@ -1,0 +1,16 @@
+schema = 2
+name = "OpenAI: Text Embedding Ada 002"
+type = "embedding"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.11394
+
+[cost.text.output]
+price = 0
+
+[limit]
+context = 8192

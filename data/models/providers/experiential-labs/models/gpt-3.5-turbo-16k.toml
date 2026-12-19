@@ -1,0 +1,22 @@
+schema = 2
+name = "GPT-3.5 Turbo 16K"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 16385
+output = 4096
+
+[cost.text.input]
+price = 3.165
+
+[cost.text.input.cache]
+read = 3.165
+
+[cost.text.output]
+price = 4.22
+
+[capabilities.tools]
+supported = true

@@ -1,0 +1,10 @@
+version = 1
+id = "hyperbolic"
+api_key_url = "https://app.hyperbolic.ai/settings/api-keys"
+icon = "hyperbolic.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.hyperbolic.ai/inference/v1"
+auth_required = true
+catalog_pricing = false

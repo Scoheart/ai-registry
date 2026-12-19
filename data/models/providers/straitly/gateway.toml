@@ -1,0 +1,15 @@
+version = 1
+id = "straitly"
+homepage = "https://straitly.ai/"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.straitly.ai/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://api.straitly.ai"
+auth_required = true
+catalog_pricing = false

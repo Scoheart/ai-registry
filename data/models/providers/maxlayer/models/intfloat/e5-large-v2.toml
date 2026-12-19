@@ -1,0 +1,16 @@
+schema = 2
+name = "Intfloat: E5-Large-v2"
+type = "embedding"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.011394
+
+[cost.text.output]
+price = 0
+
+[limit]
+context = 512

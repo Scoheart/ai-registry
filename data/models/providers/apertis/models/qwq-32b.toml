@@ -1,0 +1,15 @@
+schema = 2
+name = "QwQ 32B (Apertis AI)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.29
+
+[cost.text.output]
+price = 0.39
+
+[limit]
+context = 41000

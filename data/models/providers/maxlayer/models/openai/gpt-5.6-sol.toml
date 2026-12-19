@@ -1,0 +1,10 @@
+schema = 2
+base_model = "openai/gpt-5.6-sol"
+base_model_omit = [ "reasoning", "tool_call", "limit.input", "limit.output" ]
+name = "OpenAI: GPT-5.6 Sol"
+
+[cost.text.input]
+price = 5.697
+
+[cost.text.output]
+price = 34.182

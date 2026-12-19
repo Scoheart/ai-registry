@@ -1,0 +1,13 @@
+schema = 2
+name = "mistral-large"
+type = "chat"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 2
+
+[cost.text.output]
+price = 6

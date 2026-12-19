@@ -1,0 +1,15 @@
+schema = 2
+name = "Anthropic: Claude Fable 5.1 (Nebula AI Router)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 11
+
+[cost.text.output]
+price = 55
+
+[limit]
+context = 1000000

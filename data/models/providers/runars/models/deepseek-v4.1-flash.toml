@@ -1,0 +1,12 @@
+schema = 2
+name = "DeepSeek V4.1 Flash"
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

@@ -1,0 +1,14 @@
+version = 1
+_existing_only = true
+icon = "standardcompute.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.stdcmpt.com/v1"
+auth_required = true
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://api.stdcmpt.com/v1"
+auth_required = true
+catalog_pricing = false

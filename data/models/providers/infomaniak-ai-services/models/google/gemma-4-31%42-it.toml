@@ -1,0 +1,12 @@
+schema = 2
+name = "Gemma 4 31B IT"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 100000
+
+[capabilities.tools]
+supported = true

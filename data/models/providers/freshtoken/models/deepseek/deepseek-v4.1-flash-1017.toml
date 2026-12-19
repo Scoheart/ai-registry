@@ -1,0 +1,10 @@
+schema = 2
+base_model = "deepseek/deepseek-v4.1-flash-1017"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "deepseek/deepseek-v4.1-flash-1017 (FreshToken)"
+
+[cost.text.input]
+price = 0.18
+
+[cost.text.output]
+price = 0.72

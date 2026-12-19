@@ -1,0 +1,23 @@
+schema = 2
+name = "Qwen 3.7 Plus"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 256000
+output = 32768
+
+[cost.text.input]
+price = 0.296313
+
+[cost.text.input.cache]
+read = 0.029631
+write = 0.370392
+
+[cost.text.output]
+price = 1.18525
+
+[capabilities.tools]
+supported = true

@@ -1,0 +1,25 @@
+schema = 2
+name = "GLM 4.7 Flash Heretic"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 200000
+output = 24000
+
+[cost.text.input]
+price = 0.0945
+
+[cost.text.input.cache]
+read = 0.0473
+
+[cost.text.output]
+price = 0.54
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

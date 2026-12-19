@@ -1,0 +1,16 @@
+schema = 2
+name = "Google: Gemini Embedding 2 Preview (Nebula AI Router)"
+type = "embedding"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.22
+
+[cost.text.output]
+price = 0
+
+[limit]
+context = 8192

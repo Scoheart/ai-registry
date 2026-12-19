@@ -1,0 +1,15 @@
+schema = 2
+name = "Mistral: Mistral Large 4 (Nebula AI Router)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.77
+
+[cost.text.output]
+price = 2.31
+
+[limit]
+context = 1048576

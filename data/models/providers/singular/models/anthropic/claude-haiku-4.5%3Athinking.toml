@@ -1,0 +1,18 @@
+schema = 2
+name = "Claude Haiku 4.5 Thinking"
+
+[cost.text.input]
+price = 0.95
+
+[cost.text.output]
+price = 4.750002
+
+[limit]
+context = 200000
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

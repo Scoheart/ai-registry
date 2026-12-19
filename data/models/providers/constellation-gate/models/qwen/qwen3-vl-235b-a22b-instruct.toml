@@ -1,0 +1,22 @@
+schema = 2
+name = "Qwen3 VL 235B A22B Instruct"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 262144
+output = 16384
+
+[cost.text.input]
+price = 0.22
+
+[cost.text.input.cache]
+read = 0.121
+
+[cost.text.output]
+price = 0.968
+
+[capabilities.tools]
+supported = true

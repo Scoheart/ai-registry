@@ -1,0 +1,19 @@
+schema = 2
+name = "NVIDIA-Nemotron-3.5-Super-VL"
+
+[cost.text.input]
+price = 0.16
+
+[cost.text.input.cache]
+read = 0.02
+
+[cost.text.output]
+price = 0.54
+
+[limit]
+context = 32768
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

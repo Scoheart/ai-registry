@@ -1,0 +1,15 @@
+schema = 2
+base_model = "google/gemini-4-hydrogen"
+
+[limit]
+output = 524288
+
+[cost.text.input]
+price = 0.134744
+
+[cost.text.input.cache]
+read = 0.006738
+write = 0.007483
+
+[cost.text.output]
+price = 0.673719

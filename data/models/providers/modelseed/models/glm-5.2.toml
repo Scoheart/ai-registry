@@ -1,0 +1,18 @@
+schema = 2
+name = "glm-5.2 (Modelseed)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.820727
+
+[cost.text.input.cache]
+read = 0.205182
+
+[cost.text.output]
+price = 2.872546
+
+[limit]
+context = 1000000

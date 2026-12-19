@@ -1,0 +1,21 @@
+schema = 2
+name = "Kimi k2.6"
+
+[cost.text.input]
+price = 0.12
+
+[cost.text.output]
+price = 0.54
+
+[limit]
+context = 262000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.reasoning]
+supported = true
+
+[capabilities.tools]
+supported = true

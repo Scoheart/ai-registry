@@ -1,0 +1,23 @@
+schema = 2
+name = "gpt-6.1-sol-t4"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+output = 131072
+
+[cost.text.input]
+price = 2
+
+[cost.text.input.cache]
+read = 0.1
+write = 2.5
+
+[cost.text.output]
+price = 10
+
+[capabilities.tools]
+supported = true

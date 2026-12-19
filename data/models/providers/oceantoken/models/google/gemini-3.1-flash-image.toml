@@ -1,0 +1,8 @@
+schema = 2
+base_model = "google/gemini-3.1-flash-image"
+base_model_omit = [ "reasoning", "tool_call", "limit" ]
+name = "gemini-3.1-flash-image (OceanToken)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "image" ]

@@ -1,0 +1,22 @@
+schema = 2
+name = "Ling 3.1 Flash"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1048576
+output = 262144
+
+[cost.text.input]
+price = 0.0825
+
+[cost.text.input.cache]
+read = 0.0165
+
+[cost.text.output]
+price = 0.2475
+
+[capabilities.tools]
+supported = true

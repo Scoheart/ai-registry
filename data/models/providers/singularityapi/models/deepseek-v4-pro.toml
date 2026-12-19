@@ -1,0 +1,15 @@
+schema = 2
+name = "DeepSeek V4 Pro (SingularityAPI)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+
+[cost.text.input]
+price = 0.392
+
+[cost.text.output]
+price = 0.783

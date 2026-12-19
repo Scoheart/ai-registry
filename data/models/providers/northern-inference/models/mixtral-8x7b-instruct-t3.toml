@@ -1,0 +1,20 @@
+schema = 2
+name = "mixtral-8x7b-instruct-t3"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 32000
+output = 4096
+
+[cost.text.input]
+price = 0.52
+
+[cost.text.input.cache]
+read = 0.52
+write = 1.04
+
+[cost.text.output]
+price = 0.81

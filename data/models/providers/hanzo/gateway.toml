@@ -1,0 +1,15 @@
+version = 1
+id = "hanzo"
+icon = "hanzo.svg"
+api_key_url = "https://platform.hanzo.ai/api-keys"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.hanzo.ai/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://api.hanzo.ai/v1"
+auth_required = true

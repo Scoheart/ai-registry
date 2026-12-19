@@ -1,0 +1,15 @@
+schema = 2
+name = "Qwen: Qwen3.6 27B (TEE)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.2739
+
+[cost.text.output]
+price = 2.673
+
+[limit]
+context = 262144

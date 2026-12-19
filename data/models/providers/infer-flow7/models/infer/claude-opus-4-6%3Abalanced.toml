@@ -1,0 +1,15 @@
+schema = 2
+name = "infer/claude-opus-4-6:balanced (Infer by Flow7)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 3.18
+
+[cost.text.input.cache]
+read = 0.32
+
+[cost.text.output]
+price = 15.9

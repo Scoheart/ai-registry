@@ -1,0 +1,13 @@
+schema = 2
+name = "Qwen 3.8 Omni Flash"
+
+[modalities]
+input = [ "text", "image", "audio", "video" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+output = 131072
+
+[capabilities.tools]
+supported = true

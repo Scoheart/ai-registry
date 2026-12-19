@@ -1,0 +1,21 @@
+schema = 2
+name = "Sonar Reasoning Pro"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 128000
+
+[cost.text.input]
+price = 2.11
+
+[cost.text.input.cache]
+read = 2.11
+
+[cost.text.output]
+price = 8.44
+
+[capabilities.reasoning]
+supported = true

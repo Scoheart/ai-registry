@@ -1,0 +1,15 @@
+schema = 2
+name = "Llama 3.2 3b Instruct"
+
+[cost.text.input]
+price = 0.0475
+
+[cost.text.output]
+price = 0.3135
+
+[limit]
+context = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

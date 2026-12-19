@@ -1,0 +1,10 @@
+schema = 2
+base_model = "xiaomi/mimo-v2.6-flash"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "Xiaomi: MiMo-V2.6-Flash"
+
+[cost.text.input]
+price = 0.159516
+
+[cost.text.output]
+price = 0.319032

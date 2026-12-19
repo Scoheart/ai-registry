@@ -1,0 +1,22 @@
+schema = 2
+name = "Muse Spark 1.3 Contributor"
+
+[limit]
+context = 1048576
+output = 524288
+
+[cost.text.input]
+price = 0.083165
+
+[cost.text.input.cache]
+read = 0.001664
+write = 0.083165
+
+[cost.text.output]
+price = 0.16633
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

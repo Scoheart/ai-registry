@@ -1,0 +1,22 @@
+schema = 2
+name = "GPT-4o"
+
+[modalities]
+input = [ "text", "application/pdf" ]
+output = [ "text" ]
+
+[limit]
+context = 128000
+output = 16384
+
+[cost.text.input]
+price = 2.5
+
+[cost.text.input.cache]
+read = 1.25
+
+[cost.text.output]
+price = 10
+
+[capabilities.tools]
+supported = true

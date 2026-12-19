@@ -1,0 +1,15 @@
+schema = 2
+name = "SpaceXSI: Grok 4.3 (Nebula AI Router)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 1.375
+
+[cost.text.output]
+price = 2.75
+
+[limit]
+context = 1000000

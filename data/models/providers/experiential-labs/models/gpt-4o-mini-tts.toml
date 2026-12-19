@@ -1,0 +1,16 @@
+schema = 2
+name = "GPT-4o Mini Tts"
+type = "audio"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]
+
+[limit]
+output = 16384
+
+[cost.text.input]
+price = 0.6
+
+[cost.text.output]
+price = 12

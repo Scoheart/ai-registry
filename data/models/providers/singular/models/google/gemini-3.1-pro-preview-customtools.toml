@@ -1,0 +1,10 @@
+schema = 2
+base_model = "google/gemini-3.1-pro-preview-customtools"
+base_model_omit = [ "reasoning", "limit.output" ]
+name = "Gemini 3.1 Pro (Preview Custom Tools)"
+
+[cost.text.input]
+price = 1.900001
+
+[cost.text.output]
+price = 11.400005

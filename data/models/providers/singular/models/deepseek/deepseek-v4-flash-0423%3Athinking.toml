@@ -1,0 +1,18 @@
+schema = 2
+name = "DeepSeek V4 Flash 0423 (Thinking)"
+
+[cost.text.input]
+price = 0.133
+
+[cost.text.output]
+price = 0.266
+
+[limit]
+context = 1048576
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

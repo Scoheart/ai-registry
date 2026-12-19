@@ -1,0 +1,15 @@
+schema = 2
+name = "GPT-6.3 Astra (you.bot)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 2.24
+
+[cost.text.input.cache]
+read = 0.112
+
+[cost.text.output]
+price = 11.2

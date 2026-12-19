@@ -1,0 +1,19 @@
+schema = 2
+name = "GPT-6 Luna Decisions"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 922000
+
+[cost.text.input]
+price = 0.1
+
+[cost.text.input.cache]
+read = 0.1
+write = 0.1
+
+[cost.text.output]
+price = 0

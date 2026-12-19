@@ -1,0 +1,15 @@
+schema = 2
+name = "Phi 4 Multimodal Instruct (Apertis AI)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.07
+
+[cost.text.output]
+price = 0.14
+
+[limit]
+context = 131000

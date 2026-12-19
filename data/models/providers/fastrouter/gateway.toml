@@ -1,0 +1,14 @@
+version = 1
+_existing_only = true
+icon = "fastrouter.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://go.fastrouter.ai/api/v1"
+auth_required = true
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.fastrouter.ai/api/v1"
+auth_required = true
+catalog_pricing = false

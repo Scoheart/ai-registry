@@ -1,0 +1,22 @@
+schema = 2
+name = "Sonar Pro Search"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 200000
+output = 8000
+
+[cost.text.input]
+price = 3.165
+
+[cost.text.input.cache]
+read = 3.165
+
+[cost.text.output]
+price = 15.825
+
+[capabilities.reasoning]
+supported = true

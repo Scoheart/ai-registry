@@ -1,0 +1,15 @@
+schema = 2
+name = "Mistral: Codestral 2508 (Nebula AI Router)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.33
+
+[cost.text.output]
+price = 0.99
+
+[limit]
+context = 256000

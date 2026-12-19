@@ -1,0 +1,16 @@
+schema = 2
+name = "Liquid D1.3 (OpenRouter)"
+type = "decision"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 65536
+
+[cost.text.input]
+price = 0.02
+
+[cost.text.output]
+price = 0

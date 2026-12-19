@@ -1,0 +1,19 @@
+schema = 2
+name = "Voxtral Small 24B 2507"
+
+[modalities]
+input = [ "text", "audio" ]
+output = [ "text" ]
+
+[limit]
+context = 32768
+output = 26214
+
+[cost.text.input]
+price = 0.1
+
+[cost.text.output]
+price = 0.3
+
+[capabilities.tools]
+supported = true

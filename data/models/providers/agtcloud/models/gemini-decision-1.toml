@@ -1,0 +1,12 @@
+schema = 2
+name = "gemini-decision-1"
+type = "decision"
+
+[limit]
+context = 262144
+
+[cost.text.input]
+price = 0.1
+
+[cost.text.output]
+price = 0.4

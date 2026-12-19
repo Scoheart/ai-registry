@@ -1,0 +1,12 @@
+schema = 2
+name = "Google: Nano Banana 2 (Gemini 3.1 Flash Image Preview)"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image", "text" ]
+
+[limit]
+context = 65536
+
+[capabilities.reasoning]
+supported = true

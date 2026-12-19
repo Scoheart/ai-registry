@@ -1,0 +1,24 @@
+schema = 2
+name = "SubQ Savant Latest"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 4000000
+
+[cost.text.input]
+price = 0.1
+
+[cost.text.input.cache]
+read = 0.01
+
+[cost.text.output]
+price = 0.5
+
+[capabilities.reasoning]
+supported = true
+
+[capabilities.tools]
+supported = true

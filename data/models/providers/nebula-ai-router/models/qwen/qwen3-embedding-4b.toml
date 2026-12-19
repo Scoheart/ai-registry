@@ -1,0 +1,16 @@
+schema = 2
+name = "Qwen: Qwen3 Embedding 4B (Nebula AI Router)"
+type = "embedding"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.022
+
+[cost.text.output]
+price = 0
+
+[limit]
+context = 32768

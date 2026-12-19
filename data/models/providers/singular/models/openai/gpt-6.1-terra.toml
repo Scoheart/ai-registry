@@ -1,0 +1,10 @@
+schema = 2
+base_model = "openai/gpt-6.1-terra"
+base_model_omit = [ "reasoning", "limit.input", "limit.output" ]
+name = "GPT 6.1 Terra"
+
+[cost.text.input]
+price = 0.95
+
+[cost.text.output]
+price = 4.750002

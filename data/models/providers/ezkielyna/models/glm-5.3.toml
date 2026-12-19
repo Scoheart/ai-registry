@@ -1,0 +1,13 @@
+schema = 2
+base_model = "zhipuai/glm-5.3"
+base_model_omit = [ "reasoning", "limit" ]
+name = "GLM-5.3 (Ezkielyna)"
+
+[cost.text.input]
+price = 0.377
+
+[cost.text.input.cache]
+read = 0.0941
+
+[cost.text.output]
+price = 1.32

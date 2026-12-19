@@ -1,0 +1,16 @@
+version = 1
+id = "qora"
+models_url = "https://qoraapi.com/v1/models"
+homepage = "https://qoraapi.com/"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://qoraapi.com/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://qoraapi.com"
+auth_required = true
+catalog_pricing = false

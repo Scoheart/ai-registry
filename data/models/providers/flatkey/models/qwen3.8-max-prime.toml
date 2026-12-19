@@ -1,0 +1,15 @@
+schema = 2
+name = "qwen3.8-max-prime"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 5
+
+[cost.text.input.cache]
+read = 0.625
+
+[cost.text.output]
+price = 15

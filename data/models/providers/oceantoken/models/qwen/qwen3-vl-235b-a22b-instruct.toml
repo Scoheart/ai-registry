@@ -1,0 +1,15 @@
+schema = 2
+name = "qwen3-vl-235b-a22b-instruct (OceanToken)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.21
+
+[cost.text.output]
+price = 1.9
+
+[limit]
+context = 131000

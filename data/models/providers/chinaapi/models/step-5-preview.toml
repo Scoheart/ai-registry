@@ -1,0 +1,15 @@
+schema = 2
+name = "step-5-preview (ChinaAPI)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 1
+
+[cost.text.output]
+price = 2.7
+
+[limit]
+context = 1000000

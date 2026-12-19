@@ -1,0 +1,18 @@
+schema = 2
+name = "Qwen 4 Max"
+
+[cost.text.input]
+price = 1.342351
+
+[cost.text.output]
+price = 4.028002
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

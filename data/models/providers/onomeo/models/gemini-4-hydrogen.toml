@@ -1,0 +1,15 @@
+schema = 2
+name = "gemini-4-hydrogen (onomeo)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 2.25
+
+[cost.text.input.cache]
+read = 0.11
+
+[cost.text.output]
+price = 11.25

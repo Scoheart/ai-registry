@@ -1,0 +1,22 @@
+schema = 2
+name = "Kimi K2.7 Code"
+
+[modalities]
+input = [ "text", "image", "video" ]
+output = [ "text" ]
+
+[limit]
+context = 262144
+output = 262144
+
+[cost.text.input]
+price = 0.894
+
+[cost.text.input.cache]
+read = 0.1788
+
+[cost.text.output]
+price = 3.713
+
+[capabilities.tools]
+supported = true

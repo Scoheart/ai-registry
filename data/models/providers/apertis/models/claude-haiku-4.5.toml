@@ -1,0 +1,15 @@
+schema = 2
+name = "Claude Haiku 4.5 (Apertis AI)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 1
+
+[cost.text.output]
+price = 5
+
+[limit]
+context = 200000

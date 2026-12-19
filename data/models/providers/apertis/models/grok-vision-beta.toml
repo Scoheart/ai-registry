@@ -1,0 +1,15 @@
+schema = 2
+name = "Grok Vision Beta (Apertis AI)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 15
+
+[cost.text.output]
+price = 45
+
+[limit]
+context = 8000

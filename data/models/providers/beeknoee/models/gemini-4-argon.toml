@@ -1,0 +1,13 @@
+schema = 2
+name = "gemini-4-argon"
+status = "deprecated"
+
+[modalities]
+input = [ "text", "image", "audio", "video" ]
+output = [ "text" ]
+
+[limit]
+context = 1048576
+
+[capabilities.reasoning]
+supported = true

@@ -1,0 +1,43 @@
+schema = 2
+name = "GPT-5.6 Sol"
+
+[limit]
+context = 1050000
+input = 922000
+output = 128000
+
+[cost.text.input]
+price = 5.5
+
+[cost.text.input.cache]
+read = 0.55
+write = 6.875
+
+[[cost.text.input.overrides]]
+price = 11
+
+[cost.text.input.overrides.when.context]
+gt = 272000
+
+[cost.text.input.overrides.cache]
+read = 1.1
+write = 13.75
+
+[cost.text.output]
+price = 33
+
+[[cost.text.output.overrides]]
+price = 49.5
+
+[cost.text.output.overrides.when.context]
+gt = 272000
+
+[modalities]
+input = [ "text", "image", "application/pdf" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

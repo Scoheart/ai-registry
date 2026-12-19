@@ -1,0 +1,15 @@
+schema = 2
+name = "DeepSeek V4.1 Flash"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.075
+
+[cost.text.output]
+price = 0.3
+
+[capabilities.tools]
+supported = true

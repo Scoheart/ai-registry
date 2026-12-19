@@ -1,0 +1,22 @@
+schema = 2
+name = "Mistral Large 3"
+
+[limit]
+context = 262144
+output = 8192
+
+[cost.text.input]
+price = 0.5
+
+[cost.text.output]
+price = 1.5
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = false

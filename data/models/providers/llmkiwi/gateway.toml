@@ -1,0 +1,10 @@
+version = 1
+id = "llmkiwi"
+api_key_url = "https://llm.kiwi/dashboard"
+icon = "llmkiwi.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.llm.kiwi/v1"
+auth_required = true
+catalog_pricing = false

@@ -1,0 +1,18 @@
+schema = 2
+name = "DeepSeek V3.2 Thinking"
+
+[cost.text.input]
+price = 0.247
+
+[cost.text.output]
+price = 0.361
+
+[limit]
+context = 163000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

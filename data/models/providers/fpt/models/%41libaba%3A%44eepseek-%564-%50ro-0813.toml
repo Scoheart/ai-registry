@@ -1,0 +1,18 @@
+schema = 2
+name = "Alibaba:Deepseek-V4-Pro-0813"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+
+[cost.text.input]
+price = 1.32
+
+[cost.text.input.cache]
+read = 0.132
+
+[cost.text.output]
+price = 3.96

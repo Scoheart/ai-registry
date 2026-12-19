@@ -1,0 +1,15 @@
+version = 1
+id = "resayil"
+homepage = "https://llm.resayil.io/articles/guide-qwen3-5-9b"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://llmapi.resayil.io/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://llmapi.resayil.io/v1"
+auth_required = true
+catalog_pricing = false

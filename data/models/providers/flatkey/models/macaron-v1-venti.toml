@@ -1,0 +1,18 @@
+schema = 2
+name = "macaron-v1-venti"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+
+[cost.text.input]
+price = 5.6
+
+[cost.text.input.cache]
+read = 1.6
+
+[cost.text.output]
+price = 20

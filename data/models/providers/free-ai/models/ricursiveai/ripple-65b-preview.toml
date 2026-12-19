@@ -1,0 +1,7 @@
+schema = 2
+base_model = "ricursiveai/ripple-65b-preview"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "Ricursive: Ripple 65B Preview"
+
+[limit]
+context = 131072

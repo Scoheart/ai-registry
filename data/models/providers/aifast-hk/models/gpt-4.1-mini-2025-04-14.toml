@@ -1,0 +1,18 @@
+schema = 2
+name = "gpt-4.1-mini-2025-04-14"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+
+[cost.text.input]
+price = 0.4
+
+[cost.text.input.cache]
+read = 0.1
+
+[cost.text.output]
+price = 1.6

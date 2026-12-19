@@ -1,0 +1,15 @@
+schema = 2
+name = "infer/gpt-6.2-sol:stable (Infer by Flow7)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.89
+
+[cost.text.input.cache]
+read = 0.05
+
+[cost.text.output]
+price = 3.33

@@ -1,0 +1,10 @@
+schema = 2
+base_model = "inclusionai/ling-3.0-flash"
+base_model_omit = [ "reasoning", "tool_call", "limit" ]
+name = "inclusionai/ling-3.0-flash (UomiRouter)"
+
+[cost.text.input]
+price = 0.02205
+
+[cost.text.output]
+price = 0.06615

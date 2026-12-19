@@ -1,0 +1,13 @@
+schema = 2
+base_model = "aisingapore/gemma-sea-lion-v4-27b-it"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "Gemma SEA-LION v4 27B"
+
+[cost.text.input]
+price = 0.228
+
+[cost.text.output]
+price = 0.456
+
+[limit]
+context = 131072

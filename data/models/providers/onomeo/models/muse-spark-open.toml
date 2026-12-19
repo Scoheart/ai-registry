@@ -1,0 +1,15 @@
+schema = 2
+name = "muse-spark-open (onomeo)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 1.88
+
+[cost.text.input.cache]
+read = 0.22
+
+[cost.text.output]
+price = 6.38

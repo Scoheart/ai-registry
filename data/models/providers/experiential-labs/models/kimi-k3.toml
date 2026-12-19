@@ -1,0 +1,15 @@
+schema = 2
+name = "Kimi K3"
+
+[modalities]
+input = [ "text", "image", "video" ]
+output = [ "text" ]
+
+[limit]
+context = 1048576
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

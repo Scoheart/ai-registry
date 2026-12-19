@@ -1,0 +1,16 @@
+schema = 2
+name = "Free AI (APIsFreeLLM)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0
+
+[cost.text.output]
+price = 0
+
+[limit]
+context = 32000
+output = 16000

@@ -1,0 +1,12 @@
+schema = 2
+base_model = "openai/gpt-oss-safeguard-20b"
+base_model_omit = [ "reasoning" ]
+
+[limit]
+output = 65536
+
+[cost.text.input]
+price = 0.07
+
+[cost.text.output]
+price = 0.2

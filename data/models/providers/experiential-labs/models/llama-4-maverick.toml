@@ -1,0 +1,12 @@
+schema = 2
+name = "Llama 4 Maverick"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 524288
+
+[capabilities.tools]
+supported = true

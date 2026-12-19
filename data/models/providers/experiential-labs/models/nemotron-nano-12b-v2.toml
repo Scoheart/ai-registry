@@ -1,0 +1,19 @@
+schema = 2
+name = "Nemotron Nano 12b V2"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 128000
+output = 128000
+
+[cost.text.input]
+price = 0.2
+
+[cost.text.output]
+price = 0.6
+
+[capabilities.tools]
+supported = true

@@ -1,0 +1,23 @@
+version = 1
+_existing_only = true
+api_key_url = "https://www.kimi.com/code/console"
+icon = "moonshotai.png"
+aliases = [ "kimi-for-coding" ]
+search_names = [ "Kimi Code Membership" ]
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.kimi.com/coding/v1"
+auth_required = true
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://api.kimi.com/coding/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://api.kimi.com/coding/v1"
+auth_required = true
+catalog_pricing = false

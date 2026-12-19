@@ -1,0 +1,13 @@
+schema = 2
+base_model = "deepseek/deepseek-v4.1-flash-1214"
+base_model_omit = [ "reasoning", "limit" ]
+name = "DeepSeek V4.1 Flash 1214 (Protoface)"
+
+[cost.text.input]
+price = 0.089
+
+[cost.text.input.cache]
+read = 0.0025
+
+[cost.text.output]
+price = 0.35

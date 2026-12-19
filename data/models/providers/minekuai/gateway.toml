@@ -1,0 +1,22 @@
+version = 1
+id = "minekuai"
+api_key_url = "https://minekuai.cn/api-keys"
+icon = "minekuai.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://minekuai.cn/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://minekuai.cn/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://minekuai.cn/v1"
+auth_required = true
+catalog_pricing = false

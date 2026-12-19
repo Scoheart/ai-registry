@@ -1,0 +1,15 @@
+schema = 2
+name = "GPT-6 Luna"
+
+[limit]
+context = 922000
+output = 12800
+
+[cost.text.input]
+price = 0.144
+
+[cost.text.input.cache]
+read = 0.0144
+
+[cost.text.output]
+price = 0.72

@@ -1,0 +1,13 @@
+schema = 2
+base_model = "deepseek/deepseek-v3.2"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "DeepSeek: DeepSeek V3.2 (Nebula AI Router)"
+
+[cost.text.input]
+price = 0.308
+
+[cost.text.output]
+price = 0.462
+
+[limit]
+context = 163840

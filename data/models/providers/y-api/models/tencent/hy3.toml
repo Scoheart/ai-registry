@@ -1,0 +1,10 @@
+schema = 2
+base_model = "tencent/hy3"
+base_model_omit = [ "reasoning", "tool_call", "limit" ]
+name = "Hy3 (Y-API)"
+
+[cost.text.input]
+price = 0
+
+[cost.text.output]
+price = 0

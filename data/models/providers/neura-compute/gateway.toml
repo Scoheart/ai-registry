@@ -1,0 +1,9 @@
+version = 1
+id = "neura-compute"
+icon = "neura-compute.png"
+api_key_url = "https://app.neuracomputes.com/console/api-keys"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://app.neuracomputes.com/v1"
+auth_required = true

@@ -1,0 +1,23 @@
+schema = 2
+name = "Qwen3-Coder 480B-A35B Instruct"
+status = "deprecated"
+
+[limit]
+context = 131072
+output = 65536
+
+[cost.text.input]
+price = 0.45
+
+[cost.text.output]
+price = 1.8
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = false

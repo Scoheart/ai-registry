@@ -1,0 +1,12 @@
+schema = 2
+base_model = "sakana/fugu-ultra-v2"
+
+[cost.text.input]
+price = 4.3125
+
+[cost.text.input.cache]
+read = 0.43125
+write = 4.3125
+
+[cost.text.output]
+price = 25.875

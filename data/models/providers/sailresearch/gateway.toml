@@ -1,0 +1,22 @@
+version = 1
+id = "sailresearch"
+api_key_url = "https://app.sailresearch.com/sign-up"
+icon = "sailresearch.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.sailresearch.com/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://api.sailresearch.com/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://api.sailresearch.com/v1"
+auth_required = true
+catalog_pricing = false

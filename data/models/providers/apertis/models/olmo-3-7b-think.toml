@@ -1,0 +1,15 @@
+schema = 2
+name = "Olmo 3 7B Think (Apertis AI)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.12
+
+[cost.text.output]
+price = 0.2
+
+[limit]
+context = 66000

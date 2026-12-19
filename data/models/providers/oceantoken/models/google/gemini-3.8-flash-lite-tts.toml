@@ -1,0 +1,13 @@
+schema = 2
+name = "gemini-3.8-flash-lite-tts (OceanToken)"
+type = "speech"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]
+
+[cost.text.input]
+price = 1
+
+[cost.text.output]
+price = 12

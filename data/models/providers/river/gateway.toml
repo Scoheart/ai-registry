@@ -1,0 +1,16 @@
+version = 1
+id = "river"
+api_key_url = "https://console.river.ai/api-keys"
+icon = "river.png"
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://api.river.ai/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.river.ai/v1"
+auth_required = true
+catalog_pricing = false

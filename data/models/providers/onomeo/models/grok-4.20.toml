@@ -1,0 +1,15 @@
+schema = 2
+name = "grok-4.20 (onomeo)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 1.88
+
+[cost.text.input.cache]
+read = 0.3
+
+[cost.text.output]
+price = 3.75

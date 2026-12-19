@@ -1,0 +1,18 @@
+schema = 2
+name = "Mercury 2.5 Preview"
+
+[cost.text.input]
+price = 0.038
+
+[cost.text.output]
+price = 0.1425
+
+[limit]
+context = 260000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

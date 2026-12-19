@@ -1,0 +1,21 @@
+schema = 2
+name = "mimo-v2.6-pro"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+
+[cost.text.input]
+price = 0.435
+
+[cost.text.input.cache]
+read = 0.00361
+
+[cost.text.output]
+price = 0.87
+
+[capabilities.tools]
+supported = true

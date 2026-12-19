@@ -1,0 +1,10 @@
+schema = 2
+base_model = "moonshotai/kimi-k3.1-pro"
+base_model_omit = [ "reasoning", "tool_call", "limit" ]
+name = "Kimi K3.1 Pro (OceanToken)"
+
+[cost.text.input]
+price = 1.6
+
+[cost.text.output]
+price = 8

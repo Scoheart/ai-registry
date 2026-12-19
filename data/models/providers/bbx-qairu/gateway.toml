@@ -1,0 +1,15 @@
+version = 1
+id = "bbx-qairu"
+homepage = "https://developers.bbx.kz/en/guides/models"
+
+[[connections]]
+auth_required = true
+base_url = "https://api.bbx.kz/os/v1/alem"
+catalog_pricing = false
+protocol = "openai-compatible"
+
+[[connections]]
+auth_required = true
+base_url = "https://api.bbx.kz/os/v1/alem"
+catalog_pricing = false
+protocol = "anthropic"

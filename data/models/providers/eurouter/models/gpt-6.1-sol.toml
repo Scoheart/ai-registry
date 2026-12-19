@@ -1,0 +1,17 @@
+schema = 2
+name = "GPT-6.1 Sol"
+
+[limit]
+context = 1050000
+
+[cost.text.input]
+price = 2.4
+
+[cost.text.input.cache]
+read = 0.12
+
+[cost.text.output]
+price = 12
+
+[capabilities.tools]
+supported = true

@@ -1,0 +1,15 @@
+schema = 2
+name = "deepseek-ai/deepseek-v4-pro (FreshToken)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.726
+
+[cost.text.output]
+price = 2.178
+
+[limit]
+context = 1000000

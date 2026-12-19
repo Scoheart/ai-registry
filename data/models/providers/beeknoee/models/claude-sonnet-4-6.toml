@@ -1,0 +1,12 @@
+schema = 2
+name = "claude-sonnet-4-6"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 200000
+
+[capabilities.reasoning]
+supported = true

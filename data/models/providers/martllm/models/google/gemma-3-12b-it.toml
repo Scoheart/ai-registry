@@ -1,0 +1,17 @@
+schema = 2
+base_model = "google/gemma-3-12b-it"
+base_model_omit = [ "reasoning" ]
+
+[limit]
+context = 128000
+output = 8000
+
+[cost.text.input]
+price = 0.000625
+
+[cost.text.input.cache]
+read = 0.000089
+write = 0.000625
+
+[cost.text.output]
+price = 0.001875

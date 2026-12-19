@@ -1,0 +1,18 @@
+schema = 2
+name = "infer/claude-haiku-4-5:official (Infer by Flow7)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 1.25
+
+[cost.text.input.cache]
+read = 0.125
+
+[cost.text.output]
+price = 6.25
+
+[limit]
+context = 200000

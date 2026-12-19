@@ -1,0 +1,9 @@
+schema = 2
+base_model = "google/gemini-3-pro-preview"
+base_model_omit = [ "reasoning", "tool_call" ]
+
+[cost.text.input]
+price = 1.512
+
+[cost.text.output]
+price = 9.072

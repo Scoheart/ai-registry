@@ -1,0 +1,15 @@
+schema = 2
+name = "Assistant Pepe 32B"
+
+[cost.text.input]
+price = 0.095
+
+[cost.text.output]
+price = 0.4275
+
+[limit]
+context = 40960
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

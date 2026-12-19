@@ -1,0 +1,15 @@
+schema = 2
+name = "Meta: Llama 4 Scout"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.11394
+
+[cost.text.output]
+price = 0.34182
+
+[limit]
+context = 1310720

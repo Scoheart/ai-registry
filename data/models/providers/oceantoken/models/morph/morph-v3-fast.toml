@@ -1,0 +1,13 @@
+schema = 2
+base_model = "morph/morph-v3-fast"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "morph-v3-fast (OceanToken)"
+
+[cost.text.input]
+price = 0.8
+
+[cost.text.output]
+price = 1.2
+
+[limit]
+context = 262000

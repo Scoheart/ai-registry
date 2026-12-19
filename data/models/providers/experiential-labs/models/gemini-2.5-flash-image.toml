@@ -1,0 +1,18 @@
+schema = 2
+name = "Gemini 2.5 Flash Image"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text", "image" ]
+
+[limit]
+context = 32768
+
+[cost.text.input]
+price = 0.3165
+
+[cost.text.input.cache]
+read = 0.03165
+
+[cost.text.output]
+price = 31.65

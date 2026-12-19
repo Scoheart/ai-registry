@@ -1,0 +1,22 @@
+version = 1
+id = "qianwen-ai"
+api_key_url = "https://platform.qianwenai.com/docs/api-reference/preparation/api-key"
+icon = "qianwen-ai.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://maas.qianwenaiapi.com/compatible-mode/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://maas.qianwenaiapi.com/compatible-mode/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://maas.qianwenaiapi.com/apps/anthropic/v1"
+auth_required = true
+catalog_pricing = false

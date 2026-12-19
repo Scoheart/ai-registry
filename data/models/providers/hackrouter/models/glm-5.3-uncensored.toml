@@ -1,0 +1,15 @@
+schema = 2
+name = "GLM-5.3 Uncensored (hackrouter)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+
+[cost.text.input]
+price = 2.7
+
+[cost.text.output]
+price = 5.4

@@ -1,0 +1,10 @@
+version = 1
+id = "indicstack"
+api_key_url = "https://console.indicstack.ai/signup"
+icon = "indicstack.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.indicstack.ai/v1"
+auth_required = true
+catalog_pricing = false

@@ -1,0 +1,13 @@
+schema = 2
+base_model = "deepseek/deepseek-v4.1-flash"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "deepseek/deepseek-v4.1-flash (OceanToken)"
+
+[cost.text.input]
+price = 0.21
+
+[cost.text.output]
+price = 0.84
+
+[limit]
+context = 1050000

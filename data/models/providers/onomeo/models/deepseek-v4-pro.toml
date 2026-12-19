@@ -1,0 +1,15 @@
+schema = 2
+name = "deepseek-v4-pro (onomeo)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 2.86
+
+[cost.text.input.cache]
+read = 0.24
+
+[cost.text.output]
+price = 5.75

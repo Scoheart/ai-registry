@@ -1,0 +1,10 @@
+schema = 2
+name = "Qwen3-Reranker-4B (alias-qwen3-4b-reranking)"
+type = "reranking"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 32768

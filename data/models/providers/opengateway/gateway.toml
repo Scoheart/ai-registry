@@ -1,0 +1,22 @@
+version = 1
+homepage = "https://opengateway.ai/"
+id = "opengateway"
+models_url = "https://apis.opengateway.ai/v1/models"
+
+[[connections]]
+auth_required = true
+base_url = "https://apis.opengateway.ai/v1"
+catalog_pricing = false
+protocol = "openai-compatible"
+
+[[connections]]
+auth_required = true
+base_url = "https://apis.opengateway.ai/v1"
+catalog_pricing = false
+protocol = "openai-responses"
+
+[[connections]]
+auth_required = true
+base_url = "https://apis.opengateway.ai"
+catalog_pricing = false
+protocol = "anthropic"

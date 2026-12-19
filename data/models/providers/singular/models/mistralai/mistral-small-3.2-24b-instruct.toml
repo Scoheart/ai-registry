@@ -1,0 +1,18 @@
+schema = 2
+name = "Mistral Small 3.2 24B (2506)"
+
+[cost.text.input]
+price = 0.07125
+
+[cost.text.output]
+price = 0.19
+
+[limit]
+context = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

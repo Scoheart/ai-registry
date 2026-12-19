@@ -1,0 +1,13 @@
+schema = 2
+name = "typesafe/jev-1.14 (OceanToken)"
+type = "decision"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.042
+
+[cost.text.output]
+price = 0

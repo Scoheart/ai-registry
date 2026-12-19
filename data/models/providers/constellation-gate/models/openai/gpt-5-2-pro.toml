@@ -1,0 +1,19 @@
+schema = 2
+name = "GPT-5.2 Pro"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 400000
+output = 128000
+
+[cost.text.input]
+price = 23.1
+
+[cost.text.output]
+price = 184.8
+
+[capabilities.tools]
+supported = true

@@ -1,0 +1,15 @@
+schema = 2
+name = "qwen4-35b-a3b (ChinaAPI)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.06
+
+[cost.text.output]
+price = 0.36
+
+[limit]
+context = 1000000

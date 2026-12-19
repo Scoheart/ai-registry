@@ -1,0 +1,13 @@
+schema = 2
+name = "Gemini 4 Live"
+type = "audio"
+
+[modalities]
+input = [ "text", "image", "video", "audio" ]
+output = [ "text", "audio" ]
+
+[cost.text.input]
+price = 0.75
+
+[cost.text.output]
+price = 4.5

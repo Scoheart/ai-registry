@@ -1,0 +1,21 @@
+schema = 2
+name = "Claude Haiku 5.5"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+
+[cost.text.input]
+price = 0.03408
+
+[cost.text.output]
+price = 0.03408
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

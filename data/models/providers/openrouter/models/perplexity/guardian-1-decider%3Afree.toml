@@ -1,0 +1,15 @@
+schema = 2
+name = "Perplexity Guardian 1 Decider (free, OpenRouter)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 262144
+
+[cost.text.input]
+price = 0
+
+[cost.text.output]
+price = 0

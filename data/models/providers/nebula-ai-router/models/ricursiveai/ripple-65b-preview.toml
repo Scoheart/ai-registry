@@ -1,0 +1,13 @@
+schema = 2
+base_model = "ricursiveai/ripple-65b-preview"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "Ricursive: Ripple 65B Preview (Nebula AI Router)"
+
+[cost.text.input]
+price = 0.22
+
+[cost.text.output]
+price = 0.66
+
+[limit]
+context = 131072

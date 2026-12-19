@@ -1,0 +1,15 @@
+schema = 2
+name = "grok-build-0.1 (onomeo)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 1.5
+
+[cost.text.input.cache]
+read = 0.3
+
+[cost.text.output]
+price = 3

@@ -1,0 +1,15 @@
+schema = 2
+name = "deepseek-v4-pro"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 1.8
+
+[cost.text.input.cache]
+read = 0.06
+
+[cost.text.output]
+price = 5.4

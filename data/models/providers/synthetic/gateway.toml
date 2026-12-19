@@ -1,0 +1,15 @@
+version = 1
+_existing_only = true
+api_key_url = "https://dev.synthetic.new/docs/api/overview"
+icon = "synthetic.svg"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.synthetic.new/openai/v1"
+auth_required = true
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://api.synthetic.new/anthropic/v1"
+auth_required = true
+catalog_pricing = false

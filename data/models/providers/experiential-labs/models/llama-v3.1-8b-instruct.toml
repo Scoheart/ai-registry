@@ -1,0 +1,21 @@
+schema = 2
+name = "Llama V3.1 8b Instruct"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 131072
+
+[cost.text.input]
+price = 0.2321
+
+[cost.text.input.cache]
+read = 0.2321
+
+[cost.text.output]
+price = 0.2321
+
+[capabilities.tools]
+supported = true

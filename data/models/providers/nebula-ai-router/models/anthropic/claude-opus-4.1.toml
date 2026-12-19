@@ -1,0 +1,15 @@
+schema = 2
+name = "Anthropic: Claude Opus 4.1 (Nebula AI Router)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 16.5
+
+[cost.text.output]
+price = 82.5
+
+[limit]
+context = 200000

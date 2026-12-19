@@ -1,0 +1,7 @@
+schema = 2
+base_model = "openai/gpt-oss-120b"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "openai/gpt-oss-120b (UomiRouter)"
+
+[limit]
+context = 131000

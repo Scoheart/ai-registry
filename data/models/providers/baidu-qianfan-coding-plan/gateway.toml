@@ -1,0 +1,18 @@
+version = 1
+id = "baidu-qianfan-coding-plan"
+api_key_url = "https://console.bce.baidu.com/qianfan/resource/token-plan"
+icon = "baidu-qianfan.ico"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://qianfan.baidubce.com/v2/coding"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://qianfan.baidubce.com/anthropic/coding/v1"
+auth_required = true
+catalog_pricing = false
+
+[models]

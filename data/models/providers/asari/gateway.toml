@@ -1,0 +1,14 @@
+version = 1
+id = "asari"
+homepage = "https://asari.ai/"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.asari.ai/api/v1/serving"
+auth_required = true
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://api.asari.ai/api/v1/serving/anthropic"
+auth_required = true
+catalog_pricing = false

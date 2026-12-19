@@ -1,0 +1,13 @@
+schema = 2
+name = "Gemini 4 Live Translate"
+type = "audio"
+
+[modalities]
+input = [ "audio" ]
+output = [ "audio" ]
+
+[cost.text.input]
+price = 3.5
+
+[cost.text.output]
+price = 21

@@ -1,0 +1,22 @@
+schema = 2
+name = "GPT-6.2 Astra Pro"
+
+[limit]
+context = 1050000
+output = 128000
+
+[cost.text.input]
+price = 6.6
+
+[cost.text.input.cache]
+read = 0.33
+write = 8.25
+
+[cost.text.output]
+price = 33
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

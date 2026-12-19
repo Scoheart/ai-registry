@@ -1,0 +1,19 @@
+schema = 2
+name = "deepseek-v4.1-flash-free"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 262144
+output = 16384
+
+[cost.text.input]
+price = 0
+
+[cost.text.input.cache]
+read = 0
+
+[cost.text.output]
+price = 0

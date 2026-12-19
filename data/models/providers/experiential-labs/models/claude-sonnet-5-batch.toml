@@ -1,0 +1,25 @@
+schema = 2
+name = "Claude Sonnet 5 (batch)"
+
+[modalities]
+input = [ "text", "image", "application/pdf" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+
+[cost.text.input]
+price = 1
+
+[cost.text.input.cache]
+read = 0.1
+write = 1.25
+
+[cost.text.output]
+price = 5
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

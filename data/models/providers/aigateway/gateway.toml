@@ -1,0 +1,9 @@
+version = 1
+id = "aigateway"
+api_key_url = "https://aigateway.sh/signin"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.aigateway.sh/v1"
+auth_required = true
+catalog_pricing = false

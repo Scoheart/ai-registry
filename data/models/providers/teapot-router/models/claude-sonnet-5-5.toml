@@ -1,0 +1,12 @@
+schema = 2
+base_model = "anthropic/claude-sonnet-5-5"
+base_model_omit = [ "reasoning", "tool_call", "modalities", "limit" ]
+
+[cost.text.input]
+price = 0.68
+
+[cost.text.input.cache]
+read = 0.034
+
+[cost.text.output]
+price = 3.4

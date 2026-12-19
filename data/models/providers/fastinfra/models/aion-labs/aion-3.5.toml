@@ -1,0 +1,25 @@
+schema = 2
+name = "AionLabs: Aion 3.5"
+
+[cost.text.input]
+price = 3.24
+
+[cost.text.input.cache]
+read = 0.81
+
+[cost.text.output]
+price = 6.48
+
+[limit]
+context = 262144
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.reasoning]
+supported = true
+
+[capabilities.tools]
+supported = true

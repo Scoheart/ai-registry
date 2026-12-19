@@ -1,0 +1,12 @@
+schema = 2
+base_model = "google/gemini-4-neon"
+
+[cost.text.input]
+price = 1.537121
+
+[cost.text.input.cache]
+read = 0.076856
+write = 0.042681
+
+[cost.text.output]
+price = 7.685604

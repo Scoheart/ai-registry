@@ -1,0 +1,17 @@
+schema = 2
+name = "Ministral 3 14B"
+
+[limit]
+context = 262144
+
+[cost.text.input]
+price = 0.22
+
+[cost.text.input.cache]
+read = 0.022
+
+[cost.text.output]
+price = 0.22
+
+[capabilities.tools]
+supported = true

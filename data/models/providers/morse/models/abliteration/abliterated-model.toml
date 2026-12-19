@@ -1,0 +1,25 @@
+schema = 2
+name = "Abliterated Model"
+
+[cost.text.input]
+price = 1
+
+[cost.text.input.cache]
+read = 0.1
+
+[cost.text.output]
+price = 3
+
+[limit]
+context = 262144
+output = 262134
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[capabilities.reasoning]
+supported = true
+
+[capabilities.tools]
+supported = true

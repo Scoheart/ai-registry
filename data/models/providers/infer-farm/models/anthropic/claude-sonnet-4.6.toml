@@ -1,0 +1,15 @@
+schema = 2
+name = "anthropic/claude-sonnet-4.6 (infer farm)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 3
+
+[cost.text.output]
+price = 15
+
+[limit]
+context = 1000000

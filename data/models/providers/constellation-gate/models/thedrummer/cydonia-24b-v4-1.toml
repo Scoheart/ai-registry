@@ -1,0 +1,19 @@
+schema = 2
+name = "Cydonia 24B V4.1"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 131072
+output = 117964
+
+[cost.text.input]
+price = 0.33
+
+[cost.text.input.cache]
+read = 0.165
+
+[cost.text.output]
+price = 0.55

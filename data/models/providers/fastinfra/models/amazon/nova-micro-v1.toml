@@ -1,0 +1,10 @@
+schema = 2
+base_model = "amazon/nova-micro-v1"
+base_model_omit = [ "reasoning" ]
+name = "Amazon: Nova Micro 1.0"
+
+[cost.text.input]
+price = 0.04
+
+[cost.text.output]
+price = 0.15

@@ -1,0 +1,28 @@
+version = 1
+_existing_only = true
+api_key_url = "https://www.orcarouter.ai/console"
+icon = "orcarouter.png"
+aliases = [ "orca-router" ]
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.orcarouter.ai/v1"
+auth_required = true
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://api.orcarouter.ai/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://api.orcarouter.ai/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "gemini"
+base_url = "https://api.orcarouter.ai/v1beta"
+auth_required = true
+catalog_pricing = false

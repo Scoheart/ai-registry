@@ -1,0 +1,11 @@
+version = 1
+id = "mansa-router"
+models_url = "https://dev.mansa-router.com/v1/models"
+homepage = "https://dev.mansa-router.com"
+api_key_url = "https://dev.mansa-router.com/auth/register"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://dev.mansa-router.com/v1"
+auth_required = true
+catalog_pricing = false

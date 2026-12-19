@@ -1,0 +1,12 @@
+schema = 2
+name = "apertus-v1.5-70b"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 100000
+
+[capabilities.tools]
+supported = true

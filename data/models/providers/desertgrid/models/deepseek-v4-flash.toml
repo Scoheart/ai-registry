@@ -1,0 +1,15 @@
+schema = 2
+name = "DeepSeek V4 Flash (DesertGrid)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.14
+
+[cost.text.output]
+price = 0.28
+
+[capabilities.tools]
+supported = true

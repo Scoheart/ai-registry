@@ -1,0 +1,17 @@
+schema = 2
+name = "GPT-4o Mini"
+
+[limit]
+context = 128000
+
+[cost.text.input]
+price = 0.165
+
+[cost.text.input.cache]
+read = 0.083
+
+[cost.text.output]
+price = 0.66
+
+[capabilities.tools]
+supported = true

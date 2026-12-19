@@ -1,0 +1,18 @@
+schema = 2
+name = "Claude 4.7 Opus Thinking"
+
+[cost.text.input]
+price = 4.750002
+
+[cost.text.output]
+price = 23.75001
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

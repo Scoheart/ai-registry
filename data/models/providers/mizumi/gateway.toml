@@ -1,0 +1,15 @@
+version = 1
+id = "mizumi"
+homepage = "https://www.mizumi.co/"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.mizumi.co/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://api.mizumi.co/v1"
+auth_required = true
+catalog_pricing = false

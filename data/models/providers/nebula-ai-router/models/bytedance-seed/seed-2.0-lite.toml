@@ -1,0 +1,10 @@
+schema = 2
+base_model = "bytedance-seed/seed-2.0-lite"
+base_model_omit = [ "reasoning", "tool_call", "limit.input", "limit.output" ]
+name = "ByteDance Seed: Seed-2.0-Lite (Nebula AI Router)"
+
+[cost.text.input]
+price = 0.275
+
+[cost.text.output]
+price = 2.2

@@ -1,0 +1,14 @@
+version = 1
+_existing_only = true
+icon = "bumo.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://router.bumo.ai/v1"
+auth_required = true
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.bumo.ai/v1"
+auth_required = true
+catalog_pricing = false

@@ -1,0 +1,15 @@
+schema = 2
+name = "DeepSeek V4.1 Flash 1017 (BladeCP)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1048576
+
+[cost.text.input]
+price = 0.08
+
+[cost.text.output]
+price = 0.48

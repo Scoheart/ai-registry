@@ -1,0 +1,15 @@
+schema = 2
+name = "Drex 2.0"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 131000
+
+[cost.text.input]
+price = 0
+
+[cost.text.output]
+price = 0

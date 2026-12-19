@@ -1,0 +1,10 @@
+schema = 2
+name = "nvidia/llama-3.3-nemotron-super-49b-v1"
+
+[limit]
+context = 32768
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

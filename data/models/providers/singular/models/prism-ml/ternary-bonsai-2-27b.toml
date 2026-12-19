@@ -1,0 +1,18 @@
+schema = 2
+name = "Ternary Bonsai 2 27B"
+
+[cost.text.input]
+price = 0.07125
+
+[cost.text.output]
+price = 0.475
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

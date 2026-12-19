@@ -1,0 +1,17 @@
+version = 1
+models_url = "https://gateway.constellationgate.ai/v1/models"
+id = "constellation-gate"
+api_key_url = "https://app.constellationgate.ai/"
+icon = "constellation-gate.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://gateway.constellationgate.ai/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://gateway.constellationgate.ai/v1"
+auth_required = true
+catalog_pricing = false

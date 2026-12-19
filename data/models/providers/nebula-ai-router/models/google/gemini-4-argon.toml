@@ -1,0 +1,10 @@
+schema = 2
+base_model = "google/gemini-4-argon"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "Google: Gemini 4 Argon (Nebula AI Router)"
+
+[cost.text.input]
+price = 4.4
+
+[cost.text.output]
+price = 22

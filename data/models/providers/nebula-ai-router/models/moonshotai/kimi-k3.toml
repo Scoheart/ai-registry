@@ -1,0 +1,10 @@
+schema = 2
+base_model = "moonshotai/kimi-k3"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "MoonshotAI: Kimi K3 (Nebula AI Router)"
+
+[cost.text.input]
+price = 0.2112
+
+[cost.text.output]
+price = 17.49

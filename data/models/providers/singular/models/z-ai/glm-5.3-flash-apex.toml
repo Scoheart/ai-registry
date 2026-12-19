@@ -1,0 +1,18 @@
+schema = 2
+name = "Apex Flash 1"
+
+[cost.text.input]
+price = 0.1425
+
+[cost.text.output]
+price = 0.475
+
+[limit]
+context = 1048576
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

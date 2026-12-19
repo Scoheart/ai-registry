@@ -1,0 +1,12 @@
+version = 1
+id = "portkey"
+api_key_url = "https://portkey.ai/docs/integrations/llms/openai"
+icon = "portkey.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.portkey.ai/v1"
+auth_required = true
+catalog_pricing = false
+
+[models]

@@ -1,0 +1,15 @@
+schema = 2
+name = "ifarm/mimo-v2.6-flash (infer farm)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.112
+
+[cost.text.output]
+price = 0.224
+
+[limit]
+context = 1048576

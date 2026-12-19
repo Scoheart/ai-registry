@@ -1,0 +1,13 @@
+version = 1
+id = "niuron"
+homepage = "https://niuron.ai"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.niuron.ai/v1"
+auth_required = true
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://api.niuron.ai"
+auth_required = true

@@ -1,0 +1,13 @@
+schema = 2
+name = "ERNIE 5.5 Flash Preview"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 262144
+output = 131072
+
+[capabilities.tools]
+supported = true

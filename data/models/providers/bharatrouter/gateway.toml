@@ -1,0 +1,14 @@
+version = 1
+id = "bharatrouter"
+homepage = "https://www.bharatrouter.com/"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.bharatrouter.com/v1"
+auth_required = true
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://api.bharatrouter.com"
+auth_required = true
+catalog_pricing = false

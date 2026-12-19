@@ -1,0 +1,10 @@
+schema = 2
+base_model = "deepseek/deepseek-v4-pro"
+base_model_omit = [ "reasoning", "tool_call", "limit" ]
+name = "deepseek/deepseek-v4-pro"
+
+[cost.text.input]
+price = 0.51
+
+[cost.text.output]
+price = 1.05

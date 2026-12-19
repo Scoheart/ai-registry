@@ -1,0 +1,24 @@
+schema = 2
+name = "DeepSeek V4.1 Flash 1214"
+
+[limit]
+context = 1048576
+
+[cost.text.input]
+price = 0.148936
+
+[cost.text.input.cache]
+read = 0.00266
+
+[cost.text.output]
+price = 0.585106
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

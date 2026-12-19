@@ -1,0 +1,15 @@
+schema = 2
+name = "Qwen3 30B A3B Think (Apertis AI)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.051
+
+[cost.text.output]
+price = 0.34
+
+[limit]
+context = 33000

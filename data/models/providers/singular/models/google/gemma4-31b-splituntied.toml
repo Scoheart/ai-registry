@@ -1,0 +1,18 @@
+schema = 2
+name = "Gemma 4 31B Split-Untied"
+
+[cost.text.input]
+price = 0.095
+
+[cost.text.output]
+price = 0.285
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

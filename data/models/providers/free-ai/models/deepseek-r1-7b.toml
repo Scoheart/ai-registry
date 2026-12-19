@@ -1,0 +1,18 @@
+schema = 2
+name = "Qwen4 35B Thinking"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 32768
+
+[cost.text.input]
+price = 0
+
+[cost.text.output]
+price = 0
+
+[capabilities.reasoning]
+supported = true

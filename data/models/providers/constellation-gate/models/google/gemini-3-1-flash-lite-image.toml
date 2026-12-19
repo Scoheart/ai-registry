@@ -1,0 +1,19 @@
+schema = 2
+name = "Nano Banana 2 Lite"
+
+[modalities]
+input = [ "text", "image", "video" ]
+output = [ "text" ]
+
+[limit]
+context = 65536
+output = 4096
+
+[cost.text.input]
+price = 0.275
+
+[cost.text.output]
+price = 1.65
+
+[capabilities.tools]
+supported = true

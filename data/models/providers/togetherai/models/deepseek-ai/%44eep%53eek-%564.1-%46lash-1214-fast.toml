@@ -1,0 +1,21 @@
+schema = 2
+name = "DeepSeek V4.1 Flash 1214 Fast (Together)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.48
+
+[cost.text.input.cache]
+read = 0.0096
+
+[cost.text.output]
+price = 1.92
+
+[limit]
+context = 1048576
+
+[capabilities.tools]
+supported = true

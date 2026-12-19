@@ -1,0 +1,15 @@
+schema = 2
+name = "Gemini 3.1 Pro"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 2.4
+
+[cost.text.output]
+price = 14.4
+
+[capabilities.tools]
+supported = true

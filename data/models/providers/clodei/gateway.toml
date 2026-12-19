@@ -1,0 +1,10 @@
+version = 1
+id = "clodei"
+models_url = "https://inference.clodei.com/v1/models"
+homepage = "https://clodei.com/en"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://inference.clodei.com/v1"
+auth_required = true
+catalog_pricing = false

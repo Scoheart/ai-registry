@@ -1,0 +1,10 @@
+schema = 2
+base_model = "xiaomi/mimo-v2.5"
+base_model_omit = [ "reasoning", "tool_call", "limit" ]
+name = "MiMo V2.5 (Y-API)"
+
+[cost.text.input]
+price = 0
+
+[cost.text.output]
+price = 0

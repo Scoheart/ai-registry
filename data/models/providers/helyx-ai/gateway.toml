@@ -1,0 +1,10 @@
+version = 1
+id = "helyx-ai"
+api_key_url = "https://helyxai.space/dashboard"
+icon = "helyx-ai.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://helyxai.space/v1"
+auth_required = true
+catalog_pricing = false

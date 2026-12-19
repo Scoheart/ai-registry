@@ -1,0 +1,16 @@
+version = 1
+_existing_only = true
+api_key_url = "https://console.volcengine.com/ark/"
+icon = "volcengine.png"
+search_names = [ "Volcengine Coding Plan (火山方舟)" ]
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://ark.cn-beijing.volces.com/api/coding/v3"
+auth_required = true
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://ark.cn-beijing.volces.com/api/coding/v1"
+auth_required = true
+catalog_pricing = false

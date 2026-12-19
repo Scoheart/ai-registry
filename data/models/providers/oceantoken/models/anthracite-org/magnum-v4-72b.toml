@@ -1,0 +1,10 @@
+schema = 2
+base_model = "anthracite-org/magnum-v4-72b"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "anthracite-org/magnum-v4-72b (OceanToken)"
+
+[cost.text.input]
+price = 2.5
+
+[cost.text.output]
+price = 5

@@ -1,0 +1,13 @@
+schema = 2
+name = "qwen3-235b"
+type = "chat"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.25
+
+[cost.text.output]
+price = 1

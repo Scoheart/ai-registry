@@ -1,0 +1,10 @@
+schema = 2
+base_model = "anthropic/claude-sonnet-5-5"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "Claude Sonnet 5.5 (TokenTractor)"
+
+[cost.text.input]
+price = 1.6
+
+[cost.text.output]
+price = 8

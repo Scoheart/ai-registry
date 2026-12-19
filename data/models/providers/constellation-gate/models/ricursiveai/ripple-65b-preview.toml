@@ -1,0 +1,15 @@
+schema = 2
+base_model = "ricursiveai/ripple-65b-preview"
+base_model_omit = [ "reasoning", "tool_call" ]
+
+[limit]
+context = 131072
+
+[cost.text.input]
+price = 0.22
+
+[cost.text.input.cache]
+read = 0.022
+
+[cost.text.output]
+price = 0.66

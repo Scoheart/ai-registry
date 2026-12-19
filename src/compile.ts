@@ -325,7 +325,9 @@ export function compileCatalogFeed(primaryInput: unknown, overlaysInput: Catalog
       const models: Record<string, CatalogFeedModel> = {};
       for (const [modelId, existing] of Object.entries(current.models)) {
         if (endpointChanged) {
-          const { cost: _cost, free: _free, free_until: _freeUntil, free_conditions: _freeConditions, ...rest } = existing;
+          // An inherited per-model endpoint belongs to the former provider.
+          const { cost: _cost, free: _free, free_until: _freeUntil, free_conditions: _freeConditions,
+            provider: _provider, experimental: _experimental, ...rest } = existing;
           models[modelId] = rest;
         } else {
           models[modelId] = { ...existing };

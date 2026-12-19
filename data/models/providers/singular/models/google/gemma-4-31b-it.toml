@@ -1,0 +1,10 @@
+schema = 2
+base_model = "google/gemma-4-31b-it"
+base_model_omit = [ "reasoning", "limit.output" ]
+name = "Gemma 4 31B"
+
+[cost.text.input]
+price = 0.1045
+
+[cost.text.output]
+price = 0.3135

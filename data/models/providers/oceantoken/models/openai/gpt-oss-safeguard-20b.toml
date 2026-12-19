@@ -1,0 +1,13 @@
+schema = 2
+base_model = "openai/gpt-oss-safeguard-20b"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "openai/gpt-oss-safeguard-20b (OceanToken)"
+
+[cost.text.input]
+price = 0.075
+
+[cost.text.output]
+price = 0.3
+
+[limit]
+context = 131000

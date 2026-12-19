@@ -1,0 +1,15 @@
+schema = 2
+name = "MiniMax-M2.5 (ChinaAPI)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.3
+
+[cost.text.output]
+price = 1.2
+
+[limit]
+context = 200000

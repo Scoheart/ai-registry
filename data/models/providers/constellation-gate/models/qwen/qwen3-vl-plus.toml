@@ -1,0 +1,22 @@
+schema = 2
+name = "Qwen3-VL Plus"
+
+[modalities]
+input = [ "text", "image", "video" ]
+output = [ "text" ]
+
+[limit]
+context = 262144
+output = 32768
+
+[cost.text.input]
+price = 0.2
+
+[cost.text.input.cache]
+read = 0.04
+
+[cost.text.output]
+price = 1.6
+
+[capabilities.tools]
+supported = true

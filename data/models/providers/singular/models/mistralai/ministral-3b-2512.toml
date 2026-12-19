@@ -1,0 +1,15 @@
+schema = 2
+name = "Ministral 3B"
+
+[cost.text.input]
+price = 0.095
+
+[cost.text.output]
+price = 0.095
+
+[limit]
+context = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

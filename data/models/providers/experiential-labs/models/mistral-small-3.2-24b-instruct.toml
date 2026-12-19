@@ -1,0 +1,22 @@
+schema = 2
+name = "Mistral Small 3.2 24B Instruct"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[limit]
+context = 131072
+output = 16384
+
+[cost.text.input]
+price = 0.09890625
+
+[cost.text.input.cache]
+read = 0.05275
+
+[cost.text.output]
+price = 0.26375
+
+[capabilities.tools]
+supported = true

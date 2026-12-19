@@ -1,0 +1,15 @@
+schema = 2
+name = "gpt-image-2.6-sunburst"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "image" ]
+
+[cost.text.input]
+price = 5
+
+[cost.text.input.cache]
+read = 2
+
+[cost.text.output]
+price = 30

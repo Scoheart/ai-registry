@@ -1,0 +1,12 @@
+schema = 2
+name = "z-ai/glm-5.3-flash"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 1310720
+
+[capabilities.reasoning]
+supported = true

@@ -1,0 +1,18 @@
+schema = 2
+name = "Qwen4 35B A3B Heretic (Creekside)"
+
+[cost.text.input]
+price = 0.09405
+
+[cost.text.output]
+price = 0.5643
+
+[limit]
+context = 1048576
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

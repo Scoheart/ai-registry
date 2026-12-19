@@ -1,0 +1,10 @@
+schema = 2
+base_model = "deepseek/deepseek-v4-pro"
+base_model_omit = [ "reasoning", "tool_call", "limit" ]
+name = "DeepSeek V4 Pro (OceanToken)"
+
+[cost.text.input]
+price = 1.056
+
+[cost.text.output]
+price = 3.168

@@ -1,0 +1,15 @@
+schema = 2
+name = "llama-3.2-3b-instruct"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 32768
+
+[cost.text.input]
+price = 1
+
+[cost.text.output]
+price = 0.5

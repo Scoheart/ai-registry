@@ -1,0 +1,22 @@
+schema = 2
+name = "Hemmingway 1"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.72
+
+[cost.text.input.cache]
+read = 0.072
+
+[cost.text.output]
+price = 2.7
+
+[limit]
+context = 262144
+output = 32768
+
+[capabilities.tools]
+supported = true

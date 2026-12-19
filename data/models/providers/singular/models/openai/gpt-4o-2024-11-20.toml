@@ -1,0 +1,9 @@
+schema = 2
+base_model = "openai/gpt-4o-2024-11-20"
+base_model_omit = [ "reasoning", "limit.output" ]
+
+[cost.text.input]
+price = 2.375001
+
+[cost.text.output]
+price = 9.500004

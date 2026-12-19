@@ -1,0 +1,9 @@
+schema = 2
+base_model = "inclusionai/ling-3.2-air"
+base_model_omit = [ "reasoning", "limit.output" ]
+
+[cost.text.input]
+price = 0.501125
+
+[cost.text.output]
+price = 1.00225

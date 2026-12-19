@@ -1,0 +1,15 @@
+schema = 2
+name = "Anthropic: Claude Sonnet 4.5"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 3.4182
+
+[cost.text.output]
+price = 17.091
+
+[limit]
+context = 1000000

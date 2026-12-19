@@ -1,0 +1,10 @@
+schema = 2
+base_model = "baai/bge-m3"
+base_model_omit = [ "type", "reasoning", "tool_call", "modalities", "limit" ]
+name = "bge-m3"
+
+[cost.text.input]
+price = 0.0118
+
+[cost.text.output]
+price = 0

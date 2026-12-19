@@ -1,0 +1,9 @@
+version = 1
+id = "clarifai"
+icon = "clarifai.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.clarifai.com/v2/ext/openai/v1"
+auth_required = true
+catalog_pricing = false

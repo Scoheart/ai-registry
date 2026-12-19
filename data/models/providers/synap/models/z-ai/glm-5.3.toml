@@ -1,0 +1,15 @@
+schema = 2
+name = "GLM-5.3 (Synap)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1048576
+
+[cost.text.input]
+price = 0.07667
+
+[cost.text.output]
+price = 1.54

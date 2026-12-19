@@ -1,0 +1,15 @@
+schema = 2
+name = "deepseek-v4-flash (Wokey)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.112
+
+[cost.text.output]
+price = 0.448
+
+[limit]
+context = 1000000

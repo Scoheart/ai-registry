@@ -1,0 +1,12 @@
+schema = 2
+base_model = "deepseek/deepseek-r1"
+base_model_omit = [ "reasoning" ]
+
+[limit]
+output = 8192
+
+[cost.text.input]
+price = 1.35
+
+[cost.text.output]
+price = 5.4

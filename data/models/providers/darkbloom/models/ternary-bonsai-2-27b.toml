@@ -1,0 +1,15 @@
+schema = 2
+name = "ternary-bonsai-2-27b"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.075
+
+[cost.text.input.cache]
+read = 0.0375
+
+[cost.text.output]
+price = 0.5

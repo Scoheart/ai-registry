@@ -1,0 +1,14 @@
+schema = 2
+name = "openai/gpt-4-0613"
+
+[limit]
+output = 8192
+
+[cost.text.input]
+price = 30
+
+[cost.text.output]
+price = 60
+
+[capabilities.tools]
+supported = true

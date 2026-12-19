@@ -1,0 +1,18 @@
+schema = 2
+name = "Bielik 11B v3.2"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 32768
+
+[cost.text.input]
+price = 0.2
+
+[cost.text.output]
+price = 0.5
+
+[capabilities.tools]
+supported = true

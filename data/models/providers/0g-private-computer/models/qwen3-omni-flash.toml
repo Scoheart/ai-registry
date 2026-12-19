@@ -1,0 +1,12 @@
+schema = 2
+name = "Qwen3-Omni-Flash"
+
+[modalities]
+input = [ "text", "audio", "image", "video" ]
+output = [ "text" ]
+
+[limit]
+context = 49152
+
+[capabilities.tools]
+supported = true

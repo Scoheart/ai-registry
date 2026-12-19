@@ -1,0 +1,18 @@
+schema = 2
+name = "PrivateByte Auto"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 262144
+
+[cost.text.input]
+price = 0.29
+
+[cost.text.input.cache]
+read = 0.04
+
+[cost.text.output]
+price = 0.89

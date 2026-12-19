@@ -1,0 +1,15 @@
+schema = 2
+name = "gpt-6-sol (Wokey)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.18
+
+[cost.text.output]
+price = 0.9
+
+[limit]
+context = 1050000

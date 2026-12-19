@@ -1,0 +1,11 @@
+schema = 2
+base_model = "inclusionai/ling-3.0-flash-vl"
+
+[cost.text.input]
+price = 0.09375
+
+[cost.text.input.cache]
+read = 0.01875
+
+[cost.text.output]
+price = 0.275

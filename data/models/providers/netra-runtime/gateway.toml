@@ -1,0 +1,13 @@
+version = 1
+id = "netra-runtime"
+homepage = "https://netra.sh"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.netraruntime.com/v1"
+auth_required = true
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://api.netraruntime.com"
+auth_required = true

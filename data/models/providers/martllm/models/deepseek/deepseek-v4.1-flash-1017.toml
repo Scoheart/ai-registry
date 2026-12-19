@@ -1,0 +1,16 @@
+schema = 2
+base_model = "deepseek/deepseek-v4.1-flash-1017"
+
+[limit]
+context = 1048576
+output = 393216
+
+[cost.text.input]
+price = 0.005873
+
+[cost.text.input.cache]
+read = 0.000118
+write = 0.005873
+
+[cost.text.output]
+price = 0.02349

@@ -1,0 +1,14 @@
+schema = 2
+base_model = "quiverai/arrow-2"
+base_model_omit = [ "reasoning", "tool_call", "limit" ]
+type = "image"
+
+[cost.text.input]
+price = 4
+
+[cost.text.input.cache]
+read = 0.4
+write = 5
+
+[cost.text.output]
+price = 20

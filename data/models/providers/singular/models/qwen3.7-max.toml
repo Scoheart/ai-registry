@@ -1,0 +1,18 @@
+schema = 2
+name = "qwen3.7-max"
+
+[cost.text.input]
+price = 1.75
+
+[cost.text.output]
+price = 5.25
+
+[limit]
+context = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

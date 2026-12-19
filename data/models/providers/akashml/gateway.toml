@@ -1,0 +1,16 @@
+version = 1
+id = "akashml"
+api_key_url = "https://playground.akashml.com/settings"
+icon = "akashml.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.akashml.com/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://api.akashml.com/anthropic"
+auth_required = true
+catalog_pricing = false

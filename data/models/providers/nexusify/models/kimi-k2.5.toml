@@ -1,0 +1,12 @@
+schema = 2
+name = "Kimi K2.5 (Nexusify)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.8
+
+[cost.text.output]
+price = 3

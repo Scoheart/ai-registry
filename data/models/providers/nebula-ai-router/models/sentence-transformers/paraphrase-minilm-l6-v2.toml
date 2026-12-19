@@ -1,0 +1,16 @@
+schema = 2
+name = "Sentence Transformers: paraphrase-MiniLM-L6-v2 (Nebula AI Router)"
+type = "embedding"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.0055
+
+[cost.text.output]
+price = 0
+
+[limit]
+context = 512

@@ -1,0 +1,15 @@
+schema = 2
+name = "Qwen: Qwen3.8 Max (0902)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 2.2788
+
+[cost.text.output]
+price = 6.8364
+
+[limit]
+context = 1000000

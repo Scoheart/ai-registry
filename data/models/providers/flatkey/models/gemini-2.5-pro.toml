@@ -1,0 +1,18 @@
+schema = 2
+name = "gemini-2.5-pro"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+
+[cost.text.input]
+price = 0.6
+
+[cost.text.input.cache]
+read = 0.06
+
+[cost.text.output]
+price = 3

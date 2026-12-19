@@ -1,0 +1,12 @@
+schema = 2
+name = "grok-4-6 (you.bot)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.75
+
+[cost.text.output]
+price = 2.25

@@ -1,0 +1,16 @@
+version = 1
+id = "twigpine-opengateway"
+api_key_url = "https://twigpine.com/console/gateway"
+icon = "twigpine-opengateway.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.twigpine.com/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://api.twigpine.com/v1"
+auth_required = true
+catalog_pricing = false

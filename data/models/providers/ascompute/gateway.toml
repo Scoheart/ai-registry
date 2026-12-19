@@ -1,0 +1,10 @@
+version = 1
+id = "ascompute"
+models_url = "https://ascompute.com.au/v1/models"
+homepage = "https://ascompute.com.au/"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://ascompute.com.au/v1"
+auth_required = true
+catalog_pricing = false

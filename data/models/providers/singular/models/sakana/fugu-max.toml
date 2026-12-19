@@ -1,0 +1,9 @@
+schema = 2
+base_model = "sakana/fugu-max"
+base_model_omit = [ "reasoning", "limit.output" ]
+
+[cost.text.input]
+price = 1.900001
+
+[cost.text.output]
+price = 5.700002

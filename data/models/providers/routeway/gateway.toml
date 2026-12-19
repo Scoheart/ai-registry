@@ -1,0 +1,22 @@
+version = 1
+id = "routeway"
+api_key_url = "https://routeway.ai/dashboard"
+icon = "routeway.ico"
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://api.routeway.ai/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.routeway.ai/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://api.routeway.ai/v1"
+auth_required = true
+catalog_pricing = false

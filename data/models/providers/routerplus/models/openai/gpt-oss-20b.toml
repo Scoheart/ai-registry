@@ -1,0 +1,13 @@
+schema = 2
+base_model = "openai/gpt-oss-20b"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "GPT-OSS 20B (RouterPlus)"
+
+[limit]
+context = 131000
+
+[cost.text.input]
+price = 0.03
+
+[cost.text.output]
+price = 0.14

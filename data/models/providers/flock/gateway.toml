@@ -1,0 +1,10 @@
+version = 1
+id = "flock"
+api_key_url = "https://platform.flock.io/"
+icon = "flock.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.flock.io/v1"
+auth_required = true
+catalog_pricing = false

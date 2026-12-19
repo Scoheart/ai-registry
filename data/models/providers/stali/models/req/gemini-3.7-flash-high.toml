@@ -1,0 +1,13 @@
+schema = 2
+name = "Gemini 3.7 Flash High"
+
+[modalities]
+input = [ "text", "image", "audio", "video" ]
+output = [ "text" ]
+
+[limit]
+context = 1048576
+output = 65536
+
+[capabilities.tools]
+supported = true

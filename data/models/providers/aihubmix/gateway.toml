@@ -1,0 +1,28 @@
+version = 1
+_existing_only = true
+api_key_url = "https://console.aihubmix.com/"
+icon = "aihubmix.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://aihubmix.com/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://aihubmix.com/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://aihubmix.com/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "gemini"
+base_url = "https://aihubmix.com/gemini/v1beta"
+auth_required = true
+catalog_pricing = false

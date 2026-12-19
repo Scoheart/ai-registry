@@ -1,0 +1,21 @@
+version = 1
+_existing_only = true
+api_key_url = "https://zenmux.ai/"
+icon = "zenmux.svg"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://zenmux.ai/api/v1"
+auth_required = true
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://zenmux.ai/api/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://zenmux.ai/api/anthropic/v1"
+auth_required = true
+catalog_pricing = false

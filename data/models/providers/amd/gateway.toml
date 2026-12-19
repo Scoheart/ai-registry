@@ -1,0 +1,17 @@
+version = 1
+_existing_only = true
+api_key_url = "https://developer.amd.com.cn/radeon/tokenfactory"
+icon = "amd-token-factory.png"
+aliases = [ "amd-token-factory" ]
+search_names = [ "AMD Token Factory" ]
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://developer.amd.com.cn/radeon/api/v1"
+auth_required = true
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://developer.amd.com.cn/radeon/api/v1"
+auth_required = true
+catalog_pricing = false

@@ -1,0 +1,12 @@
+schema = 2
+name = "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
+
+[modalities]
+input = [ "text", "image", "audio", "video" ]
+output = [ "text" ]
+
+[limit]
+context = 256000
+
+[capabilities.reasoning]
+supported = true

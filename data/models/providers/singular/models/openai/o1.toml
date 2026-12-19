@@ -1,0 +1,10 @@
+schema = 2
+base_model = "openai/o1"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "OpenAI o1"
+
+[cost.text.input]
+price = 14.250006
+
+[cost.text.output]
+price = 57.000024

@@ -1,0 +1,15 @@
+schema = 2
+name = "qwen-plus (OceanToken)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.26
+
+[cost.text.output]
+price = 0.78
+
+[limit]
+context = 996000

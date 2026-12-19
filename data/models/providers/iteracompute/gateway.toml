@@ -1,0 +1,15 @@
+version = 1
+_existing_only = true
+api_key_url = "https://platform.iteracompute.com/api-keys"
+icon = "iteracompute.svg"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.iteracompute.com/v1"
+auth_required = true
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://api.iteracompute.com/v1"
+auth_required = true
+catalog_pricing = false

@@ -1,0 +1,10 @@
+schema = 2
+base_model = "amazon/nova-micro-v1"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "amazon/nova-micro-v1 (OceanToken)"
+
+[cost.text.input]
+price = 0.035
+
+[cost.text.output]
+price = 0.14

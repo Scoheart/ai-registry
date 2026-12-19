@@ -1,0 +1,18 @@
+schema = 2
+name = "Aion-RP 1.0 (8B)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 32768
+
+[cost.text.input]
+price = 0.844
+
+[cost.text.input.cache]
+read = 0.844
+
+[cost.text.output]
+price = 1.688

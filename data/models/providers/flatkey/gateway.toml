@@ -1,0 +1,15 @@
+version = 1
+id = "flatkey"
+homepage = "https://flatkey.ai/"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://router.flatkey.ai/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://router.flatkey.ai"
+auth_required = true
+catalog_pricing = false

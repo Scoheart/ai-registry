@@ -1,0 +1,13 @@
+schema = 2
+base_model = "moonshotai/kimi-k3"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "moonshotai/kimi-k3 (FreshToken)"
+
+[cost.text.input]
+price = 2.979
+
+[cost.text.output]
+price = 14.897
+
+[limit]
+context = 1000000

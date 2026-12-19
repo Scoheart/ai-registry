@@ -1,0 +1,15 @@
+schema = 2
+name = "GLM 5.3 Abliterated (Moyra)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1048576
+
+[cost.text.input]
+price = 2.76
+
+[cost.text.output]
+price = 8.68

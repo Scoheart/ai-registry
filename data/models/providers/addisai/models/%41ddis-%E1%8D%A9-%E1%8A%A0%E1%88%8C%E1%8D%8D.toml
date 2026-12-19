@@ -1,0 +1,15 @@
+schema = 2
+name = "Addis-Aleph-1"
+
+[modalities]
+input = [ "text", "image", "audio" ]
+output = [ "text" ]
+
+[limit]
+context = 128000
+
+[cost.text.input]
+price = 1.9
+
+[cost.text.output]
+price = 5.1

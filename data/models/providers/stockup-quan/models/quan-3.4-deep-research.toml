@@ -1,0 +1,15 @@
+schema = 2
+name = "Quan 3.4 Deep Research (StockUp)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 4
+
+[cost.text.output]
+price = 24
+
+[limit]
+output = 65536

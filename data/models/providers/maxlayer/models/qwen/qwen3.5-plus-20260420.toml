@@ -1,0 +1,15 @@
+schema = 2
+name = "Qwen: Qwen3.5 Plus 2026-04-20"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.34182
+
+[cost.text.output]
+price = 2.05092
+
+[limit]
+context = 1000000

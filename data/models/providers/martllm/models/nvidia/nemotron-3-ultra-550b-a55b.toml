@@ -1,0 +1,16 @@
+schema = 2
+base_model = "nvidia/nemotron-3-ultra-550b-a55b"
+name = "NVIDIA Nemotron 3 Ultra 550B"
+
+[limit]
+output = 16384
+
+[cost.text.input]
+price = 0.298875
+
+[cost.text.input.cache]
+read = 0.059775
+write = 0.298875
+
+[cost.text.output]
+price = 1.31505

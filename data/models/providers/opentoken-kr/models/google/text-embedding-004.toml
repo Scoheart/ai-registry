@@ -1,0 +1,13 @@
+schema = 2
+name = "Text Embedding 004"
+type = "embedding"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.025
+
+[cost.text.output]
+price = 0

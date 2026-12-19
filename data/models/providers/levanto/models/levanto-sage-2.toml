@@ -1,0 +1,16 @@
+schema = 2
+name = "Levanto Sage 2"
+type = "decision"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 32768
+
+[cost.text.input]
+price = 0.1
+
+[cost.text.output]
+price = 1

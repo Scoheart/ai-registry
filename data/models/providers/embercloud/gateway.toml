@@ -1,0 +1,9 @@
+version = 1
+id = "embercloud"
+api_key_url = "https://www.embercloud.ai/sign-in"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.embercloud.ai/v1"
+auth_required = true
+catalog_pricing = false

@@ -1,0 +1,12 @@
+schema = 2
+name = "Qwen-Max"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 32768
+
+[capabilities.tools]
+supported = true

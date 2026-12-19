@@ -1,0 +1,19 @@
+schema = 2
+name = "Command R+"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 128000
+output = 4000
+
+[cost.text.input]
+price = 2.75
+
+[cost.text.output]
+price = 11
+
+[capabilities.tools]
+supported = true

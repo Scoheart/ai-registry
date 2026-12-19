@@ -1,0 +1,15 @@
+schema = 2
+name = "mimo-v2.6-pro (onomeo)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.65
+
+[cost.text.input.cache]
+read = 0.0054
+
+[cost.text.output]
+price = 1.3

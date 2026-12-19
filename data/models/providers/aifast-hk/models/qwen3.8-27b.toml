@@ -1,0 +1,21 @@
+schema = 2
+name = "qwen3.8-27b"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 120000
+
+[cost.text.input]
+price = 0.5
+
+[cost.text.input.cache]
+read = 0.1
+
+[cost.text.output]
+price = 3
+
+[capabilities.reasoning]
+supported = true

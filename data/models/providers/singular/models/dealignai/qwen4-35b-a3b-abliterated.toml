@@ -1,0 +1,18 @@
+schema = 2
+name = "Qwen4 35B A3B Abliterated (DealignAI)"
+
+[cost.text.input]
+price = 0.0475
+
+[cost.text.output]
+price = 0.152
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

@@ -1,0 +1,15 @@
+schema = 2
+name = "Kojo"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.2
+
+[cost.text.output]
+price = 1.25
+
+[capabilities.tools]
+supported = true

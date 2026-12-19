@@ -1,0 +1,15 @@
+schema = 2
+name = "mistral-large-2512 (OceanToken)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.5
+
+[cost.text.output]
+price = 1.5
+
+[limit]
+context = 262000

@@ -1,0 +1,15 @@
+schema = 2
+name = "GPT-6.1 Sol (SingularityAPI)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+
+[cost.text.input]
+price = 2
+
+[cost.text.output]
+price = 10

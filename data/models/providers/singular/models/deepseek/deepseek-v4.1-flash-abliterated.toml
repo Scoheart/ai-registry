@@ -1,0 +1,18 @@
+schema = 2
+name = "DeepSeek V4.1 Flash Abliterated"
+
+[cost.text.input]
+price = 0.209
+
+[cost.text.output]
+price = 0.7942
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

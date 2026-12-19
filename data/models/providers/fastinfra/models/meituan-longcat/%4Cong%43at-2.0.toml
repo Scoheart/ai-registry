@@ -1,0 +1,16 @@
+schema = 2
+name = "Meituan: LongCat 2.0"
+
+[limit]
+context = 1048756
+output = 262144
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.reasoning]
+supported = true
+
+[capabilities.tools]
+supported = true

@@ -1,0 +1,16 @@
+schema = 2
+name = "perplexity/pplx-embed-v1-0.6b (OceanToken)"
+type = "embedding"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.004
+
+[cost.text.output]
+price = 0
+
+[limit]
+context = 32000

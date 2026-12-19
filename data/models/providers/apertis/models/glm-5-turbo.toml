@@ -1,0 +1,15 @@
+schema = 2
+name = "GLM 5 Turbo (Apertis AI)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.96
+
+[cost.text.output]
+price = 3.2
+
+[limit]
+context = 203000

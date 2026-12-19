@@ -1,0 +1,13 @@
+schema = 2
+base_model = "openai/gpt-6-astra"
+base_model_omit = [ "limit.input" ]
+
+[cost.text.input]
+price = 0.61125
+
+[cost.text.input.cache]
+read = 0.061125
+write = 0.764063
+
+[cost.text.output]
+price = 3.05625

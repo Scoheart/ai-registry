@@ -1,0 +1,15 @@
+schema = 2
+name = "Gemini 4 Hydrogen"
+
+[limit]
+context = 1000000
+output = 64000
+
+[cost.text.input]
+price = 2.16
+
+[cost.text.input.cache]
+read = 0.108
+
+[cost.text.output]
+price = 10.8

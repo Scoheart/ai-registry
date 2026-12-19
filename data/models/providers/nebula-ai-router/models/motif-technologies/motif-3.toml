@@ -1,0 +1,10 @@
+schema = 2
+base_model = "motif-technologies/motif-3"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "Motif Technologies: Motif 3 (Nebula AI Router)"
+
+[cost.text.input]
+price = 0.33
+
+[cost.text.output]
+price = 1.32

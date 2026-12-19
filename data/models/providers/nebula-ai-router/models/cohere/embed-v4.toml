@@ -1,0 +1,16 @@
+schema = 2
+name = "Cohere: Embed v4 (Nebula AI Router)"
+type = "embedding"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.132
+
+[cost.text.output]
+price = 0
+
+[limit]
+context = 128000

@@ -1,0 +1,24 @@
+schema = 2
+name = "Gemini 2.5 Flash Lite (Batch)"
+
+[modalities]
+input = [ "text", "image", "application/pdf", "audio", "video" ]
+output = [ "text" ]
+
+[limit]
+context = 1048576
+
+[cost.text.input]
+price = 0.05275
+
+[cost.text.input.cache]
+read = 0.01055
+
+[cost.text.output]
+price = 0.211
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

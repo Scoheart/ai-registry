@@ -1,0 +1,15 @@
+schema = 2
+name = "gpt-image-1"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "image" ]
+
+[cost.text.input]
+price = 5
+
+[cost.text.input.cache]
+read = 1.25
+
+[cost.text.output]
+price = 40

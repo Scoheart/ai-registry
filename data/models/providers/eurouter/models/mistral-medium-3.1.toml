@@ -1,0 +1,17 @@
+schema = 2
+name = "Mistral Medium 3.1"
+
+[limit]
+context = 131072
+
+[cost.text.input]
+price = 1.65
+
+[cost.text.input.cache]
+read = 0.165
+
+[cost.text.output]
+price = 8.25
+
+[capabilities.tools]
+supported = true

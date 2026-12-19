@@ -1,0 +1,22 @@
+schema = 2
+name = "GLM-4.5-Air"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 131072
+output = 98304
+
+[cost.text.input]
+price = 0.22
+
+[cost.text.input.cache]
+read = 0.033
+
+[cost.text.output]
+price = 1.21
+
+[capabilities.tools]
+supported = true

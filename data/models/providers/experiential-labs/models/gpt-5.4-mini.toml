@@ -1,0 +1,25 @@
+schema = 2
+name = "GPT-5.4 Mini"
+
+[modalities]
+input = [ "text", "image", "application/pdf" ]
+output = [ "text" ]
+
+[limit]
+context = 400000
+output = 128000
+
+[cost.text.input]
+price = 0.75
+
+[cost.text.input.cache]
+read = 0.075
+
+[cost.text.output]
+price = 4.5
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

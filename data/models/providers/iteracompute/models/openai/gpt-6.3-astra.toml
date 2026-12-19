@@ -1,0 +1,19 @@
+schema = 2
+name = "GPT-6.3 Astra (IteraCompute)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 922000
+output = 131072
+
+[cost.text.input]
+price = 8
+
+[cost.text.input.cache]
+read = 0.4
+
+[cost.text.output]
+price = 40

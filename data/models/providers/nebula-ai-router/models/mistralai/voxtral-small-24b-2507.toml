@@ -1,0 +1,15 @@
+schema = 2
+name = "Mistral: Voxtral Small 24B 2507 (Nebula AI Router)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.11
+
+[cost.text.output]
+price = 0.33
+
+[limit]
+context = 32768

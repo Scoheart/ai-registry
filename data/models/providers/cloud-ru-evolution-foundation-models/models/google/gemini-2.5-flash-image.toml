@@ -1,0 +1,14 @@
+schema = 2
+base_model = "google/gemini-2.5-flash-image"
+base_model_omit = [ "reasoning", "limit.output" ]
+name = "Gemini 2.5 Flash Image"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image", "text" ]
+
+[limit]
+context = 32768
+
+[capabilities.tools]
+supported = true

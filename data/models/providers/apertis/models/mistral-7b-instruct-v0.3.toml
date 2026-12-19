@@ -1,0 +1,15 @@
+schema = 2
+name = "Mistral 7B Instruct v0.3 (Apertis AI)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.028
+
+[cost.text.output]
+price = 0.054
+
+[limit]
+context = 33000

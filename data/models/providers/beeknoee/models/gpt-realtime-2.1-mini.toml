@@ -1,0 +1,12 @@
+schema = 2
+name = "gpt-realtime-2.1-mini"
+
+[modalities]
+input = [ "text", "image", "audio" ]
+output = [ "text" ]
+
+[limit]
+context = 128000
+
+[capabilities.reasoning]
+supported = true

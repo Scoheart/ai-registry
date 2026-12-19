@@ -1,0 +1,10 @@
+schema = 2
+base_model = "openai/gpt-5-nano"
+base_model_omit = [ "reasoning", "tool_call", "limit.input", "limit.output" ]
+name = "OpenAI: GPT-5 Nano"
+
+[cost.text.input]
+price = 0.05697
+
+[cost.text.output]
+price = 0.45576

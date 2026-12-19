@@ -1,0 +1,26 @@
+schema = 2
+name = "Qwen 3.8 27B"
+
+[modalities]
+input = [ "text", "image", "video" ]
+output = [ "text" ]
+
+[limit]
+context = 262144
+output = 65536
+
+[cost.text.input]
+price = 0.002344
+
+[cost.text.input.cache]
+read = 0.000521
+write = 0.005274
+
+[cost.text.output]
+price = 0.024875
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

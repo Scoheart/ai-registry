@@ -1,0 +1,10 @@
+version = 1
+id = "whatstoken"
+api_key_url = "https://www.whatstoken.ai/console/token"
+icon = "whatstoken.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://www.whatstoken.ai/v1"
+auth_required = true
+catalog_pricing = false

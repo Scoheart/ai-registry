@@ -1,0 +1,10 @@
+schema = 2
+base_model = "deepseek/deepseek-v4-pro-0813"
+base_model_omit = [ "reasoning", "tool_call", "limit" ]
+name = "deepseek/deepseek-v4-pro-0813 (UomiRouter)"
+
+[cost.text.input]
+price = 1.45635
+
+[cost.text.output]
+price = 3.9396

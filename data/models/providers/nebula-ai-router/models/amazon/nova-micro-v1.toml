@@ -1,0 +1,10 @@
+schema = 2
+base_model = "amazon/nova-micro-v1"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "Amazon: Nova Micro 1.0 (Nebula AI Router)"
+
+[cost.text.input]
+price = 0.0385
+
+[cost.text.output]
+price = 0.154

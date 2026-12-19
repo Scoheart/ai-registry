@@ -1,0 +1,13 @@
+schema = 2
+name = "inference-net/schematron-v2-small"
+
+[limit]
+context = 128000
+output = 4096
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = false

@@ -1,0 +1,10 @@
+schema = 2
+base_model = "tencent/hy4"
+base_model_omit = [ "reasoning", "tool_call", "limit.input", "limit.output" ]
+name = "Tencent: Hy4 (Nebula AI Router)"
+
+[cost.text.input]
+price = 0.4587
+
+[cost.text.output]
+price = 1.37555

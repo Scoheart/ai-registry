@@ -1,0 +1,25 @@
+schema = 2
+name = "Nemotron 3.5 Super VL"
+
+[cost.text.input]
+price = 0.1875
+
+[cost.text.input.cache]
+read = 0.025
+
+[cost.text.output]
+price = 0.625
+
+[limit]
+context = 262144
+output = 235929
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[capabilities.reasoning]
+supported = true
+
+[capabilities.tools]
+supported = true

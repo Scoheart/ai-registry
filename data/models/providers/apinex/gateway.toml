@@ -1,0 +1,22 @@
+version = 1
+id = "apinex"
+api_key_url = "https://apinex.bond/"
+icon = "apinex.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.apinex.bond/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://api.apinex.bond/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://api.apinex.bond/v1"
+auth_required = true
+catalog_pricing = false

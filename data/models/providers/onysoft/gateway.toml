@@ -1,0 +1,22 @@
+version = 1
+id = "onysoft"
+api_key_url = "https://api.onysoft.com/login"
+icon = "onysoft.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.onysoft.com/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://api.onysoft.com/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://api.onysoft.com/v1"
+auth_required = true
+catalog_pricing = false

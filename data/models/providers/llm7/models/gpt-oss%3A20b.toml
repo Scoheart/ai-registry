@@ -1,0 +1,18 @@
+schema = 2
+name = "GPT-OSS 20B"
+
+[cost.text.input]
+price = 0.03
+
+[cost.text.output]
+price = 0.04
+
+[limit]
+context = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

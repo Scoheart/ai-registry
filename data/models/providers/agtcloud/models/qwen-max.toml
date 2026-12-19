@@ -1,0 +1,22 @@
+schema = 2
+name = "qwen-max"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 32768
+output = 8192
+
+[cost.text.input]
+price = 1.6
+
+[cost.text.input.cache]
+read = 0.32
+
+[cost.text.output]
+price = 6.4
+
+[capabilities.tools]
+supported = true

@@ -1,0 +1,11 @@
+version = 1
+_existing_only = true
+api_key_url = "https://www.perplexity.ai/account/api/keys"
+icon = "perplexity.png"
+search_names = [ "Perplexity Sonar" ]
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://api.perplexity.ai/v1"
+auth_required = true
+catalog_pricing = false

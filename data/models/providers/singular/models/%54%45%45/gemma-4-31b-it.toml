@@ -1,0 +1,18 @@
+schema = 2
+name = "Gemma 4 31B IT TEE"
+
+[cost.text.input]
+price = 0.1425
+
+[cost.text.output]
+price = 0.437
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

@@ -1,0 +1,18 @@
+schema = 2
+name = "Qwen4 35B A3B (RouterPlus)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1020000
+
+[cost.text.input]
+price = 0.048
+
+[cost.text.input.cache]
+read = 0.0024
+
+[cost.text.output]
+price = 0.288

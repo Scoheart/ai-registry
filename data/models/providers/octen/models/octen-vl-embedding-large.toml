@@ -1,0 +1,13 @@
+schema = 2
+name = "Octen VL Embedding Large"
+type = "embedding"
+
+[cost.text.input]
+price = 0.1
+
+[cost.text.output]
+price = 0
+
+[modalities]
+input = [ "text", "image", "video" ]
+output = [ "text" ]

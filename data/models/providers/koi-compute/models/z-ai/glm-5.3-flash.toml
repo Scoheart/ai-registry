@@ -1,0 +1,22 @@
+schema = 2
+name = "GLM 5.3 Flash (Koi)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 1048576
+output = 131072
+
+[cost.text.input]
+price = 0.04
+
+[cost.text.input.cache]
+read = 0.008
+
+[cost.text.output]
+price = 0.15
+
+[capabilities.tools]
+supported = true

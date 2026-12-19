@@ -1,0 +1,15 @@
+schema = 2
+name = "anthropic/claude-haiku-4.5 (infer farm)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 1
+
+[cost.text.output]
+price = 5
+
+[limit]
+context = 200000

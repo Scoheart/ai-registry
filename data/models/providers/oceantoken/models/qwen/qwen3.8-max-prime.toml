@@ -1,0 +1,15 @@
+schema = 2
+name = "qwen3.8-max-prime (OceanToken)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 4
+
+[cost.text.output]
+price = 12
+
+[limit]
+context = 984000

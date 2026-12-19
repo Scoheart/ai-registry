@@ -1,0 +1,15 @@
+schema = 2
+name = "Muse Spark Open (Apertis AI)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 1.25
+
+[cost.text.output]
+price = 4.25
+
+[limit]
+context = 1000000

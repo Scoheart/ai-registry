@@ -1,0 +1,15 @@
+schema = 2
+name = "gpt-chat-latest (OceanToken)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 4.5
+
+[cost.text.output]
+price = 27
+
+[limit]
+context = 400000

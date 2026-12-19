@@ -1,0 +1,13 @@
+schema = 2
+name = "gpt-4o-mini-transcribe (OceanToken)"
+type = "transcription"
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 1.125
+
+[cost.text.output]
+price = 4.5

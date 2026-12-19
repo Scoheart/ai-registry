@@ -1,0 +1,10 @@
+schema = 2
+name = "Faster Whisper Large V3"
+type = "transcription"
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]
+
+[limit]
+context = 1

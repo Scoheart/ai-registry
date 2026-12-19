@@ -1,0 +1,12 @@
+schema = 2
+name = "GLM-4.6V"
+
+[modalities]
+input = [ "text", "image", "video" ]
+output = [ "text" ]
+
+[limit]
+context = 131072
+
+[capabilities.tools]
+supported = true

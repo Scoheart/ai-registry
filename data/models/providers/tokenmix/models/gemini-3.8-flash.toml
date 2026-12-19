@@ -1,0 +1,12 @@
+schema = 2
+name = "Gemini 3.8 Flash (TokenMix)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.7275
+
+[cost.text.output]
+price = 3.6375

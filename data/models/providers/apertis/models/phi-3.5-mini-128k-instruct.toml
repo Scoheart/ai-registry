@@ -1,0 +1,15 @@
+schema = 2
+name = "Phi-3.5 Mini 128K Instruct (Apertis AI)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.03
+
+[cost.text.output]
+price = 0.09
+
+[limit]
+context = 131000

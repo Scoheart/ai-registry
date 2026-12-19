@@ -1,0 +1,22 @@
+schema = 2
+name = "gemini-2.5-flash-image"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text", "image" ]
+
+[limit]
+context = 32768
+output = 32768
+
+[cost.text.input]
+price = 0.3
+
+[cost.text.input.cache]
+read = 0.03
+
+[cost.text.output]
+price = 30
+
+[capabilities.reasoning]
+supported = true

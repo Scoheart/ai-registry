@@ -1,0 +1,14 @@
+schema = 2
+base_model = "arcee-ai/trinity-mini"
+base_model_omit = [ "reasoning", "tool_call" ]
+name = "trinity-mini"
+
+[cost.text.input]
+price = 0.05
+
+[cost.text.output]
+price = 0.16
+
+[limit]
+context = 32768
+output = 32768

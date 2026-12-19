@@ -1,0 +1,13 @@
+schema = 2
+base_model = "google/gemini-4-argon"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "google/gemini-4-argon (OceanToken)"
+
+[cost.text.input]
+price = 3.6
+
+[cost.text.output]
+price = 18
+
+[limit]
+context = 1050000

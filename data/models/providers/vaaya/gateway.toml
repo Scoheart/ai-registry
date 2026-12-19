@@ -1,0 +1,9 @@
+version = 1
+id = "vaaya"
+api_key_url = "https://vaaya.ai/free-llm-api/key"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://vaaya.ai/api/llm/v1"
+auth_required = true
+catalog_pricing = false

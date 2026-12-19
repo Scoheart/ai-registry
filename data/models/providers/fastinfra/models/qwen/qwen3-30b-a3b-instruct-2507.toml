@@ -1,0 +1,19 @@
+schema = 2
+name = "Qwen: Qwen3 30B A3B Instruct 2507"
+
+[cost.text.input]
+price = 0.11
+
+[cost.text.output]
+price = 0.32
+
+[limit]
+context = 262144
+output = 235929
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

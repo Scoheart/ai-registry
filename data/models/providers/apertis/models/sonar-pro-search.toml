@@ -1,0 +1,15 @@
+schema = 2
+name = "Sonar Pro Search (Apertis AI)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 3.75
+
+[cost.text.output]
+price = 18.75
+
+[limit]
+context = 200000

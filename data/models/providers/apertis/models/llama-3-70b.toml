@@ -1,0 +1,15 @@
+schema = 2
+name = "Llama 3 70B (Apertis AI)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.59
+
+[cost.text.output]
+price = 0.79
+
+[limit]
+context = 128000

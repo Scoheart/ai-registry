@@ -1,0 +1,13 @@
+schema = 2
+base_model = "tencent/hy3"
+base_model_omit = [ "reasoning", "limit.input", "limit.output" ]
+name = "Tencent Hy3"
+
+[cost.text.input]
+price = 0.0627
+
+[cost.text.output]
+price = 0.247
+
+[limit]
+context = 262144

@@ -1,0 +1,12 @@
+version = 1
+_existing_only = true
+api_key_url = "https://docs.inference.net/api/api-quickstart"
+icon = "inference-net.svg"
+aliases = [ "inference-net", "inference.net" ]
+search_names = [ "Inference.net" ]
+models_url = "https://api.inference.net/v1/models"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.inference.net/v1"
+auth_required = true

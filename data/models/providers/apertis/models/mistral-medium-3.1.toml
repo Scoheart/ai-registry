@@ -1,0 +1,15 @@
+schema = 2
+name = "Mistral Medium 3.1 (Apertis AI)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.4
+
+[cost.text.output]
+price = 2
+
+[limit]
+context = 131000

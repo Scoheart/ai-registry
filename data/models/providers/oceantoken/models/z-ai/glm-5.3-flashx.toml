@@ -1,0 +1,15 @@
+schema = 2
+name = "glm-5.3-flashx (OceanToken)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.37
+
+[cost.text.output]
+price = 1.25
+
+[limit]
+context = 1050000

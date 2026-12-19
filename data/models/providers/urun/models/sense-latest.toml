@@ -1,0 +1,13 @@
+schema = 2
+name = "uRun Sense Latest"
+type = "decision"
+
+[modalities]
+input = [ "text", "image", "audio", "video" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.025
+
+[cost.text.output]
+price = 0

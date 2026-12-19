@@ -1,0 +1,12 @@
+schema = 2
+name = "bee-tok/deepseek-v4.1-flash"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 1048576
+
+[capabilities.reasoning]
+supported = true

@@ -1,0 +1,12 @@
+schema = 2
+name = "Qwen3.5 0.8B"
+
+[limit]
+context = 81920
+output = 4096
+
+[cost.text.input]
+price = 0.08
+
+[cost.text.output]
+price = 0.15

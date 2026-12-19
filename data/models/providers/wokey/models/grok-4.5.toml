@@ -1,0 +1,15 @@
+schema = 2
+name = "grok-4.5 (Wokey)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.28
+
+[cost.text.output]
+price = 0.84
+
+[limit]
+context = 500000

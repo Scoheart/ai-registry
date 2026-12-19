@@ -1,0 +1,21 @@
+schema = 2
+name = "ASI:One asi1"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 409600
+
+[cost.text.input]
+price = 0.5
+
+[cost.text.input.cache]
+read = 0.05
+
+[cost.text.output]
+price = 1.9
+
+[capabilities.tools]
+supported = true

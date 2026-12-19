@@ -1,0 +1,12 @@
+schema = 2
+name = "kimi-k3.1-pro (ModelISO)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.6
+
+[cost.text.output]
+price = 3

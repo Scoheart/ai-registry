@@ -1,0 +1,21 @@
+schema = 2
+name = "titan-embed-image-t3"
+type = "embedding"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 128
+output = 128
+
+[cost.text.input]
+price = 0.9
+
+[cost.text.input.cache]
+read = 0.9
+write = 1.8
+
+[cost.text.output]
+price = 0

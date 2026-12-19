@@ -1,0 +1,25 @@
+schema = 2
+name = "Gemma 4 26B A4B Uncensored"
+
+[cost.text.input]
+price = 0.175
+
+[cost.text.input.cache]
+read = 0.0625
+
+[cost.text.output]
+price = 0.85
+
+[limit]
+context = 262144
+output = 262143
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[capabilities.reasoning]
+supported = true
+
+[capabilities.tools]
+supported = true

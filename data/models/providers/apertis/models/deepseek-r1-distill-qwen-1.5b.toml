@@ -1,0 +1,15 @@
+schema = 2
+name = "Deepseek R1 Distill Qwen 1.5B (Apertis AI)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.18
+
+[cost.text.output]
+price = 0.18
+
+[limit]
+context = 131000

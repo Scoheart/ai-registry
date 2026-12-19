@@ -1,0 +1,15 @@
+schema = 2
+name = "GLM-5.3 FlashX"
+
+[limit]
+context = 1000000
+output = 128000
+
+[cost.text.input]
+price = 0.3552
+
+[cost.text.input.cache]
+read = 0.072
+
+[cost.text.output]
+price = 1.2

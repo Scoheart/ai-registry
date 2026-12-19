@@ -1,0 +1,12 @@
+schema = 2
+name = "GLM-OCR"
+
+[limit]
+context = 8192
+output = 4096
+
+[cost.text.input]
+price = 0.1
+
+[cost.text.output]
+price = 0.2

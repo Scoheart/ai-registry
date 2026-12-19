@@ -1,0 +1,12 @@
+schema = 2
+name = "Claude Haiku 4.5"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[limit]
+context = 200000
+
+[capabilities.tools]
+supported = true

@@ -1,0 +1,17 @@
+schema = 2
+name = "Claude Sonnet 5"
+
+[limit]
+context = 1000000
+
+[cost.text.input]
+price = 2.2
+
+[cost.text.input.cache]
+read = 0.22
+
+[cost.text.output]
+price = 11
+
+[capabilities.tools]
+supported = true

@@ -1,0 +1,10 @@
+schema = 2
+base_model = "deepseek/deepseek-v4.1-flash-1214"
+base_model_omit = [ "reasoning", "tool_call", "limit" ]
+name = "deepseek/deepseek-v4.1-flash-1214 (UomiRouter)"
+
+[cost.text.input]
+price = 0.183209
+
+[cost.text.output]
+price = 0.738675

@@ -1,0 +1,15 @@
+schema = 2
+name = "Anthropic: Claude Haiku 4.5 (Nebula AI Router)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 1.1
+
+[cost.text.output]
+price = 5.5
+
+[limit]
+context = 200000

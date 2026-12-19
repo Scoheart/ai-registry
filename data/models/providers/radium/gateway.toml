@@ -1,0 +1,16 @@
+version = 1
+id = "radium"
+api_key_url = "https://deploy.radium.cloud/keys"
+icon = "radium.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.radium.cloud/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://api.radium.cloud/v1"
+auth_required = true
+catalog_pricing = false

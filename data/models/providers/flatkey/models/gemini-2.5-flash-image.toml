@@ -1,0 +1,13 @@
+schema = 2
+name = "gemini-2.5-flash-image"
+type = "image"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "image" ]
+
+[cost.text.input]
+price = 0.24
+
+[cost.text.output]
+price = 2

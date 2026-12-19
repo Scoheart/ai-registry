@@ -1,0 +1,15 @@
+schema = 2
+name = "claude-sonnet-5 (Wokey)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.6
+
+[cost.text.output]
+price = 3
+
+[limit]
+context = 1000000

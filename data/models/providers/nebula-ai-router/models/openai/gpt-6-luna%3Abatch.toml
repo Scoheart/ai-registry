@@ -1,0 +1,15 @@
+schema = 2
+name = "OpenAI: GPT-6 Luna (batch)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.055
+
+[cost.text.output]
+price = 0.275
+
+[limit]
+context = 1050000

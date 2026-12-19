@@ -1,0 +1,15 @@
+schema = 2
+name = "Qwen3.6-27B (Apertis AI)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.195
+
+[cost.text.output]
+price = 1.56
+
+[limit]
+context = 262000

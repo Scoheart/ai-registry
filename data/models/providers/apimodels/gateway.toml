@@ -1,0 +1,21 @@
+version = 1
+id = "apimodels"
+homepage = "https://apimodels.app/"
+
+[[connections]]
+auth_required = true
+base_url = "https://api.apimodels.app/v1"
+catalog_pricing = false
+protocol = "openai-compatible"
+
+[[connections]]
+auth_required = true
+base_url = "https://api.apimodels.app/v1"
+catalog_pricing = false
+protocol = "openai-responses"
+
+[[connections]]
+auth_required = true
+base_url = "https://api.apimodels.app/v1"
+catalog_pricing = false
+protocol = "anthropic"

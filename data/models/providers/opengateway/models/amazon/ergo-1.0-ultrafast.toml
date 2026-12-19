@@ -1,0 +1,18 @@
+schema = 2
+name = "ergo-1.0-ultrafast"
+
+[cost.text.input]
+price = 1
+
+[cost.text.input.cache]
+read = 0.03
+
+[cost.text.output]
+price = 3
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

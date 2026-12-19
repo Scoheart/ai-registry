@@ -1,0 +1,10 @@
+schema = 2
+base_model = "google/gemini-2.5-pro-preview"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "Google: Gemini 2.5 Pro Preview 06-05 (Nebula AI Router)"
+
+[cost.text.input]
+price = 1.375
+
+[cost.text.output]
+price = 11

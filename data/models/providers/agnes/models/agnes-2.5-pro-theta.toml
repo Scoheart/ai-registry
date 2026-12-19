@@ -1,0 +1,21 @@
+schema = 2
+name = "Agnes 2.5 Pro Theta"
+
+[cost.text.input]
+price = 0.1
+
+[cost.text.input.cache]
+read = 0.01
+
+[cost.text.output]
+price = 0.3
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

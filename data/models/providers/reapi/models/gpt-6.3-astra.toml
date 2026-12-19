@@ -1,0 +1,12 @@
+schema = 2
+name = "GPT-6.3 Astra (reAPI)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 6
+
+[cost.text.output]
+price = 30

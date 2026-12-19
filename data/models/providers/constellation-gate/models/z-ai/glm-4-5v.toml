@@ -1,0 +1,22 @@
+schema = 2
+name = "GLM-4.5V"
+
+[modalities]
+input = [ "text", "image", "video" ]
+output = [ "text" ]
+
+[limit]
+context = 64000
+output = 16384
+
+[cost.text.input]
+price = 0.66
+
+[cost.text.input.cache]
+read = 0.121
+
+[cost.text.output]
+price = 1.98
+
+[capabilities.tools]
+supported = true

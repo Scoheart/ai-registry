@@ -1,0 +1,17 @@
+schema = 2
+base_model = "aion-labs/aion-2.0"
+base_model_omit = [ "tool_call" ]
+name = "Aion 2.0"
+
+[limit]
+context = 128000
+
+[cost.text.input]
+price = 0.099
+
+[cost.text.input.cache]
+read = 0.02475
+write = 0.099
+
+[cost.text.output]
+price = 0.198

@@ -1,0 +1,12 @@
+schema = 2
+name = "Gemma 4 31B IT (ZDR Router)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 262144
+
+[capabilities.tools]
+supported = true

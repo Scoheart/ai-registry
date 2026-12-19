@@ -1,0 +1,15 @@
+schema = 2
+name = "DeepSeek V4.1 Flash 1017 (Apertis AI)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.2
+
+[cost.text.output]
+price = 0.8
+
+[limit]
+context = 1000000

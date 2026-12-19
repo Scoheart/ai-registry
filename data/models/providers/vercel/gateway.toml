@@ -1,0 +1,17 @@
+version = 1
+_existing_only = true
+api_key_url = "https://vercel.com/d?title=AI+Gateway+API+Keys&to=%2F%5Bteam%5D%2F~%2Fai-gateway%2Fapi-keys"
+icon = "vercel-ai-gateway.png"
+aliases = [ "vercel-ai-gateway" ]
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://ai-gateway.vercel.sh/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://ai-gateway.vercel.sh/v1"
+auth_required = true
+catalog_pricing = false

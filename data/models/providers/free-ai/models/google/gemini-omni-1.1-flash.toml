@@ -1,0 +1,7 @@
+schema = 2
+base_model = "google/gemini-omni-1.1-flash"
+base_model_omit = [ "type", "reasoning", "tool_call", "limit.output" ]
+name = "Google: Gemini Omni 1.1 Flash"
+
+[limit]
+context = 131072

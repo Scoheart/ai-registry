@@ -1,0 +1,22 @@
+schema = 2
+name = "Mistral Small (latest)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 262144
+output = 256000
+
+[cost.text.input]
+price = 0.165
+
+[cost.text.input.cache]
+read = 0.0165
+
+[cost.text.output]
+price = 0.66
+
+[capabilities.tools]
+supported = true

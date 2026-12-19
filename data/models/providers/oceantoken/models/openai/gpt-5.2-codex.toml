@@ -1,0 +1,10 @@
+schema = 2
+base_model = "openai/gpt-5.2-codex"
+base_model_omit = [ "reasoning", "tool_call", "limit.input", "limit.output" ]
+name = "gpt-5.2-codex (OceanToken)"
+
+[cost.text.input]
+price = 1.575
+
+[cost.text.output]
+price = 12.6

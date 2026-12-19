@@ -1,0 +1,20 @@
+schema = 2
+name = "gemma-3-27b-it-t4"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 128000
+output = 8000
+
+[cost.text.input]
+price = 0.23
+
+[cost.text.input.cache]
+read = 0.23
+write = 0.46
+
+[cost.text.output]
+price = 0.38

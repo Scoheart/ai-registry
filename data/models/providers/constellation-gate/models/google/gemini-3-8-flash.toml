@@ -1,0 +1,22 @@
+schema = 2
+name = "Gemini 3.8 Flash"
+
+[modalities]
+input = [ "text", "image", "audio", "video" ]
+output = [ "text" ]
+
+[limit]
+context = 1048576
+output = 65536
+
+[cost.text.input]
+price = 0.75
+
+[cost.text.input.cache]
+read = 0.075
+
+[cost.text.output]
+price = 3.75
+
+[capabilities.tools]
+supported = true

@@ -1,0 +1,23 @@
+version = 1
+id = "decuff"
+api_key_url = "https://decuff.ai/account"
+icon = "decuff.png"
+models_url = "https://api.decuff.ai/v1/models"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.decuff.ai/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://api.decuff.ai/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://api.decuff.ai/v1"
+auth_required = true
+catalog_pricing = false

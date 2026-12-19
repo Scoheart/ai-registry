@@ -1,0 +1,15 @@
+schema = 2
+base_model = "deepseek/deepseek-v4-pro"
+
+[limit]
+output = 128000
+
+[cost.text.input]
+price = 0.16975
+
+[cost.text.input.cache]
+read = 0.005659
+write = 0.16975
+
+[cost.text.output]
+price = 0.3395

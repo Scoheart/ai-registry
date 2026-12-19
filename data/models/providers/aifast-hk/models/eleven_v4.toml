@@ -1,0 +1,13 @@
+schema = 2
+name = "eleven_v4"
+type = "speech"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]
+
+[cost.text.input]
+price = 80
+
+[cost.text.output]
+price = 80

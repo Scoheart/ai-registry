@@ -1,0 +1,9 @@
+schema = 2
+base_model = "inclusionai/ling-3.1-flash"
+base_model_omit = [ "reasoning", "limit.output" ]
+
+[cost.text.input]
+price = 0.3135
+
+[cost.text.output]
+price = 0.9405

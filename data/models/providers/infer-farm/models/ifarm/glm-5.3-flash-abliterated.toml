@@ -1,0 +1,15 @@
+schema = 2
+name = "ifarm/glm-5.3-flash-abliterated (infer farm)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.116
+
+[cost.text.output]
+price = 0.385
+
+[limit]
+context = 1048576

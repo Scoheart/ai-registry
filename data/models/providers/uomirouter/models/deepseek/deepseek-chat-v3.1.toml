@@ -1,0 +1,10 @@
+schema = 2
+base_model = "deepseek/deepseek-chat-v3.1"
+base_model_omit = [ "reasoning", "tool_call", "limit" ]
+name = "deepseek/deepseek-chat-v3.1 (UomiRouter)"
+
+[cost.text.input]
+price = 0.2835
+
+[cost.text.output]
+price = 1.05

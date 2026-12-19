@@ -1,0 +1,10 @@
+schema = 2
+base_model = "meta/muse-ember-1.1"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "Muse Ember 1.1 (BladeCP)"
+
+[cost.text.input]
+price = 0.09
+
+[cost.text.output]
+price = 0.47

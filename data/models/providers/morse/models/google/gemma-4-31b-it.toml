@@ -1,0 +1,15 @@
+schema = 2
+base_model = "google/gemma-4-31b-it"
+name = "Gemma 4 31B"
+
+[cost.text.input]
+price = 0.25
+
+[cost.text.input.cache]
+read = 0.25
+
+[cost.text.output]
+price = 0.5
+
+[limit]
+output = 16384

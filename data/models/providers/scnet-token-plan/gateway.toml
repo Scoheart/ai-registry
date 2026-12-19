@@ -1,0 +1,17 @@
+version = 1
+_existing_only = true
+api_key_url = "https://www.scnet.cn/ui/console"
+icon = "scnet.png"
+aliases = [ "scnet" ]
+search_names = [ "SCNet (超算互联网)" ]
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.scnet.cn/api/llm/v1"
+auth_required = true
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://api.scnet.cn/api/llm/anthropic/v1"
+auth_required = true
+catalog_pricing = false

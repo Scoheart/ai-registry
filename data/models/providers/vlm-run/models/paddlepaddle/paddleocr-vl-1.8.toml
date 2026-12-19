@@ -1,0 +1,12 @@
+schema = 2
+name = "PaddleOCR-VL 1.8"
+
+[limit]
+context = 16384
+output = 4096
+
+[cost.text.input]
+price = 0.15
+
+[cost.text.output]
+price = 0.35

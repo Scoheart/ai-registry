@@ -1,0 +1,13 @@
+schema = 2
+base_model = "nvidia/nemotron-3.5-lightning"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "nvidia/nemotron-3.5-lightning (OceanToken)"
+
+[cost.text.input]
+price = 0.05
+
+[cost.text.output]
+price = 0.16
+
+[limit]
+context = 262000

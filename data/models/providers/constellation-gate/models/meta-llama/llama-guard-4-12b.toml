@@ -1,0 +1,16 @@
+schema = 2
+name = "Llama Guard 4 12B"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 163840
+output = 16384
+
+[cost.text.input]
+price = 0.198
+
+[cost.text.output]
+price = 0.198

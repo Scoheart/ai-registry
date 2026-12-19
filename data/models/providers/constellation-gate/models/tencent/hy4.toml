@@ -1,0 +1,12 @@
+schema = 2
+base_model = "tencent/hy4"
+base_model_omit = [ "reasoning", "limit.input" ]
+
+[cost.text.input]
+price = 0.4587
+
+[cost.text.input.cache]
+read = 0.0231
+
+[cost.text.output]
+price = 1.37555

@@ -1,0 +1,18 @@
+schema = 2
+name = "DeepSeek V3-0324"
+
+[cost.text.input]
+price = 0.2755
+
+[cost.text.output]
+price = 1.102
+
+[limit]
+context = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

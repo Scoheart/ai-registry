@@ -1,0 +1,26 @@
+schema = 2
+name = "GLM-4.7"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 128000
+output = 32768
+
+[cost.text.input]
+price = 0.0395
+
+[cost.text.input.cache]
+read = 0.007241
+write = 0.0395
+
+[cost.text.output]
+price = 0.172813
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

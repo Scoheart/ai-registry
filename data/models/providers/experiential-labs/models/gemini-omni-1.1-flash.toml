@@ -1,0 +1,22 @@
+schema = 2
+name = "Gemini Omni 1.1 Flash"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 131072
+output = 65536
+
+[cost.text.input]
+price = 1.5825
+
+[cost.text.input.cache]
+read = 1.5825
+
+[cost.text.output]
+price = 9.495
+
+[capabilities.reasoning]
+supported = true

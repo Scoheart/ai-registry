@@ -1,0 +1,13 @@
+schema = 2
+name = "assisters-embed-v1"
+type = "embedding"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.4
+
+[cost.text.output]
+price = 0

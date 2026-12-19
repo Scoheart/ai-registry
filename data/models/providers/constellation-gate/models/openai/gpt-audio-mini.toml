@@ -1,0 +1,19 @@
+schema = 2
+name = "GPT-Audio Mini"
+
+[modalities]
+input = [ "text", "audio" ]
+output = [ "text", "audio" ]
+
+[limit]
+context = 128000
+output = 16384
+
+[cost.text.input]
+price = 0.66
+
+[cost.text.output]
+price = 2.64
+
+[capabilities.tools]
+supported = true

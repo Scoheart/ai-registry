@@ -1,0 +1,15 @@
+schema = 2
+name = "DeepSeek V4 Pro (0813) (Moyra)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1048576
+
+[cost.text.input]
+price = 0.8078
+
+[cost.text.output]
+price = 2.42

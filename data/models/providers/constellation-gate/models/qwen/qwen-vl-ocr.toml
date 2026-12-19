@@ -1,0 +1,19 @@
+schema = 2
+name = "Qwen-VL OCR"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 38192
+output = 8192
+
+[cost.text.input]
+price = 0.07
+
+[cost.text.input.cache]
+read = 0.014
+
+[cost.text.output]
+price = 0.16

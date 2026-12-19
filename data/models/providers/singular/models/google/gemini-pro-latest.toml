@@ -1,0 +1,18 @@
+schema = 2
+name = "Gemini Pro Latest"
+
+[cost.text.input]
+price = 1.900001
+
+[cost.text.output]
+price = 11.400005
+
+[limit]
+context = 1048576
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

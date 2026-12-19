@@ -1,0 +1,12 @@
+schema = 2
+name = "spd/kimi-k3-er"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 1048576
+
+[capabilities.reasoning]
+supported = true

@@ -1,0 +1,7 @@
+schema = 2
+base_model = "writer/palmyra-x5"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "Writer: Palmyra X5"
+
+[limit]
+context = 1040000

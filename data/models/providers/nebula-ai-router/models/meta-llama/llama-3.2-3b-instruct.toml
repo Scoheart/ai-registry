@@ -1,0 +1,15 @@
+schema = 2
+name = "Meta: Llama 3.2 3B Instruct (Nebula AI Router)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.055
+
+[cost.text.output]
+price = 0.363
+
+[limit]
+context = 131072

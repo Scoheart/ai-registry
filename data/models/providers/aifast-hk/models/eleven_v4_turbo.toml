@@ -1,0 +1,13 @@
+schema = 2
+name = "eleven_v4_turbo"
+type = "speech"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]
+
+[cost.text.input]
+price = 40
+
+[cost.text.output]
+price = 40

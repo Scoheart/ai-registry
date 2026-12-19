@@ -1,0 +1,22 @@
+schema = 2
+name = "Gemma 4 31B (TEE)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 131072
+output = 65536
+
+[cost.text.input]
+price = 0.1056
+
+[cost.text.input.cache]
+read = 0.062304
+
+[cost.text.output]
+price = 0.3256
+
+[capabilities.tools]
+supported = true

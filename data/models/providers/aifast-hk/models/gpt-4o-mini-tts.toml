@@ -1,0 +1,13 @@
+schema = 2
+name = "gpt-4o-mini-tts"
+type = "speech"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]
+
+[cost.text.input]
+price = 0.6
+
+[cost.text.output]
+price = 12

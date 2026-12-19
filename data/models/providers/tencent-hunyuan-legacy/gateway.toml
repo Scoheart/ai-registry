@@ -1,0 +1,10 @@
+version = 1
+id = "tencent-hunyuan-legacy"
+api_key_url = "https://console.cloud.tencent.com/hunyuan"
+icon = "tencent.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.hunyuan.cloud.tencent.com/v1"
+auth_required = true
+catalog_pricing = false

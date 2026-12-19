@@ -1,0 +1,19 @@
+schema = 2
+name = "Nano Banana"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 65536
+output = 32768
+
+[cost.text.input]
+price = 0.33
+
+[cost.text.input.cache]
+read = 0.033
+
+[cost.text.output]
+price = 2.75

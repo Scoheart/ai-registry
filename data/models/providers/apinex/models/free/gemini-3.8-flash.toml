@@ -1,0 +1,18 @@
+schema = 2
+name = "Gemini 3.8 Flash"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+
+[cost.text.input]
+price = 0
+
+[cost.text.output]
+price = 0
+
+[capabilities.tools]
+supported = true

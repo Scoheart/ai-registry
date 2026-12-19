@@ -1,0 +1,13 @@
+schema = 2
+name = "gemini-4-argon"
+status = "deprecated"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.6
+
+[cost.text.output]
+price = 3

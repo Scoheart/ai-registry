@@ -1,0 +1,10 @@
+schema = 2
+base_model = "stepfun/step-3.7-flash"
+base_model_omit = [ "reasoning", "tool_call", "limit" ]
+name = "stepfun/step-3.7-flash (UomiRouter)"
+
+[cost.text.input]
+price = 0.21
+
+[cost.text.output]
+price = 1.2075

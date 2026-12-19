@@ -1,0 +1,10 @@
+schema = 2
+base_model = "aion-labs/aion-2.0"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "AionLabs: Aion-2.0"
+
+[cost.text.input]
+price = 0.91152
+
+[cost.text.output]
+price = 1.82304

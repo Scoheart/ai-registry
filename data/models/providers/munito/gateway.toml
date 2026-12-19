@@ -1,0 +1,22 @@
+version = 1
+_existing_only = true
+api_key_url = "https://console.munito.ai/keys"
+icon = "munito.png"
+search_names = [ "Munito" ]
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.munito.ai/inference/v1"
+auth_required = true
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://api.munito.ai/inference/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://api.munito.ai/inference/v1"
+auth_required = true
+catalog_pricing = false

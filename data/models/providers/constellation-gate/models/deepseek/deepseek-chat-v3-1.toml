@@ -1,0 +1,22 @@
+schema = 2
+name = "DeepSeek V3.1"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 163840
+output = 32768
+
+[cost.text.input]
+price = 0.275
+
+[cost.text.input.cache]
+read = 0.143
+
+[cost.text.output]
+price = 1.045
+
+[capabilities.tools]
+supported = true

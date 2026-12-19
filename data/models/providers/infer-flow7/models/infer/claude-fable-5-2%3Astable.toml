@@ -1,0 +1,15 @@
+schema = 2
+name = "infer/claude-fable-5-2:stable (Infer by Flow7)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 7
+
+[cost.text.input.cache]
+read = 0.18
+
+[cost.text.output]
+price = 34.96

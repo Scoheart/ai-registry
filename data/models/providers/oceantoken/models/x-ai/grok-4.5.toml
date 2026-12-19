@@ -1,0 +1,15 @@
+schema = 2
+name = "grok-4.5 (OceanToken)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 1.6
+
+[cost.text.output]
+price = 4.8
+
+[limit]
+context = 500000

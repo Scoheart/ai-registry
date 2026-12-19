@@ -1,0 +1,12 @@
+schema = 2
+name = "GLM-4.7-Flash"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 200000
+
+[capabilities.tools]
+supported = true

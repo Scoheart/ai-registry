@@ -1,0 +1,22 @@
+schema = 2
+name = "LingSante 3.1 Air VL"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 131072
+output = 32768
+
+[cost.text.input]
+price = 0.132
+
+[cost.text.input.cache]
+read = 0.0264
+
+[cost.text.output]
+price = 0.396
+
+[capabilities.tools]
+supported = true

@@ -1,0 +1,15 @@
+schema = 2
+name = "Grok 4 Fast (Apertis AI)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.07
+
+[cost.text.output]
+price = 0.175
+
+[limit]
+context = 2000000

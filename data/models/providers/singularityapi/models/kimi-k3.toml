@@ -1,0 +1,15 @@
+schema = 2
+name = "Kimi K3 (SingularityAPI)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1048576
+
+[cost.text.input]
+price = 2.5
+
+[cost.text.output]
+price = 14

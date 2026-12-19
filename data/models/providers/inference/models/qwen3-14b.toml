@@ -1,0 +1,13 @@
+schema = 2
+name = "qwen3-14b"
+
+[limit]
+context = 131072
+output = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = false

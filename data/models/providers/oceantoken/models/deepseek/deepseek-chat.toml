@@ -1,0 +1,13 @@
+schema = 2
+base_model = "deepseek/deepseek-chat"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "deepseek-chat (OceanToken)"
+
+[cost.text.input]
+price = 0.27
+
+[cost.text.output]
+price = 1.1
+
+[limit]
+context = 128000

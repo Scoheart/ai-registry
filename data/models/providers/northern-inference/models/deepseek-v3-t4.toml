@@ -1,0 +1,23 @@
+schema = 2
+name = "deepseek-v3-t4"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 128000
+output = 8000
+
+[cost.text.input]
+price = 0.58
+
+[cost.text.input.cache]
+read = 0.58
+write = 1.16
+
+[cost.text.output]
+price = 1.68
+
+[capabilities.tools]
+supported = true

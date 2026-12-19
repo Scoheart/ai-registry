@@ -1,0 +1,17 @@
+schema = 2
+name = "ChatGPT Image Latest"
+type = "image"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]
+
+[cost.text.input]
+price = 5
+
+[cost.text.input.cache]
+read = 1.25
+write = 6.25
+
+[cost.text.output]
+price = 10

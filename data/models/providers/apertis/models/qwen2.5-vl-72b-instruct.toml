@@ -1,0 +1,15 @@
+schema = 2
+name = "Qwen2.5 VL 72B Instruct (Apertis AI)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.25
+
+[cost.text.output]
+price = 0.75
+
+[limit]
+context = 32000

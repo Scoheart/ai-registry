@@ -1,0 +1,15 @@
+schema = 2
+name = "DiffusionGemma"
+
+[cost.text.input]
+price = 0.0475
+
+[cost.text.output]
+price = 0.1425
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

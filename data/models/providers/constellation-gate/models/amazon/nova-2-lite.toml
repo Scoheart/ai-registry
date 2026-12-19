@@ -1,0 +1,16 @@
+schema = 2
+base_model = "amazon/nova-2-lite"
+base_model_omit = [ "reasoning" ]
+name = "Nova 2 Lite (EU)"
+
+[limit]
+output = 65535
+
+[cost.text.input]
+price = 0.33
+
+[cost.text.input.cache]
+read = 0.0825
+
+[cost.text.output]
+price = 2.75

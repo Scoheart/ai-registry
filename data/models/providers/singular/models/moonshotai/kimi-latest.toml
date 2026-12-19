@@ -1,0 +1,18 @@
+schema = 2
+name = "Kimi Latest"
+
+[cost.text.input]
+price = 1.330001
+
+[cost.text.output]
+price = 6.650003
+
+[limit]
+context = 1048576
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

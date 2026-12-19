@@ -1,0 +1,15 @@
+schema = 2
+name = "ScaleDown Extract 1 (RouterPlus)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+
+[cost.text.input]
+price = 0.05
+
+[cost.text.output]
+price = 0

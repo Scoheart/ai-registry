@@ -1,0 +1,15 @@
+schema = 2
+name = "mistral-medium-3-5 (onomeo)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 2.25
+
+[cost.text.input.cache]
+read = 2.25
+
+[cost.text.output]
+price = 11.25

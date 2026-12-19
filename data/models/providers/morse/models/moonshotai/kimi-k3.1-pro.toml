@@ -1,0 +1,14 @@
+schema = 2
+base_model = "moonshotai/kimi-k3.1-pro"
+
+[cost.text.input]
+price = 2
+
+[cost.text.input.cache]
+read = 0.2
+
+[cost.text.output]
+price = 10
+
+[limit]
+output = 1048575

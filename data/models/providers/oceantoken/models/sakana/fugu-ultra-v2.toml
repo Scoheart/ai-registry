@@ -1,0 +1,10 @@
+schema = 2
+base_model = "sakana/fugu-ultra-v2"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "fugu-ultra-v2 (OceanToken)"
+
+[cost.text.input]
+price = 5
+
+[cost.text.output]
+price = 30

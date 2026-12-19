@@ -1,0 +1,18 @@
+schema = 2
+name = "Llama 4 Scout"
+
+[cost.text.input]
+price = 0.08075
+
+[cost.text.output]
+price = 0.437
+
+[limit]
+context = 328000
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

@@ -1,0 +1,12 @@
+schema = 2
+name = "glm-5.3-flash"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.16
+
+[cost.text.output]
+price = 0.56

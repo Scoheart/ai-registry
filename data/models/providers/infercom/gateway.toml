@@ -1,0 +1,19 @@
+version = 1
+models_url = "https://api.infercom.ai/v1/models"
+icon = "infercom.png"
+api_key_url = "https://cloud.infercom.ai/apis"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.infercom.ai/v1"
+auth_required = true
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://api.infercom.ai/v1"
+auth_required = true
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://api.infercom.ai/v1"
+auth_required = true

@@ -1,0 +1,25 @@
+schema = 2
+name = "Gemini 4 Neon (Batch)"
+
+[modalities]
+input = [ "audio", "application/pdf", "image", "text", "video" ]
+output = [ "text" ]
+
+[limit]
+context = 1048576
+output = 65536
+
+[cost.text.input]
+price = 1.5825
+
+[cost.text.input.cache]
+read = 0.079125
+
+[cost.text.output]
+price = 7.9125
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

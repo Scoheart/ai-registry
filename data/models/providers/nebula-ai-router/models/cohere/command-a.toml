@@ -1,0 +1,10 @@
+schema = 2
+base_model = "cohere/command-a"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "Cohere: Command A (Nebula AI Router)"
+
+[cost.text.input]
+price = 2.75
+
+[cost.text.output]
+price = 11

@@ -1,0 +1,22 @@
+schema = 2
+name = "Mi:dm K 3.0 Pro"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 261795
+output = 235615
+
+[cost.text.input]
+price = 0.22
+
+[cost.text.input.cache]
+read = 0.044
+
+[cost.text.output]
+price = 0.88
+
+[capabilities.tools]
+supported = true

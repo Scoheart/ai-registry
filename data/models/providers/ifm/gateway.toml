@@ -1,0 +1,16 @@
+version = 1
+id = "ifm"
+api_key_url = "https://platform.ifm.ai/api-keys"
+icon = "ifm.svg"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.ifm.ai/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://api.ifm.ai/v1"
+auth_required = true
+catalog_pricing = false

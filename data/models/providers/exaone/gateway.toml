@@ -1,0 +1,10 @@
+version = 1
+id = "exaone"
+api_key_url = "https://id.exaone.ai/mypage"
+icon = "exaone.svg"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.exaone.ai/v1"
+auth_required = true
+catalog_pricing = false

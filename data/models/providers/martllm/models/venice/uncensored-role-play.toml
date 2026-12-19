@@ -1,0 +1,23 @@
+schema = 2
+name = "Venice Role Play Uncensored"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 128000
+output = 4096
+
+[cost.text.input]
+price = 0.296313
+
+[cost.text.input.cache]
+read = 0.044448
+write = 0.296313
+
+[cost.text.output]
+price = 1.18525
+
+[capabilities.tools]
+supported = true

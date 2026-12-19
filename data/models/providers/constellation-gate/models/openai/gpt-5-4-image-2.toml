@@ -1,0 +1,19 @@
+schema = 2
+name = "GPT-5.4 Image 2"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 272000
+output = 128000
+
+[cost.text.input]
+price = 8.8
+
+[cost.text.input.cache]
+read = 2.2
+
+[cost.text.output]
+price = 16.5

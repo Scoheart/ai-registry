@@ -1,0 +1,18 @@
+schema = 2
+name = "Qwen3.8 Omni Flash"
+
+[cost.text.input]
+price = 0.1425
+
+[cost.text.output]
+price = 0.4465
+
+[limit]
+context = 991808
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

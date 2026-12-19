@@ -1,0 +1,18 @@
+schema = 2
+name = "qwen/qwen3-coder-flash"
+
+[cost.text.input]
+price = 0.255
+
+[cost.text.output]
+price = 1.275
+
+[limit]
+context = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

@@ -1,0 +1,16 @@
+schema = 2
+name = "Sarvam Prism"
+type = "decision"
+
+[limit]
+context = 32768
+
+[cost.text.input]
+price = 0.042553
+
+[cost.text.output]
+price = 0
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

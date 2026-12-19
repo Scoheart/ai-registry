@@ -1,0 +1,20 @@
+schema = 2
+name = "Pixtral Large 2502"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 128000
+output = 64000
+
+[cost.text.input]
+price = 1.725
+
+[cost.text.input.cache]
+read = 0.25875
+write = 1.725
+
+[cost.text.output]
+price = 5.175

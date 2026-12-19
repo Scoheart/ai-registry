@@ -1,0 +1,12 @@
+schema = 2
+name = "GLM 5.4 (reAPI)"
+
+[modalities]
+input = [ "text", "image", "video" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.98
+
+[cost.text.output]
+price = 3.08

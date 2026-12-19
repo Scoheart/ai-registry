@@ -1,0 +1,24 @@
+schema = 2
+name = "Kimi k3.1 pro"
+
+[cost.text.input]
+price = 0.8
+
+[cost.text.input.cache]
+read = 0.2
+
+[cost.text.output]
+price = 4
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.reasoning]
+supported = true
+
+[capabilities.tools]
+supported = true

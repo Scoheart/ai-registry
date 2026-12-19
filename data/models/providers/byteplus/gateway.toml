@@ -1,0 +1,15 @@
+version = 1
+_existing_only = true
+api_key_url = "https://ai.byteplus.com/ark/region:ap-southeast-1/apikey"
+icon = "byteplus.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://ark.ap-southeast.bytepluses.com/api/v3"
+auth_required = true
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://ark.ap-southeast.bytepluses.com/api/v3"
+auth_required = true
+catalog_pricing = false

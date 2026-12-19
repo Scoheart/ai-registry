@@ -1,0 +1,16 @@
+schema = 2
+name = "Google: Nano Banana 3 (Nebula AI Router)"
+type = "image"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "image" ]
+
+[cost.text.input]
+price = 1.65
+
+[cost.text.output]
+price = 8.25
+
+[limit]
+context = 131072

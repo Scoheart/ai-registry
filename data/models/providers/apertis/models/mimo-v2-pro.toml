@@ -1,0 +1,15 @@
+schema = 2
+name = "MiMo-V2-Pro (Apertis AI)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 1
+
+[cost.text.output]
+price = 3
+
+[limit]
+context = 1000000

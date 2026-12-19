@@ -1,0 +1,13 @@
+schema = 2
+base_model = "google/gemini-2.5-flash-image"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "gemini-2.5-flash-image"
+
+[cost.text.input]
+price = 0.3
+
+[cost.text.output]
+price = 2.5
+
+[limit]
+context = 32768

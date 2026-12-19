@@ -1,0 +1,12 @@
+schema = 2
+name = "Claude Opus 4.7 (reAPI)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 2
+
+[cost.text.output]
+price = 10

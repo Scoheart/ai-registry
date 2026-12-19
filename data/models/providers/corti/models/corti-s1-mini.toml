@@ -1,0 +1,21 @@
+schema = 2
+name = "Corti S1 Mini"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 256000
+
+[cost.text.input]
+price = 1
+
+[cost.text.input.cache]
+read = 0.1
+
+[cost.text.output]
+price = 4
+
+[capabilities.reasoning]
+supported = true

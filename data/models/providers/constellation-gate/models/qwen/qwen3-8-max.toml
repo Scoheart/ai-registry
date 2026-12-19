@@ -1,0 +1,22 @@
+schema = 2
+name = "Qwen3.8 Max"
+
+[modalities]
+input = [ "text", "image", "video" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+output = 131072
+
+[cost.text.input]
+price = 1.65
+
+[cost.text.input.cache]
+read = 0.33
+
+[cost.text.output]
+price = 4.951
+
+[capabilities.tools]
+supported = true

@@ -1,0 +1,10 @@
+schema = 2
+base_model = "google/gemini-3.1-flash-lite-preview"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "Google: Gemini 3.1 Flash Lite Preview (Nebula AI Router)"
+
+[cost.text.input]
+price = 0.275
+
+[cost.text.output]
+price = 1.65

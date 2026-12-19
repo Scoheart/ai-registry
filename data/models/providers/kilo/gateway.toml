@@ -1,0 +1,16 @@
+version = 1
+_existing_only = true
+api_key_url = "https://app.kilo.ai/"
+icon = "kilo-gateway.svg"
+aliases = [ "kilo-gateway" ]
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.kilo.ai/api/gateway"
+auth_required = true
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://ai-gateway.kilo.ai/api/v1"
+auth_required = true
+catalog_pricing = false

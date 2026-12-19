@@ -1,0 +1,18 @@
+schema = 2
+name = "Kimi K3.1 Pro Abliterated"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 1048576
+
+[cost.text.input]
+price = 4
+
+[cost.text.input.cache]
+read = 0.4
+
+[cost.text.output]
+price = 15

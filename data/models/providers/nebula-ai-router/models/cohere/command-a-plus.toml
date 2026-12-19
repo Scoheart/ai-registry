@@ -1,0 +1,15 @@
+schema = 2
+name = "Cohere: Command A+ (Nebula AI Router)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.33
+
+[cost.text.output]
+price = 1.65
+
+[limit]
+context = 192000

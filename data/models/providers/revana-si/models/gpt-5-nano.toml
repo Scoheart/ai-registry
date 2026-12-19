@@ -1,0 +1,15 @@
+schema = 2
+name = "GPT-5 nano"
+
+[limit]
+context = 128000
+output = 16000
+
+[cost.text.input]
+price = 0.072
+
+[cost.text.input.cache]
+read = 0.0072
+
+[cost.text.output]
+price = 0.576

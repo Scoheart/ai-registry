@@ -1,0 +1,21 @@
+schema = 2
+name = "Gemma 4 31B"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 256000
+
+[cost.text.input]
+price = 0.17
+
+[cost.text.input.cache]
+read = 0.062
+
+[cost.text.output]
+price = 0.49
+
+[capabilities.tools]
+supported = true

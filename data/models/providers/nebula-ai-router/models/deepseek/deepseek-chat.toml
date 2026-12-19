@@ -1,0 +1,13 @@
+schema = 2
+base_model = "deepseek/deepseek-chat"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "DeepSeek Chat (Nebula AI Router)"
+
+[cost.text.input]
+price = 0.352
+
+[cost.text.output]
+price = 0.979
+
+[limit]
+context = 164000

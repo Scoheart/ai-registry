@@ -1,0 +1,15 @@
+version = 1
+id = "synap"
+icon = "synap.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://synap402.com/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://synap402.com/v1"
+auth_required = true
+catalog_pricing = false

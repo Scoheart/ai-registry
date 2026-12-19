@@ -1,0 +1,10 @@
+version = 1
+id = "infomaniak-ai-services"
+api_key_url = "https://manager.infomaniak.com/"
+icon = "infomaniak-ai-services.png"
+
+[[connections]]
+protocol = "openai-compatible"
+auth_required = true
+catalog_pricing = false
+_clear = [ "base_url" ]

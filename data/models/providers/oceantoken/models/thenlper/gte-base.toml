@@ -1,0 +1,16 @@
+schema = 2
+name = "thenlper/gte-base (OceanToken)"
+type = "embedding"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.005
+
+[cost.text.output]
+price = 0
+
+[limit]
+context = 512

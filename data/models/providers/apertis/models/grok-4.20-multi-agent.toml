@@ -1,0 +1,15 @@
+schema = 2
+name = "Grok 4.20 Multi-Agent (Apertis AI)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 2
+
+[cost.text.output]
+price = 6
+
+[limit]
+context = 2000000

@@ -1,0 +1,15 @@
+schema = 2
+name = "Codex Mini (Apertis AI)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.75
+
+[cost.text.output]
+price = 3
+
+[limit]
+context = 200000

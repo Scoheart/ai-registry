@@ -1,0 +1,27 @@
+schema = 2
+name = "Gemini 4 Argon"
+status = "deprecated"
+
+[modalities]
+input = [ "text", "image", "video", "application/pdf", "audio" ]
+output = [ "text" ]
+
+[limit]
+context = 1048576
+output = 32768
+
+[cost.text.input]
+price = 2
+
+[cost.text.input.cache]
+read = 0.1
+write = 2
+
+[cost.text.output]
+price = 10
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

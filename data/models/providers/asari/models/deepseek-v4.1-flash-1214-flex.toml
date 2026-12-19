@@ -1,0 +1,22 @@
+schema = 2
+name = "DeepSeek V4.1 Flash 1214 (Flex)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1048576
+output = 393216
+
+[cost.text.input]
+price = 0.05
+
+[cost.text.input.cache]
+read = 0.0025
+
+[cost.text.output]
+price = 0.49
+
+[capabilities.tools]
+supported = true

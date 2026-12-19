@@ -1,0 +1,11 @@
+schema = 2
+name = "Mistral 7B Instruct"
+
+[limit]
+context = 32000
+
+[cost.text.input]
+price = 0.16
+
+[cost.text.output]
+price = 0.22

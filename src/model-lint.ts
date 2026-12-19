@@ -1,5 +1,4 @@
 import { isIP } from 'node:net';
-import { parseTree, type Node } from 'jsonc-parser';
 import { parseOverlayInput, secretPattern, type CatalogOverlayMap } from './compile.ts';
 import { hasCredentialQuery, isDocumentationUrl, publicCost } from './public-catalog.ts';
 
@@ -21,21 +20,17 @@ function sourcePath(keys: string[]): string {
   return keys.map(key => `[${JSON.stringify(key)}]`).join('') || 'overlay';
 }
 
-function syntaxIssues(node: Node, keys: string[], issues: string[]): void {
-  if (node.type === 'array') {
-    node.children?.forEach((child, index) => syntaxIssues(child, [...keys, String(index)], issues));
-    return;
-  }
-  if (node.type !== 'object') return;
-  const seen = new Set<string>();
-  for (const property of node.children ?? []) {
-    const [key, value] = property.children ?? [];
-    if (typeof key?.value !== 'string' || !value) continue;
-    const next = [...keys, key.value];
-    if (seen.has(key.value)) issues.push(`Duplicate key at ${sourcePath(next)}.`);
-    if (reserved.has(key.value)) issues.push(`Reserved key at ${sourcePath(next)}.`);
-    seen.add(key.value);
-    syntaxIssues(value, next, issues);
+function checkSource(value: unknown, keys: string[], issues: string[]): void {
+  if (keys.length > 32) throw new Error('Model data is nested too deeply.');
+  if (value instanceof Date || typeof value === 'bigint' || (typeof value === 'number' &&
+      (!Number.isFinite(value) || (Number.isInteger(value) && !Number.isSafeInteger(value))))) {
+    issues.push(`Use quoted dates and finite, safe numbers at ${sourcePath(keys)}.`);
+  } else if (value && typeof value === 'object') {
+    for (const [key, child] of Object.entries(value)) {
+      const next = [...keys, key];
+      if (reserved.has(key)) issues.push(`Reserved key at ${sourcePath(next)}.`);
+      checkSource(child, next, issues);
+    }
   }
 }
 
@@ -131,18 +126,11 @@ function checkModels(provider: CatalogOverlayMap[string], id: string, issues: st
   }
 }
 
-export function lintModelOverlay(text: string): CatalogOverlayMap {
-  if (secretPattern.test(text)) throw new Error('Model overlay appears to contain a raw API key or service token.');
-  let input: unknown;
-  try {
-    input = JSON.parse(text);
-  } catch {
-    throw new Error('Model overlay must be valid JSON.');
-  }
-  const syntax = parseTree(text);
+export function lintModelOverlay(input: unknown): CatalogOverlayMap {
   const issues: string[] = [];
-  if (syntax) syntaxIssues(syntax, [], issues);
+  checkSource(input, [], issues);
   if (issues.length) throw new Error(issues.join('\n'));
+  if (secretPattern.test(JSON.stringify(input))) throw new Error('Model overlay appears to contain a raw API key or service token.');
   const overlay = parseOverlayInput(input);
   const aliases = new Set<string>();
   for (const [id, provider] of Object.entries(overlay)) {

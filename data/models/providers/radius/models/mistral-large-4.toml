@@ -1,0 +1,12 @@
+schema = 2
+name = "Mistral Large 4 (Radius)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.7
+
+[cost.text.output]
+price = 2.1

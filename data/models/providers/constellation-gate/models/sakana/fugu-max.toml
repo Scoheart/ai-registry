@@ -1,0 +1,12 @@
+schema = 2
+base_model = "sakana/fugu-max"
+base_model_omit = [ "reasoning" ]
+
+[cost.text.input]
+price = 2.2
+
+[cost.text.input.cache]
+read = 0.275
+
+[cost.text.output]
+price = 6.6

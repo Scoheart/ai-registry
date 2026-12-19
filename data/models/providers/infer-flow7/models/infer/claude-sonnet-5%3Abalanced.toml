@@ -1,0 +1,15 @@
+schema = 2
+name = "infer/claude-sonnet-5:balanced (Infer by Flow7)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 1.28
+
+[cost.text.input.cache]
+read = 0.13
+
+[cost.text.output]
+price = 6.36

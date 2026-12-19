@@ -1,0 +1,15 @@
+schema = 2
+name = "ScaleDown: Extract (Nebula AI Router)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.044
+
+[cost.text.output]
+price = 0
+
+[limit]
+context = 1000000

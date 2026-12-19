@@ -1,0 +1,18 @@
+schema = 2
+name = "Mistral Code Latest"
+
+[cost.text.input]
+price = 0.285
+
+[cost.text.output]
+price = 0.855
+
+[limit]
+context = 256000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

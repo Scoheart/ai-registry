@@ -1,0 +1,15 @@
+schema = 2
+name = "qwen/qwen4-max (FreshToken)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 1.49
+
+[cost.text.output]
+price = 4.469
+
+[limit]
+context = 1000000

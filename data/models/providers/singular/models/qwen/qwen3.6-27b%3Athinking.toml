@@ -1,0 +1,18 @@
+schema = 2
+name = "Qwen3.6 27B Thinking"
+
+[cost.text.input]
+price = 0.19285
+
+[cost.text.output]
+price = 2.128001
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

@@ -1,0 +1,21 @@
+schema = 2
+name = "gpt-5.4"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 400000
+
+[cost.text.input]
+price = 2.5
+
+[cost.text.input.cache]
+read = 0.25
+
+[cost.text.output]
+price = 15
+
+[capabilities.tools]
+supported = true

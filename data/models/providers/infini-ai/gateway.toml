@@ -1,0 +1,16 @@
+version = 1
+id = "infini-ai"
+api_key_url = "https://cloud.infini-ai.com/iam/secret/key"
+icon = "infini-ai.ico"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://cloud.infini-ai.com/maas/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://cloud.infini-ai.com/maas/v1"
+auth_required = true
+catalog_pricing = false

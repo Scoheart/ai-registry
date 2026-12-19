@@ -1,0 +1,15 @@
+schema = 2
+name = "qwen3-rerank"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 30000
+
+[cost.text.input]
+price = 0.1
+
+[cost.text.output]
+price = 0

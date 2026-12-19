@@ -1,0 +1,24 @@
+schema = 2
+name = "doubao-seed-2-1-pro-260915"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+
+[cost.text.input]
+price = 0.9
+
+[cost.text.input.cache]
+read = 0.18
+
+[cost.text.output]
+price = 4.5
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

@@ -1,0 +1,15 @@
+schema = 2
+name = "qwen4-35b-a3b"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.024
+
+[cost.text.input.cache]
+read = 0.0012
+
+[cost.text.output]
+price = 0.144

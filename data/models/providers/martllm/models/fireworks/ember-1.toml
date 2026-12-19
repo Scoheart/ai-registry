@@ -1,0 +1,15 @@
+schema = 2
+base_model = "fireworks/ember-1"
+
+[limit]
+output = 524288
+
+[cost.text.input]
+price = 2.5875
+
+[cost.text.input.cache]
+read = 0.25875
+write = 2.5875
+
+[cost.text.output]
+price = 12.9375

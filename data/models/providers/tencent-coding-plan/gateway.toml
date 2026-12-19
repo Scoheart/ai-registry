@@ -1,0 +1,16 @@
+version = 1
+_existing_only = true
+api_key_url = "https://console.cloud.tencent.com/tokenhub/"
+icon = "tencent.png"
+search_names = [ "Tencent Cloud Coding Plan (China)" ]
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.lkeap.cloud.tencent.com/coding/v3"
+auth_required = true
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://api.lkeap.cloud.tencent.com/coding/anthropic/v1"
+auth_required = true
+catalog_pricing = false

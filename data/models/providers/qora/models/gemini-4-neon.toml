@@ -1,0 +1,15 @@
+schema = 2
+name = "gemini-4-neon"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 1.5
+
+[cost.text.input.cache]
+read = 0.075
+
+[cost.text.output]
+price = 7.5

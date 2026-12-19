@@ -1,0 +1,15 @@
+schema = 2
+name = "hy4 (ChinaAPI)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 1
+
+[cost.text.output]
+price = 3
+
+[limit]
+context = 1000000

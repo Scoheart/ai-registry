@@ -1,0 +1,25 @@
+schema = 2
+name = "Qwen3.5 Plus 2026-02-15"
+
+[modalities]
+input = [ "text", "image", "video" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+output = 65536
+
+[cost.text.input]
+price = 0.2743
+
+[cost.text.input.cache]
+read = 0.2743
+
+[cost.text.output]
+price = 1.6458
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

@@ -1,0 +1,22 @@
+schema = 2
+name = "MiniMax-M2.7"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 204800
+output = 131072
+
+[cost.text.input]
+price = 0.66
+
+[cost.text.input.cache]
+read = 0.0462
+
+[cost.text.output]
+price = 1.98
+
+[capabilities.tools]
+supported = true

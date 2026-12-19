@@ -1,0 +1,15 @@
+schema = 2
+name = "MiniMax: MiniMax M3.1 Flash (Nebula AI Router)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.165
+
+[cost.text.output]
+price = 0.66
+
+[limit]
+context = 1048576

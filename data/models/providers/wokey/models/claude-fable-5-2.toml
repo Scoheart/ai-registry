@@ -1,0 +1,15 @@
+schema = 2
+name = "claude-fable-5-2 (Wokey)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 2.4
+
+[cost.text.output]
+price = 12
+
+[limit]
+context = 1000000

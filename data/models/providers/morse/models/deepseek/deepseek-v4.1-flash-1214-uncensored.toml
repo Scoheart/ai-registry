@@ -1,0 +1,25 @@
+schema = 2
+name = "DeepSeek V4.1 Flash 1214 Uncensored"
+
+[cost.text.input]
+price = 0.5
+
+[cost.text.input.cache]
+read = 0.05
+
+[cost.text.output]
+price = 1.5
+
+[limit]
+context = 1000000
+output = 131072
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[capabilities.reasoning]
+supported = true
+
+[capabilities.tools]
+supported = true

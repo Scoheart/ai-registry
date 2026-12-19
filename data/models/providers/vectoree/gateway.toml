@@ -1,0 +1,22 @@
+version = 1
+id = "vectoree"
+api_key_url = "https://vectoree.ai/dashboard/api-keys"
+icon = "vectoree.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://vectoree.ai/api/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://vectoree.ai/api/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://vectoree.ai/api/v1"
+auth_required = true
+catalog_pricing = false

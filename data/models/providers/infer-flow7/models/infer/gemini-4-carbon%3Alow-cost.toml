@@ -1,0 +1,15 @@
+schema = 2
+name = "infer/gemini-4-carbon:low-cost (Infer by Flow7)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 1.18
+
+[cost.text.output]
+price = 5.89
+
+[limit]
+context = 1048576

@@ -1,0 +1,23 @@
+schema = 2
+name = "Qwen 3.6 35B A3B (E2EE)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 128000
+output = 32768
+
+[cost.text.input]
+price = 0.125
+
+[cost.text.input.cache]
+read = 0.041209
+write = 0.125
+
+[cost.text.output]
+price = 0.810439
+
+[capabilities.tools]
+supported = true

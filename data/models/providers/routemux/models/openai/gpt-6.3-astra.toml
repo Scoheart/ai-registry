@@ -1,0 +1,13 @@
+schema = 2
+base_model = "openai/gpt-6.3-astra"
+base_model_omit = [ "reasoning", "tool_call", "limit.input" ]
+name = "GPT-6.3 Astra (RouteMux)"
+
+[cost.text.input]
+price = 1.2
+
+[cost.text.input.cache]
+read = 0.06
+
+[cost.text.output]
+price = 6

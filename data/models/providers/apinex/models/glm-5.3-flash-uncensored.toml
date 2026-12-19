@@ -1,0 +1,18 @@
+schema = 2
+name = "GLM 5.3 Flash Uncensored"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+
+[cost.text.input]
+price = 0.5
+
+[cost.text.output]
+price = 1.3
+
+[capabilities.tools]
+supported = true

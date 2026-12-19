@@ -1,0 +1,13 @@
+version = 1
+id = "aicredits"
+homepage = "https://aicredits.in"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.aicredits.in/v1"
+auth_required = true
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://api.aicredits.in"
+auth_required = true

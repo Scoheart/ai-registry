@@ -1,0 +1,20 @@
+schema = 2
+name = "deepseek-r1-t4"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 128000
+output = 32768
+
+[cost.text.input]
+price = 1.35
+
+[cost.text.input.cache]
+read = 1.35
+write = 2.7
+
+[cost.text.output]
+price = 5.4

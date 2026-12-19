@@ -1,0 +1,15 @@
+schema = 2
+name = "Llama Guard 3 8b (Apertis AI)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.3
+
+[cost.text.output]
+price = 0.3
+
+[limit]
+context = 131000

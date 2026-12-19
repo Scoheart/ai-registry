@@ -1,0 +1,10 @@
+schema = 2
+base_model = "sakana/sakana-namazu"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "Sakana: Sakana Namazu (Nebula AI Router)"
+
+[cost.text.input]
+price = 2.09
+
+[cost.text.output]
+price = 6.6

@@ -1,0 +1,23 @@
+schema = 2
+name = "GPT-4o (Batch)"
+
+[modalities]
+input = [ "text", "image", "application/pdf" ]
+output = [ "text" ]
+
+[limit]
+context = 128000
+output = 16384
+
+[cost.text.input]
+price = 1.25
+
+[cost.text.input.cache]
+read = 0.625
+write = 1.5625
+
+[cost.text.output]
+price = 5
+
+[capabilities.tools]
+supported = true

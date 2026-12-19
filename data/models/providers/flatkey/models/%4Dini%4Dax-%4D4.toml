@@ -1,0 +1,15 @@
+schema = 2
+name = "MiniMax-M4"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.64
+
+[cost.text.input.cache]
+read = 0.04
+
+[cost.text.output]
+price = 2.48

@@ -1,0 +1,13 @@
+schema = 2
+name = "respan/span-01 (Decisions API)"
+type = "decision"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.03
+
+[cost.text.output]
+price = 0

@@ -1,0 +1,13 @@
+schema = 2
+name = "Coze 2.2 Turbo 261215"
+
+[modalities]
+input = [ "text", "image", "video", "audio" ]
+output = [ "text" ]
+
+[limit]
+context = 1048576
+output = 262144
+
+[capabilities.reasoning]
+supported = true

@@ -1,0 +1,22 @@
+schema = 2
+name = "GLM-5-Turbo"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 202752
+output = 131072
+
+[cost.text.input]
+price = 1.32
+
+[cost.text.input.cache]
+read = 0.264
+
+[cost.text.output]
+price = 4.4
+
+[capabilities.tools]
+supported = true

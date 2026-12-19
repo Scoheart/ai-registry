@@ -1,0 +1,23 @@
+schema = 2
+name = "DeepSeek-V4-Pro-t4"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+output = 384000
+
+[cost.text.input]
+price = 1.74
+
+[cost.text.input.cache]
+read = 0.145
+write = 3.48
+
+[cost.text.output]
+price = 3.48
+
+[capabilities.tools]
+supported = true

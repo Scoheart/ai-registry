@@ -1,0 +1,12 @@
+version = 1
+id = "pojiaai"
+api_key_url = "https://pojia.ai/keys"
+icon = "pojiaai.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.pojia.ai/v1"
+auth_required = true
+catalog_pricing = false
+
+[models]

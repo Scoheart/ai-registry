@@ -1,0 +1,16 @@
+version = 1
+id = "gonkarouter"
+api_key_url = "https://gonkarouter.io/dashboard"
+icon = "gonkarouter.ico"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.gonkarouter.io/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://api.gonkarouter.io/v1"
+auth_required = true
+catalog_pricing = false

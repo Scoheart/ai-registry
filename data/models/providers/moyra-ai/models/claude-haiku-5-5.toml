@@ -1,0 +1,15 @@
+schema = 2
+name = "Claude Haiku 5.5 (Moyra)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1048576
+
+[cost.text.input]
+price = 0.0977
+
+[cost.text.output]
+price = 0.1275

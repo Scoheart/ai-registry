@@ -1,0 +1,10 @@
+schema = 2
+base_model = "thinkingmachines/inkling-small"
+base_model_omit = [ "reasoning", "tool_call", "limit" ]
+name = "thinkingmachines/inkling-small (UomiRouter)"
+
+[cost.text.input]
+price = 0.4725
+
+[cost.text.output]
+price = 1.26

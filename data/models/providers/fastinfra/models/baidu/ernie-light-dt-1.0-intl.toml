@@ -1,0 +1,25 @@
+schema = 2
+name = "Baidu: ERNIE-Light-DT-1.0"
+
+[cost.text.input]
+price = 1.22
+
+[cost.text.input.cache]
+read = 0.12
+
+[cost.text.output]
+price = 4.26
+
+[limit]
+context = 1024000
+output = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.reasoning]
+supported = true
+
+[capabilities.tools]
+supported = true

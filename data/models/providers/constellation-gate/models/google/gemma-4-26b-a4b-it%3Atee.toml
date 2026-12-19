@@ -1,0 +1,22 @@
+schema = 2
+name = "Gemma 4 26B A4B IT TEE"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 262144
+output = 65536
+
+[cost.text.input]
+price = 0.0352
+
+[cost.text.input.cache]
+read = 0.009504
+
+[cost.text.output]
+price = 0.1287
+
+[capabilities.tools]
+supported = true

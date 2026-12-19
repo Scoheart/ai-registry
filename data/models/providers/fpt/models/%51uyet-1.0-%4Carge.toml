@@ -1,0 +1,16 @@
+schema = 2
+name = "Quyet-1.0-Large"
+type = "decision"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 10000
+
+[cost.text.input]
+price = 0.08
+
+[cost.text.output]
+price = 0

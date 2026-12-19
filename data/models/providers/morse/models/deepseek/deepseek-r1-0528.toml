@@ -1,0 +1,12 @@
+schema = 2
+base_model = "deepseek/deepseek-r1-0528"
+base_model_omit = [ "reasoning" ]
+
+[cost.text.input]
+price = 0.55
+
+[cost.text.input.cache]
+read = 0.35
+
+[cost.text.output]
+price = 2.19

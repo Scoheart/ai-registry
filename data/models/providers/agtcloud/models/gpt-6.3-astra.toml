@@ -1,0 +1,26 @@
+schema = 2
+name = "gpt-6.3-astra"
+
+[modalities]
+input = [ "text", "image", "audio" ]
+output = [ "text" ]
+
+[limit]
+context = 1050000
+output = 128000
+
+[cost.text.input]
+price = 8
+
+[cost.text.input.cache]
+read = 0.4
+write = 10
+
+[cost.text.output]
+price = 40
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

@@ -1,0 +1,25 @@
+schema = 2
+name = "Z.ai: GLM 5.1"
+
+[cost.text.input]
+price = 1.01
+
+[cost.text.input.cache]
+read = 0.19
+
+[cost.text.output]
+price = 3.19
+
+[limit]
+context = 204800
+output = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.reasoning]
+supported = true
+
+[capabilities.tools]
+supported = true

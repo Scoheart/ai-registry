@@ -1,0 +1,22 @@
+version = 1
+id = "yingsuan"
+models_url = "https://yingsuan.top/v1/pricing"
+homepage = "https://www.yingsuan.top/"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://yingsuan.top/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://yingsuan.top/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://yingsuan.top"
+auth_required = true
+catalog_pricing = false

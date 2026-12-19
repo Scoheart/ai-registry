@@ -1,0 +1,15 @@
+schema = 2
+name = "Anthropic: Claude Fable 5.2 (batch)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 4.4
+
+[cost.text.output]
+price = 22
+
+[limit]
+context = 1000000

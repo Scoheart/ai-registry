@@ -1,0 +1,19 @@
+schema = 2
+name = "GLM-5"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 202752
+output = 131072
+
+[cost.text.input]
+price = 1
+
+[cost.text.output]
+price = 3.2
+
+[capabilities.tools]
+supported = true

@@ -1,0 +1,15 @@
+schema = 2
+name = "DeepSeek V4 Pro 0813 (Apertis AI)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 1.72
+
+[cost.text.output]
+price = 5.15
+
+[limit]
+context = 1000000

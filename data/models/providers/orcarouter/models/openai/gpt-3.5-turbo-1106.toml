@@ -1,0 +1,14 @@
+schema = 2
+name = "openai/gpt-3.5-turbo-1106"
+
+[limit]
+output = 4096
+
+[cost.text.input]
+price = 1
+
+[cost.text.output]
+price = 2
+
+[capabilities.tools]
+supported = true

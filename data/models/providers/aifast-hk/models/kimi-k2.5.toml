@@ -1,0 +1,18 @@
+schema = 2
+name = "kimi-k2.5"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 262144
+
+[cost.text.input]
+price = 0.6
+
+[cost.text.output]
+price = 3.15
+
+[capabilities.tools]
+supported = true

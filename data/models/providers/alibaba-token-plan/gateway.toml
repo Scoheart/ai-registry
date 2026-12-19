@@ -1,0 +1,22 @@
+version = 1
+_existing_only = true
+api_key_url = "https://modelstudio.console.alibabacloud.com/ap-southeast-1/subscription/overview"
+icon = "alibaba.png"
+search_names = [ "Alibaba Token Plan (Global)" ]
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://token-plan.maas.qwencloudapi.com/compatible-mode/v1"
+auth_required = true
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://token-plan.ap-southeast-1.maas.aliyuncs.com/compatible-mode/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://token-plan.ap-southeast-1.maas.aliyuncs.com/apps/anthropic/v1"
+auth_required = true
+catalog_pricing = false

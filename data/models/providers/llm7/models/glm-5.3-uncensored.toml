@@ -1,0 +1,21 @@
+schema = 2
+name = "Glm 5.3 uncensored"
+
+[cost.text.input]
+price = 2
+
+[cost.text.input.cache]
+read = 0.5
+
+[cost.text.output]
+price = 3
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.reasoning]
+supported = true
+
+[capabilities.tools]
+supported = true

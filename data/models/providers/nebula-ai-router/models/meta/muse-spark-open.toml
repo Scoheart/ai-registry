@@ -1,0 +1,10 @@
+schema = 2
+base_model = "meta/muse-spark-open"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "Meta: Muse Spark Open (Nebula AI Router)"
+
+[cost.text.input]
+price = 1.375
+
+[cost.text.output]
+price = 4.675

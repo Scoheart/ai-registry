@@ -1,0 +1,15 @@
+schema = 2
+name = "GPT-6.1 Terra"
+
+[limit]
+context = 1050000
+output = 128000
+
+[cost.text.input]
+price = 0.368
+
+[cost.text.input.cache]
+read = 0.0184
+
+[cost.text.output]
+price = 1.84

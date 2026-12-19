@@ -1,0 +1,15 @@
+schema = 2
+name = "Thinking Machines: Inkling Small (batch)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.396
+
+[cost.text.output]
+price = 1.056
+
+[limit]
+context = 524288

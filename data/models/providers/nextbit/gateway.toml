@@ -1,0 +1,10 @@
+version = 1
+id = "nextbit"
+models_url = "https://api.nextbit256.com/v1/models"
+icon = "nextbit.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.nextbit256.com/v1"
+auth_required = true
+catalog_pricing = false

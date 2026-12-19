@@ -1,0 +1,18 @@
+schema = 2
+name = "DeepSeek V3.1 Terminus (Thinking)"
+
+[cost.text.input]
+price = 0.323
+
+[cost.text.output]
+price = 1.178
+
+[limit]
+context = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

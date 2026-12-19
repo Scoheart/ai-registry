@@ -1,0 +1,15 @@
+schema = 2
+name = "llama-3.2-90b-vision-instruct"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 131072
+
+[cost.text.input]
+price = 6
+
+[cost.text.output]
+price = 18

@@ -1,0 +1,15 @@
+schema = 2
+name = "MiMo V2.6 Flash (Moyra)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1048576
+
+[cost.text.input]
+price = 0.0817
+
+[cost.text.output]
+price = 0.1633

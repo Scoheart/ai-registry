@@ -1,0 +1,13 @@
+schema = 2
+base_model = "google/gemini-3.8-flash"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "google/gemini-3.8-flash (OceanToken)"
+
+[cost.text.input]
+price = 1.35
+
+[cost.text.output]
+price = 6.75
+
+[limit]
+context = 1050000

@@ -1,0 +1,16 @@
+schema = 2
+name = "text-embedding-ada-002 (OceanToken)"
+type = "embedding"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.09
+
+[cost.text.output]
+price = 0
+
+[limit]
+context = 8191

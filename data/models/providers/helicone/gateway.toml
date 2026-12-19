@@ -1,0 +1,16 @@
+version = 1
+_existing_only = true
+api_key_url = "https://docs.helicone.ai/getting-started/quick-start"
+icon = "helicone.ico"
+search_names = [ "Helicone AI Gateway" ]
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://ai-gateway.helicone.ai/v1"
+auth_required = true
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://ai-gateway.helicone.ai"
+auth_required = true
+catalog_pricing = false

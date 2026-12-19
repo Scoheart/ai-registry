@@ -1,0 +1,25 @@
+schema = 2
+name = "Gemini 3.1 Pro Preview Custom Tools"
+
+[modalities]
+input = [ "text", "audio", "image", "video", "application/pdf" ]
+output = [ "text" ]
+
+[limit]
+context = 1048576
+output = 65536
+
+[cost.text.input]
+price = 2
+
+[cost.text.input.cache]
+read = 0.2
+
+[cost.text.output]
+price = 12
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

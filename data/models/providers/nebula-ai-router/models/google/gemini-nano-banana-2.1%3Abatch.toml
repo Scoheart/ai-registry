@@ -1,0 +1,16 @@
+schema = 2
+name = "Google: Nano Banana 2.1 (batch)"
+type = "image"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "image" ]
+
+[cost.text.input]
+price = 0.825
+
+[cost.text.output]
+price = 4.125
+
+[limit]
+context = 65536

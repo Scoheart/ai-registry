@@ -1,0 +1,25 @@
+schema = 2
+name = "Qwen3.5 397B A17B"
+
+[cost.text.input]
+price = 0.6
+
+[cost.text.input.cache]
+read = 0.6
+
+[cost.text.output]
+price = 3.6
+
+[limit]
+context = 262144
+output = 81920
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[capabilities.reasoning]
+supported = true
+
+[capabilities.tools]
+supported = true

@@ -1,0 +1,9 @@
+schema = 2
+base_model = "anthropic/claude-opus-5"
+base_model_omit = [ "reasoning", "limit.output" ]
+
+[cost.text.input]
+price = 4.750002
+
+[cost.text.output]
+price = 23.75001

@@ -1,0 +1,21 @@
+version = 1
+id = "bridge-wekoya"
+homepage = "https://bridge.wekoya.tech"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://wekoya-api.wekoya.tech/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://wekoya-api.wekoya.tech/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://wekoya-api.wekoya.tech"
+auth_required = true
+catalog_pricing = false

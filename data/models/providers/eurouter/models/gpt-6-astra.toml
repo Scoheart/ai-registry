@@ -1,0 +1,21 @@
+schema = 2
+name = "GPT-6 Astra"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 1050000
+
+[cost.text.input]
+price = 12
+
+[cost.text.input.cache]
+read = 1.2
+
+[cost.text.output]
+price = 60
+
+[capabilities.tools]
+supported = true

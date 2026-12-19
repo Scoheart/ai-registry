@@ -1,0 +1,10 @@
+version = 1
+id = "kyrune"
+api_key_url = "https://kyrune.com/api/"
+icon = "kyrune.svg"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://kyrune.com/api/v1"
+auth_required = true
+catalog_pricing = false

@@ -1,0 +1,15 @@
+schema = 2
+name = "qwen-flash"
+
+[cost.text.input]
+price = 0.05
+
+[cost.text.output]
+price = 0.4
+
+[limit]
+context = 997952
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

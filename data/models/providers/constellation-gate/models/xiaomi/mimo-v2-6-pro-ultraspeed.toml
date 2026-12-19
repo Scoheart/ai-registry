@@ -1,0 +1,22 @@
+schema = 2
+name = "MiMo-V2.6-Pro-UltraSpeed"
+
+[modalities]
+input = [ "text", "image", "audio", "video" ]
+output = [ "text" ]
+
+[limit]
+context = 1048576
+output = 131072
+
+[cost.text.input]
+price = 4.785
+
+[cost.text.input.cache]
+read = 0.0396
+
+[cost.text.output]
+price = 9.57
+
+[capabilities.tools]
+supported = true

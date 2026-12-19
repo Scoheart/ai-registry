@@ -1,0 +1,15 @@
+schema = 2
+name = "multi-qa-mpnet-base-dot-v1 (OceanToken)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.005
+
+[cost.text.output]
+price = 0
+
+[limit]
+context = 512

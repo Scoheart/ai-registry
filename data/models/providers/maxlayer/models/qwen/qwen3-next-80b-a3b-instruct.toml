@@ -1,0 +1,15 @@
+schema = 2
+name = "Qwen: Qwen3 Next 80B A3B Instruct"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.11394
+
+[cost.text.output]
+price = 1.25334
+
+[limit]
+context = 262144

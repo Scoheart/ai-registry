@@ -1,0 +1,10 @@
+schema = 2
+base_model = "tencent/hy4-flash"
+base_model_omit = [ "reasoning", "limit.input", "limit.output" ]
+name = "Tencent Hy4 Flash"
+
+[cost.text.input]
+price = 0.0665
+
+[cost.text.output]
+price = 0.26695

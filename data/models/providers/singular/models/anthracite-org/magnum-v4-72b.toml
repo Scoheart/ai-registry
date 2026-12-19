@@ -1,0 +1,12 @@
+schema = 2
+base_model = "anthracite-org/magnum-v4-72b"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+
+[cost.text.input]
+price = 2.517501
+
+[cost.text.output]
+price = 5.035002
+
+[limit]
+context = 16384

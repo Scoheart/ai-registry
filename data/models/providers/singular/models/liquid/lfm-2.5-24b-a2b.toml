@@ -1,0 +1,18 @@
+schema = 2
+name = "LFM2.5 24B A2B"
+
+[cost.text.input]
+price = 0.0475
+
+[cost.text.output]
+price = 0.665
+
+[limit]
+context = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

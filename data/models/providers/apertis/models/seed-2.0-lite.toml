@@ -1,0 +1,15 @@
+schema = 2
+name = "Seed-2.0-Lite (Apertis AI)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.2
+
+[cost.text.output]
+price = 1.6
+
+[limit]
+context = 262000

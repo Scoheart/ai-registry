@@ -1,0 +1,15 @@
+schema = 2
+name = "OpenAI: gpt-oss-120b (batch)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.03256
+
+[cost.text.output]
+price = 0.1496
+
+[limit]
+context = 131072

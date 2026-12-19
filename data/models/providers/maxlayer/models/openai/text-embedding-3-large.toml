@@ -1,0 +1,16 @@
+schema = 2
+name = "OpenAI: Text Embedding 3 Large"
+type = "embedding"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.148122
+
+[cost.text.output]
+price = 0
+
+[limit]
+context = 8192

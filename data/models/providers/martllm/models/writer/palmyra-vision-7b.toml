@@ -1,0 +1,20 @@
+schema = 2
+base_model = "writer/palmyra-vision-7b"
+base_model_omit = [ "reasoning" ]
+
+[limit]
+context = 4000
+output = 2000
+
+[cost.text.input]
+price = 0.001875
+
+[cost.text.input.cache]
+read = 0.000281
+write = 0.001875
+
+[cost.text.output]
+price = 0.0075
+
+[capabilities.tools]
+supported = true

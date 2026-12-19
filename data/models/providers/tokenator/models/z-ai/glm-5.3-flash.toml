@@ -1,0 +1,15 @@
+schema = 2
+name = "z-ai/glm-5.3-flash (Tokenator)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.00797
+
+[cost.text.output]
+price = 0.0266
+
+[limit]
+context = 1000000

@@ -1,0 +1,17 @@
+schema = 2
+name = "Arrow 2.5 (Vercel AI Gateway)"
+type = "image"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "image" ]
+
+[limit]
+context = 131072
+output = 65536
+
+[cost.text.input]
+price = 0
+
+[cost.text.output]
+price = 0

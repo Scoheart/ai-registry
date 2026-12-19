@@ -1,0 +1,26 @@
+schema = 2
+name = "Aion 3.5 Mini"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 262144
+output = 32768
+
+[cost.text.input]
+price = 0.108281
+
+[cost.text.input.cache]
+read = 0.027844
+write = 0.108281
+
+[cost.text.output]
+price = 0.216563
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

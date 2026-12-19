@@ -1,0 +1,8 @@
+schema = 2
+name = "Parse Standard (anyformat)"
+type = "extraction"
+v2_only = true
+
+[modalities]
+input = [ "image", "application/pdf" ]
+output = [ "text" ]

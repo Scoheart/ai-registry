@@ -1,0 +1,22 @@
+schema = 2
+name = "ERNIE-5.5-Flash-Preview"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1024000
+output = 921600
+
+[cost.text.input]
+price = 0.308
+
+[cost.text.input.cache]
+read = 0.0308
+
+[cost.text.output]
+price = 1.243
+
+[capabilities.tools]
+supported = true

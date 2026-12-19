@@ -1,0 +1,21 @@
+schema = 2
+name = "Hermes 4 405B"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 131072
+
+[cost.text.input]
+price = 1.055
+
+[cost.text.input.cache]
+read = 0.211
+
+[cost.text.output]
+price = 3.165
+
+[capabilities.reasoning]
+supported = true

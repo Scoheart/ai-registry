@@ -1,0 +1,15 @@
+schema = 2
+name = "Gemini Robotics ER 2 Preview"
+
+[modalities]
+input = [ "text", "image", "video", "audio" ]
+output = [ "text" ]
+
+[limit]
+context = 131072
+
+[cost.text.input]
+price = 1
+
+[cost.text.output]
+price = 5

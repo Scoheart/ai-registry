@@ -1,0 +1,23 @@
+schema = 2
+name = "Qwen3 Coder 30B A3B Instruct"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 256000
+output = 16000
+
+[cost.text.input]
+price = 0.000938
+
+[cost.text.input.cache]
+read = 0.000141
+write = 0.000938
+
+[cost.text.output]
+price = 0.00375
+
+[capabilities.tools]
+supported = true

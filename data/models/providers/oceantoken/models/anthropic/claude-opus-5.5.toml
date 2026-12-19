@@ -1,0 +1,15 @@
+schema = 2
+name = "anthropic/claude-opus-5.5 (OceanToken)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 3.6
+
+[cost.text.output]
+price = 18
+
+[limit]
+context = 1000000

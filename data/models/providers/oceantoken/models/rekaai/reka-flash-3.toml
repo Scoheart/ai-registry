@@ -1,0 +1,13 @@
+schema = 2
+base_model = "rekaai/reka-flash-3"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "reka-flash-3 (OceanToken)"
+
+[cost.text.input]
+price = 0.1
+
+[cost.text.output]
+price = 0.2
+
+[limit]
+context = 66000

@@ -1,0 +1,22 @@
+schema = 2
+name = "Amazon Ergo 1.0 Uncensored"
+
+[cost.text.input]
+price = 1.25
+
+[cost.text.input.cache]
+read = 0.4
+
+[cost.text.output]
+price = 4.2
+
+[limit]
+context = 1048576
+output = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

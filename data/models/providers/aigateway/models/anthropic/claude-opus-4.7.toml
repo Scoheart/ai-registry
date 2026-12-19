@@ -1,0 +1,12 @@
+schema = 2
+name = "Claude Opus 4.7"
+
+[limit]
+context = 1000000
+output = 128000
+
+[cost.text.input]
+price = 5
+
+[cost.text.output]
+price = 25

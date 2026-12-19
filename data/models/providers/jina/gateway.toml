@@ -1,0 +1,9 @@
+version = 1
+id = "jina"
+homepage = "https://jina.ai/embeddings/"
+models_url = "https://api.jina.ai/v1/models"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.jina.ai/v1"
+auth_required = true

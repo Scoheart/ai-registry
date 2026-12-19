@@ -1,0 +1,12 @@
+schema = 2
+name = "grok-build-0.1"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 256000
+
+[capabilities.reasoning]
+supported = true

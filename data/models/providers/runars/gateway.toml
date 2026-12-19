@@ -1,0 +1,22 @@
+version = 1
+id = "runars"
+models_url = "https://runars.ca/v1/models"
+homepage = "https://runars.ca/"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://runars.ca/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://runars.ca/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://runars.ca/v1"
+auth_required = true
+catalog_pricing = false

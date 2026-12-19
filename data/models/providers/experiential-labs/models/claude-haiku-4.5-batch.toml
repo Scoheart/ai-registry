@@ -1,0 +1,25 @@
+schema = 2
+name = "Claude Haiku 4.5 Batch"
+
+[modalities]
+input = [ "text", "image", "application/pdf" ]
+output = [ "text" ]
+
+[limit]
+context = 200000
+
+[cost.text.input]
+price = 0.5
+
+[cost.text.input.cache]
+read = 0.05
+write = 0.625
+
+[cost.text.output]
+price = 2.5
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

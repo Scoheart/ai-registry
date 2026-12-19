@@ -1,0 +1,15 @@
+schema = 2
+name = "OpenAI: GPT-5.5 (batch)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 2.75
+
+[cost.text.output]
+price = 16.5
+
+[limit]
+context = 1050000

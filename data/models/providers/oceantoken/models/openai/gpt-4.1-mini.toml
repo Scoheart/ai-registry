@@ -1,0 +1,10 @@
+schema = 2
+base_model = "openai/gpt-4.1-mini"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "gpt-4.1-mini (OceanToken)"
+
+[cost.text.input]
+price = 0.36
+
+[cost.text.output]
+price = 1.44

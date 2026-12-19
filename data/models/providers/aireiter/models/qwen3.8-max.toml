@@ -1,0 +1,22 @@
+schema = 2
+name = "Qwen3.8 Max (AIReiter)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1000000
+output = 131072
+
+[cost.text.input]
+price = 0.8571
+
+[cost.text.input.cache]
+read = 0.1071
+
+[cost.text.output]
+price = 2.5714
+
+[capabilities.tools]
+supported = true

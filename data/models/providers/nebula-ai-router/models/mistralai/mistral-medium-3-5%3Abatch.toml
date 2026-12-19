@@ -1,0 +1,15 @@
+schema = 2
+name = "Mistral: Mistral Medium 3.5 (batch)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.825
+
+[cost.text.output]
+price = 4.125
+
+[limit]
+context = 262144

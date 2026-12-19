@@ -1,0 +1,22 @@
+version = 1
+id = "nararouter"
+api_key_url = "https://router.bynara.id/register"
+icon = "nararouter.svg"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://router.bynara.id/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://router.bynara.id/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://router.bynara.id/v1"
+auth_required = true
+catalog_pricing = false

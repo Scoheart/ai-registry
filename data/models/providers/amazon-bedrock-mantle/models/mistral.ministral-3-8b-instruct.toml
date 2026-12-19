@@ -1,0 +1,23 @@
+schema = 2
+name = "Ministral 3 8B"
+status = "deprecated"
+
+[limit]
+context = 128000
+output = 4096
+
+[cost.text.input]
+price = 0.15
+
+[cost.text.output]
+price = 0.15
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = false

@@ -1,0 +1,10 @@
+schema = 2
+name = "BCE-Reranker-Base"
+type = "reranking"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1400

@@ -1,0 +1,15 @@
+schema = 2
+name = "Qwen: Qwen3.7 Plus (Nebula AI Router)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.352
+
+[cost.text.output]
+price = 1.408
+
+[limit]
+context = 1000000

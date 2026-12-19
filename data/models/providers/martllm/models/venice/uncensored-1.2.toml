@@ -1,0 +1,23 @@
+schema = 2
+name = "Venice Uncensored 1.2"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 128000
+output = 32768
+
+[cost.text.input]
+price = 0.118525
+
+[cost.text.input.cache]
+read = 0.017779
+write = 0.118525
+
+[cost.text.output]
+price = 0.533363
+
+[capabilities.tools]
+supported = true

@@ -1,0 +1,25 @@
+schema = 2
+name = "MiniMax M3"
+
+[cost.text.input]
+price = 0.3
+
+[cost.text.input.cache]
+read = 0.06
+
+[cost.text.output]
+price = 1.2
+
+[limit]
+context = 524288
+output = 131072
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[capabilities.reasoning]
+supported = true
+
+[capabilities.tools]
+supported = true

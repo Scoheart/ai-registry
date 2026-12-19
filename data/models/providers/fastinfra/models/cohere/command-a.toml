@@ -1,0 +1,10 @@
+schema = 2
+base_model = "cohere/command-a"
+base_model_omit = [ "reasoning" ]
+name = "Cohere: Command A"
+
+[cost.text.input]
+price = 2.5
+
+[cost.text.output]
+price = 10

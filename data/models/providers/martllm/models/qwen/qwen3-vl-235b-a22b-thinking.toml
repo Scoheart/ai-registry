@@ -1,0 +1,26 @@
+schema = 2
+name = "Qwen3 VL 235B"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 256000
+output = 16384
+
+[cost.text.input]
+price = 0.13125
+
+[cost.text.input.cache]
+read = 0.0625
+write = 0.13125
+
+[cost.text.output]
+price = 1.1875
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

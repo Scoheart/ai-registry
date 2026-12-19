@@ -1,0 +1,15 @@
+schema = 2
+name = "Devstral Medium (Apertis AI)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.8
+
+[cost.text.output]
+price = 4
+
+[limit]
+context = 131000

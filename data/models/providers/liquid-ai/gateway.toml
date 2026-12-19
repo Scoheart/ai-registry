@@ -1,0 +1,10 @@
+version = 1
+id = "liquid-ai"
+api_key_url = "https://console.liquid.ai/"
+icon = "liquid-ai.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.liquid.ai/openai/v1"
+auth_required = true
+catalog_pricing = false

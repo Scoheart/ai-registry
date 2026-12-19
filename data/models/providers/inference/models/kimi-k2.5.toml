@@ -1,0 +1,13 @@
+schema = 2
+name = "kimi-k2.5"
+
+[limit]
+context = 262144
+output = 262144
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = false

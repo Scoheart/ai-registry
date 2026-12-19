@@ -1,0 +1,12 @@
+schema = 2
+name = "gemini-4-hydrogen (ChinaAPI)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 1.5
+
+[cost.text.output]
+price = 7.5

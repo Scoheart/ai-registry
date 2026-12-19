@@ -1,0 +1,15 @@
+schema = 2
+name = "Qwen3 235B A22B"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 131072
+
+[cost.text.input]
+price = 0.3528
+
+[cost.text.output]
+price = 1.4112

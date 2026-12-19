@@ -1,0 +1,22 @@
+schema = 2
+name = "GLM 5.1 TEE"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 202752
+output = 65535
+
+[cost.text.input]
+price = 1.034
+
+[cost.text.input.cache]
+read = 0.187154
+
+[cost.text.output]
+price = 3.245
+
+[capabilities.tools]
+supported = true

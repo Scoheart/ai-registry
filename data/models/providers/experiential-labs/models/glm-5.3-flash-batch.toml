@@ -1,0 +1,25 @@
+schema = 2
+name = "GLM 5.3 Flash (Batch)"
+
+[modalities]
+input = [ "text", "image", "video" ]
+output = [ "text" ]
+
+[limit]
+context = 1048575
+output = 131072
+
+[cost.text.input]
+price = 0.1266
+
+[cost.text.input.cache]
+read = 0.01055
+
+[cost.text.output]
+price = 0.422
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

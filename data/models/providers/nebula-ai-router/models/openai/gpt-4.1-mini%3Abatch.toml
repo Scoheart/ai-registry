@@ -1,0 +1,15 @@
+schema = 2
+name = "OpenAI: GPT-4.1 Mini (batch)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.22
+
+[cost.text.output]
+price = 0.88
+
+[limit]
+context = 1047576

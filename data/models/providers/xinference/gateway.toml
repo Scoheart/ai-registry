@@ -1,0 +1,10 @@
+version = 1
+id = "xinference"
+models_url = "https://cloud.xinference.co/v1/models"
+homepage = "https://xinference.co/go/model-api-au"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://cloud.xinference.co/v1"
+auth_required = true
+catalog_pricing = false

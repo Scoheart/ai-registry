@@ -1,0 +1,21 @@
+schema = 2
+name = "Mistral Large"
+
+[modalities]
+input = [ "text", "application/pdf" ]
+output = [ "text" ]
+
+[limit]
+context = 128000
+
+[cost.text.input]
+price = 2.11
+
+[cost.text.input.cache]
+read = 0.211
+
+[cost.text.output]
+price = 6.33
+
+[capabilities.tools]
+supported = true

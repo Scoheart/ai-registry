@@ -1,0 +1,15 @@
+schema = 2
+name = "Magistral Medium 2506 (Apertis AI)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 2
+
+[cost.text.output]
+price = 5
+
+[limit]
+context = 41000

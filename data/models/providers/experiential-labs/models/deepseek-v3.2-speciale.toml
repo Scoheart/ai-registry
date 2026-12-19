@@ -1,0 +1,16 @@
+schema = 2
+name = "Deepseek V3.2 Speciale"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 128000
+output = 128000
+
+[cost.text.input]
+price = 0.58
+
+[cost.text.output]
+price = 1.68

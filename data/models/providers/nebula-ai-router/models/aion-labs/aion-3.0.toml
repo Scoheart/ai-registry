@@ -1,0 +1,10 @@
+schema = 2
+base_model = "aion-labs/aion-3.0"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "AionLabs: Aion-3.0 (Nebula AI Router)"
+
+[cost.text.input]
+price = 3.3
+
+[cost.text.output]
+price = 6.6

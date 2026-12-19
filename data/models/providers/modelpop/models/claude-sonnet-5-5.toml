@@ -1,0 +1,15 @@
+schema = 2
+name = "Claude Sonnet 5.5 (ModelPop)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.62
+
+[cost.text.output]
+price = 3.1
+
+[capabilities.tools]
+supported = true

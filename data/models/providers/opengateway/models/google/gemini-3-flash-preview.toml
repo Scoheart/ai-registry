@@ -1,0 +1,13 @@
+schema = 2
+base_model = "google/gemini-3-flash-preview"
+base_model_omit = [ "reasoning", "tool_call", "limit.output" ]
+name = "gemini-3-flash-preview"
+
+[cost.text.input]
+price = 0.5
+
+[cost.text.input.cache]
+read = 0.05
+
+[cost.text.output]
+price = 3

@@ -1,0 +1,13 @@
+schema = 2
+base_model = "openai/gpt-6-luna"
+base_model_omit = [ "limit.input" ]
+
+[cost.text.input]
+price = 0.000789
+
+[cost.text.input.cache]
+read = 0.000079
+write = 0.000986
+
+[cost.text.output]
+price = 0.003944

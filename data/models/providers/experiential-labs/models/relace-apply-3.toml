@@ -1,0 +1,19 @@
+schema = 2
+name = "Relace Apply 3"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 256000
+output = 128000
+
+[cost.text.input]
+price = 0.89675
+
+[cost.text.input.cache]
+read = 0.89675
+
+[cost.text.output]
+price = 1.31875

@@ -1,0 +1,9 @@
+schema = 2
+base_model = "openai/gpt-6-astra"
+base_model_omit = [ "reasoning", "limit" ]
+
+[cost.text.input]
+price = 10
+
+[cost.text.output]
+price = 50

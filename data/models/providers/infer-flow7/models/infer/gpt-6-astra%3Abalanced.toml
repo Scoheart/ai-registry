@@ -1,0 +1,15 @@
+schema = 2
+name = "infer/gpt-6-astra:balanced (Infer by Flow7)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 1.53
+
+[cost.text.input.cache]
+read = 0.16
+
+[cost.text.output]
+price = 5.73

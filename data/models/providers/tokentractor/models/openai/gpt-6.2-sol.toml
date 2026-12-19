@@ -1,0 +1,10 @@
+schema = 2
+base_model = "openai/gpt-6.2-sol"
+base_model_omit = [ "reasoning", "tool_call", "limit.input", "limit.output" ]
+name = "GPT-6.2 Sol (TokenTractor)"
+
+[cost.text.input]
+price = 1
+
+[cost.text.output]
+price = 5

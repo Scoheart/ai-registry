@@ -1,0 +1,21 @@
+version = 1
+_existing_only = true
+icon = "xiaomi.png"
+search_names = [ "Xiaomi MiMo Token Plan (Singapore)" ]
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://token-plan-sgp.xiaomimimo.com/v1"
+auth_required = true
+
+[[connections]]
+protocol = "openai-responses"
+base_url = "https://token-plan-sgp.xiaomimimo.com/v1"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://token-plan-sgp.xiaomimimo.com/anthropic/v1"
+auth_required = true
+catalog_pricing = false

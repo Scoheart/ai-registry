@@ -1,0 +1,15 @@
+schema = 2
+name = "GLM-5.3 Flash"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.6
+
+[cost.text.output]
+price = 3.5
+
+[capabilities.tools]
+supported = true

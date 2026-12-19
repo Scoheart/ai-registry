@@ -1,0 +1,10 @@
+schema = 2
+base_model = "openai/gpt-5.5-pro"
+base_model_omit = [ "reasoning", "tool_call", "limit.input", "limit.output" ]
+name = "OpenAI: GPT-5.5 Pro"
+
+[cost.text.input]
+price = 34.182
+
+[cost.text.output]
+price = 205.092

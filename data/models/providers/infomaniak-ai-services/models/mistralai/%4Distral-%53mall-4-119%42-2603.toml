@@ -1,0 +1,12 @@
+schema = 2
+name = "Mistral Small 4 119B 2603"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 256000
+
+[capabilities.tools]
+supported = true

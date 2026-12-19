@@ -1,0 +1,16 @@
+schema = 2
+name = "clef (layahost)"
+type = "decision"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.5
+
+[cost.text.output]
+price = 0
+
+[limit]
+context = 64000

@@ -1,0 +1,25 @@
+schema = 2
+name = "GLM 5.3"
+
+[cost.text.input]
+price = 1.4
+
+[cost.text.input.cache]
+read = 0.26
+
+[cost.text.output]
+price = 4.4
+
+[limit]
+context = 1048575
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.reasoning]
+supported = true
+
+[capabilities.tools]
+supported = true

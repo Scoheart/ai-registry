@@ -1,0 +1,15 @@
+schema = 2
+name = "google/claude-opus-5-5 (Wokey)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.8
+
+[cost.text.output]
+price = 4
+
+[limit]
+context = 1000000

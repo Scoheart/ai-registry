@@ -1,0 +1,15 @@
+schema = 2
+name = "Qwen Plus 2025-07-28 Thinking (Apertis AI)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.4
+
+[cost.text.output]
+price = 4
+
+[limit]
+context = 1000000

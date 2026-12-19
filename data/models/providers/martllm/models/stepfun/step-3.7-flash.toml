@@ -1,0 +1,12 @@
+schema = 2
+base_model = "stepfun/step-3.7-flash"
+base_model_omit = [ "limit.input" ]
+
+[cost.text.input]
+price = 0.1512
+
+[cost.text.input.cache]
+read = 0.03024
+
+[cost.text.output]
+price = 0.8694

@@ -1,0 +1,10 @@
+version = 1
+homepage = "https://proton.me/lumo/api"
+id = "proton-lumo"
+models_url = "https://lumo-api.proton.me/v1/models"
+
+[[connections]]
+auth_required = true
+base_url = "https://lumo-api.proton.me/v1"
+catalog_pricing = false
+protocol = "openai-compatible"

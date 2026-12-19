@@ -1,0 +1,22 @@
+version = 1
+_existing_only = true
+free = true
+api_key_url = "https://aistudio.google.com/api-keys"
+icon = "google.png"
+search_names = [ "Google AI Studio" ]
+
+[[connections]]
+protocol = "gemini"
+base_url = "https://generativelanguage.googleapis.com/v1beta"
+auth_required = true
+
+[[connections]]
+protocol = "gemini-interactions"
+base_url = "https://generativelanguage.googleapis.com/v1beta"
+auth_required = true
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://generativelanguage.googleapis.com/v1beta/openai"
+auth_required = true
+catalog_pricing = false

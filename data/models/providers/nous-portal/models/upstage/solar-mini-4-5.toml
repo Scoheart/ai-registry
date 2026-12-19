@@ -1,0 +1,10 @@
+schema = 2
+base_model = "upstage/solar-mini-4-5"
+base_model_omit = [ "reasoning", "tool_call", "limit" ]
+name = "Solar Mini 4.5 (Nous Portal)"
+
+[cost.text.input]
+price = 0.03
+
+[cost.text.output]
+price = 0.12

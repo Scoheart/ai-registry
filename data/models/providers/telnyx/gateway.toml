@@ -1,0 +1,15 @@
+version = 1
+id = "telnyx"
+icon = "telnyx.png"
+models_url = "https://api.telnyx.com/v2/ai/models"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.telnyx.com/v2/ai/openai"
+auth_required = true
+catalog_pricing = false
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.telnyx.com/v2/ai"
+auth_required = true

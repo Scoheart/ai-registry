@@ -1,0 +1,22 @@
+schema = 2
+name = "Muse Ember"
+
+[modalities]
+input = [ "text", "image", "audio", "video" ]
+output = [ "text" ]
+
+[limit]
+context = 1048576
+output = 524288
+
+[cost.text.input]
+price = 0.11
+
+[cost.text.input.cache]
+read = 0.0044
+
+[cost.text.output]
+price = 0.55
+
+[capabilities.tools]
+supported = true

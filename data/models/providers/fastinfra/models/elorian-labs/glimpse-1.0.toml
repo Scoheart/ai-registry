@@ -1,0 +1,17 @@
+schema = 2
+base_model = "elorian-labs/glimpse-1.0"
+base_model_omit = [ "reasoning", "tool_call" ]
+name = "glimpse-1.0"
+
+[cost.text.input]
+price = 0.65
+
+[cost.text.input.cache]
+read = 0.06
+
+[cost.text.output]
+price = 3.24
+
+[limit]
+context = 32768
+output = 32768

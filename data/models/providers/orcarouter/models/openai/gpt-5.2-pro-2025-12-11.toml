@@ -1,0 +1,22 @@
+schema = 2
+name = "openai/gpt-5.2-pro-2025-12-11"
+
+[modalities]
+input = [ "image", "text", "application/pdf" ]
+output = [ "text" ]
+
+[limit]
+context = 400000
+output = 128000
+
+[cost.text.input]
+price = 21
+
+[cost.text.output]
+price = 168
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

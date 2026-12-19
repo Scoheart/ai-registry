@@ -1,0 +1,15 @@
+schema = 2
+name = "infer/gemini-3.8-flash:balanced (Infer by Flow7)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.58
+
+[cost.text.input.cache]
+read = 0.06
+
+[cost.text.output]
+price = 2.87

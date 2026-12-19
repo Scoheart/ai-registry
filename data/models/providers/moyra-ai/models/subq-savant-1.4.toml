@@ -1,0 +1,18 @@
+schema = 2
+name = "Subq Savant 1.4 (Moyra)"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limit]
+context = 4194304
+
+[cost.text.input]
+price = 0
+
+[cost.text.output]
+price = 0
+
+[capabilities.tools]
+supported = true

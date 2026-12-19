@@ -1,0 +1,10 @@
+schema = 2
+base_model = "anthropic/claude-opus-4-8"
+base_model_omit = [ "limit" ]
+name = "Claude opus 4 8"
+
+[cost.text.input]
+price = 3
+
+[cost.text.output]
+price = 15

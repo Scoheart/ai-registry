@@ -1,0 +1,20 @@
+schema = 2
+name = "Inkling"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 1048576
+output = 4096
+
+[cost.text.input]
+price = 1.148438
+
+[cost.text.input.cache]
+read = 0.226816
+write = 1.234571
+
+[cost.text.output]
+price = 4.716798

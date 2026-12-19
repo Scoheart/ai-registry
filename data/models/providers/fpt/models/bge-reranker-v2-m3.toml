@@ -1,0 +1,16 @@
+schema = 2
+name = "bge-reranker-v2-m3"
+type = "reranking"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 512
+
+[cost.text.input]
+price = 0.022
+
+[cost.text.output]
+price = 0

@@ -1,0 +1,10 @@
+version = 1
+id = "helmholtz-blablador"
+api_key_url = "https://codebase.helmholtz.cloud/-/user_settings/personal_access_tokens"
+icon = "helmholtz-blablador.png"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.blablador.fz-juelich.de/v1"
+auth_required = true
+catalog_pricing = false

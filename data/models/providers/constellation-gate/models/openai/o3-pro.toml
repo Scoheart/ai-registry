@@ -1,0 +1,10 @@
+schema = 2
+base_model = "openai/o3-pro"
+base_model_omit = [ "reasoning" ]
+name = "o3 Pro"
+
+[cost.text.input]
+price = 22
+
+[cost.text.output]
+price = 88

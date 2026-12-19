@@ -33,6 +33,8 @@ git grep -inF "$id" -- data/models/icons/SOURCES.md data/models/providers
 4. **可追溯的公开图标库**。核对 [Models.dev](https://github.com/anomalyco/models.dev) 的同 ID 和厂商文档域，或查 [LobeHub Icons](https://github.com/lobehub/lobe-icons) 与 [Simple Icons](https://github.com/simple-icons/simple-icons) 的具体品牌条目。保留包版本、实际文件、上游出处和许可说明。仅用名称归一化发现候选，另核对产品和权利人。开源包许可不授予商标权。遵守品牌指南。标识只用于识别服务提供者。
 5. **停止条件**。第三方 favicon 缓存、搜索缩略图只作为线索，不能单独入库。不要批量把域名交给缓存服务。遇到登录要求、挑战页面、临时签名、归属冲突、无法验证授权或仅有模糊长字标，停止该项，保留原因。下一次只重查有新来源的项目。
 
+本轮候选使用 LobeHub 1.107.0 的[许可](licenses/lobehub-MIT.txt)，保留版权声明。Simple Icons 16.41.0 的[CC0 许可](licenses/simple-icons-CC0.md)和[免责声明](licenses/simple-icons-DISCLAIMER.md)适用时仍需核对单项品牌权利及使用指南。
+
 ## 保存和审图
 
 - 采集与写入分离。临时目录逐项保存 ID、公开产品页、来源类型、原图 URL、日期、字节数、SHA-256 和取舍依据，按域去重、限流、限次、逐项落盘。禁止发送令牌、Cookie、登录态或用户数据。只取公开 HTTPS，逐跳核对地址、DNS 与证书，禁止内网、元数据地址、带凭据的 URL 和短期签名参数。

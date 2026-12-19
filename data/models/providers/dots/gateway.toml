@@ -1,0 +1,15 @@
+version = 1
+free = true
+aliases = [ "xiaohongshu-dots", "dots-studio" ]
+search_names = [ "小红书 Dots", "Dots Studio", "点点" ]
+homepage = "https://dots.ai/platform"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://note3-prev-api.askdiandian.com/v1"
+auth_required = true
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://note3-prev-api.askdiandian.com/v1"
+auth_required = true

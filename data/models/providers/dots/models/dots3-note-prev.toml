@@ -1,0 +1,22 @@
+schema = 2
+name = "dots3-note-prev"
+type = "chat"
+
+[limit]
+context = 524288
+
+[cost.text.input]
+price = 0.14
+
+[cost.text.output]
+price = 0.28
+
+[modalities]
+input = [ "text", "image", "video", "audio" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

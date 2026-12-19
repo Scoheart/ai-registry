@@ -1,0 +1,46 @@
+{
+  "id": "dots-dots3-note-prev-free-trial-20261219",
+  "title": "小红书 Dots 开放平台 dots3-note-prev 预览期免费（512K 上下文，60 RPM / 150 万 TPM）",
+  "platform": "Dots API 开放平台",
+  "provider_id": "dots",
+  "model_ids": [
+    "dots3-note-prev"
+  ],
+  "summary": "据 Dots API 开放平台官方文档 2026-12-19 核实：dots3-note-prev 标价输入 $0.14 / 输出 $0.28 每百万 tokens，但当前免费体验、暂不收费，恢复收费前将通过官网及 API 页面提前告知，无固定截止日。上下文 524,288 tokens，支持文本/图片/视频/音频输入、工具调用与深度思考，兼容 OpenAI Chat Completions（/v1/chat/completions）与 Anthropic Messages（/v1/messages）。默认限流每 API Key 60 RPM / 1,500,000 TPM。基础 URL https://note3-prev-api.askdiandian.com，认证用 api-key 请求头（非 Bearer）。登录为 +86 手机号短信或小红书扫码；公开页面未见绑卡要求，登录后是否要求付费信息未核实。",
+  "free_terms": "Free trial, currently no charge despite listed $0.14/$0.28 per 1M tokens; advance notice before billing resumes; default 60 RPM and 1,500,000 TPM per API key.",
+  "url": "https://dots.ai/platform/docs",
+  "collected_at": "2026-12-19T18:59:00Z",
+  "deadline": null,
+  "expired": false,
+  "claim_guide": [
+    {
+      "step": "打开官方文档",
+      "detail": "确认模型定价区仍写免费体验、暂不收费。",
+      "url": "https://dots.ai/platform/docs"
+    },
+    {
+      "step": "登录开放平台",
+      "detail": "+86 手机号短信或小红书扫码登录后在 API Keys 页创建 Key。若要求绑卡/付费信息请停止。"
+    },
+    {
+      "step": "配置接口",
+      "detail": "Base URL https://note3-prev-api.askdiandian.com/v1，模型 dots3-note-prev，请求头 api-key: <Key>。"
+    }
+  ],
+  "product": "Dots API",
+  "model": "dots3-note-prev",
+  "type": "预览期免费",
+  "category": "providers",
+  "section": "provider",
+  "barriers": [
+    "need_signup",
+    "need_key",
+    "phone"
+  ],
+  "scenes": [
+    "api",
+    "chat",
+    "coding"
+  ],
+  "source": "2026-12-19 核实官方文档 https://dots.ai/platform/docs。"
+}

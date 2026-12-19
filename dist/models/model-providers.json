@@ -35989,6 +35989,71 @@
           ]
         }
       },
+      "cosyvoice-v2": {
+        "id": "cosyvoice-v2",
+        "name": "cosyvoice-v2",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "cosyvoice-v3-flash": {
+        "id": "cosyvoice-v3-flash",
+        "name": "cosyvoice-v3-flash",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "cosyvoice-v3-plus": {
+        "id": "cosyvoice-v3-plus",
+        "name": "cosyvoice-v3-plus",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "cosyvoice-v3.5-flash": {
+        "id": "cosyvoice-v3.5-flash",
+        "name": "cosyvoice-v3.5-flash",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "cosyvoice-v3.5-plus": {
+        "id": "cosyvoice-v3.5-plus",
+        "name": "cosyvoice-v3.5-plus",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
       "deepseek-v4-flash-0731": {
         "id": "deepseek-v4-flash-0731",
         "name": "DeepSeek V4 Flash 0731",
@@ -36030,6 +36095,84 @@
           "input": [
             "text",
             "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "fun-asr": {
+        "id": "fun-asr",
+        "name": "fun-asr",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "fun-asr-flash-2026-06-15": {
+        "id": "fun-asr-flash-2026-06-15",
+        "name": "fun-asr-flash-2026-06-15",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "fun-asr-flash-8k-realtime": {
+        "id": "fun-asr-flash-8k-realtime",
+        "name": "fun-asr-flash-8k-realtime",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "fun-asr-flash-8k-realtime-2026-01-28": {
+        "id": "fun-asr-flash-8k-realtime-2026-01-28",
+        "name": "fun-asr-flash-8k-realtime-2026-01-28",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "fun-asr-realtime": {
+        "id": "fun-asr-realtime",
+        "name": "fun-asr-realtime",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "fun-asr-realtime-2026-02-28": {
+        "id": "fun-asr-realtime-2026-02-28",
+        "name": "fun-asr-realtime-2026-02-28",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
           ],
           "output": [
             "text"
@@ -36369,6 +36512,138 @@
           ]
         }
       },
+      "multimodal-embedding-v1": {
+        "id": "multimodal-embedding-v1",
+        "name": "Multimodal Embedding v1",
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "embedding"
+          ]
+        }
+      },
+      "paraformer-8k-v2": {
+        "id": "paraformer-8k-v2",
+        "name": "paraformer-8k-v2",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "paraformer-realtime-8k-v2": {
+        "id": "paraformer-realtime-8k-v2",
+        "name": "paraformer-realtime-8k-v2",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "paraformer-realtime-v2": {
+        "id": "paraformer-realtime-v2",
+        "name": "paraformer-realtime-v2",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "paraformer-v2": {
+        "id": "paraformer-v2",
+        "name": "paraformer-v2",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen-audio-3.0-asr-flash": {
+        "id": "qwen-audio-3.0-asr-flash",
+        "name": "qwen-audio-3.0-asr-flash",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen-audio-3.0-asr-flash-filetrans": {
+        "id": "qwen-audio-3.0-asr-flash-filetrans",
+        "name": "qwen-audio-3.0-asr-flash-filetrans",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen-audio-3.0-asr-flash-streaming": {
+        "id": "qwen-audio-3.0-asr-flash-streaming",
+        "name": "qwen-audio-3.0-asr-flash-streaming",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen-audio-3.0-tts-flash": {
+        "id": "qwen-audio-3.0-tts-flash",
+        "name": "qwen-audio-3.0-tts-flash",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "qwen-audio-3.0-tts-plus": {
+        "id": "qwen-audio-3.0-tts-plus",
+        "name": "qwen-audio-3.0-tts-plus",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
       "qwen-audio-3.1-asr-flash": {
         "id": "qwen-audio-3.1-asr-flash",
         "name": "Qwen-Audio-3.1-ASR-Flash (Alibaba)",
@@ -36410,6 +36685,19 @@
           "input": 0.93,
           "output": 0.7
         },
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen-audio-3.1-asr-flash-streaming": {
+        "id": "qwen-audio-3.1-asr-flash-streaming",
+        "name": "qwen-audio-3.1-asr-flash-streaming",
         "type": "transcription",
         "modalities": {
           "input": [
@@ -36774,6 +37062,20 @@
           ]
         }
       },
+      "qwen2.5-vl-embedding": {
+        "id": "qwen2.5-vl-embedding",
+        "name": "Qwen2.5-VL-Embedding",
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "embedding"
+          ]
+        }
+      },
       "qwen3-asr-flash": {
         "id": "qwen3-asr-flash",
         "name": "Qwen3-ASR Flash",
@@ -36785,6 +37087,32 @@
         "status": "deprecated",
         "tool_call": false,
         "reasoning": false,
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3-asr-flash-filetrans": {
+        "id": "qwen3-asr-flash-filetrans",
+        "name": "qwen3-asr-flash-filetrans",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3-asr-flash-realtime": {
+        "id": "qwen3-asr-flash-realtime",
+        "name": "qwen3-asr-flash-realtime",
+        "type": "transcription",
         "modalities": {
           "input": [
             "audio"
@@ -36885,6 +37213,32 @@
         "name": "Qwen3 Rerank",
         "type": "reranking"
       },
+      "qwen3-tts-flash": {
+        "id": "qwen3-tts-flash",
+        "name": "qwen3-tts-flash",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "qwen3-tts-flash-realtime": {
+        "id": "qwen3-tts-flash-realtime",
+        "name": "qwen3-tts-flash-realtime",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
       "qwen3-vl-30b-a3b": {
         "id": "qwen3-vl-30b-a3b",
         "name": "Qwen3-VL 30B-A3B",
@@ -36907,6 +37261,21 @@
           ],
           "output": [
             "text"
+          ]
+        }
+      },
+      "qwen3-vl-embedding": {
+        "id": "qwen3-vl-embedding",
+        "name": "Qwen3-VL-Embedding",
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "embedding"
           ]
         }
       },
@@ -37454,6 +37823,19 @@
         },
         "type": "embedding"
       },
+      "qwen3.7-text-embedding-flash": {
+        "id": "qwen3.7-text-embedding-flash",
+        "name": "Qwen3.7 Text Embedding Flash",
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "embedding"
+          ]
+        }
+      },
       "qwen3.7-text-rerank": {
         "id": "qwen3.7-text-rerank",
         "name": "Qwen3.7 Text Rerank",
@@ -37605,6 +37987,21 @@
           "output": 0
         },
         "type": "embedding"
+      },
+      "tongyi-embedding-vision-flash": {
+        "id": "tongyi-embedding-vision-flash",
+        "name": "Tongyi Embedding Vision Flash",
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "embedding"
+          ]
+        }
       },
       "tongyi-embedding-vision-plus": {
         "id": "tongyi-embedding-vision-plus",
@@ -59389,6 +59786,43 @@
       }
     }
   },
+  "api-ninjas": {
+    "id": "api-ninjas",
+    "name": "API Ninjas",
+    "api": "https://api.api-ninjas.com/v1",
+    "api_key_url": "https://api-ninjas.com/api/imagetotext",
+    "doc": "https://api-ninjas.com/api/imagetotext",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "imagetotext": {
+        "id": "imagetotext",
+        "name": "Image to Text API",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "profanityfilter": {
+        "id": "profanityfilter",
+        "name": "Profanity Filter API",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "api-route-com": {
     "id": "api-route-com",
     "name": "api-route.com",
@@ -66181,6 +66615,189 @@
           ],
           "output": [
             "text"
+          ]
+        }
+      }
+    }
+  },
+  "arkroute": {
+    "id": "arkroute",
+    "name": "ArkRoute",
+    "api": "https://api.ark-route.com/v1",
+    "api_key_url": "https://www.ark-route.com/docs",
+    "doc": "https://www.ark-route.com/docs",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "codex-auto-review": {
+        "id": "codex-auto-review",
+        "name": "codex-auto-review",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.2": {
+        "id": "gpt-5.2",
+        "name": "gpt-5.2",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.3-codex": {
+        "id": "gpt-5.3-codex",
+        "name": "gpt-5.3-codex",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.4": {
+        "id": "gpt-5.4",
+        "name": "gpt-5.4",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.4-mini": {
+        "id": "gpt-5.4-mini",
+        "name": "gpt-5.4-mini",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.5": {
+        "id": "gpt-5.5",
+        "name": "gpt-5.5",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-image-1-mini": {
+        "id": "gpt-image-1-mini",
+        "name": "GPT Image 1 Mini",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "gpt-image-2": {
+        "id": "gpt-image-2",
+        "name": "GPT Image 2",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "kling-v2-master": {
+        "id": "kling-v2-master",
+        "name": "Kling V2 Master",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "nano-banana-2": {
+        "id": "nano-banana-2",
+        "name": "Nano Banana 2",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "seedance-1.0": {
+        "id": "seedance-1.0",
+        "name": "Seedance 1.0",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "seedream-4.5": {
+        "id": "seedream-4.5",
+        "name": "Seedream 4.5",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "seedream-5.0-lite": {
+        "id": "seedream-5.0-lite",
+        "name": "Seedream 5.0 Lite",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
           ]
         }
       }
@@ -82461,6 +83078,59 @@
         "id": "wan3.0-video-prime",
         "name": "wan3.0-video-prime",
         "type": "video"
+      }
+    }
+  },
+  "beyond-presence": {
+    "id": "beyond-presence",
+    "name": "Beyond Presence",
+    "api": "https://api.bey.dev/v1",
+    "api_key_url": "https://docs.bey.dev/production/concurrency",
+    "doc": "https://docs.bey.dev/production/concurrency",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "livekit-rooms": {
+        "id": "livekit-rooms",
+        "name": "LiveKit Room Session (POST /v1/livekit-rooms)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "sessions": {
+        "id": "sessions",
+        "name": "Speech-to-Video Session (POST /v1/sessions)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "videos": {
+        "id": "videos",
+        "name": "Avatar Video (POST /v1/videos)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "audio"
+          ],
+          "output": [
+            "video"
+          ]
+        }
       }
     }
   },
@@ -139310,6 +139980,30 @@
         },
         "tool_call": true,
         "reasoning": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "deepseek-v4-io": {
+    "id": "deepseek-v4-io",
+    "name": "DeepSeek-V4.io",
+    "api": "https://deepseek-v4.io/api/v1",
+    "api_key_url": "https://deepseek-v4.io/api/docs",
+    "doc": "https://deepseek-v4.io/api/docs",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "deepseek-v4-flash": {
+        "id": "deepseek-v4-flash",
+        "name": "DeepSeek V4 Flash",
         "modalities": {
           "input": [
             "text"
@@ -205704,6 +206398,31 @@
       }
     }
   },
+  "gpu-flow": {
+    "id": "gpu-flow",
+    "name": "GPU Flow (Token Factory)",
+    "api": "https://api.gpuflow.ai/v1",
+    "api_key_url": "https://gpuflow.ai/en/blog/free-llm-api-credits",
+    "doc": "https://gpuflow.ai/en/blog/free-llm-api-credits",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "qwen-3.8-27b": {
+        "id": "qwen-3.8-27b",
+        "name": "Qwen3.8 27B",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "gpu.ai": {
     "id": "gpu.ai",
     "name": "GPU.ai",
@@ -218537,6 +219256,136 @@
       }
     }
   },
+  "imageapi-org": {
+    "id": "imageapi-org",
+    "name": "AI Image API",
+    "api": "https://imageapi.org",
+    "api_key_url": "https://imageapi.org/docs",
+    "doc": "https://imageapi.org/docs",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "dreamshaper-8-lcm": {
+        "id": "dreamshaper-8-lcm",
+        "name": "DreamShaper 8 LCM",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "flux-2-dev": {
+        "id": "flux-2-dev",
+        "name": "FLUX.2 Dev",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "flux-2-klein-4b": {
+        "id": "flux-2-klein-4b",
+        "name": "FLUX.2 Klein 4B",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "flux-2-klein-9b": {
+        "id": "flux-2-klein-9b",
+        "name": "FLUX.2 Klein 9B",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "flux-schnell": {
+        "id": "flux-schnell",
+        "name": "FLUX.1 Schnell",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "lucid-origin": {
+        "id": "lucid-origin",
+        "name": "Lucid Origin",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "phoenix-1": {
+        "id": "phoenix-1",
+        "name": "Phoenix 1.0",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "sdxl-lightning": {
+        "id": "sdxl-lightning",
+        "name": "SDXL Lightning",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "stable-diffusion": {
+        "id": "stable-diffusion",
+        "name": "Stable Diffusion XL",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      }
+    }
+  },
   "imagga": {
     "id": "imagga",
     "name": "Imagga",
@@ -230565,6 +231414,50 @@
     ],
     "models": {}
   },
+  "interodin": {
+    "id": "interodin",
+    "name": "InterOdin",
+    "api": "https://api.interodin.com/v1",
+    "api_key_url": "https://docs.interodin.com/en/integrations/openai-sdk",
+    "doc": "https://docs.interodin.com/en/integrations/openai-sdk",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "odin-flash": {
+        "id": "odin-flash",
+        "name": "Odin Flash",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "odin-v1": {
+        "id": "odin-v1",
+        "name": "Odin v1",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 4.5,
+          "output": 7.5
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "intron": {
     "id": "intron",
     "name": "Intron Health",
@@ -233785,6 +234678,33 @@
       }
     }
   },
+  "joggai": {
+    "id": "joggai",
+    "name": "JoggAI",
+    "api": "https://api.jogg.ai/v2",
+    "api_key_url": "https://docs.jogg.ai/api-reference/v2/QuickStart/GettingStarted",
+    "doc": "https://docs.jogg.ai/api-reference/v2/QuickStart/GettingStarted",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "create_video_from_avatar": {
+        "id": "create_video_from_avatar",
+        "name": "Create Avatar Video (POST /v2/create_video_from_avatar)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "audio"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      }
+    }
+  },
   "joingonka": {
     "id": "joingonka",
     "name": "JoinGonka",
@@ -233896,6 +234816,74 @@
           "output": [
             "text",
             "image"
+          ]
+        }
+      }
+    }
+  },
+  "juice-factory": {
+    "id": "juice-factory",
+    "name": "JuiceFactory",
+    "api": "https://api.juicefactory.ai/v1",
+    "api_key_url": "https://juicefactory.ai/en/replace-openai",
+    "doc": "https://juicefactory.ai/en/replace-openai",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "qwen3-30b-a3b": {
+        "id": "qwen3-30b-a3b",
+        "name": "Qwen3 30B A3B",
+        "limit": {
+          "context": 128000
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3-embed": {
+        "id": "qwen3-embed",
+        "name": "Qwen3 Embed",
+        "limit": {
+          "context": 8000
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "embedding"
+          ]
+        }
+      },
+      "qwen3-vl": {
+        "id": "qwen3-vl",
+        "name": "Qwen3 VL",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3.8-27b": {
+        "id": "qwen3.8-27b",
+        "name": "Qwen3.8 27B",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
           ]
         }
       }
@@ -250873,6 +251861,34 @@
       }
     }
   },
+  "kodify": {
+    "id": "kodify",
+    "name": "Kodify",
+    "api": "https://inference.kodify.eu/v1",
+    "api_key_url": "https://www.kodify.eu/services/ai-inference-hosting/",
+    "doc": "https://www.kodify.eu/services/ai-inference-hosting/",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "mistral-small-3.2-24b": {
+        "id": "mistral-small-3.2-24b",
+        "name": "Mistral Small 3.2 24B",
+        "limit": {
+          "context": 128000
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "koi-compute": {
     "id": "koi-compute",
     "name": "Koi Compute (Stream)",
@@ -257499,6 +258515,32 @@
         "id": "whisper-large-v3",
         "name": "Whisper Large V3",
         "type": "transcription"
+      }
+    }
+  },
+  "lemonslice": {
+    "id": "lemonslice",
+    "name": "LemonSlice",
+    "api": "https://lemonslice.com/api",
+    "api_key_url": "https://lemonslice.com/docs/api-reference",
+    "doc": "https://lemonslice.com/docs/api-reference",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "LemonSlice-2.1": {
+        "id": "LemonSlice-2.1",
+        "name": "LemonSlice-2.1",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "audio"
+          ],
+          "output": [
+            "video"
+          ]
+        }
       }
     }
   },
@@ -318222,6 +319264,31 @@
       }
     }
   },
+  "mymemory": {
+    "id": "mymemory",
+    "name": "MyMemory",
+    "api": "https://api.mymemory.translated.net",
+    "api_key_url": "https://mymemory.translated.net/doc/spec.php",
+    "doc": "https://mymemory.translated.net/doc/spec.php",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "/get": {
+        "id": "/get",
+        "name": "Get (GET /get, translation-memory + MT)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "myocr": {
     "id": "myocr",
     "name": "myocr",
@@ -373738,6 +374805,32 @@
       }
     }
   },
+  "ocrwebservice": {
+    "id": "ocrwebservice",
+    "name": "OCRWebService.com",
+    "api": "https://www.ocrwebservice.com/restservices",
+    "api_key_url": "https://www.ocrwebservice.com/api/restguide",
+    "doc": "https://www.ocrwebservice.com/api/restguide",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "processDocument": {
+        "id": "processDocument",
+        "name": "Process Document (POST /restservices/processDocument)",
+        "modalities": {
+          "input": [
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "octen": {
     "id": "octen",
     "name": "Octen",
@@ -409614,6 +410707,82 @@
       }
     }
   },
+  "osmexo": {
+    "id": "osmexo",
+    "name": "OSMEXO",
+    "api": "https://api.osmexo.com/v1",
+    "api_key_url": "https://osmexo.com/pricing",
+    "doc": "https://osmexo.com/pricing",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "deepseek/deepseek-v4.1-flash-1017": {
+        "id": "deepseek/deepseek-v4.1-flash-1017",
+        "name": "DeepSeek V4.1 Flash 1017",
+        "cost": {
+          "input": 0.0675,
+          "output": 0.32
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek/deepseek-v4.1-flash-1214": {
+        "id": "deepseek/deepseek-v4.1-flash-1214",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/gpt-6-luna": {
+        "id": "openai/gpt-6-luna",
+        "name": "GPT-6 Luna",
+        "cost": {
+          "input": 0.06,
+          "output": 0.3
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/gpt-6.1-sol": {
+        "id": "openai/gpt-6.1-sol",
+        "name": "GPT-6.1 Sol",
+        "cost": {
+          "input": 1.4,
+          "output": 7
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "otari": {
     "id": "otari",
     "name": "Otari by Mozilla AI",
@@ -440963,6 +442132,48 @@
             "image"
           ],
           "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "rask-ai": {
+    "id": "rask-ai",
+    "name": "Rask AI",
+    "api": "https://api.rask.ai/v3",
+    "api_key_url": "https://docs.api.rask.ai/v3/quickstart",
+    "doc": "https://docs.api.rask.ai/v3/quickstart",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "v1": {
+        "id": "v1",
+        "name": "Rask dubbing_model v1 (POST /projects)",
+        "modalities": {
+          "input": [
+            "video",
+            "audio"
+          ],
+          "output": [
+            "video",
+            "audio",
+            "text"
+          ]
+        }
+      },
+      "v2": {
+        "id": "v2",
+        "name": "Rask dubbing_model v2 (default, POST /projects)",
+        "modalities": {
+          "input": [
+            "video",
+            "audio"
+          ],
+          "output": [
+            "video",
+            "audio",
             "text"
           ]
         }
@@ -506652,6 +507863,82 @@
     ],
     "models": {}
   },
+  "sonilo": {
+    "id": "sonilo",
+    "name": "Sonilo",
+    "api": "https://api.sonilo.com/v1",
+    "api_key_url": "https://platform.sonilo.com/docs",
+    "doc": "https://platform.sonilo.com/docs",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "text-to-music": {
+        "id": "text-to-music",
+        "name": "Text to Music (POST /v1/text-to-music)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "text-to-sfx": {
+        "id": "text-to-sfx",
+        "name": "Text to Sound Effects (POST /v1/text-to-sfx)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "video-to-music": {
+        "id": "video-to-music",
+        "name": "Video to Music (POST /v1/video-to-music)",
+        "modalities": {
+          "input": [
+            "video",
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "video-to-sfx": {
+        "id": "video-to-sfx",
+        "name": "Video to Sound Effects (POST /v1/video-to-sfx)",
+        "modalities": {
+          "input": [
+            "video",
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "video-to-video-music": {
+        "id": "video-to-video-music",
+        "name": "Video to Video Music (POST /v1/video-to-video-music)",
+        "modalities": {
+          "input": [
+            "video",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      }
+    }
+  },
   "soniox": {
     "id": "soniox",
     "name": "Soniox",
@@ -526101,6 +527388,61 @@
       }
     }
   },
+  "threedium": {
+    "id": "threedium",
+    "name": "Threedium (Julian NXT)",
+    "api": "https://cloud.unlimited3d.com/api/thirdParty",
+    "api_key_url": "https://documentation.threedium.io/docs/dev/julian/v1.0.0/",
+    "doc": "https://documentation.threedium.io/docs/dev/julian/v1.0.0/",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "Julian-5.0-NXT": {
+        "id": "Julian-5.0-NXT",
+        "name": "Julian 5.0 NXT",
+        "type": "3d",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "3d"
+          ]
+        }
+      },
+      "Julian-6.0-NXT": {
+        "id": "Julian-6.0-NXT",
+        "name": "Julian 6.0 NXT",
+        "type": "3d",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "3d"
+          ]
+        }
+      },
+      "Julian-HyperMesh": {
+        "id": "Julian-HyperMesh",
+        "name": "Julian HyperMesh",
+        "type": "3d",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "3d"
+          ]
+        }
+      }
+    }
+  },
   "tianji-ai": {
     "id": "tianji-ai",
     "name": "天机 AI",
@@ -526644,6 +527986,31 @@
         "id": "whisper-large-v3-turbo",
         "name": "Whisper Large V3 Turbo",
         "type": "transcription"
+      }
+    }
+  },
+  "tisane": {
+    "id": "tisane",
+    "name": "Tisane",
+    "api": "https://api.tisane.ai",
+    "api_key_url": "https://dev.tisane.ai/api/nlu-nlp-methods",
+    "doc": "https://dev.tisane.ai/api/nlu-nlp-methods",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "parse": {
+        "id": "parse",
+        "name": "Analyze text (POST /parse)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       }
     }
   },
@@ -534638,6 +536005,120 @@
       }
     }
   },
+  "toklab": {
+    "id": "toklab",
+    "name": "TokLab",
+    "api": "https://api.toklab.ai/v1",
+    "api_key_url": "https://toklab.ai/docs/gpt-6-astra",
+    "doc": "https://toklab.ai/docs/gpt-6-astra",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "claude-opus-5-5": {
+        "id": "claude-opus-5-5",
+        "name": "Claude Opus 5.5",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6-astra": {
+        "id": "gpt-6-astra",
+        "name": "GPT-6 Astra",
+        "limit": {
+          "context": 1050000
+        },
+        "cost": {
+          "input": 4,
+          "output": 20
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.2-astra": {
+        "id": "gpt-6.2-astra",
+        "name": "GPT-6.2 Astra",
+        "cost": {
+          "input": 3.2,
+          "output": 16
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.2-sol": {
+        "id": "gpt-6.2-sol",
+        "name": "GPT-6.2 Sol",
+        "limit": {
+          "context": 1050000
+        },
+        "cost": {
+          "input": 0.8,
+          "output": 4
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.3-astra": {
+        "id": "gpt-6.3-astra",
+        "name": "GPT-6.3 Astra",
+        "limit": {
+          "context": 1050000
+        },
+        "cost": {
+          "input": 3.2,
+          "output": 16
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-image-2": {
+        "id": "gpt-image-2",
+        "name": "GPT Image 2",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      }
+    }
+  },
   "tokns": {
     "id": "tokns",
     "name": "Tokns",
@@ -534659,6 +536140,112 @@
           ],
           "output": [
             "text"
+          ]
+        }
+      }
+    }
+  },
+  "tokspan": {
+    "id": "tokspan",
+    "name": "TokSpan",
+    "api": "https://api.tokspan.com/v1",
+    "api_key_url": "https://tokspan.com/docs/quickstart/",
+    "doc": "https://tokspan.com/docs/quickstart/",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "claude-opus-4-8": {
+        "id": "claude-opus-4-8",
+        "name": "Claude Opus 4.8",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-4o": {
+        "id": "gpt-4o",
+        "name": "GPT-4o",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "text-embedding-3-large": {
+        "id": "text-embedding-3-large",
+        "name": "text-embedding-3-large",
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "embedding"
+          ]
+        }
+      },
+      "text-embedding-3-small": {
+        "id": "text-embedding-3-small",
+        "name": "text-embedding-3-small",
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "embedding"
+          ]
+        }
+      },
+      "volcengine/doubao-seedance-2-0-260128": {
+        "id": "volcengine/doubao-seedance-2-0-260128",
+        "name": "Doubao Seedance 2.0 260128",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "volcengine/doubao-seedance-2-0-fast-260128": {
+        "id": "volcengine/doubao-seedance-2-0-fast-260128",
+        "name": "Doubao Seedance 2.0 Fast 260128",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "volcengine/doubao-seedance-2-5-v2": {
+        "id": "volcengine/doubao-seedance-2-5-v2",
+        "name": "Doubao Seedance 2.5 V2",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "video"
           ]
         }
       }
@@ -535729,6 +537316,46 @@
           ],
           "output": [
             "audio"
+          ]
+        }
+      }
+    }
+  },
+  "trint": {
+    "id": "trint",
+    "name": "Trint",
+    "api": "https://api.trint.com",
+    "api_key_url": "https://developer.trint.com/reference/upload/",
+    "doc": "https://developer.trint.com/reference/upload/",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "/transcripts/realtime/": {
+        "id": "/transcripts/realtime/",
+        "name": "Begin realtime transcription (PUT /transcripts/realtime/)",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "upload": {
+        "id": "upload",
+        "name": "Upload and Transcribe (POST https://upload.trint.com/)",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio",
+            "video"
+          ],
+          "output": [
+            "text"
           ]
         }
       }
@@ -538352,6 +539979,221 @@
           "input": [
             "text",
             "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "unaligned": {
+    "id": "unaligned",
+    "name": "Unaligned",
+    "api": "https://api.unaligned.pw/openai/v1",
+    "api_key_url": "https://unaligned.pw/docs/openai",
+    "doc": "https://unaligned.pw/docs/openai",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "claude-haiku-5-5": {
+        "id": "claude-haiku-5-5",
+        "name": "claude-haiku-5-5",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-opus-5-5": {
+        "id": "claude-opus-5-5",
+        "name": "claude-opus-5-5",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-sonnet-5-5": {
+        "id": "claude-sonnet-5-5",
+        "name": "claude-sonnet-5-5",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4.1-flash": {
+        "id": "deepseek-v4.1-flash",
+        "name": "deepseek-v4.1-flash",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4.1-flash-1017-abliterated": {
+        "id": "deepseek-v4.1-flash-1017-abliterated",
+        "name": "DeepSeek V4.1 Flash 1017 Abliterated",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 0.775,
+          "output": 1.45
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.3": {
+        "id": "glm-5.3",
+        "name": "glm-5.3",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.3-abliterated": {
+        "id": "glm-5.3-abliterated",
+        "name": "GLM-5.3 Abliterated",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 1.3,
+          "output": 2
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.3-flash": {
+        "id": "glm-5.3-flash",
+        "name": "glm-5.3-flash",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.3-flash-abliterated": {
+        "id": "glm-5.3-flash-abliterated",
+        "name": "GLM-5.3 Flash Abliterated",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 0.3,
+          "output": 0.75
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.3-flash-uncensored": {
+        "id": "glm-5.3-flash-uncensored",
+        "name": "GLM-5.3 Flash Uncensored",
+        "limit": {
+          "context": 524000
+        },
+        "cost": {
+          "input": 0.15,
+          "output": 0.25
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.3-uncensored": {
+        "id": "glm-5.3-uncensored",
+        "name": "GLM-5.3 Uncensored",
+        "limit": {
+          "context": 1000000
+        },
+        "cost": {
+          "input": 0.3,
+          "output": 0.48
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6-luna": {
+        "id": "gpt-6-luna",
+        "name": "gpt-6-luna",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6-sol": {
+        "id": "gpt-6-sol",
+        "name": "gpt-6-sol",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "kimi-k3": {
+        "id": "kimi-k3",
+        "name": "kimi-k3",
+        "modalities": {
+          "input": [
+            "text"
           ],
           "output": [
             "text"
@@ -565750,6 +567592,34 @@
       }
     }
   },
+  "wavel-ai": {
+    "id": "wavel-ai",
+    "name": "Wavel AI",
+    "api": "https://studio.wavel.ai/api/v2",
+    "api_key_url": "https://studio.wavel.ai/docs",
+    "doc": "https://studio.wavel.ai/docs",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "conversions": {
+        "id": "conversions",
+        "name": "Conversions (TTS / dubbing, POST /conversions)",
+        "modalities": {
+          "input": [
+            "text",
+            "audio",
+            "video"
+          ],
+          "output": [
+            "audio",
+            "video"
+          ]
+        }
+      }
+    }
+  },
   "waven": {
     "id": "waven",
     "name": "Waven.ai",
@@ -581343,6 +583213,19 @@
             "image",
             "video",
             "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-asr-2512": {
+        "id": "glm-asr-2512",
+        "name": "GLM-ASR-2512",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
           ],
           "output": [
             "text"

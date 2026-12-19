@@ -1,0 +1,16 @@
+schema = 2
+name = "Kev-4B (SiliconFlow)"
+type = "decision"
+
+[cost.text.input]
+price = 0.042
+
+[cost.text.output]
+price = 0
+
+[limit]
+context = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

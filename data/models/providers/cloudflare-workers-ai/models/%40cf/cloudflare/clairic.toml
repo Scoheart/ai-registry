@@ -1,0 +1,18 @@
+schema = 2
+name = "Clairic (Workers AI)"
+type = "extraction"
+v2_only = true
+
+[cost.text.input]
+price = 0.24
+
+[cost.text.output]
+price = 0
+
+[limit]
+context = 65536
+output = 65536
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]

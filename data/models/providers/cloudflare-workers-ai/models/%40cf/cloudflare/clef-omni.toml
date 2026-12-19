@@ -1,0 +1,13 @@
+schema = 2
+name = "Clef-omni (Workers AI)"
+type = "decision"
+
+[cost.text.input]
+price = 0.15
+
+[cost.text.output]
+price = 0
+
+[modalities]
+input = [ "text", "image", "audio", "video" ]
+output = [ "text" ]

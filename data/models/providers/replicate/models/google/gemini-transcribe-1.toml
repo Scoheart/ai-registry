@@ -1,0 +1,13 @@
+schema = 2
+name = "Gemini Transcribe 1 (Replicate)"
+type = "transcription"
+
+[cost.text.input]
+price = 1.25
+
+[cost.text.output]
+price = 7.5
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

@@ -1,0 +1,19 @@
+schema = 2
+name = "Nex AGI Nex-IC (OpenRouter)"
+type = "chat"
+
+[cost.text.input]
+price = 0.6
+
+[cost.text.input.cache]
+read = 0.012
+
+[cost.text.output]
+price = 2.4
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]

@@ -1,0 +1,13 @@
+schema = 2
+name = "GPT-6.3 Astra (batch)"
+type = "chat"
+
+[cost.text.input]
+price = 4
+
+[cost.text.output]
+price = 20
+
+[modalities]
+input = [ "text", "image", "audio" ]
+output = [ "text" ]

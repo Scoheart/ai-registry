@@ -1,0 +1,13 @@
+schema = 2
+name = "Amazon Ergo 1.0 (batch, OpenRouter)"
+type = "chat"
+
+[cost.text.input]
+price = 0.5
+
+[cost.text.output]
+price = 1.5
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

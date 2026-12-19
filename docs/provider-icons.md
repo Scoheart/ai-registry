@@ -83,3 +83,21 @@ git grep -inF "$id" -- data/models/icons/SOURCES.md data/models/providers
 基线 `9b8d0449` 共 2,216 个 Provider，已有图标 599 个。此次采纳 1,011 个绑定，涉及 998 个新增资产，其余复用已验证的资产。完成后覆盖 1,610 个 Provider，剩余 606 个，其中 400 个无候选，206 个有候选但未采纳。未采纳项保留字母回退，后续按上表的证据条件复查。
 
 用同一份 Models.dev 输入（SHA-256 `2d12c4f40c72938036c7d05f2a617b466afe0521e1c4a8545261009fbefbeae9`）比较前后目录。Provider 和模型数量保持 2,216 和 33,902。37 个原先没有本地覆盖的条目按现有编译规则新增 `sources` 中的 `overlay` 标记，其余非图标字段一致。完整性检查无损坏，历史格式提示 10 个，本轮无新增。逐项来源、资源地址和摘要见 [SOURCES.md](../data/models/icons/SOURCES.md)。
+
+## 2026-12-20 第二轮结果
+
+本轮新增 118 家的图标绑定，涉及 1,770 条 Provider 模型记录。前 40 家中采纳 16 家，覆盖 1,452 条记录。剩余 488 家继续使用字母回退。来源、归属证据和 SHA-256 见 [SOURCES.md](../data/models/icons/SOURCES.md)。
+
+## 第二轮复查：先看模型覆盖，再找独立证据
+
+以 `43f036ab` 的 606 个空缺为固定样本，按每个 Provider 的模型记录数排序。前 40 家占 3,304 / 5,280 条，约 62.6%。同一个基础模型在不同提供商处分别计数。查证记录要区分「未获得公开素材」「找到但无法证实」「已确认却不适合小尺寸显示」。同一候选在多处出现时检查是否为共用模板。
+
+| 新的查找路径 | 如何核对 | 本轮复查结果 |
+| --- | --- | --- |
+| 官方 SDK 的包路径和代码组织 | 先看官网安装示例和源码链接，再核对组织主页、厂商域名与头像。反向发现的组织还需检查项目署名、官网和发布者 | [RunAPI SDK](https://runapi.ai/sdk) 的 Go 示例指向 [runapi-ai](https://github.com/runapi-ai)。[Beeknoee 开源项目](https://github.com/beeknoee/agent-hive) 将项目署名链接到 beeknoee.com。本轮未用 reAPI 及 FastInfra 的同名个人账号头像 |
+| 博客、帮助中心与产品子页 | 首页只有脚本或响应不完整时，找同站有完整 HTML 的页面。单独检查 CMS 的站点图、导航品牌、客户徽标和文章插图 | [Qora 官方博客](https://qoraapi.com/blog/openai-compatible-api-guide/) 明确声明了 192 像素站点图。它是横排字标，小尺寸文字偏小 |
+| 同一页面的多个图标版本 | 除 favicon.ico 外检查 apple-touch-icon、manifest 的 icons、单独的 icon.svg，按真实字节、尺寸、背景和可读性选择。manifest 相对地址从清单本身解析 | DocsBot 用较清晰的触屏图。Acapela 两个 ID 的官方站点声明了同一文件，复用同一资产 |
+| 内联图、JSON-LD 与配色 | 查 rel=icon 的 data URI、Organization.logo 和 sameAs。只解码原始资源，先排除横幅与无关链接。检查 SVG 的 prefers-color-scheme 规则和控制台固定白底 | COCO API 有内联图，深色环境下主体接近白色，暂缓收录。YisamaAPI 的首页、导航和结构化数据都指定了同一张图，但摘要与多家无关站点相同，按模板排除 |
+| 产品名与品牌名不同 | 先找厂商官方产品页，再回查图标库的具体品牌和版本。核对图案、归属与原始资源，避免把同集团其他产品的图标拿来代替 | [腾讯云机器翻译](https://cloud.tencent.com/product/tmt) 与 [LangSmith LLM Gateway](https://www.langchain.com/langsmith/llm-gateway) 分别核对到 Tencent Cloud 和 LangSmith，使用前述固定版本的 LobeHub 素材 |
+
+后续优先重查 Maxlayer 的静态品牌资源、FastInfra 独立标识、COCO API 的白底版本和 reAPI 的官方产品图。只要站点还是相同的通用模板、同一份无效响应或同一张缺乏归属证据的图，就保留空值。发布后用上述代表样本核对图片是否可见，再用一个暂缓采纳的条目确认字母回退。

@@ -36168,6 +36168,223 @@
       }
     }
   },
+  "alapi-deep-sa": {
+    "id": "alapi-deep-sa",
+    "name": "alAPI (DEEP.SA)",
+    "api": "https://alapi.deep.sa/v1",
+    "api_key_url": "https://alapi.deep.sa/docs",
+    "doc": "https://alapi.deep.sa/docs",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "anthropic/claude-sonnet-5.5": {
+        "id": "anthropic/claude-sonnet-5.5",
+        "name": "Claude Sonnet 5.5",
+        "cost": {
+          "input": 2.5,
+          "output": 12.5
+        },
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deep-sa/alEmbedding": {
+        "id": "deep-sa/alEmbedding",
+        "name": "alEmbedding",
+        "cost": {
+          "input": 0.05,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "embedding"
+          ]
+        }
+      },
+      "deep-sa/alEmbedding-2.0": {
+        "id": "deep-sa/alEmbedding-2.0",
+        "name": "alEmbedding 2.0",
+        "cost": {
+          "input": 0.05,
+          "output": 0
+        },
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "embedding"
+          ]
+        }
+      },
+      "google/gemini-3.1-pro": {
+        "id": "google/gemini-3.1-pro",
+        "name": "Gemini 3.1 Pro",
+        "cost": {
+          "input": 2.5,
+          "output": 15
+        },
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "google/gemini-3.8-flash": {
+        "id": "google/gemini-3.8-flash",
+        "name": "Gemini 3.8 Flash",
+        "cost": {
+          "input": 0.94,
+          "output": 4.69
+        },
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-oss-120b": {
+        "id": "gpt-oss-120b",
+        "name": "GPT-OSS 120B",
+        "cost": {
+          "input": 0.22,
+          "output": 0.9
+        },
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-oss-20b": {
+        "id": "gpt-oss-20b",
+        "name": "GPT-OSS 20B",
+        "cost": {
+          "input": 0.11,
+          "output": 0.45
+        },
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "llama-3.3-70b": {
+        "id": "llama-3.3-70b",
+        "name": "Llama 3.3 70B",
+        "cost": {
+          "input": 0.15,
+          "output": 0.48
+        },
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "minimaxai/minimax-m2.7": {
+        "id": "minimaxai/minimax-m2.7",
+        "name": "MiniMax M2.7",
+        "cost": {
+          "input": 0.31,
+          "output": 1.26
+        },
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/gpt-6-luna": {
+        "id": "openai/gpt-6-luna",
+        "name": "GPT-6 Luna",
+        "cost": {
+          "input": 0.13,
+          "output": 0.62
+        },
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen/qwen3.8-27b": {
+        "id": "qwen/qwen3.8-27b",
+        "name": "Qwen 3.8 27B",
+        "cost": {
+          "input": 0.38,
+          "output": 3.83
+        },
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "z-ai/glm-5.3-flash": {
+        "id": "z-ai/glm-5.3-flash",
+        "name": "GLM-5.3 Flash",
+        "cost": {
+          "input": 0.19,
+          "output": 0.62
+        },
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "alibaba": {
     "id": "alibaba",
     "name": "Alibaba",
@@ -42520,6 +42737,222 @@
       "top": {
         "id": "top",
         "name": "top"
+      }
+    }
+  },
+  "alpha3d": {
+    "id": "alpha3d",
+    "name": "Alpha3D",
+    "api": "https://api.alpha3d.io/v1",
+    "api_key_url": "https://www.alpha3d.io/docs",
+    "doc": "https://www.alpha3d.io/docs",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "assets/tag": {
+        "id": "assets/tag",
+        "name": "Asset Tagging",
+        "free": true,
+        "type": "extraction",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "convert": {
+        "id": "convert",
+        "name": "Convert",
+        "type": "3d",
+        "modalities": {
+          "input": [
+            "3d"
+          ],
+          "output": [
+            "3d"
+          ]
+        }
+      },
+      "image_to_3d": {
+        "id": "image_to_3d",
+        "name": "Image to 3D",
+        "type": "3d",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "3d"
+          ]
+        }
+      },
+      "images/compose": {
+        "id": "images/compose",
+        "name": "FLUX Compose",
+        "free": true,
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "images/generate": {
+        "id": "images/generate",
+        "name": "FLUX Text to Image",
+        "free": true,
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "images/remove-background": {
+        "id": "images/remove-background",
+        "name": "Remove Background",
+        "free": true,
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "images/transform": {
+        "id": "images/transform",
+        "name": "FLUX Image to Image",
+        "free": true,
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "multiview_to_3d": {
+        "id": "multiview_to_3d",
+        "name": "Multiview to 3D",
+        "type": "3d",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "3d"
+          ]
+        }
+      },
+      "retopology": {
+        "id": "retopology",
+        "name": "Retopology",
+        "type": "3d",
+        "modalities": {
+          "input": [
+            "3d"
+          ],
+          "output": [
+            "3d"
+          ]
+        }
+      },
+      "rigging": {
+        "id": "rigging",
+        "name": "Rigging",
+        "type": "3d",
+        "modalities": {
+          "input": [
+            "3d"
+          ],
+          "output": [
+            "3d"
+          ]
+        }
+      },
+      "segment": {
+        "id": "segment",
+        "name": "Segment",
+        "type": "3d",
+        "modalities": {
+          "input": [
+            "3d"
+          ],
+          "output": [
+            "3d"
+          ]
+        }
+      },
+      "segment_preview": {
+        "id": "segment_preview",
+        "name": "Segment Preview",
+        "type": "3d",
+        "modalities": {
+          "input": [
+            "3d"
+          ],
+          "output": [
+            "3d"
+          ]
+        }
+      },
+      "text_to_3d": {
+        "id": "text_to_3d",
+        "name": "Text to 3D",
+        "type": "3d",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "3d"
+          ]
+        }
+      },
+      "texture_edit": {
+        "id": "texture_edit",
+        "name": "Texture Edit",
+        "type": "3d",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "3d"
+          ]
+        }
+      },
+      "uv_unwrap": {
+        "id": "uv_unwrap",
+        "name": "UV Unwrap",
+        "type": "3d",
+        "modalities": {
+          "input": [
+            "3d"
+          ],
+          "output": [
+            "3d"
+          ]
+        }
       }
     }
   },
@@ -50757,6 +51190,33 @@
         "modalities": {
           "input": [
             "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "amazon-translate": {
+    "id": "amazon-translate",
+    "name": "Amazon Translate",
+    "api": null,
+    "api_key_url": "https://docs.aws.amazon.com/translate/latest/APIReference/API_TranslateText.html",
+    "doc": "https://docs.aws.amazon.com/translate/latest/APIReference/API_TranslateText.html",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "TranslateText": {
+        "id": "TranslateText",
+        "name": "Translate Text",
+        "free": true,
+        "type": "translation",
+        "modalities": {
+          "input": [
+            "text"
           ],
           "output": [
             "text"
@@ -69173,6 +69633,395 @@
       }
     }
   },
+  "atlantica": {
+    "id": "atlantica",
+    "name": "Atlantica",
+    "api": "https://api.atlantica.ma/v1",
+    "api_key_url": "https://atlantica.ma/docs/models",
+    "doc": "https://atlantica.ma/docs/models",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "anthropic/claude-fable-5.2": {
+        "id": "anthropic/claude-fable-5.2",
+        "name": "Claude Fable 5.2",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "anthropic/claude-haiku-5.5": {
+        "id": "anthropic/claude-haiku-5.5",
+        "name": "Claude Haiku 5.5",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "anthropic/claude-opus-5.5": {
+        "id": "anthropic/claude-opus-5.5",
+        "name": "Claude Opus 5.5",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "anthropic/claude-sonnet-5.5": {
+        "id": "anthropic/claude-sonnet-5.5",
+        "name": "Claude Sonnet 5.5",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "atlantica-1.0": {
+        "id": "atlantica-1.0",
+        "name": "Atlantica LLM",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "atlantica-asr-1.0": {
+        "id": "atlantica-asr-1.0",
+        "name": "Atlantica ASR",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "atlantica-tts-1.0": {
+        "id": "atlantica-tts-1.0",
+        "name": "Atlantica TTS",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "deepseek/deepseek-v4.1-flash-1214": {
+        "id": "deepseek/deepseek-v4.1-flash-1214",
+        "name": "DeepSeek V4.1 Flash",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "eleven_v4": {
+        "id": "eleven_v4",
+        "name": "ElevenLabs V4",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "eleven_v4_realtime": {
+        "id": "eleven_v4_realtime",
+        "name": "ElevenLabs V4 Realtime",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "eleven_v4_turbo": {
+        "id": "eleven_v4_turbo",
+        "name": "ElevenLabs V4 Turbo",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "google/gemini-3.5-flash-lite": {
+        "id": "google/gemini-3.5-flash-lite",
+        "name": "Gemini 3.5 Flash Lite",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "google/gemini-3.8-flash": {
+        "id": "google/gemini-3.8-flash",
+        "name": "Gemini 3.8 Flash",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "google/gemini-4-carbon": {
+        "id": "google/gemini-4-carbon",
+        "name": "Gemini 4 Carbon",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "google/gemini-4-hydrogen": {
+        "id": "google/gemini-4-hydrogen",
+        "name": "Gemini 4 Hydrogen",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "google/gemini-4-neon": {
+        "id": "google/gemini-4-neon",
+        "name": "Gemini 4 Neon",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "google/gemini-helium": {
+        "id": "google/gemini-helium",
+        "name": "Gemini Helium",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "google/gemma-4-26b-a4b-it": {
+        "id": "google/gemma-4-26b-a4b-it",
+        "name": "Gemma 4 26B A4B",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "minimax/minimax-m3": {
+        "id": "minimax/minimax-m3",
+        "name": "MiniMax M3",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "moonshotai/kimi-k2.7-code": {
+        "id": "moonshotai/kimi-k2.7-code",
+        "name": "Kimi K2.7 Code",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "moonshotai/kimi-k3.1-pro": {
+        "id": "moonshotai/kimi-k3.1-pro",
+        "name": "Kimi K3.1 Pro",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen/qwen3.8-27b": {
+        "id": "qwen/qwen3.8-27b",
+        "name": "Qwen3.8 27B",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen/qwen4-35b-a3b": {
+        "id": "qwen/qwen4-35b-a3b",
+        "name": "Qwen4 35B A3B",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "scribe_v3": {
+        "id": "scribe_v3",
+        "name": "ElevenLabs Scribe v3",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "scribe_v3_live": {
+        "id": "scribe_v3_live",
+        "name": "ElevenLabs Scribe v3 Live",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "z-ai/glm-5.3": {
+        "id": "z-ai/glm-5.3",
+        "name": "GLM-5.3",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "z-ai/glm-5.3-flash": {
+        "id": "z-ai/glm-5.3-flash",
+        "name": "GLM-5.3 Flash",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "z-ai/glm-5.3-flashx": {
+        "id": "z-ai/glm-5.3-flashx",
+        "name": "GLM-5.3 FlashX",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "z-ai/glm-5.4": {
+        "id": "z-ai/glm-5.4",
+        "name": "GLM-5.4",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "atlara": {
     "id": "atlara",
     "name": "Atlara",
@@ -77392,6 +78241,33 @@
       }
     }
   },
+  "azure-translator": {
+    "id": "azure-translator",
+    "name": "Azure Translator",
+    "api": "https://api.cognitive.microsofttranslator.com",
+    "api_key_url": "https://learn.microsoft.com/en-us/azure/ai-services/translator/text-translation/reference/v3/reference",
+    "doc": "https://learn.microsoft.com/en-us/azure/ai-services/translator/text-translation/reference/v3/reference",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "translate": {
+        "id": "translate",
+        "name": "Translate v3.0",
+        "free": true,
+        "type": "translation",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "babelstreet": {
     "id": "babelstreet",
     "name": "Babel Street / Rosette",
@@ -78352,6 +79228,20 @@
             "text"
           ]
         }
+      },
+      "unlimited-svg": {
+        "id": "unlimited-svg",
+        "name": "Unlimited-SVG",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       }
     }
   },
@@ -78382,6 +79272,33 @@
       "overlay"
     ],
     "models": {}
+  },
+  "baidu-translate": {
+    "id": "baidu-translate",
+    "name": "Baidu Translate",
+    "api": "https://fanyi-api.baidu.com",
+    "api_key_url": "https://api.fanyi.baidu.com/product/113",
+    "doc": "https://api.fanyi.baidu.com/product/113",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "api/trans/vip/translate": {
+        "id": "api/trans/vip/translate",
+        "name": "General Text Translation",
+        "free": true,
+        "type": "translation",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   },
   "bailing": {
     "id": "bailing",
@@ -83272,6 +84189,51 @@
     ],
     "models": {}
   },
+  "belive-ai-hub": {
+    "id": "belive-ai-hub",
+    "name": "BELIVE AI Hub",
+    "api": "https://tokenhub-api.belive.sg/v1",
+    "api_key_url": "https://aihub.belive.sg/docs/models",
+    "doc": "https://aihub.belive.sg/docs/models",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "bytedance/seedance-2.0": {
+        "id": "bytedance/seedance-2.0",
+        "name": "Seedance 2.0",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "deepseek/deepseek-v4-pro": {
+        "id": "deepseek/deepseek-v4-pro",
+        "name": "DeepSeek V4 Pro",
+        "cost": {
+          "input": 2.4,
+          "output": 4.8
+        },
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "ber": {
     "id": "ber",
     "name": "BER分公益站",
@@ -85215,6 +86177,83 @@
       "openai/gpt-6-astra:free": {
         "id": "openai/gpt-6-astra:free",
         "name": "GPT-6 Astra (Free)"
+      }
+    }
+  },
+  "blender-mx": {
+    "id": "blender-mx",
+    "name": "Blender.mx AI Gateway",
+    "api": "https://api.blender.mx/v1/ai-gateway-proxy/v1",
+    "api_key_url": "https://blender.mx/docs/api",
+    "doc": "https://blender.mx/docs/api",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "claude-sonnet-5-5": {
+        "id": "claude-sonnet-5-5",
+        "name": "Claude Sonnet 5.5",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-4o-mini-tts": {
+        "id": "gpt-4o-mini-tts",
+        "name": "GPT-4o Mini TTS",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "gpt-4o-transcribe": {
+        "id": "gpt-4o-transcribe",
+        "name": "GPT-4o Transcribe",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6-luna": {
+        "id": "gpt-6-luna",
+        "name": "GPT-6 Luna",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "grok-4.3": {
+        "id": "grok-4.3",
+        "name": "Grok 4.3",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       }
     }
   },
@@ -88410,6 +89449,48 @@
       }
     }
   },
+  "captions": {
+    "id": "captions",
+    "name": "Captions (Mirage)",
+    "api": "https://api.mirage.app/v1",
+    "api_key_url": "https://captions.ai/help/docs/api/overview",
+    "doc": "https://captions.ai/help/docs/api/overview",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "mirage-avatar-x": {
+        "id": "mirage-avatar-x",
+        "name": "Mirage Avatar X",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "mirage-video-1-latest": {
+        "id": "mirage-video-1-latest",
+        "name": "Mirage Video 1 (latest)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      }
+    }
+  },
   "cartesia": {
     "id": "cartesia",
     "name": "Cartesia",
@@ -88622,9 +89703,87 @@
       "overlay"
     ],
     "models": {
+      "deepseek-v4.1-flash-1017": {
+        "id": "deepseek-v4.1-flash-1017",
+        "name": "DeepSeek V4.1 Flash 1017",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.3": {
+        "id": "glm-5.3",
+        "name": "GLM-5.3",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.3-flash": {
+        "id": "glm-5.3-flash",
+        "name": "GLM-5.3 Flash",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "kokoro-82m": {
+        "id": "kokoro-82m",
+        "name": "Kokoro 82M",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "qwen3-embedding-0.6b": {
+        "id": "qwen3-embedding-0.6b",
+        "name": "Qwen3 Embedding 0.6B",
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "embedding"
+          ]
+        }
+      },
       "qwen3.8-flash-next": {
         "id": "qwen3.8-flash-next",
         "name": "qwen3.8-flash-next"
+      },
+      "whisper-large-v3": {
+        "id": "whisper-large-v3",
+        "name": "Whisper Large v3",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       }
     }
   },
@@ -93503,6 +94662,103 @@
           ],
           "output": [
             "video"
+          ]
+        }
+      }
+    }
+  },
+  "chroma": {
+    "id": "chroma",
+    "name": "Chroma Cloud",
+    "api": "https://embed.trychroma.com",
+    "api_key_url": "https://docs.trychroma.com/reference/embeddings-api/generate-dense-embeddings",
+    "doc": "https://docs.trychroma.com/reference/embeddings-api/generate-dense-embeddings",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "BAAI/bge-m3": {
+        "id": "BAAI/bge-m3",
+        "name": "BAAI/bge-m3",
+        "free": true,
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "embedding"
+          ]
+        }
+      },
+      "Qwen/Qwen3-Embedding-0.6B": {
+        "id": "Qwen/Qwen3-Embedding-0.6B",
+        "name": "Qwen/Qwen3-Embedding-0.6B",
+        "free": true,
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "embedding"
+          ]
+        }
+      },
+      "naver/efficient-splade-VI-BT-large-doc": {
+        "id": "naver/efficient-splade-VI-BT-large-doc",
+        "name": "naver/efficient-splade-VI-BT-large-doc",
+        "free": true,
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "embedding"
+          ]
+        }
+      },
+      "naver/efficient-splade-VI-BT-large-query": {
+        "id": "naver/efficient-splade-VI-BT-large-query",
+        "name": "naver/efficient-splade-VI-BT-large-query",
+        "free": true,
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "embedding"
+          ]
+        }
+      },
+      "prithivida/Splade_PP_en_v1": {
+        "id": "prithivida/Splade_PP_en_v1",
+        "name": "prithivida/Splade_PP_en_v1",
+        "free": true,
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "embedding"
+          ]
+        }
+      },
+      "sentence-transformers/all-MiniLM-L6-v2": {
+        "id": "sentence-transformers/all-MiniLM-L6-v2",
+        "name": "sentence-transformers/all-MiniLM-L6-v2",
+        "free": true,
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "embedding"
           ]
         }
       }
@@ -146457,6 +147713,58 @@
       "gpt-4o": {
         "id": "gpt-4o",
         "name": "gpt-4o"
+      }
+    }
+  },
+  "dzine": {
+    "id": "dzine",
+    "name": "Dzine",
+    "api": "https://papi.dzine.ai/openapi/v1",
+    "api_key_url": "https://www.dzine.ai/api/",
+    "doc": "https://www.dzine.ai/api/",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "create_task_img2img": {
+        "id": "create_task_img2img",
+        "name": "Image-to-Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "create_task_txt2img": {
+        "id": "create_task_txt2img",
+        "name": "Text-to-Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "face_detect": {
+        "id": "face_detect",
+        "name": "Face Detect",
+        "type": "extraction",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       }
     }
   },
@@ -200572,6 +201880,357 @@
       }
     }
   },
+  "geekhub-mx": {
+    "id": "geekhub-mx",
+    "name": "Geek Hub",
+    "api": "https://api.geekhub.mx/v1",
+    "api_key_url": "https://docs.geekhub.mx/en/models/chat",
+    "doc": "https://docs.geekhub.mx/en/models/chat",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "anthropic/claude-fable-5": {
+        "id": "anthropic/claude-fable-5",
+        "name": "Claude Fable 5",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "anthropic/claude-haiku-4-5": {
+        "id": "anthropic/claude-haiku-4-5",
+        "name": "Claude Haiku 4.5",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "anthropic/claude-opus-5": {
+        "id": "anthropic/claude-opus-5",
+        "name": "Claude Opus 5",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "anthropic/claude-sonnet-5": {
+        "id": "anthropic/claude-sonnet-5",
+        "name": "Claude Sonnet 5",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek/deepseek-v4-flash": {
+        "id": "deepseek/deepseek-v4-flash",
+        "name": "DeepSeek V4 Flash",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek/deepseek-v4-pro": {
+        "id": "deepseek/deepseek-v4-pro",
+        "name": "DeepSeek V4 Pro",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "google/gemini-2.5-flash": {
+        "id": "google/gemini-2.5-flash",
+        "name": "Gemini 2.5 Flash",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "google/gemini-2.5-flash-lite": {
+        "id": "google/gemini-2.5-flash-lite",
+        "name": "Gemini 2.5 Flash Lite",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "google/gemini-2.5-pro": {
+        "id": "google/gemini-2.5-pro",
+        "name": "Gemini 2.5 Pro",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "google/gemini-3.1-pro-preview": {
+        "id": "google/gemini-3.1-pro-preview",
+        "name": "Gemini 3.1 Pro Preview",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "google/gemini-3.5-flash-lite": {
+        "id": "google/gemini-3.5-flash-lite",
+        "name": "Gemini 3.5 Flash Lite",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "google/gemini-3.6-flash": {
+        "id": "google/gemini-3.6-flash",
+        "name": "Gemini 3.6 Flash",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "moonshot/kimi-k2.7-code": {
+        "id": "moonshot/kimi-k2.7-code",
+        "name": "Kimi K2.7 Code",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "moonshot/kimi-k2.7-code-highspeed": {
+        "id": "moonshot/kimi-k2.7-code-highspeed",
+        "name": "Kimi K2.7 Code Highspeed",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "moonshot/kimi-k3": {
+        "id": "moonshot/kimi-k3",
+        "name": "Kimi K3",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/gpt-5.1": {
+        "id": "openai/gpt-5.1",
+        "name": "GPT-5.1",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/gpt-5.4-mini": {
+        "id": "openai/gpt-5.4-mini",
+        "name": "GPT-5.4 Mini",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/gpt-5.5": {
+        "id": "openai/gpt-5.5",
+        "name": "GPT-5.5",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/gpt-5.6-luna": {
+        "id": "openai/gpt-5.6-luna",
+        "name": "GPT-5.6 Luna",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/gpt-5.6-sol": {
+        "id": "openai/gpt-5.6-sol",
+        "name": "GPT-5.6 Sol",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/gpt-5.6-terra": {
+        "id": "openai/gpt-5.6-terra",
+        "name": "GPT-5.6 Terra",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/o3-mini": {
+        "id": "openai/o3-mini",
+        "name": "o3-mini",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "xai/grok-4.20-reasoning": {
+        "id": "xai/grok-4.20-reasoning",
+        "name": "Grok 4.20 Reasoning",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "xai/grok-4.3": {
+        "id": "xai/grok-4.3",
+        "name": "Grok 4.3",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "xai/grok-4.5": {
+        "id": "xai/grok-4.5",
+        "name": "Grok 4.5",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "xai/grok-build": {
+        "id": "xai/grok-build",
+        "name": "Grok Build",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "generated-photos-api": {
     "id": "generated-photos-api",
     "name": "Generated Photos API",
@@ -200607,6 +202266,265 @@
       "google/veo-3.1-lite": {
         "id": "google/veo-3.1-lite",
         "name": "google/veo-3.1-lite"
+      }
+    }
+  },
+  "genon-router": {
+    "id": "genon-router",
+    "name": "GENON Router",
+    "api": "https://api.genon.ai/v1",
+    "api_key_url": "https://router.genon.ai/docs",
+    "doc": "https://router.genon.ai/docs",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "anthropic/claude-fable-5": {
+        "id": "anthropic/claude-fable-5",
+        "name": "Claude Fable 5",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "anthropic/claude-haiku-5.5": {
+        "id": "anthropic/claude-haiku-5.5",
+        "name": "Claude Haiku 5.5",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "anthropic/claude-opus-4.6": {
+        "id": "anthropic/claude-opus-4.6",
+        "name": "Claude Opus 4.6",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "anthropic/claude-opus-4.8": {
+        "id": "anthropic/claude-opus-4.8",
+        "name": "Claude Opus 4.8",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "anthropic/claude-opus-5": {
+        "id": "anthropic/claude-opus-5",
+        "name": "Claude Opus 5",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "anthropic/claude-opus-5.5": {
+        "id": "anthropic/claude-opus-5.5",
+        "name": "Claude Opus 5.5",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "anthropic/claude-sonnet-5": {
+        "id": "anthropic/claude-sonnet-5",
+        "name": "Claude Sonnet 5",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "google/gemini-3.1-pro-preview": {
+        "id": "google/gemini-3.1-pro-preview",
+        "name": "Gemini 3.1 Pro Preview",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "google/gemini-3.7-flash": {
+        "id": "google/gemini-3.7-flash",
+        "name": "Gemini 3.7 Flash",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "google/gemini-3.8-flash": {
+        "id": "google/gemini-3.8-flash",
+        "name": "Gemini 3.8 Flash",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "google/gemini-4-argon": {
+        "id": "google/gemini-4-argon",
+        "name": "Gemini 4 Argon",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "google/gemini-4-carbon": {
+        "id": "google/gemini-4-carbon",
+        "name": "Gemini 4 Carbon",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "google/gemini-4-hydrogen": {
+        "id": "google/gemini-4-hydrogen",
+        "name": "Gemini 4 Hydrogen",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "google/gemma-4-26b-a4b-it": {
+        "id": "google/gemma-4-26b-a4b-it",
+        "name": "Gemma 4 26B A4B",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "moonshotai/kimi-k2.6": {
+        "id": "moonshotai/kimi-k2.6",
+        "name": "Kimi K2.6",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "moonshotai/kimi-k3": {
+        "id": "moonshotai/kimi-k3",
+        "name": "Kimi K3",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/gpt-4o-2024-08-06": {
+        "id": "openai/gpt-4o-2024-08-06",
+        "name": "GPT-4o 2024-08-06",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "openai/gpt-5.5": {
+        "id": "openai/gpt-5.5",
+        "name": "GPT-5.5",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen/qwen4-35b-a3b": {
+        "id": "qwen/qwen4-35b-a3b",
+        "name": "Qwen4 35B A3B",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       }
     }
   },
@@ -215126,6 +217044,192 @@
           ],
           "output": [
             "text"
+          ]
+        }
+      }
+    }
+  },
+  "hotpot": {
+    "id": "hotpot",
+    "name": "Hotpot.ai",
+    "api": "https://api.hotpot.ai",
+    "api_key_url": "https://hotpot.ai/docs/api",
+    "doc": "https://hotpot.ai/docs/api",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "colorize-picture": {
+        "id": "colorize-picture",
+        "name": "Hotpot Picture Colorizer",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "enhance-face": {
+        "id": "enhance-face",
+        "name": "Hotpot Face Enhancer",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "generate-color": {
+        "id": "generate-color",
+        "name": "Hotpot Color Generator",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "make-art": {
+        "id": "make-art",
+        "name": "Hotpot Art Generator",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "remix-art": {
+        "id": "remix-art",
+        "name": "Hotpot Art Personalizer",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "remove-background": {
+        "id": "remove-background",
+        "name": "Hotpot Background Remover",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "remove-object": {
+        "id": "remove-object",
+        "name": "Hotpot Object Remover",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "restore-picture": {
+        "id": "restore-picture",
+        "name": "Hotpot Picture Restorer",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "stable-diffusion-budget": {
+        "id": "stable-diffusion-budget",
+        "name": "Hotpot Stable Diffusion Budget",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "stable-diffusion-normal": {
+        "id": "stable-diffusion-normal",
+        "name": "Hotpot Stable Diffusion Normal",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "stable-diffusion-premium": {
+        "id": "stable-diffusion-premium",
+        "name": "Hotpot Stable Diffusion Premium",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "text-color-generator": {
+        "id": "text-color-generator",
+        "name": "Hotpot Text Color Generator",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "upscale-photo": {
+        "id": "upscale-photo",
+        "name": "Hotpot Photo Upscaler",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
           ]
         }
       }
@@ -236330,6 +238434,85 @@
       }
     }
   },
+  "junqin": {
+    "id": "junqin",
+    "name": "Junqin Tech (HK)",
+    "api": "https://www.junqin.hk/v1",
+    "api_key_url": "https://www.junqin.hk/static/api-docs.html",
+    "doc": "https://www.junqin.hk/static/api-docs.html",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "deepseek-v4-flash": {
+        "id": "deepseek-v4-flash",
+        "name": "DeepSeek V4 Flash",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-4-flash": {
+        "id": "glm-4-flash",
+        "name": "GLM-4 Flash",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-4v-plus": {
+        "id": "glm-4v-plus",
+        "name": "GLM-4V Plus",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3.5-plus": {
+        "id": "qwen3.5-plus",
+        "name": "Qwen3.5 Plus",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3.7-max": {
+        "id": "qwen3.7-max",
+        "name": "Qwen3.7 Max",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "juziai": {
     "id": "juziai",
     "name": "橘子API (Orange API)",
@@ -252415,6 +254598,357 @@
       }
     }
   },
+  "kinfri": {
+    "id": "kinfri",
+    "name": "Kinfri",
+    "api": "https://api.kinfri.ai/v1",
+    "api_key_url": "https://www.kinfri.ai/docs",
+    "doc": "https://www.kinfri.ai/docs",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "claude-fable-5-1": {
+        "id": "claude-fable-5-1",
+        "name": "Claude Fable 5.1",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-haiku-5-5": {
+        "id": "claude-haiku-5-5",
+        "name": "Claude Haiku 5.5",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-opus-5": {
+        "id": "claude-opus-5",
+        "name": "Claude Opus 5",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-opus-5-5": {
+        "id": "claude-opus-5-5",
+        "name": "Claude Opus 5.5",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-sonnet-5": {
+        "id": "claude-sonnet-5",
+        "name": "Claude Sonnet 5",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-sonnet-5-5": {
+        "id": "claude-sonnet-5-5",
+        "name": "Claude Sonnet 5.5",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4": {
+        "id": "deepseek-v4",
+        "name": "DeepSeek V4",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4-flash": {
+        "id": "deepseek-v4-flash",
+        "name": "DeepSeek V4 Flash",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-3.1-flash-lite": {
+        "id": "gemini-3.1-flash-lite",
+        "name": "Gemini 3.1 Flash Lite",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-3.5-flash-lite": {
+        "id": "gemini-3.5-flash-lite",
+        "name": "Gemini 3.5 Flash Lite",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-4-carbon": {
+        "id": "gemini-4-carbon",
+        "name": "Gemini 4 Carbon",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-4-hydrogen": {
+        "id": "gemini-4-hydrogen",
+        "name": "Gemini 4 Hydrogen",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-4-neon": {
+        "id": "gemini-4-neon",
+        "name": "Gemini 4 Neon",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemma-4-26b": {
+        "id": "gemma-4-26b",
+        "name": "Gemma 4 26B",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.3": {
+        "id": "glm-5.3",
+        "name": "GLM-5.3",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-4.1": {
+        "id": "gpt-4.1",
+        "name": "GPT-4.1",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-4.1-mini": {
+        "id": "gpt-4.1-mini",
+        "name": "GPT-4.1 Mini",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-4o-mini": {
+        "id": "gpt-4o-mini",
+        "name": "GPT-4o Mini",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6-luna": {
+        "id": "gpt-6-luna",
+        "name": "GPT-6 Luna",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6-sol": {
+        "id": "gpt-6-sol",
+        "name": "GPT-6 Sol",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-oss-120b": {
+        "id": "gpt-oss-120b",
+        "name": "GPT-OSS 120B",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-oss-20b": {
+        "id": "gpt-oss-20b",
+        "name": "GPT-OSS 20B",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "grok-4.3": {
+        "id": "grok-4.3",
+        "name": "Grok 4.3",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "kimi-k2.6": {
+        "id": "kimi-k2.6",
+        "name": "Kimi K2.6",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "llama-4-scout": {
+        "id": "llama-4-scout",
+        "name": "Llama 4 Scout",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3.8-27b": {
+        "id": "qwen3.8-27b",
+        "name": "Qwen3.8 27B",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "kinovi": {
     "id": "kinovi",
     "name": "Kinovi",
@@ -259489,6 +262023,19 @@
             "text"
           ]
         }
+      },
+      "rukopys-ocr": {
+        "id": "rukopys-ocr",
+        "name": "Rukopys OCR",
+        "type": "ocr",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       }
     }
   },
@@ -260645,6 +263192,33 @@
       "overlay"
     ],
     "models": {}
+  },
+  "limina": {
+    "id": "limina",
+    "name": "Limina (Private AI)",
+    "api": "https://api.getlimina.ai/community/v4",
+    "api_key_url": "https://docs.getlimina.ai/latest/process-text",
+    "doc": "https://docs.getlimina.ai/latest/process-text",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "process/text": {
+        "id": "process/text",
+        "name": "Process Text De-identification",
+        "free": true,
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   },
   "lingvanex": {
     "id": "lingvanex",
@@ -286678,6 +289252,72 @@
         "id": "z-image-turbo",
         "name": "Z Image Turbo",
         "type": "image"
+      }
+    }
+  },
+  "magnific": {
+    "id": "magnific",
+    "name": "Magnific",
+    "api": "https://api.magnific.com/v1",
+    "api_key_url": "https://docs.magnific.com/api-reference/video/video-upscaler/overview",
+    "doc": "https://docs.magnific.com/api-reference/video/video-upscaler/overview",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "ai/image-relight": {
+        "id": "ai/image-relight",
+        "name": "Magnific Image Relight",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "ai/image-upscaler": {
+        "id": "ai/image-upscaler",
+        "name": "Magnific Image Upscaler",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "ai/video-upscaler": {
+        "id": "ai/video-upscaler",
+        "name": "Magnific Video Upscaler",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "video"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "ai/video-upscaler/turbo": {
+        "id": "ai/video-upscaler/turbo",
+        "name": "Magnific Video Upscaler Turbo",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "video"
+          ],
+          "output": [
+            "video"
+          ]
+        }
       }
     }
   },
@@ -312980,6 +315620,187 @@
       "overlay"
     ],
     "models": {}
+  },
+  "modelhub-lat": {
+    "id": "modelhub-lat",
+    "name": "ModelHub",
+    "api": "https://www.modelhub.lat/v1",
+    "api_key_url": "https://www.modelhub.lat/docs",
+    "doc": "https://www.modelhub.lat/docs",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "ai-gemini": {
+        "id": "ai-gemini",
+        "name": "AI Gemini",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "ai-gemini-lite": {
+        "id": "ai-gemini-lite",
+        "name": "AI Gemini Lite",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "ai-gemini-pro": {
+        "id": "ai-gemini-pro",
+        "name": "AI Gemini Pro",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "ai-lite": {
+        "id": "ai-lite",
+        "name": "AI Lite",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "ai-max": {
+        "id": "ai-max",
+        "name": "AI Max",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "ai-pro": {
+        "id": "ai-pro",
+        "name": "AI Pro",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-haiku-4-5": {
+        "id": "claude-haiku-4-5",
+        "name": "Claude Haiku 4.5",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-opus-4-6": {
+        "id": "claude-opus-4-6",
+        "name": "Claude Opus 4.6",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "claude-sonnet-4-6": {
+        "id": "claude-sonnet-4-6",
+        "name": "Claude Sonnet 4.6",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-3-flash": {
+        "id": "gemini-3-flash",
+        "name": "Gemini 3 Flash",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-3.1-pro-preview": {
+        "id": "gemini-3.1-pro-preview",
+        "name": "Gemini 3.1 Pro Preview",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5": {
+        "id": "gpt-5",
+        "name": "GPT-5",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.4": {
+        "id": "gpt-5.4",
+        "name": "GPT-5.4",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   },
   "modelis": {
     "id": "modelis",
@@ -344455,6 +347276,70 @@
       }
     }
   },
+  "naver-papago": {
+    "id": "naver-papago",
+    "name": "NAVER Papago Translation",
+    "api": "https://papago.apigw.ntruss.com",
+    "api_key_url": "https://api.ncloud-docs.com/docs/en/ai-naver-papagonmt",
+    "doc": "https://api.ncloud-docs.com/docs/en/ai-naver-papagonmt",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "doc-trans/v1": {
+        "id": "doc-trans/v1",
+        "name": "Doc Translation",
+        "type": "translation",
+        "modalities": {
+          "input": [
+            "file"
+          ],
+          "output": [
+            "file"
+          ]
+        }
+      },
+      "langs/v1": {
+        "id": "langs/v1",
+        "name": "Language Detection",
+        "type": "extraction",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "nmt/v1/translation": {
+        "id": "nmt/v1/translation",
+        "name": "Text Translation",
+        "type": "translation",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "web-trans/v1": {
+        "id": "web-trans/v1",
+        "name": "Website Translation",
+        "type": "translation",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "nawa": {
     "id": "nawa",
     "name": "NAWA",
@@ -360093,6 +362978,166 @@
     ],
     "models": {}
   },
+  "newera": {
+    "id": "newera",
+    "name": "Newera Core",
+    "api": "https://api.newera.ai/v1",
+    "api_key_url": "https://core.newera.ai/docs",
+    "doc": "https://core.newera.ai/docs",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "newera-chat-large": {
+        "id": "newera-chat-large",
+        "name": "Newera Chat Large",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "newera-chat-medium": {
+        "id": "newera-chat-medium",
+        "name": "Newera Chat Medium",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "newera-chat-small": {
+        "id": "newera-chat-small",
+        "name": "Newera Chat Small",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "newera-embedding": {
+        "id": "newera-embedding",
+        "name": "Newera Embedding",
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "embedding"
+          ]
+        }
+      },
+      "newera-ocr": {
+        "id": "newera-ocr",
+        "name": "Newera OCR",
+        "type": "ocr",
+        "modalities": {
+          "input": [
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "newera-rerank": {
+        "id": "newera-rerank",
+        "name": "Newera Rerank",
+        "type": "rerank",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "newera-s2s": {
+        "id": "newera-s2s",
+        "name": "Newera S2S",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "newera-s2s-mini": {
+        "id": "newera-s2s-mini",
+        "name": "Newera S2S Mini",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "newera-segment": {
+        "id": "newera-segment",
+        "name": "Newera Segment",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "newera-stt": {
+        "id": "newera-stt",
+        "name": "Newera STT",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "newera-tts": {
+        "id": "newera-tts",
+        "name": "Newera TTS",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      }
+    }
+  },
   "nextbit": {
     "id": "nextbit",
     "name": "NextBit",
@@ -361259,6 +364304,33 @@
     ],
     "models": {}
   },
+  "nightfall": {
+    "id": "nightfall",
+    "name": "Nightfall AI",
+    "api": "https://api.nightfall.ai/v3",
+    "api_key_url": "https://help.nightfall.ai/developer-api/nightfall_apis/dlp",
+    "doc": "https://help.nightfall.ai/developer-api/nightfall_apis/dlp",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "scan": {
+        "id": "scan",
+        "name": "DLP Scan Plain Text",
+        "free": true,
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "nija": {
     "id": "nija",
     "name": "Nija",
@@ -361367,6 +364439,33 @@
         "id": "niuron/reason",
         "name": "Niuron Reason (routing preset)",
         "tool_call": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "niutrans": {
+    "id": "niutrans",
+    "name": "NiuTrans",
+    "api": "https://api.niutrans.com",
+    "api_key_url": "https://niutrans.com/documents/contents/transapi_text_v2",
+    "doc": "https://niutrans.com/documents/contents/transapi_text_v2",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "v2/text/translate": {
+        "id": "v2/text/translate",
+        "name": "Text Translation Flash",
+        "free": true,
+        "type": "translation",
         "modalities": {
           "input": [
             "text"
@@ -361933,9 +365032,145 @@
       "overlay"
     ],
     "models": {
+      "deepseek-v4-flash": {
+        "id": "deepseek-v4-flash",
+        "name": "DeepSeek V4 Flash",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4-pro": {
+        "id": "deepseek-v4-pro",
+        "name": "DeepSeek V4 Pro",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gemini-3.7-flash": {
+        "id": "gemini-3.7-flash",
+        "name": "Gemini 3.7 Flash",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.4-image-2": {
+        "id": "gpt-5.4-image-2",
+        "name": "GPT-5.4 Image 2",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
       "gpt-5.6-luna": {
         "id": "gpt-5.6-luna",
         "name": "gpt-5.6-luna"
+      },
+      "gpt-5.6-sol": {
+        "id": "gpt-5.6-sol",
+        "name": "GPT-5.6 Sol",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6-astra": {
+        "id": "gpt-6-astra",
+        "name": "GPT-6 Astra",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "nano-banana-2": {
+        "id": "nano-banana-2",
+        "name": "Nano Banana 2",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "nano-banana-pro": {
+        "id": "nano-banana-pro",
+        "name": "Nano Banana Pro",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "nlsgpt-1": {
+        "id": "nlsgpt-1",
+        "name": "NLS GPT-1",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3.8-max": {
+        "id": "qwen3.8-max",
+        "name": "Qwen3.8 Max",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       }
     }
   },
@@ -414490,9 +417725,389 @@
       "overlay"
     ],
     "models": {
+      "paranine/Beam-1.0": {
+        "id": "paranine/Beam-1.0",
+        "name": "Beam 1.0",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "paranine/DeepSeek-OCR2": {
+        "id": "paranine/DeepSeek-OCR2",
+        "name": "DeepSeek OCR 2",
+        "type": "ocr",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "paranine/DeepSeek-V4-Flash-0731": {
+        "id": "paranine/DeepSeek-V4-Flash-0731",
+        "name": "DeepSeek V4 Flash 0731",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "paranine/DeepSeek-V4.1-Flash": {
+        "id": "paranine/DeepSeek-V4.1-Flash",
+        "name": "DeepSeek V4.1 Flash",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "paranine/DeepSeek-V4.1-Flash-1017": {
+        "id": "paranine/DeepSeek-V4.1-Flash-1017",
+        "name": "DeepSeek V4.1 Flash 1017",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "paranine/DeepSeek-V4.1-Flash-1017-Fast": {
+        "id": "paranine/DeepSeek-V4.1-Flash-1017-Fast",
+        "name": "DeepSeek V4.1 Flash 1017 Fast",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "paranine/DeepSeek-V4.1-Flash-1214": {
+        "id": "paranine/DeepSeek-V4.1-Flash-1214",
+        "name": "DeepSeek V4.1 Flash 1214",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "paranine/DeepSeek-V4.1-Flash-Fast": {
+        "id": "paranine/DeepSeek-V4.1-Flash-Fast",
+        "name": "DeepSeek V4.1 Flash Fast",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "paranine/GLM-5.3": {
+        "id": "paranine/GLM-5.3",
+        "name": "GLM 5.3",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "paranine/GLM-5.3-Fast": {
+        "id": "paranine/GLM-5.3-Fast",
+        "name": "GLM 5.3 Fast",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "paranine/GLM-5.3-Flash": {
+        "id": "paranine/GLM-5.3-Flash",
+        "name": "GLM 5.3 Flash",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "paranine/GLM-5.4": {
+        "id": "paranine/GLM-5.4",
+        "name": "GLM 5.4",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "paranine/Kimi-K3": {
+        "id": "paranine/Kimi-K3",
+        "name": "Kimi K3",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "paranine/Kimi-K3.1-Pro": {
+        "id": "paranine/Kimi-K3.1-Pro",
+        "name": "Kimi K3.1 Pro",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "paranine/Muse-Spark-Open": {
+        "id": "paranine/Muse-Spark-Open",
+        "name": "Muse Spark Open",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "paranine/NVIDIA-Nemotron-3-Ultra-550B-A55B": {
+        "id": "paranine/NVIDIA-Nemotron-3-Ultra-550B-A55B",
+        "name": "Nemotron 3 Ultra",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "paranine/Nemotron 3.5 Super VL": {
+        "id": "paranine/Nemotron 3.5 Super VL",
+        "name": "Nemotron 3.5 Super VL",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "paranine/all-minilm-l6-v2": {
+        "id": "paranine/all-minilm-l6-v2",
+        "name": "all-MiniLM-L6-v2",
+        "free": true,
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "embedding"
+          ]
+        }
+      },
+      "paranine/elephant-9b-latest": {
+        "id": "paranine/elephant-9b-latest",
+        "name": "Elephant-1",
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "embedding"
+          ]
+        }
+      },
       "paranine/gpt-oss-120b(high)": {
         "id": "paranine/gpt-oss-120b(high)",
         "name": "paranine/gpt-oss-120b(high)"
+      },
+      "paranine/kokoro": {
+        "id": "paranine/kokoro",
+        "name": "Kokoro",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "paranine/laya-decision": {
+        "id": "paranine/laya-decision",
+        "name": "LAYA Decision",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "paranine/piper-high": {
+        "id": "paranine/piper-high",
+        "name": "Piper (high)",
+        "free": true,
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "paranine/qwen-3.8-27b": {
+        "id": "paranine/qwen-3.8-27b",
+        "name": "Qwen 3.8 27B",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "paranine/qwen3-embedding": {
+        "id": "paranine/qwen3-embedding",
+        "name": "Qwen3 Embedding",
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "embedding"
+          ]
+        }
+      },
+      "paranine/qwen3.5-4b": {
+        "id": "paranine/qwen3.5-4b",
+        "name": "Qwen 3.5 4B",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "paranine/qwen3.5-9b": {
+        "id": "paranine/qwen3.5-9b",
+        "name": "Qwen 3.5 9B",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "paranine/qwen4-35b-a3b": {
+        "id": "paranine/qwen4-35b-a3b",
+        "name": "Qwen4 35B A3B",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "paranine/whisper-large-v3": {
+        "id": "paranine/whisper-large-v3",
+        "name": "Whisper Large v3",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "paranine/whisper-large-v3-urdu": {
+        "id": "paranine/whisper-large-v3-urdu",
+        "name": "Whisper Large v3 (Urdu)",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       }
     }
   },
@@ -420109,6 +423724,42 @@
         "limit": {
           "context": 262144
         },
+        "cost": {
+          "input": 0.02,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "pplx-decider-v1-27b": {
+        "id": "pplx-decider-v1-27b",
+        "name": "PPLX Decider v1 27B",
+        "cost": {
+          "input": 0.02,
+          "output": 0
+        },
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "pplx-decider-v1.1-27b": {
+        "id": "pplx-decider-v1.1-27b",
+        "name": "PPLX Decider v1.1 27B",
         "cost": {
           "input": 0.02,
           "output": 0
@@ -470191,6 +473842,32 @@
       }
     }
   },
+  "safemoderation": {
+    "id": "safemoderation",
+    "name": "SafeModeration",
+    "api": "https://api.safemoderation.com/.netlify/functions",
+    "api_key_url": "https://safemoderation.com/docs",
+    "doc": "https://safemoderation.com/docs",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "moderate": {
+        "id": "moderate",
+        "name": "Moderate Text/Image",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "sagan": {
     "id": "sagan",
     "name": "Sagan AI Hub",
@@ -508910,6 +512587,291 @@
       }
     }
   },
+  "slng": {
+    "id": "slng",
+    "name": "SLNG",
+    "api": "https://eu-west.api.slng.ai/v1",
+    "api_key_url": "https://docs.slng.ai/models/catalog/all-models",
+    "doc": "https://docs.slng.ai/models/catalog/all-models",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "cartesia/sonic:3": {
+        "id": "cartesia/sonic:3",
+        "name": "Cartesia Sonic 3",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "cartesia/sonic:3.5": {
+        "id": "cartesia/sonic:3.5",
+        "name": "Cartesia Sonic 3.5",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "deepgram/aura:2": {
+        "id": "deepgram/aura:2",
+        "name": "Deepgram Aura 2",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "deepgram/nova:3": {
+        "id": "deepgram/nova:3",
+        "name": "Deepgram Nova 3",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepgram/nova:3-medical": {
+        "id": "deepgram/nova:3-medical",
+        "name": "Deepgram Nova 3 Medical",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "fish/tts:drama-3": {
+        "id": "fish/tts:drama-3",
+        "name": "Fish Drama 3",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "fish/tts:s2-pro": {
+        "id": "fish/tts:s2-pro",
+        "name": "Fish TTS S2 Pro",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "fish/tts:s2.1-pro": {
+        "id": "fish/tts:s2.1-pro",
+        "name": "Fish TTS S2.1 Pro",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "gradium/stt:default": {
+        "id": "gradium/stt:default",
+        "name": "Gradium STT",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gradium/tts:default": {
+        "id": "gradium/tts:default",
+        "name": "Gradium TTS",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "kugelaudio/kugel:2": {
+        "id": "kugelaudio/kugel:2",
+        "name": "Kugel 2",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "murf/murftts:falcon": {
+        "id": "murf/murftts:falcon",
+        "name": "Murf Falcon",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "reson8/reson8stt:v1": {
+        "id": "reson8/reson8stt:v1",
+        "name": "Reson8 STT v1",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "sarvam/bulbul:v3": {
+        "id": "sarvam/bulbul:v3",
+        "name": "Sarvam Bulbul v3",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "sarvam/saaras:v3": {
+        "id": "sarvam/saaras:v3",
+        "name": "Sarvam Saaras v3",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "slng/deepgram/aura:2-en": {
+        "id": "slng/deepgram/aura:2-en",
+        "name": "Deepgram Aura 2 (SLNG)",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "slng/deepgram/nova:3-en": {
+        "id": "slng/deepgram/nova:3-en",
+        "name": "Deepgram Nova 3 (SLNG)",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "slng/fish/tts:s2.1-pro": {
+        "id": "slng/fish/tts:s2.1-pro",
+        "name": "Fish TTS S2.1 Pro (SLNG)",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "slng/speechmatics/realtime:v2": {
+        "id": "slng/speechmatics/realtime:v2",
+        "name": "Speechmatics Realtime v2 (SLNG)",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "soniox/speech-ai:rt-v5": {
+        "id": "soniox/speech-ai:rt-v5",
+        "name": "Soniox Speech AI RT v5",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "soniox/tts-rt:v1": {
+        "id": "soniox/tts-rt:v1",
+        "name": "Soniox TTS RT v1",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      }
+    }
+  },
   "sloyd": {
     "id": "sloyd",
     "name": "Sloyd",
@@ -521646,6 +525608,200 @@
       }
     }
   },
+  "tarout": {
+    "id": "tarout",
+    "name": "Tarout AI Gateway",
+    "api": "https://tarout.sa/api/ai/v1",
+    "api_key_url": "https://tarout.sa/docs/api",
+    "doc": "https://tarout.sa/docs/api",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "deepseek/deepseek-v4-pro-0813": {
+        "id": "deepseek/deepseek-v4-pro-0813",
+        "name": "DeepSeek V4 Pro 0813",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "groq/openai/gpt-oss-120b": {
+        "id": "groq/openai/gpt-oss-120b",
+        "name": "GPT-OSS 120B (fast)",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "groq/openai/gpt-oss-20b": {
+        "id": "groq/openai/gpt-oss-20b",
+        "name": "GPT-OSS 20B (fast)",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "groq/qwen/qwen3.6-27b": {
+        "id": "groq/qwen/qwen3.6-27b",
+        "name": "Qwen 3.6 27B (fast)",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "groq/qwen/qwen3.8-27b": {
+        "id": "groq/qwen/qwen3.8-27b",
+        "name": "Qwen 3.8 27B (fast)",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "local/deepseek-ai/deepseek-v4.1-flash": {
+        "id": "local/deepseek-ai/deepseek-v4.1-flash",
+        "name": "DeepSeek V4.1 Flash (local)",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "local/moonshotai/kimi-k3": {
+        "id": "local/moonshotai/kimi-k3",
+        "name": "Kimi K3 (local)",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "local/openai/gpt-oss-120b": {
+        "id": "local/openai/gpt-oss-120b",
+        "name": "GPT-OSS 120B (local)",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "local/qwen/qwen3.8-flash-next": {
+        "id": "local/qwen/qwen3.8-flash-next",
+        "name": "Qwen 3.8 Flash Next (local)",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "local/zai-org/glm-5.3-flash": {
+        "id": "local/zai-org/glm-5.3-flash",
+        "name": "GLM-5.3 Flash (local)",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "minimax/minimax-m3": {
+        "id": "minimax/minimax-m3",
+        "name": "MiniMax M3",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "moonshotai/kimi-k3": {
+        "id": "moonshotai/kimi-k3",
+        "name": "Kimi K3",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen/qwen3.8-2.4t-a95b": {
+        "id": "qwen/qwen3.8-2.4t-a95b",
+        "name": "Qwen 3.8 2.4T A95B",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "z-ai/glm-5.3": {
+        "id": "z-ai/glm-5.3",
+        "name": "GLM 5.3",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "tartu": {
     "id": "tartu",
     "name": "University of Tartu",
@@ -522610,6 +526766,31 @@
       "hunyuan-turbos-latest": {
         "id": "hunyuan-turbos-latest",
         "name": "hunyuan-turbos-latest"
+      }
+    }
+  },
+  "tencent-tmt": {
+    "id": "tencent-tmt",
+    "name": "Tencent Machine Translation",
+    "api": "https://tmt.tencentcloudapi.com",
+    "api_key_url": "https://cloud.tencent.com/document/api/551/15619",
+    "doc": "https://cloud.tencent.com/document/api/551/15619",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "TextTranslate": {
+        "id": "TextTranslate",
+        "name": "Text Translate",
+        "type": "translation",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       }
     }
   },
@@ -548257,6 +552438,74 @@
     ],
     "models": {}
   },
+  "v0": {
+    "id": "v0",
+    "name": "v0 by Vercel",
+    "api": "https://api.v0.dev/v2",
+    "api_key_url": "https://v0.app/docs/pricing",
+    "doc": "https://v0.app/docs/pricing",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "v0-max": {
+        "id": "v0-max",
+        "name": "v0-max",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "v0-max-fast": {
+        "id": "v0-max-fast",
+        "name": "v0-max-fast",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "v0-mini": {
+        "id": "v0-mini",
+        "name": "v0-mini",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "v0-pro": {
+        "id": "v0-pro",
+        "name": "v0-pro",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "vaakini": {
     "id": "vaakini",
     "name": "Vaakini",
@@ -548576,6 +552825,125 @@
           ],
           "output": [
             "text"
+          ]
+        }
+      }
+    }
+  },
+  "vantenza": {
+    "id": "vantenza",
+    "name": "Vantenza AI",
+    "api": "https://api.vantenza.com/v1",
+    "api_key_url": "https://ai.vantenza.com/guide",
+    "doc": "https://ai.vantenza.com/guide",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "Vantenza-Embed": {
+        "id": "Vantenza-Embed",
+        "name": "Vantenza Embed",
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "embedding"
+          ]
+        }
+      },
+      "Vantenza-Image": {
+        "id": "Vantenza-Image",
+        "name": "Vantenza Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "Vantenza-Transcribe": {
+        "id": "Vantenza-Transcribe",
+        "name": "Vantenza Transcribe",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "Vantenza-V2.6": {
+        "id": "Vantenza-V2.6",
+        "name": "Vantenza V2.6",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "Vantenza-V2.6-Lite": {
+        "id": "Vantenza-V2.6-Lite",
+        "name": "Vantenza V2.6 Lite",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "Vantenza-V2.6-Pro": {
+        "id": "Vantenza-V2.6-Pro",
+        "name": "Vantenza V2.6 Pro",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "Vantenza-V2.6-Reasoning": {
+        "id": "Vantenza-V2.6-Reasoning",
+        "name": "Vantenza V2.6 Reasoning",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "Vantenza-Voice": {
+        "id": "Vantenza-Voice",
+        "name": "Vantenza Voice",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
           ]
         }
       }
@@ -567072,6 +571440,102 @@
           ]
         }
       },
+      "doubao-seedance-2-0-260128": {
+        "id": "doubao-seedance-2-0-260128",
+        "name": "Doubao-Seedance-2.0",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "doubao-seedance-2-0-fast-260128": {
+        "id": "doubao-seedance-2-0-fast-260128",
+        "name": "Doubao-Seedance-2.0-fast",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "doubao-seedance-2-0-mini-260615": {
+        "id": "doubao-seedance-2-0-mini-260615",
+        "name": "Doubao-Seedance-2.0-mini",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "doubao-seedance-2-5-260628": {
+        "id": "doubao-seedance-2-5-260628",
+        "name": "Doubao-Seedance-2.5",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "doubao-seedance-2-5-flash-261115": {
+        "id": "doubao-seedance-2-5-flash-261115",
+        "name": "Doubao-Seedance-2.5-flash",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "doubao-seedance-2-6-261215": {
+        "id": "doubao-seedance-2-6-261215",
+        "name": "Doubao-Seedance-2.6",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
       "glm-5-2-260617": {
         "id": "glm-5-2-260617",
         "name": "GLM-5.2",
@@ -579580,6 +584044,110 @@
       }
     }
   },
+  "ygxnhzy": {
+    "id": "ygxnhzy",
+    "name": "小力孩AI",
+    "api": "https://www.ygxnhzy.cn/v1",
+    "api_key_url": "https://www.ygxnhzy.cn/docs",
+    "doc": "https://www.ygxnhzy.cn/docs",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "auto": {
+        "id": "auto",
+        "name": "Auto (smart routing)",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-chat": {
+        "id": "deepseek-chat",
+        "name": "DeepSeek Chat",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4-flash": {
+        "id": "deepseek-v4-flash",
+        "name": "DeepSeek V4 Flash",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-4-plus": {
+        "id": "glm-4-plus",
+        "name": "GLM-4 Plus",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.3": {
+        "id": "glm-5.3",
+        "name": "GLM-5.3",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "kimi-k3": {
+        "id": "kimi-k3",
+        "name": "Kimi K3",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen-plus": {
+        "id": "qwen-plus",
+        "name": "Qwen Plus",
+        "type": "chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "yingsuan": {
     "id": "yingsuan",
     "name": "Yingsuan AI",
@@ -586155,6 +590723,33 @@
           ],
           "output": [
             "text"
+          ]
+        }
+      },
+      "glm-tts": {
+        "id": "glm-tts",
+        "name": "GLM-TTS",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "glm-tts-clone": {
+        "id": "glm-tts-clone",
+        "name": "GLM-TTS-Clone",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text",
+            "audio"
+          ],
+          "output": [
+            "audio"
           ]
         }
       },

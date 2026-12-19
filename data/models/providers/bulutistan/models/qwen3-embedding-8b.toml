@@ -1,0 +1,16 @@
+schema = 2
+name = "qwen3-embedding-8b"
+type = "embedding"
+
+[cost.text.input]
+price = 0.2
+
+[cost.text.output]
+price = 0.4
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

@@ -1,0 +1,13 @@
+schema = 2
+name = "DeepSeek V4 Flash"
+type = "chat"
+
+[cost.text.input]
+price = 0.38
+
+[cost.text.output]
+price = 0.8
+
+[modalities]
+input = [ "text", "image", "video" ]
+output = [ "text" ]

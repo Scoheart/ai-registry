@@ -1,0 +1,13 @@
+schema = 2
+name = "Qwen3 Omni 30B A3B Instruct"
+type = "chat"
+
+[cost.text.input]
+price = 0.12
+
+[cost.text.output]
+price = 0.23
+
+[modalities]
+input = [ "text", "image", "audio", "video" ]
+output = [ "text" ]

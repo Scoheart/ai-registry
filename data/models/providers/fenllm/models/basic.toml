@@ -1,0 +1,13 @@
+schema = 2
+name = "FenLLM Basic"
+type = "chat"
+
+[cost.text.input]
+price = 0.16
+
+[cost.text.output]
+price = 0.8
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

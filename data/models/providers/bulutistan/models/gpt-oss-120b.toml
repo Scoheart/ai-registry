@@ -1,0 +1,16 @@
+schema = 2
+name = "gpt-oss-120b"
+type = "chat"
+
+[cost.text.input]
+price = 0.61
+
+[cost.text.output]
+price = 3.2
+
+[limit]
+context = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

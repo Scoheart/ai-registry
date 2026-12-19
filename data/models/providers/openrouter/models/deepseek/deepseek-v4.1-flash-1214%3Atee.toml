@@ -1,0 +1,13 @@
+schema = 2
+name = "DeepSeek V4.1 Flash 1214 (TEE, OpenRouter)"
+type = "chat"
+
+[cost.text.input]
+price = 0.55
+
+[cost.text.output]
+price = 1.4
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]

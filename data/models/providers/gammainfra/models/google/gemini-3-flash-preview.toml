@@ -1,0 +1,13 @@
+schema = 2
+name = "gemini-3-flash-preview"
+type = "chat"
+
+[cost.text.input]
+price = 0.3
+
+[cost.text.output]
+price = 2.5
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

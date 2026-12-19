@@ -1,0 +1,13 @@
+schema = 2
+name = "AltLLM Basic"
+type = "chat"
+
+[cost.text.input]
+price = 5
+
+[cost.text.output]
+price = 30
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

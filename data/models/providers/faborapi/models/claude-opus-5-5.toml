@@ -1,0 +1,13 @@
+schema = 2
+name = "Claude Opus 5.5"
+type = "chat"
+
+[cost.text.input]
+price = 4
+
+[cost.text.output]
+price = 20
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

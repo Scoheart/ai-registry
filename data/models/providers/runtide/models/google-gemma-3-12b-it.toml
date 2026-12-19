@@ -1,0 +1,13 @@
+schema = 2
+name = "google/gemma-3-12b-it"
+type = "chat"
+
+[cost.text.input]
+price = 0.05
+
+[cost.text.output]
+price = 0.15
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

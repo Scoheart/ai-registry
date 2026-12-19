@@ -1,0 +1,13 @@
+schema = 2
+name = "Claude Sonnet 5"
+type = "chat"
+
+[cost.text.input]
+price = 0.64
+
+[cost.text.output]
+price = 3.6
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]

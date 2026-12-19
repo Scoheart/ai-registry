@@ -1,0 +1,19 @@
+schema = 2
+name = "Xing4.1-Preview (SiliconFlow)"
+type = "chat"
+
+[cost.text.input]
+price = 0.0225
+
+[cost.text.input.cache]
+read = 0.0011
+
+[cost.text.output]
+price = 0.0902
+
+[limit]
+context = 1048576
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

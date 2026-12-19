@@ -1,0 +1,13 @@
+schema = 2
+name = "gpt-5-mini"
+type = "chat"
+
+[cost.text.input]
+price = 0.25
+
+[cost.text.output]
+price = 2
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

@@ -1,0 +1,13 @@
+schema = 2
+name = "Gemini 3.5 Flash-Lite (offrec)"
+type = "chat"
+
+[cost.text.input]
+price = 0.3
+
+[cost.text.output]
+price = 2.5
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]

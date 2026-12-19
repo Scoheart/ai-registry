@@ -1,0 +1,13 @@
+schema = 2
+name = "Gemini 4 Argon (offrec)"
+type = "chat"
+
+[cost.text.input]
+price = 4
+
+[cost.text.output]
+price = 20
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]

@@ -1,0 +1,13 @@
+schema = 2
+name = "SovAPI (automatic routing)"
+type = "chat"
+
+[cost.text.input]
+price = 0.12
+
+[cost.text.output]
+price = 0.38
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]

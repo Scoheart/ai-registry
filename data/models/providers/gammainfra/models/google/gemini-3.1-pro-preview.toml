@@ -1,0 +1,13 @@
+schema = 2
+name = "gemini-3.1-pro-preview"
+type = "chat"
+
+[cost.text.input]
+price = 1.25
+
+[cost.text.output]
+price = 5
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

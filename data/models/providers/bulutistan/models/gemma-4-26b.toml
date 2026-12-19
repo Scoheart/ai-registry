@@ -1,0 +1,16 @@
+schema = 2
+name = "gemma-4-26b"
+type = "chat"
+
+[cost.text.input]
+price = 0.4
+
+[cost.text.output]
+price = 2.2
+
+[limit]
+context = 131072
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]

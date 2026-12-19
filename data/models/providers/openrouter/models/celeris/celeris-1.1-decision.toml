@@ -1,0 +1,16 @@
+schema = 2
+name = "Celeris 1.1 Decision (OpenRouter)"
+type = "decision"
+
+[cost.text.input]
+price = 0.004
+
+[cost.text.output]
+price = 0
+
+[limit]
+context = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

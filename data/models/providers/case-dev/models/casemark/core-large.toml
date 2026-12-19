@@ -1,0 +1,17 @@
+schema = 2
+name = "CaseMark Core Large"
+type = "chat"
+
+[cost.text.input]
+price = 1.5
+
+[cost.text.output]
+price = 3.5
+
+[limit]
+context = 200000
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

@@ -1,0 +1,13 @@
+schema = 2
+name = "Qwen4 35B A3B (batch)"
+type = "chat"
+
+[cost.text.input]
+price = 0.03
+
+[cost.text.output]
+price = 0.18
+
+[modalities]
+input = [ "text", "image", "video" ]
+output = [ "text" ]

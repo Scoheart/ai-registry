@@ -1,0 +1,13 @@
+schema = 2
+name = "Gemini Helium (batch)"
+type = "chat"
+
+[cost.text.input]
+price = 0.75
+
+[cost.text.output]
+price = 3.75
+
+[modalities]
+input = [ "text", "image", "audio", "video" ]
+output = [ "text" ]

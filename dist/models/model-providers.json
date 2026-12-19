@@ -7696,6 +7696,32 @@
       }
     }
   },
+  "9jalingo": {
+    "id": "9jalingo",
+    "name": "9jaLingo",
+    "api": "https://api.9jalingo.org",
+    "api_key_url": "https://www.9jalingo.org/api-documentation",
+    "doc": "https://www.9jalingo.org/api-documentation",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "9jalingo-tts-1": {
+        "id": "9jalingo-tts-1",
+        "name": "9jaLingo TTS 1 (Hausa/Igbo/Yoruba/Pidgin)",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      }
+    }
+  },
   "aapi": {
     "id": "aapi",
     "name": "Aapi",
@@ -12008,6 +12034,35 @@
             "video"
           ],
           "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "agora": {
+    "id": "agora",
+    "name": "Agora Conversational AI Engine",
+    "api": "https://api.agora.io/api/conversational-ai-agent/v2",
+    "api_key_url": "https://docs.agora.io/en/api-reference/api-ref/conversational-ai/join",
+    "doc": "https://docs.agora.io/en/api-reference/api-ref/conversational-ai/join",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "conversational-ai-engine-audio-task": {
+        "id": "conversational-ai-engine-audio-task",
+        "name": "Conversational AI Engine Audio Task",
+        "free": true,
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "audio",
+            "text"
+          ],
+          "output": [
+            "audio",
             "text"
           ]
         }
@@ -34168,6 +34223,90 @@
       }
     }
   },
+  "airouter-jp": {
+    "id": "airouter-jp",
+    "name": "AIrouter (Japan)",
+    "api": "https://www.airouter.jp/api/v1",
+    "api_key_url": "https://www.airouter.jp/en",
+    "doc": "https://www.airouter.jp/en",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "deepseek-chat": {
+        "id": "deepseek-chat",
+        "name": "DeepSeek Chat",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-4.5-air": {
+        "id": "glm-4.5-air",
+        "name": "GLM-4.5 Air",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.2": {
+        "id": "glm-5.2",
+        "name": "GLM-5.2",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "kimi-k2.7": {
+        "id": "kimi-k2.7",
+        "name": "Kimi K2.7",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3.6-35b": {
+        "id": "qwen3.6-35b",
+        "name": "Qwen3.6 35B",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "step-3.5-flash": {
+        "id": "step-3.5-flash",
+        "name": "Step 3.5 Flash",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "airouter-kz": {
     "id": "airouter-kz",
     "name": "AI Router Kazakhstan",
@@ -34418,6 +34557,82 @@
           ],
           "output": [
             "text"
+          ]
+        }
+      }
+    }
+  },
+  "aitienich": {
+    "id": "aitienich",
+    "name": "AI Tiện Ích",
+    "api": "https://aitienich.com/v1",
+    "api_key_url": "https://aitienich.com/en/docs",
+    "doc": "https://aitienich.com/en/docs",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "gemini-3.1-flash-lite-preview": {
+        "id": "gemini-3.1-flash-lite-preview",
+        "name": "Gemini 3.1 Flash Lite Preview",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "seedance-2.0-mini": {
+        "id": "seedance-2.0-mini",
+        "name": "Seedance 2.0 Mini",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "suno-v5": {
+        "id": "suno-v5",
+        "name": "Suno v5",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "translate": {
+        "id": "translate",
+        "name": "AI Tiện Ích Translate (endpoint service)",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "tts": {
+        "id": "tts",
+        "name": "AI Tiện Ích TTS (endpoint service)",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
           ]
         }
       }
@@ -42485,6 +42700,19 @@
           ]
         }
       },
+      "amazon.rerank-v1:0": {
+        "id": "amazon.rerank-v1:0",
+        "name": "Amazon Rerank 1.0",
+        "type": "reranking",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "anthropic.claude-fable-5": {
         "id": "anthropic.claude-fable-5",
         "name": "Claude Fable 5",
@@ -43378,6 +43606,19 @@
             "text",
             "image",
             "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "cohere.rerank-v3-5:0": {
+        "id": "cohere.rerank-v3-5:0",
+        "name": "Cohere Rerank 3.5",
+        "type": "reranking",
+        "modalities": {
+          "input": [
+            "text"
           ],
           "output": [
             "text"
@@ -51454,6 +51695,93 @@
       "cara-4.1-express": {
         "id": "cara-4.1-express",
         "name": "Cara-4.1 Express"
+      }
+    }
+  },
+  "angelapi": {
+    "id": "angelapi",
+    "name": "AngelAPI",
+    "api": "https://api.angelapi.cc/v1",
+    "api_key_url": "https://angelapi.cc/guides/ai-api-pricing",
+    "doc": "https://angelapi.cc/guides/ai-api-pricing",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "deepseek-v4.1-flash": {
+        "id": "deepseek-v4.1-flash",
+        "name": "DeepSeek V4.1 Flash",
+        "limit": {
+          "context": 1000000
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.3-flash": {
+        "id": "glm-5.3-flash",
+        "name": "GLM-5.3 Flash",
+        "limit": {
+          "context": 1000000
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.4": {
+        "id": "glm-5.4",
+        "name": "GLM-5.4",
+        "limit": {
+          "context": 1000000
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-5.6-luna": {
+        "id": "gpt-5.6-luna",
+        "name": "GPT-5.6 Luna",
+        "limit": {
+          "context": 1100000
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3.8-omni-flash": {
+        "id": "qwen3.8-omni-flash",
+        "name": "Qwen3.8 Omni Flash",
+        "limit": {
+          "context": 1000000
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       }
     }
   },
@@ -78009,6 +78337,83 @@
             "text",
             "image",
             "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "bangunweb": {
+    "id": "bangunweb",
+    "name": "BangunWeb AI Router",
+    "api": "https://router.bangunweb.com/v1",
+    "api_key_url": "https://bangunweb.com/en/ai",
+    "doc": "https://bangunweb.com/en/ai",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "claude-sonnet-5.5": {
+        "id": "claude-sonnet-5.5",
+        "name": "Claude Sonnet 5.5",
+        "cost": {
+          "input": 0.31,
+          "output": 0.4
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4-pro": {
+        "id": "deepseek-v4-pro",
+        "name": "DeepSeek V4 Pro",
+        "cost": {
+          "input": 0.12,
+          "output": 0.12
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4.1-flash": {
+        "id": "deepseek-v4.1-flash",
+        "name": "DeepSeek V4.1 Flash",
+        "cost": {
+          "input": 0.034,
+          "output": 0.034
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "gpt-6.2-sol": {
+        "id": "gpt-6.2-sol",
+        "name": "GPT-6.2 Sol",
+        "cost": {
+          "input": 0.14,
+          "output": 0.16
+        },
+        "modalities": {
+          "input": [
+            "text"
           ],
           "output": [
             "text"
@@ -130003,6 +130408,31 @@
       }
     }
   },
+  "darjavoice": {
+    "id": "darjavoice",
+    "name": "DarjaVoice",
+    "api": "https://www.darjavoice.com/api/v1",
+    "api_key_url": "https://www.darjavoice.com/developers",
+    "doc": "https://www.darjavoice.com/developers",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "tts": {
+        "id": "tts",
+        "name": "DarjaVoice TTS (endpoint service, Arabic dialects)",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      }
+    }
+  },
   "darkbloom": {
     "id": "darkbloom",
     "name": "Darkbloom",
@@ -144009,6 +144439,34 @@
       }
     }
   },
+  "docuclipper": {
+    "id": "docuclipper",
+    "name": "DocuClipper",
+    "api": "https://www.docuclipper.com/api/v1",
+    "api_key_url": "https://www.docuclipper.com/api-docs",
+    "doc": "https://www.docuclipper.com/api-docs",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "agent/jobs": {
+        "id": "agent/jobs",
+        "name": "DocuClipper Agent API Document Extraction (POST /agent/jobs)",
+        "free": true,
+        "type": "extraction",
+        "modalities": {
+          "input": [
+            "pdf",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "dolphin": {
     "id": "dolphin",
     "name": "Dolphin AI",
@@ -144046,6 +144504,45 @@
           ],
           "output": [
             "text"
+          ]
+        }
+      }
+    }
+  },
+  "dolphinvoice": {
+    "id": "dolphinvoice",
+    "name": "DolphinVoice",
+    "api": "https://api.voice.dolphin-ai.jp/v1",
+    "api_key_url": "https://developers.dolphinvoice.ai/en/docs/api/asr/file/file",
+    "doc": "https://developers.dolphinvoice.ai/en/docs/api/asr/file/file",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "asr": {
+        "id": "asr",
+        "name": "DolphinVoice ASR (endpoint service)",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "tts": {
+        "id": "tts",
+        "name": "DolphinVoice TTS (endpoint service)",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
           ]
         }
       }
@@ -161483,6 +161980,37 @@
       }
     }
   },
+  "exabase": {
+    "id": "exabase",
+    "name": "Exabase",
+    "api": "https://api.exabase.io",
+    "api_key_url": "https://exabase.io/docs/developer-guide/extraction/about-extraction",
+    "doc": "https://exabase.io/docs/developer-guide/extraction/about-extraction",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "v2/extract": {
+        "id": "v2/extract",
+        "name": "Exabase Extract (POST /v2/extract)",
+        "free": true,
+        "type": "extraction",
+        "modalities": {
+          "input": [
+            "pdf",
+            "image",
+            "audio",
+            "video",
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "exaone": {
     "id": "exaone",
     "name": "EXAONE API Platform",
@@ -173008,6 +173536,44 @@
           ],
           "output": [
             "image"
+          ]
+        }
+      }
+    }
+  },
+  "fasihtts": {
+    "id": "fasihtts",
+    "name": "FasihTTS",
+    "api": "https://api.fasihtts.com",
+    "api_key_url": "https://www.fasihtts.com/en/api-docs",
+    "doc": "https://www.fasihtts.com/en/api-docs",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "hd": {
+        "id": "hd",
+        "name": "Fasih HD",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "lite": {
+        "id": "lite",
+        "name": "Fasih Lite",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
           ]
         }
       }
@@ -201341,31 +201907,6 @@
           ]
         }
       },
-      "kimi-k3": {
-        "id": "kimi-k3",
-        "name": "Kimi K3",
-        "limit": {
-          "context": 1048576,
-          "output": 1048576
-        },
-        "cost": {
-          "input": 3,
-          "output": 15,
-          "cache_read": 0.3
-        },
-        "status": "deprecated",
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
       "kimi-k3.1-pro": {
         "id": "kimi-k3.1-pro",
         "name": "Kimi K3.1 Pro",
@@ -201384,32 +201925,6 @@
           "input": [
             "text",
             "image"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "mai-code-1.1-flash": {
-        "id": "mai-code-1.1-flash",
-        "name": "MAI-Code-1.1-Flash",
-        "limit": {
-          "context": 256000,
-          "input": 128000,
-          "output": 128000
-        },
-        "cost": {
-          "input": 0.2,
-          "output": 1.2,
-          "cache_read": 0.02
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text",
-            "image",
-            "pdf"
           ],
           "output": [
             "text"
@@ -205637,6 +206152,70 @@
           ]
         }
       },
+      "semantic-ranker-default-004": {
+        "id": "semantic-ranker-default-004",
+        "name": "Semantic Ranker Default 004",
+        "limit": {
+          "context": 1024
+        },
+        "type": "reranking",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "semantic-ranker-default-005": {
+        "id": "semantic-ranker-default-005",
+        "name": "Semantic Ranker Default 005",
+        "limit": {
+          "context": 1024
+        },
+        "type": "reranking",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "semantic-ranker-fast-004": {
+        "id": "semantic-ranker-fast-004",
+        "name": "Semantic Ranker Fast 004",
+        "limit": {
+          "context": 1024
+        },
+        "type": "reranking",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "semantic-ranker-fast-005": {
+        "id": "semantic-ranker-fast-005",
+        "name": "Semantic Ranker Fast 005",
+        "limit": {
+          "context": 1024
+        },
+        "type": "reranking",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "text-embedding-005": {
         "id": "text-embedding-005",
         "name": "Text Embedding 005",
@@ -207353,6 +207932,473 @@
           "input": [
             "text",
             "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "great-work-labs": {
+    "id": "great-work-labs",
+    "name": "Great Work Labs",
+    "api": "https://labs.greatwork.company/v1",
+    "api_key_url": "https://labs.greatwork.company/docs/api",
+    "doc": "https://labs.greatwork.company/docs/api",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "align-1": {
+        "id": "align-1",
+        "name": "Align",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "atlas-1": {
+        "id": "atlas-1",
+        "name": "Atlas",
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "bait-1": {
+        "id": "bait-1",
+        "name": "Bait",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "brief-1": {
+        "id": "brief-1",
+        "name": "Brief",
+        "type": "text",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "clear-1": {
+        "id": "clear-1",
+        "name": "Clear",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "clips-1": {
+        "id": "clips-1",
+        "name": "Clips (beta)",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "comma-1": {
+        "id": "comma-1",
+        "name": "Comma",
+        "type": "text",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "cue-1": {
+        "id": "cue-1",
+        "name": "Cue",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "cutout-1": {
+        "id": "cutout-1",
+        "name": "Cutout",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "ear-1": {
+        "id": "ear-1",
+        "name": "Ear",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glance-1": {
+        "id": "glance-1",
+        "name": "Glance (beta)",
+        "type": "vision",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glyph-1": {
+        "id": "glyph-1",
+        "name": "Glyph",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "ground-1": {
+        "id": "ground-1",
+        "name": "Ground",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "headline-1": {
+        "id": "headline-1",
+        "name": "Headline",
+        "type": "text",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "ink-1": {
+        "id": "ink-1",
+        "name": "Ink",
+        "type": "ocr",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "ladder-1": {
+        "id": "ladder-1",
+        "name": "Ladder",
+        "type": "reranking",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "lingo-1": {
+        "id": "lingo-1",
+        "name": "Lingo",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "moat-1": {
+        "id": "moat-1",
+        "name": "Moat",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "mold-1": {
+        "id": "mold-1",
+        "name": "Mold",
+        "type": "extraction",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "mood-1": {
+        "id": "mood-1",
+        "name": "Mood",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "pluck-1": {
+        "id": "pluck-1",
+        "name": "Pluck",
+        "type": "extraction",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "prism-1": {
+        "id": "prism-1",
+        "name": "Prism",
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "prism-2": {
+        "id": "prism-2",
+        "name": "Prism 2",
+        "type": "embedding",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "route-1": {
+        "id": "route-1",
+        "name": "Route",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "scout-1": {
+        "id": "scout-1",
+        "name": "Scout",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "scribe-1": {
+        "id": "scribe-1",
+        "name": "Scribe",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "shapes-1": {
+        "id": "shapes-1",
+        "name": "Shapes",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "sieve-1": {
+        "id": "sieve-1",
+        "name": "Sieve",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "sort-1": {
+        "id": "sort-1",
+        "name": "Sort",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "spot-1": {
+        "id": "spot-1",
+        "name": "Spot",
+        "type": "extraction",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "tone-1": {
+        "id": "tone-1",
+        "name": "Tone",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "topic-1": {
+        "id": "topic-1",
+        "name": "Topic",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "uhm-1": {
+        "id": "uhm-1",
+        "name": "Uhm",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "warden-1": {
+        "id": "warden-1",
+        "name": "Warden",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "who-1": {
+        "id": "who-1",
+        "name": "Who",
+        "type": "decision",
+        "modalities": {
+          "input": [
+            "audio"
           ],
           "output": [
             "text"
@@ -215570,9 +216616,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.073,
-          "output": 0.107,
-          "cache_read": 0.065
+          "input": 0.085,
+          "output": 0.125,
+          "cache_read": 0.0765
         },
         "tool_call": true,
         "reasoning": true,
@@ -215617,9 +216663,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.1,
-          "output": 0.89,
-          "cache_read": 0.035
+          "input": 0.111,
+          "output": 0.835,
+          "cache_read": 0.1
         },
         "tool_call": true,
         "reasoning": true,
@@ -215803,9 +216849,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.14,
+          "input": 0.35,
           "output": 0.28,
-          "cache_read": 0.0028
+          "cache_read": 0.06
         },
         "tool_call": true,
         "reasoning": true,
@@ -215938,13 +216984,13 @@
         "id": "deepseek-ai/DeepSeek-V3.2",
         "name": "DeepSeek-V3.2",
         "limit": {
-          "context": 163840,
+          "context": 131072,
           "output": 65536
         },
         "cost": {
-          "input": 0.26,
-          "output": 0.38,
-          "cache_read": 0.13
+          "input": 0.63,
+          "output": 1.12,
+          "cache_read": 0.07
         },
         "tool_call": true,
         "reasoning": true,
@@ -216267,9 +217313,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.08,
-          "output": 0.22,
-          "cache_read": 0.045
+          "input": 0.05625,
+          "output": 0.16875,
+          "cache_read": 0.028125
         },
         "tool_call": true,
         "reasoning": true,
@@ -216291,9 +217337,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.34,
-          "output": 0.1,
-          "cache_read": 0.1
+          "input": 0.108,
+          "output": 0.324,
+          "cache_read": 0.09
         },
         "tool_call": true,
         "reasoning": true,
@@ -217627,6 +218673,32 @@
       "huru/chat-1": {
         "id": "huru/chat-1",
         "name": "huru/chat-1"
+      }
+    }
+  },
+  "hypatos": {
+    "id": "hypatos",
+    "name": "Hypatos",
+    "api": "https://api.cloud.hypatos.ai/v2",
+    "api_key_url": "https://www.hypatos.ai/faq",
+    "doc": "https://www.hypatos.ai/faq",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "documents/process-file": {
+        "id": "documents/process-file",
+        "name": "Hypatos Document Processing (POST /documents/process-file)",
+        "type": "extraction",
+        "modalities": {
+          "input": [
+            "pdf",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       }
     }
   },
@@ -231318,6 +232390,33 @@
       }
     }
   },
+  "instabase": {
+    "id": "instabase",
+    "name": "Instabase AI Hub",
+    "api": "https://aihub.instabase.com/api",
+    "api_key_url": "https://docs.instabase.com/api-sdk/using-api-sdk",
+    "doc": "https://docs.instabase.com/api-sdk/using-api-sdk",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "v2/apps/runs": {
+        "id": "v2/apps/runs",
+        "name": "Instabase AI Hub App Run (document understanding apps)",
+        "type": "extraction",
+        "modalities": {
+          "input": [
+            "pdf",
+            "image",
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "instanttranscriber": {
     "id": "instanttranscriber",
     "name": "InstantTranscriber",
@@ -239831,12 +240930,12 @@
         "id": "deepseek/deepseek-chat",
         "name": "DeepSeek Chat",
         "limit": {
-          "context": 128000,
-          "output": 16000
+          "context": 163840,
+          "output": 16384
         },
         "cost": {
-          "input": 0.2574,
-          "output": 1.0287
+          "input": 0.32,
+          "output": 0.89
         },
         "tool_call": true,
         "reasoning": false,
@@ -240317,12 +241416,12 @@
         "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
         "limit": {
           "context": 1048576,
-          "output": 384000
+          "output": 393216
         },
         "cost": {
-          "input": 0.6,
-          "output": 1.45,
-          "cache_read": 0.01
+          "input": 0.55,
+          "output": 1.4,
+          "cache_read": 0.077
         },
         "tool_call": true,
         "reasoning": true,
@@ -241351,11 +242450,12 @@
         "name": "Gemma 3 27B IT",
         "limit": {
           "context": 131072,
-          "output": 16384
+          "output": 131072
         },
         "cost": {
           "input": 0.08,
-          "output": 0.16
+          "output": 0.45,
+          "cache_read": 0.04
         },
         "tool_call": true,
         "reasoning": false,
@@ -241422,12 +242522,12 @@
         "name": "Google: Gemma 4 26B A4B  (TEE)",
         "limit": {
           "context": 262144,
-          "output": 65536
+          "output": 32768
         },
         "cost": {
-          "input": 0.04,
-          "output": 0.146,
-          "cache_read": 0.0108
+          "input": 0.032,
+          "output": 0.117,
+          "cache_read": 0.00864
         },
         "tool_call": true,
         "reasoning": true,
@@ -241470,13 +242570,13 @@
         "id": "google/gemma-4-31b-it:tee",
         "name": "Google: Gemma 4 31B (TEE)",
         "limit": {
-          "context": 131072,
-          "output": 65536
+          "context": 262144,
+          "output": 32768
         },
         "cost": {
-          "input": 0.12,
-          "output": 0.37,
-          "cache_read": 0.0708
+          "input": 0.096,
+          "output": 0.296,
+          "cache_read": 0.05664
         },
         "tool_call": true,
         "reasoning": true,
@@ -242099,6 +243199,28 @@
           "input": 0.08,
           "output": 0.2,
           "cache_read": 0.02
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "liquid/lfm-3-1.7b:free": {
+        "id": "liquid/lfm-3-1.7b:free",
+        "name": "LiquidAI: LFM3-1.7B (free)",
+        "limit": {
+          "context": 262144,
+          "output": 8192
+        },
+        "cost": {
+          "input": 0,
+          "output": 0
         },
         "tool_call": true,
         "reasoning": true,
@@ -243370,8 +244492,8 @@
         "id": "moonshotai/kimi-k3.1-pro",
         "name": "MoonshotAI: Kimi K3.1 Pro",
         "limit": {
-          "context": 770000,
-          "output": 770000
+          "context": 1048576,
+          "output": 1048576
         },
         "cost": {
           "input": 2,
@@ -243411,6 +244533,31 @@
           "input": [
             "text",
             "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "moonshotai/kimi-k3:tee": {
+        "id": "moonshotai/kimi-k3:tee",
+        "name": "MoonshotAI: Kimi K3 (TEE)",
+        "limit": {
+          "context": 1048576,
+          "output": 65535
+        },
+        "cost": {
+          "input": 1.85,
+          "output": 9.5,
+          "cache_read": 0.140045
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
           ],
           "output": [
             "text"
@@ -246888,9 +248035,9 @@
           "output": 40960
         },
         "cost": {
-          "input": 0.051,
-          "output": 0.075,
-          "cache_read": 0.046
+          "input": 0.06,
+          "output": 0.088,
+          "cache_read": 0.054
         },
         "status": "deprecated",
         "tool_call": true,
@@ -247091,7 +248238,7 @@
         "cost": {
           "input": 0.375,
           "output": 2.25,
-          "cache_read": 0.108
+          "cache_read": 0.1
         },
         "tool_call": true,
         "reasoning": true,
@@ -247261,7 +248408,7 @@
         "name": "Qwen3.8 27B",
         "limit": {
           "context": 262144,
-          "output": 65536
+          "output": 131072
         },
         "cost": {
           "input": 0.5,
@@ -247439,14 +248586,13 @@
         "id": "qwen/qwen4-35b-a3b",
         "name": "Qwen: Qwen4 35B A3B",
         "limit": {
-          "context": 1048576,
+          "context": 500000,
           "output": 65536
         },
         "cost": {
           "input": 0.06,
           "output": 0.36,
-          "cache_read": 0.003,
-          "cache_write": 0.075
+          "cache_read": 0.003
         },
         "tool_call": true,
         "reasoning": true,
@@ -247465,13 +248611,13 @@
         "id": "qwen/qwen4-35b-a3b:tee",
         "name": "Qwen: Qwen4 35B A3B (TEE)",
         "limit": {
-          "context": 1048576,
-          "output": 65536
+          "context": 262144,
+          "output": 262144
         },
         "cost": {
-          "input": 0.036,
-          "output": 0.22,
-          "cache_read": 0.0018
+          "input": 0.029,
+          "output": 0.175,
+          "cache_read": 0.00145
         },
         "tool_call": true,
         "reasoning": true,
@@ -247934,6 +249080,28 @@
         "name": "ScaleDown: Toolcall",
         "limit": {
           "context": 1000000
+        },
+        "cost": {
+          "input": 0,
+          "output": 0
+        },
+        "tool_call": true,
+        "reasoning": false,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "scaledown/toolcall-fast:free": {
+        "id": "scaledown/toolcall-fast:free",
+        "name": "ScaleDown: Toolcall Fast (free)",
+        "limit": {
+          "context": 100000,
+          "output": 90000
         },
         "cost": {
           "input": 0,
@@ -249642,12 +250810,12 @@
         "name": "DeepSeek: DeepSeek Flash Latest (TEE)",
         "limit": {
           "context": 1048576,
-          "output": 943718
+          "output": 393216
         },
         "cost": {
-          "input": 0.6,
-          "output": 1.45,
-          "cache_read": 0.01
+          "input": 0.55,
+          "output": 1.4,
+          "cache_read": 0.077
         },
         "tool_call": true,
         "reasoning": true,
@@ -249791,34 +250959,6 @@
           ]
         }
       },
-      "~google/gemini-hydrogen-latest": {
-        "id": "~google/gemini-hydrogen-latest",
-        "name": "Google: Gemini Hydrogen Latest",
-        "limit": {
-          "context": 1048576,
-          "output": 65536
-        },
-        "cost": {
-          "input": 1.5,
-          "output": 7.5,
-          "reasoning": 7.5,
-          "cache_read": 0.075
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "audio",
-            "pdf",
-            "image",
-            "text",
-            "video"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
       "~google/gemini-neon-latest": {
         "id": "~google/gemini-neon-latest",
         "name": "Google: Gemini Neon Latest",
@@ -249901,12 +251041,37 @@
           ]
         }
       },
+      "~moonshotai/kimi-latest:tee": {
+        "id": "~moonshotai/kimi-latest:tee",
+        "name": "MoonshotAI: Kimi Latest (TEE)",
+        "limit": {
+          "context": 1048576,
+          "output": 65535
+        },
+        "cost": {
+          "input": 1.85,
+          "output": 9.5,
+          "cache_read": 0.140045
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "~moonshotai/kimi-pro-latest": {
         "id": "~moonshotai/kimi-pro-latest",
         "name": "MoonshotAI: Kimi Pro Latest",
         "limit": {
-          "context": 770000,
-          "output": 693000
+          "context": 1048576,
+          "output": 943718
         },
         "cost": {
           "input": 2,
@@ -263568,6 +264733,33 @@
           ]
         }
       },
+      "gemini-helium": {
+        "id": "gemini-helium",
+        "name": "Gemini Helium",
+        "limit": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "cost": {
+          "input": 1.5,
+          "output": 7.5,
+          "cache_read": 0.075
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "gemini-pro-latest": {
         "id": "gemini-pro-latest",
         "name": "Gemini Pro Latest",
@@ -274438,6 +275630,33 @@
           "input": 3,
           "output": 15,
           "cache_read": 0.15
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "google-ai-studio/gemini-helium": {
+        "id": "google-ai-studio/gemini-helium",
+        "name": "Gemini Helium (Google AI Studio)",
+        "limit": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "cost": {
+          "input": 1.5,
+          "output": 7.5,
+          "cache_read": 0.075
         },
         "tool_call": true,
         "reasoning": true,
@@ -285960,6 +287179,44 @@
       "gpt-oss-120b": {
         "id": "gpt-oss-120b",
         "name": "gpt-oss-120b"
+      }
+    }
+  },
+  "maraba": {
+    "id": "maraba",
+    "name": "Maraba (Orinode)",
+    "api": "https://api.maraba.ai/api/developer/v1",
+    "api_key_url": "https://www.maraba.ai/developer/",
+    "doc": "https://www.maraba.ai/developer/",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "stt": {
+        "id": "stt",
+        "name": "Maraba STT (endpoint service, Nigerian English/Hausa/Igbo/Yoruba)",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "tts": {
+        "id": "tts",
+        "name": "Maraba TTS (endpoint service)",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
       }
     }
   },
@@ -301716,6 +302973,33 @@
           ]
         }
       },
+      "google/gemini-helium": {
+        "id": "google/gemini-helium",
+        "name": "Gemini Helium",
+        "limit": {
+          "context": 1048576,
+          "output": 65536
+        },
+        "cost": {
+          "input": 1.5,
+          "output": 7.5,
+          "cache_read": 0.075
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video",
+            "audio",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "google/gemma-3-12b-it": {
         "id": "google/gemma-3-12b-it",
         "name": "Gemma 3 12B",
@@ -314187,6 +315471,48 @@
           ],
           "output": [
             "video"
+          ]
+        }
+      }
+    }
+  },
+  "monkeytech": {
+    "id": "monkeytech",
+    "name": "MonkeyTech API",
+    "api": "https://api.monkeytech.vn/v1",
+    "api_key_url": "https://api.monkeytech.vn/en/docs",
+    "doc": "https://api.monkeytech.vn/en/docs",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "gpt-5.6-sol": {
+        "id": "gpt-5.6-sol",
+        "name": "GPT-5.6 Sol",
+        "limit": {
+          "context": 1050000
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen3.8-max": {
+        "id": "qwen3.8-max",
+        "name": "Qwen3.8 Max",
+        "limit": {
+          "context": 1000000
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
           ]
         }
       }
@@ -327751,30 +329077,6 @@
           ]
         }
       },
-      "TEE/deepseek-v4.1-flash-1017-uncensored": {
-        "id": "TEE/deepseek-v4.1-flash-1017-uncensored",
-        "name": "DeepSeek V4.1 Flash 1017 Uncensored TEE",
-        "limit": {
-          "context": 1048576,
-          "input": 1048576,
-          "output": 65536
-        },
-        "cost": {
-          "input": 0.35,
-          "output": 1.4,
-          "cache_read": 0.049
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
       "TEE/deepseek-v4.1-flash-1214": {
         "id": "TEE/deepseek-v4.1-flash-1214",
         "name": "DeepSeek V4.1 Flash 1214 TEE",
@@ -327787,6 +329089,31 @@
           "input": 0.35,
           "output": 1.4,
           "cache_read": 0.049
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "TEE/deepseek-v4.1-flash-1214-uncensored": {
+        "id": "TEE/deepseek-v4.1-flash-1214-uncensored",
+        "name": "DeepSeek V4.1 Flash 1214 Uncensored TEE",
+        "limit": {
+          "context": 1048576,
+          "input": 1048576,
+          "output": 393216
+        },
+        "cost": {
+          "input": 0.55,
+          "output": 1.4,
+          "cache_read": 0.077
         },
         "tool_call": true,
         "reasoning": true,
@@ -332602,9 +333929,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.075,
-          "output": 0.225,
-          "cache_read": 0.0375
+          "input": 0.05625,
+          "output": 0.16875,
+          "cache_read": 0.028125
         },
         "tool_call": true,
         "reasoning": true,
@@ -334584,6 +335911,31 @@
         "modalities": {
           "input": [
             "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "mistralai/mistral-5-nano": {
+        "id": "mistralai/mistral-5-nano",
+        "name": "Mistral 5 Nano",
+        "limit": {
+          "context": 1048576,
+          "input": 1048576,
+          "output": 262144
+        },
+        "cost": {
+          "input": 0.105,
+          "output": 0.3,
+          "cache_read": 0.0125
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image"
           ],
           "output": [
             "text"
@@ -340050,14 +341402,14 @@
         "id": "thinkingmachines/inkling",
         "name": "Inkling",
         "limit": {
-          "context": 1040000,
-          "input": 1040000,
+          "context": 1048000,
+          "input": 1048000,
           "output": 32768
         },
         "cost": {
-          "input": 1,
-          "output": 4.05,
-          "cache_read": 0.17
+          "input": 1.35,
+          "output": 5.5,
+          "cache_read": 0.3
         },
         "tool_call": true,
         "reasoning": false,
@@ -340126,14 +341478,14 @@
         "id": "thinkingmachines/inkling:thinking",
         "name": "Inkling Thinking",
         "limit": {
-          "context": 1040000,
-          "input": 1040000,
+          "context": 1048000,
+          "input": 1048000,
           "output": 32768
         },
         "cost": {
-          "input": 1,
-          "output": 4.05,
-          "cache_read": 0.17
+          "input": 1.35,
+          "output": 5.5,
+          "cache_read": 0.3
         },
         "tool_call": true,
         "reasoning": true,
@@ -367493,9 +368845,9 @@
           "output": 500000
         },
         "cost": {
-          "input": 2.34,
-          "output": 7.02,
-          "cache_read": 0.585
+          "input": 2.6,
+          "output": 7.8,
+          "cache_read": 0.65
         },
         "tool_call": true,
         "reasoning": true,
@@ -367540,8 +368892,8 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.082875,
-          "output": 0.3055
+          "input": 0.0845,
+          "output": 0.312
         },
         "tool_call": true,
         "reasoning": true,
@@ -374757,6 +376109,32 @@
           "input": [
             "image",
             "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "ocrolus": {
+    "id": "ocrolus",
+    "name": "Ocrolus",
+    "api": "https://api.ocrolus.com",
+    "api_key_url": "https://docs.ocrolus.com/docs/book-upgrade",
+    "doc": "https://docs.ocrolus.com/docs/book-upgrade",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "v1/book/add": {
+        "id": "v1/book/add",
+        "name": "Ocrolus Book Document Capture (POST /v1/book/add)",
+        "type": "extraction",
+        "modalities": {
+          "input": [
+            "pdf",
+            "image"
           ],
           "output": [
             "text"
@@ -392449,6 +393827,28 @@
           ]
         }
       },
+      "celeris/celeris-1.1-decision": {
+        "id": "celeris/celeris-1.1-decision",
+        "name": "Celeris 1.1 Decision",
+        "limit": {
+          "context": 131072
+        },
+        "cost": {
+          "input": 0.004,
+          "output": 0
+        },
+        "type": "decision",
+        "tool_call": false,
+        "reasoning": false,
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "cloudflare/clairic": {
         "id": "cloudflare/clairic",
         "name": "Clairic",
@@ -392705,11 +394105,11 @@
         "name": "DeepSeek Chat",
         "limit": {
           "context": 163840,
-          "output": 16000
+          "output": 16384
         },
         "cost": {
-          "input": 0.2574,
-          "output": 1.0287
+          "input": 0.32,
+          "output": 0.89
         },
         "tool_call": true,
         "reasoning": false,
@@ -393054,8 +394454,8 @@
         },
         "cost": {
           "input": 0.034,
-          "output": 0.55,
-          "cache_read": 0.0135
+          "output": 0.6,
+          "cache_read": 0.0165
         },
         "tool_call": true,
         "reasoning": true,
@@ -393096,12 +394496,12 @@
         "name": "DeepSeek V4.1 Flash 1214 (TEE)",
         "limit": {
           "context": 1048576,
-          "output": 384000
+          "output": 393216
         },
         "cost": {
-          "input": 0.6,
-          "output": 1.45,
-          "cache_read": 0.01
+          "input": 0.55,
+          "output": 1.4,
+          "cache_read": 0.077
         },
         "tool_call": true,
         "reasoning": true,
@@ -394121,11 +395521,12 @@
         "name": "Gemma 3 27B IT",
         "limit": {
           "context": 131072,
-          "output": 16384
+          "output": 131072
         },
         "cost": {
           "input": 0.08,
-          "output": 0.16
+          "output": 0.45,
+          "cache_read": 0.04
         },
         "tool_call": true,
         "reasoning": false,
@@ -394170,9 +395571,9 @@
           "output": 32768
         },
         "cost": {
-          "input": 0.032878,
-          "output": 0.120553,
-          "cache_read": 0.009225
+          "input": 0.05625,
+          "output": 0.16875,
+          "cache_read": 0.028125
         },
         "tool_call": true,
         "reasoning": true,
@@ -394216,12 +395617,12 @@
         "name": "Gemma 4 26B A4B  (TEE)",
         "limit": {
           "context": 262144,
-          "output": 65536
+          "output": 32768
         },
         "cost": {
-          "input": 0.04,
-          "output": 0.146,
-          "cache_read": 0.0108
+          "input": 0.032,
+          "output": 0.117,
+          "cache_read": 0.00864
         },
         "tool_call": true,
         "reasoning": true,
@@ -394288,13 +395689,13 @@
         "id": "google/gemma-4-31b-it:tee",
         "name": "Gemma 4 31B (TEE)",
         "limit": {
-          "context": 131072,
-          "output": 65536
+          "context": 262144,
+          "output": 32768
         },
         "cost": {
-          "input": 0.12,
-          "output": 0.37,
-          "cache_read": 0.0708
+          "input": 0.096,
+          "output": 0.296,
+          "cache_read": 0.05664
         },
         "tool_call": true,
         "reasoning": true,
@@ -394775,7 +396176,7 @@
       },
       "levanto/sage2": {
         "id": "levanto/sage2",
-        "name": "Sage 2",
+        "name": "Sage2",
         "limit": {
           "context": 32768
         },
@@ -396041,12 +397442,37 @@
         "name": "Kimi K3.1 Pro",
         "limit": {
           "context": 1048576,
-          "output": 770000
+          "output": 1048576
         },
         "cost": {
-          "input": 0.207,
-          "output": 8.1,
-          "cache_read": 0.155
+          "input": 1.35,
+          "output": 6.75,
+          "cache_read": 0.135
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "moonshotai/kimi-k3:tee": {
+        "id": "moonshotai/kimi-k3:tee",
+        "name": "Kimi K3 (TEE)",
+        "limit": {
+          "context": 1048576,
+          "output": 65535
+        },
+        "cost": {
+          "input": 1.85,
+          "output": 9.5,
+          "cache_read": 0.140045
         },
         "tool_call": true,
         "reasoning": true,
@@ -399468,9 +400894,9 @@
           "output": 40960
         },
         "cost": {
-          "input": 0.051,
-          "output": 0.075,
-          "cache_read": 0.046
+          "input": 0.085,
+          "output": 0.125,
+          "cache_read": 0.0765
         },
         "status": "deprecated",
         "tool_call": true,
@@ -399647,9 +401073,9 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.12,
-          "output": 0.9,
-          "cache_read": 0.108
+          "input": 0.117,
+          "output": 0.878,
+          "cache_read": 0.105
         },
         "tool_call": true,
         "reasoning": true,
@@ -399890,12 +401316,12 @@
         "name": "Qwen3.8 27B",
         "limit": {
           "context": 1024000,
-          "output": 65536
+          "output": 131072
         },
         "cost": {
-          "input": 0.04,
-          "output": 1.35,
-          "cache_read": 0.018
+          "input": 0.06,
+          "output": 1.96,
+          "cache_read": 0.059
         },
         "tool_call": true,
         "reasoning": true,
@@ -400046,9 +401472,8 @@
           "output": 65536
         },
         "cost": {
-          "input": 0.06,
-          "output": 0.36,
-          "cache_read": 0.003
+          "input": 0.02,
+          "output": 0.15
         },
         "tool_call": true,
         "reasoning": true,
@@ -400068,12 +401493,12 @@
         "name": "Qwen4 35B A3B (TEE)",
         "limit": {
           "context": 1048576,
-          "output": 65536
+          "output": 262144
         },
         "cost": {
-          "input": 0.036,
-          "output": 0.22,
-          "cache_read": 0.0018
+          "input": 0.029,
+          "output": 0.175,
+          "cache_read": 0.00145
         },
         "tool_call": true,
         "reasoning": true,
@@ -402233,8 +403658,8 @@
         },
         "cost": {
           "input": 0.034,
-          "output": 0.55,
-          "cache_read": 0.0135
+          "output": 0.6,
+          "cache_read": 0.0165
         },
         "tool_call": true,
         "reasoning": true,
@@ -402253,12 +403678,12 @@
         "name": "DeepSeek Flash Latest (TEE)",
         "limit": {
           "context": 1048576,
-          "output": 943718
+          "output": 393216
         },
         "cost": {
-          "input": 0.6,
-          "output": 1.45,
-          "cache_read": 0.01
+          "input": 0.55,
+          "output": 1.4,
+          "cache_read": 0.077
         },
         "tool_call": true,
         "reasoning": true,
@@ -402431,35 +403856,6 @@
           ]
         }
       },
-      "~google/gemini-hydrogen-latest": {
-        "id": "~google/gemini-hydrogen-latest",
-        "name": "Gemini Hydrogen Latest",
-        "limit": {
-          "context": 1048576,
-          "output": 65536
-        },
-        "cost": {
-          "input": 1.5,
-          "output": 7.5,
-          "reasoning": 7.5,
-          "cache_read": 0.075,
-          "input_audio": 1.5
-        },
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "audio",
-            "pdf",
-            "image",
-            "text",
-            "video"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
       "~google/gemini-neon-latest": {
         "id": "~google/gemini-neon-latest",
         "name": "Gemini Neon Latest",
@@ -402589,17 +403985,42 @@
           ]
         }
       },
+      "~moonshotai/kimi-latest:tee": {
+        "id": "~moonshotai/kimi-latest:tee",
+        "name": "Kimi Latest (TEE)",
+        "limit": {
+          "context": 1048576,
+          "output": 65535
+        },
+        "cost": {
+          "input": 1.85,
+          "output": 9.5,
+          "cache_read": 0.140045
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "~moonshotai/kimi-pro-latest": {
         "id": "~moonshotai/kimi-pro-latest",
         "name": "Kimi Pro Latest",
         "limit": {
           "context": 1048576,
-          "output": 693000
+          "output": 943718
         },
         "cost": {
-          "input": 0.207,
-          "output": 8.1,
-          "cache_read": 0.155
+          "input": 1.35,
+          "output": 6.75,
+          "cache_read": 0.135
         },
         "tool_call": true,
         "reasoning": true,
@@ -420033,9 +421454,9 @@
           "output": 393216
         },
         "cost": {
-          "input": 0.75,
-          "output": 1.6,
-          "cache_read": 0.15
+          "input": 0.3,
+          "output": 1.2,
+          "cache_read": 0.006
         },
         "tool_call": true,
         "reasoning": true,
@@ -420358,8 +421779,8 @@
         "id": "qwen/qwen3-vl-30b-a3b-instruct",
         "name": "Qwen3 VL 30B A3B Instruct",
         "limit": {
-          "context": 128000,
-          "output": 32768
+          "context": 16384,
+          "output": 16384
         },
         "cost": {
           "input": 0.2,
@@ -426506,6 +427927,63 @@
       "gpt-5.5": {
         "id": "gpt-5.5",
         "name": "gpt-5.5"
+      }
+    }
+  },
+  "plivo": {
+    "id": "plivo",
+    "name": "Plivo",
+    "api": "https://api.plivo.com/v1",
+    "api_key_url": "https://docs.plivo.com/docs/aiagent/getstarted/overview",
+    "doc": "https://docs.plivo.com/docs/aiagent/getstarted/overview",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "AgentFlow": {
+        "id": "AgentFlow",
+        "name": "Plivo Voice AI Agent (AgentFlow)",
+        "free": true,
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "audio",
+            "text"
+          ],
+          "output": [
+            "audio",
+            "text"
+          ]
+        }
+      },
+      "koyal": {
+        "id": "koyal",
+        "name": "Koyal Text to Speech",
+        "free": true,
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "mayna": {
+        "id": "mayna",
+        "name": "Mayna Speech to Text",
+        "free": true,
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       }
     }
   },
@@ -457804,6 +459282,35 @@
       }
     }
   },
+  "rossum": {
+    "id": "rossum",
+    "name": "Rossum",
+    "api": "https://api.elis.rossum.ai/v1",
+    "api_key_url": "https://elis.rossum.ai/api/docs/openapi/",
+    "doc": "https://elis.rossum.ai/api/docs/openapi/",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "annotations": {
+        "id": "annotations",
+        "name": "Rossum Aurora Document Extraction (annotations)",
+        "free": true,
+        "type": "extraction",
+        "modalities": {
+          "input": [
+            "pdf",
+            "image",
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "rota-nacional": {
     "id": "rota-nacional",
     "name": "Rota Nacional",
@@ -471813,9 +473320,9 @@
           "output": 384000
         },
         "cost": {
-          "input": 0.1986561,
-          "output": 0.7946244,
-          "cache_read": 0.003973122
+          "input": 0.24411,
+          "output": 0.97644,
+          "cache_read": 0.0048822
         },
         "tool_call": true,
         "reasoning": true,
@@ -472445,9 +473952,9 @@
           "output": 131072
         },
         "cost": {
-          "input": 0.149865,
-          "output": 0.49955,
-          "cache_read": 0.029973
+          "input": 0.15,
+          "output": 0.5,
+          "cache_read": 0.03
         },
         "tool_call": true,
         "reasoning": true,
@@ -518608,6 +520115,46 @@
       }
     }
   },
+  "synthflow": {
+    "id": "synthflow",
+    "name": "Synthflow",
+    "api": "https://api.synthflow.ai/v2",
+    "api_key_url": "https://docs.synthflow.ai/getting-started-with-your-api",
+    "doc": "https://docs.synthflow.ai/getting-started-with-your-api",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "assistants": {
+        "id": "assistants",
+        "name": "Synthflow Voice Agent (assistants)",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "audio",
+            "text"
+          ],
+          "output": [
+            "audio",
+            "text"
+          ]
+        }
+      },
+      "synthflow-stt": {
+        "id": "synthflow-stt",
+        "name": "Synthflow STT",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "synthorai": {
     "id": "synthorai",
     "name": "Synthorai",
@@ -528487,30 +530034,6 @@
           ]
         }
       },
-      "reflection/Beam-1.0-501B-A23B": {
-        "id": "reflection/Beam-1.0-501B-A23B",
-        "name": "Beam 1.0 501B A23B",
-        "limit": {
-          "context": 1048576,
-          "output": 131072
-        },
-        "cost": {
-          "input": 0.4,
-          "output": 1.2,
-          "cache_read": 0.04
-        },
-        "status": "deprecated",
-        "tool_call": true,
-        "reasoning": true,
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
       "ricursive-ai/Ripple-65B-Preview": {
         "id": "ricursive-ai/Ripple-65B-Preview",
         "name": "Ripple 65B Preview",
@@ -536251,6 +537774,42 @@
       }
     }
   },
+  "top-billing": {
+    "id": "top-billing",
+    "name": "Top Billing",
+    "api": "https://api.topbilling.in/v1",
+    "api_key_url": "https://topbilling.in/",
+    "doc": "https://topbilling.in/",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "tb-gpt-6-astra": {
+        "id": "tb-gpt-6-astra",
+        "name": "TB GPT-6 Astra",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "tb-qwen-3-8-flash": {
+        "id": "tb-qwen-3-8-flash",
+        "name": "TB Qwen 3.8 Flash",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "topaz-labs-api": {
     "id": "topaz-labs-api",
     "name": "Topaz Labs API",
@@ -539122,6 +540681,31 @@
       "qwen/qwen3.8-max": {
         "id": "qwen/qwen3.8-max",
         "name": "qwen/qwen3.8-max"
+      }
+    }
+  },
+  "twilio": {
+    "id": "twilio",
+    "name": "Twilio ConversationRelay",
+    "api": "https://api.twilio.com/2010-04-01",
+    "api_key_url": "https://twilio.com/docs/voice/api",
+    "doc": "https://twilio.com/docs/voice/api",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "ConversationRelay": {
+        "id": "ConversationRelay",
+        "name": "Twilio ConversationRelay (real-time STT/TTS voice agent relay)",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
       }
     }
   },
@@ -547314,6 +548898,32 @@
           ]
         }
       },
+      "gemini-helium": {
+        "id": "gemini-helium",
+        "name": "Gemini Helium",
+        "limit": {
+          "context": 1000000,
+          "output": 65536
+        },
+        "cost": {
+          "input": 1.875,
+          "output": 9.375,
+          "cache_read": 0.09375
+        },
+        "tool_call": true,
+        "reasoning": true,
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "audio",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "glm-5-3-flash-uncensored": {
         "id": "glm-5-3-flash-uncensored",
         "name": "GLM 5.3 Flash Uncensored",
@@ -550671,14 +552281,13 @@
         "id": "alibaba/qwen4-35b-a3b",
         "name": "Qwen 4 35B A3B",
         "limit": {
-          "context": 1000000,
+          "context": 1048576,
           "output": 262144
         },
         "cost": {
           "input": 0.06,
           "output": 0.36,
-          "cache_read": 0.003,
-          "cache_write": 0.075
+          "cache_read": 0.003
         },
         "tool_call": true,
         "reasoning": true,
@@ -563272,6 +564881,35 @@
           ],
           "output": [
             "audio"
+          ]
+        }
+      }
+    }
+  },
+  "voiceflow": {
+    "id": "voiceflow",
+    "name": "Voiceflow",
+    "api": "https://realtime-api.voiceflow.com/v1/stable",
+    "api_key_url": "https://www.voiceflow.com/docs/api-reference/resources/conversation-state",
+    "doc": "https://www.voiceflow.com/docs/api-reference/resources/conversation-state",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "conversation-state": {
+        "id": "conversation-state",
+        "name": "Voiceflow Agent Runtime (conversation-state)",
+        "free": true,
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "audio",
+            "text"
+          ],
+          "output": [
+            "audio",
+            "text"
           ]
         }
       }

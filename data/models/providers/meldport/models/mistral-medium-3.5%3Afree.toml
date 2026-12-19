@@ -1,0 +1,19 @@
+schema = 2
+name = "Mistral Medium 3.5 Free"
+type = "chat"
+
+[limit]
+context = 262144
+
+[cost.text.input]
+price = 0
+
+[cost.text.output]
+price = 0
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[capabilities.tools]
+supported = true

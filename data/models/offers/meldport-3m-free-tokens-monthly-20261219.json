@@ -1,0 +1,47 @@
+{
+  "id": "meldport-3m-free-tokens-monthly-20261219",
+  "title": "Meldport 每月 300 万免费 tokens（:free 模型共享池，邮箱验证）",
+  "platform": "Meldport",
+  "provider_id": "meldport",
+  "model_ids": [
+    "gpt-5.6-luna:free",
+    "gpt-6-luna:free",
+    "mistral-medium-3.5:free"
+  ],
+  "summary": "据 Meldport 官网 free-models 页与 API 文档 2026-12-19 核实：eligible 账号每月 3,000,000 免费 tokens，输入输出同池、跨全部 eligible :free 模型与 API Key 共享，UTC 每月 1 日 00:00 重置、不结转。需注册并验证邮箱，无需手机验证；官方未要求先充值即可用免费额度。当前 published free 模型：gpt-5.6-luna:free（上下文 1,050,000）、gpt-6-luna:free（272,000）、mistral-medium-3.5:free（262,144）。Base URL https://api.meldport.com/v1。免费池不足时默认停止；仅当账号与 Key 双双开启 wallet fallback 才按付费价扣钱包。无公布截止日。",
+  "free_terms": "3,000,000 free tokens/month per eligible account, shared pool across :free models, resets 00:00 UTC on the 1st, no rollover; email verification, no phone verification; wallet fallback only if explicitly enabled.",
+  "url": "https://meldport.com/free-models",
+  "collected_at": "2026-12-19T18:59:00Z",
+  "deadline": null,
+  "expired": false,
+  "claim_guide": [
+    {
+      "step": "打开官网",
+      "detail": "确认仍写每月 3,000,000 免费 tokens。",
+      "url": "https://meldport.com/free-models"
+    },
+    {
+      "step": "注册并验证邮箱",
+      "detail": "创建账号、验证邮箱后在控制台创建 API Key。不要开启 wallet fallback，除非接受付费扣款。"
+    },
+    {
+      "step": "配置接口",
+      "detail": "Base URL https://api.meldport.com/v1，模型名用带 :free 后缀的精确 ID。"
+    }
+  ],
+  "product": "Meldport API",
+  "model": "gpt-5.6-luna:free、gpt-6-luna:free、mistral-medium-3.5:free",
+  "type": "每月免费额度",
+  "category": "providers",
+  "section": "provider",
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "scenes": [
+    "api",
+    "chat",
+    "coding"
+  ],
+  "source": "2026-12-19 核实官网 https://meldport.com/free-models 与 https://meldport.com/docs。"
+}

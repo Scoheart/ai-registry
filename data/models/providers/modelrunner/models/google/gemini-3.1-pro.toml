@@ -1,0 +1,13 @@
+schema = 2
+name = "Gemini 3.1 Pro (ModelRunner)"
+type = "chat"
+
+[cost.text.input]
+price = 1
+
+[cost.text.output]
+price = 6
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

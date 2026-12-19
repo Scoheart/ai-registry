@@ -33825,6 +33825,46 @@
       }
     }
   },
+  "aiode": {
+    "id": "aiode",
+    "name": "Aiode Open Platform",
+    "api": "https://build-api.aiode.com",
+    "api_key_url": "https://build.aiode.com/app/documentation/agents-quickstart",
+    "doc": "https://build.aiode.com/app/documentation/agents-quickstart",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "music.generate.stem": {
+        "id": "music.generate.stem",
+        "name": "Aiode Stem Generation",
+        "type": "music",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "music.separate.stems": {
+        "id": "music.separate.stems",
+        "name": "Aiode Stem Separator",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "audio",
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      }
+    }
+  },
   "aiola": {
     "id": "aiola",
     "name": "aiOla",
@@ -50639,6 +50679,84 @@
         "modalities": {
           "input": [
             "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "amazon-textract": {
+    "id": "amazon-textract",
+    "name": "Amazon Textract",
+    "api": null,
+    "api_key_url": "https://docs.aws.amazon.com/boto3/latest/reference/services/textract.html",
+    "doc": "https://docs.aws.amazon.com/boto3/latest/reference/services/textract.html",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "AnalyzeDocument": {
+        "id": "AnalyzeDocument",
+        "name": "Analyze Document",
+        "type": "extraction",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "AnalyzeExpense": {
+        "id": "AnalyzeExpense",
+        "name": "Analyze Expense",
+        "type": "extraction",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "AnalyzeID": {
+        "id": "AnalyzeID",
+        "name": "Analyze ID",
+        "type": "extraction",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "AnalyzeLending": {
+        "id": "AnalyzeLending",
+        "name": "Analyze Lending",
+        "type": "extraction",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "DetectDocumentText": {
+        "id": "DetectDocumentText",
+        "name": "Detect Document Text",
+        "type": "ocr",
+        "modalities": {
+          "input": [
+            "image"
           ],
           "output": [
             "text"
@@ -67897,6 +68015,31 @@
       }
     }
   },
+  "askcodi": {
+    "id": "askcodi",
+    "name": "AskCodi",
+    "api": "https://api.askcodi.com/v1",
+    "api_key_url": "https://www.askcodi.com/gateway",
+    "doc": "https://www.askcodi.com/gateway",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "anthropic/claude-sonnet-5.5": {
+        "id": "anthropic/claude-sonnet-5.5",
+        "name": "Claude Sonnet 5.5",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "asklinus": {
     "id": "asklinus",
     "name": "AskLinus",
@@ -74218,6 +74361,45 @@
       }
     }
   },
+  "azure-ai-content-safety": {
+    "id": "azure-ai-content-safety",
+    "name": "Azure AI Content Safety",
+    "api": null,
+    "api_key_url": "https://learn.microsoft.com/en-us/azure/ai-services/content-safety/quickstart-multimodal",
+    "doc": "https://learn.microsoft.com/en-us/azure/ai-services/content-safety/quickstart-multimodal",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "image:analyze": {
+        "id": "image:analyze",
+        "name": "Analyze Image",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "text:analyze": {
+        "id": "text:analyze",
+        "name": "Analyze Text",
+        "type": "moderation",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "azure-cognitive-services": {
     "id": "azure-cognitive-services",
     "name": "Azure Cognitive Services",
@@ -78414,6 +78596,33 @@
         "modalities": {
           "input": [
             "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "base64-ai": {
+    "id": "base64-ai",
+    "name": "Base64.ai",
+    "api": "https://base64.ai/api/scan",
+    "api_key_url": "https://apidoc.base64.ai/",
+    "doc": "https://apidoc.base64.ai/",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "ocr": {
+        "id": "ocr",
+        "name": "OCR",
+        "type": "ocr",
+        "modalities": {
+          "input": [
+            "image",
+            "pdf"
           ],
           "output": [
             "text"
@@ -140623,6 +140832,48 @@
       "qwen3.5-2b": {
         "id": "qwen3.5-2b",
         "name": "Qwen3.5 2B"
+      }
+    }
+  },
+  "descript": {
+    "id": "descript",
+    "name": "Descript",
+    "api": "https://descriptapi.com/v1",
+    "api_key_url": "https://help.descript.com/developers",
+    "doc": "https://help.descript.com/developers",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "export/transcript": {
+        "id": "export/transcript",
+        "name": "Transcript Export",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "underlord": {
+        "id": "underlord",
+        "name": "Underlord AI Edit",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "audio",
+            "video",
+            "text"
+          ],
+          "output": [
+            "audio",
+            "video"
+          ]
+        }
       }
     }
   },
@@ -220563,6 +220814,97 @@
       }
     }
   },
+  "imagineart": {
+    "id": "imagineart",
+    "name": "ImagineArt",
+    "api": "https://api.imagine.art/v1",
+    "api_key_url": "https://docs.imagine.art/api/models",
+    "doc": "https://docs.imagine.art/api/models",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "imagineart-1.5": {
+        "id": "imagineart-1.5",
+        "name": "ImagineArt 1.5",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "imagineart-1.5-pro": {
+        "id": "imagineart-1.5-pro",
+        "name": "ImagineArt 1.5 Pro",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "imagineart-2.0": {
+        "id": "imagineart-2.0",
+        "name": "ImagineArt 2.0",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "imagineart-2.0-edit": {
+        "id": "imagineart-2.0-edit",
+        "name": "ImagineArt 2.0 Edit",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "imagineart-image-enhance": {
+        "id": "imagineart-image-enhance",
+        "name": "Image Enhance",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "z-image-turbo": {
+        "id": "z-image-turbo",
+        "name": "Z-Image Turbo",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      }
+    }
+  },
   "imgapi-vip": {
     "id": "imgapi-vip",
     "name": "imgapi.vip",
@@ -252589,6 +252931,33 @@
       }
     }
   },
+  "klap": {
+    "id": "klap",
+    "name": "Klap",
+    "api": "https://api.klap.app/v2",
+    "api_key_url": "https://docs.klap.app/pricing",
+    "doc": "https://docs.klap.app/pricing",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "video-to-shorts": {
+        "id": "video-to-shorts",
+        "name": "Klap Video to Shorts",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "video"
+          ],
+          "output": [
+            "video",
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "klavo": {
     "id": "klavo",
     "name": "Klavo AI",
@@ -259082,6 +259451,44 @@
         "id": "seedream-5-5-261028",
         "name": "Seedream 5.5",
         "type": "image"
+      }
+    }
+  },
+  "lapathoniia": {
+    "id": "lapathoniia",
+    "name": "Lapathoniia",
+    "api": "https://api.lapathoniia.top",
+    "api_key_url": "https://lapathoniia.top/",
+    "doc": "https://lapathoniia.top/",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "LapaLLM-Gemma-3-12B-v0.1.2-instruct": {
+        "id": "LapaLLM-Gemma-3-12B-v0.1.2-instruct",
+        "name": "Lapa",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "MamayLM-Gemma-3-27B-IT-v2.0": {
+        "id": "MamayLM-Gemma-3-27B-IT-v2.0",
+        "name": "Mamay",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       }
     }
   },
@@ -283688,6 +284095,34 @@
       }
     }
   },
+  "lookalike": {
+    "id": "lookalike",
+    "name": "Lookalike",
+    "api": "https://api.lookalike.com/v1",
+    "api_key_url": "https://developers.lookalike.com/api/docs/guides/start-a-session/",
+    "doc": "https://developers.lookalike.com/api/docs/guides/start-a-session/",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "sessions": {
+        "id": "sessions",
+        "name": "Lookalike Digital Human Realtime Session",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "audio"
+          ],
+          "output": [
+            "audio",
+            "video"
+          ]
+        }
+      }
+    }
+  },
   "loudly": {
     "id": "loudly",
     "name": "Loudly",
@@ -285910,6 +286345,63 @@
       "tt-6.1-terra": {
         "id": "tt-6.1-terra",
         "name": "TT-6.1 Terra"
+      }
+    }
+  },
+  "maestra-ai": {
+    "id": "maestra-ai",
+    "name": "Maestra AI",
+    "api": "https://companion.maestrasuite.com/api",
+    "api_key_url": "https://maestra.ai/docs",
+    "doc": "https://maestra.ai/docs",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "caption": {
+        "id": "caption",
+        "name": "Maestra Captions/Subtitles",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio",
+            "video"
+          ],
+          "output": [
+            "text",
+            "video"
+          ]
+        }
+      },
+      "transcript": {
+        "id": "transcript",
+        "name": "Maestra Transcription",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "voiceover": {
+        "id": "voiceover",
+        "name": "Maestra Voiceover/Dubbing",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "audio",
+            "video",
+            "text"
+          ],
+          "output": [
+            "audio",
+            "video"
+          ]
+        }
       }
     }
   },
@@ -301042,6 +301534,30 @@
       }
     }
   },
+  "mensageiro": {
+    "id": "mensageiro",
+    "name": "Mensageiro",
+    "api": "https://api.mensageiro.ai/v1",
+    "api_key_url": "https://mensageiro.ai/es",
+    "doc": "https://mensageiro.ai/es",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "deepseek-v4-flash": {
+        "id": "deepseek-v4-flash",
+        "name": "DeepSeek V4 Flash",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "meomeotech": {
     "id": "meomeotech",
     "name": "MEOMEO Tech",
@@ -307858,6 +308374,79 @@
           ]
         }
       },
+      "MiniMax-H3": {
+        "id": "MiniMax-H3",
+        "name": "MiniMax H3",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "MiniMax-H3-Highspeed": {
+        "id": "MiniMax-H3-Highspeed",
+        "name": "MiniMax H3 Highspeed",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "MiniMax-H3-Image": {
+        "id": "MiniMax-H3-Image",
+        "name": "MiniMax H3 Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "MiniMax-H3-Image-Highspeed": {
+        "id": "MiniMax-H3-Image-Highspeed",
+        "name": "MiniMax H3 Image Highspeed",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "MiniMax-H3-Lite": {
+        "id": "MiniMax-H3-Lite",
+        "name": "MiniMax H3 Lite",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "text",
+            "image",
+            "video"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
       "MiniMax-M2": {
         "id": "MiniMax-M2",
         "name": "MiniMax-M2",
@@ -308132,6 +308721,46 @@
           ],
           "output": [
             "text"
+          ]
+        }
+      },
+      "music-2.6": {
+        "id": "music-2.6",
+        "name": "MiniMax Music 2.6",
+        "type": "music",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "music-3.0": {
+        "id": "music-3.0",
+        "name": "MiniMax Music 3.0",
+        "type": "music",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
+          ]
+        }
+      },
+      "music-cover": {
+        "id": "music-cover",
+        "name": "MiniMax Music Cover",
+        "type": "music",
+        "modalities": {
+          "input": [
+            "audio",
+            "text"
+          ],
+          "output": [
+            "audio"
           ]
         }
       },
@@ -384012,6 +384641,21 @@
           ]
         }
       },
+      "gpt-audio-1.5": {
+        "id": "gpt-audio-1.5",
+        "name": "GPT-Audio-1.5",
+        "type": "audio",
+        "modalities": {
+          "input": [
+            "text",
+            "audio"
+          ],
+          "output": [
+            "text",
+            "audio"
+          ]
+        }
+      },
       "gpt-daybreak-blue-latest": {
         "id": "gpt-daybreak-blue-latest",
         "name": "Daybreak Blue",
@@ -406597,6 +407241,44 @@
       }
     }
   },
+  "opusclip": {
+    "id": "opusclip",
+    "name": "OpusClip",
+    "api": "https://api.opus.pro/api",
+    "api_key_url": "https://help.opus.pro/api-reference/overview",
+    "doc": "https://help.opus.pro/api-reference/overview",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "ClipAnything": {
+        "id": "ClipAnything",
+        "name": "ClipAnything",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "video"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "ClipBasic": {
+        "id": "ClipBasic",
+        "name": "ClipBasic",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "video"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      }
+    }
+  },
   "oracle-oci-generative-ai": {
     "id": "oracle-oci-generative-ai",
     "name": "Oracle OCI Generative AI",
@@ -414353,6 +415035,62 @@
       }
     }
   },
+  "parsio": {
+    "id": "parsio",
+    "name": "Parsio",
+    "api": "https://api.parsio.io",
+    "api_key_url": "https://help.parsio.io/public-api/parsio-public-api",
+    "doc": "https://help.parsio.io/public-api/parsio-public-api",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "AI parser": {
+        "id": "AI parser",
+        "name": "AI parser",
+        "type": "extraction",
+        "modalities": {
+          "input": [
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "GPT-powered parser": {
+        "id": "GPT-powered parser",
+        "name": "GPT-powered parser",
+        "type": "extraction",
+        "modalities": {
+          "input": [
+            "image",
+            "pdf",
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "OCR converter": {
+        "id": "OCR converter",
+        "name": "OCR converter",
+        "type": "ocr",
+        "modalities": {
+          "input": [
+            "image",
+            "pdf"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "particle-ai": {
     "id": "particle-ai",
     "name": "Particle AI",
@@ -414377,6 +415115,52 @@
       "particle-1": {
         "id": "particle-1",
         "name": "particle-1"
+      }
+    }
+  },
+  "pawa-ai": {
+    "id": "pawa-ai",
+    "name": "Pawa AI",
+    "api": "https://api.pawa-ai.com/v1",
+    "api_key_url": "https://docs.pawa-ai.com/learn-more/models",
+    "doc": "https://docs.pawa-ai.com/learn-more/models",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "pawa-v1-blaze-20250318": {
+        "id": "pawa-v1-blaze-20250318",
+        "name": "Pawa Blaze",
+        "cost": {
+          "input": 0.5,
+          "output": 0.7
+        },
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "pawa-v1-ember-20240924": {
+        "id": "pawa-v1-ember-20240924",
+        "name": "Pawa Ember",
+        "cost": {
+          "input": 0.5,
+          "output": 0.7
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
       }
     }
   },
@@ -469464,6 +470248,43 @@
       }
     }
   },
+  "sahaba-ai": {
+    "id": "sahaba-ai",
+    "name": "Sahaba AI",
+    "api": "https://api.sahaba-ai.com/v1",
+    "api_key_url": "https://www.sahaba-ai.com/",
+    "doc": "https://www.sahaba-ai.com/",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "gpt-oss-20b": {
+        "id": "gpt-oss-20b",
+        "name": "GPT-OSS 20B",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "llama-3.1-8b": {
+        "id": "llama-3.1-8b",
+        "name": "Llama 3.1 8B",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "sahabatmobile": {
     "id": "sahabatmobile",
     "name": "sahabatmobile.com",
@@ -487618,6 +488439,33 @@
       "command-a-03-2025": {
         "id": "command-a-03-2025",
         "name": "command-a-03-2025"
+      }
+    }
+  },
+  "signalwire": {
+    "id": "signalwire",
+    "name": "SignalWire",
+    "api": null,
+    "api_key_url": "https://signalwire.com/docs/platform/ai/chat",
+    "doc": "https://signalwire.com/docs/platform/ai/chat",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "ai": {
+        "id": "ai",
+        "name": "SignalWire AI Agent (SWML ai)",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "audio",
+            "text"
+          ],
+          "output": [
+            "audio",
+            "text"
+          ]
+        }
       }
     }
   },
@@ -518444,6 +519292,32 @@
       }
     }
   },
+  "submagic": {
+    "id": "submagic",
+    "name": "Submagic",
+    "api": "https://api.submagic.co/v1",
+    "api_key_url": "https://www.submagic.co/api",
+    "doc": "https://www.submagic.co/api",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "projects": {
+        "id": "projects",
+        "name": "Submagic Video Project (AI Captions/Edit)",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "video"
+          ],
+          "output": [
+            "video",
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "submodel": {
     "id": "submodel",
     "name": "submodel",
@@ -525539,6 +526413,152 @@
       }
     }
   },
+  "tensorart": {
+    "id": "tensorart",
+    "name": "TensorArt",
+    "api": "https://openapi.tensor.art/openworks/v1",
+    "api_key_url": "https://tams-docs.tensor.art/docs/use-cases/intro-to-billing/",
+    "doc": "https://tams-docs.tensor.art/docs/use-cases/intro-to-billing/",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "anime_lab_wai_illustrious": {
+        "id": "anime_lab_wai_illustrious",
+        "name": "WAI-Illustrious",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "community_img2img": {
+        "id": "community_img2img",
+        "name": "Community Checkpoint Image-to-Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "community_text2image": {
+        "id": "community_text2image",
+        "name": "Community Checkpoint Text-to-Image",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "image_edit_qwen_image_21": {
+        "id": "image_edit_qwen_image_21",
+        "name": "Qwen-Image 2.1 Edit",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "image_edit_qwen_image_21_turbo": {
+        "id": "image_edit_qwen_image_21_turbo",
+        "name": "Qwen-Image 2.1 Turbo Edit",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "photoreal_studio_z_image": {
+        "id": "photoreal_studio_z_image",
+        "name": "Z-Image Turbo",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "text2image_krea_2": {
+        "id": "text2image_krea_2",
+        "name": "Krea 2",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "text2image_moss_image_sft": {
+        "id": "text2image_moss_image_sft",
+        "name": "MOSS-Image SFT",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "text2image_qwen_image_21": {
+        "id": "text2image_qwen_image_21",
+        "name": "Qwen-Image 2.1",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      },
+      "text2image_qwen_image_21_turbo": {
+        "id": "text2image_qwen_image_21_turbo",
+        "name": "Qwen-Image 2.1 Turbo",
+        "type": "image",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "image"
+          ]
+        }
+      }
+    }
+  },
   "tensormesh": {
     "id": "tensormesh",
     "name": "Tensormesh",
@@ -528932,6 +529952,46 @@
         "id": "oai-swift-v1",
         "name": "3D AI Studio OAI Swift v1",
         "type": "image"
+      }
+    }
+  },
+  "three-ws": {
+    "id": "three-ws",
+    "name": "three.ws",
+    "api": "https://three.ws/api/3d",
+    "api_key_url": "https://three.ws/3d",
+    "doc": "https://three.ws/3d",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "Forge Pro": {
+        "id": "Forge Pro",
+        "name": "Forge Pro",
+        "type": "3d",
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "3d"
+          ]
+        }
+      },
+      "NIM TRELLIS": {
+        "id": "NIM TRELLIS",
+        "name": "NIM TRELLIS",
+        "type": "3d",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "3d"
+          ]
+        }
       }
     }
   },
@@ -538814,6 +539874,91 @@
       "overlay"
     ],
     "models": {}
+  },
+  "trapiche-cloud": {
+    "id": "trapiche-cloud",
+    "name": "Trapiche Cloud AI Gateway",
+    "api": "https://ai.trapiche.cloud/v1",
+    "api_key_url": "https://trapiche.cloud/ai",
+    "doc": "https://trapiche.cloud/ai",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "deepseek-v4-flash": {
+        "id": "deepseek-v4-flash",
+        "name": "DeepSeek V4 Flash",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "deepseek-v4-pro": {
+        "id": "deepseek-v4-pro",
+        "name": "DeepSeek V4 Pro",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "glm-5.1": {
+        "id": "glm-5.1",
+        "name": "GLM 5.1",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "kimi-k2.6": {
+        "id": "kimi-k2.6",
+        "name": "Kimi K2.6",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "mimo-v2.5-pro": {
+        "id": "mimo-v2.5-pro",
+        "name": "MiMo V2.5 Pro",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen-3.5-397b-a17b": {
+        "id": "qwen-3.5-397b-a17b",
+        "name": "Qwen 3.5 397B A17B",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
   },
   "trebe": {
     "id": "trebe",
@@ -564569,6 +565714,59 @@
       }
     }
   },
+  "vizard": {
+    "id": "vizard",
+    "name": "Vizard",
+    "api": "https://elb-api.vizard.ai/hvizard-server-front/open-api/v1",
+    "api_key_url": "https://vizard.ai/api/docs",
+    "doc": "https://vizard.ai/api/docs",
+    "sources": [
+      "overlay"
+    ],
+    "free": true,
+    "models": {
+      "clip_v1": {
+        "id": "clip_v1",
+        "name": "Vizard Clip v1",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "video"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "clip_v2": {
+        "id": "clip_v2",
+        "name": "Vizard Clip v2",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "video"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "clip_v3": {
+        "id": "clip_v3",
+        "name": "Vizard Clip v3",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "video",
+            "text"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      }
+    }
+  },
   "vllm": {
     "id": "vllm",
     "name": "vLLM",
@@ -566363,6 +567561,44 @@
           ],
           "output": [
             "text"
+          ]
+        }
+      }
+    }
+  },
+  "vonage": {
+    "id": "vonage",
+    "name": "Vonage",
+    "api": "https://api.nexmo.com/v1",
+    "api_key_url": "https://developer.vonage.com/en/voice/voice-api/getting-started",
+    "doc": "https://developer.vonage.com/en/voice/voice-api/getting-started",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "input": {
+        "id": "input",
+        "name": "Vonage Voice Input (ASR)",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "talk": {
+        "id": "talk",
+        "name": "Vonage Voice Talk (TTS)",
+        "type": "speech",
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "audio"
           ]
         }
       }
@@ -572120,6 +573356,19 @@
           ],
           "output": [
             "audio",
+            "text"
+          ]
+        }
+      },
+      "grok-voice-transcribe-2.0": {
+        "id": "grok-voice-transcribe-2.0",
+        "name": "Grok Voice Transcribe 2.0",
+        "type": "transcription",
+        "modalities": {
+          "input": [
+            "audio"
+          ],
+          "output": [
             "text"
           ]
         }
@@ -580182,6 +581431,45 @@
             "pdf"
           ],
           "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
+  "zapcap": {
+    "id": "zapcap",
+    "name": "ZapCap",
+    "api": "https://api.zapcap.ai",
+    "api_key_url": "https://platform.zapcap.ai/docs/quickstart/",
+    "doc": "https://platform.zapcap.ai/docs/quickstart/",
+    "sources": [
+      "overlay"
+    ],
+    "models": {
+      "clipTask": {
+        "id": "clipTask",
+        "name": "ZapCap Clip Task",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "video"
+          ],
+          "output": [
+            "video"
+          ]
+        }
+      },
+      "task": {
+        "id": "task",
+        "name": "ZapCap Caption Task",
+        "type": "video",
+        "modalities": {
+          "input": [
+            "video"
+          ],
+          "output": [
+            "video",
             "text"
           ]
         }

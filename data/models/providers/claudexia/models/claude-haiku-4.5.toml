@@ -1,0 +1,13 @@
+schema = 2
+name = "Claude Haiku 4.5"
+type = "chat"
+
+[cost.text.input]
+price = 0.36
+
+[cost.text.output]
+price = 1.4
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]

@@ -1,0 +1,13 @@
+schema = 2
+name = "Jina Embeddings v5 Omni Nano (Elastic Inference Service)"
+type = "embedding"
+
+[cost.text.input]
+price = 0.12
+
+[cost.text.output]
+price = 0
+
+[modalities]
+input = [ "text", "image", "video", "audio" ]
+output = [ "text" ]

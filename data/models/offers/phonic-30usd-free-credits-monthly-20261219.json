@@ -1,0 +1,46 @@
+{
+  "id": "phonic-30usd-free-credits-monthly-20261219",
+  "title": "Phonic Starter 每月 $30 免费 credits（$0.07/分钟，10 并发/10 agents）",
+  "platform": "Phonic",
+  "provider_id": "phonic",
+  "model_ids": [
+    "phonic-1",
+    "phonic-1.1",
+    "phonic-latest",
+    "phonic-1-latest"
+  ],
+  "summary": "据 Phonic 官网定价页与文档 2026-12-19 核实：Starter $0.07/分钟、无最低消费，每月 $30 免费 credits，含 10 并发通话、10 agents、3 workspace seats；Pro $0.065/分钟、$200/月最低。绑卡要求官网未明示，不推测。实时语音 WebSocket wss://api.phonic.ai/v1/sts/ws，Bearer 鉴权。模型 ID：phonic-1、phonic-1.1（官方文档首页已明示为最新模型）、phonic-latest、phonic-1-latest。",
+  "free_terms": "$30 in free credits every month on Starter ($0.07/minute, no minimum, 10 concurrent calls, 10 agents); Pro $0.065/minute with $200 monthly minimum. Card requirement not stated on the official pricing page.",
+  "url": "https://phonic.ai/pricing",
+  "collected_at": "2026-12-19T19:11:00Z",
+  "deadline": null,
+  "expired": false,
+  "claim_guide": [
+    {
+      "step": "打开官网定价页",
+      "detail": "确认 Starter 仍写每月 $30 免费 credits。",
+      "url": "https://phonic.ai/pricing"
+    },
+    {
+      "step": "注册并创建 API Key",
+      "detail": "注册后在控制台创建 Key；官网未明示绑卡要求，若被要求绑卡请自行判断。"
+    },
+    {
+      "step": "配置接口",
+      "detail": "WebSocket wss://api.phonic.ai/v1/sts/ws，Authorization: Bearer 鉴权，模型可用 phonic-1.1 或 phonic-latest。"
+    }
+  ],
+  "product": "Phonic Voice Agents",
+  "model": "phonic-1、phonic-1.1、phonic-latest、phonic-1-latest",
+  "type": "每月免费额度",
+  "category": "providers",
+  "section": "provider",
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-19 核实官网 https://phonic.ai/pricing 与 https://docs.phonic.ai。"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "moss-live-1.1-limited-free-20261219",
+  "title": "MOSS-Live-1.1 限时免费 ¥0/分钟（截止日官网未公布，并发 3、单连接 60 分钟）",
+  "platform": "MOSS API",
+  "provider_id": "moss",
+  "model_ids": [
+    "moss-live-1.1"
+  ],
+  "summary": "据 MOSS 官方模型页 2026-12-19 核实：moss-live-1.1（快照 moss-live-1.1-2026-12-03，旧 moss-live-1.0 自动映射）限时免费，实际扣费 ¥0/分钟；原价活跃语音 ¥0.25/分钟、活跃视频 ¥0.40/分钟、语音待机 ¥0.05/分钟、视频待机 ¥0.08/分钟、WebSearch ¥0.02/次，免费期均 ¥0。并发 3 连接、单连接 60 分钟，WebSocket wss://api.mosi.cn/v1/realtime?model=moss-live-1.1（另有 WebRTC）。截止日官方模型页未写明：媒体称 12/20、第三方 changelog 称 12/21 15:00，均非官方口径，请尽快使用并以控制台结算为准。",
+  "free_terms": "Limited-time free: CNY 0/minute (list: active voice CNY 0.25/min, active video CNY 0.40/min, standby CNY 0.05-0.08/min, WebSearch CNY 0.02/search). Concurrency 3, 60 minutes per connection. End date not published on the official model page.",
+  "url": "https://platform.moss.cn/en/docs/models/moss-live-1.1",
+  "collected_at": "2026-12-19T19:11:00Z",
+  "deadline": null,
+  "expired": false,
+  "claim_guide": [
+    {
+      "step": "打开官方模型页",
+      "detail": "确认仍写限时免费 ¥0/分钟；注意截止日官网未公布。",
+      "url": "https://platform.moss.cn/en/docs/models/moss-live-1.1"
+    },
+    {
+      "step": "创建 API Key",
+      "detail": "在 MOSS 平台控制台创建 Key。",
+      "url": "https://platform.mosi.cn/app/api-keys"
+    },
+    {
+      "step": "配置接口",
+      "detail": "WebSocket wss://api.mosi.cn/v1/realtime?model=moss-live-1.1；并发上限 3、单连接 60 分钟。"
+    }
+  ],
+  "product": "MOSS API",
+  "model": "moss-live-1.1",
+  "type": "限时免费",
+  "category": "providers",
+  "section": "provider",
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-19 核实官网 https://platform.moss.cn/en/docs/models/moss-live-1.1。"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "xiaomi-mimo-v25-tts-series-free-limited-20261220",
+  "title": "Xiaomi MiMo TTS 系列（mimo-v2.5-tts 等 3 款）国内/海外 API 限时免费",
+  "platform": "Xiaomi MiMo",
+  "provider_id": "xiaomi",
+  "summary": "据 Xiaomi MiMo 官方定价页与发布公告 2026-12-20 核实：Xiaomi MiMo API 开放平台国内与海外按量定价页均明确标注 TTS 系列模型 mimo-v2.5-tts、mimo-v2.5-tts-voiceclone、mimo-v2.5-tts-voicedesign 限时免费（且不消耗 Token Plan 套餐 Credit）；另据 2026-12-07 发布页，mimo-v2-tts 亦在开放平台控制台限时免费开放。官方未公布具体截止日期，恢复收费前请以定价页为准。",
+  "free_terms": "TTS series models (mimo-v2.5-tts, mimo-v2.5-tts-voiceclone, mimo-v2.5-tts-voicedesign, and mimo-v2-tts) are free for a limited time on both domestic and international Xiaomi MiMo API endpoints and do not consume Token Plan credits; no fixed end date published.",
+  "url": "https://mimo.mi.com/docs/zh-CN/price/pay-as-you-go",
+  "collected_at": "2026-12-20T05:40:00Z",
+  "deadline": null,
+  "expired": false,
+  "claim_guide": [
+    {
+      "step": "核对官方定价页",
+      "detail": "打开 Xiaomi MiMo 按量付费定价页，确认 TTS 系列仍标注为限时免费。",
+      "url": "https://mimo.mi.com/docs/zh-CN/price/pay-as-you-go"
+    },
+    {
+      "step": "登录控制台获取 API Key",
+      "detail": "访问 Xiaomi MiMo 开放平台控制台登录并创建 API Key，注意仅调用限时免费 TTS 模型，避免误调付费推理模型。",
+      "url": "https://mimo.mi.com/platform/console"
+    }
+  ],
+  "product": "Xiaomi MiMo API (TTS)",
+  "model": "mimo-v2.5-tts、mimo-v2.5-tts-voiceclone、mimo-v2.5-tts-voicedesign、mimo-v2-tts",
+  "type": "限时免费",
+  "category": "providers",
+  "section": "provider",
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "scenes": [
+    "api",
+    "audio"
+  ],
+  "source": "2026-12-20 核实官方定价页 https://mimo.mi.com/docs/zh-CN/price/pay-as-you-go 、https://mimo.mi.com/docs/price/pay-as-you-go 及发布公告 https://mimo.mi.com/docs/zh-CN/news/previous-news/v2-tts-release 。"
+}

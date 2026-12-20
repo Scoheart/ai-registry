@@ -1,17 +1,34 @@
 {
   "id": "unorouter-free-models-gemini4-argon-20261016",
-  "title": "UnoRouter：注册免绑卡，:free 后缀模型 $0 调用（网传含 Gemini 4 Argon Free）",
-  "model": "Gemini 4 Argon（:free，网传）/ Claude Haiku 5.5:free / MiMo v2.6 Flash:free / Ling 3.1 Flash:free / MiniCPM5 2B:free 等",
-  "type": "限时",
-  "deadline": null,
-  "url": "https://x.com/mdaman010/status/2110941606970863621",
-  "summary": "UnoRouter 是 OpenAI 兼容的多模型 API 聚合路由，注册无需信用卡，名字带。:free 后缀模型 $0；共享上游免费层，可能拥挤或失败；UnoRouter 是 OpenAI 兼容的多模型 API 聚合路由，注册无需信用卡，名字带 :free 的模型输入输出均 $0（已核实 claude-haiku-5-5:free、mimo-v2.6-flash:free 页面标价 $0.00）；X 帖称 Gemini 4 Argon Free 也免费可用，站内排行榜确有 gemini-4-argon:free 调用量，但该模型独立页面目前打不开，可能已下架或限量；官方说明免费模型走上游共享免费层，高峰期会排队、变慢或失败，需要重试。门槛：注册无需绑卡。截止：无明确截止时间。",
-  "source": "x.com/@mdaman010/status/2110941606970863621 + unorouter.com",
-  "collected_at": "2026-10-16T12:50:00+08:00",
-  "expired": false,
-  "source_post_id": "2110941606970863621",
+  "title": "UnoRouter：100+ 款 :free 模型免费调用（对话/生图/Embedding，每模型 1 RPM，免绑卡）",
+  "platform": "UnoRouter",
+  "provider_id": "unorouter",
   "product": "UnoRouter",
-  "post_time_bj": "2026-10-16T11:51:13+08:00",
+  "model": "109 款 :free 模型（66 对话 + 22 生图 + 21 Embedding，含 claude-haiku-5-5:free、gpt-6-luna:free、mimo-v2.6-flash:free、qwen3.8-27b:free 等）",
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://unorouter.com/en/blog/free-ai-api",
+  "section": "provider",
+  "source": "2026-12-20 核实 UnoRouter 官方博客 https://unorouter.com/en/blog/free-ai-api （更新于 2026-12-13）及模型目录 https://unorouter.com/en/models 。",
+  "summary": "据 UnoRouter 官方博客 2026-12-20 核实（原文更新于 2026-12-13）：使用 Google、Discord 或 GitHub 注册即可免绑卡获取单一 OpenAI 兼容 API Key（Base URL https://api.unorouter.com/v1），所有以 :free 结尾的模型均免费调用。当前实时目录显示共 109 款免费模型，涵盖 66 款对话模型、22 款生图模型（POST /v1/images/generations）与 21 款 Embedding 模型，包括 claude-haiku-5-5:free、gpt-6-luna:free、mimo-v2.6-flash:free、qwen3.8-27b:free、gemini-3.6-flash:free 等。限流为每账号每个免费模型独立 1 RPM（平台自身不设每日总次数上限），超速返回 HTTP 429 与 Retry-After，不自动扣费；上游免费供应商另有各自日配额，高峰期可能拥挤。官方说明部分免费上游可能保留或训练提示词，首次调用前会弹窗征求同意。无固定截止日期。",
+  "free_terms": "109 :free models (66 chat, 22 image via /v1/images/generations, 21 embeddings) behind https://api.unorouter.com/v1; 1 RPM per free model per account with no platform-side daily cap; HTTP 429 with Retry-After on limit; no credit card required (Google/Discord/GitHub signup).",
+  "claim_guide": [
+    {
+      "step": "确认官方免费模型页与实时目录",
+      "detail": "打开 UnoRouter 官方免费 API 指南与模型列表页，确认所需 :free 模型当前免费可用。",
+      "url": "https://unorouter.com/en/blog/free-ai-api"
+    },
+    {
+      "step": "免绑卡注册并获取 API Key",
+      "detail": "使用 Google、Discord 或 GitHub 注册登录，在 Tokens 页面创建 Key，无需绑定信用卡。",
+      "url": "https://unorouter.com/en/register"
+    },
+    {
+      "step": "配置接口并严选 :free 模型",
+      "detail": "将 Base URL 设为 https://api.unorouter.com/v1，仅调用以 :free 结尾的模型 ID；每免费模型 1 RPM，遇 HTTP 429 时按 Retry-After 等待或切换其他 :free 模型。",
+      "url": "https://unorouter.com/en/models"
+    }
+  ],
   "providers": [
     {
       "name": "UnoRouter",
@@ -21,7 +38,7 @@
   "agents": [],
   "models": [
     {
-      "name": "UnoRouter 模型列表",
+      "name": "UnoRouter 免费模型目录",
       "action_url": "https://unorouter.com/en/models"
     },
     {
@@ -33,40 +50,21 @@
       "action_url": "https://unorouter.com/en/models/xiaomi/mimo-v2.6-flash:free"
     },
     {
-      "name": "gemini-4-argon（付费页）",
-      "action_url": "https://unorouter.com/en/models/google/gemini-4-argon"
+      "name": "gpt-6-luna:free",
+      "action_url": "https://unorouter.com/en/models/openai/gpt-6-luna:free"
     }
   ],
   "scenes": [
+    "api",
+    "chat",
     "coding",
-    "chat"
+    "image"
   ],
   "barriers": [
+    "need_signup",
     "need_key"
   ],
-  "platform": "UnoRouter",
-  "claim_guide": [
-    {
-      "step": "先阅读风险说明",
-      "detail": "UnoRouter 被规划标记为需谨慎的第三方渠道（例如非常用域名、需先充值才能「免费」调用、或存在灰色中转风险）。是否继续完全由你自己判断。不要在不信任的网站绑定常用银行卡，也不要把其他平台的正式密钥粘贴进去。可用的官方入口包括：UnoRouter：https://unorouter.com/en。注册/登录入口：https://unorouter.com/",
-      "url": "https://unorouter.com/en",
-      "note": "第三方中转/需充值渠道，请自行判断风险"
-    },
-    {
-      "step": "若仍决定注册",
-      "detail": "打开登录或注册页，优先点「Continue with Google / 使用 Google 登录」。没有谷歌按钮时，再用邮箱注册（推荐 Gmail），然后到邮箱查收验证邮件或验证码。不要勾选不必要的营销订阅。遇到手机验证、绑卡、实名或人机验证且无法继续时，请自行在该页完成，不要寻找绕过方法。建议使用独立邮箱，不要复用重要账户的密码"
-    },
-    {
-      "step": "看清真正的付费门槛",
-      "detail": "注册前先看清是否仅限新用户、是否要学生认证、是否要绑卡或手机号。能免绑卡就不要主动去绑。营销选项保持不勾选。注册免绑卡。:free 后缀模型 $0。共享上游免费层，可能拥挤或失败"
-    },
-    {
-      "step": "创建密钥（仅在你接受条款后）",
-      "detail": "在其控制台创建 API Key，并只使用该站文档里写明的 Base URL 和模型名。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
-    },
-    {
-      "step": "验证与止损",
-      "detail": "即便测试调用成功，也要立刻在账单页确认不会自动扣超出预期的费用。用完或决定不用时，删除密钥并退出登录"
-    }
-  ]
+  "category": "providers",
+  "collected_at": "2026-12-20T05:40:00Z",
+  "expired": false
 }

@@ -1,0 +1,49 @@
+{
+  "id": "onomeo-free-models-30-per-5h-20261220",
+  "title": "onomeo 免费模型档：每 5 小时 30 次调用（含 auto 智能路由及多款开源模型，免绑卡）",
+  "platform": "onomeo",
+  "provider_id": "onomeo",
+  "model_ids": [
+    "auto",
+    "gemma-4-31b",
+    "glm-4.7-flash",
+    "glm-5.2",
+    "glm-5.3",
+    "llama-4-scout",
+    "mistral-small-3.1",
+    "qwen3.8-27b"
+  ],
+  "summary": "据 onomeo 官方页面与目录 2026-12-20 核实：OpenAI 兼容接口 https://onomeo.com/v1/chat/completions 提供免绑卡免费模型档，每账号每 5 小时 30 次共享免费调用（充值后升至 90 次/5 小时），仅成功返回回复的请求计次。提供 auto 智能路由模型（自动按近 3 天可用性切换免费底层模型，失败自动重试最多 3 个模型）以及 gemma-4-31b、glm-4.7-flash、glm-5.2、glm-5.3、llama-4-scout、mistral-small-3.1、qwen3.8-27b 等免费模型。官方提示部分第三方底层未声明是否用于训练，请勿传入敏感数据。",
+  "free_terms": "Free models share a 30 requests/5h per-account quota (90/5h after top-up); no credit card required; OpenAI-compatible endpoint with auto-routing and multiple open models; failed requests with no reply are not counted.",
+  "url": "https://onomeo.com/models/auto",
+  "collected_at": "2026-12-20T05:40:00Z",
+  "deadline": null,
+  "expired": false,
+  "claim_guide": [
+    {
+      "step": "查看官方免费模型状态页",
+      "detail": "打开 onomeo auto 模型页确认免费模型列表及当前可用性。",
+      "url": "https://onomeo.com/models/auto"
+    },
+    {
+      "step": "注册并获取 API Key",
+      "detail": "注册登录并创建 API Key（免绑卡），将 Base URL 设为 https://onomeo.com/v1，模型填 auto 或标有免费的开源模型 ID，避免误调付费模型。",
+      "url": "https://onomeo.com/zh/integrations"
+    }
+  ],
+  "product": "onomeo API",
+  "model": "auto、gemma-4-31b、glm-4.7-flash、glm-5.2、glm-5.3、llama-4-scout、mistral-small-3.1、qwen3.8-27b",
+  "type": "免费额度",
+  "category": "providers",
+  "section": "provider",
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "scenes": [
+    "api",
+    "chat",
+    "coding"
+  ],
+  "source": "2026-12-20 核实官方页面 https://onomeo.com/models/auto 与 https://onomeo.com/zh/integrations。"
+}

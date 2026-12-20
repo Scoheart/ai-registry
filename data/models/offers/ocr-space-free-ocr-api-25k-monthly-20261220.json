@@ -1,0 +1,41 @@
+{
+  "id": "ocr-space-free-ocr-api-25k-monthly-20261220",
+  "title": "OCR.space Free OCR API：每月 25,000 次免费图文/PDF 识别（500 次/天/IP，免绑卡）",
+  "platform": "OCR.space",
+  "provider_id": "ocr-space",
+  "model_ids": [
+    "2",
+    "3"
+  ],
+  "summary": "据 OCR.space 官方文档 2026-12-20 核实：永久免费档提供每月 25,000 次请求、按 IP 限流 500 次/天，无需信用卡，支持图片与多页 PDF（免费档单文件上限 1 MB、PDF 上限 3 页，可生成带水印的可搜索 PDF）。POST 入口为 https://api.ocr.space/parse/image，亦提供 GET 入口 https://api.ocr.space/parse/imageurl。默认 Engine 2 支持 33 种语言自动检测及中日韩竖排文本识别，另提供 Engine 3 供切换。",
+  "free_terms": "Permanent free OCR API tier: 25,000 requests/month, 500 requests/day per IP, 1 MB max file size, up to 3 PDF pages per file, searchable PDF creation with watermark; no credit card required.",
+  "url": "https://ocr.space/ocrapi",
+  "collected_at": "2026-12-20T05:40:00Z",
+  "deadline": null,
+  "expired": false,
+  "claim_guide": [
+    {
+      "step": "查看官方免费 OCR API 文档",
+      "detail": "打开 OCR.space API 页面确认 Free 档 25,000 次/月、500 次/天/IP 及 1 MB/3 页限制。",
+      "url": "https://ocr.space/ocrapi"
+    },
+    {
+      "step": "免费申请 API Key",
+      "detail": "在页面注册获取免费 API Key（无需绑卡），通过请求头 apikey 调用 POST https://api.ocr.space/parse/image，指定 OCREngine=2 或 3。"
+    }
+  ],
+  "product": "OCR.space Free OCR API",
+  "model": "OCR.space Engine 2、OCR.space Engine 3",
+  "type": "永久免费档",
+  "category": "providers",
+  "section": "provider",
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "scenes": [
+    "api",
+    "ocr"
+  ],
+  "source": "2026-12-20 核实官方文档 https://ocr.space/ocrapi。"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "vikasit-ai-nova-free-2m-daily-20261220",
+  "title": "Vikasit AI Inference：Vikasit Nova 每日 200 万免费 Tokens，免绑卡（OpenAI 兼容）",
+  "platform": "Vikasit AI",
+  "product": "Vikasit Inference API",
+  "model": "vikasit-nova",
+  "type": "API",
+  "deadline": null,
+  "url": "https://vikasit.ai/inference",
+  "source": "Vikasit AI 官方推理 API 文档与定价页（https://vikasit.ai/inference ，https://vikasit.ai/pricing ，2026-12-20 核验）",
+  "summary": "据 Vikasit AI 官方 Inference 页面核实：印度 AI 厂商 Vikasit AI（Chandorkar Technologies）提供 OpenAI 兼容推理接口（base_url 为 https://api.vikasit.ai/v1），旗下通用与编程模型 Vikasit Nova（model: vikasit-nova）向所有登录开发者提供每日 2,000,000 tokens 免费额度，无需绑卡，支持 GitHub 登录快速获取 API Key，兼容 Chat Completions、流式输出与工具调用。官方注明免费日额度适用公平使用限制且未来可能调整或下线；目录内其余模型（Vikasit 3、DeepSeek、Qwen、Llama、Claude 等）按量计费。",
+  "claim_steps": [
+    "打开 https://vikasit.ai/inference 点击 Get an API key，使用 GitHub 账号登录",
+    "创建 Vikasit API Key（无需绑定信用卡）",
+    "将 OpenAI 兼容客户端 base_url 设为 https://api.vikasit.ai/v1，model 填 vikasit-nova"
+  ],
+  "claim_guide": [
+    {
+      "step": "打开官方推理页",
+      "detail": "访问 Vikasit Inference 页面确认 Vikasit Nova 每日 2M tokens 免费档条款。",
+      "url": "https://vikasit.ai/inference"
+    },
+    {
+      "step": "GitHub 登录并创建 Key",
+      "detail": "点击 Get an API key，使用 GitHub 登录即可免绑卡生成 sk-vikasit- 开头的 API Key。"
+    },
+    {
+      "step": "接入 OpenAI 兼容客户端",
+      "detail": "设置 base_url 为 https://api.vikasit.ai/v1，model 指定为 vikasit-nova 即可调用免费额度（注意切勿误选其他按量付费模型）。"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Vikasit Inference API",
+      "action_url": "https://vikasit.ai/inference"
+    },
+    {
+      "name": "Vikasit AI 定价页",
+      "action_url": "https://vikasit.ai/pricing"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "vikasit-nova",
+      "action_url": "https://vikasit.ai/inference"
+    }
+  ],
+  "scenes": [
+    "chat",
+    "coding"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "collected_at": "2026-12-21T05:05:00+08:00",
+  "expired": false
+}

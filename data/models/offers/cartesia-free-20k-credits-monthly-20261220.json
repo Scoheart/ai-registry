@@ -1,0 +1,62 @@
+{
+  "id": "cartesia-free-20k-credits-monthly-20261220",
+  "title": "Cartesia AI Free 档：每月 20,000 免费积分（Sonic-3.6 语音合成 / Ink-2 语音识别）+ $1 语音 Agent 额度，免绑卡",
+  "platform": "Cartesia",
+  "product": "Cartesia API (Free Plan)",
+  "model": "sonic-3.6 / ink-2",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://www.cartesia.ai/pricing",
+  "source": "Cartesia 官方定价页（https://www.cartesia.ai/pricing ，2026-12-20 核验）",
+  "summary": "据 Cartesia 官方定价页核实：Free 计划（$0/月，无需绑卡）每月包含 20,000 积分供 TTS 与 STT 共享，并另含每月 $1 的 Managed Voice Agents 预付额度（约 33 分钟、含 1 个美国号码与 8 路并发，不含电话费与 LLM 费用）。其中 Sonic-3.6 语音合成按 1 积分/字符计费（约合 27 分钟/月，2 路并发），Ink-2 语音识别按 3 积分/秒计费（约合 1 小时 51 分钟/月，8 路并发）。注意：Free 档不支持超额计费（用尽即停），且仅限测试/非商用，商用授权与即时声音克隆需升级至 Pro（$5/月）及以上。",
+  "claim_steps": [
+    "打开 https://play.cartesia.ai/sign-up 注册免费账号（无需绑卡）",
+    "在控制台创建 API Key",
+    "调用 Sonic-3.6（TTS）或 Ink-2（STT）接口，每月共享 20,000 免费积分"
+  ],
+  "claim_guide": [
+    {
+      "step": "注册免费账号",
+      "detail": "打开 Cartesia 控制台注册 Free 计划（$0/月，免绑卡）。",
+      "url": "https://play.cartesia.ai/sign-up"
+    },
+    {
+      "step": "创建 API Key",
+      "detail": "登录后在开发者页面生成 API Key，用于调用 TTS（Sonic-3.6）、STT（Ink-2）或 Voice Agents。"
+    },
+    {
+      "step": "注意商用与限额规则",
+      "detail": "Free 档每月 20,000 积分用完即止不会自动超额扣费，但仅限非商用测试，商用需升级至 Pro（$5/月）及以上。",
+      "url": "https://www.cartesia.ai/pricing"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Cartesia 定价页",
+      "action_url": "https://www.cartesia.ai/pricing"
+    },
+    {
+      "name": "Cartesia 控制台注册",
+      "action_url": "https://play.cartesia.ai/sign-up"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "Sonic-3.6 (TTS)",
+      "action_url": "https://www.cartesia.ai/pricing"
+    },
+    {
+      "name": "Ink-2 (STT)",
+      "action_url": "https://www.cartesia.ai/pricing"
+    }
+  ],
+  "scenes": [
+    "audio"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "collected_at": "2026-12-21T05:05:00+08:00",
+  "expired": false
+}

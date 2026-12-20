@@ -1,14 +1,16 @@
 {
   "collected_at": "2026-11-11T01:15:00+08:00",
-  "expired": false,
+  "expired": true,
+  "expired_at": "2026-12-21T05:05:00+08:00",
+  "expired_reason": "SimpleLLM 官网首页（https://simplellm.eu/）公告自 2026-12-01 起不再提供免费模型，且模型与定价页（https://simplellm.eu/models）已全部转为 SC 计费（1 SC = €0.01），无零价免费模型（2026-12-20 核验）。",
   "auto_claim": null,
   "agents": [],
   "models": [],
-  "deadline": "",
+  "deadline": "2026-12-01",
   "id": "simplellm-eu-zero-price-free-models-20261111",
   "title": "SimpleLLM（欧盟）：零价格免费模型，每账号同时只能跑 1 个免费请求",
   "url": "https://simplellm.eu/docs/limits.html",
-  "summary": "据 SimpleLLM 官方限额与模型文档核实：平台提供价格为 0 的免费模型（公开目录的静态备份曾将 gemma-4-E4B 标为。模型以公开目录中价格为 0 的条目为准；输入/输出均为 0；当前 ID 以 或 GET /v1/models 为准）；OpenAI 兼容地址为。限额：免费模型同时只能 1 路请求，小时/日请求与 Token 上限以 GET /v1/rate-limit 为准；每个账号在所有免费模型和所有 Key 上同时只能运行 1 个免费请求，再发会返回 429（free_model_concurrency_limit）。官方未公布截止时间。",
+  "summary": "据 SimpleLLM 官方限额与模型文档核实：平台提供价格为 0 的免费模型（公开目录的静态备份曾将 gemma-4-E4B 标为。模型以公开目录中价格为 0 的条目为准；输入/输出均为 0；当前 ID 以 或 GET /v1/models 为准）；OpenAI 兼容地址为。限额：免费模型同时只能 1 路请求，小时/日请求与 Token 上限以 GET /v1/rate-limit 为准；每个账号在所有免费模型和所有 Key 上同时只能运行 1 个免费请求，再发会返回 429（free_model_concurrency_limit）。2026-12-20 核验：官网首页公告自 2026-12-01 起不再提供免费模型，公开目录已全部转为 SC 付费计价，本条目已标记失效。",
   "claim_steps": [
     "打开 https://simplellm.eu 或 https://app.simplellm.eu 注册并创建 API Key",
     "用 GET https://simplellm.eu/api/models 或 /v1/models 确认当前价格为 0 的免费模型 ID",
@@ -33,7 +35,7 @@
   ],
   "model": "目录中价格为 0 的免费模型（以实时目录为准）",
   "type": "API",
-  "source": "https://simplellm.eu/docs/limits.html ；https://simplellm.eu/docs/models.html",
+  "source": "https://simplellm.eu/docs/limits.html ；https://simplellm.eu/docs/models.html ；https://simplellm.eu/ ；https://simplellm.eu/models",
   "product": "SimpleLLM zero-price free models",
   "providers": [
     {
@@ -42,7 +44,7 @@
     },
     {
       "name": "模型与定价",
-      "action_url": "https://simplellm.eu/docs/models.html"
+      "action_url": "https://simplellm.eu/models"
     }
   ],
   "scenes": [

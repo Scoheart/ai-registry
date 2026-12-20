@@ -1,0 +1,59 @@
+{
+  "id": "llamaparse-free-10k-credits-monthly-20261220",
+  "title": "LlamaParse（LlamaIndex）：每月 10,000 免费文档解析积分（最高 10,000 页/月）",
+  "platform": "LlamaParse",
+  "product": "LlamaParse Pay-as-you-go ($0/mo)",
+  "model": "Fast / Cost-effective / Agentic / Agentic Plus",
+  "type": "额度",
+  "deadline": null,
+  "url": "https://www.llamaindex.ai/pricing",
+  "source": "LlamaIndex 官方 LlamaParse 定价页（https://www.llamaindex.ai/pricing ，2026-12-20 核验）",
+  "summary": "据 LlamaIndex 官方定价页核实：LlamaParse（原 LlamaCloud）的 Pay-as-you-go 方案为 $0/月，每个账号每月自动获赠 10,000 免费积分（按月重置，未用完不结转；余额归零时新任务暂停，不会在未购买积分包或未开启自动充值时强行扣费）。支持 130+ 种文件格式（PDF、Office、图片等）和 80+ 种语言，提供 5 路并发解析/抽取任务以及缓存复解析免扣积分。按档位消耗积分：Fast 1 积分/页（最多 10,000 页/月）、Cost-effective 3 积分/页、Agentic 10 积分/页、Agentic Plus 25 积分/页。",
+  "claim_steps": [
+    "打开 https://cloud.llamaindex.ai/ 注册免费账号",
+    "在控制台创建 API Key",
+    "调用 LlamaParse API 解析文档，每月优先消耗 10,000 免费积分"
+  ],
+  "claim_guide": [
+    {
+      "step": "注册 LlamaParse 账号",
+      "detail": "打开 LlamaIndex Cloud 控制台注册账号，默认进入 $0/月 Pay-as-you-go 方案，每月含 10,000 免费积分。",
+      "url": "https://cloud.llamaindex.ai/"
+    },
+    {
+      "step": "创建 API Key 并选择解析档位",
+      "detail": "生成 API Key 后即可调用解析、抽取、分类与拆分 API；Fast 档 1 积分/页，缓存文件重复解析不扣积分。",
+      "url": "https://www.llamaindex.ai/pricing"
+    },
+    {
+      "step": "控制费用",
+      "detail": "保持不开启 auto-reload 即可在 10,000 免费积分用尽后自动暂停新任务，避免产生额外费用。"
+    }
+  ],
+  "providers": [
+    {
+      "name": "LlamaParse 定价页",
+      "action_url": "https://www.llamaindex.ai/pricing"
+    },
+    {
+      "name": "LlamaParse 控制台",
+      "action_url": "https://cloud.llamaindex.ai/"
+    }
+  ],
+  "agents": [],
+  "models": [
+    {
+      "name": "LlamaParse (Fast / Cost-effective / Agentic / Agentic Plus)",
+      "action_url": "https://www.llamaindex.ai/pricing"
+    }
+  ],
+  "scenes": [
+    "document",
+    "ocr"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "collected_at": "2026-12-21T05:05:00+08:00",
+  "expired": false
+}

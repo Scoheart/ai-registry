@@ -1,0 +1,39 @@
+{
+  "id": "clod-daily-free-usage-20261220",
+  "title": "CLōD 每日免费额度：文本 50 请求/200K tokens + 图片 5 张 + 视频 3 条（免绑卡）",
+  "platform": "CLōD",
+  "provider_id": "clod",
+  "summary": "据 CLōD 官网定价页 2026-12-20 核实：Free Usage 每日免费、免付款免绑卡，免费文本模型 50 请求 + 200K tokens/天（单请求上限 8,000 输入/2,000 输出 tokens），免费图片 5 张/天 + 终身 5 张 premium 图片，免费视频 3 条/天；超限直接报错、免费请求永不扣费。哪些模型免费以官网 models 页标记为准（会轮换），OpenAI 兼容基址 https://api.clod.io/v1。视频 launch 折扣价至 2026-12-31 是付费折扣、非免费档截止。B 每日重置 + D 指定模型免费。",
+  "free_terms": "Daily free usage, no payment or card: free text models 50 requests and 200K tokens/day (max 8K input / 2K output per request), 5 free images/day plus 5 lifetime premium images, 3 free videos/day; at the limit requests error, never charged. Free model lineup rotates, see official models page (official pricing page, verified 2026-12-20).",
+  "url": "https://clod.io/pricing",
+  "collected_at": "2026-12-20T20:10:00Z",
+  "deadline": null,
+  "expired": false,
+  "claim_guide": [
+    {
+      "step": "打开定价页",
+      "detail": "确认 Free Usage 每日额度与免绑卡仍有效。",
+      "url": "https://clod.io/pricing"
+    },
+    {
+      "step": "注册并创建 API Key",
+      "detail": "经官网注册（免绑卡），在 models 页确认当前免费模型标记后再调用。"
+    },
+    {
+      "step": "配置接口",
+      "detail": "OpenAI 兼容基址 https://api.clod.io/v1；超限会报错而非扣费。"
+    }
+  ],
+  "product": "CLōD API",
+  "type": "每日免费",
+  "category": "providers",
+  "section": "provider",
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-20 核实官网 https://clod.io/pricing。"
+}

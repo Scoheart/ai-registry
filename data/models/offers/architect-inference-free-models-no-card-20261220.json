@@ -1,0 +1,44 @@
+{
+  "id": "architect-inference-free-models-no-card-20261220",
+  "title": "Architect Inference：免绑卡免余额调用交易所免费模型（OpenAI / Anthropic 双协议兼容）",
+  "platform": "Architect Inference",
+  "provider_id": "architect-inference",
+  "model_ids": [
+    "architect.auto",
+    "glm-4.7-flash",
+    "glm-5.2",
+    "gpt-oss-120b"
+  ],
+  "summary": "据 Architect Inference 官方快速开始文档 2026-12-20 核实：平台为实时推理竞价路由，同时兼容 OpenAI（POST /v1/chat/completions、/v1/responses）与 Anthropic（POST /v1/messages）协议，Base URL 为 https://router.inference.ai.exchange/v1，可通过 GET /v1/models 查看当前挂单模型。官方明确说明调用免费模型无需账户余额、无需绑卡（A request to a free model needs no balance, so you can send your first requests without a card）；另首次充值 $10 及以上赠 $2 额度属充值优惠，与本条免充值免费调用相互独立。官方未在文档明示固定截止日或每日次数上限，调用前请核对实时模型挂单价格为 $0。",
+  "free_terms": "Requests to free models require no balance and no credit card; OpenAI (/v1/chat/completions, /v1/responses) and Anthropic (/v1/messages) compatible at https://router.inference.ai.exchange/v1; check GET /v1/models for current $0 offers.",
+  "url": "https://architect.co/inference/docs/quickstart",
+  "collected_at": "2026-12-20T10:58:00Z",
+  "deadline": null,
+  "expired": false,
+  "claim_guide": [
+    {
+      "step": "阅读官方文档确认免余额免费调用规则",
+      "detail": "打开 Architect Inference Quickstart 文档，确认免费模型无需余额、无需绑卡。",
+      "url": "https://architect.co/inference/docs/quickstart"
+    },
+    {
+      "step": "注册工作空间并创建 API Key",
+      "detail": "注册账号创建工作空间与 sk-architect- 密钥（无需绑卡或充值），先查询 GET https://router.inference.ai.exchange/v1/models 确认当前 $0 免费模型后再发起调用。"
+    }
+  ],
+  "product": "Architect Inference",
+  "model": "实时挂单 $0 免费模型（请以 GET /v1/models 为准）",
+  "type": "免费模型",
+  "category": "providers",
+  "section": "provider",
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "scenes": [
+    "api",
+    "chat",
+    "coding"
+  ],
+  "source": "2026-12-20 核实官方文档 https://liquidinference.ai/docs/quickstart （规范地址 https://architect.co/inference/docs/quickstart ）。"
+}

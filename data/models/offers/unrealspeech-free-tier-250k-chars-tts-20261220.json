@@ -1,0 +1,40 @@
+{
+  "id": "unrealspeech-free-tier-250k-chars-tts-20261220",
+  "title": "Unreal Speech TTS Free 档：$0 免费 25 万字符语音合成（约 6 小时音频，8 种语言 48 音色）",
+  "platform": "Unreal Speech",
+  "provider_id": "unrealspeech",
+  "model_ids": [
+    "kokoro"
+  ],
+  "summary": "据 Unreal Speech 官方定价页 2026-12-20 核实：Free 档标价 $0，提供 250,000 字符（约 6 小时音频，按约 750 字符/分钟估算）的文本转语音 API 额度，支持 8 种语言、48 种音色、逐词时间戳及流式/异步长文本合成（API 地址 https://api.v8.unrealspeech.com）。官方定价页未明示该 25 万字符为按月重置或一次性试用额度，亦未公布截止日期；请勿在控制台绑定信用卡以防误升级付费套餐。",
+  "free_terms": "Free plan at $0 includes 250,000 characters (~6 hours of TTS audio), 48 voices across 8 languages, and per-word timestamps; reset cadence (one-time vs. monthly) is not explicitly stated on the pricing page.",
+  "url": "https://unrealspeech.com/pricing",
+  "collected_at": "2026-12-20T10:58:00Z",
+  "deadline": null,
+  "expired": false,
+  "claim_guide": [
+    {
+      "step": "确认官方 Free 档额度",
+      "detail": "打开 Unreal Speech 定价页，确认 Free 档仍提供 $0 / 250K 字符额度。",
+      "url": "https://unrealspeech.com/pricing"
+    },
+    {
+      "step": "注册获取免费 API Key",
+      "detail": "注册登录并选择 Free 档获取 API Key（若提示绑卡请停止），使用 https://api.v8.unrealspeech.com 调用语音合成接口。"
+    }
+  ],
+  "product": "Unreal Speech TTS API",
+  "model": "kokoro",
+  "type": "免费档",
+  "category": "providers",
+  "section": "provider",
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "scenes": [
+    "api",
+    "audio"
+  ],
+  "source": "2026-12-20 核实官方定价页 https://unrealspeech.com/pricing。"
+}

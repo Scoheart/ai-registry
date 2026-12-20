@@ -1,0 +1,45 @@
+{
+  "id": "pinecone-inference-starter-free-embedding-rerank-20261220",
+  "title": "Pinecone Starter 免费档：每月 5M Embedding Tokens（2026-12-31 前翻倍至 10M）+ 500 次 Rerank，超额不扣费",
+  "platform": "Pinecone",
+  "provider_id": "pineconeinference",
+  "model_ids": [
+    "llama-text-embed-v2",
+    "multilingual-e5-large",
+    "pinecone-sparse-english-v0",
+    "bge-reranker-v2-m3"
+  ],
+  "summary": "据 Pinecone 官方定价页 2026-12-20 核实：Starter 免费档按月重置额度，包含 Integrated Embedding 每月 5M tokens（支持 llama-text-embed-v2、multilingual-e5-large、pinecone-sparse-english-v0、text-embedding-3-large、text-embedding-3-small，且截至 2026-12-31 限时翻倍至 10M tokens/月）与 Integrated Reranking 每月 500 次请求（bge-reranker-v2-m3）；同时含 2 GB 向量/文档存储、2M 写单元/月、1M 读单元/月、1 GB 出流量/月（AWS us-east-1）及 Assistant 每月 500k 输入 + 300k 输出 tokens。官方明确说明 Starter 档用尽月度配额后仅拦截请求，不产生超额计费，下个计费周期自动重置。",
+  "free_terms": "Starter free plan with monthly reset and no overage billing: 5M Integrated Embedding tokens/month (doubled to 10M/month promo through Dec 31, 2026) across llama-text-embed-v2, multilingual-e5-large, pinecone-sparse-english-v0, text-embedding-3-large, and text-embedding-3-small, plus 500/month bge-reranker-v2-m3 reranking requests; usage past limits is blocked until next billing period.",
+  "url": "https://www.pinecone.io/pricing/",
+  "collected_at": "2026-12-20T10:58:00Z",
+  "deadline": null,
+  "expired": false,
+  "claim_guide": [
+    {
+      "step": "确认 Starter 档推理配额",
+      "detail": "打开 Pinecone 定价页核对 Integrated Embedding 与 Integrated Reranking 的月度免费额度及 2026-12-31 翻倍活动。",
+      "url": "https://www.pinecone.io/pricing/"
+    },
+    {
+      "step": "注册并创建免费 API Key",
+      "detail": "注册 Pinecone 账号保持在 Starter 免费档，创建 API Key 调用 https://api.pinecone.io 的嵌入与重排接口。",
+      "url": "https://app.pinecone.io/"
+    }
+  ],
+  "product": "Pinecone Inference",
+  "model": "llama-text-embed-v2、multilingual-e5-large、pinecone-sparse-english-v0、bge-reranker-v2-m3（另含 text-embedding-3-large/small）",
+  "type": "每月免费额度",
+  "category": "providers",
+  "section": "provider",
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "scenes": [
+    "api",
+    "embedding",
+    "rerank"
+  ],
+  "source": "2026-12-20 核实官方定价页 https://www.pinecone.io/pricing/。"
+}

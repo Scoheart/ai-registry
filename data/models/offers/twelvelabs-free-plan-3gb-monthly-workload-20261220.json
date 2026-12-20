@@ -1,0 +1,43 @@
+{
+  "id": "twelvelabs-free-plan-3gb-monthly-workload-20261220",
+  "title": "TwelveLabs Free 档：$0/月，3 GB 媒体存储 + 每月重置多模态视频理解/Embedding 额度，免绑卡",
+  "platform": "TwelveLabs",
+  "provider_id": "twelvelabs",
+  "model_ids": [
+    "marengo3.5",
+    "pegasus1.6"
+  ],
+  "summary": "据 TwelveLabs 官方定价页 2026-12-20 核实：新注册账号默认进入 Free 免费档（$0/月，无需绑卡；仅切换至 Pay-as-you-go 时才需登记信用卡）。包含 3 GB 累计媒体存储（视频、音频、图片、文档，附带 HLS 播放、缩略图、转录与元数据）、每月重置的 Basic 工作负载额度（覆盖 Analyze、Segment、Embed、Marengo Search 与 Jockey Responses），以及每个 Marengo 索引最高 10 小时 / 100 个视频上限。Free 档无超额计费，额度或存储用尽后请求/上传自动拦截，不会产生账单。官方未公布截止日期。",
+  "free_terms": "Free plan at $0/month with no credit card required; includes 3 GB cumulative asset storage, monthly renewing Basic workload allowance (Analyze, Segment, Embed, Marengo Search, Jockey Responses), and up to 10 hours / 100 videos per Marengo index; no overage billing (requests blocked at limit).",
+  "url": "https://www.twelvelabs.io/pricing",
+  "collected_at": "2026-12-20T10:58:00Z",
+  "deadline": null,
+  "expired": false,
+  "claim_guide": [
+    {
+      "step": "确认官方 Free 档条款",
+      "detail": "打开 TwelveLabs 定价页，确认 Free 档仍为 $0/月、免绑卡且无超额计费。",
+      "url": "https://www.twelvelabs.io/pricing"
+    },
+    {
+      "step": "注册 Playground 获取 API Key",
+      "detail": "注册登录 TwelveLabs Playground，保持在 Free 档（勿绑定信用卡或切换 Pay-as-you-go），在控制台生成 API Key 调用 https://api.twelvelabs.io/v1.3。",
+      "url": "https://playground.twelvelabs.io/"
+    }
+  ],
+  "product": "TwelveLabs API",
+  "model": "marengo3.5、pegasus1.6",
+  "type": "每月免费额度",
+  "category": "providers",
+  "section": "provider",
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "scenes": [
+    "api",
+    "video",
+    "embedding"
+  ],
+  "source": "2026-12-20 核实官方定价页 https://www.twelvelabs.io/pricing。"
+}

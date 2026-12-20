@@ -1,0 +1,45 @@
+{
+  "id": "openference-dsv41-flash-1214-free-jan31-20261220",
+  "title": "Openference：DeepSeek-V4.1-Flash-1214-Free 限免至 2027-01-31 UTC（无套餐账号须 ≥$1 余额门槛）",
+  "platform": "Openference",
+  "provider_id": "openference",
+  "model_ids": [
+    "DeepSeek-V4.1-Flash-1214-Free"
+  ],
+  "summary": "据 Openference 官方免费 API 页 2026-12-20 核实：DeepSeek-V4.1-Flash-1214-Free（1.0M 上下文，支持 vision 与 tool calling）限时免费，最后免费日 2027-01-31 UTC（含当日），过后停止提供。免费调用不扣套餐额度也不扣余额；但无套餐账号须至少有 $1 credit 余额作为门槛（余额不足返回 402 free_model_requires_credits），已订阅套餐账号不必另备。必须 stream=true，否则 400。共享 30 RPM 上限，另有每日 allowance（数额官网未公布，超限 429 daily_usage_exceeded）。不要为了调用这条免费模型去充值或订阅；仅适合已有套餐或已有余额的账号。",
+  "free_terms": "DeepSeek-V4.1-Flash-1214-Free free until 2027-01-31 UTC inclusive (official free page, verified 2026-12-20); free calls never draw plan allowance or credit balance, but accounts without a plan need at least $1 credit balance on file (402 otherwise); streaming required; shared 30 RPM ceiling and an unpublished daily allowance (429 when spent). Do not top up or subscribe just for this model.",
+  "url": "https://openference.com/free-ai-api",
+  "collected_at": "2026-12-20T08:10:00Z",
+  "deadline": "2027-02-01T07:59:59+08:00",
+  "expired": false,
+  "claim_guide": [
+    {
+      "step": "确认官方免费页条款",
+      "detail": "打开 Openference 免费 API 页，确认 DeepSeek-V4.1-Flash-1214-Free 仍在 Free today 表中且最后免费日为 2027-01-31 UTC。",
+      "url": "https://openference.com/free-ai-api"
+    },
+    {
+      "step": "确认自己是否已符合门槛",
+      "detail": "已订阅套餐，或账户里已经有至少 $1 余额，才继续。不要为了这条去充值或订阅。"
+    },
+    {
+      "step": "配置调用",
+      "detail": "Base URL https://api.openference.com/v1，Bearer 鉴权，模型名 DeepSeek-V4.1-Flash-1214-Free，必须设置 stream=true。"
+    }
+  ],
+  "product": "Openference DeepSeek-V4.1-Flash-1214-Free",
+  "model": "DeepSeek-V4.1-Flash-1214-Free",
+  "type": "限时免费",
+  "category": "providers",
+  "section": "provider",
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "scenes": [
+    "api",
+    "chat",
+    "coding"
+  ],
+  "source": "2026-12-20 核实官方免费 API 页 https://openference.com/free-ai-api。"
+}

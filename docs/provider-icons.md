@@ -118,3 +118,22 @@ git grep -inF "$id" -- data/models/icons/SOURCES.md data/models/providers
 本轮有 16 项仅转换文件格式，原始摘要和转换方式记在 [来源台账](../data/models/icons/SOURCES.md)。原始 JPEG 按原尺寸解码为 PNG，逐像素对比解码数据。对受系统配色影响、在固定白底可能不可见的独立 SVG，先检查没有活动内容和外部依赖，再通过 sharp / librsvg 以默认浅色、内在尺寸导出 PNG，不修改路径、不重绘、不裁切。COCO API 的原始 SVG 由产品页内嵌，台账记录声明页面及解码后的原始摘要。原图与输出文件的摘要分别用于核对来源和验证发布。
 
 复查时优先处理仍然缺少图标且模型数较多的供应商。Maxlayer 的公开入口存在 TLS 握手问题，FastInfra 尚缺独立品牌标识，reAPI 的同名个人账号不能作为组织证据。只有找到新的厂商资料或原入口恢复后再尝试。每轮按同一份上游输入比较模型与连接字段，并在发布后抽查图片实际显示及未入选项的字母回退。
+
+## 第四轮复查（2026-12-20）
+
+以 `71cdd36f` 为基线。自第三轮以来新增 6 家，形成 252 个待核对条目。先比对当前远端 ID 集合，再计算目标。2,222 家的 95% 需要至少 2,111 个有效引用。单独统计新增供应商和原缺口，避免在不同分母上计算进展。
+
+### 能补回的遗漏
+
+- 查产品文档的 head、触屏图和文档站点的自定义标志。Geek Hub、DreamTo 可以在正式文档中核对各自图标。Phonic 的 favicon.ico 实际是 SVG，按真实文件类型保存。
+- 对照官网明确声明的原始媒体路径。Restb.ai 的 WordPress 图片链接给出了原站文件路径，核对同一张原图后保留出处。只有官网声明过并可回溯的文件才使用。
+- 从开发者组织的项目回查品牌。核对 [PixAI 的组织](https://github.com/pixai-art)、[SLNG 的项目](https://github.com/slng-ai/skills) 和 [Hyper3D 的官方开发工具](https://github.com/DeemosTech/rodin3d-skills) 等证据。JPEG 头像以原尺寸解码为 PNG，台账同时保留原始摘要。不能把同名个人账号的头像视作组织图标。
+- 对照正式更名与产品归属声明。例如 [Entrust 对 Onfido 的更名说明](https://www.entrust.com/company/onfido-is-now-entrust) 与 Entrust 身份验证文档相互印证。[Nuqta](https://nuqtai.com/en/about) 将 Mibyan 列为自己的产品，Mibyan 文档站直接提供该标志。
+- Uberduck 图标响应中，完整 SVG 结束之后多了一行非图像文本。重新获取后核对原始 SHA-256，再只提取完整 SVG 根元素并验证 XML、外部引用、主动内容和实际解码情况。图形节点保持不变。若文件本身残缺或包含危险内容则拒绝。
+
+### 无法安全采用的常见情形
+
+- Maxlayer 的 TLS 握手仍失败，reAPI 入口返回 403。记录为本次无法读取，等官网恢复或厂商提供新的公开来源再查。
+- FastInfra 的结构化数据标注为 Logo 的文件实际是宣传海报，闪电图形也用于多个装饰位置。JZSTOKEN 页头是通用 CPU 图形。站点元数据和样式类名不能单独证明是品牌专用图。
+- ChainMind 的原图约 2 MB，无损压缩后仍超过网关 512 KiB 上限。后续优先找官方发布的小尺寸版本。
+- 移动应用商店条目可以用于确认产品名、开发商与官网。按 [Apple Search API 使用条件](https://developer.apple.com/library/archive/documentation/AudioVideo/Conceptual/iTuneSearchAPI/index.html) 区分应用推广素材和可用于网关标识的来源。本轮没有将商店图片复制进目录。

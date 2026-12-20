@@ -1,0 +1,41 @@
+{
+  "id": "samtal-free-daily-caps-20261219",
+  "title": "Samtal Free €0：每日 1 agent 分钟 + 1 TTS 分钟 + 1 ASR 分钟，免绑卡",
+  "platform": "Samtal",
+  "provider_id": "samtal",
+  "summary": "据 Samtal 官网 2026-12-19 核实：Free 档 €0，每日 1 agent 分钟、1 TTS 分钟、1 ASR 分钟，10MB 知识库、1 个 API key，官网写 No card；日上限为软上限，超额可配置为停止或按超额价继续。Base URL https://api.samtal.moln.ai（OpenAI 兼容 /v1/chat/completions、/v1/embeddings，另有 TTS/ASR），Bearer 鉴权，OpenAPI https://api.samtal.moln.ai/openapi.json。官方未公布精确模型 ID（OpenAPI 中 samtal-chat-1/samtal-embed-1/spectra-v1 仅为示例/hint，chat 示例 model=default），故目录未登记模型，provider model_count=0。",
+  "free_terms": "Free EUR 0: 1 agent min/day + 1 TTS min/day + 1 ASR min/day, 10 MB knowledge, 1 API key, no card. Daily caps are soft limits with configurable halt-or-overage behaviour.",
+  "url": "https://samtal.moln.ai/",
+  "collected_at": "2026-12-19T19:11:00Z",
+  "deadline": null,
+  "expired": false,
+  "claim_guide": [
+    {
+      "step": "打开官网",
+      "detail": "确认 Free 档仍为 €0 且写 No card。",
+      "url": "https://samtal.moln.ai/"
+    },
+    {
+      "step": "创建 workspace 与 API Key",
+      "detail": "在 workspaces 创建 workspace 后于 API keys 页建 Key。若要求绑卡请停止。",
+      "url": "https://samtal.moln.ai/workspaces"
+    },
+    {
+      "step": "配置接口",
+      "detail": "Base URL https://api.samtal.moln.ai/v1（OpenAI 兼容），Bearer 鉴权；精确模型 ID 官方未公布，chat 示例 model=default。"
+    }
+  ],
+  "product": "Samtal",
+  "model": "",
+  "type": "免费档",
+  "category": "providers",
+  "section": "provider",
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-19 核实官网 https://samtal.moln.ai/、https://samtal.moln.ai/code-integration.txt 与 https://api.samtal.moln.ai/openapi.json。"
+}

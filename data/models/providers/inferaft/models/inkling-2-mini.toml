@@ -1,0 +1,19 @@
+schema = 2
+name = "Inkling 2 Mini"
+type = "chat"
+
+[limit]
+context = 262128
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.0805
+
+[cost.text.input.cache]
+read = 0.0161
+
+[cost.text.output]
+price = 0.322

@@ -1,0 +1,46 @@
+{
+  "id": "inferaft-deepseek-v41-flash-5m-daily-free-20261220",
+  "title": "Inferaft：DeepSeek V4.1 Flash 每日 500 万 tokens 免费至 2027-03-30（免套餐免绑卡）",
+  "platform": "Inferaft",
+  "provider_id": "inferaft",
+  "model_ids": [
+    "deepseek-v4.1-flash"
+  ],
+  "summary": "据 Inferaft 官方定价页 2026-12-20 核实：2027-03-30 前，无套餐、无绑卡即可每天免费使用 DeepSeek V4.1 Flash（1214 checkpoint，模型 ID deepseek-v4.1-flash）500 万 tokens（输入+输出合并计，00:00 UTC 重置）。其他模型与 deepseek-v4.1-flash-speed 加速通道需套餐（$10/30 天起）或 credits。接口为 OpenAI Chat Completions / Anthropic Messages / OpenAI Responses 三格式，Base URL https://inferaft.com/v1（Anthropic 格式 https://inferaft.com）。注册方式与速率限制官网公开页未写明，以控制台为准。",
+  "free_terms": "Free until 2027-03-30: 5M tokens/day (input plus output, resets 00:00 UTC) on deepseek-v4.1-flash without a plan or a card (official pricing page, verified 2026-12-20). Other models and the speed lane require a plan or credits.",
+  "url": "https://inferaft.com/pricing",
+  "collected_at": "2026-12-20T08:10:00Z",
+  "deadline": "2027-03-30T23:59:59Z",
+  "expired": false,
+  "claim_guide": [
+    {
+      "step": "确认官方定价页免费条款",
+      "detail": "打开 Inferaft 定价页，确认仍写 Free until March 30, 2027: 5M tokens a day on DeepSeek V4.1 Flash, without a plan or a card。",
+      "url": "https://inferaft.com/pricing"
+    },
+    {
+      "step": "注册并创建 Key",
+      "detail": "经官网注册并创建 API Key；免费档不应要求绑卡或购买套餐，若要求请停止。",
+      "url": "https://inferaft.com/"
+    },
+    {
+      "step": "配置接口",
+      "detail": "Base URL https://inferaft.com/v1，模型填 deepseek-v4.1-flash；每日 500 万 tokens（输入+输出）00:00 UTC 重置，勿误调需付费的 speed 通道或其他模型。"
+    }
+  ],
+  "product": "Inferaft",
+  "model": "deepseek-v4.1-flash",
+  "type": "每日免费额度",
+  "category": "providers",
+  "section": "provider",
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "scenes": [
+    "api",
+    "chat",
+    "coding"
+  ],
+  "source": "2026-12-20 核实官方定价页 https://inferaft.com/pricing 与官网 https://inferaft.com/。"
+}

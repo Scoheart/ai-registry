@@ -1,0 +1,19 @@
+schema = 2
+name = "Gemma 4 31B"
+type = "chat"
+
+[limit]
+context = 262128
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.11592
+
+[cost.text.input.cache]
+read = 0.011592
+
+[cost.text.output]
+price = 0.3381

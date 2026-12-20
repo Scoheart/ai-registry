@@ -1,0 +1,19 @@
+schema = 2
+name = "Kimi K3.1 Pro"
+type = "chat"
+
+[limit]
+context = 1048560
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 1.61
+
+[cost.text.input.cache]
+read = 0.161
+
+[cost.text.output]
+price = 8.05

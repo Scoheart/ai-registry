@@ -1,0 +1,19 @@
+schema = 2
+name = "Amazon Ergo"
+type = "chat"
+
+[limit]
+context = 1048560
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.805
+
+[cost.text.input.cache]
+read = 0.02415
+
+[cost.text.output]
+price = 2.415

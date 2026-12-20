@@ -1,0 +1,19 @@
+schema = 2
+name = "MiMo V2.6 Pro"
+type = "chat"
+
+[limit]
+context = 1048560
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 0.350175
+
+[cost.text.input.cache]
+read = 0.002898
+
+[cost.text.output]
+price = 0.70035

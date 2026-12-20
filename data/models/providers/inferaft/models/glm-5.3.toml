@@ -1,0 +1,19 @@
+schema = 2
+name = "GLM 5.3"
+type = "chat"
+
+[limit]
+context = 1048560
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 1.16725
+
+[cost.text.input.cache]
+read = 0.116725
+
+[cost.text.output]
+price = 3.6225

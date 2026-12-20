@@ -1,0 +1,19 @@
+schema = 2
+name = "Kimi K3"
+type = "chat"
+
+[limit]
+context = 1048560
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[cost.text.input]
+price = 2.415
+
+[cost.text.input.cache]
+read = 0.2415
+
+[cost.text.output]
+price = 12.075

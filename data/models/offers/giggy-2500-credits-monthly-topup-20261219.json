@@ -1,0 +1,44 @@
+{
+  "id": "giggy-2500-credits-monthly-topup-20261219",
+  "title": "Giggy Personal 每月补足 2,500 免费 credits（非叠加，免费产出限个人非商用）",
+  "platform": "Giggy",
+  "provider_id": "giggy",
+  "model_ids": [
+    "giggyspeech"
+  ],
+  "summary": "据 Giggy 官方文档 2026-12-19 核实：Personal 注册得 2,500 credits，此后每自然月补足至 2,500（非叠加，注册月不重复发放），Workspace 无免费额度；免费 credits 产出限个人非商用，条款写明使用每月免费 credits 不要求绑卡。Speech API Base URL https://api.giggy.ai/v1，xi-api-key 头鉴权，OpenAI 兼容 POST /v1/audio/speech 与 /v1/audio/transcriptions；model=giggyspeech 为兼容字段，不实际选模型。付费价（标准面额 100,000 credits=$1）：TTS Batch $0.60/Fast $0.80/Streaming $10（REST 拉丁语 $5）每百万字符，STT $0.02/$0.021/$0.08 每音频小时。",
+  "free_terms": "Personal: 2,500 credits at signup, topped up to 2,500 each calendar month (not stacked); Workspaces get no free grants; no payment method required for free monthly credits; free-credit output is personal, non-commercial use only.",
+  "url": "https://giggy.ai/docs/credits-billing",
+  "collected_at": "2026-12-19T19:11:00Z",
+  "deadline": null,
+  "expired": false,
+  "claim_guide": [
+    {
+      "step": "打开官方计费文档",
+      "detail": "确认仍写 Personal 每月补足至 2,500 credits、Workspace 无免费额。",
+      "url": "https://giggy.ai/docs/credits-billing"
+    },
+    {
+      "step": "注册 Personal 账号并创建 API Key",
+      "detail": "在 Speech API 页创建 Key（xi-api-key 头）。若要求绑卡请停止。",
+      "url": "https://giggy.ai/app/speech-api"
+    },
+    {
+      "step": "配置接口",
+      "detail": "Base URL https://api.giggy.ai/v1；TTS 用 /v1/audio/speech、STT 用 /v1/audio/transcriptions，model 填 giggyspeech（兼容字段）。注意免费产出仅限个人非商用。"
+    }
+  ],
+  "product": "Giggy Speech API",
+  "model": "giggyspeech",
+  "type": "每月免费额度",
+  "category": "providers",
+  "section": "provider",
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-19 核实官网 https://giggy.ai/docs/credits-billing、https://giggy.ai/docs/speech-api 与 https://giggy.ai/terms。"
+}

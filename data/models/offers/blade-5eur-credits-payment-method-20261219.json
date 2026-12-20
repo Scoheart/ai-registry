@@ -1,0 +1,51 @@
+{
+  "id": "blade-5eur-credits-payment-method-20261219",
+  "title": "Blade by Shadow 个人账户绑支付方式得 €5 credits（30 天有效，须绑卡）",
+  "platform": "Blade by Shadow",
+  "provider_id": "blade",
+  "model_ids": [
+    "qwen3.6-35b-a3b",
+    "gpt-oss-120b",
+    "deepseek-v4.1-flash-1017",
+    "qwen3-embedding-8b",
+    "whisper-large-v3-turbo",
+    "kokoro-82m",
+    "flux-2-klein",
+    "deepseek-ocr-2"
+  ],
+  "summary": "据 Blade 官方定价页 2026-12-19 核实：创建个人账户并添加支付方式得 €5 免费 credits，30 天有效（须绑卡，非免绑卡赠额）；无订阅、无最低消费，OpenAI 兼容 Base URL https://api.models.blade.sh/v1。定价为 EUR 动态价，页面列 From 价（动态倍率可达的最低价）与部分固定价，实际费率以提交时/控制台为准，故目录未把 EUR 动态价写入模型 cost。示例模型与页面价：qwen3.6-35b-a3b From €0.114/€0.766 每百万 tokens、gpt-oss-120b €0.08/€0.4、deepseek-v4.1-flash-1017 €0.27/€1.08、qwen3-embedding-8b From €0.0081、whisper-large-v3-turbo From €0.000155/音频分钟、kokoro-82m From €0.00399/音频分钟、flux-2-klein From €0.00237/图、deepseek-ocr-2 From €0.0232/€0.0232。Olala 三模型（olala-v1.0-mini-7a1b/summarise/translate）页面为 Rate not listed，未标免费。",
+  "free_terms": "EUR 5 in free credits when you create a personal account and add a payment method; valid for 30 days. Payment method required. No subscription, no minimum spend; EUR dynamic pricing with From prices on the official pricing page.",
+  "url": "https://blade.sh/models/pricing/",
+  "collected_at": "2026-12-19T19:11:00Z",
+  "deadline": null,
+  "expired": false,
+  "claim_guide": [
+    {
+      "step": "打开官方定价页",
+      "detail": "确认仍写添加支付方式得 €5 credits、30 天有效。",
+      "url": "https://blade.sh/models/pricing/"
+    },
+    {
+      "step": "创建个人账户并添加支付方式",
+      "detail": "此赠额须绑卡；不想绑卡请勿领取。留意 30 天有效期与超额扣费。"
+    },
+    {
+      "step": "配置接口",
+      "detail": "Base URL https://api.models.blade.sh/v1，模型 ID 用定价页精确 ID；动态价以提交时费率与控制台记录为准。"
+    }
+  ],
+  "product": "Blade Models API",
+  "model": "qwen3.6-35b-a3b、gpt-oss-120b、deepseek-v4.1-flash-1017 等",
+  "type": "绑卡赠额",
+  "category": "providers",
+  "section": "provider",
+  "barriers": [
+    "need_signup",
+    "need_key",
+    "need_card"
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-19 核实官网 https://blade.sh/models/pricing/。"
+}

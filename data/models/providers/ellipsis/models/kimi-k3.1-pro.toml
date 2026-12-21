@@ -1,0 +1,16 @@
+schema = 2
+name = "kimi-k3.1-pro"
+type = "chat"
+
+[cost.text.input]
+price = 2
+
+[cost.text.input.cache]
+read = 0.2
+
+[cost.text.output]
+price = 10
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

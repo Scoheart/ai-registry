@@ -1,0 +1,16 @@
+schema = 2
+name = "claude-fable-5-2"
+type = "chat"
+
+[cost.text.input]
+price = 8
+
+[cost.text.input.cache]
+read = 0.2
+
+[cost.text.output]
+price = 40
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

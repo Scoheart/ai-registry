@@ -1,0 +1,16 @@
+schema = 2
+name = "minimax-m3.1-flash"
+type = "chat"
+
+[cost.text.input]
+price = 0.075
+
+[cost.text.input.cache]
+read = 0.0075
+
+[cost.text.output]
+price = 0.3
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

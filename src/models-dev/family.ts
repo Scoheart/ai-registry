@@ -571,6 +571,8 @@ export const ModelFamilyValues = [
 
   // AllenAI
   "allenai",
+  "molmo",
+  "mechvl",
 
   // Writer
   "palmyra",

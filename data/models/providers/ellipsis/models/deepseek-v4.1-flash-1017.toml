@@ -1,0 +1,16 @@
+schema = 2
+name = "deepseek-v4.1-flash-1017"
+type = "chat"
+
+[cost.text.input]
+price = 0.3
+
+[cost.text.input.cache]
+read = 0.006
+
+[cost.text.output]
+price = 1.2
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

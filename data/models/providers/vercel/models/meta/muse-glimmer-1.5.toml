@@ -1,0 +1,19 @@
+schema = 2
+name = "Muse Glimmer 1.5 (Vercel AI Gateway)"
+type = "chat"
+
+[limit]
+context = 1048576
+
+[cost.text.input]
+price = 0.3
+
+[cost.text.input.cache]
+read = 0.04
+
+[cost.text.output]
+price = 1.2
+
+[modalities]
+input = [ "text", "image", "video" ]
+output = [ "text" ]

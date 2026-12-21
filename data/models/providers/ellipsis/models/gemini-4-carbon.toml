@@ -1,0 +1,16 @@
+schema = 2
+name = "gemini-4-carbon"
+type = "chat"
+
+[cost.text.input]
+price = 4
+
+[cost.text.input.cache]
+read = 0.2
+
+[cost.text.output]
+price = 20
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

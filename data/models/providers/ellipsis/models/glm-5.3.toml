@@ -1,0 +1,16 @@
+schema = 2
+name = "glm-5.3"
+type = "chat"
+
+[cost.text.input]
+price = 1.4
+
+[cost.text.input.cache]
+read = 0.26
+
+[cost.text.output]
+price = 4.4
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

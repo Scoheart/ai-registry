@@ -1,0 +1,19 @@
+schema = 2
+name = "DeepSeek V4 Pro (NodeHelix)"
+type = "chat"
+
+[limit]
+context = 1000000
+
+[cost.text.input]
+price = 0.792
+
+[cost.text.input.cache]
+read = 0.0264
+
+[cost.text.output]
+price = 2.376
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

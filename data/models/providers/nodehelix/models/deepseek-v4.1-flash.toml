@@ -1,0 +1,19 @@
+schema = 2
+name = "DeepSeek V4.1 Flash (NodeHelix)"
+type = "chat"
+
+[limit]
+context = 1000000
+
+[cost.text.input]
+price = 0.21
+
+[cost.text.input.cache]
+read = 0.0042
+
+[cost.text.output]
+price = 0.84
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]

@@ -1,0 +1,21 @@
+schema = 2
+name = "Olala V1.0 Mini 7A1B (OVHcloud Free)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[limit]
+context = 32768
+
+[cost.text.input]
+price = 0
+
+[cost.text.output]
+price = 0
+
+[capabilities.tools]
+supported = true
+
+[capabilities.reasoning]
+supported = true

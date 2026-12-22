@@ -1,0 +1,16 @@
+schema = 2
+name = "Arka 1.0"
+type = "chat"
+
+[limit]
+context = 262144
+
+[cost.text.input]
+price = 0.1
+
+[cost.text.output]
+price = 0.4
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]

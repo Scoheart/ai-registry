@@ -1,0 +1,8 @@
+version = 1
+type = "detection"
+
+[modalities]
+input = [ "image" ]
+output = [ "text" ]
+free = true
+free_conditions = "Trial includes 5 free detections, no credit card required. Verified 2026-12-22."

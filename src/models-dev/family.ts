@@ -16,6 +16,9 @@ export const ModelFamilyValues = [
   // Munito OCR routes
   "munito-ocr",
 
+  // Moonshot Kimi Flash (upstream Models.dev, 2026-12-22)
+  "kimi-flash",
+
   // OpenAI/GPT style
   "gpt",
   "gpt-codex",

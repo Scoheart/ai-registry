@@ -8,7 +8,7 @@
   "summary": "百炼 / QwenCloud 上线结构化决策模型 decision-model-preview：一次请求对业务状态并行做 choice（多选一）、noul（是非）与 score（量表），返回概率与置信度，不生成长文。据 QwenCloud 官方下线通知（公告日 2026-11-28，本轮 2026-12-02 15:40 北京核验）：该模型将于 2026-12-14 End of Service，到期后调用不再返回结果，不会静默改道；自公告日起 QPM/TPM 限速已在下调，此前批准的提额回到默认。官方未写 12/14 的具体时区时刻。模型页在 Singapore 与 China North 2 (Beijing) 价目目前仍写 Limited-time free，并声明只展示原价、促销以控制台为准。走 POST /compatible-mode/v1/systemone（需 WorkspaceId），需百炼 API Key；不能当普通 Chat Completions 用。",
   "source": "ListenJet；状态更新据 X 上的报道 @TheoZhang3321（https://x.com/TheoZhang3321/status/2127946544716612017，北京时间 2026-12-02 10:02），已回 https://docs.qwencloud.com/changelog/model-deprecations/decision-model-preview 核验",
   "collected_at": "2026-10-12T10:48:23+08:00",
-  "expired": false,
+  "expired": true,
   "source_post_id": "2109472007960072503",
   "product": "阿里云百炼 decision-model-preview",
   "providers": [

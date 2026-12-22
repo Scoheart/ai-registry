@@ -8,7 +8,7 @@
   "summary": "本轮对照 2026-12-01 21:00 快照，Fireworks 官方微调文档 https://docs.fireworks.ai/fine-tuning/models.md 已将 Muse Glimmer 30B SFT “free to train until November 30, 2026” 改为 “until December 7, 2026。”cookbook 同步改为免费可通过 UI 和 Serverless Training API 用到 12/7，并写优惠覆盖在 2026-12-08T00:00:00-08:00 之前启动的 LoRA SFT 任务，超时除非传入 --allow-paid；仍写 No credit card required。免费范围仍仅限该模型的 LoRA SFT；RL、DPO、全参训练、部署及训练之外的推理不在范围内。但 https://fireworks.ai/pricing 仍写 free through November 30，与文档冲突。上一轮曾按当时 cookbook 把 11/30 PT 截止视为已结束；现文档出现延期，定价页未跟进。应以控制台或 API 能否在不传 --allow-paid 的情况下启动 LoRA SFT 为准。本轮未登录控制台，也未提交训练任务。",
   "source": "Fireworks 官方微调文档 https://docs.fireworks.ai/fine-tuning/models.md 、cookbook https://docs.fireworks.ai/fine-tuning/training-api/cookbook/muse-glimmer.md 与定价页（本轮 2026-12-02 09:10 核验）",
   "collected_at": "2026-10-22T05:50:00+08:00",
-  "expired": false,
+  "expired": true,
   "source_post_id": "2113021286524076331",
   "post_time_bj": "2026-10-22T05:35:07+08:00",
   "product": "Fireworks AI",

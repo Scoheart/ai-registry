@@ -1,0 +1,10 @@
+schema = 2
+name = "text-embedding-3-small (Upstash Vector)"
+type = "embedding"
+
+[limit]
+context = 8191
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

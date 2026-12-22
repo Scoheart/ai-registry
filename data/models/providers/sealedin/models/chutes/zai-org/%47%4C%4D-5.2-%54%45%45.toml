@@ -1,0 +1,16 @@
+schema = 2
+name = "GLM-5.2 (SealedIn)"
+type = "chat"
+
+[limit]
+context = 1048576
+
+[cost.text.input]
+price = 1.25
+
+[cost.text.output]
+price = 3.95
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

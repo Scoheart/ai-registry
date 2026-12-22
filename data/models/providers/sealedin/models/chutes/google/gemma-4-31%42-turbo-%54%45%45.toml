@@ -1,0 +1,16 @@
+schema = 2
+name = "Gemma-4-31B Turbo (SealedIn)"
+type = "chat"
+
+[limit]
+context = 131072
+
+[cost.text.input]
+price = 0.12
+
+[cost.text.output]
+price = 0.37
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

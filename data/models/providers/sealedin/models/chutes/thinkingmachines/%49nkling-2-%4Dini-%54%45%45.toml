@@ -1,0 +1,16 @@
+schema = 2
+name = "Inkling-2-Mini (SealedIn)"
+type = "chat"
+
+[limit]
+context = 262144
+
+[cost.text.input]
+price = 0.0241
+
+[cost.text.output]
+price = 0.0965
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

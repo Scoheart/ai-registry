@@ -1,0 +1,16 @@
+schema = 2
+name = "Gemma-4-26B (SealedIn)"
+type = "chat"
+
+[limit]
+context = 262144
+
+[cost.text.input]
+price = 0.032
+
+[cost.text.output]
+price = 0.117
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

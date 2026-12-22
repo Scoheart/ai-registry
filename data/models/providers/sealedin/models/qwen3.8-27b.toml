@@ -1,0 +1,16 @@
+schema = 2
+name = "Qwen3.8-27B (SealedIn)"
+type = "chat"
+
+[limit]
+context = 262144
+
+[cost.text.input]
+price = 0.06
+
+[cost.text.output]
+price = 1.35
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

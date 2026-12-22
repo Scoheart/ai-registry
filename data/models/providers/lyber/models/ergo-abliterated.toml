@@ -1,0 +1,16 @@
+schema = 2
+name = "Ergo Uncensored (Lyber)"
+type = "chat"
+
+[limit]
+context = 1048576
+
+[cost.text.input]
+price = 1.1
+
+[cost.text.output]
+price = 3.33
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

@@ -1,0 +1,16 @@
+schema = 2
+name = "Ergo (SealedIn)"
+type = "chat"
+
+[limit]
+context = 1048576
+
+[cost.text.input]
+price = 0.85
+
+[cost.text.output]
+price = 2.65
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

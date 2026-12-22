@@ -1,0 +1,16 @@
+schema = 2
+name = "CyberSeek 1214 (Lyber)"
+type = "chat"
+
+[limit]
+context = 1040000
+
+[cost.text.input]
+price = 0.33
+
+[cost.text.output]
+price = 1.33
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

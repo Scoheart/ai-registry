@@ -4,6 +4,8 @@ import { join, resolve } from 'node:path';
 import { parseArgs } from 'node:util';
 import { readModelSnapshot, writeModelShards } from './model-shards.ts';
 import { readModelSources } from '../src/model-source.ts';
+import { buildTimeline } from '../src/timeline.ts';
+import timelineAliases from '../data/models/timeline-aliases.json' with { type: 'json' };
 import { compileCatalogFeed } from '../src/compile.ts';
 import { standardCatalog, verifyUpstream } from '../src/standard-catalog.ts';
 import { checkSnapshot, projectApplication, linkedProviders } from '../src/public-catalog.ts';
@@ -58,7 +60,9 @@ if (previous) {
 }
 const { catalog: combined, gaps } = standardCatalog(primary, merged, sources);
 const shards = linkedProviders(primary, catalog, bases, links);
+const timeline = buildTimeline(sources.labs, sources.definitions, timelineAliases);
 await writeModelShards(modelDist, shards);
+await writeSnapshot(join(modelDist, 'timeline.json'), JSON.stringify(timeline) + '\n');
 const definitions = { labs: sources.labs, models: sources.definitions };
 await writeSnapshot(join(modelDist, 'definitions.json'), JSON.stringify(definitions) + '\n');
 await writeSnapshot(join(modelDist, 'api.json'), JSON.stringify(combined.providers) + '\n');

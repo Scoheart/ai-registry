@@ -128,11 +128,11 @@ test('source data and public artifacts have separate, canonical locations', () =
   assert.deepEqual(files('data'), ['agents', 'mcps', 'models']);
   assert.deepEqual(files('data/agents'), ['offers']);
   assert.deepEqual(files('data/mcps'), ['offers', 'servers.json']);
-  assert.deepEqual(files('data/models'), ['icons', 'labs', 'models', 'offers', 'providers']);
+  assert.deepEqual(files('data/models'), ['icons', 'labs', 'models', 'offers', 'providers', 'timeline-aliases.json']);
   assert.deepEqual(files('dist'), ['agents', 'mcps', 'models']);
   assert.deepEqual(files('dist/agents'), ['offers.json', 'offers.json.sha256']);
   assert.deepEqual(files('dist/mcps'), ['offers.json', 'offers.json.sha256', 'servers.json', 'servers.json.sha256']);
-  for (const name of ['icons', 'icons.sha256', 'index.json', 'index.json.sha256', 'offers.json', 'offers.json.sha256']) {
+  for (const name of ['icons', 'icons.sha256', 'index.json', 'index.json.sha256', 'offers.json', 'offers.json.sha256', 'timeline.json', 'timeline.json.sha256']) {
     assert(files('dist/models').includes(name));
   }
   assert(!files('.').includes('icons'));

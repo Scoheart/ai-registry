@@ -21,6 +21,7 @@ test('built standard and application catalogs agree with their indexes and provi
     mkdirSync(dirname(file), { recursive: true });
     writeFileSync(file, text);
   }
+  put('timeline-aliases.json', '{}');
   put('labs/lab/lab.toml', 'schema = 2\nname = "Lab"\n');
   const labModel = (name: string, extra = '') => `schema = 2\n${extra}name = "${name}"\n` +
     'description = "Synthetic model"\nfamily = "gpt"\nopen_weights = false\nrelease_date = "2025-01-01"\n' +
@@ -79,6 +80,12 @@ test('built standard and application catalogs agree with their indexes and provi
   const definitions = readSnapshot('definitions.json');
   assert.equal(definitions.labs.lab.name, 'Lab');
   assert.equal(definitions.models['lab/audio'].v2_only, true);
+  assert.deepEqual(readSnapshot('timeline.json'), {
+    version: 1, labs: { lab: { name: 'Lab' } },
+    releases: [{ date: '2025-01-01', lab: 'lab', models: [
+      { id: 'lab/audio', name: 'Audio' }, { id: 'lab/model', name: 'Model' },
+    ] }],
+  });
   const coverage = readSnapshot('coverage.json');
   assert.deepEqual(combined, { providers: api, models });
   assert(Object.hasOwn(api, 'host'));

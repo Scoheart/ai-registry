@@ -6,12 +6,27 @@ Maintain model, MCP and agent inputs in `data/`. The build writes public snapsho
 | --- | --- |
 | `dist/models/api.json`, `models.json`, `catalog.json` | Strict Models.dev V1 providers, model metadata and the combined pair |
 | `dist/models/definitions.json` | Registry lookup for V2 lab metadata and models, including V2-only definitions |
+| `dist/models/timeline.json` and `timeline.json.sha256` | Model Gateway release history by lab and publication date |
 | `dist/models/coverage.json` | Fields that keep a provider or deployment out of the strict view |
 | `dist/models/index.json`, `providers/<id>.json`, `packs/<pack>.jsonl` | AI Gateway, Arca, Free incremental and bulk downloads |
 | [`dist/models/icons/`](./dist/models/icons) and [icon manifest](./dist/models/icons.sha256) | AI Gateway, Arca |
 | [`dist/mcps/servers.json`](./dist/mcps/servers.json) and [SHA-256](./dist/mcps/servers.json.sha256) | AI Gateway, Arca, and other consumers of the MCP Registry data format |
 
 Fetch these files from `https://raw.githubusercontent.com/Scoheart/ai-registry/main/` followed by the path in the table. To pin a release, use the same full Git commit SHA in the JSON, checksum, and icon URLs. The checksum covers the exact JSON bytes. Each line of the icon manifest contains the lowercase SHA-256, two spaces, and the icon filename from the provider's `icon` field.
+
+## Model release timeline
+
+The model build projects the same public lab definitions as `definitions.json` into a standalone
+version 1 snapshot. Read `timeline.json` and its checksum at the same revision. Each entry in
+`releases` groups one lab and one `release_date`, with `models` ordered by canonical ID. Dates
+sort newest first, with month-only records after the known days in that month. The `labs`
+map uses the ID when a display name is unavailable. Provider deployments, catalog refreshes
+and edits to `last_updated` do not create releases.
+
+Only reviewed pairs in [timeline-aliases.json](data/models/timeline-aliases.json) collapse
+into one model. The canonical entry retains the other IDs in `aliases`. Both definitions must
+exist, belong to the same lab and share the same release date. Review a mapping if a rolling
+alias moves. Other consumers can continue using the existing V1 and V2 files unchanged.
 
 ## Public offers for Free
 

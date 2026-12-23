@@ -128,7 +128,7 @@ test('source data and public artifacts have separate, canonical locations', () =
   assert.deepEqual(files('data'), ['agents', 'mcps', 'models']);
   assert.deepEqual(files('data/agents'), ['offers']);
   assert.deepEqual(files('data/mcps'), ['offers', 'servers.json']);
-  assert.deepEqual(files('data/models'), ['icons', 'labs', 'models', 'offers', 'providers']);
+  assert.deepEqual(files('data/models'), ['icons', 'labs', 'models', 'offers', 'pricing-rules.json', 'providers']);
   assert.deepEqual(files('dist'), ['agents', 'mcps', 'models']);
   assert.deepEqual(files('dist/agents'), ['offers.json', 'offers.json.sha256']);
   assert.deepEqual(files('dist/mcps'), ['offers.json', 'offers.json.sha256', 'servers.json', 'servers.json.sha256']);

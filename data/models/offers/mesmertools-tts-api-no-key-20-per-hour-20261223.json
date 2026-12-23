@@ -1,0 +1,26 @@
+{
+  "id": "mesmertools-tts-api-no-key-20-per-hour-20261223",
+  "title": "MesmerTools TTS API 免 Key 免费（20 次/小时）",
+  "platform": "MesmerTools",
+  "product": "MesmerTools Text to Speech API",
+  "model": null,
+  "type": "免费档",
+  "deadline": null,
+  "url": "https://mesmer.tools/api-tools/tts",
+  "source": "MesmerTools 官方 API 文档 https://mesmer.tools/api-tools/tts（2026-12-23 核实）",
+  "summary": "据官方文档 2026-12-23 核实：GET/POST /api/v1/tts 无需认证/API Key/注册，限速 20 次生成/小时，单次文本上限 2000 字符；quality=high 为 Azure GPT-audio 旁白音（hq_female/hq_male），quality=low 为 Kokoro-82M（经 OpenRouter），返回 CDN MP3 URL 并边缘缓存；batch 端点需 admin token 不在免费范围。H 无需 Key 公开接口。另有浏览器端本地 TTS（10 英文音色、免注册）。",
+  "free_terms": "No authentication, no API key, no signup; rate limited to 20 generations per hour; up to 2000 characters per request; high=Azure GPT-audio narrator, low=Kokoro-82M via OpenRouter; returns CDN MP3 URL (official docs, verified 2026-12-23).",
+  "claim_steps": ["打开官方 API 文档确认免费条款仍有效", "直接调用 GET/POST https://mesmer.tools/api/v1/tts"],
+  "claim_guide": [
+    {"step": "打开官方页面", "detail": "确认免费条款与限速仍有效。", "url": "https://mesmer.tools/api-tools/tts"},
+    {"step": "直接调用", "detail": "无需注册或 Key，按文档传 text/voice/quality 参数。"}
+  ],
+  "providers": [],
+  "agents": [],
+  "models": [],
+  "scenes": ["tts"],
+  "barriers": [],
+  "category": "models",
+  "expired": false,
+  "collected_at": "2026-12-23T07:56:00Z"
+}

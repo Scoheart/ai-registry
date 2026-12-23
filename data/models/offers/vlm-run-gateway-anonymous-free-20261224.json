@@ -1,0 +1,15 @@
+{
+  "id": "vlm-run-gateway-anonymous-free-20261224",
+  "title": "VLM Run：匿名视觉模型 API 每 IP 每日 $2 用量上限",
+  "summary": "官方文档允许匿名使用公开模型（无 Authorization 或 Bearer vlmrun），请求限制同时为每 IP 10 次/分钟、30 次/小时、100 次/天；模型清单和推理共享计数，同一 NAT/代理共享。每 IP 每日另有 $2 用量成本上限，从首次计费起算；越过上限的调用完成后，下一次请求返回 429。需正常 User-Agent。标记 API key 或 paid 的模型不属于匿名资格；真实 API Key 调用计入组织账单、没有该 $2 上限，不要把注册 API Key 误当无条件免费。官方曾公布 alpha 免费，具体终止时间未知。匿名资格未实测。",
+  "url": "https://docs.vlm.run/gateway/rate-limits",
+  "expired": false,
+  "deadline": null,
+  "provider_id": "vlm-run",
+  "platform": "VLM Run",
+  "product": "VLM Run Gateway",
+  "type": "匿名 API 免费用量",
+  "free_terms": "公开匿名模型：每 IP 10/min、30/h、100/day，同时 $2/day 用量上限（首次计费起算）；付费和需 API key 的模型排除，注册真实 key 后组织计费。",
+  "source": "https://docs.vlm.run/gateway/rate-limits · https://docs.vlm.run/gateway/authentication · https://docs.vlm.run/gateway/openai-compatibility · https://vlm.run/blog/introducing-gateway",
+  "collected_at": "2026-12-23T19:02:56.198793+00:00"
+}

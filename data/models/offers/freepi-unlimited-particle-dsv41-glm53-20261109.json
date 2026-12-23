@@ -1,12 +1,12 @@
 {
   "id": "freepi-unlimited-particle-dsv41-glm53-20261109",
-  "title": "free-pi：Particle / DeepSeek V4.1 Flash / GLM 5.3 Flash 限时不限量（不扣每日额度）",
+  "title": "Freepi：登录 CLI/桌面端三款模型限时不限量（非 API）",
   "model": "Particle、DeepSeek V4.1 Flash、GLM 5.3 Flash",
   "type": "限时",
   "deadline": null,
   "url": "https://x.com/tryfreepi/status/2118823482515431881",
-  "summary": "官方账号 @tryfreepi 11/6 宣布周末活动：Particle-1、DeepSeek V4.1 Flash、GLM 5.3 Flash 在 free-pi 终端 Agent 里限时不限量、不扣每日积分。changelog（v0.6.14，11/5）写明这三款 “Free Unlimited for a limited time, use no credits”；Particle 与 DeepSeek V4.1 Flash 模型页此刻仍标 “🔥 Free Unlimited: limited time”。这是在每日免费额度之外的限时加码。创始人 11/8 仍在说 this weekend，也说过取决于供应商能撑多久；官网未写硬截止日。其他模型走每日额度。同时只能开一个会话，会话可能用于训练。",
-  "source": "X @tryfreepi；官网 changelog https://freepi.ai/changelog 与模型页 https://freepi.ai/models/particle 、https://freepi.ai/models/deepseek-v4.1-flash 核实",
+  "summary": "官方定价与模型限制文档确认，登录后的 CLI 和 Desktop 用户可限时不限量使用 DeepSeek V4.1 Flash、Particle-1 和 GLM 5.3 Flash，不扣每日额度；访客、Web Handoff、Bots 和 Inference API 均不适用这一不限量通道。其他免费模型额度由服务端动态设置，官网明确不公布固定额度，按账户与登录方式可能不同，使用 /usage 查实际剩余额度与重置时间。定价页称 UTC 零点重置；用完后可能改用低速剩余算力。免费档登录账号最多 4 个并行会话，购买/赠送积分钱包同一时间只允许 1 条流。CLI/桌面免费档无需自备模型 Key 或绑卡，但广告和免费数据条款覆盖推理成本。免费请求的提示词、代码、工具结果等可能被存储、用作训练、分享或出售/许可，敏感信息过滤并不保证完整；不要提交敏感代码、凭据或私人数据。不限量通道随时可停止，未公布截止日。",
+  "source": "https://freepi.ai/pricing · https://freepi.ai/docs/models-and-limits · https://freepi.ai/terms（2026-12-23 复核；原活动来源保留）",
   "collected_at": "2026-11-09T03:50:00+08:00",
   "expired": false,
   "source_post_id": "2118823482515431881",
@@ -61,14 +61,15 @@
     },
     {
       "step": "领取或启用免费额度",
-      "detail": "主要在客户端、IDE 或插件里领取，不只是网页开一个 Key。都要装客户端/插件，或 GitHub 登录，或候补邀请。不适合批量自动网页申请。如何领取：终端运行 npx free-pi-cli@latest（需 Node 22.15+）→ 用 GitHub 在 freepi.ai 登录（点 Connect this terminal，不绑卡、不用 API Key）→ /model 切到 particle、deepseek-v4.1-flash 或 glm-5.3-flash。这三款限时不扣每日积分。其他模型走每日额度"
+      "detail": "在登录后的 CLI/桌面端核对模型列表的 Free Unlimited（限时）标记；其他模型查看 /usage 动态日额度，不按旧 15k 数值推定。"
     },
     {
       "step": "验证是否成功",
-      "detail": "在应用内对目标模型发一条短消息，或查看用量页出现了免费额度/次数，即表示领取成功。若完全没有 API Key 入口，就不必强行去找"
+      "detail": "查看当前模型、实际免费限额和重置时间。未实际调用不等于领取成功；免费内容可能被存储、训练或出售，不提交敏感材料。"
     }
   ],
   "claim_steps": [
-    "终端运行 npx free-pi-cli@latest（需 Node 22.15+）→ 用 GitHub 在 freepi.ai 登录（点 Connect this terminal，不绑卡、不用 API Key）→ /model 切到 particle、deepseek-v4.1-flash 或 glm-5.3-flash。"
-  ]
+    "在官方 CLI/桌面端登录，并在模型列表确认 Free Unlimited（限时）标记；仅用非敏感数据，检查 /usage，不把该权益当作 Inference API 额度。"
+  ],
+  "free_terms": "仅登录 CLI/桌面的三款模型限时不限量；其他免费模型动态日额度，不公布固定值。免费数据可被用于训练、分享或出售；API/Bots/Handoff/访客不享受不限量。"
 }

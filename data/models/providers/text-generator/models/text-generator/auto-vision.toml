@@ -1,0 +1,10 @@
+schema = 2
+name = "Auto Vision"
+type = "chat"
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]

@@ -1,0 +1,10 @@
+schema = 2
+name = "All Rounder / Top Shelf / Jiffy (display names; verbatim model IDs only via GET /v1/models after key creation)"
+type = "chat"
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]

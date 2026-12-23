@@ -1,0 +1,16 @@
+schema = 2
+name = "Nemotron 3.5 Decision"
+type = "decision"
+
+[limit]
+context = 262144
+
+[cost.text.input]
+price = 0.04
+
+[cost.text.output]
+price = 0.0
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

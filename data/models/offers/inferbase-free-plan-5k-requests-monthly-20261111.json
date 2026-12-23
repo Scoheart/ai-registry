@@ -1,18 +1,17 @@
 {
   "id": "inferbase-free-plan-5k-requests-monthly-20261111",
-  "title": "Inferbase 免费档：每月 5,000 次请求 + 每天 $0.50 托管推理（免绑卡）",
-  "deadline": "",
+  "title": "Inferbase 免费档：每月 5,000 次网关请求；托管推理新组织前 10 天每日 50 次 / $0.50",
+  "deadline": null,
   "url": "https://inferbase.ai/pricing",
-  "summary": "据 Inferbase 官方定价页核实，Free 计划为 $0、无时间限制、无需信用卡。对输出价不超过 $2/百万 tokens 的托管聊天/嵌入/重排模型，每天另有 100 次请求和 $0.50 用量免费；接口兼容 OpenAI 与 Anthropic。限额：5,000 成功请求/月（每月 1 日 00:00 UTC 重置），托管合格模型每天 100 次 + $0.50，约 60 RPM/Key、组织级托管 10 RPM，单次约 8,192 输入/1,024 输出。无需绑卡或信用卡。",
+  "summary": "据官方定价页现行条款，Free 网关计划 $0，免绑卡；每组织每月 5,000 次成功请求，包含自带 Key 与托管请求，按 UTC 每月 1 日零点重置。自带 Key 无试用期限，但实际模型费用由原供应商收取。托管聊天、嵌入、重排模型仅在组织前 10 天每日 50 次请求、$0.50 用量免费（提供方输出价不超过 $2/百万 token）；一次购买至少 $10 额度后才可长期保留该每日限额。单 Key 60 RPM，组织级托管免费 10 RPM，单次最多 8192 输入/1024 输出。超出每日免费限额可消耗已购买余额，除非手动关闭付费超额；较贵模型及图像、音频、视频用付费余额。无余额时拒绝超额付费请求。不要把网关免费请求数等同于永久免费模型推理。",
   "claim_steps": [
     "打开 https://inferbase.ai/pricing 确认 Free 档后注册",
     "在 Gateway › API keys 创建 inf_ 开头的 API key",
-    "base_url 填 https://api.inferbase.ai/v1，model 可填 auto",
-    "注意每月 5000 次与每天 $0.50/100 次的托管限额"
+    "base_url 填 https://api.inferbase.ai/v1，明确选择符合免费资格的托管模型，勿依赖未核实费用的自动路由",
+    "仅需免费时检查免费托管模型资格，按组织每日 50 次/$0.50 及首 10 天限制；若已有余额，关闭付费超额避免自动消耗。"
   ],
   "collected_at": "2026-11-11T00:40:00+08:00",
   "expired": false,
-  "auto_claim": null,
   "platform": "Inferbase",
   "claim_guide": [
     {
@@ -22,7 +21,7 @@
     },
     {
       "step": "注册并进入控制台",
-      "detail": "在官网注册/登录账号。官方定价页写明 Free 档 $0、无时间限制、无需信用卡。不要主动去绑卡或开通付费。遇到人机验证请自行完成，不要寻找绕过方法",
+      "detail": "Free 网关计划 $0、免绑卡；托管模型仅组织前 10 天免费，长期保留每日额度需一次充值至少 $10。不要为领取试用而充值或开启付费。",
       "url": "https://inferbase.ai/"
     },
     {
@@ -32,12 +31,12 @@
     },
     {
       "step": "按官方兼容接口调用",
-      "detail": "OpenAI SDK 可将 base_url 设为 https://api.inferbase.ai/v1 或 https://api.inferbase.ai/api/v1/inference，Authorization: Bearer inf_...。model 可填 auto（由路由策略选择），或填写控制台允许的托管模型 ID。也兼容 Anthropic Messages（base 用 https://api.inferbase.ai ）"
+      "detail": "按官方文档配置兼容 API，选择明确符合免费日限额的托管模型；自动路由可能选择付费模型，须核对路由和费用限制，关闭付费超额后再调用。自带 Key 由原供应商计费。"
     }
   ],
   "model": "Inferbase 托管合格模型（输出价 ≤ $2/MTok，清单以控制台为准）",
   "type": "API",
-  "source": "https://inferbase.ai/pricing ；https://inferbase.ai/docs/api",
+  "source": "https://inferbase.ai/pricing · https://inferbase.ai/docs/api（2026-12-23 复核）",
   "product": "Inferbase Free plan",
   "providers": [
     {
@@ -62,5 +61,7 @@
   ],
   "barriers": [
     "need_key"
-  ]
+  ],
+  "free_terms": "网关每月 5,000 次成功请求；托管免费限定组织首 10 天，每日 50 次且 $0.50；充值至少 $10 后才延续该每日额度，自带 Key 推理由原供应商计费。",
+  "auto_claim": null
 }

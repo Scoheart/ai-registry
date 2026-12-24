@@ -1,14 +1,14 @@
 {
   "id": "plugsky-free-plan-no-card-20261201",
-  "title": "Plugsky Free：免绑卡免费档，新账号每天 100 次请求 / 5 万 tokens",
+  "title": "Plugsky Free：免绑卡，滚动 5 小时免费额度",
   "platform": "Plugsky",
   "product": "Plugsky API",
   "model": "plugsky-micro / plugsky-lite",
   "type": "免费档",
   "deadline": null,
   "url": "https://plugsky.com/pricing",
-  "source": "官方定价页 https://plugsky.com/pricing 与免费 Key 页 https://plugsky.com/free-api-key 本轮 2026-12-01 核验。",
-  "summary": "据 Plugsky 官方定价页与免费 Key 页本轮核验：Free 档价格为 0 美元，官方写不要求信用卡，并提供 OpenAI 兼容接口。2026-11-02 起创建的新账号限额为每天 100 次请求、5 万 tokens、并发 1、每分钟 30 次，单次最大输入 32K、输出 2K；更早账号在迁移完成前仍为每天 500 次请求、25 万 tokens。每日限额按 00:00 UTC 重置，触达上限返回 429 并带升级链接，官方把 Free 写成长期档而非倒计时试用，并写不会因不活跃删除账号。免费档只能用自有模型 plugsky-micro 与 plugsky-lite（lite 可接受图像），完整模型目录仅付费档提供。须注册并验证邮箱后才能创建 Key，每账号最多 2 个 Key。定价页另有付费档首月 3 折（上限 20 美元）至 2026-12-31，那是付费折扣，不要为此升级或绑卡。官方写触达上限后停止在免费档并返回 429，但不要打开付费升级。",
+  "source": "https://plugsky.com/pricing · https://plugsky.com/docs · https://plugsky.com/free-api-key",
+  "summary": "Free 档为 $0、免卡，OpenAI 兼容接口仅 plugsky-micro 与 plugsky-lite（lite 支持图像）。官方定价页称 2026-11-02 起的新账号每滚动 5 小时约 21 次请求、10,400 tokens（并发 1），此前账号约 105 次、52,000 tokens（并发 2，迁移结束前）；文档将较低额度描述为最近 24 小时创建的账号、旧账号为较高档，因此具体分组以实际控制台和响应限额为准。每日 100/50,000 或 500/250,000 仅为参考，不在 UTC 午夜硬重置。每分钟 30 次，单次最大输入 32K、输出 2K，最多 2 个 API Key；触及滚动窗口上限返回 429/Retry-After，最早小时用量到期自动恢复。须注册验证邮箱后创建 Key，完整模型目录和 Agent Cloud 为付费档。",
   "claim_steps": [
     "打开 https://plugsky.com/free-api-key 或 https://plugsky.com/pricing 确认 Free 档仍写 0 美元、免绑卡",
     "注册账号（可用 Google 或邮箱），验证邮箱后进入 Dashboard → API Keys 创建 Key",
@@ -35,7 +35,7 @@
       "step": "配置调用",
       "detail": "Base URL 使用 https://api.plugsky.com/v1，模型只用 plugsky-micro 或 plugsky-lite。测试时建议把 max_tokens 设在 512 或更低，免费档输出上限为 2000。",
       "url": "https://plugsky.com/free-api-key",
-      "note": "触达每日上限会返回 429。不要点升级链接，也不要绑卡。"
+      "note": "触达滚动 5 小时上限返回 429；查看 Retry-After 及配额响应头，不要付费升级。"
     }
   ],
   "providers": [
@@ -67,5 +67,6 @@
     "at": "2026-12-01T15:17:38+08:00"
   },
   "expired": false,
-  "collected_at": "2026-12-01T15:17:38+08:00"
+  "collected_at": "2026-12-01T15:17:38+08:00",
+  "free_terms": "每滚动 5 小时约 21 次/10,400 tokens 或 105 次/52,000 tokens（旧档迁移中）；两组资格口径存在差异，以控制台/响应头为准。免卡，无每日午夜硬重置。"
 }

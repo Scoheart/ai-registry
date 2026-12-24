@@ -1,15 +1,15 @@
 {
   "id": "keenable-search-fetch-mcp-monthly-100k-free-20261224",
   "title": "Keenable：搜索/网页读取 MCP 每月 10 万次免费额度，免注册共享 1,000 次/小时/IP",
-  "summary": "官方价格页与费用指南明确 REST API 和 MCP https://api.keenable.ai/mcp 共用组织额度，按组织创建日每月重置（短月末日），通常 10 万次；使用临时或隐私邮箱且未绑卡只给 1,000 次/月。搜索按请求计，批量读取按实际页面计，单项当前 1 credit。默认组织 10 请求/秒；无账户、无密钥可用 IP 共享池 1,000 次/小时及每端点 10 请求/秒/IP，非独享保证。已认证额度耗尽且无购买余额时 HTTP API 返回 402；标准购买价每千次 $4，可主动选择自动充值，未公布免费档到期日。",
+  "summary": "REST API 与 MCP 共用组织额度，按组织创建日每月重置（短月末日），通常 10 万次；使用临时或隐私邮箱且未绑卡只给 1,000 次/月。搜索按请求计，批量读取按实际页面计，单项当前 1 credit。默认组织 10 请求/秒；免注册公共池按 IP 共享 1,000 次/小时，HTTP 与 MCP 共享小时及秒级限流（以官方限流文档和实际响应为准），另外共享滚动 30 天匿名预算，按标价计量、IPv6 按 /64，具体预算未公布，耗尽返回 429/工具错误而不收费。目录免登录入口 https://api.keenable.ai/mcp-public，普通 https://api.keenable.ai/mcp 也支持无 Key。已认证额度耗尽且无购买余额时 HTTP API 返回 402；标准购买价每千次 $4，可主动选择自动充值。默认和匿名请求记录查询、URL、提示与结果，无固定公开日志保留期；免费服务为云端托管。未公布免费档到期日。",
   "url": "https://keenable.ai/pricing",
   "expired": false,
   "deadline": null,
   "platform": "Keenable",
   "product": "Keenable MCP / Search API",
   "type": "免费档",
-  "free_terms": "一般组织每月 100,000 次搜索/网页读取，免卡；特殊邮箱无卡为 1,000 次/月；免注册公共池 1,000 次/小时/IP。",
-  "source": "https://keenable.ai/pricing · https://keenable.ai/mcp · https://docs.keenable.ai/guides/cost-at-volume",
+  "free_terms": "一般组织每月 100,000 次搜索/网页读取，免卡；特殊邮箱无卡为 1,000 次/月；免注册公共池 1,000 次/小时/IP，HTTP/MCP 共用，另受未公布金额的滚动 30 天匿名预算约束。",
+  "source": "https://keenable.ai/pricing · https://keenable.ai/mcp · https://docs.keenable.ai/guides/cost-at-volume · https://docs.keenable.ai/guides/keyless-access · https://docs.keenable.ai/rate-limits · https://docs.keenable.ai/data-privacy",
   "collected_at": "2026-12-24T12:59:00Z",
   "section": "provider"
 }

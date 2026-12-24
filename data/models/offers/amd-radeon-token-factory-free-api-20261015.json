@@ -1,12 +1,12 @@
 {
   "id": "amd-radeon-token-factory-free-api-20261015",
-  "title": "AMD Radeon Cloud Token Factory：Public Free Model APIs（DeepSeek / Qwen / GLM 等）",
+  "title": "AMD Radeon Cloud Token Factory：中国区免费模型 API（试用与开发）",
   "model": "DeepSeek-V4-Flash / Qwen3.8-Flash-Next / GLM-5.3-Flash 等",
   "type": "API",
   "deadline": null,
-  "url": "https://x.com/SWlOyxeQgK62610/status/2110627177163309082",
-  "summary": "AMD 中国区 Radeon Cloud「Token Factory」提供常驻 Public Free Model APIs：OpenAI 兼容，登录后在控制台复制 Key 即可调用。属平台常驻免费档，非限时闪购。官方文档写明共享端点免费、按 Key/IP 限流并有每日用量上限；模型列表以控制台为准；当前文档/社区常见模型包括 DeepSeek-V4-Flash、DeepSeek-V4.1-Flash、Qwen3.8-Flash-Next、GLM-5.3-Flash、MiMo-V2.6-Flash 等（以控制台与 GET /v1/models 为准）。无需绑卡。",
-  "source": "社区汇总 + AMD Radeon Cloud Docs",
+  "url": "https://amd-aim.github.io/radeon-cloud-docs/guides/token-factory/",
+  "summary": "AMD 中国区 Radeon Cloud Token Factory 在开发和试用场景提供免费模型 API（OpenAI 兼容及 Anthropic Messages），不适用于生产，禁止转售。登录控制台取得 Key；按账户和 Key 限制每分钟请求数及并发数，使用量以 points（不是货币或平台 credits）计入每日上限，每日北京时间 00:00 重置。达到限额返回 429，Retry-After 与响应头提供剩余额度；实际每日点数及速率以控制台为准。模型列表动态变化，以官方目录与认证 GET /v1/models 为准。官方未承诺永久免费、固定额度或截止时刻。",
+  "source": "https://amd-aim.github.io/radeon-cloud-docs/guides/token-factory/ · https://amd-aim.github.io/radeon-cloud-docs/api/terms/",
   "collected_at": "2026-10-15T15:45:00+08:00",
   "expired": false,
   "source_post_id": "2110627177163309082",
@@ -72,8 +72,9 @@
     }
   ],
   "claim_steps": [
-    "需登录拿 Key",
-    "AMD 中国区 Radeon Cloud「Token Factory」提供常驻 Public Free Model APIs：OpenAI 兼容，登录后在控制台复制 Key 即可调用",
+    "需登录取得 Key",
+    "仅用于试用或开发，按控制台每日 points 额度及速率限制调用",
     "接口地址 https://developer.amd.com.cn/radeon/api/v1"
-  ]
+  ],
+  "free_terms": "免费试用和开发用途，非生产、不得转售；中国站，需登录和 Key。按 pts 计每日上限、北京时间 00:00 重置；账户及 Key 限制 RPM 和并发，具体额度见控制台。"
 }

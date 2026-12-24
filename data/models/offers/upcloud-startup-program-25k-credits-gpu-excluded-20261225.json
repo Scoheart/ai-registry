@@ -1,0 +1,39 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-25T02:30:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup",
+    "need_application"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://upcloud.com/global/upcloud-startup-program/ 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-25T02:30:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "upcloud-startup-program-25k-credits-gpu-excluded-20261225",
+  "model": "",
+  "models": [],
+  "platform": "UpCloud",
+  "product": "UpCloud",
+  "providers": [
+    {
+      "action_url": "https://upcloud.com/global/upcloud-startup-program/",
+      "name": "UpCloud"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-25 巡查回官方页核验：https://upcloud.com/global/upcloud-startup-program/",
+  "summary": "官方页核实（2026-12-10更新）：Tier1最高$25,000/24个月（生态内VC/加速器+融资>€10M），Tier2北欧$5,000/12个月，Tier3非北欧EU/EEA/UK/CH $1,000/12个月；须成立24个月内、EU/EEA/UK/UA/CH注册+有效VAT ID+先有UpCloud账户。额度可用于计算/存储/网络/托管数据库，明确排除GPU Servers（裸云算力，非模型API）。",
+  "title": "UpCloud Startup Program：$1,000-$25,000云额度（GPU服务器除外）",
+  "type": "额度",
+  "url": "https://upcloud.com/global/upcloud-startup-program/"
+}

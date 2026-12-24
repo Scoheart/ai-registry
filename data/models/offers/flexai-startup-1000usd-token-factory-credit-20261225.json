@@ -1,0 +1,40 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-25T02:30:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup",
+    "need_card",
+    "need_application"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://flex.ai/startups 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-25T02:30:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "flexai-startup-1000usd-token-factory-credit-20261225",
+  "model": "",
+  "models": [],
+  "platform": "FlexAI",
+  "product": "FlexAI",
+  "providers": [
+    {
+      "action_url": "https://flex.ai/startups",
+      "name": "FlexAI"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-25 巡查回官方页核验：https://flex.ai/startups",
+  "summary": "官方页核实：获批后$1,000 serverless per-token推理额度，前3月5折、后3月7折，后续dedicated GPU/微调6个月5折；新账户无赠额。须$1M+ VC/加速器背书、AI-native持续推理负载、至少1名ML工程师；申请须绑卡且先充值到账才批准，10个工作日审核。",
+  "title": "FlexAI Startup Program：$1,000 Token Factory推理额度+阶梯折扣",
+  "type": "额度",
+  "url": "https://flex.ai/startups"
+}

@@ -1,0 +1,40 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-24T20:30:00+08:00",
+    "note": "startup 评估审核制，需本人申请，本轮未代为注册或领取。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup",
+    "startup_eligibility",
+    "application_review"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://www.cloudferro.com/cloudferro-launch-programme/ 确认活动仍在并阅读资格",
+    "按官方流程提交 use case 申请；出现绑卡、充值或后付费开关时先停下自行决定"
+  ],
+  "collected_at": "2026-12-24T20:30:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "cloudferro-launch-evaluation-up-to-10000-eur-20261224",
+  "model": "",
+  "models": [],
+  "platform": "CloudFerro",
+  "product": "CloudFerro Launch Programme",
+  "providers": [
+    {
+      "action_url": "https://www.cloudferro.com/cloudferro-launch-programme/",
+      "name": "CloudFerro"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-24 巡查回官方页核验：https://www.cloudferro.com/cloudferro-launch-programme/ 写明 Spark Up to €2,000、Orbit Up to €5,000、Mission Up to €10,000、Amounts are maximum cumulative usage allowances at agreed net reference rates, not cash grants. Levels do not add up、No equity、No obligation to buy",
+  "summary": "面向 space/EO 及 AI 等数据密集型 startup 的免费评估三档：Spark 最高 €2,000、Orbit 最高 €5,000、Mission 最高 €10,000（累计用量上限、按约定净参考价计、非现金、三档不叠加），覆盖合格 CPU/GPU compute、storage 与平台服务（裸 GPU/云算力，非托管模型 API），GPU 资源视可用性在激活前确认；无股权、保留 IP、无购买义务，Deep Space 为后续付费 Premium Discount（最高 €100,000 总额度含此前用量，非免费）。需提交 use case、30 分钟 fit call、激活前确认 admission；官方页未写评估期固定时长、截止日与绑卡要求。",
+  "title": "CloudFerro Launch：免费评估额度最高 €10,000（Spark/Orbit/Mission）",
+  "type": "额度",
+  "url": "https://www.cloudferro.com/cloudferro-launch-programme/"
+}

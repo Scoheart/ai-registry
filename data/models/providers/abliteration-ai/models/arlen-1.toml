@@ -1,0 +1,19 @@
+schema = 2
+name = "Arlen 1"
+type = "chat"
+
+[limit]
+context = 1048576
+
+[modalities]
+input = ["text", "image"]
+output = ["text"]
+
+[cost.text.input]
+price = 3.0
+
+[cost.text.input.cache]
+read = 0.3
+
+[cost.text.output]
+price = 10.0

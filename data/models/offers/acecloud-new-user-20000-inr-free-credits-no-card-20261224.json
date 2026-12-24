@@ -1,0 +1,38 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-24T20:30:00+08:00",
+    "note": "FAQ 称免绑卡，但 GPU 产品页写需 KYC 且首单后入账，口径冲突，本轮未代为注册。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://acecloud.ai/faqs/ 确认活动仍在",
+    "注册 AceCloud 账号后在控制台确认 credits 到账与有效期；出现绑卡、KYC 或首单付款要求时先停下自行决定"
+  ],
+  "collected_at": "2026-12-24T20:30:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "acecloud-new-user-20000-inr-free-credits-no-card-20261224",
+  "model": "",
+  "models": [],
+  "platform": "AceCloud",
+  "product": "AceCloud",
+  "providers": [
+    {
+      "action_url": "https://acecloud.ai/faqs/",
+      "name": "AceCloud"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-24 巡查回官方页核验：https://acecloud.ai/faqs/ 写明 New customers receive ₹20,000 in free credits (around $200 for international accounts), valid for 30 days、no credit card required；https://acecloud.ai/cloud/gpu/nvidia-l40s/ 另写 Credits are added when you place your first order after signing up, are valid for 7 days from account creation、complete KYC verification",
+  "summary": "新客户得 ₹20,000 免费 credits（国际账号约 $200），官方 FAQ 写 valid for 30 days、no credit card required，可用于全部产品：GPU instances、compute、storage、Kubernetes、databases、networking（裸 GPU/云算力，非托管模型 API）。注意官方 GPU 产品页另写 credits 于首单后入账、valid for 7 days from account creation 且需 KYC verification，与 FAQ 的 30 天口径冲突，按更短的 7 天规划并以控制台实际到账为准。官方页未写活动截止日。",
+  "title": "AceCloud 新用户：₹20,000（国际账号约 $200）免费 credits，免绑卡",
+  "type": "额度",
+  "url": "https://acecloud.ai/faqs/"
+}

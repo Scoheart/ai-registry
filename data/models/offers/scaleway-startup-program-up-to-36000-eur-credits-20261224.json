@@ -1,0 +1,41 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-24T20:30:00+08:00",
+    "note": "startup 审核制且须身份验证，需本人申请，本轮未代为注册或领取。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup",
+    "startup_eligibility",
+    "application_review"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://www.scaleway.com/en/startup-program/ 确认活动仍在并阅读资格",
+    "验证身份后按官方表单申请；出现绑卡、充值或后付费开关时先停下自行决定"
+  ],
+  "collected_at": "2026-12-24T20:30:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "scaleway-startup-program-up-to-36000-eur-credits-20261224",
+  "model": "",
+  "models": [],
+  "platform": "Scaleway",
+  "product": "Scaleway Startup Program",
+  "provider_id": "scaleway",
+  "providers": [
+    {
+      "action_url": "https://www.scaleway.com/en/startup-program/",
+      "name": "Scaleway"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-24 巡查回官方页核验：https://www.scaleway.com/en/startup-program/ 写明 get up to €36,000 cost-coverage for cloud services、Founders up to €1,000 cloud credits to use over one year、Early Stage 1 500€ per month for 6 month, total 9,000€、Growth 3000€ per month for 12 month, total 36,000€、Less than 5 years old, Less than 50 employees, Not yet a Scaleway client、mandatory to verify your identity",
+  "summary": "三档：Founders 最高 €1,000 credits 一年内用完；Early Stage €1,500/月×6 个月共 €9,000；Growth Stage €3,000/月×12 个月共 €36,000（Early 不能转 Growth，Early/Growth 分别以约 €500/€1,500 月消费为起点）。范围为 Scaleway 云服务（含 GPU/云算力，非托管模型 API 专属；其 Generative APIs 1M 免费 tokens 已有单独 offer）。资格：成立 <5 年、<50 名员工、尚非 Scaleway 客户，申请须先验证身份、委员会每周审核；官方页未写截止日与绑卡要求，入选免费。",
+  "title": "Scaleway Startup Program：最高 €36,000 云 credits（Founders/Early/Growth）",
+  "type": "额度",
+  "url": "https://www.scaleway.com/en/startup-program/"
+}

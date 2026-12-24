@@ -1,0 +1,27 @@
+{
+  "id": "openrouter-inworld-realtime-three-free-dec31-20261224",
+  "title": "OpenRouter：Inworld 三个实时语音线路限免至 12 月 31 日",
+  "summary": "Inworld Realtime TTS-2、TTS-2 Flash（文本转语音）与 STT-1.5（语音转文本）的 :free 独立线路均为 $0 至 2026-12-31，截止时区与时刻未知。Realtime API 为公开 alpha，需 OpenRouter key，经 WebSocket 实时接口，并非普通 Chat Completions 或同名非实时模型。适用免费模型限流，EU 区域内路由暂不可用，访问可能受限；未证实具体实时会话额度。不要开启付费回退。",
+  "url": "https://openrouter.ai/inworld/inworld-tts-2-realtime:free",
+  "collected_at": "2026-12-24T01:00:00Z",
+  "expired": false,
+  "deadline": null,
+  "free_terms": "Three explicit :free realtime model IDs at $0 through Dec 31, 2026; exact cutoff unknown. Public alpha, free-model rate limits, key authentication, no EU in-region routing. Ordinary paid/non-realtime routes are distinct.",
+  "provider_id": "openrouter",
+  "model_ids": [
+    "inworld/inworld-tts-2-realtime:free",
+    "inworld/inworld-tts-2-flash-realtime:free",
+    "inworld/inworld-stt-1.5-realtime:free"
+  ],
+  "platform": "OpenRouter",
+  "category": "providers",
+  "scenes": [
+    "api",
+    "tts",
+    "stt"
+  ],
+  "barriers": [
+    "need_key"
+  ],
+  "source": "https://openrouter.ai/inworld/inworld-tts-2-realtime:free ; https://openrouter.ai/inworld/inworld-tts-2-flash-realtime:free ; https://openrouter.ai/inworld/inworld-stt-1.5-realtime:free"
+}

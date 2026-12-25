@@ -1,12 +1,12 @@
 {
   "id": "deepai-code-9-unmetered-free-20261108",
-  "title": "DeepAI Code：桌面编程 Agent 免费档——12 款不计量模型 + 每日最高 250 Theos",
-  "model": "GLM 5.3 Flash / DeepSeek V4.1 Flash / MiMo 2.6 Flash·Pro / Solar Mini 4 / GPT-6 Luna / Crouton Alpha / Glyph Cluster / DeepAI Cyber（不计量）；另有 Claude Opus 5.5、Claude Fable 5.1、GPT-6 Astra 等 frontier 耗 Theos",
+  "title": "DeepAI Code：桌面编程 Agent 免费档，地区依赖的不计量模型 + 每日最高 250 Theos",
+  "model": "官方通用宣传 14 款不计量（部分地区较少），22 款耗 Theos；可用模型以客户端列表为准",
   "type": "额度",
   "deadline": null,
-  "url": "https://x.com/Finnhu334/status/2119121346491998342",
-  "summary": "DeepAI Code（Mac/Windows 桌面编程 Agent）官方免费档本轮核验已上调：官方页写 28 个模型来自 13 家实验室，其中 12 款不计量（含 Claude Haiku 5.5、GPT-6 Luna、GLM 5.3 Flash、DeepSeek V4.1 Flash 1017 等），其余 16 款消耗 Theos。免费账户每天最多 250 Theos，余额在上次发放起 24 小时后刷新、未使用不结转；Pro 可再加 200 至每天 450，不要为领免费档去开通 Pro。官方写 $0、无需信用卡、无需 API Key；学生与普通用户同一免费档、无需证明。也可在 Settings→Providers 接入自有 ChatGPT / Claude / OpenCode 等额度。这是客户端 Agent，不是开放的 Chat Completions 网关。未公布截止日。",
-  "source": "X @Finnhu334 / @DeepAI 核实；官方 https://deepai.org/chat/ai-code",
+  "url": "https://www.deep.ai/chat/ai-code",
+  "summary": "DeepAI Code 桌面编程 Agent 官方页宣传 36 个模型来自 17 家实验室，14 款不计量，其余 22 款耗 Theos；同页显示地区差异（较少模型的地区版本可见 4 款）。免费额度最高 250 Theos/日，上次发放 24 小时后刷新、不结转；实际免费模型数量与 Theos 因地区而异，Pro 公布最高 265 Theos/日（仅多15），不为验证免费档购买。Mac/Windows/Linux 客户端，官方 Free $0 不需信用卡或 API Key。支持连接自身第三方套餐，消耗该套餐用量。提示和相关文件发送至服务端，聊天同步可选；不建议未经授权提交公司代码。是客户端 Agent，不是开放免费 API。未公布截止日。",
+  "source": "https://www.deep.ai/chat/ai-code · https://www.deep.ai/docs",
   "collected_at": "2026-11-08T01:42:00+08:00",
   "expired": false,
   "source_post_id": "2119121346491998342",
@@ -18,27 +18,23 @@
   "providers": [
     {
       "name": "DeepAI Code 下载页",
-      "action_url": "https://deepai.org/chat/ai-code"
+      "action_url": "https://www.deep.ai/chat/ai-code"
     }
   ],
   "agents": [
     {
       "name": "DeepAI Code",
-      "action_url": "https://deepai.org/chat/ai-code"
+      "action_url": "https://www.deep.ai/chat/ai-code"
     }
   ],
   "models": [
     {
-      "name": "GLM 5.3 Flash（不计量）",
-      "action_url": "https://deepai.org/chat/ai-code"
+      "name": "GLM 5.3 Flash（官方不计量列表，地区依赖）",
+      "action_url": "https://www.deep.ai/chat/ai-code"
     },
     {
-      "name": "DeepSeek V4.1 Flash（不计量）",
-      "action_url": "https://deepai.org/chat/ai-code"
-    },
-    {
-      "name": "Crouton Alpha（不计量）",
-      "action_url": "https://deepai.org/chat/ai-code"
+      "name": "DeepSeek V4.1 Flash 1214（官方不计量列表，地区依赖）",
+      "action_url": "https://www.deep.ai/chat/ai-code"
     }
   ],
   "scenes": [
@@ -51,33 +47,26 @@
   "platform": "DeepAI Code",
   "claim_guide": [
     {
-      "step": "打开官方站点或下载页",
-      "detail": "这一条主要在客户端、IDE 或插件内领取，而不是只在网页开 Key。可用的官方入口包括：DeepAI Code 下载页：https://deepai.org/chat/ai-code。注册/登录入口：https://alysiscode.com",
-      "url": "https://deepai.org/chat/ai-code"
+      "step": "打开官方站点",
+      "detail": "通过官方页核对本地区支持的免费模型与额度。",
+      "url": "https://www.deep.ai/chat/ai-code"
     },
     {
-      "step": "安装应用",
-      "detail": "只从官方站点或条目给出的官方地址安装，避免第三方改装包。安装后打开应用"
+      "step": "使用官方客户端",
+      "detail": "官方提供 Mac/Windows/Linux 客户端，按官方页面安装与登录；无需购买 Pro 或提供 API Key。",
+      "url": "https://www.deep.ai/chat/ai-code"
     },
     {
-      "step": "在应用内登录",
-      "detail": "需要先安装对应的客户端、插件或 IDE。安装后在应用内登录：若有 Google 登录请优先使用，否则按应用支持的 GitHub / 邮箱方式登录",
-      "url": "https://deepai.org/chat/ai-code"
-    },
-    {
-      "step": "领取或启用免费额度",
-      "detail": "主要在客户端、IDE 或插件里领取，不只是网页开一个 Key。都要装客户端/插件，或 GitHub 登录，或候补邀请。不适合批量自动网页申请。如何领取：打开 https://deepai.org/chat/ai-code 下载 Mac/Windows 客户端 → 注册/登录免费 DeepAI 账号（免绑卡）→ 模型列表直接选不计量模型（0 Theos）或 frontier（耗每日 Theos，免费档每天最多 250，24h 刷新不结转）。无需兑换码。可在 Settings→Providers 接 ChatGPT/Claude/OpenCode 等自有额度"
-    },
-    {
-      "step": "验证是否成功",
-      "detail": "在应用内对目标模型发一条短消息，或查看用量页出现了免费额度/次数，即表示领取成功。若完全没有 API Key 入口，就不必强行去找"
+      "step": "核对免费资格",
+      "detail": "在客户端检查可用的免费模型及 Theos 余额；实际额度因地区而异。"
     }
   ],
   "claim_steps": [
-    "打开 https://deepai.org/chat/ai-code 下载 Mac/Windows 客户端并注册或登录免费账号（官方写免绑卡）",
-    "在模型列表中选择不计量模型，或使用每日 Theos（免费档每天最多 250，24 小时刷新、不结转）",
-    "不要开通 DeepAI Pro 来验证免费档"
+    "打开官方页面查看当地支持的客户端与免费资格",
+    "选择当地可用的不计量模型，或使用账户每日 Theos",
+    "不购买 Pro 来验证免费档"
   ],
   "category": "agents",
-  "last_verified_at": "2026-11-26T00:27:20+08:00"
+  "last_verified_at": "2026-12-25T01:00:00Z",
+  "free_terms": "当前官方宣传最高 250 Theos/24h，不计量模型最高公布14款，地区有差异；免卡免API Key，客户端使用。"
 }

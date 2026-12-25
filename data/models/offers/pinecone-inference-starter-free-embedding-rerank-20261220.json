@@ -1,6 +1,6 @@
 {
   "id": "pinecone-inference-starter-free-embedding-rerank-20261220",
-  "title": "Pinecone Starter 免费档：每月 5M Embedding Tokens（2026-12-31 前翻倍至 10M）+ 500 次 Rerank，超额不扣费",
+  "title": "Pinecone Starter：5 款集成嵌入模型各 5M Tokens/月（年末各 10M）+ 500 次 Rerank",
   "platform": "Pinecone",
   "provider_id": "pineconeinference",
   "model_ids": [
@@ -9,8 +9,8 @@
     "pinecone-sparse-english-v0",
     "bge-reranker-v2-m3"
   ],
-  "summary": "据 Pinecone 官方定价页 2026-12-20 核实：Starter 免费档按月重置额度，包含 Integrated Embedding 每月 5M tokens（支持 llama-text-embed-v2、multilingual-e5-large、pinecone-sparse-english-v0、text-embedding-3-large、text-embedding-3-small，且截至 2026-12-31 限时翻倍至 10M tokens/月）与 Integrated Reranking 每月 500 次请求（bge-reranker-v2-m3）；同时含 2 GB 向量/文档存储、2M 写单元/月、1M 读单元/月、1 GB 出流量/月（AWS us-east-1）及 Assistant 每月 500k 输入 + 300k 输出 tokens。官方明确说明 Starter 档用尽月度配额后仅拦截请求，不产生超额计费，下个计费周期自动重置。",
-  "free_terms": "Starter free plan with monthly reset and no overage billing: 5M Integrated Embedding tokens/month (doubled to 10M/month promo through Dec 31, 2026) across llama-text-embed-v2, multilingual-e5-large, pinecone-sparse-english-v0, text-embedding-3-large, and text-embedding-3-small, plus 500/month bge-reranker-v2-m3 reranking requests; usage past limits is blocked until next billing period.",
+  "summary": "官方定价表按模型分别列出 Starter 免费配额：llama-text-embed-v2、multilingual-e5-large、pinecone-sparse-english-v0、text-embedding-3-large、text-embedding-3-small 各 5M tokens/月，2026-12-31 前各翻倍至 10M/月（不假设具体时区/时刻）；OpenAI 两款明确是每模型独立额度、通过 Pinecone serverless Documents API 集成嵌入，不需要 OpenAI Key。gemini-embedding-2 不列入 Starter 免费额度。Integrated Reranking 每月 500 次 bge-reranker-v2-m3；同含 2 GB 向量/文档存储、2M 写单元/月、1M 读单元/月、1 GB 出流量/月（AWS us-east-1）及 Assistant 每月 500k 输入 + 300k 输出 tokens。官方 Starter 用尽月度配额后阻止超额使用，至下个计费周期或自行升级；不将集成嵌入活动推定为其他独立原生模型 API 零价。",
+  "free_terms": "Starter free plan: each of the five listed integrated embedding models 5M/month (10M each through Dec 31 date-only); bge-reranker-v2-m3 500/month; monthly limits hard stop, not billed unless upgraded.",
   "url": "https://www.pinecone.io/pricing/",
   "collected_at": "2026-12-20T10:58:00Z",
   "deadline": null,
@@ -41,5 +41,5 @@
     "embedding",
     "rerank"
   ],
-  "source": "2026-12-20 核实官方定价页 https://www.pinecone.io/pricing/。"
+  "source": "https://www.pinecone.io/pricing/ · https://www.pinecone.io/blog/integrated-embedding-openai/"
 }

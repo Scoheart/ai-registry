@@ -1,12 +1,12 @@
 {
   "id": "simular-box-free-cloud-desktop-mcp-20261107",
-  "title": "Simular Box：免费云端 Linux 桌面（MCP）给 AI Agent 用",
-  "model": "账号日额度内的 Simular 自带模型（接自有 AI 不扣点）",
+  "title": "Simular Box：云端 Linux 桌面 MCP 一次性 5,000 credits",
+  "model": "Box 云电脑与 Box 自带小模型，外部 AI 模型费用独立",
   "type": "额度",
   "deadline": null,
-  "url": "https://x.com/mingzi206/status/2119069715779997895",
-  "summary": "Simular 推出 Box：每账号一台云端 Linux 桌面，经远程 MCP（https://mcp.box.simular.ai/mcp）接入 Claude/ChatGPT/Claude Code/Codex/Cursor/OpenCode 等，让 Agent 开浏览器、点按、跑命令。官方写明 Box 本身免费，模型调用吃账号每日额度；社区实测 Google/GitHub 登录、不绑卡，闲置休眠且无公网入站。日额度以账号显示为准，额度用尽可到 Billing 加购。",
-  "source": "X @mingzi206 / @vampire2g / @Leo_zhang2018；官方 https://box.simular.ai",
+  "url": "https://box.simular.ai/docs/pricing.md",
+  "summary": "Free $0，一次性 5,000 credits，通常注册 3,000 + AI 首次调用后 2,000（从 Agent 注册认领则顺序相反）。每笔在 2026-12-26 08:00 UTC（北京时间16:00）之前发放的有效 90 天，之后一般 30 天；按各笔实际发放/到期时间计，并非领取窗口结束后 Free 停止。4 vCPU/8GB 云 Linux 桌面醒着 200 credits/小时、按秒；仅计算电脑时间约 25 小时，Box 自带小模型另扣同一额度，外部 AI 使用自己的套餐。免费额不含住宅 IP，耗尽不唤醒；付费需主动选择。OAuth 或个人 Key 接入 MCP；从 Agent 注册的未认领试用 72 小时停止。免费从未付费用户的 Box 连续休眠 14 天删除文件，曾付费但无有效订阅一般 30 天；不得绕过休眠限制。",
+  "source": "原公开线索 https://x.com/mingzi206/status/2119069715779997895；https://box.simular.ai/docs/pricing.md · https://box.simular.ai/keys · https://box.simular.ai/terms",
   "collected_at": "2026-11-07T22:45:00+08:00",
   "expired": false,
   "source_post_id": "2119069715779997895",
@@ -34,30 +34,24 @@
   "platform": "Simular",
   "claim_guide": [
     {
-      "step": "打开入口",
-      "detail": "打开该平台的官网、控制台或文档中给出的注册页。可用的官方入口包括：Simular Box：https://box.simular.ai。Box MCP 文档：https://box.simular.ai/docs/install",
+      "step": "注册或登录",
+      "detail": "在官网建立自己的 Box 账号，核对两笔额度实际发放和过期日期。",
       "url": "https://box.simular.ai"
     },
     {
-      "step": "登录或注册",
-      "detail": "打开登录页后，优先点「Continue with Google / 使用 Google 登录」。没有谷歌按钮时，再用邮箱注册（推荐 Gmail），然后到邮箱查收验证邮件或验证码。不要勾选不必要的营销订阅。遇到手机验证、绑卡、实名或人机验证且无法继续时，请自行在该页完成，不要寻找绕过方法",
-      "url": "https://box.simular.ai"
+      "step": "连接 MCP",
+      "detail": "使用官方远程 MCP URL，按客户端正常 OAuth 授权。外部模型费用独立。",
+      "url": "https://box.simular.ai/keys"
     },
     {
-      "step": "领取额度或创建 API Key",
-      "detail": "如何领取：打开 https://box.simular.ai → Google/GitHub 登录（不绑卡）→ 本机跑 npx @simular-ai/box connect 或把 MCP URL https://mcp.box.simular.ai/mcp 加到 Claude Code/Codex/Cursor/OpenCode → 浏览器 OAuth 授权。无公网入站、闲置休眠。日额度以账号显示为准，额度用尽可到 Billing 加购。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
-    },
-    {
-      "step": "建议的密钥设置",
-      "detail": "能设过期时间就选大约一周，能设额度上限就设较低上限。若页面只有「永久」或没有限额选项，按实际界面创建，并尽快把密钥放到安全的地方，而不是聊天记录里"
-    },
-    {
-      "step": "验证是否成功",
-      "detail": "回到控制台查看免费额度、余额、模型列表或订单/密钥列表，确认对应项目已经出现。如果是 API，把密钥放到环境变量里，按官方文档发一条最小请求。能正常返回即表示领取成功"
+      "step": "查看余额",
+      "detail": "检查剩余额度与机器休眠删除时间，避免不必要的付费或资料丢失。",
+      "url": "https://box.simular.ai/billing"
     }
   ],
   "claim_steps": [
-    "打开 https://box.simular.ai → Google/GitHub 登录（不绑卡）→ 本机跑 npx @simular-ai/box connect 或把 MCP URL https://mcp.box.simular.ai/mcp 加到 Claude Code/Codex/Cursor/OpenCode → 浏览器 OAuth 授权。"
+    "登录 Box 官网，核对发放和有效期；按官方文档连接远程 MCP；查看余额及休眠删除规则。"
   ],
-  "section": "provider"
+  "section": "provider",
+  "free_terms": "5,000一次（3,000+2,000）；每笔12/26 08UTC前发放有效90天，之后30天；200 credits/小时醒着，外部AI另计；Free休眠14天删除。"
 }

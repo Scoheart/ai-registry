@@ -4,8 +4,15 @@ attachment = true
 reasoning = false
 tool_call = false
 structured_output = true
+temperature = false
+release_date = "2026-06-01"
+last_updated = "2026-12-25"
 open_weights = false
 
 [modalities]
 input = ["image"]
 output = ["text"]
+
+[limit]
+context = 16384
+output = 1024

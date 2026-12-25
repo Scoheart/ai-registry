@@ -1,0 +1,16 @@
+schema = 2
+name = "DeepSeek V4.1 Flash 1017 Ultrafast (Fireworks)"
+type = "chat"
+
+[cost.text.input]
+price = 1.2
+
+[cost.text.input.cache]
+read = 0.024
+
+[cost.text.output]
+price = 4.8
+
+[modalities]
+input = ["text", "image"]
+output = ["text"]

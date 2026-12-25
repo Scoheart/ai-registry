@@ -1,0 +1,16 @@
+schema = 2
+name = "GLM 5.3 Flash Ultrafast (Fireworks)"
+type = "chat"
+
+[cost.text.input]
+price = 0.375
+
+[cost.text.input.cache]
+read = 0.075
+
+[cost.text.output]
+price = 1.25
+
+[modalities]
+input = ["text", "image", "video"]
+output = ["text"]

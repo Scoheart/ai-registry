@@ -1,0 +1,39 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-25T08:20:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup",
+    "need_card"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://northflank.com/pricing 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-25T08:20:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "northflank-sandbox-free-20usd-monthly-20261225",
+  "model": "",
+  "models": [],
+  "platform": "Northflank",
+  "product": "Northflank",
+  "providers": [
+    {
+      "action_url": "https://northflank.com/pricing",
+      "name": "Northflank"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-25 巡查回官方页核验：https://northflank.com/pricing",
+  "summary": "官方价格页（2026-12-25 核）：Sandbox 免费，含 2 个服务、2 个任务、1 个数据库，Northflank Cloud 上每月最高 $20 资源，另含 1 个 BYOC 集群（上限 12 vCPU / 48 GB），常开不休眠；周期为每月额度。需绑有效付款方式防滥用（官方明示）。适用范围为 CPU 容器/数据库等云资源；GPU（L4 起 $0.80/小时）在按量付费层，免费层对比表未列 GPU 包含。",
+  "title": "Northflank Sandbox 免费层：每月最高 $20 资源",
+  "type": "额度",
+  "url": "https://northflank.com/pricing"
+}

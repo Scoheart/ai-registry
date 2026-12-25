@@ -1,0 +1,39 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-25T08:20:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup",
+    "need_card"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://upcloud.com/docs/getting-started/free-trial/ 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-25T08:20:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "upcloud-standard-free-trial-10eur-7days-20261225",
+  "model": "",
+  "models": [],
+  "platform": "UpCloud",
+  "product": "UpCloud",
+  "providers": [
+    {
+      "action_url": "https://upcloud.com/docs/getting-started/free-trial/",
+      "name": "UpCloud"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-25 巡查回官方页核验：https://upcloud.com/docs/getting-started/free-trial/",
+  "summary": "官方文档（2026-12-25 核）：所有新用户标准试用 7 天（自激活起算，注册后 365 天内须启动）+ €10 免费额度，未用额度试用结束过期；需绑信用卡做身份验证（0 或 1 €/$ 临时授权，试用前后不扣费）。限额：云服务器合计 2 核 / 4 GiB、块存储 180 GiB 等；官方明示 GPU 服务器与私有云不在试用内。注：官网另有 $500/30 天促销文案，与标准试用不一致，以注册时横幅为准；与已收录 UpCloud 创业计划为不同条目。",
+  "title": "UpCloud 标准免费试用：€10 额度 / 7 天",
+  "type": "额度",
+  "url": "https://upcloud.com/docs/getting-started/free-trial/"
+}

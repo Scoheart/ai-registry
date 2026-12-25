@@ -1,0 +1,20 @@
+schema = 2
+name = "Hy4.1 Flash (OpenRouter)"
+type = "chat"
+
+[cost.text.input]
+price = 0.035
+
+[cost.text.input.cache]
+read = 0.0015
+
+[cost.text.output]
+price = 0.1405
+
+[limit]
+context = 1048576
+output = 65536
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]

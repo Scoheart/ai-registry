@@ -1,12 +1,12 @@
 {
   "id": "exa-free-tier-10usd-monthly-20261023",
-  "title": "Exa Free Tier：每月 $10 API 额度（免绑卡），完成新手引导再送一次性 $10",
+  "title": "Exa Starter：每月 $10 API 额度，首次新手引导另有 $10",
   "model": "Exa Search / Contents / Answer / Agent API",
   "type": "额度",
   "deadline": null,
-  "url": "https://x.com/xinxianxing/status/2113527504782680117",
-  "summary": "社区汇总并经 Exa 官方定价页核实：Free Tier 注册当天即送 $10 免费额度（约合最多 2500 次 Lite 搜索），每月 1 号把免费余额重置回 $10（不累积、不结转）。首个团队完成 onboarding 再送一次性 $10；完成控制台新手引导后，用户的第一个团队再获一次性 $10 奖励（不过期）；同帖提醒 Browser Use 注册现只送 $1、Together AI 已取消免费试用，老教程数字多半过期。无需绑卡，可调 Search / Contents / Answer / Monitors / Agent 等全部端点，限速约 10 QPS。截止：长期政策无截止时间。",
-  "source": "X @xinxianxing；exa.ai/pricing 与 Billing 文档已核实",
+  "url": "https://exa.ai/pricing/",
+  "summary": "Starter 免费方案：新团队注册日完整发放 $10；只有用户的首个团队可获每月 $10 余额，每个自然月首日重置，不累计或结转（精确时区未公布）。首个团队完成控制台新手引导另获一次性 $10，奖励不过期。官网标明无需支付方式；使用账户及 API Key。额度按标准 API 费率消耗，$10 约等于 2,500 次基础 Lite Search（每次最多 10 个结果，不含额外结果、内容提取或其他费用）。团队共享限制：普通 Search/Answer 10 QPS、Deep Search 5 QPS、Contents 100 QPS、Agent 启动 5 QPS/50 活跃任务。Starter 不含 Snapshot 或付费计划专有功能。团队余额或单 Key 预算耗尽返回 HTTP 402；自动充值是独立设置，月度上限为 0 或空表示不限额而非关闭。",
+  "source": "https://exa.ai/pricing/ · https://exa.ai/docs/admin/billing#starter-plan-credits",
   "collected_at": "2026-10-23T15:41:25+08:00",
   "expired": false,
   "source_post_id": "2113527504782680117",
@@ -38,26 +38,15 @@
   "platform": "Exa",
   "claim_guide": [
     {
-      "step": "打开入口",
-      "detail": "打开该平台的官网、控制台或文档中给出的注册页。可用的官方入口包括：Exa 定价（Free Tier）：https://exa.ai/pricing。Exa Dashboard API Keys：https://dashboard.exa.ai/api-keys。注册/登录入口：https://dashboard.exa.ai/",
-      "url": "https://exa.ai/pricing"
+      "step": "开户及确认资格",
+      "detail": "进入官方控制台完成注册及首个团队的新手引导；按控制台确认可用余额和计划。",
+      "url": "https://dashboard.exa.ai/"
     },
     {
-      "step": "登录或注册",
-      "detail": "打开登录或注册页，优先点「Continue with Google / 使用 Google 登录」。没有谷歌按钮时，再用邮箱注册（推荐 Gmail），然后到邮箱查收验证邮件或验证码。不要勾选不必要的营销订阅。遇到手机验证、绑卡、实名或人机验证且无法继续时，请自行在该页完成，不要寻找绕过方法",
-      "url": "https://exa.ai/pricing"
-    },
-    {
-      "step": "领取额度或创建 API Key",
-      "detail": "注册即送 $10，每月 1 号重置回 $10（不结转）。首个团队完成 onboarding 再送一次性 $10。免绑卡。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
-    },
-    {
-      "step": "建议的密钥设置",
-      "detail": "能设过期时间就选大约一周，能设额度上限就设较低上限。若页面只有「永久」或没有限额选项，按实际界面创建，并尽快把密钥放到安全的地方，而不是聊天记录里"
-    },
-    {
-      "step": "验证是否成功",
-      "detail": "回到控制台查看免费额度、余额、模型列表或订单/密钥列表，确认对应项目已经出现。如果是 API，把密钥放到环境变量里，按官方文档发一条最小请求。能正常返回即表示领取成功"
+      "step": "查看使用规则",
+      "detail": "确认团队额度与 API Key 预算，检查是否开启自动充值；不要将月度上限 0 或空白视为关闭。",
+      "url": "https://exa.ai/docs/admin/billing"
     }
-  ]
+  ],
+  "free_terms": "首团队 $10/月，自然月首日重置、不结转；首次完成 onboarding 另 $10 一次性不过期。Starter 无需支付方式，按标准 API 费率消耗；具体账户可用额度须在控制台确认。"
 }

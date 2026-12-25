@@ -1,18 +1,6 @@
 schema = 2
 name = "Analyze"
-attachment = true
-reasoning = true
-tool_call = false
-structured_output = true
-temperature = false
-release_date = "2026-06-01"
-last_updated = "2026-12-25"
-open_weights = false
 
 [modalities]
 input = ["text", "image", "audio", "video"]
 output = ["text"]
-
-[limit]
-context = 128000
-output = 16384

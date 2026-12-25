@@ -1,0 +1,39 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-26T02:25:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup",
+    "need_card"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://magalu.cloud/termos-legais/termo-de-validacao-de-cartao-e-concessao-de-creditos/ 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-26T02:25:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "magalu-cloud-100brl-credits-card-validation-20261226",
+  "model": "",
+  "models": [],
+  "platform": "Magalu Cloud",
+  "product": "Magalu Cloud",
+  "providers": [
+    {
+      "action_url": "https://magalu.cloud/termos-legais/termo-de-validacao-de-cartao-e-concessao-de-creditos/",
+      "name": "Magalu Cloud"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-26 巡查回官方页核验：https://magalu.cloud/termos-legais/termo-de-validacao-de-cartao-e-concessao-de-creditos/",
+  "summary": "官方条款：首次成功验证信用卡（随机≤R$9.99验证扣款后冲正）即赠R$100额度，分两期各R$50发放，每期仅当月有效、月末自动过期；可用于Magalu Cloud产品（巴西br-se1/br-ne1区VM/Kubernetes/DBaaS等），月消费超额度部分从绑卡扣除。换卡不重复赠送。",
+  "title": "Magalu Cloud绑卡验证送R$100额度（50+50）",
+  "type": "额度",
+  "url": "https://magalu.cloud/termos-legais/termo-de-validacao-de-cartao-e-concessao-de-creditos/"
+}

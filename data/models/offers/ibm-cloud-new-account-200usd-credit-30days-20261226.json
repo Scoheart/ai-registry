@@ -1,0 +1,39 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-26T02:25:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup",
+    "need_card"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://cloud.ibm.com/docs/account?topic=account-accounts-types 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-26T02:25:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "ibm-cloud-new-account-200usd-credit-30days-20261226",
+  "model": "",
+  "models": [],
+  "platform": "IBM Cloud",
+  "product": "IBM Cloud",
+  "providers": [
+    {
+      "action_url": "https://cloud.ibm.com/docs/account?topic=account-accounts-types",
+      "name": "IBM Cloud"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-26 巡查回官方页核验：https://cloud.ibm.com/docs/account?topic=account-accounts-types",
+  "summary": "官方文档（2026-12-04更新）：注册即Pay-As-You-Go账号，获$200 credit用于IBM Cloud产品、首30天内可用，另有Free/Lite计划；注册须提供信用卡做安全与身份验证（need_card），超额用量按量计费。区别于已收录的watsonx.ai免费token层，此为通用云额度。",
+  "title": "IBM Cloud新账号$200额度（首30天）",
+  "type": "额度",
+  "url": "https://cloud.ibm.com/docs/account?topic=account-accounts-types"
+}

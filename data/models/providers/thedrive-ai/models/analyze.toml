@@ -1,0 +1,11 @@
+schema = 2
+name = "Analyze"
+attachment = true
+reasoning = true
+tool_call = false
+structured_output = true
+open_weights = false
+
+[modalities]
+input = ["text", "image", "audio", "video"]
+output = ["text"]

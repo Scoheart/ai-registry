@@ -1,0 +1,13 @@
+version = 1
+id = "oaklm"
+homepage = "https://oaklm.com/"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.oaklm.com/v1"
+auth_required = true
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://api.oaklm.com"
+auth_required = true

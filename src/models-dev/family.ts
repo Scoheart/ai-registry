@@ -19,6 +19,9 @@ export const ModelFamilyValues = [
   // Moonshot Kimi Flash (upstream Models.dev, 2026-12-22)
   "kimi-flash",
 
+  // Fortytwo Laser (upstream Models.dev, 2026-12-26)
+  "laser-blue",
+
   // OpenAI/GPT style
   "gpt",
   "gpt-codex",

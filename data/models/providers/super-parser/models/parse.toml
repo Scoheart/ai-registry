@@ -1,0 +1,8 @@
+schema = 2
+name = "Document/CV parsing (POST /v1/parse)"
+type = "extraction"
+v2_only = true
+
+[modalities]
+input = ["text", "image"]
+output = ["text"]

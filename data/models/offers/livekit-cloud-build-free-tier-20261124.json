@@ -7,7 +7,7 @@
   "type": "云平台免费档",
   "deadline": null,
   "url": "https://livekit.com/pricing",
-  "source": "LiveKit 官方定价页与配额文档（本轮核验）",
+  "source": "https://livekit.com/pricing · https://livekit.com/pricing/inference · https://docs.livekit.io/deploy/admin/quotas-and-limits/",
   "summary": "据 LiveKit 官方定价页：Build 档 $0/月，标注 Start for free、无需信用卡，含 Agent 部署、Inference credits 和 1 个免费电话号码等。表格写明每月 1,000 agent session minutes，以及 $2.50 LiveKit Inference credits（页上约合 50 minutes，按模型价格估算）。官方配额文档写明：免费 Build 项目的 included allowance 是 hard cap，超额后新请求失败、不产生超限费用；免费项目额度在同一用户的所有免费项目间共享，每月 1 日重置、不结转。这是常驻免费档，不是限时活动。不要升级到 Ship/Scale，也不要添加会按量计费的付费项。控制台是否把上述额度显示为余额，以实际账单/配额页为准。",
   "claim_steps": [
     "打开 https://livekit.com/pricing 确认 Build 档 $0、免信用卡和 included allowance",
@@ -49,11 +49,7 @@
   ],
   "barriers": [],
   "category": "providers",
-  "auto_claim": {
-    "status": "needs_user",
-    "note": "已用 bot inbox magic link 登录并创建 free-models 项目（id p_1xvi788wfoa）的 Build 免费档；账单页为 Build、$0.00 next invoice。控制台未显示每月 $2.50 Inference credits 或 1,000 agent minutes 的余额，不能记额度到账。未查看或创建 key。不要升级 Ship/Scale，不要添加支付方式。",
-    "at": "2026-11-24T00:19:26+08:00"
-  },
   "expired": false,
-  "collected_at": "2026-11-24T00:19:26+08:00"
+  "collected_at": "2026-11-24T00:19:26+08:00",
+  "free_terms": "Build $0/月，免信用卡，所有模型合计 $2.50 Inference credits/月，1,000 Agent session minutes/月；免费项目共享额度，不结转；超额硬停。"
 }

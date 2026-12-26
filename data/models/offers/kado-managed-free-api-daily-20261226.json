@@ -1,0 +1,19 @@
+{
+  "id": "kado-managed-free-api-daily-20261226",
+  "title": "Kado Managed Free：每位真实用户每日 1000 次或 200 万有效 Tokens",
+  "summary": "官方广告资助的托管免费 API，免信用卡、商用允许。Chat Completions 和 Responses 共用每位真实终端用户每日 1,000 请求或 200 万有效 Tokens（先到为准），输入/输出计 1，缓存输入计 0.1；UTC 零点重置（北京时间 08:00），60 RPM、5 并发、128K 上下文。Sandbox 每工作区 5 位日活用户，用于测试；Build 100、Launch 1,000、Scale 单独审核，额外工作区用量限额仍适用。每个用户需稳定不含身份信息的标识；不能用多个 Key 或假用户扩大额度。常规托管模型 kado（DeepSeek V4.1 Flash 1017）和 kado-overflow（DeepSeek V4 Flash）共享额度，新的编程对话可能自动走 Overflow，不能假定实际底层模型固定。官方说明 Decisions API 有独立每用户日 2,000 次 / 200 万输入 Tokens、120 RPM / 10 并发，仍共用工作区用户槽与托管额度。达到上限返回 429；BYOK 上游另计费。Managed 可能保留提示词和响应以质检、防滥用，不用于训练；有赞助推荐，不能作为零保留或无广告服务。活动工作区另按赠额计量。",
+  "url": "https://kado.so/docs/usage-tiers",
+  "platform": "Kado",
+  "product": "Managed Free inference",
+  "type": "每日免费额度",
+  "free_terms": "Chat/Responses 每真实用户 1000 请求或 2M 有效 Tokens/UTC 日、60 RPM、5 并发；Decisions 独立 2000 请求或 2M 输入 Tokens/日；工作区另限额；免卡，广告资助，Managed 可保留内容，BYOK 另计费。",
+  "source": "https://kado.so/docs/usage-tiers · https://kado.so/docs/products/llm · https://kado.so/docs/data-retention-and-privacy · https://kado.so/legal/terms",
+  "provider_id": "kado",
+  "model_ids": [
+    "kado",
+    "kado-overflow"
+  ],
+  "collected_at": "2026-12-26T04:05:54Z",
+  "expired": false,
+  "deadline": null
+}

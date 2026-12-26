@@ -1,17 +1,17 @@
 {
   "id": "vaaya-free-llm-api-200k-daily-20261220",
-  "title": "Vaaya Free LLM API：每日 20 万 Tokens、30 RPM，同 Key 附带 TTS/STT，免绑卡",
+  "title": "Vaaya Free LLM API：每日 20 万 Tokens、30 RPM，同 Key 附带 Embedding/TTS/STT，免绑卡",
   "platform": "Vaaya",
   "provider_id": "vaaya",
   "model_ids": [
     "vaaya/free",
+    "deepseek/deepseek-v4.1-flash:free",
     "openai/gpt-oss-120b:free",
-    "deepseek/deepseek-v4-flash:free",
     "google/gemma-4-26b-a4b-it:free",
     "openai/gpt-oss-20b:free"
   ],
-  "summary": "据 Vaaya 官方页面 2026-12-20 核实：通过单一 OpenAI 兼容接口 https://vaaya.ai/api/llm/v1 提供免费额度，每账号每日 200,000 tokens、30 RPM（每日 IST 零点重置），免绑卡，提示词不用于训练且不留存；超额返回 HTTP 429，不自动扣费。明确免费模型 ID 包括 vaaya/free（默认路由 GPT-OSS 120B）、openai/gpt-oss-120b:free（131K）、deepseek/deepseek-v4-flash:free（1M）、google/gemma-4-26b-a4b-it:free（262K）、openai/gpt-oss-20b:free（131K）。同一 API Key 还额外附带 Kokoro 82M 语音合成（5,000 字符/天，/audio/speech）与 Whisper Large v3 Turbo 语音转文字（30 分钟/天，/audio/transcriptions），不消耗对话 Token。门槛：需绑定注册满 90 天的 GitHub 账号（每账号限 1 个免费 Key）。官方未公布截止日期。",
-  "free_terms": "200,000 chat tokens/day and 30 RPM per account (resets midnight IST), plus 5,000 chars/day Kokoro 82M TTS and 30 min/day Whisper Large v3 Turbo STT on the same key; no credit card required; prompts not used for training; HTTP 429 on overage; requires a GitHub account at least 90 days old.",
+  "summary": "据 Vaaya 官方页面 2026-12-26 复核：OpenAI 兼容接口 https://vaaya.ai/api/llm/v1，每账号每日 200,000 tokens、30 RPM（IST 零点重置），免绑卡，超额 HTTP 429 不自动扣费。免费模型 ID：vaaya/free（默认 DeepSeek V4.1 Flash）、deepseek/deepseek-v4.1-flash:free（1M）、openai/gpt-oss-120b:free（131K）、google/gemma-4-26b-a4b-it:free（262K）、openai/gpt-oss-20b:free（131K）；此前 deepseek/deepseek-v4-flash:free 已不在官网免费名单。同 Key 另附 Qwen3 Embedding 8B embedding 100 万 tokens/天、Kokoro 82M TTS 5,000 字符/天、Whisper Large v3 Turbo STT 30 分钟/天，均不消耗对话额度。门槛：绑定注册满 90 天的 GitHub 账号（每账号 1 个免费 Key；新账号可付 ₹99/$1 替代且计入余额）。免费模型不在中国大陆提供。官方未公布截止日期。",
+  "free_terms": "200,000 chat tokens/day and 30 RPM per account (resets midnight IST), plus 1,000,000 embedding tokens/day (Qwen3 Embedding 8B), 5,000 chars/day Kokoro 82M TTS and 30 min/day Whisper Large v3 Turbo STT on the same key; no card required; HTTP 429 on overage; requires a GitHub account at least 90 days old (or one-time Rs99/$1 payment kept as balance); free models not available in mainland China (official page, verified 2026-12-26).",
   "url": "https://vaaya.ai/free-llm-api",
   "collected_at": "2026-12-20T05:40:00Z",
   "deadline": null,
@@ -33,7 +33,7 @@
     }
   ],
   "product": "Vaaya Free LLM API",
-  "model": "vaaya/free、openai/gpt-oss-120b:free、deepseek/deepseek-v4-flash:free、google/gemma-4-26b-a4b-it:free、openai/gpt-oss-20b:free（另含 Kokoro 82M TTS、Whisper Large v3 Turbo STT）",
+  "model": "vaaya/free、deepseek/deepseek-v4.1-flash:free、openai/gpt-oss-120b:free、google/gemma-4-26b-a4b-it:free、openai/gpt-oss-20b:free（另含 Qwen3 Embedding 8B、Kokoro 82M TTS、Whisper Large v3 Turbo STT）",
   "type": "每日免费额度",
   "category": "providers",
   "section": "provider",
@@ -47,5 +47,5 @@
     "coding",
     "audio"
   ],
-  "source": "2026-12-20 核实官方页面 https://vaaya.ai/free-llm-api。"
+  "source": "2026-12-26 复核官方页面 https://vaaya.ai/free-llm-api。"
 }

@@ -1,0 +1,38 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-26T20:25:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://www.xai1.io/platform 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-26T20:25:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "xai1-hobby-25usd-monthly-free-credits-no-card-20261226",
+  "model": "",
+  "models": [],
+  "platform": "XAI1",
+  "product": "XAI1",
+  "providers": [
+    {
+      "action_url": "https://www.xai1.io/platform",
+      "name": "XAI1"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-26 巡查回官方页核验：https://www.xai1.io/platform",
+  "summary": "官方口径：Hobby $0/月，每月 $25 recurring free credits，覆盖全部 serverless 模型/全部模态，3 seats、5 concurrent GPU workers、24h logs；页面明示 no credit card required，超出额度才需绑卡。OpenAI-compatible 推理 API（LLM/ASR/TTS/vision/embeddings），非裸 GPU。",
+  "title": "XAI1 Hobby 每月 $25 免费推理额度免绑卡",
+  "type": "额度",
+  "url": "https://www.xai1.io/platform"
+}

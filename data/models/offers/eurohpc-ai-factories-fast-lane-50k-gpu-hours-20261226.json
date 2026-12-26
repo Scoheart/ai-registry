@@ -1,0 +1,39 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-26T20:25:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup",
+    "need_verification"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://www.eurohpc-ju.europa.eu/fast-lane-access-ai-factories_en 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-26T20:25:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "eurohpc-ai-factories-fast-lane-50k-gpu-hours-20261226",
+  "model": "",
+  "models": [],
+  "platform": "EuroHPC AI Factories",
+  "product": "EuroHPC AI Factories",
+  "providers": [
+    {
+      "action_url": "https://www.eurohpc-ju.europa.eu/fast-lane-access-ai-factories_en",
+      "name": "EuroHPC AI Factories"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-26 巡查回官方页核验：https://www.eurohpc-ju.europa.eu/fast-lane-access-ai-factories_en",
+  "summary": "官方口径（与已收 Playground 条目区分）：面向熟悉 HPC 的 industry users，最高 50,000 GPU hours、最长 3 个月（1/2/3 个月档）、单系统、FIFO、4 个工作日内 access，含 AI Factory 专家支持；Jupiter Booster 等部分系统因需求高暂不可用，MareNostrum5 ACC 资源有限。裸超算 GPU，非托管模型 API；收费/绑卡细节该官方页未明示，申请时需确认。",
+  "title": "EuroHPC AI Factories Fast Lane 最高 50,000 GPU 小时",
+  "type": "额度",
+  "url": "https://www.eurohpc-ju.europa.eu/fast-lane-access-ai-factories_en"
+}

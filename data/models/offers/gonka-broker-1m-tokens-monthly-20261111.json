@@ -1,16 +1,16 @@
 {
   "id": "gonka-broker-1m-tokens-monthly-20261111",
   "title": "Gonka Broker：每月至少 100 万 Token 免费档（需短信验证手机号）",
-  "deadline": "",
+  "deadline": null,
   "url": "https://gonkabroker.com/free-llm-api/",
-  "summary": "据 Gonka Broker 官网与官方账单文档核实，每个账号可获每月免费额度：至少 100 万 tokens（按最贵模型计价，更便宜模型数量更多），每个日历月 1 日续发，未用完不结转，无需信用卡。免费档需用真实手机号接收短信验证，不接受 VoIP/座机；OpenAI 兼容地址为。限额：每月至少 100 万 tokens（精确数量以控制台为准），每月 1 日续发、未用过期，免费优先消耗，免费-only 会限速。门槛：邮箱或 Google 注册，无需绑卡，但免费档必须验证真实手机号（一号一份）。官方未公布截止时间。",
+  "summary": "符合免费资格的账号完成真实移动电话短信验证后，每个日历月 1 日获至少 100 万 tokens（按最贵模型价格计算共享余额，较便宜模型实际可用更多，不是每模型各 100 万），未用完不结转，免卡，每号码一份，不接受 VoIP 与座机；可能需要再次验证。仅免费余额时限速；免费先消耗，有付费余额时用完免费额度会自动切换至付费余额，无余额请求报错。OpenAI 兼容地址 https://proxy.gonkabroker.com/v1，Anthropic 兼容地址 https://proxy.gonkabroker.com；提供开源模型，不是 Claude 本身。确切余额和资格以控制台为准。",
   "claim_steps": [
     "打开 https://gonkabroker.com/free-llm-api/ 用邮箱或 Google 注册",
     "按官方说明用真实手机号完成短信验证以开通免费档",
     "创建 gnk-prx- API key，base_url 填 https://proxy.gonkabroker.com/v1",
     "在控制台查看当月免费余额；每月 1 日续发，未用完不结转"
   ],
-  "collected_at": "2026-11-11T00:40:00+08:00",
+  "collected_at": "2026-12-26T16:06:46Z",
   "expired": false,
   "auto_claim": null,
   "platform": "Gonka Broker",
@@ -36,7 +36,7 @@
   ],
   "model": "目录内任意模型（发放量以控制台为准）",
   "type": "API",
-  "source": "https://gonkabroker.com/free-llm-api/ ；https://docs.gonkabroker.com/guides/billing-and-deposits/",
+  "source": "https://gonkabroker.com/free-llm-api/ · https://docs.gonkabroker.com/guides/billing-and-deposits/",
   "product": "Gonka Broker monthly free tier",
   "providers": [
     {
@@ -57,5 +57,6 @@
   "barriers": [
     "need_key",
     "need_phone"
-  ]
+  ],
+  "free_terms": "符合资格且真实手机号验证，月初续发至少 1M tokens 等值共享金额，不结转，免卡；免费先消耗，付费余额随后消耗。"
 }

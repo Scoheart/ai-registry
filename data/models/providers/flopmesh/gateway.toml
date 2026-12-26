@@ -1,0 +1,13 @@
+version = 1
+id = "flopmesh"
+homepage = "https://flopmesh.com/"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.flopmesh.com/v1"
+auth_required = true
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://api.flopmesh.com"
+auth_required = true

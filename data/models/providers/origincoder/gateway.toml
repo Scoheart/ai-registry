@@ -1,0 +1,13 @@
+version = 1
+id = "origincoder"
+homepage = "https://origincoder.com/"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://origincoder.com/v1"
+auth_required = true
+
+[[connections]]
+protocol = "anthropic"
+base_url = "https://origincoder.com"
+auth_required = true

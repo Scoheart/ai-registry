@@ -15,6 +15,7 @@ async function workspace(t: TestContext) {
 }
 
 const hash = (bytes: Buffer | string) => createHash('sha256').update(bytes).digest('hex');
+const noFree = { has_free_models: false, free_model_count: 0, all_models_free: false };
 const catalog: CatalogFeed = {
   beta: { name: 'βeta', doc: 'https://example.com/docs', aliases: ['beta-alias'], search_names: ['Beta Search'], models: {
     'Org/V1.2:free': { name: '模型', canonical_model_id: 'Lab/Model-V1.2', type: 'text', cost: { input: 0, output: 1.25 } },
@@ -30,21 +31,21 @@ test('writes complete UTF-8 provider shards and a verified deterministic index',
   await writeModelShards(dir, catalog);
   const indexBytes = await readFile(join(dir, 'index.json'));
   const index = JSON.parse(indexBytes.toString());
-  assert.equal(index.version, 2);
+  assert.equal(index.version, 3);
   assert.deepEqual(Object.keys(index.providers), ['alpha', 'beta']);
   assert.equal(await readFile(join(dir, 'index.json.sha256'), 'utf8'), hash(indexBytes) + '\n');
   assert.deepEqual(await readdir(join(dir, 'providers')), ['alpha.json', 'beta.json']);
   for (const [id, provider] of Object.entries(catalog)) {
     const bytes = await readFile(join(dir, 'providers', id + '.json'));
     assert.equal(bytes.at(-1), 10);
-    assert.deepEqual(JSON.parse(bytes.toString()), provider);
+    assert.deepEqual(JSON.parse(bytes.toString()), { ...provider, ...noFree });
     assert.equal(index.providers[id].hash, hash(bytes));
     assert.equal(index.providers[id].bytes, bytes.length);
     assert.equal(index.providers[id].model_count, Object.keys(provider.models).length);
     assert.equal(index.providers[id].pack, hash(id)[0]);
   }
   assert.deepEqual(index.providers.alpha, { id: 'alpha', name: 'Alpha', hash: index.providers.alpha.hash,
-    bytes: index.providers.alpha.bytes, model_count: 0, types: [], pack: hash('alpha')[0] });
+    bytes: index.providers.alpha.bytes, model_count: 0, ...noFree, types: [], pack: hash('alpha')[0] });
   assert.deepEqual(index.providers.beta.types, ['image', 'text']);
   assert.equal(index.providers.beta.doc, catalog.beta.doc);
   assert.deepEqual(index.providers.beta.aliases, ['beta-alias']);
@@ -55,9 +56,62 @@ test('writes complete UTF-8 provider shards and a verified deterministic index',
     const parts = await Promise.all(ids.map(id => readFile(join(dir, 'providers', id + '.json'))));
     assert.deepEqual(await readFile(join(dir, 'packs', pack + '.jsonl')), Buffer.concat(parts));
   }
-  assert.deepEqual({ ...await readModelSnapshot(dir) }, catalog);
+  assert.deepEqual({ ...await readModelSnapshot(dir) }, {
+    alpha: { ...catalog.alpha, ...noFree }, beta: { ...catalog.beta, ...noFree },
+  });
   const beta = JSON.parse(await readFile(join(dir, 'providers', 'beta.json'), 'utf8'));
   assert.equal(beta.models['Org/V1.2:free'].canonical_model_id, 'Lab/Model-V1.2');
+});
+
+test('upgrades a verified v2 snapshot and rejects stale v3 summaries even with matching hashes', async t => {
+  const dir = await workspace(t);
+  const pack = hash('alpha')[0];
+  const item = { name: 'Alpha', models: { trial: { name: 'Trial', free: true, free_until: '2027-01-31' } } };
+  const file = join(dir, 'index.json');
+  const row = join(dir, 'providers', 'alpha.json');
+  const group = join(dir, 'packs', pack + '.jsonl');
+  await mkdir(join(dir, 'providers'));
+  await mkdir(join(dir, 'packs'));
+  for (const key of '0123456789abcdef') await writeFile(join(dir, 'packs', key + '.jsonl'), '');
+  const line = JSON.stringify({ ...item, free: true }) + '\n';
+  await writeFile(row, line);
+  await writeFile(group, line);
+  const legacy = { version: 2, providers: { alpha: { id: 'alpha', name: 'Alpha', hash: hash(line),
+    bytes: Buffer.byteLength(line), model_count: 1, types: [], pack } } };
+  await writeSnapshot(file, JSON.stringify(legacy) + '\n');
+  await writeModelShards(dir, { alpha: item });
+  const index = JSON.parse(await readFile(file, 'utf8'));
+  const provider = (await readModelSnapshot(dir))!.alpha;
+  assert.equal(index.version, 3);
+  assert(!Object.hasOwn(provider, 'free'));
+  assert(!Object.hasOwn(index.providers.alpha, 'free'));
+  assert.equal(index.providers.alpha.free_until, '2027-01-31');
+  assert.equal(index.providers.alpha.free_model_count, 1);
+  index.providers.alpha.free_model_count = 0;
+  await writeSnapshot(file, JSON.stringify(index) + '\n');
+  await assert.rejects(readModelSnapshot(dir), /metadata/);
+  const forged = JSON.stringify({ ...provider, ...noFree }) + '\n';
+  await writeFile(row, forged);
+  await writeFile(group, forged);
+  Object.assign(index.providers.alpha, noFree, { bytes: Buffer.byteLength(forged), hash: hash(forged) });
+  await writeSnapshot(file, JSON.stringify(index) + '\n');
+  await assert.rejects(readModelSnapshot(dir), /metadata/);
+});
+
+test('rejects inconsistent summaries and malformed access declarations before writing', async t => {
+  const dir = await workspace(t);
+  await assert.rejects(writeModelShards(dir, { alpha: { ...catalog.alpha, free: true } }), /provider/);
+  for (const provider of [
+    { ...catalog.alpha, free_model_count: 1 },
+    { ...catalog.alpha, all_models_free: true },
+    { ...catalog.alpha, has_free_models: true },
+    { ...catalog.alpha, free_until: '2027-02-30' },
+    { ...catalog.alpha, free_until: '2027-01-01' },
+    { ...catalog.alpha, models: { bad: { name: 'Bad date', free: true, free_until: 'tomorrow' } } },
+  ]) {
+    await assert.rejects(writeModelShards(dir, { alpha: provider }), /free/);
+  }
+  assert.deepEqual(await readdir(dir), []);
 });
 
 test('canonical model IDs require nonempty safe path segments and preserve case', async t => {

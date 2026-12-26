@@ -34,10 +34,10 @@ function writeProvider(providers: string, id: string, provider: Parameters<typeo
 test('source files preserve extensions, explicit clears and exact model IDs', t => {
   const { providers } = workspace(t);
   const provider = {
-    name: 'Example', doc: null, free: false, free_until: '2026-12-31',
+    name: 'Example', doc: null,
     connections: [{ protocol: 'openai-compatible' as const, base_url: null, auth_required: true }],
     models: {
-      'Org/V2.3:free': { name: 'Model', limit: null, cost: { input: 0, output: 1.25 }, reasoning: false },
+      'Org/V2.3:free': { name: 'Model', free: false, free_until: '2026-12-31', limit: null, cost: { input: 0, output: 1.25 }, reasoning: false },
       'org/v2.3:free': { name: '模型', modalities: { input: ['text'], output: ['image'] } },
     },
   };
@@ -151,6 +151,8 @@ test('extensions require version one and a matching deployment', t => {
   writeFileSync(join(dir, 'gateway.toml'), 'version = 2\nfree = true\n');
   assert.throws(() => readModelSources(providers), /version/i);
   writeFileSync(join(dir, 'gateway.toml'), 'version = 1\nfree = true\n');
+  assert.throws(() => readModelSources(providers), /Unsupported catalog field.*free/);
+  writeFileSync(join(dir, 'gateway.toml'), 'version = 1\n');
   writeFileSync(join(dir, 'extensions/orphan.toml'), 'version = 1\nfree = true\n');
   assert.throws(() => readModelSources(providers), /orphan/i);
 });
@@ -220,7 +222,7 @@ test('CLI price edits preserve authored V2 metadata and migrate complete extensi
   mkdirSync(join(provider, 'models'), { recursive: true });
   mkdirSync(join(provider, 'extensions'), { recursive: true });
   const providerText = 'name = "Sample"\nenv = ["SAMPLE_API_KEY"]\nopencodeai = "@opencode/ai/providers/sample/chat"\n';
-  const gatewayText = 'version = 1\naliases = ["sample-alias"]\nfree = true\n';
+  const gatewayText = 'version = 1\naliases = ["sample-alias"]\n';
   writeFileSync(join(provider, 'provider.toml'), providerText);
   writeFileSync(join(provider, 'gateway.toml'), gatewayText);
   const rich = {

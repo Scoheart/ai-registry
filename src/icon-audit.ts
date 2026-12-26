@@ -58,7 +58,7 @@ function manifest(bytes: Buffer | null) {
   return entries;
 }
 
-// Read the verified V2 snapshot and compare the referenced source and published bytes.
+// Read the verified application snapshot and compare the referenced source and published bytes.
 // This audit never downloads or writes files.
 export async function auditIcons(modelsDir: string, sourceDir: string) {
   const catalog = await readModelSnapshot(modelsDir);

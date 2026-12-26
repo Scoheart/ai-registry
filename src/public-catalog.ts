@@ -105,7 +105,36 @@ function publicModel(id: string, model: CatalogFeedModel): CatalogFeedModel {
   };
 }
 
-function publicProvider(id: string, provider: CatalogFeedProvider): CatalogFeedProvider {
+export type ProviderAccess = {
+  free_until?: string;
+  has_free_models: boolean;
+  free_model_count: number;
+  all_models_free: boolean;
+};
+
+// Count catalog declarations independently of the reader's clock. A date-only
+// deadline covers that entire UTC day. A timestamp is an exclusive cutoff.
+const endTime = (value: string) => Date.parse(value) + (value.length === 10 ? 86_400_000 : 0);
+
+export function summarizeAccess(provider: CatalogFeedProvider): ProviderAccess {
+  const models = Object.values(provider.models);
+  const labeled = models.filter(model => model.free === true);
+  const hasFree = labeled.length > 0;
+  const ends = labeled.map(model => model.free_until);
+  const until = hasFree && ends.every((end): end is string => typeof end === 'string')
+    ? ends.reduce((last, end) => endTime(end) > endTime(last) ? end : last)
+    : undefined;
+  return {
+    ...(until !== undefined ? { free_until: until } : {}),
+    has_free_models: hasFree,
+    free_model_count: labeled.length,
+    all_models_free: hasFree && labeled.length === models.length,
+  };
+}
+
+type ApplicationProvider = CatalogFeedProvider & ProviderAccess;
+
+function publicProvider(id: string, provider: CatalogFeedProvider): ApplicationProvider {
   const cleanedApi = provider.api !== undefined ? publicUrl(provider.api) : undefined;
   const cleanedConnections = normalizeConnections(id, provider).map((connection) => ({
     ...connection,
@@ -134,24 +163,21 @@ function publicProvider(id: string, provider: CatalogFeedProvider): CatalogFeedP
     ...(provider.search_names?.length ? { search_names: provider.search_names } : {}),
     ...(provider.sources?.length ? { sources: provider.sources } : {}),
     ...(provider.source ? { source: provider.source } : {}),
-    ...(provider.free !== undefined ? { free: provider.free } : {}),
-    ...(provider.free_until !== undefined ? { free_until: provider.free_until } : {}),
+    ...summarizeAccess(provider),
     models: Object.fromEntries(Object.entries(provider.models).map(([modelId, model]) => [modelId, publicModel(modelId, model)])),
   };
 }
 
-export function compilePublicCatalog(primary: unknown, overlay: unknown): CatalogFeed {
+export function compilePublicCatalog(primary: unknown, overlay: unknown) {
   return projectApplication(compileCatalogFeed(primary, parseOverlayInput(overlay)));
 }
 
-export function projectApplication(compiled: CatalogFeed): CatalogFeed {
+export function projectApplication(compiled: CatalogFeed): Record<string, ApplicationProvider> {
   return Object.fromEntries(Object.entries(compiled).map(([id, provider]) => [id, publicProvider(id, provider)]));
 }
 
-// Keep the public feed stable for existing clients. Only the identity-aware
-// catalog and its shards expose a link to a published lab definition.
-export function linkedProviders(primary: unknown, feed: CatalogFeed, bases: BaseModels, links: ModelLinks) {
-  const providers: CatalogFeed = Object.create(null);
+export function linkedProviders(primary: unknown, feed: Record<string, ApplicationProvider>, bases: BaseModels, links: ModelLinks) {
+  const providers: Record<string, ApplicationProvider> = Object.create(null);
   for (const [id, provider] of Object.entries(feed)) {
     const upstream = isTable(primary) ? primary[id] : undefined;
     const originals = isTable(upstream) && isTable(upstream.models) ? upstream.models : {};

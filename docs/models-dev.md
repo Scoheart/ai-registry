@@ -33,7 +33,7 @@ flowchart TD
 | V1 基础模型 | [models.json](../dist/models/models.json) | 包含产品家族、日期、权重、评测等已公开资料，排除 V2 专有条目 |
 | 供应商和对应基础模型 | [catalog.json](../dist/models/catalog.json) | 两个字段分别与同次构建的 api.json、models.json 深等 |
 | 全量研发机构和基础模型 | [definitions.json](../dist/models/definitions.json) | Registry 自有文件，内部记录使用官方 LabMetadataV2 和 LabModelV2，剔除任意 metadata 扩展包 |
-| Gateway、Free、Arca 的应用数据 | [index.json](../dist/models/index.json)、`providers/<id>.json`、`packs/<pack>.jsonl` | 使用版本 2 索引解析别名并校验分片。分片含可解析的基础模型 ID。16 个 pack 按 ID 的 SHA-256 首位分组，按 ASCII ID 顺序拼接原始分片字节 |
+| 应用目录 | [index.json](../dist/models/index.json)、`providers/<id>.json`、`packs/<pack>.jsonl` | 使用版本 3 索引解析别名并校验分片。索引和分片提供相同的免费标记与模型统计，详见[统计规则](../README.md#free-model-flags)。分片含可解析的基础模型 ID。16 个 pack 按 ID 的 SHA-256 首位分组，按 ASCII ID 顺序拼接原始分片字节 |
 | 标准视图缺项 | [coverage.json](../dist/models/coverage.json) | 按供应商和模型列出缺失或不合规字段。禁用项在合并时移除，查看[控制规则清单](./custom-overrides.csv) |
 
 各快照与校验文件应固定在同一 Git 提交读取。V1 的 `canonical_model_id` 查询 `models.json`。应用分片的同名字段查询 `definitions.json` 的 `models`，可解析 V2 专有模型。索引和机构查询文件是本项目的静态接口，未实现 Models.dev 实验版 HTTP 服务。
@@ -61,7 +61,8 @@ flowchart TD
 
 ## 应用索引的消费约定
 
-- Gateway 与 Arca 按 `pack` 读取目录，每次最多并发读取 4 组。每个包依供应商 ID 顺序拼接原始单行分片。校验长度和 SHA-256 时计入每行末尾的换行符。Gateway 重刷时复用未更改的分组，校验失败时保留上一份通过校验的 v2 目录。
-- Free 打开活动详情时先取索引和校验值。按明确的供应商 ID 或唯一名称、别名定位后只请求目标分片。无法唯一匹配时停止，不猜测供应商。已知部署 ID 优先于基础模型映射。
+- Gateway 按 `pack` 读取目录，每次最多并发读取 4 组。每个包依供应商 ID 顺序拼接原始单行分片。校验长度和 SHA-256 时计入每行末尾的换行符。Gateway 重刷时复用未更改的分组，校验失败时保留上一份通过校验的目录。
+- 版本 3 在索引项和供应商对象中同时记录 `has_free_models`、`free_model_count` 和 `all_models_free`。只统计合并后明确标记 `free = true` 的模型部署，空目录的 `all_models_free` 为 false。供应商层不再接受或输出 `free`。仅当有免费模型且每个免费模型都有截止时间时，才汇总最晚的 `free_until`。调用前仍须核实具体模型的状态、截止时间和使用条件。
+- 严格校验版本 2 字段的客户端（包括旧版 Arca、Free）无法读取版本 3。切换共享地址前，先让这些客户端兼容新格式，或将其索引、分片和包固定在同一份已验证的版本 2 快照。
 - 跨供应商展示按核实过的 `canonical_model_id` 归组。部署 ID、价格、免费条件和路由按供应商独立保留。未关联的部署用供应商 ID 和原始部署 ID 区分。
 - 切换版本时先发布 Registry，确认同一提交下的索引、分片、批量包与校验文件均可读，再发布三个应用。受影响的外部脚本也需要使用新索引。应用目录与官方 V1 视图各有用途，不能互为故障回退。

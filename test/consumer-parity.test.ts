@@ -31,7 +31,7 @@ test('built standard and application catalogs agree with their indexes and provi
   put('models/lab/model.toml', labModel('Model'));
   put('models/lab/audio.toml', labModel('Audio', 'type = "audio"\nv2_only = true\n'));
   put('providers/host/provider.toml', 'name = "Host"\ndoc = "https://example.com/docs"\n');
-  put('providers/host/gateway.toml', 'version = 1\naliases = ["host-alias"]\nfree = true\n');
+  put('providers/host/gateway.toml', 'version = 1\naliases = ["host-alias"]\n');
   put('providers/host/models/model.toml', 'schema = 2\nbase_model = "lab/model"\nname = "Model"\n');
   put('providers/host/extensions/model.toml', 'version = 1\nfree = true\nfree_conditions = "Eligible accounts"\n');
   put('providers/app-only/provider.toml', 'name = "Application only"\ndoc = "https://example.org/docs"\n');
@@ -71,6 +71,8 @@ test('built standard and application catalogs agree with their indexes and provi
   const models = readSnapshot('models.json');
   const combined = readSnapshot('catalog.json');
   const index = readSnapshot('index.json');
+  assert(!existsSync(join(output, 'provider-access.json')));
+  assert(!existsSync(join(output, 'provider-access.json.sha256')));
   const app = Object.fromEntries(Object.keys(index.providers).map(id => {
     const provider = JSON.parse(readFileSync(join(output, 'providers', id + '.json'), 'utf8'));
     for (const model of Object.values(provider.models) as { canonical_model_id?: string }[]) delete model.canonical_model_id;
@@ -97,7 +99,8 @@ test('built standard and application catalogs agree with their indexes and provi
   assert(!Object.hasOwn(models, 'lab/audio'), 'v2-only source must not enter the V1 metadata view');
   for (const provider of Object.values(api)) {
     assert(Provider.safeParse(provider).success, 'published provider must satisfy strict V1 schema');
-    for (const field of ['connections', 'aliases', 'search_names', 'free', 'free_until']) assert(!Object.hasOwn(provider as object, field));
+    for (const field of ['connections', 'aliases', 'search_names', 'free', 'free_until',
+      'free_model_count', 'has_free_models', 'all_models_free']) assert(!Object.hasOwn(provider as object, field));
     for (const offering of Object.values((provider as { models: Record<string, object> }).models)) {
       for (const field of ['free', 'free_until', 'free_conditions', 'connections']) {
         assert(!Object.hasOwn(offering, field), 'application fields must stay out of standard providers');
@@ -107,9 +110,16 @@ test('built standard and application catalogs agree with their indexes and provi
   for (const metadata of Object.values(models)) {
     assert(ModelMetadata.safeParse(metadata).success, 'published model metadata must satisfy strict V1 schema');
   }
-  assert.equal(app.host.free, true);
+  assert(!Object.hasOwn(app.host, 'free'));
+  assert.equal(app.host.has_free_models, true);
+  assert.equal(app.host.free_model_count, 1);
+  assert.equal(app.host.all_models_free, true);
+  assert.equal(app['app-only'].free, undefined);
+  assert.equal(app['app-only'].has_free_models, false);
+  assert.equal(app['app-only'].free_model_count, 0);
+  assert.equal(app['app-only'].all_models_free, false);
   assert.equal(app.host.models.model.free, true);
-  assert.equal(index.version, 2);
+  assert.equal(index.version, 3);
   assert.deepEqual(index.providers.host.aliases, ['host-alias']);
   assert.deepEqual(Object.keys(index.providers).sort(), Object.keys(app).sort());
   assert.deepEqual(readdirSync(join(output, 'providers')).sort(), Object.keys(app).map(id => id + '.json').sort());
@@ -121,6 +131,11 @@ test('built standard and application catalogs agree with their indexes and provi
     assert.equal(entry.hash, hash(bytes));
     assert.equal(entry.bytes, bytes.length);
     assert.equal(entry.model_count, Object.keys((provider as { models: object }).models).length);
+    assert(!Object.hasOwn(entry, 'free'));
+    assert(!Object.hasOwn(shard, 'free'));
+    for (const field of ['free_until', 'has_free_models', 'free_model_count', 'all_models_free']) {
+      assert.equal(entry[field], shard[field], id + ' ' + field);
+    }
     assert.equal(entry.name, (provider as { name: string }).name);
     assert(!Object.hasOwn(provider as object, 'env'));
     for (const model of Object.values(shard.models) as Record<string, unknown>[]) {

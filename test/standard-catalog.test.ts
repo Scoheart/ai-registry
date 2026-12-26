@@ -67,7 +67,8 @@ test('a fully documented local addition can graduate to the standard API', t => 
     name: 'Local', doc: 'https://local.example.com', env: ['LOCAL_API_KEY'],
     api: 'https://local.example.com/v1', npm: '@ai-sdk/openai-compatible',
   }, 'provider'));
-  writeFileSync(join(root, 'providers/local/gateway.toml'), formatSource({ free: true }, 'extension'));
+  mkdirSync(join(root, 'providers/local/extensions'));
+  writeFileSync(join(root, 'providers/local/extensions/demo.toml'), formatSource({ free: true }, 'extension'));
   writeFileSync(join(root, 'providers/local/models/demo.toml'), formatSource({
     base_model: 'lab/demo', cost: { text: { input: { price: 0 }, output: { price: 1 } } },
   }));

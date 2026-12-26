@@ -4,7 +4,7 @@ import { hasCredentialQuery, isDocumentationUrl, publicCost } from './public-cat
 
 const providerFields = new Set([
   'id', 'name', 'npm', 'api', 'doc', 'homepage', 'api_key_url', 'models_url', 'icon', 'connections',
-  'aliases', 'search_names', 'models', 'free', 'free_until', '_disabled', '_existing_only',
+  'aliases', 'search_names', 'models', '_disabled', '_existing_only',
 ]);
 const modelFields = new Set([
   'id', 'name', 'limit', 'cost', 'type', 'status', 'tool_call', 'reasoning', 'modalities',

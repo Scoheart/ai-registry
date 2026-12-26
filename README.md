@@ -7,11 +7,25 @@ Maintain model, MCP and agent inputs in `data/`. The build writes public snapsho
 | `dist/models/api.json`, `models.json`, `catalog.json` | Strict Models.dev V1 providers, model metadata and the combined pair |
 | `dist/models/definitions.json` | Registry lookup for V2 lab metadata and models, including V2-only definitions |
 | `dist/models/coverage.json` | Fields that keep a provider or deployment out of the strict view |
-| `dist/models/index.json`, `providers/<id>.json`, `packs/<pack>.jsonl` | AI Gateway, Arca, Free incremental and bulk downloads |
+| `dist/models/index.json`, `providers/<id>.json`, `packs/<pack>.jsonl` | Application v3 incremental and bulk downloads |
 | [`dist/models/icons/`](./dist/models/icons) and [icon manifest](./dist/models/icons.sha256) | AI Gateway, Arca |
 | [`dist/mcps/servers.json`](./dist/mcps/servers.json) and [SHA-256](./dist/mcps/servers.json.sha256) | AI Gateway, Arca, and other consumers of the MCP Registry data format |
 
 Fetch these files from `https://raw.githubusercontent.com/Scoheart/ai-registry/main/` followed by the path in the table. To pin a release, use the same full Git commit SHA in the JSON, checksum, and icon URLs. The checksum covers the exact JSON bytes. Each line of the icon manifest contains the lowercase SHA-256, two spaces, and the icon filename from the provider's `icon` field.
+
+## Free model flags
+
+Each v3 index entry, provider shard and corresponding pack row carries the same three model statistics. Filter providers by `has_free_models`. The `free` flag belongs only to model deployments. Declare it in the model extension TOML and keep all derived fields out of provider source files.
+
+| Field | Meaning |
+| --- | --- |
+| `has_free_models` | At least one model has an explicit `free: true` flag. |
+| `free_model_count` | Number of such model IDs after applying overrides and exclusions. |
+| `all_models_free` | The provider lists at least one model and every listed model has that flag. |
+
+Counts reflect explicit catalog labels even on expired or deprecated deployments. Prices, ID suffixes and offer records do not set the flags. Check model status, `free_conditions` and `free_until` at use time.
+
+The optional provider `free_until` is the latest deadline among its explicitly labeled free models. It is omitted when there are no such models or any of them has no known deadline. A date includes the entire UTC day and a timestamp is exclusive.
 
 ## Public offers for Free
 
@@ -124,7 +138,7 @@ Edit [`data/mcps/servers.json`](https://github.com/Scoheart/ai-registry/edit/mai
 
 ## Provider icons
 
-See the [provider icon research and review guide](docs/provider-icons.md) and [source attribution](data/models/icons/SOURCES.md). Run `npm run audit:icons` for a read-only, offline audit of the verified V2 snapshot, or `npm run --silent audit:icons -- --json` for JSON. Findings are ordered by model count. Broken references or checksums return a nonzero exit status. Format mismatches and potentially active SVG features are reported separately as review hints.
+See the [provider icon research and review guide](docs/provider-icons.md) and [source attribution](data/models/icons/SOURCES.md). Run `npm run audit:icons` for a read-only, offline audit of the verified application snapshot, or `npm run --silent audit:icons -- --json` for JSON. Findings are ordered by model count. Broken references or checksums return a nonzero exit status. Format mismatches and potentially active SVG features are reported separately as review hints.
 
 ## Build and publish
 
@@ -153,13 +167,15 @@ Icons and offers are independent. Standard exports exclude arbitrary headers and
 request bodies. Environment entries in the standard view are variable names only.
 The registry does not publish an experimental V2 HTTP API.
 
-The application entry point is `index.json` with `version: 2`. Verify
+The application entry point is `index.json` with `version: 3`. Verify
 `index.json.sha256` against the exact index bytes. Each `providers[id]` entry
 contains `id`, `name`, optional `doc`, `aliases` and `search_names`, the full
-lowercase SHA-256 `hash`, `bytes`, `model_count`, `types` and `pack`. Resolve aliases
+lowercase SHA-256 `hash`, `bytes`, `model_count`, `types`, `pack` and the free model flags above. Resolve aliases
 through the index and fetch `providers/<id>.json` by the canonical provider ID.
 Verify the exact UTF-8 bytes and length before replacing cached content. Drop
 providers removed from the verified index.
+
+The builder verifies a previous v2 snapshot before upgrading it to v3. Strict v2 readers reject the new fields. Before publishing at a shared URL, upgrade those readers or pin them to a verified v2 revision, including all packs and shards.
 
 For bulk downloads, `pack` is the first lowercase hexadecimal character of the
 SHA-256 of the UTF-8 provider ID. Fetch `packs/<pack>.jsonl` for one of the 16

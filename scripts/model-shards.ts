@@ -2,14 +2,15 @@ import { createHash } from 'node:crypto';
 import { lstat, mkdir, readFile, readdir, realpath, unlink } from 'node:fs/promises';
 import { join } from 'node:path';
 import type { CatalogFeed } from '../src/compile.ts';
-import { secretPattern } from '../src/compile.ts';
-import { hasCredentialQuery } from '../src/public-catalog.ts';
+import { freeAccessSchema, secretPattern } from '../src/compile.ts';
+import { hasCredentialQuery, summarizeAccess, type ProviderAccess } from '../src/public-catalog.ts';
 import { validCanonicalModelId } from '../src/model-inheritance.ts';
 import { writeAtomicFile, writeSnapshot } from './snapshots.ts';
 
 const providerId = /^[a-z0-9][a-z0-9._-]*$/;
+const counters = ['has_free_models', 'free_model_count', 'all_models_free'] as const;
 const providerFields = new Set(['id', 'name', 'npm', 'api', 'models_url', 'api_key_url', 'doc', 'icon',
-  'connections', 'aliases', 'search_names', 'source', 'sources', 'free', 'free_until', 'models']);
+  'connections', 'aliases', 'search_names', 'source', 'sources', 'free_until', ...counters, 'models']);
 const modelFields = new Set(['id', 'name', 'free', 'free_until', 'free_conditions', 'limit', 'cost', 'type',
   'status', 'tool_call', 'reasoning', 'modalities', 'canonical_model_id']);
 const sensitiveField = /^(?:env|environment|headers|authorization|credentials?|password|secret|token|access_token|refresh_token|api_key)$/i;
@@ -60,16 +61,17 @@ async function writeChanged(path: string, content: string) {
   await writeAtomicFile(path, content);
 }
 
-export type ModelIndexEntry = {
+type BaseEntry = {
   id: string; name: string; doc?: string; aliases?: string[]; search_names?: string[];
   hash: string; bytes: number; model_count: number; types: string[]; pack: string;
 };
-export type ModelIndex = { version: 2; providers: Record<string, ModelIndexEntry> };
+export type ModelIndexEntry = BaseEntry & ProviderAccess;
+export type ModelIndex = { version: 3; providers: Record<string, ModelIndexEntry> };
 const packs = '0123456789abcdef'.split('');
 const packFor = (id: string) => sha256(id)[0];
 const strings = (value: unknown): value is string[] => Array.isArray(value) && value.every(x => typeof x === 'string' && !!x);
 const same = (a: unknown, b: unknown) => JSON.stringify(a) === JSON.stringify(b);
-function entryFor(id: string, provider: CatalogFeed[string], bytes: Buffer): ModelIndexEntry {
+function baseEntry(id: string, provider: CatalogFeed[string], bytes: Buffer): BaseEntry {
   return { id, name: provider.name, ...(typeof provider.doc === 'string' ? { doc: provider.doc } : {}),
     ...(provider.aliases?.length ? { aliases: provider.aliases } : {}),
     ...(provider.search_names?.length ? { search_names: provider.search_names } : {}),
@@ -77,7 +79,24 @@ function entryFor(id: string, provider: CatalogFeed[string], bytes: Buffer): Mod
     types: [...new Set(Object.values(provider.models).flatMap(model => typeof model.type === 'string' ? [model.type] : []))].sort(compare),
     pack: packFor(id) };
 }
-function checkAliases(index: ModelIndex) {
+
+function validAccess(provider: CatalogFeed[string]) {
+  return freeAccessSchema.safeParse(provider).success &&
+    Object.values(provider.models).every(model => freeAccessSchema.safeParse(model).success);
+}
+
+function matchesEntry(id: string, provider: CatalogFeed[string], bytes: Buffer, entry: BaseEntry, version: 2 | 3) {
+  if (!validAccess(provider)) return false;
+  const base = baseEntry(id, provider, bytes);
+  // Only a previously published v2 snapshot can omit the counters during migration.
+  if (version === 2) return counters.every(key => !Object.hasOwn(provider, key)) && same(base, entry);
+  const summary = summarizeAccess(provider);
+  return counters.every(key => provider[key] === summary[key]) &&
+    !Object.hasOwn(provider, 'free') && provider.free_until === summary.free_until &&
+    same({ ...base, ...summary }, entry);
+}
+
+function checkAliases(index: { providers: Record<string, BaseEntry> }) {
   const aliases = new Map<string, string>();
   for (const [id, entry] of Object.entries(index.providers)) for (const alias of entry.aliases ?? []) {
     if ((Object.hasOwn(index.providers, alias) && alias !== id) || (aliases.has(alias) && aliases.get(alias) !== id)) {
@@ -113,8 +132,8 @@ export async function readModelSnapshot(directory: string): Promise<CatalogFeed 
   if ((await regularFile(indexFile + '.sha256')).toString('utf8') !== sha256(bytes) + '\n') {
     throw new Error('Invalid previous model index checksum.');
   }
-  const index = parseJson(bytes, 'Invalid previous model index.') as ModelIndex;
-  if (!index || index.version !== 2 || !index.providers || typeof index.providers !== 'object' ||
+  const index = parseJson(bytes, 'Invalid previous model index.') as ModelIndex | { version: 2; providers: Record<string, BaseEntry> };
+  if (!index || (index.version !== 2 && index.version !== 3) || !index.providers || typeof index.providers !== 'object' ||
       Array.isArray(index.providers)) throw new Error('Invalid previous model index version.');
   await safeDirectory(join(directory, 'providers'));
   await safeDirectory(join(directory, 'packs'));
@@ -134,7 +153,7 @@ export async function readModelSnapshot(directory: string): Promise<CatalogFeed 
         shard.subarray(0, -1).includes(10)) throw new Error('Invalid previous model shard.');
     const provider = parseJson(shard, 'Invalid previous model shard.');
     if (!provider || typeof provider.name !== 'string' || !provider.models || typeof provider.models !== 'object' ||
-        Array.isArray(provider.models) || !same(entryFor(id, provider, shard), entry)) {
+        Array.isArray(provider.models) || !matchesEntry(id, provider, shard, entry, index.version)) {
       throw new Error('Invalid previous model shard metadata.');
     }
     result[id] = provider;
@@ -149,7 +168,7 @@ export async function readModelSnapshot(directory: string): Promise<CatalogFeed 
 }
 
 export async function writeModelShards(directory: string, catalog: CatalogFeed): Promise<void> {
-  const index: ModelIndex = { version: 2, providers: Object.create(null) };
+  const index: ModelIndex = { version: 3, providers: Object.create(null) };
   const shards = new Map<string, Buffer>();
   const grouped = new Map(packs.map(pack => [pack, [] as Buffer[]]));
   for (const id of Object.keys(catalog).sort(compare)) {
@@ -166,9 +185,16 @@ export async function writeModelShards(directory: string, catalog: CatalogFeed):
         throw new Error('Invalid canonical model ID.');
       }
     }
-    const bytes = Buffer.from(JSON.stringify(canonical(provider, false, true)) + '\n');
+    if (!validAccess(provider)) throw new Error('Invalid public free access.');
+    const summary = summarizeAccess(provider);
+    if (Object.hasOwn(provider, 'free_until') && provider.free_until !== summary.free_until ||
+        counters.some(key => Object.hasOwn(provider, key) && provider[key] !== summary[key])) {
+      throw new Error('Invalid public free model summary.');
+    }
+    const published = { ...provider, ...summary };
+    const bytes = Buffer.from(JSON.stringify(canonical(published, false, true)) + '\n');
     shards.set(id, bytes);
-    index.providers[id] = entryFor(id, provider, bytes);
+    index.providers[id] = { ...baseEntry(id, provider, bytes), ...summary };
     grouped.get(packFor(id))!.push(bytes);
   }
   checkAliases(index);

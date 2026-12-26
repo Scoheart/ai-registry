@@ -145,7 +145,7 @@ test('publishes a checked model snapshot and every referenced source icon', () =
   const sha = createHash('sha256').update(snapshotBytes).digest('hex') + '\n';
   assert.equal(readFileSync(join(published, 'index.json.sha256'), 'utf8'), sha);
   const snapshot = JSON.parse(snapshotBytes.toString('utf8')) as { version: number; providers: Record<string, unknown> };
-  assert.equal(snapshot.version, 2);
+  assert.equal(snapshot.version, 3);
   const icons = [...new Set(Object.keys(snapshot.providers).flatMap(id => {
     const provider = JSON.parse(readFileSync(join(published, 'providers', id + '.json'), 'utf8')) as { icon?: string };
     return provider.icon ? [provider.icon] : [];
@@ -261,7 +261,7 @@ test('published identity catalogs and API snapshots are consistent', t => {
   const index = snapshot('index.json');
   const application = Object.fromEntries(Object.keys(index.providers).map(id =>
     [id, JSON.parse(readFileSync(join(published, 'providers', id + '.json'), 'utf8'))]));
-  assert.equal(index.version, 2);
+  assert.equal(index.version, 3);
   same(catalog.providers, api, 'Catalog providers differ from API');
   same(catalog.models, models, 'Catalog models differ from models snapshot');
 
@@ -318,6 +318,15 @@ test('published identity catalogs and API snapshots are consistent', t => {
     same(packedEntry.aliases ?? [], shard.aliases ?? [], 'Index aliases mismatch: ' + id);
     same(packedEntry.search_names ?? [], shard.search_names ?? [], 'Index search names mismatch: ' + id);
     assert(entry.model_count === Object.keys(shard.models).length, 'Index model count mismatch: ' + id);
+    const count = Object.values(shard.models).filter((model: any) => model.free === true).length;
+    assert.equal(shard.free_model_count, count, id);
+    assert.equal(shard.has_free_models, count > 0, id);
+    assert.equal(shard.all_models_free, count > 0 && count === entry.model_count, id);
+    assert(!Object.hasOwn(shard, 'free'), id);
+    assert(!Object.hasOwn(entry, 'free'), id);
+    for (const field of ['free_until', 'has_free_models', 'free_model_count', 'all_models_free']) {
+      assert.equal(index.providers[id][field], shard[field], id + ' ' + field);
+    }
     same(entry.types, [...new Set(Object.values(shard.models).flatMap((model: any) =>
       typeof model.type === 'string' ? [model.type] : []))].sort(), 'Index types mismatch: ' + id);
     for (const model of Object.values(shard.models) as { canonical_model_id?: string }[]) {

@@ -68,6 +68,7 @@ const freeAccessFields = {
   free: z.boolean().nullish(),
   free_until: z.union([z.iso.date(), z.iso.datetime({ offset: true })]).nullish(),
 };
+export const freeAccessSchema = z.object(freeAccessFields);
 
 const modelFreeAccessFields = {
   ...freeAccessFields,
@@ -318,8 +319,6 @@ export function compileCatalogFeed(primaryInput: unknown, overlaysInput: Catalog
       const endpointChanged = endpointOriginChanged(id, current, nextProviderBase);
 
       if (endpointChanged) {
-        if (!Object.hasOwn(patch, 'free')) delete nextProviderBase.free;
-        if (!Object.hasOwn(patch, 'free_until')) delete nextProviderBase.free_until;
         if (!Object.hasOwn(patch, 'models_url')) delete nextProviderBase.models_url;
       }
       const models: Record<string, CatalogFeedModel> = {};
@@ -377,7 +376,9 @@ export function compileCatalogFeed(primaryInput: unknown, overlaysInput: Catalog
     for (const modelId of Object.keys(provider.models).sort()) {
       orderedModels[modelId] = provider.models[modelId];
     }
-    ordered[id] = { ...provider, id, models: orderedModels };
+    // Ignore legacy provider declarations. Only model deployments declare free access.
+    const { free: _free, free_until: _freeUntil, ...metadata } = provider;
+    ordered[id] = { ...metadata, id, models: orderedModels };
   }
 
   if (!Object.keys(ordered).length || !Object.values(ordered).some((p) => Object.keys(p.models).length > 0)) {

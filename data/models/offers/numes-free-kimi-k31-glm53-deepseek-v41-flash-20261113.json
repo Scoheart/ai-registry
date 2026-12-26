@@ -1,43 +1,34 @@
 {
   "id": "numes-free-kimi-k31-glm53-deepseek-v41-flash-20261113",
-  "title": "Numes：推理市场免费模型 Kimi K3.1 Pro / GLM 5.3 / DeepSeek V4.1 Flash（免绑卡、无需个人信息）",
+  "title": "Numes：DeepSeek V4.1 Flash 免费 API 路由（需验证邮箱）",
   "platform": "Numes",
   "product": "Numes API",
-  "model": "Kimi K3.1 Pro / GLM 5.3 / DeepSeek V4.1 Flash",
+  "model": "deepseek/deepseek-v4.1-flash:free",
   "type": "API",
   "deadline": null,
-  "url": "https://x.com/Numes_ai/status/2120930301509550206",
-  "source": "据 X 上的报道（Numes 官方账号 @Numes_ai，2026-11-12 17:22 UTC，即北京 11/13 01:22）；Numes 官网与文档 FAQ（numes.ai）",
-  "summary": "Numes 是美国公司 Floating Point Systems, Inc. 运营的 AI 推理市场：独立算力提供方上架模型，用户通过一个兼容 OpenAI（请求格式仿 OpenRouter）的接口调用，按实时价格、速度和可用性自动路由。据 X 上的报道（Numes 官方账号），平台目前提供 Kimi K3.1 Pro、GLM 5.3、DeepSeek V4.1 Flash 三个免费模型，注册并创建 API Key 即可使用，不用绑卡也不用填个人信息，官方称已累计送出 2000 亿免费 Token。官方没有公布免费模型的速率或每日限额，也没有截止时间，免费名单随时可能变化；付费模型需用银行卡（Stripe）或比特币充值。算力来自第三方提供方，敏感数据请谨慎使用。",
+  "url": "https://numes.ai/models/deepseek/deepseek-v4.1-flash:free",
+  "source": "https://numes.ai/models/deepseek/deepseek-v4.1-flash:free · https://numes.ai/docs/models",
+  "summary": "Numes 是第三方推理市场。2026-12-26 官方公开模型页确认 deepseek/deepseek-v4.1-flash:free 输入与输出均为 $0，列出一个已验证端点 amazee.ai Token Factory，1,048,576 Tokens 上下文、65,536 最大输出。官方文档要求免费请求使用明确 :free 路由及验证邮箱，可能单独限速（429），无公开固定每日额度或截止时间；没有可用免费端点时返回 404 或 503，不自动跨到付费端点。普通无 :free 后缀的模型消耗余额，零余额返回 402。旧记录所称 Kimi K3.1 Pro、GLM 5.3 当前免费状态未再确认，不作可用承诺。需要注册与 API Key，免费路由无需余额；第三方推理供应方及隐私政策需另核查，不上传敏感内容。",
   "claim_steps": [
-    "打开 numes.ai 点 Sign in 注册账号",
-    "在控制台的 API Keys 页面创建 Key",
-    "在模型目录里找标为免费的 Kimi K3.1 Pro / GLM 5.3 / DeepSeek V4.1 Flash，复制模型 ID 调用"
+    "注册 Numes 账号并验证邮箱。",
+    "在控制台按官方文档创建 API Key。",
+    "复制公开目录当前标价为 0 的确切 :free 模型 ID，使用免费路由；不要省略 :free。"
   ],
   "claim_guide": [
     {
-      "step": "注册账号",
-      "detail": "打开 Numes 官网，右上角 Sign in 注册登录",
-      "url": "https://numes.ai/",
-      "note": "官方称不需要银行卡和个人信息"
+      "step": "注册与验证邮箱",
+      "detail": "按官方页面注册账号，验证邮箱。",
+      "url": "https://numes.ai/"
     },
     {
       "step": "创建 API Key",
-      "detail": "登录后进入控制台（Dashboard），在 API Keys 相关页面新建 Key",
-      "url": "https://numes.ai/dashboard",
-      "note": "按钮具体位置以控制台为准"
+      "detail": "按控制台实际页面创建，并安全保存密钥。",
+      "url": "https://numes.ai/dashboard"
     },
     {
-      "step": "找免费模型",
-      "detail": "在模型目录里找 Kimi K3.1 Pro、GLM 5.3、DeepSeek V4.1 Flash，确认价格为 0 后复制模型 ID",
-      "url": "https://numes.ai/models",
-      "note": "免费名单随时可能变化"
-    },
-    {
-      "step": "接入客户端",
-      "detail": "按官方快速上手文档，在 OpenAI 兼容客户端或 OpenCode 里配置 Numes 并选免费模型",
-      "url": "https://numes.ai/docs/quickstart",
-      "note": "算力来自第三方提供方，别传敏感数据"
+      "step": "确认免费模型",
+      "detail": "复制当前明确的免费模型 ID deepseek/deepseek-v4.1-flash:free；若不可用则停止，不改用普通付费 ID。",
+      "url": "https://numes.ai/models/deepseek/deepseek-v4.1-flash:free"
     }
   ],
   "providers": [
@@ -49,16 +40,8 @@
   "agents": [],
   "models": [
     {
-      "name": "Kimi K3.1 Pro",
-      "action_url": "https://numes.ai/models"
-    },
-    {
-      "name": "GLM 5.3",
-      "action_url": "https://numes.ai/models"
-    },
-    {
-      "name": "DeepSeek V4.1 Flash",
-      "action_url": "https://numes.ai/models"
+      "name": "DeepSeek V4.1 Flash (free)",
+      "action_url": "https://numes.ai/models/deepseek/deepseek-v4.1-flash:free"
     }
   ],
   "scenes": [
@@ -72,9 +55,5 @@
   "category": "providers",
   "collected_at": "2026-11-13T04:30:00+08:00",
   "expired": false,
-  "auto_claim": {
-    "status": "needs_user",
-    "note": "已用 Google 登录走到 Google 授权确认页「Sign in to numes.ai」，按规则不代你确认；请你本人在 https://numes.ai/ 用 Google 登录并点允许，然后到控制台建 API Key。",
-    "at": "2026-11-13T04:20:00+08:00"
-  }
+  "free_terms": "明确使用 deepseek/deepseek-v4.1-flash:free，输入/输出 $0，验证邮箱；免费端点不可用则 404/503，429 限速，普通 ID 需余额。每日额度和结束日期未公开。"
 }

@@ -1,0 +1,38 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-26T14:20:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://www.intel.com/content/www/us/en/developer/articles/technical/implement-transformer-based-time-series-predictor.html 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-26T14:20:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "intel-tiber-ai-cloud-free-learning-account-20261226",
+  "model": "",
+  "models": [],
+  "platform": "Intel Tiber AI Cloud",
+  "product": "Intel Tiber AI Cloud",
+  "providers": [
+    {
+      "action_url": "https://www.intel.com/content/www/us/en/developer/articles/technical/implement-transformer-based-time-series-predictor.html",
+      "name": "Intel Tiber AI Cloud"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-26 巡查回官方页核验：https://www.intel.com/content/www/us/en/developer/articles/technical/implement-transformer-based-time-series-predictor.html",
+  "summary": "Intel 官方页称可免费注册 Tiber AI Cloud learning account，经 Get Started 进入并选择 device type 启动 JupyterLab，用于试用 Intel AI 硬件与软件；官方页未公布 core-hour/GPU 小时额度，也未说明是否需绑卡。属裸算力/学习环境，无托管模型推理 API。",
+  "title": "Intel Tiber AI Cloud 免费学习账号",
+  "type": "额度",
+  "url": "https://www.intel.com/content/www/us/en/developer/articles/technical/implement-transformer-based-time-series-predictor.html"
+}

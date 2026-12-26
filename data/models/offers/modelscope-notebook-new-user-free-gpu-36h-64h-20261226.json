@@ -1,0 +1,38 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-26T14:20:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://www.modelscope.cn/docs/notebook/intro 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-26T14:20:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "modelscope-notebook-new-user-free-gpu-36h-64h-20261226",
+  "model": "",
+  "models": [],
+  "platform": "ModelScope 魔搭",
+  "product": "ModelScope 魔搭",
+  "providers": [
+    {
+      "action_url": "https://www.modelscope.cn/docs/notebook/intro",
+      "name": "ModelScope 魔搭"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-26 巡查回官方页核验：https://www.modelscope.cn/docs/notebook/intro",
+  "summary": "官方文档：PAI-DSW GPU 环境（8 核、32GB RAM、24GB VRAM）36 小时免费额度，EAIS GPU 环境（8 核、32GB RAM、16GB VRAM）64 小时免费额度，另有 CPU 环境长期使用与 100GB 免费持久化存储；需登录并授权绑定阿里云账号领取，官方页未提绑卡。免费算力仅限 Notebook 内，单次最长 10 小时、空闲超 1 小时自动关闭；属 Notebook 裸 GPU，不是模型推理 API。",
+  "title": "魔搭 Notebook 新用户免费 GPU 36/64 小时",
+  "type": "额度",
+  "url": "https://www.modelscope.cn/docs/notebook/intro"
+}

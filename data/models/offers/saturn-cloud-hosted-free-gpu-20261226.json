@@ -1,0 +1,38 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-26T14:20:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://saturncloud.io/second/ 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-26T14:20:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "saturn-cloud-hosted-free-gpu-20261226",
+  "model": "",
+  "models": [],
+  "platform": "Saturn Cloud",
+  "product": "Saturn Cloud",
+  "providers": [
+    {
+      "action_url": "https://saturncloud.io/second/",
+      "name": "Saturn Cloud"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-26 巡查回官方页核验：https://saturncloud.io/second/",
+  "summary": "官方页显示 Hosted Free 为 0 美元/月，包含 64GB RAM 与 GPU 实例，可用 JupyterLab、RStudio、Dask、Models、Dashboards、Jobs；当前官方页未公布免费 GPU 小时数，也未说明是否需绑卡。属 Notebook/GPU 实例与部署环境，不是托管模型推理 API。",
+  "title": "Saturn Cloud Hosted Free 免费 GPU 环境",
+  "type": "额度",
+  "url": "https://saturncloud.io/second/"
+}

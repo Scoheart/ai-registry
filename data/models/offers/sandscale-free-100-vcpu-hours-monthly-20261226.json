@@ -1,0 +1,38 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-26T14:20:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://docs.sandscale.dev/reference/plans 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-26T14:20:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "sandscale-free-100-vcpu-hours-monthly-20261226",
+  "model": "",
+  "models": [],
+  "platform": "Sandscale",
+  "product": "Sandscale",
+  "providers": [
+    {
+      "action_url": "https://docs.sandscale.dev/reference/plans",
+      "name": "Sandscale"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-26 巡查回官方页核验：https://docs.sandscale.dev/reference/plans",
+  "summary": "官方文档：Free 计划 0 美元，每月包含 100 awake vCPU-hours，同时最多 3 个 boxes、每 box 最多 2 vCPU，含 5GB 存储，内存每 vCPU 2 GiB；超出免费小时后 Free 计划不可继续购买超额量。官方文档未说明是否需绑卡。属 CPU sandbox/工作区算力，无 GPU、无托管模型推理 API。",
+  "title": "Sandscale Free 每月 100 vCPU-hours",
+  "type": "额度",
+  "url": "https://docs.sandscale.dev/reference/plans"
+}

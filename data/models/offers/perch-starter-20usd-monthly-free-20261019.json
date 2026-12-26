@@ -1,13 +1,13 @@
 {
   "id": "perch-starter-20usd-monthly-free-20261019",
-  "title": "Perch AI Starter：免绑卡每月约 $20 用量（含 DeepSeek/GLM/Laguna；Beam 1.0 限时至 10/23）",
-  "model": "Laguna S 2.1、DeepSeek V4.1 Flash、GLM 5.3 Flash、Beam 1.0（至 10/23）等轮换前沿模型",
+  "title": "Perch AI Starter：免卡每月 20,000 PT（约 $20）应用内托管用量",
+  "model": "轮换前沿模型，官方 Starter 文档列 DeepSeek V4.1 Flash、GLM 5.3 Flash；实时阵容以模型选择器为准",
   "type": "额度",
   "deadline": null,
-  "url": "https://x.com/xin5651/status/2112181698872140102",
-  "summary": "Perch AI 免费 Starter 计划无需绑卡，每月约 20000 PT（约 $20）托管模型用量，月初重置。每月最多约 $20 / 20000 PT，月初重置；Beam 1.0 限时至 2026-10-23；默认数据训练可关；仅 Web/Desktop/CLI，无公开 API；当前池含 Laguna S 2.1、DeepSeek V4.1 Flash、GLM 5.3 Flash，Beam 1.0 免费至 10/23；经 Web/Desktop/CLI 使用，非公开 API；免费档默认可用于去标识化训练，需在设置关闭；官网定价页已核实。",
-  "source": "x @xin5651 福利快报；perchai.app/pricing 官网已核实 Starter Free、$20/月、Beam 至 Oct 23",
-  "collected_at": "2026-10-19T22:52:00+08:00",
+  "url": "https://www.perchai.app/docs/plans/starter",
+  "summary": "官方 Starter 文档确认，免费档免卡，每月最多 20,000 PT 托管用量，1 PT=$0.001 的计量用量（约 $20，不是可提现资金或 20,000 模型 tokens），周期以应用内用量页为准。仅 Web/Desktop/CLI 共用账户，非公开 API，BYOK/自托管费用另计。官方列 DeepSeek V4.1 Flash、GLM 5.3 Flash，名单会变化；Qwen 3.8 Max 与 Beam 1.0 的旧限时活动不再承诺。Starter 不含 Flock、云 Agent、Routines、远控、桌面 CLI agents、生图等付费能力。Starter Data Program 在告知并确认后默认开启，符合资格的托管交互可生成去标识化数据用于商业授权训练、评测，其中可能保留工具调用及工作流结构。可在 Settings → Privacy 关闭未来采集，已转换/分发的衍生数据未必能撤回；不用于该数据计划的 BYOK、自托管仍受各提供商条款约束。避免将敏感代码或工作数据发送至免费托管路线。",
+  "source": "https://www.perchai.app/docs/plans/starter · https://www.perchai.app/pricing · https://www.perchai.app/terms",
+  "collected_at": "2026-12-26T19:07:41Z",
   "expired": false,
   "source_post_id": "2112181698872140102",
   "post_time_bj": "2026-10-19T21:58:54+08:00",
@@ -34,43 +34,29 @@
     "chat"
   ],
   "barriers": [
-    "zero_signup",
     "need_client"
   ],
   "platform": "Perch AI",
   "claim_guide": [
     {
-      "step": "打开官网",
-      "detail": "打开 Perch AI 官网或定价页。免费档是 Starter，免绑卡，每月约 20,000 PT（条目写约合 $20），月初重置。没有公开 API Key，只能在 Web / Desktop / CLI 里用",
-      "url": "https://www.perchai.app/"
-    },
-    {
-      "step": "注册并开通 Starter",
-      "detail": "注册账号（优先 Google，其次邮箱）。2026-11-10 实测：可以开通免费 Starter 档，每月 20,000 PT 约 $20 额度，且没有 API key",
-      "url": "https://www.perchai.app/pricing"
-    },
-    {
-      "step": "注意数据计划",
-      "detail": "条目写明免费档默认可用于去标识化训练，需在设置中关闭。2026-11-10 实测时，Starter 数据计划默认开着，设置里没有找到关闭开关。请你打开设置再找一遍。若仍没有开关，使用时按默认条款自行判断是否继续",
-      "note": "默认可能开启数据计划。实测未必找得到关闭开关"
-    },
-    {
-      "step": "在应用内选用模型",
-      "detail": "在 Desktop/Web 的模型选择器里挑选目标模型，或在 CLI 里用官方命令（例如条目写的 /model qwen-3.8-max）切换。用量会计入每月 PT"
-    },
-    {
-      "step": "确认当前免费阵容",
-      "detail": "Starter 模型名单会变。打开定价页或模型宣传文档，确认 DeepSeek V4.1 Flash、GLM 5.3 Flash、Laguna S 2.1 等是否仍在。已过期的限时项（如曾经的 Beam 1.0 至 10/23）不要再按免费理解",
+      "step": "查看 Starter",
+      "detail": "官方 Starter 免费档免卡；在官方网页、Desktop 或 CLI 登录同一个账户。",
       "url": "https://www.perchai.app/docs/plans/starter"
     },
     {
-      "step": "验证是否成功",
-      "detail": "登录后在模型选择器里能看到免费模型，发一条短消息且扣除的是 Starter PT（而不是要求升级），即表示开通成功"
+      "step": "核对隐私选项",
+      "detail": "查看 Starter Data Program 告知与确认内容。如不希望未来符合条件的托管使用进入该项目，在 Settings → Privacy 关闭；已转换或交付的衍生数据未必可撤回。",
+      "url": "https://www.perchai.app/docs/plans/starter"
+    },
+    {
+      "step": "选择模型",
+      "detail": "使用当前模型选择器确认可用阵容。免费托管用量计入 PT，BYOK 或自托管按自身提供商另计。",
+      "url": "https://www.perchai.app/pricing"
+    },
+    {
+      "step": "查看用量",
+      "detail": "在 Settings → Usage 或 CLI 的 /usage 查看实际剩余额度和刷新周期。"
     }
   ],
-  "auto_claim": {
-    "status": "success",
-    "note": "已激活 Starter 免费档，该档没有 API key",
-    "at": "2026-11-10"
-  }
+  "free_terms": "20,000 PT/月/账户，即约 $20 托管模型计量用量、免卡；Web/Desktop/CLI 非公开 API；数据计划默认开启后可关闭未来收集。"
 }

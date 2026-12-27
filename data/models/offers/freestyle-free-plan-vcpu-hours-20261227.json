@@ -1,0 +1,38 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-27T08:20:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://www.freestyle.sh/pricing.md 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-27T08:20:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "freestyle-free-plan-vcpu-hours-20261227",
+  "model": "",
+  "models": [],
+  "platform": "Freestyle",
+  "product": "Freestyle",
+  "providers": [
+    {
+      "action_url": "https://www.freestyle.sh/pricing.md",
+      "name": "Freestyle"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-27 巡查回官方页核验：https://www.freestyle.sh/pricing.md",
+  "summary": "官方页：Free 计划 200 vCPU-hrs + 400 GiB-hrs RAM + 60,000 GiB-hrs 存储 + 50 GB 传输/月，硬上限，10 并发 VM；每月重置；免绑卡（可选绑卡为 $1 可退验证）；通用 Linux VM/沙盒算力，GPU 仅企业版。注：第三方实测称免绑卡额度减半，官方页写 200。证据 https://www.freestyle.sh/pricing.md，2026-12-27 核验。",
+  "title": "Freestyle Free 计划每月 200 vCPU-hrs（免绑卡）",
+  "type": "额度",
+  "url": "https://www.freestyle.sh/pricing.md"
+}

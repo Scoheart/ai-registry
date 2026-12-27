@@ -1,0 +1,15 @@
+{
+  "id": "mem0-platform-free-memory-add-retrieval-byok-20261228",
+  "title": "Mem0 Platform MCP：首 30 天 10,000 写入 + 1,000 检索；BYOK 可增额",
+  "summary": "托管记忆平台支持 MCP。新账户首 30 天含每月 10,000 次 add 与 1,000 次 retrieval，Mem0 承担模型调用；第 30 天后不绑定模型 Key，历史记忆保留、每月仍可检索 1,000 次，但不能新增。绑定自己的 LLM Key（BYOK）后，Mem0 免费额度升至每月 50,000 写入和 10,000 检索，模型抽取调用按外部模型方账单收费，输入由相应供应商处理。超出免费限额默认报错直到下月刷新；BYOK 账户可另行主动启用按量超额付费和月度支出上限，不自动承诺零费用。不限终端用户数量；额度按组织/计划而非每用户；Graph Memory、Dream、Profile 等属 Custom。当前免费产品绑卡条件未单独公布，MCP 调用计入相应写入/检索而非所有工具固定次数。",
+  "url": "https://mem0.ai/pricing",
+  "platform": "Mem0",
+  "product": "Hosted memory platform / MCP",
+  "type": "免费及 BYOK 额度",
+  "free_terms": "前30天 10K add/1K retrieval 月额度；之后无 Key 只保留 1K retrieval/月；BYOK 50K add/10K retrieval/月，模型费用另计，超额需主动启用。",
+  "source": "https://mem0.ai/pricing · https://docs.mem0.ai/platform/pricing · https://docs.mem0.ai/platform/mem0-mcp",
+  "collected_at": "2026-12-27T19:07:14Z",
+  "expired": false,
+  "deadline": null,
+  "section": "agent"
+}

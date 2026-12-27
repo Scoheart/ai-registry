@@ -1,16 +1,13 @@
 {
   "id": "liquid-console-2usd-free-credit-d1-20261023",
-  "title": "Liquid AI 控制台：新组织送 $2 免费 API 额度，可调 d1 / d1-ultra 决策模型",
-  "model": "d1 / d1-ultra / LFM2.5-24B-A2B",
+  "title": "Liquid AI：个人工作区一次性 $2 免费 API 额度（364 天）",
   "type": "额度",
   "deadline": null,
-  "url": "https://x.com/melvindvivas/status/2113459801984495728",
-  "summary": "在 Liquid Console 注册并加入组织即一次性获得 $2 免费额度，可通过 API 调用 d1、d1-ultra 决策模型（分类/路由/打分，只按输入计费、输出免费，d1 每百万输入 $0.02）以及 LFM2.5-24B-A2B。之后按量付费；按 d1 价格算 $2 能处理约 1 亿输入 token，做 agent 路由、审核、质检很够用。无截止时间。",
-  "source": "x @melvindvivas；Liquid AI 官方定价页与文档已核实",
+  "url": "https://docs.liquid.ai/api/guides/billing",
+  "summary": "Liquid Console 官方计费指南明确：个人工作区一次性 $2 试用额度，364 天有效，无需绑卡；后续自己创建的其他组织不重复获得试用。官方营销页仍写每个新组织 $2，以更具体的计费文档为准，不承诺多组织重复领取。API 与 Console Playground 成功请求按模型/token 计费，组织内所有 Key 与成员共享余额；余额用尽或过期且无卡时停用，API 返回 402；绑卡后可能产生按量计费。可调用当期目录中适用的 Liquid 模型，不将赠额标记为免费部署。",
+  "source": "https://docs.liquid.ai/api/guides/billing · https://www.liquid.ai/pricing · 原始线索 https://x.com/melvindvivas/status/2113459801984495728",
   "collected_at": "2026-10-23T10:50:00+08:00",
   "expired": false,
-  "source_post_id": "2113459801984495728",
-  "post_time_bj": "2026-10-23T10:37:37+08:00",
   "product": "Liquid AI API",
   "providers": [
     {
@@ -23,16 +20,6 @@
     }
   ],
   "agents": [],
-  "models": [
-    {
-      "name": "d1 文档",
-      "action_url": "https://docs.liquid.ai/lfm/models/d1"
-    },
-    {
-      "name": "Decision Models 总览",
-      "action_url": "https://docs.liquid.ai/lfm/models/decision-models"
-    }
-  ],
   "scenes": [
     "chat"
   ],
@@ -40,28 +27,29 @@
     "need_key"
   ],
   "platform": "Liquid AI",
+  "free_terms": "个人工作区一次性 $2，364 天，免卡；其他新建组织不重复赠额；无卡耗尽或过期返回 402。",
+  "provider_id": "liquid-ai",
+  "source_post_id": "2113459801984495728",
+  "post_time_bj": "2026-10-23T10:37:37+08:00",
   "claim_guide": [
     {
       "step": "打开入口",
-      "detail": "打开该平台的官网、控制台或文档中给出的注册页。可用的官方入口包括：Liquid Console（创建 API Key）：https://console.liquid.ai/。Liquid AI 定价（$2 免费额度说明）：https://www.liquid.ai/pricing",
+      "detail": "使用官方 Liquid Console 的个人工作区。",
       "url": "https://console.liquid.ai/"
     },
     {
-      "step": "登录或注册",
-      "detail": "打开登录或注册页，优先点「Continue with Google / 使用 Google 登录」。没有谷歌按钮时，再用邮箱注册（推荐 Gmail），然后到邮箱查收验证邮件或验证码。不要勾选不必要的营销订阅。遇到手机验证、绑卡、实名或人机验证且无法继续时，请自行在该页完成，不要寻找绕过方法",
+      "step": "核对试用余额",
+      "detail": "在 Billing 确认个人工作区试用额度及到期日期。已有账号或另外创建的组织不一定获得新增额度。试用期间无需绑卡。",
+      "url": "https://docs.liquid.ai/api/guides/billing"
+    },
+    {
+      "step": "创建 API Key",
+      "detail": "登录后在自己的工作区创建 Key，私密保存；用量与工作区余额共享。不要启用未经授权的付费功能。",
       "url": "https://console.liquid.ai/"
     },
     {
-      "step": "领取额度或创建 API Key",
-      "detail": "每个新组织一次性 $2 免费额度。之后按量付费。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
-    },
-    {
-      "step": "建议的密钥设置",
-      "detail": "能设过期时间就选大约一周，能设额度上限就设较低上限。若页面只有「永久」或没有限额选项，按实际界面创建，并尽快把密钥放到安全的地方，而不是聊天记录里"
-    },
-    {
-      "step": "验证是否成功",
-      "detail": "回到控制台查看免费额度、余额、模型列表或订单/密钥列表，确认对应项目已经出现。如果是 API，把密钥放到环境变量里，按官方文档发一条最小请求。能正常返回即表示领取成功"
+      "step": "核对用量",
+      "detail": "从 Billing 查看实际剩余赠款及有效期，未绑卡余额用尽或过期返回 402。"
     }
   ]
 }

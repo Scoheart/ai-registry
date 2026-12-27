@@ -1,0 +1,38 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-28T02:20:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://oncompute.ai/blog/ocean-network-subsidy 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-28T02:20:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "oncompute-ocean-subsidy-730-usd-weekly-50pct-20261228",
+  "model": "",
+  "models": [],
+  "platform": "ONcompute / Ocean Network",
+  "product": "ONcompute / Ocean Network",
+  "providers": [
+    {
+      "action_url": "https://oncompute.ai/blog/ocean-network-subsidy",
+      "name": "ONcompute / Ocean Network"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-28 巡查回官方页核验：https://oncompute.ai/blog/ocean-network-subsidy",
+  "summary": "额度 $7.30 一次性 + 每周最高 $10 的 50% 折扣；周期 $7.30 不续; 50% 折扣每周四 00:00 UTC 重置, 不结转；绑卡：免绑卡；范围：bare-gpu；官方博客 2026-11-11 逐字: 'The first $7.30 is on us, once. That is about 2 hours on an H200 GPU. After that we pay 50% of what you make, up to $10 every week.' 适用于 templates/AI models/compute jobs, 仅限标 Subsidized 节点; 模型走 OpenAI-compatible endpoint(自选 GPU+时长). 领取: dashboard.oncompute.ai 注册 -> My account>Subsidy, 填姓名/邮箱/一个社交账号(Discord/Telegram/X)+邮箱验证码, 一人一份. 官方未提绑卡/订阅: 'There is no subscription and no credit pack to buy first.' verified 2026-12-28；证据 https://oncompute.ai/blog/ocean-network-subsidy；2026-12-28核验",
+  "title": "ONcompute (Ocean Network) 补贴：一次性 $7.30 免费额度 + 每周 50% 补贴上限 $10",
+  "type": "额度",
+  "url": "https://oncompute.ai/blog/ocean-network-subsidy"
+}

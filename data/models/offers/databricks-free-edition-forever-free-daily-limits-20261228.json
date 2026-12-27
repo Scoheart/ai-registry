@@ -1,0 +1,38 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-28T02:20:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://www.databricks.com/try-databricks 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-28T02:20:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "databricks-free-edition-forever-free-daily-limits-20261228",
+  "model": "",
+  "models": [],
+  "platform": "Databricks",
+  "product": "Databricks",
+  "providers": [
+    {
+      "action_url": "https://www.databricks.com/try-databricks",
+      "name": "Databricks"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-28 巡查回官方页核验：https://www.databricks.com/try-databricks",
+  "summary": "额度 $0 永久免费(serverless workspace, 每日限额官方未公布数值)；周期 无到期日, 每日 quota 超限停算力至次日；绑卡：免绑卡（官方明示）；范围：cloud-general；官方对比页逐字: Free Edition 'Forever free with daily limits on usage' / 'No credit card or payment required', 限非商用学习. 注意 GPU 口径冲突: 官方博客 2026-06-17 称 Free Edition 新增 serverless GPUs(subject to availability, LinkedIn 验证后), 但 try 页现写 Locked features (no GPUs...), limitations 页写 No GPU serving endpoints — 收录时勿承诺 GPU. verified 2026-12-28；证据 https://www.databricks.com/try-databricks；2026-12-28核验",
+  "title": "Databricks Free Edition：永久免费, 每日用量上限, 免绑卡",
+  "type": "额度",
+  "url": "https://www.databricks.com/try-databricks"
+}

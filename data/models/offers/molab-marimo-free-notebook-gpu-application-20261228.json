@@ -1,0 +1,38 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-28T02:20:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://docs.marimo.io/guides/molab/ 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-28T02:20:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "molab-marimo-free-notebook-gpu-application-20261228",
+  "model": "",
+  "models": [],
+  "platform": "marimo / molab",
+  "product": "marimo / molab",
+  "providers": [
+    {
+      "action_url": "https://docs.marimo.io/guides/molab/",
+      "name": "marimo / molab"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-28 巡查回官方页核验：https://docs.marimo.io/guides/molab/",
+  "summary": "额度 免费 notebook(4 CPU/32GB, 会话最长12h); GPU 申请制(官方博客称 RTX Pro 6000 Blackwell 96GB)；周期 长期免费(社区), GPU 优先 verified academic, 其他 case-by-case；绑卡：绑卡口径官方未明示；范围：bare-gpu；官方 docs 逐字: 'molab is a cloud workspace for marimo notebooks, free for our community' / 'Select users can attach a GPU... We grant GPUs to verified academic users, and to others on a case-by-case basis.' 内置 AI 助手免费调用开源模型免自带 key. 绑卡官方未提. verified 2026-12-28；证据 https://docs.marimo.io/guides/molab/；2026-12-28核验",
+  "title": "molab (marimo) 免费云 notebook + 申请制免费 GPU",
+  "type": "额度",
+  "url": "https://docs.marimo.io/guides/molab/"
+}

@@ -1,0 +1,13 @@
+schema = 2
+name = "BastionGPT ChatCompletion (HIPAA medical chat, POST /v1/ChatCompletion)"
+limit = { context = 500000 }
+
+[cost.text.input]
+price = 18
+
+[cost.text.output]
+price = 45
+
+[modalities]
+input = ["text", "image"]
+output = ["text"]

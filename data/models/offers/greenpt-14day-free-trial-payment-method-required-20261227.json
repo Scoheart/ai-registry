@@ -1,0 +1,39 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-27T14:45:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://docs.greenpt.ai/subscriptions 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-27T14:45:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "greenpt-14day-free-trial-payment-method-required-20261227",
+  "model": "",
+  "models": [],
+  "platform": "GreenPT",
+  "product": "GreenPT",
+  "provider_id": "greenpt",
+  "providers": [
+    {
+      "action_url": "https://docs.greenpt.ai/subscriptions",
+      "name": "GreenPT"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-27 巡查回官方页核验：https://docs.greenpt.ai/subscriptions",
+  "summary": "额度为 14 天试用（Starter 周能量预算 125Wh、Pro 500Wh，官方 docs 口径）；绑卡：官方 business 页明示开始试用需添加付款方式、试用后自动转付费除非取消；范围：Chat 订阅（含 API 访问，API 按 token 另计）；截止日官方未明示；证据 https://docs.greenpt.ai/subscriptions 与 https://greenpt.com/business；2026-12-27核验",
+  "title": "GreenPT Starter/Pro/Teams 14 天免费试用（需添加付款方式）",
+  "type": "额度",
+  "url": "https://docs.greenpt.ai/subscriptions"
+}

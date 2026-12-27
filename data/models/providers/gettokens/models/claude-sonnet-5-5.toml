@@ -1,0 +1,13 @@
+schema = 2
+name = "Claude Sonnet 5.5"
+limit = { context = 1000000 }
+
+[cost.text.input]
+price = 2.2
+
+[cost.text.output]
+price = 11.0
+
+[modalities]
+input = ["text"]
+output = ["text"]

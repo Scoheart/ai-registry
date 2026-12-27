@@ -1,0 +1,13 @@
+schema = 2
+name = "DeepSeek V4 Pro"
+limit = { context = 1000000 }
+
+[cost.text.input]
+price = 1.29
+
+[cost.text.output]
+price = 3.8
+
+[modalities]
+input = ["text"]
+output = ["text"]

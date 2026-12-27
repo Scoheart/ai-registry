@@ -1,0 +1,13 @@
+schema = 2
+name = "Grok 4.7"
+limit = { context = 488000 }
+
+[cost.text.input]
+price = 4.75
+
+[cost.text.output]
+price = 14.3
+
+[modalities]
+input = ["text"]
+output = ["text"]

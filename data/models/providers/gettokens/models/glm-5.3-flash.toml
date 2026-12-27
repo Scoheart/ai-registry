@@ -1,0 +1,13 @@
+schema = 2
+name = "GLM-5.3 Flash"
+limit = { context = 1000000 }
+
+[cost.text.input]
+price = 0.16
+
+[cost.text.output]
+price = 0.52
+
+[modalities]
+input = ["text"]
+output = ["text"]

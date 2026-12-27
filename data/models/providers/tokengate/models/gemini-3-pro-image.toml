@@ -1,0 +1,13 @@
+schema = 2
+name = "Nano Banana Pro (Gemini 3 Pro Image via TokenGate; $0.134/image)"
+limit = { context = 65000 }
+
+[cost.text.input]
+price = 2.0
+
+[cost.text.output]
+price = 12.0
+
+[modalities]
+input = ["text", "image"]
+output = ["image"]

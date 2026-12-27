@@ -1,0 +1,13 @@
+schema = 2
+name = "60db GLM-5.3 Flash (Token Factory)"
+limit = { context = 1000000 }
+
+[cost.text.input]
+price = 0.15
+
+[cost.text.output]
+price = 0.5
+
+[modalities]
+input = ["text", "image"]
+output = ["text"]

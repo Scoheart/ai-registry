@@ -1,0 +1,13 @@
+schema = 2
+name = "60db DeepSeek V4.1 Flash 1214 (Token Factory; voice Free plan 3,000 credits/month no card applies to TTS/STT, not this route)"
+limit = { context = 1000000 }
+
+[cost.text.input]
+price = 0.05
+
+[cost.text.output]
+price = 0.2
+
+[modalities]
+input = ["text", "image"]
+output = ["text"]

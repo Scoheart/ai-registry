@@ -2,15 +2,18 @@
   "name": "scoheart-ai-registry",
   "private": true,
   "type": "module",
-  "engines": {
-    "node": ">=24.11.0"
-  },
   "scripts": {
     "build": "node scripts/build.ts",
     "build:offers": "node scripts/build-offers.ts",
     "build:mcps": "node scripts/build-mcps.ts",
     "test": "node --test",
     "lint": "node scripts/lint-models.ts",
+    "lint:data": "node scripts/lint-models.ts",
+    "lint:code": "oxlint --type-aware --deny-warnings",
+    "typecheck": "tsc --noEmit",
+    "format": "oxfmt",
+    "format:check": "oxfmt --check",
+    "check": "node scripts/check.ts",
     "catalog:submit": "node scripts/submit-model-provider.ts",
     "audit:icons": "node scripts/audit-icons.ts"
   },
@@ -19,6 +22,14 @@
     "zod": "4.6.7"
   },
   "devDependencies": {
-    "ajv": "8.20.0"
+    "@types/node": "26.6.12",
+    "ajv": "8.20.0",
+    "oxfmt": "0.84.0",
+    "oxlint": "1.99.0",
+    "oxlint-tsgolint": "7.1.2000",
+    "typescript": "7.1.2"
+  },
+  "engines": {
+    "node": ">=24.11.0"
   }
 }

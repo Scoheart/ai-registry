@@ -1,0 +1,38 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-28T08:25:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://deno.com/deploy/pricing 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-28T08:25:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "deno-deploy-free-1m-requests-20gib-monthly-20261228",
+  "model": "",
+  "models": [],
+  "platform": "Deno Deploy",
+  "product": "Deno Deploy",
+  "providers": [
+    {
+      "action_url": "https://deno.com/deploy/pricing",
+      "name": "Deno Deploy"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-28 巡查回官方页核验：官方 pricing 逐字: Free '$0 /month', Requests/month '1M', Egress Bandwidth '20GiB', Active CPU '10 hr', Memory time '150 GiB-hr', Apps '10', KV storage '1 GiB'.",
+  "summary": "绑卡：绑卡口径官方未明示；Serverless CPU 算力, 非 GPU. 第三方称完整免费额度需绑卡验证组织、且 Deno Deploy 定于 2027-04 sunset (官方 pricing 页抓取未见该横幅, 待复核), 收录须注期限风险. verified 2026-12-28；证据 官方 pricing 逐字: Free '$0 /month', Requests/month '1M', Egress Bandwidth '20GiB', Active CPU '10 hr', Memory time '150 GiB-hr', Apps '10', KV storage '1 GiB'.；2026-12-28核验",
+  "title": "Deno Deploy Free：每月 1M 请求 / 20GiB egress / 10 CPU 小时",
+  "type": "额度",
+  "url": "https://deno.com/deploy/pricing"
+}

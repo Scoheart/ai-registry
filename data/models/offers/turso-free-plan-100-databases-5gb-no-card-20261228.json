@@ -1,0 +1,38 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-28T08:25:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://turso.tech/pricing?frequency=monthly 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-28T08:25:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "turso-free-plan-100-databases-5gb-no-card-20261228",
+  "model": "",
+  "models": [],
+  "platform": "Turso",
+  "product": "Turso",
+  "providers": [
+    {
+      "action_url": "https://turso.tech/pricing?frequency=monthly",
+      "name": "Turso"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-28 巡查回官方页核验：官方 pricing 逐字: 'Start free, no credit card required.' Free 档: '$0/month, Databases, 100, Storage, 5GB, Monthly Rows Read, 500 Million, Monthly Rows Written, 10 Million, Monthly Syncs, 3GB'.",
+  "summary": "绑卡：免绑卡（官方明示）；Serverless SQLite 数据库算力, 非 GPU. 任一指标超限全部数据库阻塞至升级. verified 2026-12-28；证据 官方 pricing 逐字: 'Start free, no credit card required.' Free 档: '$0/month, Databases, 100, Storage, 5GB, Monthly Rows Read, 500 Million, Monthly Rows Written, 10 Million, Monthly Syncs, 3GB'.；2026-12-28核验",
+  "title": "Turso Free：100 数据库 / 5GB / 每月 500M 行读, 免绑卡",
+  "type": "额度",
+  "url": "https://turso.tech/pricing?frequency=monthly"
+}

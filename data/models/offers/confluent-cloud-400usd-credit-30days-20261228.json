@@ -1,0 +1,38 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-28T08:25:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://docs.confluent.io/cloud/current/billing/billing-faq.html 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-28T08:25:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "confluent-cloud-400usd-credit-30days-20261228",
+  "model": "",
+  "models": [],
+  "platform": "Confluent",
+  "product": "Confluent",
+  "providers": [
+    {
+      "action_url": "https://docs.confluent.io/cloud/current/billing/billing-faq.html",
+      "name": "Confluent"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-28 巡查回官方页核验：官方 docs 逐字: 'When you sign up for Confluent Cloud, your organization receives $400 USD in credit.' / 'to create any resources in Confluent Cloud, you must add a payment method. Your payment method isn't charged until your free trial ends. The free trial ends after 30 days or after you use your $400 USD credit, whichever happens first.'",
+  "summary": "绑卡：需绑卡/付款方式；托管 Kafka/Flink 流处理, 非 GPU. 绑卡是硬门槛 (试用期内不可移除), 不符合免绑卡自动申请. verified 2026-12-28；证据 官方 docs 逐字: 'When you sign up for Confluent Cloud, your organization receives $400 USD in credit.' / 'to create any resources in Confluent Cloud, you must add a payment method. Your payment method isn't charged until your free trial ends. The free trial ends after 30 days or after you use your $400 USD credit, whichever happens first.'；2026-12-28核验",
+  "title": "Confluent Cloud 新账号 $400 credit, 30 天（须加付款方式）",
+  "type": "额度",
+  "url": "https://docs.confluent.io/cloud/current/billing/billing-faq.html"
+}

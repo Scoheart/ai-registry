@@ -1,0 +1,38 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-28T08:25:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://upstash.com/docs/redis/overall/billing 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-28T08:25:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "upstash-redis-free-500k-commands-monthly-no-card-20261228",
+  "model": "",
+  "models": [],
+  "platform": "Upstash",
+  "product": "Upstash",
+  "providers": [
+    {
+      "action_url": "https://upstash.com/docs/redis/overall/billing",
+      "name": "Upstash"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-28 巡查回官方页核验：官方 docs 逐字: 'Every account starts with a free database. No credit card required.' Free 表: Price '$0 / month', Data size '250 MB', Monthly commands '500K', Monthly bandwidth '10 GB', Databases '1'.",
+  "summary": "绑卡：免绑卡（官方明示）；Serverless Redis (另 Vector/QStash 各有免费档, 本条只核 Redis). 加付款方式会把全部免费资源转付费档. verified 2026-12-28；证据 官方 docs 逐字: 'Every account starts with a free database. No credit card required.' Free 表: Price '$0 / month', Data size '250 MB', Monthly commands '500K', Monthly bandwidth '10 GB', Databases '1'.；2026-12-28核验",
+  "title": "Upstash Redis Free：每月 500K commands / 250MB / 10GB 带宽, 免绑卡",
+  "type": "额度",
+  "url": "https://upstash.com/docs/redis/overall/billing"
+}

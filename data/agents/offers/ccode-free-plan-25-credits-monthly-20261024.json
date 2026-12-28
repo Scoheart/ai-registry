@@ -1,12 +1,12 @@
 {
   "id": "ccode-free-plan-25-credits-monthly-20261024",
-  "title": "CCode 终端编程 Agent：连 GitHub 每月 $10，免费档含 GLM 5.4 等 7 款模型",
-  "model": "GLM 5.4 / GLM 5.3 / Kimi K3.1 Pro / Qwen 4 Max / Qwen 3.8 Max / DeepSeek V4.1 Flash / GLM 5.3 Flash",
+  "title": "CCode 终端编程 Agent：连 GitHub 每月 $5，免费档列 8 款模型",
+  "model": "GLM 5.4 / GLM 5.3 / Kimi K3.1 Pro / Qwen 4 Max / Qwen 3.8 Max / DeepSeek V4.1 Flash 1214 / DeepSeek V4.1 Flash 1017 / GLM 5.3 Flash",
   "type": "额度",
   "deadline": null,
   "url": "https://ccode.si/docs/plans/free-plan",
-  "summary": "CCode 免费档免绑卡，需要连接 GitHub，一个 GitHub 账号对应一个 CCode 账号。7 款模型共用每月 $10，另受每 5 小时 $2、每周 $5 的额度窗口限制，三档额度不相加；最多并行 4 个请求。按模型价格扣减，不能换算为固定请求数或固定 Token 额度。官方 API 文档明确：免费档限 CCode 客户端，接其他工具需要付费档。地区限制未见公开说明。",
-  "source": "CCode 官方免费档文档及 API 文档（https://ccode.si/docs/api）",
+  "summary": "CCode 官方免费档最新为 $5/月（原 $10 已下调），免费档列 8 款模型，免绑卡，需要连接 GitHub，一个 GitHub 账号对应一个 CCode 账号。每 5 小时 $2、每周 $5、每月 $5，共用限额，不相加；最多并行 4 个请求。定价页注明 Qwen 4 Max 暂不可用，DeepSeek 周一至周五北京时间 09:00–12:00、14:00–18:00 高峰按 2 倍扣减，Kimi K3.1 Pro 在 Free 按 3 倍扣减（当前需求所致）；按实际用量和当前计费扣减，不能换算为固定请求或 Token 额度。免费档仅 CCode 应用内，API 接其他客户端须付费档。新用户 Opus 独立奖励不与此条混算。",
+  "source": "https://ccode.si/docs/plans/free-plan · https://ccode.si/pricing · https://ccode.si/docs/api（2026-12-28 复核）",
   "collected_at": "2026-10-24T01:50:00+08:00",
   "expired": false,
   "source_post_id": "2113682393198711276",
@@ -41,7 +41,11 @@
       "action_url": "https://ccode.si/docs/plans/free-plan#models"
     },
     {
-      "name": "DeepSeek V4.1 Flash",
+      "name": "DeepSeek V4.1 Flash 1214",
+      "action_url": "https://ccode.si/docs/plans/free-plan#models"
+    },
+    {
+      "name": "DeepSeek V4.1 Flash 1017",
       "action_url": "https://ccode.si/docs/plans/free-plan#models"
     },
     {
@@ -74,6 +78,7 @@
     "在 CCode 用 GitHub 注册，或邮箱注册后再连接 GitHub",
     "GitHub 连上后免费档即开始，按文档安装 CLI 并选用免费档模型"
   ],
-  "last_verified_at": "2026-12-02T09:24:46+08:00",
-  "updated_at": "2026-12-02T09:24:46+08:00"
+  "last_verified_at": "2026-12-28T10:04:30.162196Z",
+  "updated_at": "2026-12-28T10:04:30.162196Z",
+  "free_terms": "月 $5 / 周 $5 / 每 5 小时 $2，共用不叠加；4 并行，免卡、连接 GitHub、应用内专用。部分模型临时不可用或高峰倍率扣减，以实时官方页为准。"
 }

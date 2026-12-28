@@ -4,32 +4,32 @@
   "auto_claim": null,
   "agents": [],
   "models": [],
-  "deadline": "",
+  "deadline": null,
   "id": "aion-labs-daily-credit-free-20261111",
-  "title": "Aion Labs：免费档每日信用额度（免绑卡，15 RPM / 每天 2 万 Token）",
+  "title": "Aion Labs：每日 2 万 Token 免费档（新账户需验证信用卡）",
   "url": "https://www.aionlabs.ai/pricing/",
-  "summary": "据 Aion Labs 官方定价页与速率限制文档核实：注册即可进入 $0 免费档，提供每日信用额度用于尝试 Agent 任务、API 和网页聊天，无需信用卡。每日信用额度的美元金额官方未公布；免费档限额为每分钟 15 次请求、每分钟 2 万 Token，以及每天 2 万 Token；模型家族包括 Aion 2.0 / 3.0 / 3.5 及其 Mini 版本，具体免费覆盖范围以控制台为准。限额：15 RPM、20,000 TPM、每天 20,000 Token；属长期免费档限速。无需绑卡或信用卡。",
+  "summary": "官方 Free 档为 $0，六款模型共享 API 与网页聊天额度，每日 20,000 Token、20,000 TPM、15 RPM。新账户须通过 Stripe 验证付款卡（不扣款；每张卡只激活一个免费账户）或充值才能激活；验证成为强制要求之前创建的账户可继续免卡使用。未激活 API 返回 403。额度用尽等每日更新；首次充值切换为按用量付费、取消每日 Token 上限。无公开截止日期，免费政策可能变更。",
   "claim_steps": [
-    "打开 https://www.aionlabs.ai/pricing/ 注册免费档（官方写明）",
-    "在控制台创建 API Key，自行妥善保存",
-    "按官方文档调用 API，并注意免费档每天只有 2 万 Token、每分钟 15 次请求",
-    "每日信用额度的具体金额以控制台显示为准"
+    "从官方定价页进入注册或登录。",
+    "新账户免费使用前须在 Billing 验证付款卡（不扣款）；不必充值。",
+    "激活后创建并安全保存 API Key，注意账户共享每日额度。"
   ],
   "platform": "Aion Labs",
   "claim_guide": [
     {
-      "step": "打开入口",
-      "detail": "打开 https://www.aionlabs.ai/pricing/ 注册 $0 免费档，并对照 https://www.aionlabs.ai/docs/rate-limits/",
-      "url": "https://www.aionlabs.ai/pricing/"
+      "step": "注册与激活",
+      "detail": "新账户需要在 Billing 验证付款卡才能激活免费额度；此前已注册的账号可继续免卡。",
+      "url": "https://api.aionlabs.ai/pricing/"
     },
     {
       "step": "创建 Key 并调用",
-      "detail": "在控制台创建 API Key。模型名单以官方模型文档或控制台为准"
+      "detail": "激活后创建 API Key，按官方速率文档调用；API 与网页聊天共享额度。",
+      "url": "https://api.aionlabs.ai/docs/rate-limits/"
     }
   ],
-  "model": "Aion 2.0 / 3.0 / 3.5 及 Mini（以控制台为准）",
+  "model": "Aion 3.5 / 3.5 Mini / 3.0 / 3.0 Mini / 2.0 / Aion-RP 1.0 (8B)",
   "type": "API",
-  "source": "https://www.aionlabs.ai/pricing/ ；https://www.aionlabs.ai/docs/rate-limits/",
+  "source": "https://api.aionlabs.ai/pricing/ · https://api.aionlabs.ai/docs/rate-limits/ · https://api.aionlabs.ai/terms/",
   "product": "Aion Labs Free daily credit",
   "providers": [
     {
@@ -45,6 +45,9 @@
     "chat"
   ],
   "barriers": [
-    "need_key"
-  ]
+    "need_key",
+    "need_card"
+  ],
+  "free_terms": "每日 20,000 Token；15 RPM、20,000 TPM；新账号需验证银行卡，不扣款；旧账号或可免卡。API 和网页聊天共享，不自动转付费。",
+  "provider_id": "aion-labs"
 }

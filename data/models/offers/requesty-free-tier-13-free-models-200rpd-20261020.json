@@ -1,12 +1,12 @@
 {
   "id": "requesty-free-tier-13-free-models-200rpd-20261020",
-  "title": "Requesty 免费档：13 个免费模型，每天 200 次请求，不用绑卡",
-  "model": "Nemotron 3 Ultra 550B、Nemotron 3.5 Lightning（1M 上下文）、Gemma 4 31B、Ling 3.1 Flash、Laguna M.1、Leanstral 1.5 等 13 个",
+  "title": "Requesty 免费档：当前 4 个免费模型，每组织每日 200 次请求，免绑卡",
+  "model": "google/gemma-4-31b-it、nvidia/nemotron-3-ultra-550b-a55b、nvidia/nemotron-3.5-lightning-30b-a3b、nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
   "type": "API",
   "deadline": null,
-  "url": "https://x.com/freeaidog123/status/2112431722818421232",
-  "summary": "欧洲 AI 网关 Requesty 的免费档：邮箱注册建 Key 即可调用全部免费模型（目前 13 个，含 NVIDIA Nemotron 3 系列、Google Gemma 4 31B、InclusionAI Ling 3.1 Flash、Poolside Laguna、Mistral Leanstral 1.5），每天 200 次请求，不用绑卡，兼容 OpenAI/Anthropic 接口，可直接接 Claude Code、Cline、Cursor。Free 计划 $0：仅限免费模型，每天 200 次请求，无需信用卡，无试用期限；官网定价页和免费模型页已核实；帖子说的「$10 赠金」官网没写，以账号内为准。",
-  "source": "x @freeaidog123；官网 requesty.ai 定价页与免费模型页核实",
+  "url": "https://www.requesty.ai/free-models",
+  "summary": "官方免费模型页当前列出 4 款模型，与 12 月 17 日官方实测名单一致；新组织免费 200 请求/日、20 RPM，付费组织 1,000 请求/日、60 RPM，均跨免费模型共享。无需信用卡或正余额，无试用期限；额度耗尽返回限流。免费模型会调整；配置付费 fallback 可能消耗余额。部分免费上游可能保留请求或用于训练，应查每个模型的数据政策。",
+  "source": "https://www.requesty.ai/free-models · https://docs.requesty.ai/features/free-models · https://www.requesty.ai/pricing",
   "collected_at": "2026-10-20T14:50:00+08:00",
   "expired": false,
   "source_post_id": "2112431722818421232",
@@ -25,8 +25,8 @@
   "agents": [],
   "models": [
     {
-      "name": "Requesty 免费模型列表",
-      "action_url": "https://www.requesty.ai/models/free"
+      "name": "Requesty 当前免费模型列表",
+      "action_url": "https://www.requesty.ai/free-models"
     }
   ],
   "scenes": [
@@ -50,7 +50,7 @@
     },
     {
       "step": "领取额度或创建 API Key",
-      "detail": "Free 计划 $0：仅限免费模型，每天 200 次请求，无需信用卡，无试用期限。base URL https://router.requesty.ai/v1。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+      "detail": "Free 计划 $0、每组织每日 200 请求、20 RPM；无需信用卡。base URL https://router.requesty.ai/v1。选择官方当前免费模型 ID，不配置付费 fallback。密钥自行安全保存。"
     },
     {
       "step": "建议的密钥设置",
@@ -63,5 +63,7 @@
   ],
   "claim_steps": [
     "接口地址 https://router.requesty.ai/v1"
-  ]
+  ],
+  "free_terms": "免费组织 200 请求/日和 20 RPM；付费组织 1,000 请求/日和 60 RPM；免卡、零余额可用；共享额度；明确选择免费模型，无额外付费 fallback。",
+  "provider_id": "requesty"
 }

@@ -12,6 +12,9 @@ on:
       - test/**
       - package.json
       - package-lock.json
+      - tsconfig.json
+      - .oxlintrc.json
+      - .oxfmtrc.json
       - .github/workflows/refresh.yml
   schedule:
     - cron: '27 2 * * *'
@@ -38,8 +41,9 @@ jobs:
           node-version: '24'
           cache: npm
       - run: npm ci --ignore-scripts
-      - run: npm run lint
+      - run: npm run check
       - run: npm run build
+      - run: npm run audit:icons
       - run: npm test
 
   refresh:
@@ -58,18 +62,24 @@ jobs:
           node-version: '24'
           cache: npm
       - run: npm ci --ignore-scripts
-      - run: npm run lint
+      - run: npm run check
       - name: Build shared catalogs
         env:
           PREVIOUS: ${{ github.event.before }}
         run: |
           if [ "$GITHUB_EVENT_NAME" = push ] && [ "$(git rev-parse HEAD)" = "$GITHUB_SHA" ] &&
-             [ "$(git rev-parse HEAD^)" = "$PREVIOUS" ] &&
-             git diff --quiet HEAD^ HEAD -- . ':(exclude)data/mcps/servers.json'; then
-            npm run build:mcps
+             [ "$(git rev-parse HEAD^)" = "$PREVIOUS" ]; then
+            if git diff --quiet HEAD^ HEAD -- . ':(exclude)data/mcps/servers.json'; then
+              npm run build:mcps
+            elif git diff --quiet HEAD^ HEAD -- . ':(exclude)data/models/offers' ':(exclude)data/mcps/offers' ':(exclude)data/agents/offers'; then
+              npm run build:offers
+            else
+              npm run build
+            fi
           else
             npm run build
           fi
+      - run: npm run audit:icons
       - run: npm test
       - name: Commit a renewed snapshot
         run: |
@@ -91,7 +101,8 @@ jobs:
             fi
             git switch --detach FETCH_HEAD
             npm ci --ignore-scripts
-            npm run lint
+            npm run check
             npm run build
+            npm run audit:icons
             npm test
           done

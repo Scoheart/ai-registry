@@ -11,7 +11,7 @@ export function isTable(value: unknown): value is Table {
 export function validCanonicalModelId(value: unknown) {
   if (typeof value !== 'string' || /[\s\x00-\x1f\x7f-\x9f\\]/u.test(value)) return false;
   const parts = value.split('/');
-  return parts.length >= 2 && parts.every(part => part.length > 0 && part !== '.' && part !== '..');
+  return parts.length >= 2 && parts.every((part) => part.length > 0 && part !== '.' && part !== '..');
 }
 
 function merge(base: Table, overrides: Table): Table {
@@ -33,7 +33,8 @@ export function resolveModel(source: Table, bases: BaseModels, label: string): T
   const base = bases[base_model];
   const model = merge(base, overrides);
   if (base_model_omit !== undefined) {
-    if (!Array.isArray(base_model_omit) || !base_model_omit.length) throw new Error(`Invalid base_model_omit in ${label}.`);
+    if (!Array.isArray(base_model_omit) || !base_model_omit.length)
+      throw new Error(`Invalid base_model_omit in ${label}.`);
     for (const path of base_model_omit) {
       const keys = typeof path === 'string' ? path.split('.') : [];
       let parent: unknown = model;
@@ -43,7 +44,13 @@ export function resolveModel(source: Table, bases: BaseModels, label: string): T
         original = isTable(original) && Object.hasOwn(original, key) ? original[key] : undefined;
       }
       const last = keys.at(-1);
-      if (!last || !isTable(parent) || !isTable(original) || !Object.hasOwn(original, last) || !Object.hasOwn(parent, last)) {
+      if (
+        !last ||
+        !isTable(parent) ||
+        !isTable(original) ||
+        !Object.hasOwn(original, last) ||
+        !Object.hasOwn(parent, last)
+      ) {
         throw new Error(`Invalid inherited path in ${label}.`);
       }
       delete parent[last];
@@ -74,6 +81,7 @@ export function modelOverrides(model: Table, baseId: string, bases: BaseModels):
   }
   const overrides = diff(bases[baseId], model, '');
   const source = { base_model: baseId, ...(omissions.length ? { base_model_omit: omissions } : {}), ...overrides };
-  if (!isDeepStrictEqual(resolveModel(source, bases, baseId), model)) throw new Error('Model override round trip failed.');
+  if (!isDeepStrictEqual(resolveModel(source, bases, baseId), model))
+    throw new Error('Model override round trip failed.');
   return source;
 }

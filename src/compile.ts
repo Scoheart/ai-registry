@@ -1,30 +1,20 @@
 import { z } from 'zod';
 
-const protocol = z.enum(['openai-compatible', 'openai-responses', 'anthropic', 'gemini', 'gemini-interactions', 'bedrock-converse']);
+import { ICON_FILE_PATTERN, SECRET_PATTERN } from './shared/constants.ts';
+import { normalizedUrl, originOf } from './shared/url.ts';
+
+const protocol = z.enum([
+  'openai-compatible',
+  'openai-responses',
+  'anthropic',
+  'gemini',
+  'gemini-interactions',
+  'bedrock-converse',
+]);
 type Protocol = z.infer<typeof protocol>;
 
-export const secretPattern = /\b(?:sk-|gsk_|opsa_|ops_|ghp_|github_pat_)[A-Za-z0-9_-]{20,}/i;
-const iconFilePattern = /^[a-z0-9][a-z0-9._-]{0,119}\.(?:png|svg|webp|ico)$/i;
-
-// The data compiler needs only URL normalization, without gateway runtime or credentials.
-function parsedUrl(value: string): URL {
-  if (value.length > 2048 || /[\s\x00-\x1f\\]/u.test(value)) throw new Error('Invalid URL.');
-  const authority = /^https?:\/\/([^/?#]+)/i.exec(value)?.[1];
-  if (!authority || authority.includes('@') || authority.includes('%')) throw new Error('Invalid URL.');
-  const url = new URL(value);
-  if (/^\d+\.\d+\.\d+\.\d+$/.test(url.hostname) && authority.split(':')[0] !== url.hostname) throw new Error('Invalid IPv4 address.');
-  return url;
-}
-
-function normalizedUrl(value: string): string {
-  const url = parsedUrl(value);
-  if (/[?#]/.test(value)) throw new Error('Invalid upstream URL.');
-  return url.origin + url.pathname.replace(/\/+$/, '');
-}
-
-function originOf(value: string): string {
-  return parsedUrl(value).origin;
-}
+export const secretPattern = SECRET_PATTERN;
+const iconFilePattern = ICON_FILE_PATTERN;
 
 function isRecord(value: unknown): value is Record<string, unknown> {
   return typeof value === 'object' && value !== null && !Array.isArray(value);
@@ -157,30 +147,42 @@ function baseUrl(value: unknown, allowLoopbackHttp = false): string | null {
   }
 }
 
-export function normalizeConnections(id: string, provider: {
-  npm?: string;
-  api?: unknown;
-  connections?: FeedConnection[];
-}): FeedConnection[] {
+export function normalizeConnections(
+  id: string,
+  provider: {
+    npm?: string;
+    api?: unknown;
+    connections?: FeedConnection[];
+  },
+): FeedConnection[] {
   if (provider.connections?.length) {
     const routes: FeedConnection[] = [];
     for (const route of provider.connections) {
       const cleanedUrl = route.base_url === null ? null : baseUrl(route.base_url, true);
       if (route.base_url !== null && cleanedUrl === null) continue;
-      const cleaned = { ...route, base_url: cleanedUrl, auth_required: route.protocol !== 'openai-compatible' || route.auth_required };
-      if (!routes.some(item => sameConnection(item, cleaned))) routes.push(cleaned);
+      const cleaned = {
+        ...route,
+        base_url: cleanedUrl,
+        auth_required: route.protocol !== 'openai-compatible' || route.auth_required,
+      };
+      if (!routes.some((item) => sameConnection(item, cleaned))) routes.push(cleaned);
     }
     return routes;
   }
-  const resolvedProtocol = provider.npm && Object.hasOwn(sdkProtocols, provider.npm) ? sdkProtocols[provider.npm] : null;
+  const resolvedProtocol =
+    provider.npm && Object.hasOwn(sdkProtocols, provider.npm) ? sdkProtocols[provider.npm] : null;
   if (!resolvedProtocol) return [];
-  const rawUrl = provider.api !== undefined ? provider.api : (Object.hasOwn(nativeDefaults, id) ? nativeDefaults[id] : null);
+  const rawUrl =
+    provider.api !== undefined ? provider.api : Object.hasOwn(nativeDefaults, id) ? nativeDefaults[id] : null;
   return [{ protocol: resolvedProtocol, base_url: baseUrl(rawUrl), auth_required: true }];
 }
 
 function sameConnection(first: Connection, second: Connection): boolean {
-  return first.protocol === second.protocol && first.base_url === second.base_url &&
-    first.auth_required === second.auth_required;
+  return (
+    first.protocol === second.protocol &&
+    first.base_url === second.base_url &&
+    first.auth_required === second.auth_required
+  );
 }
 
 function verifyEndpointCredentials({
@@ -196,7 +198,7 @@ function verifyEndpointCredentials({
   doc?: unknown;
   connections?: readonly Connection[];
 }): void {
-  for (const endpoint of [api, models_url, api_key_url, doc, ...(connections ?? []).map(route => route.base_url)]) {
+  for (const endpoint of [api, models_url, api_key_url, doc, ...(connections ?? []).map((route) => route.base_url)]) {
     if (typeof endpoint !== 'string') continue;
     const url = URL.parse(endpoint);
     if (url?.username || url?.password) throw new Error('Catalog endpoint URLs must not contain credentials.');
@@ -217,17 +219,17 @@ export function parseOverlayInput(value: unknown): CatalogOverlayMap {
   return parsed.data;
 }
 
-function endpointOriginChanged(
-  id: string,
-  prev: CatalogFeedProvider,
-  next: CatalogFeedProvider,
-): boolean {
-  const prevRoutes = normalizeConnections(id, prev).filter(route => route.catalog_pricing !== false);
-  const nextRoutes = normalizeConnections(id, next).filter(route => route.catalog_pricing !== false);
+function endpointOriginChanged(id: string, prev: CatalogFeedProvider, next: CatalogFeedProvider): boolean {
+  const prevRoutes = normalizeConnections(id, prev).filter((route) => route.catalog_pricing !== false);
+  const nextRoutes = normalizeConnections(id, next).filter((route) => route.catalog_pricing !== false);
   if (!prevRoutes.length) return false;
-  const prevOrigins = new Set(prevRoutes.map((r) => r.base_url ? originOf(r.base_url) : null).filter((u): u is string => u !== null));
+  const prevOrigins = new Set(
+    prevRoutes.map((r) => (r.base_url ? originOf(r.base_url) : null)).filter((u): u is string => u !== null),
+  );
   if (!prevOrigins.size) return false;
-  const nextOrigins = new Set(nextRoutes.map((r) => r.base_url ? originOf(r.base_url) : null).filter((u): u is string => u !== null));
+  const nextOrigins = new Set(
+    nextRoutes.map((r) => (r.base_url ? originOf(r.base_url) : null)).filter((u): u is string => u !== null),
+  );
   // Keep inherited pricing when the overlay only adds sibling routes on the same upstream origin
   // (e.g. openai-responses on https://api.openai.com/v1 or deepseek anthropic on https://api.deepseek.com/anthropic).
   if (!nextOrigins.size) return true;
@@ -243,7 +245,10 @@ function assertNoSecrets(serialized: string): void {
   }
 }
 
-export function compileCatalogFeed(primaryInput: unknown, overlaysInput: CatalogOverlayMap | CatalogOverlayMap[] = []): CatalogFeed {
+export function compileCatalogFeed(
+  primaryInput: unknown,
+  overlaysInput: CatalogOverlayMap | CatalogOverlayMap[] = [],
+): CatalogFeed {
   const base = parseCatalogInput(primaryInput);
   const overlays = Array.isArray(overlaysInput) ? overlaysInput : [overlaysInput];
   const merged = new Map<string, CatalogFeedProvider>();
@@ -265,7 +270,14 @@ export function compileCatalogFeed(primaryInput: unknown, overlaysInput: Catalog
         merged.delete(id);
         continue;
       }
-      const { _disabled: _ignored, _existing_only: existingOnly, models: patchModels, aliases: patchAliases, search_names: patchSearchNames, ...patchRest } = patch;
+      const {
+        _disabled: _ignored,
+        _existing_only: existingOnly,
+        models: patchModels,
+        aliases: patchAliases,
+        search_names: patchSearchNames,
+        ...patchRest
+      } = patch;
       const current = merged.get(id);
       if (!current) {
         if (existingOnly) continue;
@@ -278,7 +290,9 @@ export function compileCatalogFeed(primaryInput: unknown, overlaysInput: Catalog
           models[modelId] = { ...modelFields, id: modelId, name: modelPatch.name };
         }
         const routes = patchRest.connections?.length
-          ? normalizeConnections(id, patchRest).sort((left, right) => Number(left.base_url === null) - Number(right.base_url === null))
+          ? normalizeConnections(id, patchRest).sort(
+              (left, right) => Number(left.base_url === null) - Number(right.base_url === null),
+            )
           : undefined;
         const primaryProtocol = routes?.[0]?.protocol;
         merged.set(id, {
@@ -295,15 +309,20 @@ export function compileCatalogFeed(primaryInput: unknown, overlaysInput: Catalog
         continue;
       }
 
-      const mergedConnections = patchRest.connections !== undefined
-        ? normalizeConnections(id, { ...current, ...patchRest }).sort((left, right) => Number(left.base_url === null) - Number(right.base_url === null))
-        : current.connections;
-      const mergedAliases = patchAliases?.length || current.aliases?.length
-        ? [...new Set([...(current.aliases ?? []), ...(patchAliases ?? [])])]
-        : undefined;
-      const mergedSearchNames = patchSearchNames?.length || current.search_names?.length
-        ? [...new Set([...(current.search_names ?? []), ...(patchSearchNames ?? [])])]
-        : undefined;
+      const mergedConnections =
+        patchRest.connections !== undefined
+          ? normalizeConnections(id, { ...current, ...patchRest }).sort(
+              (left, right) => Number(left.base_url === null) - Number(right.base_url === null),
+            )
+          : current.connections;
+      const mergedAliases =
+        patchAliases?.length || current.aliases?.length
+          ? [...new Set([...(current.aliases ?? []), ...(patchAliases ?? [])])]
+          : undefined;
+      const mergedSearchNames =
+        patchSearchNames?.length || current.search_names?.length
+          ? [...new Set([...(current.search_names ?? []), ...(patchSearchNames ?? [])])]
+          : undefined;
 
       const nextProviderBase: CatalogFeedProvider = {
         ...current,
@@ -325,8 +344,15 @@ export function compileCatalogFeed(primaryInput: unknown, overlaysInput: Catalog
       for (const [modelId, existing] of Object.entries(current.models)) {
         if (endpointChanged) {
           // An inherited per-model endpoint belongs to the former provider.
-          const { cost: _cost, free: _free, free_until: _freeUntil, free_conditions: _freeConditions,
-            provider: _provider, experimental: _experimental, ...rest } = existing;
+          const {
+            cost: _cost,
+            free: _free,
+            free_until: _freeUntil,
+            free_conditions: _freeConditions,
+            provider: _provider,
+            experimental: _experimental,
+            ...rest
+          } = existing;
           models[modelId] = rest;
         } else {
           models[modelId] = { ...existing };
@@ -340,21 +366,30 @@ export function compileCatalogFeed(primaryInput: unknown, overlaysInput: Catalog
         }
         const prior = models[modelId];
         if (modelPatch._existing_only && !prior) continue;
-        const { _disabled: _mIgnored, _existing_only: _existingOnly, limit: patchLimit, cost: patchCost, modalities: patchModalities, ...modelRest } = modelPatch;
+        const {
+          _disabled: _mIgnored,
+          _existing_only: _existingOnly,
+          limit: patchLimit,
+          cost: patchCost,
+          modalities: patchModalities,
+          ...modelRest
+        } = modelPatch;
         const name = modelPatch.name ?? prior?.name;
         if (!name) throw new Error(`New overlay model "${id}/${modelId}" must define a name.`);
-        const mergedLimit = patchLimit === null
-          ? null
-          : patchLimit !== undefined
-            ? { ...(isRecord(prior?.limit) ? prior.limit : {}), ...patchLimit }
-            : prior?.limit;
-        const mergedCost = patchCost === null
-          ? null
-          : patchCost !== undefined
-            ? { ...(isRecord(prior?.cost) ? prior.cost : {}), ...patchCost }
-            : prior?.cost;
+        const mergedLimit =
+          patchLimit === null
+            ? null
+            : patchLimit !== undefined
+              ? { ...(isRecord(prior?.limit) ? prior.limit : {}), ...patchLimit }
+              : prior?.limit;
+        const mergedCost =
+          patchCost === null
+            ? null
+            : patchCost !== undefined
+              ? { ...(isRecord(prior?.cost) ? prior.cost : {}), ...patchCost }
+              : prior?.cost;
         models[modelId] = {
-          ...(prior ?? {}),
+          ...prior,
           ...modelRest,
           id: modelId,
           name,

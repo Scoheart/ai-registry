@@ -2,14 +2,14 @@
 
 Maintain model, MCP and agent inputs in `data/`. The build writes public snapshots and checksums to `dist/`. AI Gateway, Arca, and Free consume the public files in `dist/`. The model catalog follows Models.dev. Provider IDs are top-level keys, and each provider's `models` object uses the exact upstream API model IDs as keys.
 
-| Public artifacts | Consumers |
-| --- | --- |
-| `dist/models/api.json`, `models.json`, `catalog.json` | Strict Models.dev V1 providers, model metadata and the combined pair |
-| `dist/models/definitions.json` | Registry lookup for V2 lab metadata and models, including V2-only definitions |
-| `dist/models/coverage.json` | Fields that keep a provider or deployment out of the strict view |
-| `dist/models/index.json`, `providers/<id>.json`, `packs/<pack>.jsonl` | Application v3 incremental and bulk downloads |
-| [`dist/models/icons/`](./dist/models/icons) and [icon manifest](./dist/models/icons.sha256) | AI Gateway, Arca |
-| [`dist/mcps/servers.json`](./dist/mcps/servers.json) and [SHA-256](./dist/mcps/servers.json.sha256) | AI Gateway, Arca, and other consumers of the MCP Registry data format |
+| Public artifacts                                                                                    | Consumers                                                                     |
+| --------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------- |
+| `dist/models/api.json`, `models.json`, `catalog.json`                                               | Strict Models.dev V1 providers, model metadata and the combined pair          |
+| `dist/models/definitions.json`                                                                      | Registry lookup for V2 lab metadata and models, including V2-only definitions |
+| `dist/models/coverage.json`                                                                         | Fields that keep a provider or deployment out of the strict view              |
+| `dist/models/index.json`, `providers/<id>.json`, `packs/<pack>.jsonl`                               | Application v3 incremental and bulk downloads                                 |
+| [`dist/models/icons/`](./dist/models/icons) and [icon manifest](./dist/models/icons.sha256)         | AI Gateway, Arca                                                              |
+| [`dist/mcps/servers.json`](./dist/mcps/servers.json) and [SHA-256](./dist/mcps/servers.json.sha256) | AI Gateway, Arca, and other consumers of the MCP Registry data format         |
 
 Fetch these files from `https://raw.githubusercontent.com/Scoheart/ai-registry/main/` followed by the path in the table. To pin a release, use the same full Git commit SHA in the JSON, checksum, and icon URLs. The checksum covers the exact JSON bytes. Each line of the icon manifest contains the lowercase SHA-256, two spaces, and the icon filename from the provider's `icon` field.
 
@@ -17,11 +17,11 @@ Fetch these files from `https://raw.githubusercontent.com/Scoheart/ai-registry/m
 
 Each v3 index entry, provider shard and corresponding pack row carries the same three model statistics. Filter providers by `has_free_models`. The `free` flag belongs only to model deployments. Declare it in the model extension TOML and keep all derived fields out of provider source files.
 
-| Field | Meaning |
-| --- | --- |
-| `has_free_models` | At least one model has an explicit `free: true` flag. |
-| `free_model_count` | Number of such model IDs after applying overrides and exclusions. |
-| `all_models_free` | The provider lists at least one model and every listed model has that flag. |
+| Field              | Meaning                                                                     |
+| ------------------ | --------------------------------------------------------------------------- |
+| `has_free_models`  | At least one model has an explicit `free: true` flag.                       |
+| `free_model_count` | Number of such model IDs after applying overrides and exclusions.           |
+| `all_models_free`  | The provider lists at least one model and every listed model has that flag. |
 
 Counts reflect explicit catalog labels even on expired or deprecated deployments. Prices, ID suffixes and offer records do not set the flags. Check model status, `free_conditions` and `free_until` at use time.
 
@@ -29,10 +29,10 @@ The optional provider `free_until` is the latest deadline among its explicitly l
 
 ## Public offers for Free
 
-| Authoritative records | Generated JSON array |
-| --- | --- |
+| Authoritative records          | Generated JSON array      |
+| ------------------------------ | ------------------------- |
 | `data/models/offers/<id>.json` | `dist/models/offers.json` |
-| `data/mcps/offers/<id>.json` | `dist/mcps/offers.json` |
+| `data/mcps/offers/<id>.json`   | `dist/mcps/offers.json`   |
 | `data/agents/offers/<id>.json` | `dist/agents/offers.json` |
 
 One record per offer, including archived offers. Use the existing ID and filename when updating a record. Record `id`, `title`, `summary`, `url`, `collected_at`, `expired` and `deadline` (null when unknown). Keep the public allowance, reset cycle, restrictions and sources in `free_terms`, `summary` and evidence links. Only set `provider_id` and `model_ids` when confirmed. Use `section` on MCP offers to choose the existing Free display section (`provider` or `agent`). An API or agent that incidentally supports MCP stays in its primary category. No cross-posting.
@@ -41,15 +41,15 @@ Run `npm run build:offers` to generate all three feeds and their adjacent SHA-25
 
 ## Where the data comes from
 
-| Source | Role |
-| --- | --- |
-| [Models.dev](https://models.dev/api.json?type=all) | Base catalog of providers and upstream model IDs |
-| [`data/models/labs/`](./data/models/labs/) | Models.dev lab metadata |
-| [`data/models/models/`](./data/models/models/) | Reviewed Models.dev V2 lab model definitions and benchmarks |
+| Source                                               | Role                                                                                          |
+| ---------------------------------------------------- | --------------------------------------------------------------------------------------------- |
+| [Models.dev](https://models.dev/api.json?type=all)   | Base catalog of providers and upstream model IDs                                              |
+| [`data/models/labs/`](./data/models/labs/)           | Models.dev lab metadata                                                                       |
+| [`data/models/models/`](./data/models/models/)       | Reviewed Models.dev V2 lab model definitions and benchmarks                                   |
 | [`data/models/providers/`](./data/models/providers/) | Provider additions, protocol connections, model metadata and exclusions applied to Models.dev |
-| [`data/models/icons/`](./data/models/icons) | Source icon files referenced by the provider overlay |
-| [`data/mcps/servers.json`](./data/mcps/servers.json) | MCP Registry descriptors and installation hints |
-| [`dist/`](./dist) | Generated catalogs, icons, and checksums |
+| [`data/models/icons/`](./data/models/icons)          | Source icon files referenced by the provider overlay                                          |
+| [`data/mcps/servers.json`](./data/mcps/servers.json) | MCP Registry descriptors and installation hints                                               |
+| [`dist/`](./dist)                                    | Generated catalogs, icons, and checksums                                                      |
 
 ## Add or update a record
 
@@ -57,14 +57,14 @@ A build reads one [Models.dev V1 provider map](https://models.dev/api.json?type=
 
 Each provider directory under `data/models/providers/` contains a **sparse patch**. Complete public records must pass the upstream schema before they enter `api.json`. Incomplete public entries remain available to AI Gateway, Arca and Free when they pass application validation. For each omitted provider, `coverage.json` records the affected field paths in `[id].provider`. Deployment issues appear in `[id].models[modelId]`. A provider issue applies to all of its deployments. Keep unknown facts absent. Never infer a release date, SDK, environment variable or capability just to pass validation.
 
-| Location under `data/models/` | Contents |
-| --- | --- |
-| `labs/<lab>/lab.toml` | V2 lab name and description when provided by the lab |
-| `models/<lab>/<model>.toml` | V2 model facts, capabilities, MIME types, limits, release dates and benchmark sources |
-| `providers/<id>/provider.toml` | Provider name, documentation, API, SDK and public environment variable names. Leave empty to inherit all upstream fields |
-| `providers/<id>/models/<path>.toml` | V2 authored deployment fields including optional `base_model`, capability changes and tiered prices |
-| `providers/<id>/gateway.toml` | Provider extensions, aliases, icons, connection order, authentication policy and exclusions |
-| `providers/<id>/extensions/<path>.toml` | Optional deployment extensions including free access, exclusions and values outside the upstream vocabulary |
+| Location under `data/models/`           | Contents                                                                                                                 |
+| --------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
+| `labs/<lab>/lab.toml`                   | V2 lab name and description when provided by the lab                                                                     |
+| `models/<lab>/<model>.toml`             | V2 model facts, capabilities, MIME types, limits, release dates and benchmark sources                                    |
+| `providers/<id>/provider.toml`          | Provider name, documentation, API, SDK and public environment variable names. Leave empty to inherit all upstream fields |
+| `providers/<id>/models/<path>.toml`     | V2 authored deployment fields including optional `base_model`, capability changes and tiered prices                      |
+| `providers/<id>/gateway.toml`           | Provider extensions, aliases, icons, connection order, authentication policy and exclusions                              |
+| `providers/<id>/extensions/<path>.toml` | Optional deployment extensions including free access, exclusions and values outside the upstream vocabulary              |
 
 The two extension files use `version = 1`. Keep an extension alongside its matching model and put each value in one place. A provider or model ID retained in an extension must match the path. Model, lab and deployment files use `schema = 2`. Provider metadata follows upstream's unversioned `provider.toml` layout. The examples below describe a synthetic deployment.
 
@@ -146,8 +146,9 @@ Use Node.js 24.11.0 or newer.
 
 ```sh
 npm ci --ignore-scripts
-npm run lint
+npm run check
 npm run build
+npm run audit:icons
 npm test
 ```
 
@@ -194,4 +195,4 @@ The publishing build verifies the checked-in index, shards and packs before comp
 
 For model submissions, provide explicit `connections` or a supported SDK with the API URL. A documentation page belongs in `doc`. Only set `models_url` for an actual model list on the primary origin. An inferred list address is a candidate, not proof of availability. Missing capabilities remain unknown. Context pricing uses `cost.tiers` when present, with `context_over_200k` retained for older consumers.
 
-Pull requests run read-only validation. Single-commit MCP data updates on main can rebuild the MCP snapshot independently. A retry against a changed main branch rebuilds both catalogs.
+Pull requests run read-only validation. Single-commit MCP data updates rebuild only the MCP snapshot, and single-commit offer updates rebuild only the three offer snapshots. A retry against a changed main branch rebuilds all catalogs.

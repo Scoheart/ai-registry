@@ -1,4 +1,5 @@
 import { isDeepStrictEqual } from 'node:util';
+
 import { isTable, type Table } from './model-inheritance.ts';
 import { formatSource, parseSource } from './model-source.ts';
 
@@ -27,8 +28,11 @@ function applyDelta(actual: Table, before: Table, after: Table, file: string): T
   return result;
 }
 
-export function planModelEdits(before: Map<string, string>, after: Map<string, string>,
-  read: (file: string) => string | undefined) {
+export function planModelEdits(
+  before: Map<string, string>,
+  after: Map<string, string>,
+  read: (file: string) => string | undefined,
+) {
   const changes = new Map<string, { original?: string; replacement?: string }>();
   for (const file of new Set([...before.keys(), ...after.keys()])) {
     const previous = before.get(file);
@@ -36,7 +40,7 @@ export function planModelEdits(before: Map<string, string>, after: Map<string, s
     if (previous === next) continue;
     const original = read(file);
     const kind = file === 'provider.toml' ? 'provider' : file.startsWith('models/') ? 'model' : 'extension';
-    const parse = (text?: string) => text === undefined ? {} : parseSource(text, file, kind);
+    const parse = (text?: string) => (text === undefined ? {} : parseSource(text, file, kind));
     const fields = applyDelta(parse(original), parse(previous), parse(next), file);
     // Only sidecars can disappear, e.g. a partial price becomes a complete V2 price.
     let replacement = kind === 'extension' && !Object.keys(fields).length ? undefined : formatSource(fields, kind);

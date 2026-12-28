@@ -4,23 +4,36 @@ import { mkdtemp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import test from 'node:test';
+
 import { root } from '../scripts/paths.ts';
 import { readOffers, validateOffer } from '../src/offers.ts';
 
-const example = { id: 'example', title: 'Offer', summary: 'Allowance', url: 'https://example.org',
-  collected_at: '2026-12-16', expired: false, deadline: null };
+const example = {
+  id: 'example',
+  title: 'Offer',
+  summary: 'Allowance',
+  url: 'https://example.org',
+  collected_at: '2026-12-16',
+  expired: false,
+  deadline: null,
+};
 
 test('offer validation rejects credentials, invalid routing and unsafe IDs', () => {
-  for (const overrides of [{ url: 'https://name:secret@example.org' }, { id: '../bad' },
-    { claim_guide: [{ url: 'https://example.org/?token=secret' }] }, { api_key: 'secret' },
-    { section: 'agent' }, { title: '' }]) {
+  for (const overrides of [
+    { url: 'https://name:secret@example.org' },
+    { id: '../bad' },
+    { claim_guide: [{ url: 'https://example.org/?token=secret' }] },
+    { api_key: 'secret' },
+    { section: 'agent' },
+    { title: '' },
+  ]) {
     assert.throws(() => validateOffer('models', 'example.json', { ...example, ...overrides }));
   }
   assert.throws(() => validateOffer('mcps', 'example.json', example));
   assert.equal(validateOffer('mcps', 'example.json', { ...example, section: 'agent' }).id, 'example');
 });
 
-test('an offer cannot be published under two topics', async t => {
+test('an offer cannot be published under two topics', async (t) => {
   const dir = await mkdtemp(join(tmpdir(), 'test-offers-'));
   t.after(() => rm(dir, { recursive: true, force: true }));
   for (const topic of ['models', 'mcps']) {

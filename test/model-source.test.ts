@@ -4,9 +4,10 @@ import { cpSync, mkdirSync, mkdtempSync, readFileSync, rmSync, symlinkSync, writ
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { test, type TestContext } from 'node:test';
+
 import { root } from '../scripts/paths.ts';
-import { formatSource, modelFile, parseSource, providerSources, readModelSources } from '../src/model-source.ts';
 import { modelOverrides, resolveModel } from '../src/model-inheritance.ts';
+import { formatSource, modelFile, parseSource, providerSources, readModelSources } from '../src/model-source.ts';
 
 function workspace(t: TestContext) {
   const dir = mkdtempSync(join(tmpdir(), 'registry-source-'));
@@ -31,13 +32,21 @@ function writeProvider(providers: string, id: string, provider: Parameters<typeo
   }
 }
 
-test('source files preserve extensions, explicit clears and exact model IDs', t => {
+test('source files preserve extensions, explicit clears and exact model IDs', (t) => {
   const { providers } = workspace(t);
   const provider = {
-    name: 'Example', doc: null,
+    name: 'Example',
+    doc: null,
     connections: [{ protocol: 'openai-compatible' as const, base_url: null, auth_required: true }],
     models: {
-      'Org/V2.3:free': { name: 'Model', free: false, free_until: '2026-12-31', limit: null, cost: { input: 0, output: 1.25 }, reasoning: false },
+      'Org/V2.3:free': {
+        name: 'Model',
+        free: false,
+        free_until: '2026-12-31',
+        limit: null,
+        cost: { input: 0, output: 1.25 },
+        reasoning: false,
+      },
       'org/v2.3:free': { name: '模型', modalities: { input: ['text'], output: ['image'] } },
     },
   };
@@ -47,13 +56,22 @@ test('source files preserve extensions, explicit clears and exact model IDs', t 
   assert.throws(() => parseSource('schema = 2\ndoc = "x"\n_clear = ["doc"]', 'example.toml'));
 });
 
-test('loads a lab definition and a provider deployment with v2 fields', t => {
+test('loads a lab definition and a provider deployment with v2 fields', (t) => {
   const { models, providers } = workspace(t);
   put(join(models, 'labs/example/lab.toml'), { name: 'Example Lab' });
   put(join(models, 'models/example/model.toml'), {
-    name: 'Model', description: 'Example model', open_weights: false, release_date: '2026-01-01',
+    name: 'Model',
+    description: 'Example model',
+    open_weights: false,
+    release_date: '2026-01-01',
     modalities: { input: ['text'], output: ['text'] },
-    capabilities: { tools: { supported: false }, reasoning: { supported: false }, temperature: false, top_p: false, top_k: false },
+    capabilities: {
+      tools: { supported: false },
+      reasoning: { supported: false },
+      temperature: false,
+      top_p: false,
+      top_k: false,
+    },
     limit: { context: 32000, output: 1024 },
   });
   const provider = join(providers, 'example');
@@ -73,13 +91,22 @@ test('loads a lab definition and a provider deployment with v2 fields', t => {
 });
 
 test('inheritance preserves arrays, false, null and omitted nested fields', () => {
-  const bases = { 'lab/model-v1': {
-    name: 'Base', reasoning: true, tool_call: true,
-    modalities: { input: ['text'], output: ['text'] },
-    limit: { context: 32000, input: 30000, output: 2000 },
-  } };
-  const model = { name: 'Provider', reasoning: false, tool_call: true,
-    modalities: { input: ['text'], output: ['image'] }, limit: { context: 64000, output: 2000 } };
+  const bases = {
+    'lab/model-v1': {
+      name: 'Base',
+      reasoning: true,
+      tool_call: true,
+      modalities: { input: ['text'], output: ['text'] },
+      limit: { context: 32000, input: 30000, output: 2000 },
+    },
+  };
+  const model = {
+    name: 'Provider',
+    reasoning: false,
+    tool_call: true,
+    modalities: { input: ['text'], output: ['image'] },
+    limit: { context: 64000, output: 2000 },
+  };
   const source = modelOverrides(model, 'lab/model-v1', bases);
   assert.deepEqual(source.base_model_omit, ['limit.input']);
   assert.deepEqual(resolveModel(source, bases, 'fixture'), model);
@@ -90,7 +117,7 @@ test('inheritance preserves arrays, false, null and omitted nested fields', () =
   }
 });
 
-test('provider files reject legacy schemas and retired base directories', t => {
+test('provider files reject legacy schemas and retired base directories', (t) => {
   const { providers, models } = workspace(t);
   const file = join(providers, 'example/provider.toml');
   mkdirSync(dirname(file), { recursive: true });
@@ -101,21 +128,23 @@ test('provider files reject legacy schemas and retired base directories', t => {
   assert.throws(() => readModelSources(providers));
 });
 
-test('model paths are reversible and safe on case-insensitive filesystems', t => {
+test('model paths are reversible and safe on case-insensitive filesystems', (t) => {
   const { providers } = workspace(t);
   const ids = ['Org/V2.3:free', 'org/v2.3:free', '../x', 'a//b', 'CON', 'con', 'x.toml/y', '模型'];
   const paths = ids.map(modelFile);
-  assert.equal(new Set(paths.map(p => p.toLowerCase())).size, ids.length);
-  assert(paths.every(p => !p.split('/').some(part => part === '..' || part === '.')));
+  assert.equal(new Set(paths.map((p) => p.toLowerCase())).size, ids.length);
+  assert(paths.every((p) => !p.split('/').some((part) => part === '..' || part === '.')));
   assert.throws(() => modelFile(''));
   assert.throws(() => modelFile(' bad'));
   assert.throws(() => modelFile('a\u0000b'));
-  writeProvider(providers, 'example', { name: 'Example',
-    models: Object.fromEntries(ids.map(id => [id, { name: 'Model' }])) });
+  writeProvider(providers, 'example', {
+    name: 'Example',
+    models: Object.fromEntries(ids.map((id) => [id, { name: 'Model' }])),
+  });
   assert.deepEqual(Object.keys(readModelSources(providers).overlay.example.models ?? {}).sort(), [...ids].sort());
 });
 
-test('provider layout, aliases, symlinks and retired source are enforced', t => {
+test('provider layout, aliases, symlinks and retired source are enforced', (t) => {
   const { providers, models } = workspace(t);
   assert.throws(() => readModelSources(providers), /at least one/i);
   writeProvider(providers, 'one.dev', { name: 'One', aliases: ['two'] });
@@ -126,24 +155,33 @@ test('provider layout, aliases, symlinks and retired source are enforced', t => 
   assert.throws(() => readModelSources(providers), /retired/);
 });
 
-test('invalid values, sensitive input and symlinks cannot enter the catalog', t => {
+test('invalid values, sensitive input and symlinks cannot enter the catalog', (t) => {
   const { providers } = workspace(t);
   const file = join(providers, 'sample/provider.toml');
   mkdirSync(dirname(file), { recursive: true });
-  for (const source of ['free_until = 2026-12-31', 'api = nan', 'api = 9007199254740993',
-    'constructor = 123', 'name = "broken" private-value', 'name = "sk-' + 'x'.repeat(30) + '"']) {
+  for (const source of [
+    'free_until = 2026-12-31',
+    'api = nan',
+    'api = 9007199254740993',
+    'constructor = 123',
+    'name = "broken" private-value',
+    'name = "sk-' + 'x'.repeat(30) + '"',
+  ]) {
     writeFileSync(file, 'name = "Sample"\n' + source);
-    assert.throws(() => readModelSources(providers), (error: Error) => {
-      assert.doesNotMatch(error.message, /private-value|xxxxxxxxxx/);
-      return true;
-    });
+    assert.throws(
+      () => readModelSources(providers),
+      (error: Error) => {
+        assert.doesNotMatch(error.message, /private-value|xxxxxxxxxx/);
+        return true;
+      },
+    );
   }
   writeFileSync(file, 'name = "Sample"');
   symlinkSync(file, join(providers, 'sample/alias.toml'));
   assert.throws(() => readModelSources(providers), /layout/i);
 });
 
-test('extensions require version one and a matching deployment', t => {
+test('extensions require version one and a matching deployment', (t) => {
   const { providers } = workspace(t);
   const dir = join(providers, 'example');
   mkdirSync(join(dir, 'extensions'), { recursive: true });
@@ -172,7 +210,7 @@ test('source parser rejects duplicate keys and unknown schema versions', () => {
   }
 });
 
-test('JSON submissions commit only the affected source files and replays are unchanged', t => {
+test('JSON submissions commit only the affected source files and replays are unchanged', (t) => {
   const { dir, providers } = workspace(t);
   const env = { ...process.env, GIT_CONFIG_GLOBAL: '/dev/null', GIT_CONFIG_NOSYSTEM: '1' };
   const git = (...args: string[]) => execFileSync('git', args, { cwd: dir, encoding: 'utf8', env }).trim();
@@ -191,11 +229,19 @@ test('JSON submissions commit only the affected source files and replays are unc
   git('config', 'user.email', 'registry@example.test');
   git('add', '.');
   git('commit', '-qm', 'fixture');
-  const submit = (provider_id: string) => JSON.parse(execFileSync(process.execPath,
-    ['scripts/submit-model-provider.ts'], { cwd: dir, encoding: 'utf8', env,
-      input: JSON.stringify({ provider_id, sources: ['https://example.com/models'],
-        patch: { name: 'One', models: { 'org/m-1.2': { name: 'M' } } } }),
-    }));
+  const submit = (provider_id: string) =>
+    JSON.parse(
+      execFileSync(process.execPath, ['scripts/submit-model-provider.ts'], {
+        cwd: dir,
+        encoding: 'utf8',
+        env,
+        input: JSON.stringify({
+          provider_id,
+          sources: ['https://example.com/models'],
+          patch: { name: 'One', models: { 'org/m-1.2': { name: 'M' } } },
+        }),
+      }),
+    );
   assert.equal(submit('old').status, 'committed');
   assert.equal(git('diff', '--name-only', 'HEAD^', 'HEAD'), 'data/models/providers/one/models/org/m-1.2.toml');
   assert.equal(readModelSources(providers).overlay.one.models?.['org/m-1.2'].name, 'M');
@@ -203,12 +249,13 @@ test('JSON submissions commit only the affected source files and replays are unc
   assert.equal(submit('old').status, 'unchanged');
   assert.equal(submit('new').status, 'committed');
   assert.deepEqual(git('diff', '--name-only', 'HEAD^', 'HEAD').split('\n'), [
-    'data/models/providers/new/models/org/m-1.2.toml', 'data/models/providers/new/provider.toml',
+    'data/models/providers/new/models/org/m-1.2.toml',
+    'data/models/providers/new/provider.toml',
   ]);
   assert.equal(git('status', '--porcelain'), '');
 });
 
-test('CLI price edits preserve authored V2 metadata and migrate complete extension prices', t => {
+test('CLI price edits preserve authored V2 metadata and migrate complete extension prices', (t) => {
   const { dir, providers } = workspace(t);
   const env = { ...process.env, GIT_CONFIG_GLOBAL: '/dev/null', GIT_CONFIG_NOSYSTEM: '1' };
   const git = (...args: string[]) => execFileSync('git', args, { cwd: dir, encoding: 'utf8', env }).trim();
@@ -226,7 +273,8 @@ test('CLI price edits preserve authored V2 metadata and migrate complete extensi
   writeFileSync(join(provider, 'provider.toml'), providerText);
   writeFileSync(join(provider, 'gateway.toml'), gatewayText);
   const rich = {
-    name: 'Rich', description: 'Synthetic description',
+    name: 'Rich',
+    description: 'Synthetic description',
     modalities: { input: ['text', 'image/png'], output: ['text'] },
     capabilities: { tools: { supported: true, strict: true, choice: ['auto', 'required'], search: true } },
     cost: { text: { input: { price: 2 }, output: { price: 1 } } },
@@ -240,11 +288,19 @@ test('CLI price edits preserve authored V2 metadata and migrate complete extensi
   git('config', 'user.email', 'registry@example.test');
   git('add', '.');
   git('commit', '-qm', 'fixture');
-  const submit = () => JSON.parse(execFileSync(process.execPath, ['scripts/submit-model-provider.ts'], {
-    cwd: dir, encoding: 'utf8', env,
-    input: JSON.stringify({ provider_id: 'sample', sources: ['https://example.com/models'],
-      patch: { models: { rich: { cost: { output: 5 } }, plain: { cost: { output: 6 } } } } }),
-  }));
+  const submit = () =>
+    JSON.parse(
+      execFileSync(process.execPath, ['scripts/submit-model-provider.ts'], {
+        cwd: dir,
+        encoding: 'utf8',
+        env,
+        input: JSON.stringify({
+          provider_id: 'sample',
+          sources: ['https://example.com/models'],
+          patch: { models: { rich: { cost: { output: 5 } }, plain: { cost: { output: 6 } } } },
+        }),
+      }),
+    );
   assert.equal(submit().status, 'committed');
   const authored = parseSource(readFileSync(join(provider, 'models/rich.toml'), 'utf8'), 'rich.toml');
   assert.equal(authored.description, rich.description);
@@ -253,10 +309,13 @@ test('CLI price edits preserve authored V2 metadata and migrate complete extensi
   assert.deepEqual(authored.cost, { text: { input: { price: 2 }, output: { price: 5 } } });
   assert.equal(readFileSync(join(provider, 'provider.toml'), 'utf8'), providerText);
   assert.equal(readFileSync(join(provider, 'gateway.toml'), 'utf8'), gatewayText);
-  assert.deepEqual(parseSource(readFileSync(join(provider, 'extensions/rich.toml'), 'utf8'), 'rich', 'extension'), { free: true });
+  assert.deepEqual(parseSource(readFileSync(join(provider, 'extensions/rich.toml'), 'utf8'), 'rich', 'extension'), {
+    free: true,
+  });
   assert.throws(() => readFileSync(join(provider, 'extensions/plain.toml')), { code: 'ENOENT' });
-  assert.deepEqual(parseSource(readFileSync(join(provider, 'models/plain.toml'), 'utf8'), 'plain.toml').cost,
-    { text: { input: { price: 3 }, output: { price: 6 } } });
+  assert.deepEqual(parseSource(readFileSync(join(provider, 'models/plain.toml'), 'utf8'), 'plain.toml').cost, {
+    text: { input: { price: 3 }, output: { price: 6 } },
+  });
   const head = git('rev-parse', 'HEAD');
   assert.equal(submit().status, 'unchanged');
   assert.equal(git('rev-parse', 'HEAD'), head);

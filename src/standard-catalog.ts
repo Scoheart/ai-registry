@@ -1,11 +1,11 @@
 import { secretPattern, type CatalogFeed, type CatalogFeedModel } from './compile.ts';
-import { Model, ModelShape, ModelType, Provider, type ModelMetadata } from './models-dev/schema.ts';
 import { isTable, type Table } from './model-inheritance.ts';
-import { publicPageUrl } from './public-catalog.ts';
 import type { readModelSources } from './model-source.ts';
+import { Model, ModelShape, ModelType, Provider, type ModelMetadata } from './models-dev/schema.ts';
+import { isReservedKey, PROVIDER_ID_PATTERN } from './shared/constants.ts';
+import { isPublicEndpoint, publicPageUrl } from './shared/url.ts';
 
 type Sources = ReturnType<typeof readModelSources>;
-const reserved = new Set(['__proto__', 'prototype', 'constructor']);
 const envName = /^[A-Za-z0-9_]{1,128}$/;
 const strictKeys = new Set(Object.keys(ModelShape.shape));
 
@@ -16,39 +16,43 @@ export function verifyUpstream(value: unknown): asserts value is Record<string, 
   let count = 0;
   for (const [id, candidate] of Object.entries(value)) {
     const result = Provider.safeParse(candidate);
-    if (!result.success || id !== result.data.id || !/^[a-z0-9][a-z0-9._-]*$/.test(id) ||
-        reserved.has(id) || result.data.env.some(name => !envName.test(name))) {
+    if (
+      !result.success ||
+      id !== result.data.id ||
+      !PROVIDER_ID_PATTERN.test(id) ||
+      isReservedKey(id) ||
+      result.data.env.some((name) => !envName.test(name))
+    ) {
       const field = result.success ? 'id/env' : result.error.issues[0]?.path.join('.');
       throw new Error('Invalid Models.dev provider record at ' + field + '. Check the pinned schema.');
     }
     for (const [key, model] of Object.entries(result.data.models)) {
-      if (key !== model.id || reserved.has(key) || !key.trim()) throw new Error('Invalid upstream deployment ID.');
+      if (key !== model.id || isReservedKey(key) || !key.trim()) throw new Error('Invalid upstream deployment ID.');
       count++;
     }
   }
   if (!count) throw new Error('Empty Models.dev input.');
 }
 
-function isPublicEndpoint(raw: unknown) {
-  // Templates are public metadata, never concrete routes in the application.
-  if (typeof raw !== 'string' || /[?#\\\s]/.test(raw)) return false;
-  const rendered = raw
-    .replace(/^\$\{[A-Z0-9_]+\}(?=\/|$)/, 'https://placeholder.example.org')
-    .replace(/^https:\/\/\$\{[A-Z0-9_]+\}(?=\/|$)/, 'https://placeholder.example.org')
-    .replace(/\$?\{[A-Za-z0-9_-]+\}/g, 'placeholder');
-  return !/[{}]/.test(rendered) && !!publicPageUrl(rendered);
-}
-
 function fieldNames(issues: readonly { path: (string | number)[] }[]) {
-  return [...new Set(issues.map(issue => issue.path.join('.') || 'schema'))].sort();
+  return [...new Set(issues.map((issue) => issue.path.join('.') || 'schema'))].sort();
 }
 
 function modelRecord(model: CatalogFeedModel, deployment: Table | undefined, base?: ModelMetadata): Table {
   const fields: Table = {};
   // Only metadata from the referenced lab is inheritable. In particular,
   // benchmarks, weights, licenses and links describe the lab, not the host.
-  const inherited = ['description', 'family', 'attachment', 'temperature', 'open_weights', 'knowledge',
-    'release_date', 'last_updated', 'structured_output'];
+  const inherited = [
+    'description',
+    'family',
+    'attachment',
+    'temperature',
+    'open_weights',
+    'knowledge',
+    'release_date',
+    'last_updated',
+    'structured_output',
+  ];
   for (const key of inherited) {
     if (base && Object.hasOwn(base, key)) fields[key] = base[key as keyof ModelMetadata];
   }
@@ -82,7 +86,8 @@ export function standardCatalog(primary: Record<string, Provider>, merged: Catal
     const patch = sources.standard[id];
     const prior = primary[id];
     const metadata = {
-      id, name: provider.name,
+      id,
+      name: provider.name,
       env: patch?.provider.env ?? prior?.env,
       npm: patch?.provider.npm ?? prior?.npm,
       api: provider.api ?? undefined,
@@ -91,8 +96,13 @@ export function standardCatalog(primary: Record<string, Provider>, merged: Catal
     const gap: Gap = { models: Object.create(null) };
     // Some native SDKs forbid a base URL in V1. A gateway-only route
     // remains in the application view, never as an invalid SDK override.
-    if (prior && prior.api === undefined && prior.npm === metadata.npm && metadata.api !== undefined &&
-        !Provider.safeParse({ ...metadata, models: {} }).success) {
+    if (
+      prior &&
+      prior.api === undefined &&
+      prior.npm === metadata.npm &&
+      metadata.api !== undefined &&
+      !Provider.safeParse({ ...metadata, models: {} }).success
+    ) {
       metadata.api = undefined;
     }
     const header = Provider.safeParse({ ...metadata, models: {} });
@@ -108,7 +118,11 @@ export function standardCatalog(primary: Record<string, Provider>, merged: Catal
         gap.models[key] = ['v2_only'];
         continue;
       }
-      const candidate = modelRecord(model, authored, typeof authored?.base_model === 'string' && labId ? sources.models[labId] : undefined);
+      const candidate = modelRecord(
+        model,
+        authored,
+        typeof authored?.base_model === 'string' && labId ? sources.models[labId] : undefined,
+      );
       // Preserve V1's optional type when the local label exists only in the
       // application extension. A custom label must not change the upstream enum.
       if (authored && !ModelType.safeParse(candidate.type).success && prior?.models[key]) {
@@ -126,7 +140,7 @@ export function standardCatalog(primary: Record<string, Provider>, merged: Catal
     if (gap.provider || Object.keys(gap.models).length) gaps[id] = gap;
     if (header.success && !gap.provider) providers[id] = { ...header.data, models: included };
   }
-  if (!Object.values(providers).some(item => Object.keys(item.models).length)) {
+  if (!Object.values(providers).some((item) => Object.keys(item.models).length)) {
     throw new Error('Refusing to publish an empty standard catalog.');
   }
   const catalog = { models, providers };

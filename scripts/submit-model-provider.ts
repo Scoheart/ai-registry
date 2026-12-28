@@ -2,9 +2,10 @@ import { execFileSync } from 'node:child_process';
 import { existsSync, mkdirSync, readFileSync, unlinkSync, writeFileSync } from 'node:fs';
 import { dirname, join, relative } from 'node:path';
 import { isDeepStrictEqual } from 'node:util';
+
 import { planModelEdits } from '../src/model-edits.ts';
+import { verifyModelEvidence } from '../src/model-evidence.ts';
 import { providerSources, readModelSources } from '../src/model-source.ts';
-import { verifyModelEvidence } from '../src/model-evidence.mjs';
 import { prepareModelSubmission } from '../src/model-submission.ts';
 import { providersDir, root } from './paths.ts';
 
@@ -16,9 +17,7 @@ const catalog = readModelSources(providersDir);
 const original = catalog.overlay;
 const input = JSON.parse(readFileSync(0, 'utf8'));
 const { id, overlay, links, sources } = prepareModelSubmission(original, input, catalog);
-const evidence = process.argv.includes('--verify-evidence')
-  ? await verifyModelEvidence(input)
-  : sources;
+const evidence = process.argv.includes('--verify-evidence') ? await verifyModelEvidence(input) : sources;
 if (!evidence) {
   console.log(JSON.stringify({ status: 'official_model_evidence_unverified', provider_id: id }));
   process.exit(0);
@@ -32,7 +31,7 @@ if (isDeepStrictEqual(overlay[id], original[id])) {
   const before = original[id] ? providerSources(original[id], catalog.links[id], catalog.bases) : new Map();
   const after = providerSources(overlay[id], links, catalog.bases);
   const pathFor = (name: string) => join(providersDir, id, name);
-  const read = (name: string) => existsSync(pathFor(name)) ? readFileSync(pathFor(name), 'utf8') : undefined;
+  const read = (name: string) => (existsSync(pathFor(name)) ? readFileSync(pathFor(name), 'utf8') : undefined);
   const edits = planModelEdits(before, after, read);
   if (!edits.size) throw new Error('Submission has no representable changes.');
   const paths: string[] = [];
@@ -64,6 +63,14 @@ if (isDeepStrictEqual(overlay[id], original[id])) {
   }
   git('add', '--', ...paths);
   git('diff', '--cached', '--check', '--', ...paths);
-  git('commit', '-m', `feat(catalog): update ${id}`, '-m', `Official source evidence:\n${evidence.join('\n')}`, '--', ...paths);
+  git(
+    'commit',
+    '-m',
+    `feat(catalog): update ${id}`,
+    '-m',
+    `Official source evidence:\n${evidence.join('\n')}`,
+    '--',
+    ...paths,
+  );
   console.log(JSON.stringify({ status: 'committed', provider_id: id, commit: git('rev-parse', 'HEAD').trim() }));
 }

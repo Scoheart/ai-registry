@@ -4,9 +4,10 @@ import { mkdtemp, mkdir, readFile, readdir, rm, stat, symlink, utimes, writeFile
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { test, type TestContext } from 'node:test';
+
 import type { CatalogFeed } from '../src/compile.ts';
-import { readModelSnapshot, writeModelShards } from '../scripts/model-shards.ts';
-import { writeAtomicFile, writeSnapshot } from '../scripts/snapshots.ts';
+import { readModelSnapshot, readVerifiedModelSnapshot, writeModelShards } from '../src/model-shards.ts';
+import { writeAtomicFile, writeSnapshot } from '../src/snapshots.ts';
 
 async function workspace(t: TestContext) {
   const dir = await mkdtemp(join(tmpdir(), 'model-shards-'));
@@ -17,16 +18,31 @@ async function workspace(t: TestContext) {
 const hash = (bytes: Buffer | string) => createHash('sha256').update(bytes).digest('hex');
 const noFree = { has_free_models: false, free_model_count: 0, all_models_free: false };
 const catalog: CatalogFeed = {
-  beta: { name: 'βeta', doc: 'https://example.com/docs', aliases: ['beta-alias'], search_names: ['Beta Search'], models: {
-    'Org/V1.2:free': { name: '模型', canonical_model_id: 'Lab/Model-V1.2', type: 'text', cost: { input: 0, output: 1.25 } },
-    'image': { name: 'Image', type: 'image', modalities: { input: ['text'], output: ['image'] } },
-    'other': { name: 'Other', type: 'text' },
-    'token': { name: 'Token model', type: 'text' },
-  } },
-  alpha: { name: 'Alpha', models: {}, connections: [{ protocol: 'openai-compatible', base_url: null, auth_required: true }] },
+  beta: {
+    name: 'βeta',
+    doc: 'https://example.com/docs',
+    aliases: ['beta-alias'],
+    search_names: ['Beta Search'],
+    models: {
+      'Org/V1.2:free': {
+        name: '模型',
+        canonical_model_id: 'Lab/Model-V1.2',
+        type: 'text',
+        cost: { input: 0, output: 1.25 },
+      },
+      image: { name: 'Image', type: 'image', modalities: { input: ['text'], output: ['image'] } },
+      other: { name: 'Other', type: 'text' },
+      token: { name: 'Token model', type: 'text' },
+    },
+  },
+  alpha: {
+    name: 'Alpha',
+    models: {},
+    connections: [{ protocol: 'openai-compatible', base_url: null, auth_required: true }],
+  },
 };
 
-test('writes complete UTF-8 provider shards and a verified deterministic index', async t => {
+test('writes complete UTF-8 provider shards and a verified deterministic index', async (t) => {
   const dir = await workspace(t);
   await writeModelShards(dir, catalog);
   const indexBytes = await readFile(join(dir, 'index.json'));
@@ -44,26 +60,40 @@ test('writes complete UTF-8 provider shards and a verified deterministic index',
     assert.equal(index.providers[id].model_count, Object.keys(provider.models).length);
     assert.equal(index.providers[id].pack, hash(id)[0]);
   }
-  assert.deepEqual(index.providers.alpha, { id: 'alpha', name: 'Alpha', hash: index.providers.alpha.hash,
-    bytes: index.providers.alpha.bytes, model_count: 0, ...noFree, types: [], pack: hash('alpha')[0] });
+  assert.deepEqual(index.providers.alpha, {
+    id: 'alpha',
+    name: 'Alpha',
+    hash: index.providers.alpha.hash,
+    bytes: index.providers.alpha.bytes,
+    model_count: 0,
+    ...noFree,
+    types: [],
+    pack: hash('alpha')[0],
+  });
   assert.deepEqual(index.providers.beta.types, ['image', 'text']);
   assert.equal(index.providers.beta.doc, catalog.beta.doc);
   assert.deepEqual(index.providers.beta.aliases, ['beta-alias']);
   assert.deepEqual(index.providers.beta.search_names, ['Beta Search']);
   assert.equal((await readdir(join(dir, 'packs'))).length, 16);
   for (const pack of '0123456789abcdef') {
-    const ids = Object.keys(index.providers).filter(id => index.providers[id].pack === pack).sort();
-    const parts = await Promise.all(ids.map(id => readFile(join(dir, 'providers', id + '.json'))));
+    const ids = Object.keys(index.providers)
+      .filter((id) => index.providers[id].pack === pack)
+      .sort();
+    const parts = await Promise.all(ids.map((id) => readFile(join(dir, 'providers', id + '.json'))));
     assert.deepEqual(await readFile(join(dir, 'packs', pack + '.jsonl')), Buffer.concat(parts));
   }
-  assert.deepEqual({ ...await readModelSnapshot(dir) }, {
-    alpha: { ...catalog.alpha, ...noFree }, beta: { ...catalog.beta, ...noFree },
-  });
+  assert.deepEqual(
+    { ...(await readModelSnapshot(dir)) },
+    {
+      alpha: { ...catalog.alpha, ...noFree },
+      beta: { ...catalog.beta, ...noFree },
+    },
+  );
   const beta = JSON.parse(await readFile(join(dir, 'providers', 'beta.json'), 'utf8'));
   assert.equal(beta.models['Org/V1.2:free'].canonical_model_id, 'Lab/Model-V1.2');
 });
 
-test('upgrades a verified v2 snapshot and rejects stale v3 summaries even with matching hashes', async t => {
+test('upgrades a verified v2 snapshot and rejects stale v3 summaries even with matching hashes', async (t) => {
   const dir = await workspace(t);
   const pack = hash('alpha')[0];
   const item = { name: 'Alpha', models: { trial: { name: 'Trial', free: true, free_until: '2027-01-31' } } };
@@ -76,8 +106,20 @@ test('upgrades a verified v2 snapshot and rejects stale v3 summaries even with m
   const line = JSON.stringify({ ...item, free: true }) + '\n';
   await writeFile(row, line);
   await writeFile(group, line);
-  const legacy = { version: 2, providers: { alpha: { id: 'alpha', name: 'Alpha', hash: hash(line),
-    bytes: Buffer.byteLength(line), model_count: 1, types: [], pack } } };
+  const legacy = {
+    version: 2,
+    providers: {
+      alpha: {
+        id: 'alpha',
+        name: 'Alpha',
+        hash: hash(line),
+        bytes: Buffer.byteLength(line),
+        model_count: 1,
+        types: [],
+        pack,
+      },
+    },
+  };
   await writeSnapshot(file, JSON.stringify(legacy) + '\n');
   await writeModelShards(dir, { alpha: item });
   const index = JSON.parse(await readFile(file, 'utf8'));
@@ -98,7 +140,7 @@ test('upgrades a verified v2 snapshot and rejects stale v3 summaries even with m
   await assert.rejects(readModelSnapshot(dir), /metadata/);
 });
 
-test('rejects inconsistent summaries and malformed access declarations before writing', async t => {
+test('rejects inconsistent summaries and malformed access declarations before writing', async (t) => {
   const dir = await workspace(t);
   await assert.rejects(writeModelShards(dir, { alpha: { ...catalog.alpha, free: true } }), /provider/);
   for (const provider of [
@@ -114,22 +156,48 @@ test('rejects inconsistent summaries and malformed access declarations before wr
   assert.deepEqual(await readdir(dir), []);
 });
 
-test('canonical model IDs require nonempty safe path segments and preserve case', async t => {
+test('canonical model IDs require nonempty safe path segments and preserve case', async (t) => {
   const dir = await workspace(t);
-  for (const canonical_model_id of [null, '', 'model', '/model', 'lab/', 'lab//model', './model',
-    'lab/../model', 'lab/./model', 'lab/\\model', 'lab/mo\u0000del', 'lab/mo\ndel', 'lab/ model']) {
-    await assert.rejects(writeModelShards(dir, { alpha: { name: 'Alpha', models: {
-      model: { name: 'Model', canonical_model_id },
-    } } }), /canonical model ID/);
+  for (const canonical_model_id of [
+    null,
+    '',
+    'model',
+    '/model',
+    'lab/',
+    'lab//model',
+    './model',
+    'lab/../model',
+    'lab/./model',
+    'lab/\\model',
+    'lab/mo\u0000del',
+    'lab/mo\ndel',
+    'lab/ model',
+  ]) {
+    await assert.rejects(
+      writeModelShards(dir, {
+        alpha: {
+          name: 'Alpha',
+          models: {
+            model: { name: 'Model', canonical_model_id },
+          },
+        },
+      }),
+      /canonical model ID/,
+    );
   }
-  await writeModelShards(dir, { alpha: { name: 'Alpha', models: {
-    model: { name: 'Model', canonical_model_id: 'MixedCase/Model-V2' },
-  } } });
+  await writeModelShards(dir, {
+    alpha: {
+      name: 'Alpha',
+      models: {
+        model: { name: 'Model', canonical_model_id: 'MixedCase/Model-V2' },
+      },
+    },
+  });
   const data = JSON.parse(await readFile(join(dir, 'providers', 'alpha.json'), 'utf8'));
   assert.equal(data.models.model.canonical_model_id, 'MixedCase/Model-V2');
 });
 
-test('only removes previously indexed shards with matching hashes', async t => {
+test('only removes previously indexed shards with matching hashes', async (t) => {
   const dir = await workspace(t);
   await writeModelShards(dir, catalog);
   const providers = join(dir, 'providers');
@@ -156,7 +224,7 @@ test('only removes previously indexed shards with matching hashes', async t => {
   assert.equal(await readFile(join(providers, 'manual.json'), 'utf8'), '{"unrelated":true}');
 });
 
-test('unchanged content is not rewritten, changed shards update and retired shards disappear', async t => {
+test('unchanged content is not rewritten, changed shards update and retired shards disappear', async (t) => {
   const dir = await workspace(t);
   await writeModelShards(dir, catalog);
   const alpha = join(dir, 'providers', 'alpha.json');
@@ -164,11 +232,21 @@ test('unchanged content is not rewritten, changed shards update and retired shar
   const index = join(dir, 'index.json');
   const past = new Date('2020-01-01T00:00:00Z');
   for (const file of [alpha, beta, index, index + '.sha256']) await utimes(file, past, past);
-  const reordered: CatalogFeed = { alpha: catalog.alpha, beta: {
-    models: { token: catalog.beta.models.token, other: catalog.beta.models.other, image: catalog.beta.models.image,
-      'Org/V1.2:free': catalog.beta.models['Org/V1.2:free'] },
-    doc: catalog.beta.doc, name: catalog.beta.name, aliases: catalog.beta.aliases, search_names: catalog.beta.search_names,
-  } };
+  const reordered: CatalogFeed = {
+    alpha: catalog.alpha,
+    beta: {
+      models: {
+        token: catalog.beta.models.token,
+        other: catalog.beta.models.other,
+        image: catalog.beta.models.image,
+        'Org/V1.2:free': catalog.beta.models['Org/V1.2:free'],
+      },
+      doc: catalog.beta.doc,
+      name: catalog.beta.name,
+      aliases: catalog.beta.aliases,
+      search_names: catalog.beta.search_names,
+    },
+  };
   await writeModelShards(dir, reordered);
   for (const file of [alpha, beta, index, index + '.sha256']) assert.equal((await stat(file)).mtimeMs, past.getTime());
   await writeModelShards(dir, { beta: { ...catalog.beta, name: 'Updated' } });
@@ -181,7 +259,7 @@ test('unchanged content is not rewritten, changed shards update and retired shar
   await assert.rejects(writeModelShards(dir, { beta: { ...catalog.beta, name: 'Updated' } }), /checksum/);
 });
 
-test('rejects old indexes, conflicting aliases and modified packs before changing output', async t => {
+test('rejects old indexes, conflicting aliases and modified packs before changing output', async (t) => {
   const dir = await workspace(t);
   const old = JSON.stringify({ version: 1, providers: {} }) + '\n';
   await writeFile(join(dir, 'index.json'), old);
@@ -189,7 +267,10 @@ test('rejects old indexes, conflicting aliases and modified packs before changin
   await assert.rejects(writeModelShards(dir, catalog), /Unsafe|version/);
   assert.equal(await readFile(join(dir, 'index.json'), 'utf8'), old);
   const fresh = await workspace(t);
-  await assert.rejects(writeModelShards(fresh, { ...catalog, other: { name: 'Other', aliases: ['beta'], models: {} } }), /alias/);
+  await assert.rejects(
+    writeModelShards(fresh, { ...catalog, other: { name: 'Other', aliases: ['beta'], models: {} } }),
+    /alias/,
+  );
   await writeModelShards(fresh, catalog);
   const index = JSON.parse(await readFile(join(fresh, 'index.json'), 'utf8'));
   await writeFile(join(fresh, 'packs', index.providers.beta.pack + '.jsonl'), 'invalid\n');
@@ -197,7 +278,7 @@ test('rejects old indexes, conflicting aliases and modified packs before changin
   assert((await readdir(join(fresh, 'providers'))).includes('beta.json'));
 });
 
-test('rejects traversal, symlinks, unsafe output and sensitive input before publication', async t => {
+test('rejects traversal, symlinks, unsafe output and sensitive input before publication', async (t) => {
   const dir = await workspace(t);
   for (const id of ['../escape', 'a/b', '__proto__', 'constructor', 'Bad', '.', 'a'.repeat(251)]) {
     await assert.rejects(writeModelShards(dir, Object.fromEntries([[id, catalog.alpha]])), /provider ID/);
@@ -227,7 +308,7 @@ test('rejects traversal, symlinks, unsafe output and sensitive input before publ
   assert.deepEqual(await readdir(outside), []);
 });
 
-test('snapshot writes never follow preexisting temporary or destination symlinks', async t => {
+test('snapshot writes never follow preexisting temporary or destination symlinks', async (t) => {
   const dir = await workspace(t);
   const outside = join(dir, 'outside.txt');
   const destination = join(dir, 'snapshot.json');
@@ -246,5 +327,26 @@ test('snapshot writes never follow preexisting temporary or destination symlinks
   const directory = join(dir, 'not-a-file');
   await mkdir(directory);
   await assert.rejects(writeAtomicFile(directory, 'cannot rename to a directory'));
-  assert(!(await readdir(dir)).some(name => name.startsWith('not-a-file.tmp-')));
+  assert(!(await readdir(dir)).some((name) => name.startsWith('not-a-file.tmp-')));
+});
+
+test('readVerifiedModelSnapshot token reuses verified state and ignores mismatched directories', async (t) => {
+  const dir = await workspace(t);
+  const other = await workspace(t);
+  await writeModelShards(dir, catalog);
+  const { catalog: loaded, verified } = await readVerifiedModelSnapshot(dir);
+  assert.ok(verified);
+  assert.deepEqual(
+    { ...loaded },
+    {
+      alpha: { ...catalog.alpha, ...noFree },
+      beta: { ...catalog.beta, ...noFree },
+    },
+  );
+  await writeModelShards(dir, { beta: catalog.beta }, { verified });
+  assert.deepEqual(await readdir(join(dir, 'providers')), ['beta.json']);
+  await writeModelShards(other, catalog);
+  await writeFile(join(other, 'index.json.sha256'), 'bad');
+  // A token issued for `dir` must never bypass verification of `other`.
+  await assert.rejects(writeModelShards(other, catalog, { verified }), /checksum/);
 });

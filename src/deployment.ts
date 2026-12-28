@@ -1,14 +1,23 @@
 import { isDeepStrictEqual } from 'node:util';
+
 import { isTable, type Table } from './model-inheritance.ts';
 import { ModelTypeV2, ModalitiesV2 } from './models-dev/schema-v2.ts';
 import { modelV2ToV1 } from './models-dev/translate.ts';
 
-const applicationFields = new Set([
-  'name', 'type', 'modalities', 'limit', 'reasoning', 'tool_call', 'status', 'cost',
-]);
+const applicationFields = new Set(['name', 'type', 'modalities', 'limit', 'reasoning', 'tool_call', 'status', 'cost']);
 const extensionFields = new Set([
-  'id', 'free', 'free_until', 'free_conditions', '_existing_only', '_disabled',
-  'type', 'status', 'modalities', 'cost', 'limit', 'context_over_200k',
+  'id',
+  'free',
+  'free_until',
+  'free_conditions',
+  '_existing_only',
+  '_disabled',
+  'type',
+  'status',
+  'modalities',
+  'cost',
+  'limit',
+  'context_over_200k',
 ]);
 
 // The application uses a deliberately small, public projection of V1. Keep the
@@ -33,8 +42,9 @@ function prices(rates: Table) {
 function authoredCost(cost: Table) {
   const text = prices(cost);
   if (Array.isArray(cost.tiers)) {
-    const overrides = cost.tiers.map(row => ({
-      when: { context: { gt: row.tier.size } }, ...prices(row),
+    const overrides = cost.tiers.map((row) => ({
+      when: { context: { gt: row.tier.size } },
+      ...prices(row),
     }));
     text.input.overrides = overrides.map(({ when, input }) => ({ when, ...input }));
     text.output.overrides = overrides.map(({ when, output }) => ({ when, ...output }));
@@ -54,16 +64,19 @@ export function splitDeployment(fields: Table) {
     else if (key === 'type' && ModelTypeV2.safeParse(value).success) {
       core.type = value;
       if (value === 'extraction') core.v2_only = true;
-    }
-    else if (key === 'status' && ['alpha', 'beta', 'deprecated'].includes(String(value))) core.status = value;
+    } else if (key === 'status' && ['alpha', 'beta', 'deprecated'].includes(String(value))) core.status = value;
     else if (key === 'modalities' && isTable(value)) {
-      const mapped = Object.fromEntries(Object.entries(value).map(([side, modes]) => [
-        side, Array.isArray(modes) ? modes.map(mode => mode === 'pdf' ? 'application/pdf' : mode) : modes,
-      ]));
+      const mapped = Object.fromEntries(
+        Object.entries(value).map(([side, modes]) => [
+          side,
+          Array.isArray(modes) ? modes.map((mode) => (mode === 'pdf' ? 'application/pdf' : mode)) : modes,
+        ]),
+      );
       const parsed = ModalitiesV2.safeParse(mapped);
       // Custom labels such as 3d, or MIME values that collapse to one V1
       // token, must survive exactly. Never guess a different modality.
-      if (parsed.success && isDeepStrictEqual(project({ modalities: mapped }).modalities, value)) core.modalities = mapped;
+      if (parsed.success && isDeepStrictEqual(project({ modalities: mapped }).modalities, value))
+        core.modalities = mapped;
       else extension.modalities = value;
     } else if (key === 'cost' && isTable(value) && value.input !== undefined && value.output !== undefined) {
       const { context_over_200k, ...rates } = value;

@@ -1,34 +1,64 @@
 import { isIP } from 'node:net';
+
 import { parseOverlayInput, secretPattern, type CatalogOverlayMap } from './compile.ts';
-import { hasCredentialQuery, isDocumentationUrl, publicCost } from './public-catalog.ts';
+import { publicCost } from './public-catalog.ts';
+import { isReservedKey, LOCAL_HOST_PATTERN, PROVIDER_ID_PATTERN } from './shared/constants.ts';
+import { hasCredentialQuery, isDocumentationUrl } from './shared/url.ts';
 
 const providerFields = new Set([
-  'id', 'name', 'npm', 'api', 'doc', 'homepage', 'api_key_url', 'models_url', 'icon', 'connections',
-  'aliases', 'search_names', 'models', '_disabled', '_existing_only',
+  'id',
+  'name',
+  'npm',
+  'api',
+  'doc',
+  'homepage',
+  'api_key_url',
+  'models_url',
+  'icon',
+  'connections',
+  'aliases',
+  'search_names',
+  'models',
+  '_disabled',
+  '_existing_only',
 ]);
 const modelFields = new Set([
-  'id', 'name', 'limit', 'cost', 'type', 'status', 'tool_call', 'reasoning', 'modalities',
-  'free', 'free_until', 'free_conditions', '_disabled', '_existing_only',
+  'id',
+  'name',
+  'limit',
+  'cost',
+  'type',
+  'status',
+  'tool_call',
+  'reasoning',
+  'modalities',
+  'free',
+  'free_until',
+  'free_conditions',
+  '_disabled',
+  '_existing_only',
 ]);
 const routeFields = new Set(['protocol', 'base_url', 'auth_required', 'catalog_pricing']);
 const limitFields = new Set(['context', 'input', 'output']);
 const pageFields = ['doc', 'homepage', 'api_key_url'] as const;
-const reserved = new Set(['__proto__', 'constructor', 'prototype']);
-const localHost = /(^|\.)(localhost|local|lan|internal|home|invalid|test|onion|ts\.net)\.?$/i;
 
 function sourcePath(keys: string[]): string {
-  return keys.map(key => `[${JSON.stringify(key)}]`).join('') || 'overlay';
+  return keys.map((key) => `[${JSON.stringify(key)}]`).join('') || 'overlay';
 }
 
 function checkSource(value: unknown, keys: string[], issues: string[]): void {
   if (keys.length > 32) throw new Error('Model data is nested too deeply.');
-  if (value instanceof Date || typeof value === 'bigint' || (typeof value === 'number' &&
-      (!Number.isFinite(value) || (Number.isInteger(value) && !Number.isSafeInteger(value))))) {
+  if (
+    value instanceof Date ||
+    typeof value === 'bigint' ||
+    (typeof value === 'number' &&
+      (!Number.isFinite(value) || (Number.isInteger(value) && !Number.isSafeInteger(value))))
+  ) {
     issues.push(`Use quoted dates and finite, safe numbers at ${sourcePath(keys)}.`);
   } else if (value && typeof value === 'object') {
     for (const [key, child] of Object.entries(value)) {
       const next = [...keys, key];
-      if (reserved.has(key)) issues.push(`Reserved key at ${sourcePath(next)}.`);
+      if (isReservedKey(key)) issues.push(`Reserved key at ${sourcePath(next)}.`);
       checkSource(child, next, issues);
     }
   }
@@ -49,7 +79,8 @@ function checkName(name: string | undefined, required: boolean, keys: string[], 
 function checkUrl(value: unknown, keys: string[], kind: 'api' | 'route' | 'page', issues: string[]): void {
   if (value == null) return;
   // Provider API templates remain source metadata; the public compiler omits them as callable routes.
-  const rendered = typeof value === 'string' && kind === 'api' ? value.replace(/\{[A-Za-z0-9_-]+\}/g, 'template') : value;
+  const rendered =
+    typeof value === 'string' && kind === 'api' ? value.replace(/\{[A-Za-z0-9_-]+\}/g, 'template') : value;
   const locator = sourcePath(keys);
   if (typeof rendered !== 'string' || rendered.length > 2048 || /[\s\x00-\x1f\\<>{}]/u.test(rendered)) {
     issues.push(`Invalid URL at ${locator}.`);
@@ -73,8 +104,15 @@ function checkUrl(value: unknown, keys: string[], kind: 'api' | 'route' | 'page'
     return;
   }
   const host = url.hostname.replace(/^\[|\]$/g, '');
-  const loopbackTemplate = kind !== 'page' && url.protocol === 'http:' && ['localhost', '127.0.0.1', '::1'].includes(host);
-  if (!loopbackTemplate && (!host.includes('.') || isIP(host) || localHost.test(host) || (kind !== 'api' && url.protocol !== 'https:'))) {
+  const loopbackTemplate =
+    kind !== 'page' && url.protocol === 'http:' && ['localhost', '127.0.0.1', '::1'].includes(host);
+  if (
+    !loopbackTemplate &&
+    (!host.includes('.') ||
+      isIP(host) ||
+      LOCAL_HOST_PATTERN.test(host) ||
+      (kind !== 'api' && url.protocol !== 'https:'))
+  ) {
     issues.push(`A public HTTPS destination is required at ${locator}.`);
   }
 }
@@ -84,19 +122,28 @@ function checkModels(provider: CatalogOverlayMap[string], id: string, issues: st
     const keys = [id, 'models', modelId];
     const modelPath = sourcePath(keys);
     checkFields(model, modelFields, keys, issues);
-    if (!modelId || modelId !== modelId.trim() || /[\x00-\x1f\x7f]/u.test(modelId)) issues.push(`Invalid model key at ${modelPath}.`);
-    if (model.id !== undefined && model.id !== modelId) issues.push(`Model id must match its key at ${modelPath}["id"].`);
+    if (!modelId || modelId !== modelId.trim() || /[\x00-\x1f\x7f]/u.test(modelId))
+      issues.push(`Invalid model key at ${modelPath}.`);
+    if (model.id !== undefined && model.id !== modelId)
+      issues.push(`Model id must match its key at ${modelPath}["id"].`);
     checkName(model.name, !provider._existing_only && !model._existing_only && !model._disabled, keys, issues);
     for (const capability of ['tool_call', 'reasoning'] as const) {
-      if (model[capability] !== undefined && typeof model[capability] !== 'boolean') issues.push(`Expected a boolean at ${sourcePath([...keys, capability])}.`);
+      if (model[capability] !== undefined && typeof model[capability] !== 'boolean')
+        issues.push(`Expected a boolean at ${sourcePath([...keys, capability])}.`);
     }
     for (const attribute of ['type', 'status'] as const) {
       const value = model[attribute];
-      if (value !== undefined && (typeof value !== 'string' || !value.trim())) issues.push(`Expected a label at ${sourcePath([...keys, attribute])}.`);
+      if (value !== undefined && (typeof value !== 'string' || !value.trim()))
+        issues.push(`Expected a label at ${sourcePath([...keys, attribute])}.`);
     }
     if (model.modalities !== undefined && model.modalities !== null) {
       const modes = model.modalities as { input?: unknown; output?: unknown };
-      if (!modes || ![modes.input, modes.output].every(group => Array.isArray(group) && group.every(value => typeof value === 'string' && value.trim()))) {
+      if (
+        !modes ||
+        ![modes.input, modes.output].every(
+          (group) => Array.isArray(group) && group.every((value) => typeof value === 'string' && value.trim()),
+        )
+      ) {
         issues.push(`Expected input and output modality arrays at ${modelPath}["modalities"].`);
       }
     }
@@ -130,7 +177,8 @@ export function lintModelOverlay(input: unknown): CatalogOverlayMap {
   const issues: string[] = [];
   checkSource(input, [], issues);
   if (issues.length) throw new Error(issues.join('\n'));
-  if (secretPattern.test(JSON.stringify(input))) throw new Error('Model overlay appears to contain a raw API key or service token.');
+  if (secretPattern.test(JSON.stringify(input)))
+    throw new Error('Model overlay appears to contain a raw API key or service token.');
   const overlay = parseOverlayInput(input);
   const aliases = new Set<string>();
   for (const [id, provider] of Object.entries(overlay)) {
@@ -141,8 +189,9 @@ export function lintModelOverlay(input: unknown): CatalogOverlayMap {
       }
       aliases.add(alias);
     }
-    if (!/^[a-z0-9][a-z0-9._-]*$/.test(id)) issues.push(`Invalid provider key at ${sourcePath([id])}.`);
-    if (provider.id !== undefined && provider.id !== id) issues.push(`Provider id must match its key at ${sourcePath([id, 'id'])}.`);
+    if (!PROVIDER_ID_PATTERN.test(id)) issues.push(`Invalid provider key at ${sourcePath([id])}.`);
+    if (provider.id !== undefined && provider.id !== id)
+      issues.push(`Provider id must match its key at ${sourcePath([id, 'id'])}.`);
     checkName(provider.name, !provider._existing_only && !provider._disabled, [id], issues);
     checkUrl(provider.api, [id, 'api'], 'api', issues);
     checkUrl(provider.models_url, [id, 'models_url'], 'route', issues);

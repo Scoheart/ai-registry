@@ -1,5 +1,6 @@
 import { Ajv } from 'ajv';
 import { z } from 'zod';
+
 import serverSchema from './mcp-server.schema.json' with { type: 'json' };
 import { publicPageUrl } from './public-catalog.ts';
 
@@ -10,44 +11,63 @@ const validateServer = ajv.compile(serverSchema);
 const namespace = 'com.scoheart/catalog';
 const variable = /^(?:(?:Bearer|Basic) )?\$?\{[a-zA-Z_][a-zA-Z0-9_]*\}$/u;
 const secretName = /password|token|secret|credentials?|private_key|api_key|access_key/iu;
-const publicLink = z.string().refine(value => publicPageUrl(value) !== null && !new URL(value).search,
-  'Expected a public HTTPS URL without credentials or query parameters');
+const publicLink = z
+  .string()
+  .refine(
+    (value) => publicPageUrl(value) !== null && !new URL(value).search,
+    'Expected a public HTTPS URL without credentials or query parameters',
+  );
 const index = z.int().nonnegative();
 const transport = z.enum(['streamable-http', 'sse', 'stdio', 'embedded']);
 const extension = z.strictObject({
   description: z.string().optional(),
-  gateway: z.strictObject({
-    transport: transport.optional(),
-    auth: z.enum(['none', 'bearer', 'oauth', 'custom', 'unknown']).optional(),
-    remote: index.optional(),
-  }).optional(),
-  arca: z.strictObject({
-    name: z.string().min(1).optional(),
-    description: z.string().optional(),
-    tags: z.array(z.string()),
-    repo: publicLink.optional(),
-    sourceUrl: publicLink.nullable().optional(),
-    remote: index.optional(),
-    package: index.optional(),
-    latest: z.literal(true).optional(),
-    stdio: z.strictObject({
-      command: z.string().min(1),
-      args: z.array(z.string()).optional(),
-      env: z.record(z.string(), z.string()).optional(),
-    }).optional(),
-  }).optional(),
+  gateway: z
+    .strictObject({
+      transport: transport.optional(),
+      auth: z.enum(['none', 'bearer', 'oauth', 'custom', 'unknown']).optional(),
+      remote: index.optional(),
+    })
+    .optional(),
+  arca: z
+    .strictObject({
+      name: z.string().min(1).optional(),
+      description: z.string().optional(),
+      tags: z.array(z.string()),
+      repo: publicLink.optional(),
+      sourceUrl: publicLink.nullable().optional(),
+      remote: index.optional(),
+      package: index.optional(),
+      latest: z.literal(true).optional(),
+      stdio: z
+        .strictObject({
+          command: z.string().min(1),
+          args: z.array(z.string()).optional(),
+          env: z.record(z.string(), z.string()).optional(),
+        })
+        .optional(),
+    })
+    .optional(),
 });
 const registryList = z.strictObject({
-  servers: z.array(z.strictObject({
-    server: z.record(z.string(), z.unknown()),
-    _meta: z.record(z.string(), z.unknown()).optional(),
-  })).min(1),
+  servers: z
+    .array(
+      z.strictObject({
+        server: z.record(z.string(), z.unknown()),
+        _meta: z.record(z.string(), z.unknown()).optional(),
+      }),
+    )
+    .min(1),
   metadata: z.strictObject({ count: z.int().nonnegative() }).optional(),
 });
 
 type Input = { value?: string; default?: string; isSecret?: boolean; variables?: Record<string, Input> };
 type NamedInput = Input & { name: string };
-type Remote = { url: string; type: 'streamable-http' | 'sse'; headers?: NamedInput[]; variables?: Record<string, Input> };
+type Remote = {
+  url: string;
+  type: 'streamable-http' | 'sse';
+  headers?: NamedInput[];
+  variables?: Record<string, Input>;
+};
 type Package = {
   registryType: string;
   identifier: string;
@@ -80,7 +100,7 @@ function validateEndpoint(url: string, variables?: Record<string, Input>) {
 }
 
 function validateInput(input: Input, secret = input.isSecret === true, acceptable = variable) {
-  if (secret && [input.value, input.default].some(value => value && !acceptable.test(value))) {
+  if (secret && [input.value, input.default].some((value) => value && !acceptable.test(value))) {
     throw new Error('Use placeholders for credential inputs.');
   }
   for (const nested of Object.values(input.variables ?? {})) validateInput(nested);
@@ -123,7 +143,8 @@ export function compileMcpCatalog(input: unknown) {
         // Local package transports can reference package inputs in their URL.
         for (const header of pkg.transport.headers ?? []) validateHeader(header);
       }
-      for (const item of pkg.environmentVariables ?? []) validateInput(item, item.isSecret || secretName.test(item.name));
+      for (const item of pkg.environmentVariables ?? [])
+        validateInput(item, item.isSecret || secretName.test(item.name));
       for (const arg of [...(pkg.runtimeArguments ?? []), ...(pkg.packageArguments ?? [])]) validateInput(arg);
     }
 
@@ -140,13 +161,14 @@ export function compileMcpCatalog(input: unknown) {
       }
     }
     if (!arca) continue;
-    const pathCount = [arca.remote, arca.package, arca.stdio].filter(value => value !== undefined).length;
+    const pathCount = [arca.remote, arca.package, arca.stdio].filter((value) => value !== undefined).length;
     if (pathCount !== 1) throw new Error(`Expected one Arca install method for ${name}`);
     if (arca.remote !== undefined && !remotes?.[arca.remote]) throw new Error(`Invalid Arca remote index for ${name}`);
     if (arca.package !== undefined && packages?.[arca.package]?.transport.type !== 'stdio') {
       throw new Error(`Invalid Arca package index for ${name}`);
     }
-    if (arca.latest && arca.package === undefined) throw new Error(`Expected a package for the Arca latest tag: ${name}`);
+    if (arca.latest && arca.package === undefined)
+      throw new Error(`Expected a package for the Arca latest tag: ${name}`);
     for (const [name, value] of Object.entries(arca.stdio?.env ?? {})) validateInput({ value }, secretName.test(name));
   }
   return { servers, metadata: { count: servers.length } };

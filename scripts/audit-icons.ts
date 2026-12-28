@@ -1,5 +1,6 @@
 import { join } from 'node:path';
 import { parseArgs } from 'node:util';
+
 import { auditIcons } from '../src/icon-audit.ts';
 import { iconsDir, root } from './paths.ts';
 
@@ -10,8 +11,16 @@ if (values.json) {
 } else {
   console.log('Provider icons:', report.stats);
   for (const item of report.findings) {
-    console.log([item.model_count, item.id, item.name, item.icon ?? 'no icon',
-      item.issues.join(', ') || 'unreferenced', item.entry ?? 'no public entry'].join('\t'));
+    console.log(
+      [
+        item.model_count,
+        item.id,
+        item.name,
+        item.icon ?? 'no icon',
+        item.issues.join(', ') || 'unreferenced',
+        item.entry ?? 'no public entry',
+      ].join('\t'),
+    );
   }
   for (const item of report.format_findings) {
     console.log(['format risk', item.id, item.icon, item.format, item.risks.join(', ')].join('\t'));

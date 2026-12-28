@@ -1,4 +1,5 @@
-import { writeMcpSnapshots } from './snapshots.ts';
+import { writeMcpSnapshots } from '../src/snapshots.ts';
 import { root } from './paths.ts';
 
-await writeMcpSnapshots(root);
+const count = await writeMcpSnapshots(root);
+console.log(`Published ${count} MCP Registry records.`);

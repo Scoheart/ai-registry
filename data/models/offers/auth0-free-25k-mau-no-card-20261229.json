@@ -1,0 +1,38 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-29T02:40:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://auth0.com/pricing 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-29T02:40:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "auth0-free-25k-mau-no-card-20261229",
+  "model": "",
+  "models": [],
+  "platform": "Auth0",
+  "product": "Auth0",
+  "providers": [
+    {
+      "action_url": "https://auth0.com/pricing",
+      "name": "Auth0"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-29 巡查回官方页核验：Official pricing page fetched 2026-12-28 UTC: Free $0/month, No credit card needed to sign up, Up to 25,000 monthly active users",
+  "summary": "绑卡：免绑卡（官方明示）；Up to 25,000 MAU, $0/month; 1 custom domain（需信用卡验证）, passwordless, passkeys, unlimited social connections, 5 organizations, 1 enterprise connection, self-service SSO, SCIM, 1,000 M2M authentications, 1 tenant, 3 admins, 1-day log retention; 22-day trial后自动转 Free（第三方转述 FAQ）；周期：monthly, permanent free plan；范围：通用云/客户身份认证，非推理 API、非裸 GPU。官方明示 No credit card needed to sign up（custom domain 例外需卡验证）。verified 2026-12-29；证据 Official pricing page fetched 2026-12-28 UTC: Free $0/month, No credit card needed to sign up, Up to 25,000 monthly active users",
+  "title": "Auth0：Free plan: up to 25,000 monthly active users, no credit card to sign up",
+  "type": "免费层",
+  "url": "https://auth0.com/pricing"
+}

@@ -1,0 +1,38 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-29T02:40:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://workos.com/pricing 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-29T02:40:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "workos-authkit-free-1m-mau-card-for-production-20261229",
+  "model": "",
+  "models": [],
+  "platform": "WorkOS",
+  "product": "WorkOS",
+  "providers": [
+    {
+      "action_url": "https://workos.com/pricing",
+      "name": "WorkOS"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-29 巡查回官方页核验：Official pricing page fetched 2026-12-28 UTC: First 1 million active users free; Up to 1 million users Free; WorkOS User Management is free for up to 1 million monthly active users; you don't need to add a credit card until you are ready to move to production",
+  "summary": "绑卡：需绑卡/付款方式（官方明示）；First 1 million active users free (MAU = sign up/sign in/profile update in calendar month); per additional 1M users $2,500/mo; Radar first 1,000 checks free; staging free at any volume; SSO/Directory Sync $125/connection/mo起（无免费连接）；周期：monthly, permanent free allowance；范围：通用云/认证与用户管理（AuthKit），非推理 API、非裸 GPU。官方 FAQ：free to get started, don't need to add a credit card until you are ready to move to production——生产环境需绑卡，故 card_required=true（仅 staging/起步免卡）。verified 2026-12-29；证据 Official pricing page fetched 2026-12-28 UTC: First 1 million active users free; Up to 1 million users Free; WorkOS User Management is free for up to 1 million monthly active users; you don't need to add a credit card until you are ready to move to production",
+  "title": "WorkOS：AuthKit User Management free up to 1M monthly active users",
+  "type": "免费层",
+  "url": "https://workos.com/pricing"
+}

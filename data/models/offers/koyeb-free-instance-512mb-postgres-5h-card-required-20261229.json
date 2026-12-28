@@ -1,0 +1,38 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-29T02:40:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://www.koyeb.com/docs/faqs/pricing 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-29T02:40:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "koyeb-free-instance-512mb-postgres-5h-card-required-20261229",
+  "model": "",
+  "models": [],
+  "platform": "Koyeb",
+  "product": "Koyeb",
+  "providers": [
+    {
+      "action_url": "https://www.koyeb.com/docs/faqs/pricing",
+      "name": "Koyeb"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-29 巡查回官方页核验：Official pricing FAQ fetched 2026-12-28 UTC: Is there a free tier? Each organization has access to one free web Service... 512MB RAM, 0.1 vCPU, 2GB SSD; one free PostgreSQL 5 hours/1GB; We require a credit card... $29 pre-authorization hold",
+  "summary": "绑卡：需绑卡/付款方式（官方明示）；Each organization: one free web Service in Frankfurt or Washington, D.C. with 512MB RAM, 0.1 vCPU, 2GB SSD（1 小时无流量 scale-to-zero，第三方转述 docs）；one free PostgreSQL limited to 5 hours of active time and 1GB storage; 100GB outbound bandwidth/month free, then $0.04/GB; You will never be charged when using the free web Service；周期：permanent free tier (per organization)；范围：通用云/serverless 容器托管（CPU），非推理 API、非裸 GPU。官方 FAQ 明示需信用卡：$29 pre-authorization hold 验证后取消，且注册默认 Pro 计划按比例收费、可降级 Starter；第三方称 2026-02 Mistral 收购后新账号须先订 Pro $29/mo。绑卡且可能首月收费，不符合免绑卡自动申请。verified 2026-12-29；证据 Official pricing FAQ fetched 2026-12-28 UTC: Is there a free tier? Each organization has access to one free web Service... 512MB RAM, 0.1 vCPU, 2GB SSD; one free PostgreSQL 5 hours/1GB; We require a credit card... $29 pre-authorization hold",
+  "title": "Koyeb：Free instance per organization: 0.1 vCPU / 512 MB / 2 GB SSD + free Postgres 5h",
+  "type": "免费层",
+  "url": "https://www.koyeb.com/docs/faqs/pricing"
+}

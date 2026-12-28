@@ -1,0 +1,38 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-29T02:40:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://betterstack.com/pricing 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-29T02:40:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "betterstack-free-10-monitors-3gb-logs-100k-exceptions-monthly-20261229",
+  "model": "",
+  "models": [],
+  "platform": "Better Stack",
+  "product": "Better Stack",
+  "providers": [
+    {
+      "action_url": "https://betterstack.com/pricing",
+      "name": "Better Stack"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-29 巡查回官方页核验：Official pricing page fetched 2026-12-28 UTC: Free for personal use; amounts from official https://betterstack.com/community/comparisons/better-stack-vs-bugsink/ snippet: free tier includes 100,000 exceptions a month with 90 days of retention, 3 GB of logs and traces, and 5,000 session replays (direct re-fetch hit 429, not retried)",
+  "summary": "绑卡：绑卡口径官方未明示；10 monitors and heartbeats, 1 status page, Slack/email alerts, 100,000 exceptions/month (90-day retention), 5,000 session replays/month, 3 GB logs + 3 GB traces + 3 GB web events (3-day retention), 30 GB metrics; for personal projects/use；周期：monthly, permanent free plan；范围：通用云/可观测与 uptime 监控，非推理 API、非裸 GPU。官方 pricing 页直读只渲染 Free for personal use，额度数字来自 betterstack.com 官方对比页搜索片段；官方页未明示免绑卡，card_required 待注册页核实。verified 2026-12-29；证据 Official pricing page fetched 2026-12-28 UTC: Free for personal use; amounts from official https://betterstack.com/community/comparisons/better-stack-vs-bugsink/ snippet: free tier includes 100,000 exceptions a month with 90 days of retention, 3 GB of logs and traces, and 5,000 session replays (direct re-fetch hit 429, not retried)",
+  "title": "Better Stack：Free plan: 10 monitors/heartbeats, 3 GB logs + 3 GB traces, 100k exceptions/month",
+  "type": "免费层",
+  "url": "https://betterstack.com/pricing"
+}

@@ -1,0 +1,38 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-29T02:40:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://www.honeycomb.io/pricing 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-29T02:40:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "honeycomb-free-20m-events-100m-metrics-monthly-20261229",
+  "model": "",
+  "models": [],
+  "platform": "Honeycomb",
+  "product": "Honeycomb",
+  "providers": [
+    {
+      "action_url": "https://www.honeycomb.io/pricing",
+      "name": "Honeycomb"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-29 巡查回官方页核验：Official pricing page fetched 2026-12-28 UTC: Free / Event Volume: Up to 20M per month / Metrics Data Points: Up to 100M per month / Our introductory plan, free forever",
+  "summary": "绑卡：绑卡口径官方未明示；Event Volume up to 20M/month; Metrics Data Points up to 100M/month; 2 triggers; distributed tracing, BubbleUp, OpenTelemetry; unlimited seats/querying; 60-day retention; calendar-month counter resets on the 1st, no rollover；周期：monthly, permanent free plan (free forever)；范围：通用云/可观测（tracing/logs/metrics ingest 与查询），非推理 API、非裸 GPU。官方 pricing 页未明示免绑卡（官方博客称 Free plan does not require a credit card），card_required 待注册页核实。verified 2026-12-29；证据 Official pricing page fetched 2026-12-28 UTC: Free / Event Volume: Up to 20M per month / Metrics Data Points: Up to 100M per month / Our introductory plan, free forever",
+  "title": "Honeycomb：Free plan: up to 20M events + 100M metrics data points/month, free forever",
+  "type": "免费层",
+  "url": "https://www.honeycomb.io/pricing"
+}

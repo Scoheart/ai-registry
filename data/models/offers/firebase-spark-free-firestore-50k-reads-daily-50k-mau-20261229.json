@@ -1,0 +1,38 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-29T02:40:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://firebase.google.com/pricing 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-29T02:40:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "firebase-spark-free-firestore-50k-reads-daily-50k-mau-20261229",
+  "model": "",
+  "models": [],
+  "platform": "Firebase",
+  "product": "Firebase",
+  "providers": [
+    {
+      "action_url": "https://firebase.google.com/pricing",
+      "name": "Firebase"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-29 巡查回官方页核验：Official pricing page fetched 2026-12-28 UTC: Cloud Firestore No-cost up to 1 GiB / 50K reads/day / 20K writes/day; Authentication No-cost up to 50K MAUs; Hosting No-cost up to 10 GB, 360 MB/day",
+  "summary": "绑卡：免绑卡（官方明示）；Firestore Standard: 1 GiB stored, 50K reads/day, 20K writes/day, 20K deletes/day, 10 GiB egress/month; Authentication with Identity Platform no-cost up to 50K MAU (SAML/OIDC 50 MAU); Hosting 10 GB storage + 360 MB/day transfer; Realtime Database 100 connections, 1 GB stored, 10 GB/month download; Remote Config 100,000 fetches/day/project; Analytics/FCM/Crashlytics 等 no-cost。Cloud Functions/Cloud Storage 在 Spark 不可用（需 Blaze，Blaze 含 2M invocations/month 等免费额）；周期：daily/monthly quotas, permanent no-cost plan；范围：通用云/serverless 后端（DB/auth/hosting），非推理 API、非裸 GPU。Spark 无需付款方式为第三方转述官方口径，pricing 页直读列 No-cost up to 各额度；card_required=false 依据转述，注册页待核。verified 2026-12-29；证据 Official pricing page fetched 2026-12-28 UTC: Cloud Firestore No-cost up to 1 GiB / 50K reads/day / 20K writes/day; Authentication No-cost up to 50K MAUs; Hosting No-cost up to 10 GB, 360 MB/day",
+  "title": "Firebase：Spark no-cost quotas: Firestore 50K reads/day + Auth 50K MAU + Hosting 10 GB",
+  "type": "免费层",
+  "url": "https://firebase.google.com/pricing"
+}

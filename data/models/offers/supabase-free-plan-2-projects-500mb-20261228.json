@@ -1,0 +1,38 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-28T14:20:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://supabase.com/pricing 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-28T14:20:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "supabase-free-plan-2-projects-500mb-20261228",
+  "model": "",
+  "models": [],
+  "platform": "Supabase",
+  "product": "Supabase",
+  "providers": [
+    {
+      "action_url": "https://supabase.com/pricing",
+      "name": "Supabase"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-28 巡查回官方页核验：官方 llms-full Pricing 逐字: 'Free: $0/month, including 500 MB database size. Free projects are paused after 1 week of inactivity. Limit of 2 active projects.' / '50,000 monthly active users' / '5 GB egress' / '1 GB file storage' / 'Unlimited API requests'.",
+  "summary": "绑卡：绑卡口径官方未明示；Serverless Postgres/后端算力, 非 GPU; 永久免费档, 1 周不活跃暂停. 官方页未写绑卡要求. verified 2026-12-28；证据 官方 llms-full Pricing 逐字: 'Free: $0/month, including 500 MB database size. Free projects are paused after 1 week of inactivity. Limit of 2 active projects.' / '50,000 monthly active users' / '5 GB egress' / '1 GB file storage' / 'Unlimited API requests'.；2026-12-28核验",
+  "title": "Supabase Free：2 活跃项目 / 每项目 500MB 数据库 / 50K MAU",
+  "type": "额度",
+  "url": "https://supabase.com/pricing"
+}

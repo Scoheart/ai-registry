@@ -1,0 +1,38 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-28T14:20:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://render.com/docs/free 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-28T14:20:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "render-free-750-instance-hours-monthly-20261228",
+  "model": "",
+  "models": [],
+  "platform": "Render",
+  "product": "Render",
+  "providers": [
+    {
+      "action_url": "https://render.com/docs/free",
+      "name": "Render"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-28 巡查回官方页核验：官方 docs 逐字: 'Render grants 750 Free instance hours to each workspace per calendar month' / 'spins down a Free web service that goes 15 minutes without receiving any inbound traffic' / 'Free Render Postgres databases expire 30 days after creation' / 'If you haven't added a payment method, Render instead suspends all of your Free services for the remainder of the month.'",
+  "summary": "绑卡：免绑卡（官方明示）；Serverless/托管 CPU 算力, 非 GPU; 免费 web service+Postgres(1GB,30天过期)+Key Value, 无付款方式可运行但超带宽/构建分钟即暂停. verified 2026-12-28；证据 官方 docs 逐字: 'Render grants 750 Free instance hours to each workspace per calendar month' / 'spins down a Free web service that goes 15 minutes without receiving any inbound traffic' / 'Free Render Postgres databases expire 30 days after creation' / 'If you haven't added a payment method, Render instead suspends all of your Free services for the remainder of the month.'；2026-12-28核验",
+  "title": "Render Free：每 workspace 每月 750 Free instance hours",
+  "type": "额度",
+  "url": "https://render.com/docs/free"
+}

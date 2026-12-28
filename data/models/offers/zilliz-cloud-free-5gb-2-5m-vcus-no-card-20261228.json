@@ -1,0 +1,38 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-28T14:20:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://zilliz.com/lp/serverless 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-28T14:20:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "zilliz-cloud-free-5gb-2-5m-vcus-no-card-20261228",
+  "model": "",
+  "models": [],
+  "platform": "Zilliz Cloud",
+  "product": "Zilliz Cloud",
+  "providers": [
+    {
+      "action_url": "https://zilliz.com/lp/serverless",
+      "name": "Zilliz Cloud"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-28 巡查回官方页核验：官方 serverless 页逐字: 'Free tier, no credit card' / 'The Free tier includes 5 GB of storage and 2.5M vCUs a month. No credit card required.'",
+  "summary": "绑卡：免绑卡（官方明示）；Serverless 向量数据库 (Milvus) 算力, 非裸 GPU; 第三方核官方称 1 free cluster/组织、5 collections、7 天不活跃暂停. verified 2026-12-28；证据 官方 serverless 页逐字: 'Free tier, no credit card' / 'The Free tier includes 5 GB of storage and 2.5M vCUs a month. No credit card required.'；2026-12-28核验",
+  "title": "Zilliz Cloud Free：5GB 存储 / 每月 2.5M vCUs, 免绑卡",
+  "type": "额度",
+  "url": "https://zilliz.com/lp/serverless"
+}

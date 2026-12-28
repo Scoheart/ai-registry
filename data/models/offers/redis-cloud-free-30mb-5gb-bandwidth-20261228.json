@@ -1,0 +1,38 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-28T14:20:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://redis.io/docs/latest/operate/rc/subscriptions/view-essentials-subscription/essentials-plan-details/ 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-28T14:20:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "redis-cloud-free-30mb-5gb-bandwidth-20261228",
+  "model": "",
+  "models": [],
+  "platform": "Redis Cloud",
+  "product": "Redis Cloud",
+  "providers": [
+    {
+      "action_url": "https://redis.io/docs/latest/operate/rc/subscriptions/view-essentials-subscription/essentials-plan-details/",
+      "name": "Redis Cloud"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-28 巡查回官方页核验：官方 docs 逐字: 'The 30 MB Essentials plan is free' / 表行 '30 MB (Free)' / 并发连接 30 / 'Monthly total network bandwidth 5 GB' / 'Maximum throughput 100 ops/sec'.",
+  "summary": "绑卡：绑卡口径官方未明示；托管 Redis 算力, 非 GPU; 永久免费档, 官方 docs 未写绑卡要求. verified 2026-12-28；证据 官方 docs 逐字: 'The 30 MB Essentials plan is free' / 表行 '30 MB (Free)' / 并发连接 30 / 'Monthly total network bandwidth 5 GB' / 'Maximum throughput 100 ops/sec'.；2026-12-28核验",
+  "title": "Redis Cloud Free：30MB 数据库 / 每月 5GB 带宽 / 100 ops/sec",
+  "type": "额度",
+  "url": "https://redis.io/docs/latest/operate/rc/subscriptions/view-essentials-subscription/essentials-plan-details/"
+}

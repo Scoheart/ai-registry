@@ -1,0 +1,38 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-28T14:20:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://grafana.com/products/cloud/free-tier/ 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-28T14:20:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "grafana-cloud-free-10k-metrics-50gb-logs-no-card-20261228",
+  "model": "",
+  "models": [],
+  "platform": "Grafana Cloud",
+  "product": "Grafana Cloud",
+  "providers": [
+    {
+      "action_url": "https://grafana.com/products/cloud/free-tier/",
+      "name": "Grafana Cloud"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-28 巡查回官方页核验：官方 free-tier 页逐字: 'The free tier of Grafana Cloud is a no-cost, fully managed observability platform—no credit card required.' / 'Free forever' / '14-day retention'; 官方 deployment-options 页逐字: 'free tier with access to 10k metrics, 50GB logs, 50GB traces, 50GB profiles, 50k frontend sessions, 500VUh of k6 testing, 2 weeks data retention, and 3 users.'",
+  "summary": "绑卡：免绑卡（官方明示）；托管可观测性算力, 非 GPU/推理 API; 永久免费, 每月额度口径以 pricing 页为准. verified 2026-12-28；证据 官方 free-tier 页逐字: 'The free tier of Grafana Cloud is a no-cost, fully managed observability platform—no credit card required.' / 'Free forever' / '14-day retention'; 官方 deployment-options 页逐字: 'free tier with access to 10k metrics, 50GB logs, 50GB traces, 50GB profiles, 50k frontend sessions, 500VUh of k6 testing, 2 weeks data retention, and 3 users.'；2026-12-28核验",
+  "title": "Grafana Cloud Free：10k metrics / 50GB logs·traces·profiles, 免绑卡",
+  "type": "额度",
+  "url": "https://grafana.com/products/cloud/free-tier/"
+}

@@ -1,0 +1,38 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-28T14:20:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://neon.com/pricing 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-28T14:20:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "neon-free-plan-100-projects-100cu-hours-no-card-20261228",
+  "model": "",
+  "models": [],
+  "platform": "Neon",
+  "product": "Neon",
+  "providers": [
+    {
+      "action_url": "https://neon.com/pricing",
+      "name": "Neon"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-28 巡查回官方页核验：官方 pricing 逐字: 'Build and learn free with no time limits and no credit card required.' / 'each project gets 100 CU-hours of database compute per month' / 'You can create up to 100 projects' / 超 1GB/项目或 20GB 总量写操作失败; Last updated December 23, 2026. 注: Free 上 AI Gateway 需绑卡预付, 数据库本身免绑卡.",
+  "summary": "绑卡：免绑卡（官方明示）；Serverless Postgres 算力, 非 GPU; 永久免费非试用, 每项目每月 5GB 传输. verified 2026-12-28；证据 官方 pricing 逐字: 'Build and learn free with no time limits and no credit card required.' / 'each project gets 100 CU-hours of database compute per month' / 'You can create up to 100 projects' / 超 1GB/项目或 20GB 总量写操作失败; Last updated December 23, 2026. 注: Free 上 AI Gateway 需绑卡预付, 数据库本身免绑卡.；2026-12-28核验",
+  "title": "Neon Free：100 项目 / 每项目每月 100 CU-hours / 1GB, 免绑卡",
+  "type": "额度",
+  "url": "https://neon.com/pricing"
+}

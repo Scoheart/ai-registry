@@ -1,0 +1,38 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-28T14:20:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://motherduck.com/product/pricing/ 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-28T14:20:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "motherduck-lite-free-10gb-10hrs-pulse-20261228",
+  "model": "",
+  "models": [],
+  "platform": "MotherDuck",
+  "product": "MotherDuck",
+  "providers": [
+    {
+      "action_url": "https://motherduck.com/product/pricing/",
+      "name": "MotherDuck"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-28 巡查回官方页核验：官方 pricing 逐字: Lite 'Starting from $0' / '10 GB free storage' / '10 hrs Pulse compute per month included' / 'Up to 3 internal active users and 2 service accounts' / 'Lite without a credit card includes 30 minutes per day at no charge' (Flights F4).",
+  "summary": "绑卡：免绑卡（官方明示）；Serverless DuckDB 数仓算力, 非 GPU; Lite 超额按量计费 ($0.04/GB/月、Pulse $0.60/CU-hour), 无卡可用但功能受限. verified 2026-12-28；证据 官方 pricing 逐字: Lite 'Starting from $0' / '10 GB free storage' / '10 hrs Pulse compute per month included' / 'Up to 3 internal active users and 2 service accounts' / 'Lite without a credit card includes 30 minutes per day at no charge' (Flights F4).；2026-12-28核验",
+  "title": "MotherDuck Lite：10GB 免费存储 / 每月 10 小时 Pulse compute",
+  "type": "额度",
+  "url": "https://motherduck.com/product/pricing/"
+}

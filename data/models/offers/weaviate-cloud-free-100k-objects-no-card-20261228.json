@@ -1,0 +1,38 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-28T14:20:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://weaviate.io/pricing 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-28T14:20:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "weaviate-cloud-free-100k-objects-no-card-20261228",
+  "model": "",
+  "models": [],
+  "platform": "Weaviate",
+  "product": "Weaviate",
+  "providers": [
+    {
+      "action_url": "https://weaviate.io/pricing",
+      "name": "Weaviate"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-28 巡查回官方页核验：官方 pricing 逐字: 'Always free' / 'Forever $0 /mo' / 'No credit card required' / '100,000 objects · 1 GB memory · 10 GB disk' / '1 collection, up to 3 tenants' / 'Embeddings (2,000 req/day) + Query Agent (1,000 req/mo)'.",
+  "summary": "绑卡：免绑卡（官方明示）；托管向量数据库算力, 非裸 GPU/推理 API; 永久免费, 1 数据库/用户, 无备份/HA, best-effort. verified 2026-12-28；证据 官方 pricing 逐字: 'Always free' / 'Forever $0 /mo' / 'No credit card required' / '100,000 objects · 1 GB memory · 10 GB disk' / '1 collection, up to 3 tenants' / 'Embeddings (2,000 req/day) + Query Agent (1,000 req/mo)'.；2026-12-28核验",
+  "title": "Weaviate Cloud Free：100,000 objects / 1GB 内存 / 10GB 磁盘, 免绑卡",
+  "type": "额度",
+  "url": "https://weaviate.io/pricing"
+}

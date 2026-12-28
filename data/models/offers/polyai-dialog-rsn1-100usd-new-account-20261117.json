@@ -1,37 +1,28 @@
 {
   "id": "polyai-dialog-rsn1-100usd-new-account-20261117",
-  "title": "PolyAI Dialog-RSN-1：定价页现写起步 $20 free credit，须加卡按接通时长按量计费（原 $100 / 12/1 限免已撤）",
+  "title": "PolyAI：开发者 Platform 起步 $20 免费额度，按量计费需加卡（原 $100 限免已撤）",
   "platform": "PolyAI",
   "product": "Dialog-RSN-1 API",
   "model": "Dialog-RSN-1",
   "type": "额度",
-  "deadline": "",
+  "deadline": null,
   "url": "https://poly.ai/pricing",
-  "source": "PolyAI 官方定价页（2026-11-17 00:10 北京核对）",
-  "summary": "据 PolyAI 官方定价页本轮核验（2026-11-29 约 00:30 北京）：原先“12 月 1 日前注册送 $100 API 额度、Voice output 限免至 1 Dec”的表述已从定价页撤下，本轮页面中找不到 $100 或 1 Dec。同一页在按量方案处写 “$20 of free credit to get started”，并写明 “Add your card and pay as you go, billed on connected time”。Model API 现标 Dialog-RSN-1 约 2c/分钟另加文本 tokens；Platform 方案另按分钟计费。$20 的有效期、是否覆盖 Model API、用尽后是否硬停，官方页未写清。这是语音对话接口，不是文本大模型聊天。因须添加支付方式才能走按量计费，存在超额扣费风险，不能视为已核实的零费用赠额。",
+  "source": "https://poly.ai/pricing · https://poly.ai/developers · https://poly.ai/（2026-12-28 复核）",
+  "summary": "2026-12-28 复核 PolyAI 官方 pricing 和 developers：原 12 月 1 日前注册赠 $100 与 Voice output 限免已撤；当前明确在 Developer Platform 方案（9.5c+/接通分钟）列 $20 起步额度，Model API 单独列 Dialog-RSN-1 $0.02/分钟另加文本 token，未明确 $20 适用于模型独立 API。按量计费需添加银行卡；额度有效期、耗尽是否硬停未公布，可能产生超额费用。此为语音 Agent 平台试用权益，不是文本模型的永久免费 API。",
   "claim_steps": [
-    "打开 PolyAI 定价页或 API 起始页注册新账号",
-    "在 Agent Studio 创建 API Key",
-    "按官方文档调用 Dialog-RSN-1"
+    "查看官方开发者定价，并核对当前新账号 Platform 试用条款与付款方式。",
+    "确认是否适合自身用途及消费限制；添加卡后为按量计费，非零费用保证。"
   ],
   "claim_guide": [
     {
-      "step": "注册新账号",
-      "detail": "打开 PolyAI 定价页或 API 起始页，注册一个新账号",
-      "url": "https://studio.poly.ai/start-building/api",
-      "note": "官方写的是新账号限时 $100"
+      "step": "核对当前权益",
+      "detail": "查看官方 Developer Platform 方案 $20 起步额度，注意独立 Model API 是否适用未核实。",
+      "url": "https://poly.ai/pricing"
     },
     {
-      "step": "创建 API Key",
-      "detail": "在 Agent Studio 里生成 API Key",
-      "url": "https://studio.poly.ai/start-building/api",
-      "note": "定价页未写必须先绑卡"
-    },
-    {
-      "step": "调用模型",
-      "detail": "按官方文档调用 Dialog-RSN-1 语音对话接口",
-      "url": "https://poly.ai/pricing",
-      "note": "这是语音 API"
+      "step": "核对付费风险",
+      "detail": "官方按量接通时长计费需加卡，免费额度有效期和耗尽是否硬停未公布；注册或调用前自行确认实际余额及付款设置。",
+      "url": "https://poly.ai/developers"
     }
   ],
   "providers": [
@@ -52,16 +43,15 @@
   ],
   "barriers": [
     "need_signup",
-    "need_key"
+    "need_key",
+    "need_card"
   ],
   "category": "providers",
   "collected_at": "2026-11-17T00:14:00+08:00",
   "expired": false,
-  "auto_claim": {
-    "status": "needs_user",
-    "at": "2026-11-29T00:33:52+08:00",
-    "note": "官方定价页已改为须加卡按接通时长按量计费，且未写清 $20 用尽后是否硬停；不能自动领取或绑卡。是否申请由你本人决定。"
-  },
-  "updated_at": "2026-11-21T00:20:29+08:00",
-  "update_note": "2026-11-21 核对官网定价页，已写明 $100 for sign-ups before 1 Dec，且 Voice output 限免至 12 月 1 日；官方未标明时区，暂按北京时间当天结束。"
+  "auto_claim": null,
+  "updated_at": "2026-12-28T01:02:52.682126Z",
+  "update_note": "2026-12-28 复核：撤除已失效的旧 $100、免卡和领取指导，明确当前 $20 仅在 Platform 方案列示。",
+  "free_terms": "Developer Platform 起步 $20 free credits；按量计费须加卡，Model API 独立额度、截止与超额硬停止未证实。",
+  "last_verified_at": "2026-12-28T01:02:52.682126Z"
 }

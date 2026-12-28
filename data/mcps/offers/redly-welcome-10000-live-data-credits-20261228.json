@@ -1,0 +1,15 @@
+{
+  "id": "redly-welcome-10000-live-data-credits-20261228",
+  "title": "Redly：新账号 10,000 免费数据 API / MCP credits，免卡",
+  "summary": "社交与市场公开数据 API，官网 billing 文档明确新账号起步 10,000 credits、pricing 页注明无需银行卡。共享账户额度，标准组织级 live 速率 10 请求/秒而非高档套餐 100 QPS。X 帖子搜索每条结果 3 credits、每非空页最低 3；100 条结果为 300（仅用该操作理论约 3,333 条结果，不是 3,333 次请求）。公开直接搜索空结果或失败不扣费；定时监控成功但为空仍有最低计费，且单靠欢迎积分不能开启监控槽位。免费测试 Key 只返回样例，不算真实数据。OAuth 或 API Key 接入 https://redly.dev/mcp ，与 REST 共用余额；用完无余额报 insufficient_balance/402，曾付费组织可能获无息临时借额，之后充值或计划积分先偿还，自动充值可选。免费欢迎额度到期时间未公开，不承诺每月补发。",
+  "url": "https://redly.dev/pricing",
+  "platform": "Redly",
+  "product": "Social data API / MCP",
+  "type": "一次性欢迎额度",
+  "free_terms": "新账号 10,000 credits 免卡，标准 10 QPS，按结果及最低页价扣减；X 搜索 3 credits/条，非空页最低 3，REST/MCP 共用。无续期承诺；曾付费账户可能借额。",
+  "source": "https://redly.dev/pricing · https://redly.dev/docs/billing · https://redly.dev/docs/rate-limits · https://redly.dev/docs/mcp",
+  "collected_at": "2026-12-28T01:02:52.682126Z",
+  "expired": false,
+  "deadline": null,
+  "section": "provider"
+}

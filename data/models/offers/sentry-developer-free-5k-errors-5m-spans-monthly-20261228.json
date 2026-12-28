@@ -1,0 +1,38 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-28T20:40:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://sentry.io/pricing/ 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-28T20:40:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "sentry-developer-free-5k-errors-5m-spans-monthly-20261228",
+  "model": "",
+  "models": [],
+  "platform": "Sentry",
+  "product": "Sentry",
+  "providers": [
+    {
+      "action_url": "https://sentry.io/pricing/",
+      "name": "Sentry"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-28 巡查回官方页核验：Official pricing page fetched 2026-12-28: Developer Free, One user; Errors 5,000 / Spans 5M / Logs 5 GB; New accounts start with a free 14-day trial... move to the free Developer plan",
+  "summary": "绑卡口径官方未明示；1 user; 5,000 errors, 5M spans, 50 session replays, 5 GB logs, 5 GB application metrics, 1 GB attachments, 1 uptime + 1 cron monitor, 10 custom dashboards, unlimited projects per month; free Developer 不允许超量追加。新账号另有 14-day free trial，结束后自动转 free Developer、never charged；周期：monthly, permanent free plan；范围：通用云/可观测（错误监控与 tracing），非推理 API、非裸 GPU。官方 pricing 页未明示免绑卡（第三方称 no credit card），card_required 待注册页核实。verified 2026-12-28；证据 Official pricing page fetched 2026-12-28: Developer Free, One user; Errors 5,000 / Spans 5M / Logs 5 GB; New accounts start with a free 14-day trial... move to the free Developer plan",
+  "title": "Sentry：Developer free plan: 5,000 errors + 5M spans/month",
+  "type": "免费层",
+  "url": "https://sentry.io/pricing/"
+}

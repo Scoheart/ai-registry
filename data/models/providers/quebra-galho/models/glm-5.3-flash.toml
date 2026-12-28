@@ -1,0 +1,12 @@
+schema = 2
+name = "Chat vision"
+
+[cost.text.input]
+price = 0.075
+
+[cost.text.output]
+price = 0.25
+
+[modalities]
+input = ["text", "image"]
+output = ["text"]

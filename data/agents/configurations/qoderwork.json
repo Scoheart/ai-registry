@@ -1,0 +1,52 @@
+{
+  "id": "qoderwork",
+  "name": "QoderWork",
+  "category": "desktop",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://docs.qoder.com/qoderwork/connectors",
+  "evidence": "official",
+  "verified_at": "2026-07-14",
+  "note": "官方文档与官方客户端已核验；Arca 仅管理用户自定义 mcp.json，不修改客户端内置 MCP 数据。",
+  "launcher": {
+    "kind": "app",
+    "candidates": [
+      "QoderWork"
+    ],
+    "bundle_ids": [
+      "com.qoder.work"
+    ]
+  },
+  "capabilities": {
+    "mcp": {
+      "global": "~/.qoderwork/mcp.json",
+      "project": null,
+      "format": "json",
+      "key": "mcpServers",
+      "codec": "qoderwork",
+      "layout": "map",
+      "transports": [
+        "stdio",
+        "http"
+      ]
+    },
+    "skills": {
+      "target_id": "qoderwork-user",
+      "global_dir": "~/.qoderwork/skills",
+      "aliases": [],
+      "docs": "https://docs.qoder.com/qoderwork/skills",
+      "evidence": "official",
+      "verified_at": "2026-07-21",
+      "probes": [
+        {
+          "kind": "path",
+          "path": "/Applications/QoderWork.app"
+        },
+        {
+          "kind": "path",
+          "path": "~/.qoderwork"
+        }
+      ]
+    }
+  }
+}

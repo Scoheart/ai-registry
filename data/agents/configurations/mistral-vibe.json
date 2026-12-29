@@ -1,0 +1,97 @@
+{
+  "id": "mistral-vibe",
+  "name": "Mistral Vibe",
+  "category": "cli",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://docs.mistral.ai/vibe/code/cli/mcp-servers",
+  "evidence": "official",
+  "verified_at": "2026-07-14",
+  "note": "官方文档已核验；使用 [[mcp_servers]] 列表，不支持旧 SSE。",
+  "launcher": {
+    "kind": "cli",
+    "candidates": [
+      "vibe"
+    ],
+    "args": []
+  },
+  "capabilities": {
+    "mcp": {
+      "global": "~/.vibe/config.toml",
+      "project": null,
+      "format": "toml",
+      "key": "mcp_servers",
+      "codec": "vibe",
+      "layout": "list",
+      "identity_field": "name",
+      "transports": [
+        "stdio",
+        "http"
+      ]
+    },
+    "models": {
+      "paths": [
+        "~/.vibe/config.toml"
+      ]
+    },
+    "skills": {
+      "target_id": "vibe-user",
+      "global_dir": "~/.vibe/skills",
+      "aliases": [],
+      "docs": "https://docs.mistral.ai/vibe/code/cli/commands-shortcuts",
+      "evidence": "official",
+      "verified_at": "2026-07-21",
+      "probes": [
+        {
+          "kind": "command",
+          "name": "vibe"
+        },
+        {
+          "kind": "path",
+          "path": "~/.vibe"
+        }
+      ]
+    },
+    "startup_agents": {
+      "target_id": "vibe-agents-user",
+      "cli_flag": "--agent",
+      "config_file": "~/.vibe/config.toml",
+      "config_format": "toml",
+      "config_key": "default_agent",
+      "global_dir": "~/.vibe/agents",
+      "file_format": "vibe-toml",
+      "builtins": [
+        {
+          "id": "default",
+          "name": "Default",
+          "description": "Mistral Vibe 默认主会话",
+          "is_default": true
+        },
+        {
+          "id": "ask",
+          "name": "Ask",
+          "description": "只读交互与问答模式",
+          "is_default": false
+        },
+        {
+          "id": "accept-edits",
+          "name": "Accept Edits",
+          "description": "专注于自动审查并接受文件变更",
+          "is_default": false
+        },
+        {
+          "id": "smart-approve",
+          "name": "Smart Approve",
+          "description": "智能评估并批准安全工具调用",
+          "is_default": false
+        },
+        {
+          "id": "auto-approve",
+          "name": "Auto Approve",
+          "description": "无确认全自动执行",
+          "is_default": false
+        }
+      ]
+    }
+  }
+}

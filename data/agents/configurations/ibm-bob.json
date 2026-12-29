@@ -1,0 +1,32 @@
+{
+  "id": "ibm-bob",
+  "name": "IBM Bob",
+  "category": "ide",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://bob.ibm.com/docs/ide/configuration/mcp/mcp-in-bob",
+  "evidence": "official",
+  "verified_at": "2026-10-04",
+  "note": "只按 IBM Bob IDE 的 STDIO/url + streamable-http 契约管理。Bob Shell 虽共享路径，但使用 httpURL 字段；两种格式不能混写，Shell 保持目录记录。",
+  "launcher": {
+    "kind": "app",
+    "candidates": [
+      "IBM Bob",
+      "Bob"
+    ]
+  },
+  "capabilities": {
+    "mcp": {
+      "project": null,
+      "format": "json",
+      "key": "mcpServers",
+      "codec": "ibm_bob",
+      "layout": "map",
+      "transports": [
+        "stdio",
+        "http"
+      ],
+      "global": "~/.bob/settings/mcp.json"
+    }
+  }
+}

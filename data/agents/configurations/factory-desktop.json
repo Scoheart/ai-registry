@@ -1,0 +1,59 @@
+{
+  "id": "factory-desktop",
+  "name": "Factory",
+  "category": "desktop",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://docs.factory.ai/harness/mcp",
+  "evidence": "official",
+  "verified_at": "2026-09-28",
+  "note": "Factory.app 桌面入口，与 Droid CLI 共用用户级 MCP 和 Skills；自定义 Models 由现有 Factory Droid writer 管理同一份 ~/.factory/settings.json。",
+  "probes": [
+    {
+      "kind": "path",
+      "path": "/Applications/Factory.app"
+    },
+    {
+      "kind": "path",
+      "path": "~/Applications/Factory.app"
+    }
+  ],
+  "launcher": {
+    "kind": "app",
+    "candidates": [
+      "Factory"
+    ]
+  },
+  "capabilities": {
+    "mcp": {
+      "global": "~/.factory/mcp.json",
+      "project": null,
+      "format": "json",
+      "key": "mcpServers",
+      "codec": "explicit_type",
+      "layout": "map",
+      "transports": [
+        "stdio",
+        "http"
+      ]
+    },
+    "skills": {
+      "target_id": "factory-user",
+      "global_dir": "~/.factory/skills",
+      "aliases": [],
+      "docs": "https://docs.factory.ai/harness/skills",
+      "evidence": "official",
+      "verified_at": "2026-09-28",
+      "probes": [
+        {
+          "kind": "path",
+          "path": "/Applications/Factory.app"
+        },
+        {
+          "kind": "path",
+          "path": "~/Applications/Factory.app"
+        }
+      ]
+    }
+  }
+}

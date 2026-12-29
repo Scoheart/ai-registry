@@ -1,0 +1,63 @@
+{
+  "id": "codex",
+  "name": "Codex CLI",
+  "category": "cli",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://developers.openai.com/codex/mcp",
+  "evidence": "official",
+  "verified_at": "2026-07-14",
+  "note": "CLI 入口。与 Codex Desktop 共用 ~/.codex/config.toml 和 ~/.agents/skills；模型在此管理。",
+  "launcher": {
+    "kind": "cli",
+    "candidates": [
+      "codex"
+    ],
+    "args": []
+  },
+  "capabilities": {
+    "mcp": {
+      "global": "~/.codex/config.toml",
+      "project": ".codex/config.toml",
+      "format": "toml",
+      "key": "mcp_servers",
+      "codec": "codex",
+      "layout": "map",
+      "transports": [
+        "stdio",
+        "http"
+      ]
+    },
+    "models": {
+      "paths": [
+        "~/.codex/config.toml"
+      ]
+    },
+    "skills": {
+      "target_id": "agents-user",
+      "global_dir": "~/.agents/skills",
+      "aliases": [],
+      "docs": "https://developers.openai.com/codex/skills",
+      "evidence": "official",
+      "verified_at": "2026-07-16",
+      "probes": [
+        {
+          "kind": "command",
+          "name": "codex"
+        },
+        {
+          "kind": "path",
+          "path": "~/.codex"
+        }
+      ]
+    },
+    "hooks": {
+      "target_id": "codex-user",
+      "config_file": "~/.codex/hooks.json",
+      "format": "codex"
+    },
+    "plugins": {
+      "host": "codex"
+    }
+  }
+}

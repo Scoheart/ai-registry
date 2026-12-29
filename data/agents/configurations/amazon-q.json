@@ -1,0 +1,32 @@
+{
+  "id": "amazon-q",
+  "name": "Amazon Q Developer IDE",
+  "category": "plugin",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/mcp-ide.html",
+  "evidence": "official",
+  "verified_at": "2026-07-20",
+  "note": "官方 IDE 文档已核验；Arca 仅管理用户级全局配置。",
+  "launcher": {
+    "kind": "app",
+    "candidates": [
+      "Visual Studio Code"
+    ],
+    "host_name": "VS Code"
+  },
+  "capabilities": {
+    "mcp": {
+      "global": "~/.aws/amazonq/default.json",
+      "project": ".amazonq/default.json",
+      "format": "json",
+      "key": "mcpServers",
+      "codec": "explicit_type",
+      "layout": "map",
+      "transports": [
+        "stdio",
+        "http"
+      ]
+    }
+  }
+}

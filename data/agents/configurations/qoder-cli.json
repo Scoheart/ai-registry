@@ -1,0 +1,56 @@
+{
+  "id": "qoder-cli",
+  "name": "Qoder CLI",
+  "category": "cli",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://docs.qoder.com/en/cli/mcp-servers",
+  "evidence": "official",
+  "verified_at": "2026-07-27",
+  "note": "Qoder CLI 与新 Qoder Desktop 共用 ~/.qoder/settings.json；与 Qoder IDE 的 ~/.qoder/mcp.json 分开管理。",
+  "launcher": {
+    "kind": "cli",
+    "candidates": [
+      "qodercli",
+      "qoder"
+    ],
+    "args": []
+  },
+  "capabilities": {
+    "mcp": {
+      "global": "~/.qoder/settings.json",
+      "project": null,
+      "format": "json",
+      "key": "mcpServers",
+      "codec": "qoder",
+      "layout": "map",
+      "transports": [
+        "stdio",
+        "http"
+      ]
+    },
+    "models": {
+      "paths": [
+        "~/.qoder/settings.json"
+      ]
+    },
+    "skills": {
+      "target_id": "qoder-user",
+      "global_dir": "~/.qoder/skills",
+      "aliases": [],
+      "docs": "https://docs.qoder.com/zh/extensions/skills",
+      "evidence": "official",
+      "verified_at": "2026-07-21",
+      "probes": [
+        {
+          "kind": "command",
+          "name": "qoder"
+        },
+        {
+          "kind": "path",
+          "path": "~/.qoder"
+        }
+      ]
+    }
+  }
+}

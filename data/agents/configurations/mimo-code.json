@@ -1,0 +1,51 @@
+{
+  "id": "mimo-code",
+  "name": "MiMoCode",
+  "category": "cli",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://github.com/XiaomiMiMo/MiMo-Code/blob/6babeb0b98f9b4818bddf04a4331edfee04dbf85/packages/cli/src/config/config.ts",
+  "evidence": "official-source",
+  "verified_at": "2026-10-04",
+  "note": "官方 JSONC 契约已核验；MCP 使用 local/remote、command 数组与 environment。保留模型、权限、记忆与 sampling 等非连接字段，不导出明文模型凭据。",
+  "launcher": {
+    "kind": "cli",
+    "candidates": [
+      "mimo"
+    ],
+    "args": []
+  },
+  "capabilities": {
+    "mcp": {
+      "project": null,
+      "format": "json",
+      "key": "mcp",
+      "codec": "mimo",
+      "layout": "map",
+      "transports": [
+        "stdio",
+        "http"
+      ],
+      "global": "~/.config/mimocode/mimocode.jsonc"
+    },
+    "skills": {
+      "target_id": "mimo-user",
+      "global_dir": "~/.config/mimocode/skills",
+      "aliases": [
+        {
+          "target_id": "agents-user",
+          "global_dir": "~/.agents/skills"
+        }
+      ],
+      "docs": "https://github.com/XiaomiMiMo/MiMo-Code/blob/6babeb0b98f9b4818bddf04a4331edfee04dbf85/packages/cli/src/skill/index.ts",
+      "evidence": "official-source",
+      "verified_at": "2026-10-04",
+      "probes": [
+        {
+          "kind": "command",
+          "name": "mimo"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "kiro-cli",
+  "name": "Kiro CLI",
+  "category": "cli",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://kiro.dev/docs/cli/chat/configuration/",
+  "evidence": "official",
+  "verified_at": "2026-10-04",
+  "note": "官方统一配置已核验；与 Kiro IDE 共享用户级 MCP 与 Skills，CLI 自身运行设置不是 MCP 文件。",
+  "launcher": {
+    "kind": "cli",
+    "candidates": [
+      "kiro-cli"
+    ],
+    "args": []
+  },
+  "capabilities": {
+    "mcp": {
+      "project": null,
+      "format": "json",
+      "key": "mcpServers",
+      "codec": "url_inferred",
+      "layout": "map",
+      "transports": [
+        "stdio",
+        "http"
+      ],
+      "global": "~/.kiro/settings/mcp.json"
+    },
+    "skills": {
+      "target_id": "kiro-user",
+      "global_dir": "~/.kiro/skills",
+      "aliases": [],
+      "docs": "https://kiro.dev/docs/skills/",
+      "evidence": "official",
+      "verified_at": "2026-10-04",
+      "probes": [
+        {
+          "kind": "command",
+          "name": "kiro-cli"
+        }
+      ]
+    }
+  }
+}

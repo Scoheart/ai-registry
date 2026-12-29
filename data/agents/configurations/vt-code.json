@@ -1,0 +1,56 @@
+{
+  "id": "vt-code",
+  "name": "VT Code",
+  "category": "cli",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://github.com/vinhnx/VTCode/blob/main/docs/guides/mcp-integration.md",
+  "evidence": "official-source",
+  "verified_at": "2026-07-22",
+  "note": "管理用户级 vtcode.toml 的 [[mcp.providers]]；新增首个 provider 时补齐 [mcp].enabled=true。根开关或目标 provider 显式 enabled=false 时扫描跳过、更新与恢复拒绝。Arca 不写 workspace 配置或凭据。",
+  "launcher": {
+    "kind": "cli",
+    "candidates": [
+      "vtcode"
+    ],
+    "args": []
+  },
+  "capabilities": {
+    "mcp": {
+      "global": "~/.vtcode/vtcode.toml",
+      "project": null,
+      "format": "toml",
+      "key": "mcp.providers",
+      "codec": "vtcode",
+      "layout": "list",
+      "identity_field": "name",
+      "transports": [
+        "stdio",
+        "http"
+      ],
+      "root_defaults": {
+        "mcp": {
+          "enabled": true
+        }
+      }
+    },
+    "skills": {
+      "target_id": "agents-user",
+      "global_dir": "~/.agents/skills",
+      "aliases": [],
+      "docs": "https://github.com/vinhnx/VTCode/blob/main/docs/skills/SKILL_AUTHORING_GUIDE.md",
+      "evidence": "official",
+      "verified_at": "2026-07-22",
+      "probes": [
+        {
+          "kind": "command",
+          "name": "vtcode"
+        },
+        {
+          "kind": "path",
+          "path": "~/.vtcode"
+        }
+      ]
+    }
+  }
+}

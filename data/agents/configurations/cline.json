@@ -1,0 +1,50 @@
+{
+  "id": "cline",
+  "name": "Cline",
+  "category": "plugin",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://docs.cline.bot/mcp/configuring-mcp-servers",
+  "evidence": "official",
+  "verified_at": "2026-07-14",
+  "note": "官方文档已核验；Arca 仅管理用户级全局配置。",
+  "launcher": {
+    "kind": "app",
+    "candidates": [
+      "Visual Studio Code"
+    ],
+    "host_name": "VS Code"
+  },
+  "capabilities": {
+    "mcp": {
+      "global": "~/.cline/data/settings/cline_mcp_settings.json",
+      "project": null,
+      "format": "json",
+      "key": "mcpServers",
+      "codec": "cline",
+      "layout": "map",
+      "transports": [
+        "stdio",
+        "http"
+      ]
+    },
+    "skills": {
+      "target_id": "cline-user",
+      "global_dir": "~/.cline/skills",
+      "aliases": [],
+      "docs": "https://docs.cline.bot/customization/skills",
+      "evidence": "official",
+      "verified_at": "2026-07-21",
+      "probes": [
+        {
+          "kind": "command",
+          "name": "cline"
+        },
+        {
+          "kind": "path",
+          "path": "~/.cline"
+        }
+      ]
+    }
+  }
+}

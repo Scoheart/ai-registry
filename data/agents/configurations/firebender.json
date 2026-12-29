@@ -1,0 +1,70 @@
+{
+  "id": "firebender",
+  "name": "Firebender",
+  "category": "desktop",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://docs.firebender.com/context/mcp/overview",
+  "evidence": "official",
+  "verified_at": "2026-07-14",
+  "note": "官方文档已核验；Arca 仅管理用户级全局配置。",
+  "launcher": {
+    "kind": "app",
+    "candidates": [
+      "Firebender"
+    ]
+  },
+  "capabilities": {
+    "mcp": {
+      "global": "~/.firebender/firebender.json",
+      "project": null,
+      "format": "json",
+      "key": "mcpServers",
+      "codec": "explicit_type",
+      "layout": "map",
+      "transports": [
+        "stdio",
+        "http"
+      ]
+    },
+    "skills": {
+      "target_id": "firebender-user",
+      "global_dir": "~/.firebender/skills",
+      "aliases": [
+        {
+          "target_id": "goose-user",
+          "global_dir": "~/.goose/skills"
+        },
+        {
+          "target_id": "claude-user",
+          "global_dir": "~/.claude/skills"
+        },
+        {
+          "target_id": "codex-compat-user",
+          "global_dir": "~/.codex/skills"
+        },
+        {
+          "target_id": "cursor-user",
+          "global_dir": "~/.cursor/skills"
+        },
+        {
+          "target_id": "agents-user",
+          "global_dir": "~/.agents/skills"
+        }
+      ],
+      "docs": "https://docs.firebender.com/multi-agent/skills",
+      "evidence": "official",
+      "verified_at": "2026-07-21",
+      "probes": [
+        {
+          "kind": "path",
+          "path": "/Applications/Firebender.app"
+        },
+        {
+          "kind": "path",
+          "path": "~/.firebender"
+        }
+      ]
+    }
+  }
+}

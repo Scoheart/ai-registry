@@ -1,0 +1,49 @@
+{
+  "id": "trae-ide",
+  "name": "Trae",
+  "category": "ide",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://docs.trae.ai/ide/skills",
+  "evidence": "official",
+  "verified_at": "2026-10-28",
+  "note": "管理官方用户级 Skills；Plugins 只读展示随包扩展与已核验原生提供器声明。项目 MCP、项目 Skills 与 Models 不在写入范围。",
+  "launcher": {
+    "kind": "app",
+    "candidates": [
+      "Trae"
+    ],
+    "bundle_ids": [
+      "com.trae.app"
+    ]
+  },
+  "capabilities": {
+    "mcp": {
+      "global": null,
+      "project": null,
+      "format": "unknown",
+      "key": "",
+      "codec": "standard",
+      "layout": "map",
+      "transports": []
+    },
+    "skills": {
+      "target_id": "trae-user",
+      "global_dir": "~/.trae/skills",
+      "aliases": [],
+      "docs": "https://docs.trae.ai/ide/skills",
+      "evidence": "official",
+      "verified_at": "2026-07-22",
+      "probes": [
+        {
+          "kind": "path",
+          "path": "/Applications/Trae.app"
+        },
+        {
+          "kind": "path",
+          "path": "~/.trae"
+        }
+      ]
+    }
+  }
+}

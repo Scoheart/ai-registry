@@ -1,0 +1,38 @@
+{
+  "id": "continue-cli",
+  "name": "Continue CLI",
+  "category": "cli",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://docs.continue.dev/cli/configuration",
+  "evidence": "official",
+  "verified_at": "2026-09-07",
+  "note": "cn 与 Continue IDE 共用 ~/.continue/config.yaml；Arca 管理默认用户级配置，使用 --config 时需显式调整目标路径。",
+  "launcher": {
+    "kind": "cli",
+    "candidates": [
+      "cn"
+    ],
+    "args": []
+  },
+  "capabilities": {
+    "mcp": {
+      "global": "~/.continue/config.yaml",
+      "project": null,
+      "format": "yaml",
+      "key": "mcpServers",
+      "codec": "continue",
+      "layout": "list",
+      "identity_field": "name",
+      "transports": [
+        "stdio",
+        "http"
+      ],
+      "root_defaults": {
+        "name": "Local Config",
+        "schema": "v1",
+        "version": "0.0.1"
+      }
+    }
+  }
+}

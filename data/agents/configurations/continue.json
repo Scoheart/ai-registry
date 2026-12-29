@@ -1,0 +1,38 @@
+{
+  "id": "continue",
+  "name": "Continue",
+  "category": "plugin",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://docs.continue.dev/customize/deep-dives/mcp",
+  "evidence": "official",
+  "verified_at": "2026-07-14",
+  "note": "使用 config.yaml 的 mcpServers 列表；新文件会补齐 Continue 必需的根元数据。",
+  "launcher": {
+    "kind": "app",
+    "candidates": [
+      "Visual Studio Code"
+    ],
+    "host_name": "VS Code"
+  },
+  "capabilities": {
+    "mcp": {
+      "global": "~/.continue/config.yaml",
+      "project": null,
+      "format": "yaml",
+      "key": "mcpServers",
+      "codec": "continue",
+      "layout": "list",
+      "identity_field": "name",
+      "transports": [
+        "stdio",
+        "http"
+      ],
+      "root_defaults": {
+        "name": "Local Config",
+        "schema": "v1",
+        "version": "0.0.1"
+      }
+    }
+  }
+}

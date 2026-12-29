@@ -1,0 +1,55 @@
+{
+  "id": "factory-droid",
+  "name": "Factory Droid",
+  "category": "cli",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://docs.factory.ai/cli/configuration/mcp",
+  "evidence": "official",
+  "verified_at": "2026-07-14",
+  "note": "官方文档已核验；Arca 仅管理用户级全局配置。",
+  "launcher": {
+    "kind": "cli",
+    "candidates": [
+      "droid"
+    ],
+    "args": []
+  },
+  "capabilities": {
+    "mcp": {
+      "global": "~/.factory/mcp.json",
+      "project": null,
+      "format": "json",
+      "key": "mcpServers",
+      "codec": "explicit_type",
+      "layout": "map",
+      "transports": [
+        "stdio",
+        "http"
+      ]
+    },
+    "models": {
+      "paths": [
+        "~/.factory/settings.json"
+      ]
+    },
+    "skills": {
+      "target_id": "factory-user",
+      "global_dir": "~/.factory/skills",
+      "aliases": [],
+      "docs": "https://docs.factory.ai/cli/configuration/skills",
+      "evidence": "official",
+      "verified_at": "2026-07-21",
+      "probes": [
+        {
+          "kind": "command",
+          "name": "droid"
+        },
+        {
+          "kind": "path",
+          "path": "~/.factory"
+        }
+      ]
+    }
+  }
+}

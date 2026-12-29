@@ -1,0 +1,38 @@
+{
+  "id": "qoderwake",
+  "name": "QoderWake",
+  "category": "desktop",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://docs.qoder.com/",
+  "evidence": "official",
+  "verified_at": "2026-10-28",
+  "note": "只读展示独立 QoderWake 随包原生插件、MCP 声明、Agent Loop、事件源、Skills、CLI 及 ~/.qoderwake/plugins/registry.json 的全局登记。随包 CLI 的默认 Skills 在 Wake 会话中被禁用；启用、账户、权限、初始化及连接状态由原生程序管理。",
+  "probes": [
+    {
+      "kind": "path",
+      "path": "/Applications/QoderWake.app"
+    },
+    {
+      "kind": "path",
+      "path": "~/Applications/QoderWake.app"
+    }
+  ],
+  "launcher": {
+    "kind": "app",
+    "candidates": [
+      "QoderWake"
+    ]
+  },
+  "capabilities": {
+    "mcp": {
+      "global": null,
+      "project": null,
+      "format": "unknown",
+      "key": "",
+      "codec": "standard",
+      "layout": "map",
+      "transports": []
+    }
+  }
+}

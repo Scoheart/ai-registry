@@ -1,0 +1,30 @@
+{
+  "id": "boltai",
+  "name": "BoltAI",
+  "category": "desktop",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://docs.boltai.com/docs/plugins/mcp-servers",
+  "evidence": "official",
+  "verified_at": "2026-07-14",
+  "note": "官方文件配置仅原生支持 stdio；远程 MCP 需由 BoltAI 通过 mcp-remote 间接连接。",
+  "launcher": {
+    "kind": "app",
+    "candidates": [
+      "BoltAI"
+    ]
+  },
+  "capabilities": {
+    "mcp": {
+      "global": "~/.boltai/mcp.json",
+      "project": null,
+      "format": "json",
+      "key": "mcpServers",
+      "codec": "stdio_only",
+      "layout": "map",
+      "transports": [
+        "stdio"
+      ]
+    }
+  }
+}

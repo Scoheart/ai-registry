@@ -1,0 +1,55 @@
+{
+  "id": "workbuddy-cn",
+  "name": "WorkBuddy",
+  "category": "desktop",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://www.workbuddy.cn/docs/workbuddy/Overview",
+  "evidence": "official-source",
+  "verified_at": "2026-09-27",
+  "note": "WorkBuddy 中国版，独立管理 ~/.workbuddy 下的 MCP 与 Skills，支持原生 MCP 暂停；Models 使用原生界面。",
+  "probes": [
+    {
+      "kind": "path",
+      "path": "/Applications/WorkBuddy.app"
+    }
+  ],
+  "launcher": {
+    "kind": "app",
+    "candidates": [
+      "WorkBuddy"
+    ]
+  },
+  "capabilities": {
+    "mcp": {
+      "global": "~/.workbuddy/mcp.json",
+      "project": null,
+      "format": "json",
+      "key": "mcpServers",
+      "codec": "workbuddy",
+      "layout": "map",
+      "transports": [
+        "stdio",
+        "http"
+      ]
+    },
+    "skills": {
+      "target_id": "workbuddy-cn-user",
+      "global_dir": "~/.workbuddy/skills",
+      "aliases": [],
+      "docs": "https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Skills-Market",
+      "evidence": "official-source",
+      "verified_at": "2026-09-27",
+      "probes": [
+        {
+          "kind": "path",
+          "path": "/Applications/WorkBuddy.app"
+        },
+        {
+          "kind": "path",
+          "path": "~/.workbuddy"
+        }
+      ]
+    }
+  }
+}

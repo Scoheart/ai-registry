@@ -1,0 +1,55 @@
+{
+  "id": "gemini",
+  "name": "Gemini CLI",
+  "category": "cli",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://geminicli.com/docs/tools/mcp-server/",
+  "evidence": "official",
+  "verified_at": "2026-07-14",
+  "note": "官方文档已核验；Arca 仅管理用户级全局配置。",
+  "launcher": {
+    "kind": "cli",
+    "candidates": [
+      "gemini"
+    ],
+    "args": []
+  },
+  "capabilities": {
+    "mcp": {
+      "global": "~/.gemini/settings.json",
+      "project": ".gemini/settings.json",
+      "format": "json",
+      "key": "mcpServers",
+      "codec": "gemini",
+      "layout": "map",
+      "transports": [
+        "stdio",
+        "http"
+      ]
+    },
+    "skills": {
+      "target_id": "gemini-user",
+      "global_dir": "~/.gemini/skills",
+      "aliases": [
+        {
+          "target_id": "agents-user",
+          "global_dir": "~/.agents/skills"
+        }
+      ],
+      "docs": "https://geminicli.com/docs/cli/using-agent-skills/",
+      "evidence": "official",
+      "verified_at": "2026-07-16",
+      "probes": [
+        {
+          "kind": "command",
+          "name": "gemini"
+        },
+        {
+          "kind": "path",
+          "path": "~/.gemini"
+        }
+      ]
+    }
+  }
+}

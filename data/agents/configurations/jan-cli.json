@@ -1,0 +1,46 @@
+{
+  "id": "jan-cli",
+  "name": "Jan Agent",
+  "category": "cli",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://github.com/janhq/jan/blob/14a720628f9592c8e60f7e081ef733076db8a6a9/src-tauri/src/core/mcp/commands.rs",
+  "evidence": "official-source",
+  "verified_at": "2026-10-04",
+  "note": "当前 Jan Desktop 与 Jan Agent 共用 MCP store。这里使用官方 macOS 默认数据目录；若已在 Jan 中移动 data folder，请在 Arca 配置入口设置实际 MCP 路径。Jan Agent 为 preview，模型凭据不写入。",
+  "launcher": {
+    "kind": "cli",
+    "candidates": [
+      "jan"
+    ],
+    "args": []
+  },
+  "capabilities": {
+    "mcp": {
+      "project": null,
+      "format": "json",
+      "key": "mcpServers",
+      "codec": "jan",
+      "layout": "map",
+      "transports": [
+        "stdio",
+        "http"
+      ],
+      "global": "~/Library/Application Support/Jan/data/mcp_config.json"
+    },
+    "skills": {
+      "target_id": "jan-user",
+      "global_dir": "~/.jan/skills",
+      "aliases": [],
+      "docs": "https://github.com/janhq/jan/blob/14a720628f9592c8e60f7e081ef733076db8a6a9/src-tauri/src/core/agent/skills.rs",
+      "evidence": "official-source",
+      "verified_at": "2026-10-04",
+      "probes": [
+        {
+          "kind": "command",
+          "name": "jan"
+        }
+      ]
+    }
+  }
+}

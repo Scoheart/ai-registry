@@ -1,0 +1,31 @@
+{
+  "id": "trae-cli",
+  "name": "TRAE CLI",
+  "category": "cli",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://docs.trae.cn/cli_config-file",
+  "evidence": "official",
+  "verified_at": "2026-09-07",
+  "note": "仅适用于 TRAE CLI 2.0 的默认 TOML 配置与官方已确认的 stdio MCP；命名 profile、旧版 YAML、远程 MCP 和 Skills 不在此写入范围。",
+  "launcher": {
+    "kind": "cli",
+    "candidates": [
+      "traecli"
+    ],
+    "args": []
+  },
+  "capabilities": {
+    "mcp": {
+      "global": "~/.trae/traecli.toml",
+      "project": null,
+      "format": "toml",
+      "key": "mcp_servers",
+      "codec": "stdio_only",
+      "layout": "map",
+      "transports": [
+        "stdio"
+      ]
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "kiro",
+  "name": "Kiro",
+  "category": "ide",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://kiro.dev/docs/mcp/configuration/",
+  "evidence": "official",
+  "verified_at": "2026-07-14",
+  "note": "官方文档已核验；Arca 仅管理用户级全局配置。",
+  "launcher": {
+    "kind": "app",
+    "candidates": [
+      "Kiro"
+    ]
+  },
+  "capabilities": {
+    "mcp": {
+      "global": "~/.kiro/settings/mcp.json",
+      "project": ".kiro/settings/mcp.json",
+      "format": "json",
+      "key": "mcpServers",
+      "codec": "url_inferred",
+      "layout": "map",
+      "transports": [
+        "stdio",
+        "http"
+      ]
+    },
+    "skills": {
+      "target_id": "kiro-user",
+      "global_dir": "~/.kiro/skills",
+      "aliases": [],
+      "docs": "https://kiro.dev/docs/skills/",
+      "evidence": "official",
+      "verified_at": "2026-07-21",
+      "probes": [
+        {
+          "kind": "command",
+          "name": "kiro-cli"
+        },
+        {
+          "kind": "path",
+          "path": "/Applications/Kiro.app"
+        },
+        {
+          "kind": "path",
+          "path": "~/.kiro"
+        }
+      ]
+    }
+  }
+}

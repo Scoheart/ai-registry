@@ -1,0 +1,71 @@
+{
+  "id": "junie-cli",
+  "name": "Junie CLI",
+  "category": "cli",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://junie.jetbrains.com/docs/junie-cli-mcp-configuration.html",
+  "evidence": "official-source",
+  "verified_at": "2026-10-30",
+  "note": "Junie CLI 3893.6 原生 MCP：URL 优先于 command，enabled 控制暂停；HTTP 自动协商并可回退 SSE。Arca 保留 OAuth 与未知策略，不写不支持的 cwd 或项目配置。",
+  "launcher": {
+    "kind": "cli",
+    "candidates": [
+      "junie"
+    ],
+    "args": []
+  },
+  "capabilities": {
+    "mcp": {
+      "project": null,
+      "format": "json",
+      "key": "mcpServers",
+      "codec": "junie_cli",
+      "layout": "map",
+      "transports": [
+        "stdio",
+        "http"
+      ],
+      "global": "~/.junie/mcp/mcp.json"
+    },
+    "skills": {
+      "target_id": "junie-user",
+      "global_dir": "~/.junie/skills",
+      "aliases": [
+        {
+          "target_id": "agents-user",
+          "global_dir": "~/.agents/skills"
+        }
+      ],
+      "docs": "https://junie.jetbrains.com/docs/agent-skills.html",
+      "evidence": "official-source",
+      "verified_at": "2026-10-30",
+      "probes": [
+        {
+          "kind": "command",
+          "name": "junie"
+        }
+      ]
+    },
+    "startup_agents": {
+      "target_id": "junie-agents-user",
+      "cli_flag": "--agent-mode=",
+      "global_dir": "~/.junie/agents",
+      "file_format": "claude-markdown",
+      "builtins": [
+        {
+          "id": "classic",
+          "name": "Classic",
+          "description": "Junie 经典命令行交互模式",
+          "is_default": true
+        },
+        {
+          "id": "chat",
+          "name": "Chat",
+          "description": "Junie 连续对话模式",
+          "is_default": false
+        }
+      ]
+    }
+  }
+}

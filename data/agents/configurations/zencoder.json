@@ -1,0 +1,42 @@
+{
+  "id": "zencoder",
+  "name": "Zenflow",
+  "category": "desktop",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://docs.zencoder.ai/features/skills",
+  "evidence": "official",
+  "verified_at": "2026-07-22",
+  "note": "Arca 当前只管理官方用户级 ~/.agents/skills；VS Code 项目 MCP、JetBrains MCP 与 Models 不在本适配器写入范围。",
+  "launcher": {
+    "kind": "app",
+    "candidates": [
+      "Zenflow"
+    ]
+  },
+  "capabilities": {
+    "mcp": {
+      "global": null,
+      "project": null,
+      "format": "unknown",
+      "key": "",
+      "codec": "standard",
+      "layout": "map",
+      "transports": []
+    },
+    "skills": {
+      "target_id": "agents-user",
+      "global_dir": "~/.agents/skills",
+      "aliases": [],
+      "docs": "https://docs.zencoder.ai/features/skills",
+      "evidence": "official",
+      "verified_at": "2026-07-22",
+      "probes": [
+        {
+          "kind": "path",
+          "path": "/Applications/Zenflow.app"
+        }
+      ]
+    }
+  }
+}

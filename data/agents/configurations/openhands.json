@@ -1,0 +1,50 @@
+{
+  "id": "openhands",
+  "name": "OpenHands CLI",
+  "category": "cli",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://docs.openhands.dev/openhands/usage/cli/mcp-servers",
+  "evidence": "official",
+  "verified_at": "2026-07-14",
+  "note": "远程连接使用显式 type；Arca 仅管理用户级全局配置。",
+  "launcher": {
+    "kind": "cli",
+    "candidates": [
+      "openhands"
+    ],
+    "args": []
+  },
+  "capabilities": {
+    "mcp": {
+      "global": "~/.openhands/mcp.json",
+      "project": null,
+      "format": "json",
+      "key": "mcpServers",
+      "codec": "explicit_type",
+      "layout": "map",
+      "transports": [
+        "stdio",
+        "http"
+      ]
+    },
+    "skills": {
+      "target_id": "openhands-user",
+      "global_dir": "~/.openhands/skills",
+      "aliases": [],
+      "docs": "https://docs.openhands.dev/overview/skills/adding",
+      "evidence": "official",
+      "verified_at": "2026-07-21",
+      "probes": [
+        {
+          "kind": "command",
+          "name": "openhands"
+        },
+        {
+          "kind": "path",
+          "path": "~/.openhands"
+        }
+      ]
+    }
+  }
+}

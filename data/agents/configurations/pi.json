@@ -1,0 +1,61 @@
+{
+  "id": "pi",
+  "name": "Pi Coding Agent",
+  "category": "cli",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://pi.dev/docs/latest/mcp",
+  "evidence": "official",
+  "verified_at": "2026-09-30",
+  "note": "Pi 0.99.0 起原生支持 MCP；Arca 管理用户级 mcp.json，运行中的 Pi 会话需 /reload。旧版 Pi 仍需社区适配器；适配器若覆盖 /mcp 命令，也会覆盖新版原生 MCP。",
+  "launcher": {
+    "kind": "cli",
+    "candidates": [
+      "pi"
+    ],
+    "args": []
+  },
+  "capabilities": {
+    "mcp": {
+      "global": "~/.pi/agent/mcp.json",
+      "project": ".pi/mcp.json",
+      "format": "json",
+      "key": "mcpServers",
+      "codec": "pi",
+      "layout": "map",
+      "transports": [
+        "stdio",
+        "http"
+      ]
+    },
+    "models": {
+      "paths": [
+        "~/.pi/agent/models.json",
+        "~/.pi/agent/settings.json"
+      ]
+    },
+    "skills": {
+      "target_id": "pi-user",
+      "global_dir": "~/.pi/agent/skills",
+      "aliases": [
+        {
+          "target_id": "agents-user",
+          "global_dir": "~/.agents/skills"
+        }
+      ],
+      "docs": "https://github.com/earendil-works/pi/blob/main/packages/coding-agent/docs/skills.md",
+      "evidence": "official",
+      "verified_at": "2026-07-21",
+      "probes": [
+        {
+          "kind": "command",
+          "name": "pi"
+        },
+        {
+          "kind": "path",
+          "path": "~/.pi/agent"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "anythingllm",
+  "name": "AnythingLLM",
+  "category": "desktop",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://docs.anythingllm.com/mcp-compatibility/desktop",
+  "evidence": "official",
+  "verified_at": "2026-10-04",
+  "note": "官方 macOS Desktop storage 路径已核验；保留 anythingllm.autoStart、工具抑制及其他策略。修改后在 AnythingLLM Agent Skills 页刷新。其内置 Skills 不是 SKILL.md 目录，不提供目录分配。",
+  "launcher": {
+    "kind": "app",
+    "candidates": [
+      "AnythingLLM"
+    ]
+  },
+  "capabilities": {
+    "mcp": {
+      "project": null,
+      "format": "json",
+      "key": "mcpServers",
+      "codec": "anythingllm",
+      "layout": "map",
+      "transports": [
+        "stdio",
+        "http"
+      ],
+      "global": "~/Library/Application Support/anythingllm-desktop/storage/plugins/anythingllm_mcp_servers.json"
+    }
+  }
+}

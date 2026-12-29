@@ -1,0 +1,42 @@
+{
+  "id": "chatmcp",
+  "name": "ChatMCP",
+  "category": "desktop",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://github.com/daodao97/chatmcp",
+  "evidence": "official-source",
+  "verified_at": "2026-07-22",
+  "note": "管理 macOS app data；远程 URL 按 ChatMCP 契约写入 command。含 OAuth、token 或 client secret 的条目不会被扫描纳管；只要文件中存在此类条目，Arca 就拒绝更新、停用与备份整个文件，凭据继续由 ChatMCP 管理。",
+  "probes": [
+    {
+      "kind": "path",
+      "path": "/Applications/ChatMCP.app"
+    },
+    {
+      "kind": "path",
+      "path": "~/Library/Application Support/ChatMcp"
+    }
+  ],
+  "launcher": {
+    "kind": "app",
+    "candidates": [
+      "ChatMCP",
+      "chatmcp"
+    ]
+  },
+  "capabilities": {
+    "mcp": {
+      "global": "~/Library/Application Support/ChatMcp/mcp_server.json",
+      "project": null,
+      "format": "json",
+      "key": "mcpServers",
+      "codec": "chatmcp",
+      "layout": "map",
+      "transports": [
+        "stdio",
+        "http"
+      ]
+    }
+  }
+}

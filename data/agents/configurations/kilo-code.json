@@ -1,0 +1,96 @@
+{
+  "id": "kilo-code",
+  "name": "Kilo Code CLI",
+  "category": "cli",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://kilo.ai/docs/automate/mcp/using-in-kilo-code",
+  "evidence": "official-source",
+  "verified_at": "2026-10-30",
+  "note": "官方7.8.18 CLI的JS/TS SDK插件与应用内置资源已独立核验；用户MCP配置仍使用Kilo/OpenCode local/remote格式。插件观察只读，不调用初始化/迁移/依赖安装，不读取私有模块或Skill正文；当前实际加载与策略保持未知。",
+  "launcher": {
+    "kind": "cli",
+    "candidates": [
+      "kilo"
+    ],
+    "args": []
+  },
+  "capabilities": {
+    "mcp": {
+      "global": "~/.config/kilo/kilo.jsonc",
+      "project": null,
+      "format": "json",
+      "key": "mcp",
+      "codec": "opencode",
+      "layout": "map",
+      "transports": [
+        "stdio",
+        "http"
+      ]
+    },
+    "models": {
+      "paths": [
+        "~/.config/kilo/kilo.jsonc"
+      ]
+    },
+    "skills": {
+      "target_id": "kilo-user",
+      "global_dir": "~/.kilo/skills",
+      "aliases": [],
+      "docs": "https://kilo.ai/docs/customize/skills",
+      "evidence": "official",
+      "verified_at": "2026-07-21",
+      "probes": [
+        {
+          "kind": "command",
+          "name": "kilo"
+        },
+        {
+          "kind": "path",
+          "path": "~/.config/kilo"
+        }
+      ]
+    },
+    "startup_agents": {
+      "target_id": "kilo-agents-user",
+      "cli_flag": "--agent",
+      "config_file": "~/.config/kilo/kilo.jsonc",
+      "config_format": "jsonc",
+      "config_key": "default_agent",
+      "global_dir": "~/.config/kilo/agents",
+      "file_format": "opencode-markdown",
+      "builtins": [
+        {
+          "id": "code",
+          "name": "Code",
+          "description": "代码生成与工程实现主 Agent",
+          "is_default": true
+        },
+        {
+          "id": "ask",
+          "name": "Ask",
+          "description": "只读问答与代码解释",
+          "is_default": false
+        },
+        {
+          "id": "debug",
+          "name": "Debug",
+          "description": "排错与故障诊断",
+          "is_default": false
+        },
+        {
+          "id": "orchestrator",
+          "name": "Orchestrator",
+          "description": "多 Agent 任务编排与协同",
+          "is_default": false
+        },
+        {
+          "id": "plan",
+          "name": "Plan",
+          "description": "架构与任务规划",
+          "is_default": false
+        }
+      ]
+    }
+  }
+}

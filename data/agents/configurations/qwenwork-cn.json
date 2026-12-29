@@ -1,0 +1,63 @@
+{
+  "id": "qwenwork-cn",
+  "name": "QwenWorkCN",
+  "category": "desktop",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://qwenwork.cn/docs/features/connectors",
+  "evidence": "official-source",
+  "verified_at": "2026-10-30",
+  "note": "当前版本按登录身份隔离 MCP 与个人 Skills。已配置用户级 Skills 目录。",
+  "probes": [
+    {
+      "kind": "path",
+      "path": "/Applications/QwenWorkCN.app"
+    },
+    {
+      "kind": "path",
+      "path": "~/Applications/QwenWorkCN.app"
+    }
+  ],
+  "launcher": {
+    "kind": "app",
+    "candidates": [
+      "QwenWorkCN"
+    ],
+    "bundle_ids": [
+      "cn.qwenwork.desktop.mac"
+    ]
+  },
+  "capabilities": {
+    "mcp": {
+      "global": null,
+      "project": null,
+      "format": "unknown",
+      "key": "",
+      "codec": "standard",
+      "layout": "map",
+      "transports": []
+    },
+    "skills": {
+      "target_id": "qwenwork-cn-user",
+      "global_dir": "~/.qwenwork-cn/skills",
+      "aliases": [],
+      "docs": "https://qwenwork.cn/docs/features/skills",
+      "evidence": "official-source",
+      "verified_at": "2026-11-02",
+      "probes": [
+        {
+          "kind": "path",
+          "path": "/Applications/QwenWorkCN.app"
+        },
+        {
+          "kind": "path",
+          "path": "~/Applications/QwenWorkCN.app"
+        },
+        {
+          "kind": "path",
+          "path": "~/.qwenwork-cn"
+        }
+      ]
+    }
+  }
+}

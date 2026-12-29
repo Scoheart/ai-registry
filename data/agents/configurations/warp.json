@@ -1,0 +1,86 @@
+{
+  "id": "warp",
+  "name": "Warp",
+  "category": "desktop",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://docs.warp.dev/knowledge-and-collaboration/mcp",
+  "evidence": "official",
+  "verified_at": "2026-07-14",
+  "note": "官方文档已核验；Arca 仅管理用户级全局配置。",
+  "launcher": {
+    "kind": "app",
+    "candidates": [
+      "Warp"
+    ]
+  },
+  "capabilities": {
+    "mcp": {
+      "global": "~/.warp/.mcp.json",
+      "project": ".warp/.mcp.json",
+      "format": "json",
+      "key": "mcpServers",
+      "codec": "warp",
+      "layout": "map",
+      "transports": [
+        "stdio",
+        "http"
+      ]
+    },
+    "skills": {
+      "target_id": "agents-user",
+      "global_dir": "~/.agents/skills",
+      "aliases": [
+        {
+          "target_id": "warp-user",
+          "global_dir": "~/.warp/skills"
+        },
+        {
+          "target_id": "claude-user",
+          "global_dir": "~/.claude/skills"
+        },
+        {
+          "target_id": "codex-compat-user",
+          "global_dir": "~/.codex/skills"
+        },
+        {
+          "target_id": "cursor-user",
+          "global_dir": "~/.cursor/skills"
+        },
+        {
+          "target_id": "gemini-user",
+          "global_dir": "~/.gemini/skills"
+        },
+        {
+          "target_id": "copilot-user",
+          "global_dir": "~/.copilot/skills"
+        },
+        {
+          "target_id": "factory-user",
+          "global_dir": "~/.factory/skills"
+        },
+        {
+          "target_id": "github-user",
+          "global_dir": "~/.github/skills"
+        },
+        {
+          "target_id": "opencode-compat-user",
+          "global_dir": "~/.opencode/skills"
+        }
+      ],
+      "docs": "https://docs.warp.dev/agent-platform/capabilities/skills",
+      "evidence": "official",
+      "verified_at": "2026-07-21",
+      "probes": [
+        {
+          "kind": "path",
+          "path": "/Applications/Warp.app"
+        },
+        {
+          "kind": "path",
+          "path": "~/.warp"
+        }
+      ]
+    }
+  }
+}

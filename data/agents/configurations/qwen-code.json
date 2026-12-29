@@ -1,0 +1,55 @@
+{
+  "id": "qwen-code",
+  "name": "Qwen Code",
+  "category": "cli",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://qwenlm.github.io/qwen-code-docs/en/users/features/mcp/",
+  "evidence": "official",
+  "verified_at": "2026-07-14",
+  "note": "官方文档已核验；配置结构与 Gemini CLI 的 httpUrl/url 语义一致。",
+  "launcher": {
+    "kind": "cli",
+    "candidates": [
+      "qwen"
+    ],
+    "args": []
+  },
+  "capabilities": {
+    "mcp": {
+      "global": "~/.qwen/settings.json",
+      "project": null,
+      "format": "json",
+      "key": "mcpServers",
+      "codec": "gemini",
+      "layout": "map",
+      "transports": [
+        "stdio",
+        "http"
+      ]
+    },
+    "models": {
+      "paths": [
+        "~/.qwen/settings.json"
+      ]
+    },
+    "skills": {
+      "target_id": "qwen-user",
+      "global_dir": "~/.qwen/skills",
+      "aliases": [],
+      "docs": "https://qwenlm.github.io/qwen-code-docs/en/users/features/skills/",
+      "evidence": "official",
+      "verified_at": "2026-07-21",
+      "probes": [
+        {
+          "kind": "command",
+          "name": "qwen"
+        },
+        {
+          "kind": "path",
+          "path": "~/.qwen"
+        }
+      ]
+    }
+  }
+}

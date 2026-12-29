@@ -1,0 +1,55 @@
+{
+  "id": "hermes",
+  "name": "Hermes Agent",
+  "category": "cli",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://github.com/NousResearch/hermes-agent/blob/main/website/docs/user-guide/features/mcp.md",
+  "evidence": "official",
+  "verified_at": "2026-07-14",
+  "note": "Streamable HTTP 使用 url，旧 SSE 另写 transport=sse；Arca 仅管理用户级全局配置。",
+  "launcher": {
+    "kind": "cli",
+    "candidates": [
+      "hermes"
+    ],
+    "args": []
+  },
+  "capabilities": {
+    "mcp": {
+      "global": "~/.hermes/config.yaml",
+      "project": null,
+      "format": "yaml",
+      "key": "mcp_servers",
+      "codec": "url_transport",
+      "layout": "map",
+      "transports": [
+        "stdio",
+        "http"
+      ]
+    },
+    "models": {
+      "paths": [
+        "~/.hermes/config.yaml"
+      ]
+    },
+    "skills": {
+      "target_id": "hermes-user",
+      "global_dir": "~/.hermes/skills",
+      "aliases": [],
+      "docs": "https://github.com/NousResearch/hermes-agent/blob/main/website/docs/user-guide/features/skills.md",
+      "evidence": "official",
+      "verified_at": "2026-07-21",
+      "probes": [
+        {
+          "kind": "command",
+          "name": "hermes"
+        },
+        {
+          "kind": "path",
+          "path": "~/.hermes"
+        }
+      ]
+    }
+  }
+}

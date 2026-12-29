@@ -1,0 +1,29 @@
+{
+  "id": "freebuff",
+  "name": "Freebuff",
+  "category": "cli",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://freebuff.com/",
+  "evidence": "official",
+  "verified_at": "2026-09-19",
+  "note": "官方 CLI 通过 Freebuff 自己的登录/会话与模型管理；未确认供 Arca 写入的稳定用户级配置契约，Arca 仅展示并提供启动入口，不代理其后端或模型接口。",
+  "launcher": {
+    "kind": "cli",
+    "candidates": [
+      "freebuff"
+    ],
+    "args": []
+  },
+  "capabilities": {
+    "mcp": {
+      "global": null,
+      "project": null,
+      "format": "unknown",
+      "key": "",
+      "codec": "standard",
+      "layout": "map",
+      "transports": []
+    }
+  }
+}

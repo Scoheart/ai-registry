@@ -1,0 +1,63 @@
+{
+  "id": "goose",
+  "name": "Goose",
+  "category": "cli",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://goose-docs.ai/docs/guides/config-files/",
+  "evidence": "official-source",
+  "verified_at": "2026-07-14",
+  "note": "路径与字段由 Goose 当前源码核验；远程扩展使用 Streamable HTTP，不写旧 SSE。",
+  "launcher": {
+    "kind": "cli",
+    "candidates": [
+      "goose"
+    ],
+    "args": [
+      "session"
+    ]
+  },
+  "capabilities": {
+    "mcp": {
+      "global": "~/Library/Application Support/Block/goose/config/config.yaml",
+      "project": null,
+      "format": "yaml",
+      "key": "extensions",
+      "codec": "goose",
+      "layout": "map",
+      "identity_field": "name",
+      "transports": [
+        "stdio",
+        "http"
+      ]
+    },
+    "models": {
+      "paths": [
+        "~/Library/Application Support/Block/goose/config/config.yaml"
+      ]
+    },
+    "skills": {
+      "target_id": "agents-user",
+      "global_dir": "~/.agents/skills",
+      "aliases": [
+        {
+          "target_id": "claude-user",
+          "global_dir": "~/.claude/skills"
+        }
+      ],
+      "docs": "https://goose-docs.ai/docs/guides/context-engineering/using-skills/",
+      "evidence": "official",
+      "verified_at": "2026-07-21",
+      "probes": [
+        {
+          "kind": "command",
+          "name": "goose"
+        },
+        {
+          "kind": "path",
+          "path": "~/Library/Application Support/Block/goose"
+        }
+      ]
+    }
+  }
+}

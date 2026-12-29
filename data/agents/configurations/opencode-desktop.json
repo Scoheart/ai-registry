@@ -1,0 +1,92 @@
+{
+  "id": "opencode-desktop",
+  "name": "OpenCode",
+  "category": "desktop",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://opencode.ai/docs/mcp-servers/",
+  "evidence": "official",
+  "verified_at": "2026-09-26",
+  "note": "官方 Desktop v1.18.32 发布源码已核验；本地服务与 CLI 共用全局 MCP、Models 和 Skills。远程服务不由本机 Arca 管理。",
+  "launcher": {
+    "kind": "app",
+    "candidates": [
+      "OpenCode"
+    ],
+    "bundle_ids": [
+      "ai.opencode.desktop"
+    ]
+  },
+  "capabilities": {
+    "mcp": {
+      "global": "~/.config/opencode/opencode.json",
+      "project": null,
+      "format": "json",
+      "key": "mcp",
+      "codec": "opencode",
+      "layout": "map",
+      "transports": [
+        "stdio",
+        "http"
+      ]
+    },
+    "models": {
+      "paths": [
+        "~/.config/opencode/opencode.json"
+      ]
+    },
+    "skills": {
+      "target_id": "opencode-user",
+      "global_dir": "~/.config/opencode/skills",
+      "aliases": [
+        {
+          "target_id": "claude-user",
+          "global_dir": "~/.claude/skills"
+        },
+        {
+          "target_id": "agents-user",
+          "global_dir": "~/.agents/skills"
+        }
+      ],
+      "docs": "https://opencode.ai/docs/skills/",
+      "evidence": "official",
+      "verified_at": "2026-09-26",
+      "probes": [
+        {
+          "kind": "path",
+          "path": "/Applications/OpenCode.app"
+        },
+        {
+          "kind": "path",
+          "path": "~/Applications/OpenCode.app"
+        }
+      ]
+    },
+    "startup_agents": {
+      "target_id": "opencode-agents-user",
+      "cli_flag": "--agent",
+      "config_file": "~/.config/opencode/opencode.json",
+      "config_format": "json",
+      "config_key": "default_agent",
+      "global_dir": "~/.config/opencode/agents",
+      "file_format": "opencode-markdown",
+      "builtins": [
+        {
+          "id": "build",
+          "name": "Build",
+          "description": "默认主 Agent，开启全部文件编辑与命令执行工具",
+          "is_default": true
+        },
+        {
+          "id": "plan",
+          "name": "Plan",
+          "description": "规划与分析专用主 Agent，默认限制直接文件修改",
+          "is_default": false
+        }
+      ]
+    },
+    "plugins": {
+      "host": "opencode"
+    }
+  }
+}

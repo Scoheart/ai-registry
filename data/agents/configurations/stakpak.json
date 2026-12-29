@@ -1,0 +1,50 @@
+{
+  "id": "stakpak",
+  "name": "Stakpak",
+  "category": "cli",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://github.com/stakpak/agent#mcp-proxy-server",
+  "evidence": "official-source",
+  "verified_at": "2026-07-22",
+  "note": "Arca 只管理最低优先级的用户级 ~/.stakpak/mcp.toml；项目根 mcp.toml/mcp.json 与 .stakpak/mcp.toml/mcp.json 会优先覆盖。检测到更高优先级配置时请先确认实际生效层。",
+  "launcher": {
+    "kind": "cli",
+    "candidates": [
+      "stakpak"
+    ],
+    "args": []
+  },
+  "capabilities": {
+    "mcp": {
+      "global": "~/.stakpak/mcp.toml",
+      "project": null,
+      "format": "toml",
+      "key": "mcpServers",
+      "codec": "standard",
+      "layout": "map",
+      "transports": [
+        "stdio",
+        "http"
+      ]
+    },
+    "skills": {
+      "target_id": "stakpak-user",
+      "global_dir": "~/.stakpak/skills",
+      "aliases": [],
+      "docs": "https://github.com/stakpak/agent/blob/760cd2b5984d29c2d513bb15ca33e995fae45f17/libs/api/src/local/skills/mod.rs",
+      "evidence": "official",
+      "verified_at": "2026-07-22",
+      "probes": [
+        {
+          "kind": "command",
+          "name": "stakpak"
+        },
+        {
+          "kind": "path",
+          "path": "~/.stakpak"
+        }
+      ]
+    }
+  }
+}

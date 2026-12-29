@@ -1,0 +1,80 @@
+{
+  "id": "kimi-code",
+  "name": "Kimi Code CLI",
+  "category": "cli",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://www.kimi.com/code/docs/en/kimi-code-cli/customization/mcp.html",
+  "evidence": "official",
+  "verified_at": "2026-09-17",
+  "note": "与 Kimi Code Desktop 共用 ~/.kimi-code/mcp.json；HTTP 不写 transport，旧 SSE 才写 transport=sse。自定义 KIMI_CODE_HOME 时请同步 Arca 的 MCP 与 Skills 路径。",
+  "launcher": {
+    "kind": "cli",
+    "candidates": [
+      "kimi"
+    ],
+    "args": []
+  },
+  "capabilities": {
+    "mcp": {
+      "global": "~/.kimi-code/mcp.json",
+      "project": null,
+      "format": "json",
+      "key": "mcpServers",
+      "codec": "kimi",
+      "layout": "map",
+      "transports": [
+        "stdio",
+        "http"
+      ]
+    },
+    "models": {
+      "paths": [
+        "~/.kimi-code/config.toml"
+      ]
+    },
+    "skills": {
+      "target_id": "kimi-code-user",
+      "global_dir": "~/.kimi-code/skills",
+      "aliases": [
+        {
+          "target_id": "agents-user",
+          "global_dir": "~/.agents/skills"
+        }
+      ],
+      "docs": "https://www.kimi.com/code/docs/en/kimi-code-cli/customization/skills.html",
+      "evidence": "official",
+      "verified_at": "2026-09-17",
+      "probes": [
+        {
+          "kind": "command",
+          "name": "kimi"
+        },
+        {
+          "kind": "path",
+          "path": "~/.kimi-code"
+        }
+      ]
+    },
+    "startup_agents": {
+      "target_id": "kimi-agents-user",
+      "cli_flag": "--agent",
+      "global_dir": "~/.kimi-code/agents",
+      "file_format": "claude-markdown",
+      "builtins": [
+        {
+          "id": "default",
+          "name": "Default",
+          "description": "Kimi Code 默认编程助手",
+          "is_default": true
+        },
+        {
+          "id": "okabe",
+          "name": "Okabe",
+          "description": "深度推理与推演模式",
+          "is_default": false
+        }
+      ]
+    }
+  }
+}

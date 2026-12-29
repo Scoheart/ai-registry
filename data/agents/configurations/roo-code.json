@@ -1,0 +1,55 @@
+{
+  "id": "roo-code",
+  "name": "Roo Code",
+  "category": "plugin",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://docs.roocode.com/features/mcp/using-mcp-in-roo",
+  "evidence": "official",
+  "verified_at": "2026-07-14",
+  "note": "官方文档已核验；Arca 仅管理用户级全局配置。",
+  "launcher": {
+    "kind": "app",
+    "candidates": [
+      "Visual Studio Code"
+    ],
+    "host_name": "VS Code"
+  },
+  "capabilities": {
+    "mcp": {
+      "global": "~/Library/Application Support/Code/User/globalStorage/rooveterinaryinc.roo-cline/settings/mcp_settings.json",
+      "project": ".roo/mcp.json",
+      "format": "json",
+      "key": "mcpServers",
+      "codec": "roo",
+      "layout": "map",
+      "transports": [
+        "stdio",
+        "http"
+      ]
+    },
+    "skills": {
+      "target_id": "roo-user",
+      "global_dir": "~/.roo/skills",
+      "aliases": [
+        {
+          "target_id": "agents-user",
+          "global_dir": "~/.agents/skills"
+        }
+      ],
+      "docs": "https://docs.roocode.com/features/skills",
+      "evidence": "official",
+      "verified_at": "2026-07-21",
+      "probes": [
+        {
+          "kind": "path",
+          "path": "~/.roo"
+        },
+        {
+          "kind": "path",
+          "path": "~/Library/Application Support/Code/User/globalStorage/rooveterinaryinc.roo-cline"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "vscode",
+  "name": "Visual Studio Code",
+  "category": "ide",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://code.visualstudio.com/docs/copilot/chat/mcp-servers",
+  "evidence": "official",
+  "verified_at": "2026-07-14",
+  "note": "官方文档已核验；Arca 仅管理用户级全局配置。",
+  "launcher": {
+    "kind": "app",
+    "candidates": [
+      "Visual Studio Code"
+    ]
+  },
+  "capabilities": {
+    "mcp": {
+      "global": "~/Library/Application Support/Code/User/mcp.json",
+      "project": ".vscode/mcp.json",
+      "format": "json",
+      "key": "servers",
+      "codec": "vscode",
+      "layout": "map",
+      "transports": [
+        "stdio",
+        "http"
+      ]
+    },
+    "skills": {
+      "target_id": "copilot-user",
+      "global_dir": "~/.copilot/skills",
+      "aliases": [
+        {
+          "target_id": "claude-user",
+          "global_dir": "~/.claude/skills"
+        },
+        {
+          "target_id": "agents-user",
+          "global_dir": "~/.agents/skills"
+        }
+      ],
+      "docs": "https://code.visualstudio.com/docs/agent-customization/agent-skills",
+      "evidence": "official",
+      "verified_at": "2026-07-21",
+      "probes": [
+        {
+          "kind": "command",
+          "name": "code"
+        },
+        {
+          "kind": "path",
+          "path": "/Applications/Visual Studio Code.app"
+        },
+        {
+          "kind": "path",
+          "path": "~/Library/Application Support/Code"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "jcode",
+  "name": "jcode",
+  "category": "cli",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://github.com/1jehuang/jcode/blob/77f4f9d50bb41ae849da9ffaab7ea25e7815e096/crates/jcode-base/src/mcp/protocol.rs",
+  "evidence": "official-source",
+  "verified_at": "2026-10-04",
+  "note": "官方源码的序列化键为 servers；当前仅运行 STDIO MCP，HTTP/SSE 被上游跳过。Arca 保留 shared、enabled、disabled 与 timeout_secs，不自动转换旧字段。",
+  "launcher": {
+    "kind": "cli",
+    "candidates": [
+      "jcode"
+    ],
+    "args": []
+  },
+  "capabilities": {
+    "mcp": {
+      "project": null,
+      "format": "json",
+      "key": "servers",
+      "codec": "jcode",
+      "layout": "map",
+      "transports": [
+        "stdio"
+      ],
+      "global": "~/.jcode/mcp.json"
+    },
+    "skills": {
+      "target_id": "jcode-user",
+      "global_dir": "~/.jcode/skills",
+      "aliases": [
+        {
+          "target_id": "agents-user",
+          "global_dir": "~/.agents/skills"
+        }
+      ],
+      "docs": "https://github.com/1jehuang/jcode/blob/77f4f9d50bb41ae849da9ffaab7ea25e7815e096/crates/jcode-base/src/skill.rs",
+      "evidence": "official-source",
+      "verified_at": "2026-10-04",
+      "probes": [
+        {
+          "kind": "command",
+          "name": "jcode"
+        }
+      ]
+    }
+  }
+}

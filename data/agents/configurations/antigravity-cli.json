@@ -1,0 +1,25 @@
+{
+  "id": "antigravity-cli",
+  "name": "Google Antigravity CLI",
+  "category": "cli",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://www.antigravity.google/docs/cli/mcp",
+  "evidence": "official",
+  "verified_at": "2026-09-07",
+  "note": "CLI 与 Antigravity IDE 共用用户级 MCP 文件；远程连接使用 serverUrl。CLI 的平铺 Markdown Skills 尚不适用于 Arca 的 SKILL.md 目录分配。",
+  "capabilities": {
+    "mcp": {
+      "global": "~/.gemini/config/mcp_config.json",
+      "project": null,
+      "format": "json",
+      "key": "mcpServers",
+      "codec": "server_url",
+      "layout": "map",
+      "transports": [
+        "stdio",
+        "http"
+      ]
+    }
+  }
+}

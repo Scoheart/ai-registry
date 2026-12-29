@@ -1,0 +1,68 @@
+{
+  "id": "crush",
+  "name": "Crush",
+  "category": "cli",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://github.com/charmbracelet/crush#model-context-protocol-mcp",
+  "evidence": "official",
+  "verified_at": "2026-07-14",
+  "note": "官方仓库已核验；Arca 仅管理用户级全局配置。",
+  "launcher": {
+    "kind": "cli",
+    "candidates": [
+      "crush"
+    ],
+    "args": []
+  },
+  "capabilities": {
+    "mcp": {
+      "global": "~/.config/crush/crush.json",
+      "project": null,
+      "format": "json",
+      "key": "mcp",
+      "codec": "explicit_type",
+      "layout": "map",
+      "transports": [
+        "stdio",
+        "http"
+      ]
+    },
+    "models": {
+      "paths": [
+        "~/.config/crush/crush.json"
+      ]
+    },
+    "skills": {
+      "target_id": "crush-user",
+      "global_dir": "~/.config/crush/skills",
+      "aliases": [
+        {
+          "target_id": "config-agents-user",
+          "global_dir": "~/.config/agents/skills"
+        },
+        {
+          "target_id": "agents-user",
+          "global_dir": "~/.agents/skills"
+        },
+        {
+          "target_id": "claude-user",
+          "global_dir": "~/.claude/skills"
+        }
+      ],
+      "docs": "https://github.com/charmbracelet/crush#skills",
+      "evidence": "official",
+      "verified_at": "2026-07-21",
+      "probes": [
+        {
+          "kind": "command",
+          "name": "crush"
+        },
+        {
+          "kind": "path",
+          "path": "~/.config/crush"
+        }
+      ]
+    }
+  }
+}

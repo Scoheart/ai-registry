@@ -2,6 +2,7 @@ import { access, mkdir, readdir, readFile, unlink } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
 import { parseArgs } from 'node:util';
 
+import { writeAgentSnapshot } from '../src/agent-config.ts';
 import { compileCatalogFeed } from '../src/compile.ts';
 import { readVerifiedModelSnapshot, writeModelShards } from '../src/model-shards.ts';
 import { readModelSourcesAsync } from '../src/model-source.ts';
@@ -99,7 +100,12 @@ if (modelDist === published) {
     await mapConcurrent(stale, IO_CONCURRENCY, (file) => unlink(join(publishedIcons, file.name)));
   }
 
-  const [offers, mcps] = await Promise.all([writeOfferSnapshots(root), writeMcpSnapshots(root), publishIcons()]);
+  const [offers, mcps] = await Promise.all([
+    writeOfferSnapshots(root),
+    writeMcpSnapshots(root),
+    writeAgentSnapshot(root),
+    publishIcons(),
+  ]);
   for (const { topic, count } of offers) console.log(`Published ${count} ${topic} offers.`);
   console.log(`Published ${mcps} MCP Registry records.`);
 }

@@ -1,0 +1,108 @@
+{
+  "id": "kilo-desktop",
+  "name": "Kilo",
+  "category": "desktop",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://kilo.ai/docs/desktop/overview",
+  "evidence": "official-source",
+  "verified_at": "2026-10-30",
+  "note": "官方Kilo Desktop0.1.14（ai.kilo.desktop）具有独立Desktop manifest插件及7.8.17 child CLI；原生插件、App-owned Skill和MCP模板按只读元数据显示。默认运行配置路径与当前活动profile分开；保留Desktop内置MCP和策略字段。",
+  "probes": [
+    {
+      "kind": "path",
+      "path": "/Applications/Kilo.app"
+    },
+    {
+      "kind": "path",
+      "path": "~/Applications/Kilo.app"
+    }
+  ],
+  "launcher": {
+    "kind": "app",
+    "candidates": [
+      "Kilo"
+    ],
+    "bundle_ids": [
+      "ai.kilo.desktop"
+    ]
+  },
+  "capabilities": {
+    "mcp": {
+      "global": "~/Library/Application Support/Kilo Desktop/plugins/kilo-server/runtime/config/kilo/kilo.jsonc",
+      "project": null,
+      "format": "json",
+      "key": "mcp",
+      "codec": "opencode",
+      "layout": "map",
+      "transports": [
+        "stdio",
+        "http"
+      ]
+    },
+    "models": {
+      "paths": [
+        "~/Library/Application Support/Kilo Desktop/plugins/kilo-server/runtime/config/kilo/kilo.jsonc"
+      ]
+    },
+    "skills": {
+      "target_id": "kilo-user",
+      "global_dir": "~/.kilo/skills",
+      "aliases": [],
+      "docs": "https://kilo.ai/docs/customize/skills",
+      "evidence": "official",
+      "verified_at": "2026-10-07",
+      "probes": [
+        {
+          "kind": "path",
+          "path": "/Applications/Kilo.app"
+        },
+        {
+          "kind": "path",
+          "path": "~/Applications/Kilo.app"
+        }
+      ]
+    },
+    "startup_agents": {
+      "target_id": "kilo-agents-user",
+      "cli_flag": "--agent",
+      "config_file": "~/.config/kilo/kilo.jsonc",
+      "config_format": "jsonc",
+      "config_key": "default_agent",
+      "global_dir": "~/.config/kilo/agents",
+      "file_format": "opencode-markdown",
+      "builtins": [
+        {
+          "id": "code",
+          "name": "Code",
+          "description": "代码生成与工程实现主 Agent",
+          "is_default": true
+        },
+        {
+          "id": "ask",
+          "name": "Ask",
+          "description": "只读问答与代码解释",
+          "is_default": false
+        },
+        {
+          "id": "debug",
+          "name": "Debug",
+          "description": "排错与故障诊断",
+          "is_default": false
+        },
+        {
+          "id": "orchestrator",
+          "name": "Orchestrator",
+          "description": "多 Agent 任务编排与协同",
+          "is_default": false
+        },
+        {
+          "id": "plan",
+          "name": "Plan",
+          "description": "架构与任务规划",
+          "is_default": false
+        }
+      ]
+    }
+  }
+}

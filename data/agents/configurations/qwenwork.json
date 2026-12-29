@@ -1,0 +1,56 @@
+{
+  "id": "qwenwork",
+  "name": "QwenWork",
+  "category": "desktop",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://docs.qwenwork.ai/desktop/connectors",
+  "evidence": "official-source",
+  "verified_at": "2026-09-21",
+  "note": "官方文档与客户端已核验；仅管理用户自定义 MCP 和用户级 Skills，不修改内置连接器、登录凭据或模型数据库。国内版与国际版配置相互独立。",
+  "launcher": {
+    "kind": "app",
+    "candidates": [
+      "QwenWork"
+    ],
+    "bundle_ids": [
+      "com.qwenwork.desktop.mac"
+    ]
+  },
+  "capabilities": {
+    "mcp": {
+      "global": "~/.qwenwork/mcp.json",
+      "project": null,
+      "format": "json",
+      "key": "mcpServers",
+      "codec": "qwenwork",
+      "layout": "map",
+      "transports": [
+        "stdio",
+        "http"
+      ]
+    },
+    "skills": {
+      "target_id": "qwenwork-user",
+      "global_dir": "~/.qwenwork/skills",
+      "aliases": [],
+      "docs": "https://docs.qwenwork.ai/desktop/skills",
+      "evidence": "official-source",
+      "verified_at": "2026-09-21",
+      "probes": [
+        {
+          "kind": "path",
+          "path": "/Applications/QwenWork.app"
+        },
+        {
+          "kind": "path",
+          "path": "~/Applications/QwenWork.app"
+        },
+        {
+          "kind": "path",
+          "path": "~/.qwenwork"
+        }
+      ]
+    }
+  }
+}

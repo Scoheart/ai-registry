@@ -1,0 +1,63 @@
+{
+  "id": "augment",
+  "name": "Augment Code",
+  "category": "cli",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://docs.augmentcode.com/cli/integrations",
+  "evidence": "official",
+  "verified_at": "2026-07-22",
+  "note": "Auggie CLI 与 Augment Code 共用这一 Agent 身份和用户级配置；远程连接使用显式 type。",
+  "launcher": {
+    "kind": "cli",
+    "candidates": [
+      "auggie"
+    ],
+    "args": []
+  },
+  "capabilities": {
+    "mcp": {
+      "global": "~/.augment/settings.json",
+      "project": null,
+      "format": "json",
+      "key": "mcpServers",
+      "codec": "explicit_type",
+      "layout": "map",
+      "transports": [
+        "stdio",
+        "http"
+      ]
+    },
+    "skills": {
+      "target_id": "augment-user",
+      "global_dir": "~/.augment/skills",
+      "aliases": [
+        {
+          "target_id": "claude-user",
+          "global_dir": "~/.claude/skills"
+        },
+        {
+          "target_id": "agents-user",
+          "global_dir": "~/.agents/skills"
+        }
+      ],
+      "docs": "https://docs.augmentcode.com/cli/skills",
+      "evidence": "official",
+      "verified_at": "2026-07-22",
+      "probes": [
+        {
+          "kind": "command",
+          "name": "augment"
+        },
+        {
+          "kind": "command",
+          "name": "auggie"
+        },
+        {
+          "kind": "path",
+          "path": "~/.augment"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "cortex-code",
+  "name": "CoCo CLI",
+  "category": "cli",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://docs.snowflake.com/en/user-guide/cortex-code/cortex-code",
+  "evidence": "official-source",
+  "verified_at": "2026-10-30",
+  "note": "官方 CoCo CLI 1.2.24+183154.baac4cb1308e 的独立 Node SEA 原生资源观察；已有用户级 Skills 目标不变。原生插件、registry 与内置 Skills 只读；MCP 声明只显示引用，不提供 writer，不推断账户、策略或运行时启用。",
+  "launcher": {
+    "kind": "cli",
+    "candidates": [
+      "cortex"
+    ],
+    "args": []
+  },
+  "capabilities": {
+    "mcp": {
+      "global": null,
+      "project": null,
+      "format": "unknown",
+      "key": "",
+      "codec": "standard",
+      "layout": "map",
+      "transports": []
+    },
+    "skills": {
+      "target_id": "cortex-user",
+      "global_dir": "~/.snowflake/cortex/skills",
+      "aliases": [
+        {
+          "target_id": "claude-user",
+          "global_dir": "~/.claude/skills"
+        }
+      ],
+      "docs": "https://docs.snowflake.com/en/user-guide/cortex-code/cortex-code-desktop/skills",
+      "evidence": "official",
+      "verified_at": "2026-07-22",
+      "probes": [
+        {
+          "kind": "command",
+          "name": "cortex"
+        },
+        {
+          "kind": "path",
+          "path": "~/.snowflake/cortex"
+        }
+      ]
+    },
+    "startup_agents": {
+      "target_id": "cortex-agents-user",
+      "cli_flag": "--agent",
+      "global_dir": "~/.snowflake/cortex/agents",
+      "file_format": "claude-markdown",
+      "builtins": [
+        {
+          "id": "standard",
+          "name": "Standard",
+          "description": "Snowflake Cortex 标准会话模式",
+          "is_default": true
+        },
+        {
+          "id": "code",
+          "name": "Code",
+          "description": "Cortex Code 深度编码执行模式",
+          "is_default": false
+        }
+      ]
+    }
+  }
+}

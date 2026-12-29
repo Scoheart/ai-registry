@@ -1,0 +1,38 @@
+{
+  "id": "claude-desktop",
+  "name": "Claude",
+  "category": "desktop",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://modelcontextprotocol.io/quickstart/user",
+  "evidence": "official",
+  "verified_at": "2026-07-14",
+  "note": "本地配置仅支持 stdio；远程 MCP 应在 Claude Connectors 中管理。",
+  "launcher": {
+    "kind": "app",
+    "candidates": [
+      "Claude"
+    ]
+  },
+  "capabilities": {
+    "mcp": {
+      "global": "~/Library/Application Support/Claude/claude_desktop_config.json",
+      "project": null,
+      "format": "json",
+      "key": "mcpServers",
+      "codec": "claude_desktop",
+      "layout": "map",
+      "transports": [
+        "stdio"
+      ]
+    },
+    "models": {
+      "paths": [
+        "~/Library/Application Support/Claude/claude_desktop_config.json",
+        "~/Library/Application Support/Claude-3p/claude_desktop_config.json",
+        "~/Library/Application Support/Claude-3p/configLibrary/_meta.json",
+        "~/Library/Application Support/Claude-3p/configLibrary/6d757800-0000-4000-8000-000000000001.json"
+      ]
+    }
+  }
+}

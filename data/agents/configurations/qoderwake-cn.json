@@ -1,0 +1,38 @@
+{
+  "id": "qoderwake-cn",
+  "name": "QoderWake CN",
+  "category": "desktop",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://docs.qoder.cn/",
+  "evidence": "official",
+  "verified_at": "2026-10-28",
+  "note": "只读展示独立 QoderWake CN 安装包及其随包 CLI、原生插件、MCP 声明、Agent Loop、事件源和 Skills。全局登记默认 ~/.qoderwake-cn；Memory 标识、地区门控及 CLI 命令按 CN 包核验。启用、账户、权限、初始化与连接状态由原生程序管理。",
+  "probes": [
+    {
+      "kind": "path",
+      "path": "/Applications/QoderWake CN.app"
+    },
+    {
+      "kind": "path",
+      "path": "~/Applications/QoderWake CN.app"
+    }
+  ],
+  "launcher": {
+    "kind": "app",
+    "candidates": [
+      "QoderWake CN"
+    ]
+  },
+  "capabilities": {
+    "mcp": {
+      "global": null,
+      "project": null,
+      "format": "unknown",
+      "key": "",
+      "codec": "standard",
+      "layout": "map",
+      "transports": []
+    }
+  }
+}

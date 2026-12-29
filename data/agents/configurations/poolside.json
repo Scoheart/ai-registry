@@ -1,0 +1,47 @@
+{
+  "id": "poolside",
+  "name": "Poolside",
+  "category": "cli",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://github.com/poolsideai/pool",
+  "evidence": "official-source",
+  "verified_at": "2026-07-22",
+  "note": "Arca 当前只管理 Poolside 固定读取的共享 ~/.agents/skills；项目 settings overlay 可覆盖用户级 MCP，因此不提供静态 MCP writer。",
+  "launcher": {
+    "kind": "cli",
+    "candidates": [
+      "pool"
+    ],
+    "args": []
+  },
+  "capabilities": {
+    "mcp": {
+      "global": null,
+      "project": null,
+      "format": "unknown",
+      "key": "",
+      "codec": "standard",
+      "layout": "map",
+      "transports": []
+    },
+    "skills": {
+      "target_id": "agents-user",
+      "global_dir": "~/.agents/skills",
+      "aliases": [],
+      "docs": "https://github.com/poolsideai/pool/blob/main/CHANGELOG.md",
+      "evidence": "official-source",
+      "verified_at": "2026-07-22",
+      "probes": [
+        {
+          "kind": "command",
+          "name": "pool"
+        },
+        {
+          "kind": "path",
+          "path": "~/.config/poolside"
+        }
+      ]
+    }
+  }
+}

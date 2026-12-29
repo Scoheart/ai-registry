@@ -1,0 +1,60 @@
+{
+  "id": "strands-cli",
+  "name": "Strands CLI",
+  "category": "cli",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://github.com/strands-agents/harness-sdk/tree/main/strands-cli#mcp-configuration",
+  "evidence": "official",
+  "verified_at": "2026-12-12",
+  "probes": [
+    {
+      "kind": "command",
+      "name": "strands"
+    },
+    {
+      "kind": "path",
+      "path": "~/.strands/cli.toml"
+    }
+  ],
+  "launcher": {
+    "kind": "cli",
+    "candidates": [
+      "strands"
+    ],
+    "args": []
+  },
+  "capabilities": {
+    "mcp": {
+      "global": "~/.strands/mcp.json",
+      "project": null,
+      "format": "json",
+      "key": "mcpServers",
+      "codec": "strands",
+      "layout": "map",
+      "transports": [
+        "stdio",
+        "http",
+        "sse"
+      ]
+    },
+    "skills": {
+      "target_id": "strands-user",
+      "global_dir": "~/.strands/skills",
+      "aliases": [],
+      "docs": "https://github.com/strands-agents/harness-sdk/tree/main/strands-cli",
+      "evidence": "official",
+      "verified_at": "2026-12-12",
+      "probes": [
+        {
+          "kind": "command",
+          "name": "strands"
+        },
+        {
+          "kind": "path",
+          "path": "~/.strands/cli.toml"
+        }
+      ]
+    }
+  }
+}

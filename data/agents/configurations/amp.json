@@ -1,0 +1,64 @@
+{
+  "id": "amp",
+  "name": "Amp",
+  "category": "cli",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://ampcode.com/manual#model-context-protocol-mcp",
+  "evidence": "official",
+  "verified_at": "2026-07-14",
+  "note": "官方文档已核验；Arca 仅管理用户级全局配置。",
+  "launcher": {
+    "kind": "cli",
+    "candidates": [
+      "amp"
+    ],
+    "args": []
+  },
+  "capabilities": {
+    "mcp": {
+      "global": "~/.config/amp/settings.json",
+      "project": null,
+      "format": "json",
+      "key": "amp.mcpServers",
+      "key_path": true,
+      "codec": "url_inferred",
+      "layout": "map",
+      "transports": [
+        "stdio",
+        "http"
+      ]
+    },
+    "skills": {
+      "target_id": "config-agents-user",
+      "global_dir": "~/.config/agents/skills",
+      "aliases": [
+        {
+          "target_id": "agents-user",
+          "global_dir": "~/.agents/skills"
+        },
+        {
+          "target_id": "amp-user",
+          "global_dir": "~/.config/amp/skills"
+        },
+        {
+          "target_id": "claude-user",
+          "global_dir": "~/.claude/skills"
+        }
+      ],
+      "docs": "https://ampcode.com/manual#agent-skills",
+      "evidence": "official",
+      "verified_at": "2026-07-21",
+      "probes": [
+        {
+          "kind": "command",
+          "name": "amp"
+        },
+        {
+          "kind": "path",
+          "path": "~/.config/amp"
+        }
+      ]
+    }
+  }
+}

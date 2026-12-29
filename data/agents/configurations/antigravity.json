@@ -1,0 +1,67 @@
+{
+  "id": "antigravity",
+  "name": "Antigravity",
+  "category": "desktop",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://antigravity.google/docs/mcp",
+  "evidence": "official",
+  "verified_at": "2026-07-14",
+  "note": "远程连接必须使用 serverUrl；Arca 仅管理用户级全局配置。Plugins 只读观测独立应用的全局插件和已落盘内置 Skills；IDE 与 CLI 内置目录分别核验。",
+  "launcher": {
+    "kind": "app",
+    "candidates": [
+      "Antigravity"
+    ]
+  },
+  "capabilities": {
+    "mcp": {
+      "global": "~/.gemini/config/mcp_config.json",
+      "project": null,
+      "format": "json",
+      "key": "mcpServers",
+      "codec": "server_url",
+      "layout": "map",
+      "transports": [
+        "stdio",
+        "http"
+      ]
+    },
+    "skills": {
+      "target_id": "antigravity-user",
+      "global_dir": "~/.gemini/config/skills",
+      "aliases": [],
+      "docs": "https://antigravity.google/docs/skills",
+      "evidence": "official",
+      "verified_at": "2026-07-21",
+      "probes": [
+        {
+          "kind": "path",
+          "path": "/Applications/Antigravity.app"
+        },
+        {
+          "kind": "path",
+          "path": "~/.gemini/config"
+        }
+      ]
+    },
+    "subagents": {
+      "target_id": "antigravity-user",
+      "global_dir": "~/.gemini/config/subagents",
+      "format": "json",
+      "docs": "https://antigravity.google/docs/subagents",
+      "evidence": "official",
+      "verified_at": "2026-11-02",
+      "probes": [
+        {
+          "kind": "path",
+          "path": "/Applications/Antigravity.app"
+        },
+        {
+          "kind": "path",
+          "path": "~/.gemini/config"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "cursor-cli",
+  "name": "Cursor CLI",
+  "category": "cli",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://cursor.com/docs/cli/overview",
+  "evidence": "official",
+  "verified_at": "2026-09-20",
+  "note": "官方 CLI 文档已核验；CLI 与 Cursor IDE 共用用户级 ~/.cursor/mcp.json 和 ~/.cursor/skills，Arca 仅管理用户级全局配置。当前启动命令为 agent；官方安装器同时创建 cursor-agent 兼容入口。Arca 使用 Cursor 专属安装目录和 cursor-agent 探针，避免把其它产品的裸 agent 命令误识别为 Cursor。",
+  "launcher": {
+    "kind": "cli",
+    "candidates": [
+      "cursor-agent"
+    ],
+    "args": []
+  },
+  "capabilities": {
+    "mcp": {
+      "global": "~/.cursor/mcp.json",
+      "project": ".cursor/mcp.json",
+      "format": "json",
+      "key": "mcpServers",
+      "codec": "url_inferred",
+      "layout": "map",
+      "transports": [
+        "stdio",
+        "http"
+      ]
+    },
+    "skills": {
+      "target_id": "cursor-user",
+      "global_dir": "~/.cursor/skills",
+      "aliases": [
+        {
+          "target_id": "agents-user",
+          "global_dir": "~/.agents/skills"
+        }
+      ],
+      "docs": "https://cursor.com/docs/skills",
+      "evidence": "official",
+      "verified_at": "2026-09-20",
+      "probes": [
+        {
+          "kind": "path",
+          "path": "~/.local/share/cursor-agent"
+        },
+        {
+          "kind": "command",
+          "name": "cursor-agent"
+        }
+      ]
+    }
+  }
+}

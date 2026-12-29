@@ -1,0 +1,29 @@
+{
+  "id": "omi-cli",
+  "name": "Omi CLI",
+  "category": "cli",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://cli.builditomi.com/docs",
+  "evidence": "official",
+  "verified_at": "2026-11-24",
+  "note": "官方终端编码 Agent，安装命令为 omi。文档写明 MCP 在 ~/.omi/mcp.json，但没有公布可安全往返的字段契约；登录、模型和额度由 Omi 自己的会话管理。Arca 仅展示并提供启动入口，不写入配置，也不代理 BuildItOmi API。",
+  "launcher": {
+    "kind": "cli",
+    "candidates": [
+      "omi"
+    ],
+    "args": []
+  },
+  "capabilities": {
+    "mcp": {
+      "global": null,
+      "project": null,
+      "format": "unknown",
+      "key": "",
+      "codec": "standard",
+      "layout": "map",
+      "transports": []
+    }
+  }
+}

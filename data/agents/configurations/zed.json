@@ -1,0 +1,53 @@
+{
+  "id": "zed",
+  "name": "Zed",
+  "category": "ide",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://zed.dev/docs/ai/mcp",
+  "evidence": "official",
+  "verified_at": "2026-07-14",
+  "note": "官方文档已核验；Arca 仅管理用户级全局配置。",
+  "launcher": {
+    "kind": "app",
+    "candidates": [
+      "Zed"
+    ]
+  },
+  "capabilities": {
+    "mcp": {
+      "global": "~/.config/zed/settings.json",
+      "project": ".zed/settings.json",
+      "format": "json",
+      "key": "context_servers",
+      "codec": "url_inferred",
+      "layout": "map",
+      "transports": [
+        "stdio",
+        "http"
+      ]
+    },
+    "skills": {
+      "target_id": "agents-user",
+      "global_dir": "~/.agents/skills",
+      "aliases": [],
+      "docs": "https://zed.dev/docs/ai/skills",
+      "evidence": "official",
+      "verified_at": "2026-07-21",
+      "probes": [
+        {
+          "kind": "command",
+          "name": "zed"
+        },
+        {
+          "kind": "path",
+          "path": "/Applications/Zed.app"
+        },
+        {
+          "kind": "path",
+          "path": "~/.config/zed"
+        }
+      ]
+    }
+  }
+}

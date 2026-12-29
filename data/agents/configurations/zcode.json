@@ -1,0 +1,65 @@
+{
+  "id": "zcode",
+  "name": "ZCode",
+  "category": "desktop",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://zcode.z.ai/cn/docs/mcp-services",
+  "evidence": "official",
+  "verified_at": "2026-09-07",
+  "note": "智谱官方桌面 Agent。Arca 管理原生用户级 MCP、Skills 与自定义 Chat Completions Models；模型凭据需显式选择明文交付，添加后重启 ZCode。若使用 ~/.agents/mcp.json 回退，请先在 ZCode 中导入原生配置。",
+  "probes": [
+    {
+      "kind": "path",
+      "path": "/Applications/ZCode.app"
+    },
+    {
+      "kind": "path",
+      "path": "~/.zcode/v2"
+    }
+  ],
+  "launcher": {
+    "kind": "app",
+    "candidates": [
+      "ZCode"
+    ]
+  },
+  "capabilities": {
+    "mcp": {
+      "global": "~/.zcode/cli/config.json",
+      "project": null,
+      "format": "json",
+      "key": "mcp.servers",
+      "key_path": true,
+      "codec": "zcode",
+      "layout": "map",
+      "transports": [
+        "stdio",
+        "http"
+      ]
+    },
+    "models": {
+      "paths": [
+        "~/.zcode/v2/config.json"
+      ]
+    },
+    "skills": {
+      "target_id": "zcode-user",
+      "global_dir": "~/.zcode/skills",
+      "aliases": [],
+      "docs": "https://zcode.z.ai/cn/docs/skill",
+      "evidence": "official",
+      "verified_at": "2026-09-07",
+      "probes": [
+        {
+          "kind": "path",
+          "path": "/Applications/ZCode.app"
+        },
+        {
+          "kind": "path",
+          "path": "~/.zcode/v2"
+        }
+      ]
+    }
+  }
+}

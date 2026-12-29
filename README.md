@@ -13,6 +13,14 @@ Maintain model, MCP and agent inputs in `data/`. The build writes public snapsho
 
 Fetch these files from `https://raw.githubusercontent.com/Scoheart/ai-registry/main/` followed by the path in the table. To pin a release, use the same full Git commit SHA in the JSON, checksum, and icon URLs. The checksum covers the exact JSON bytes. Each line of the icon manifest contains the lowercase SHA-256, two spaces, and the icon filename from the provider's `icon` field.
 
+## Agent configuration profiles
+
+Edit `data/agents/configurations/<agent-id>.json` for a single client. The shared index in `data/agents/configuration-index.json` owns instruction profiles, plugin host locations and launch-only entries. Run `npm run build:agents` to produce [configurations.json](./dist/agents/configurations.json) and its [SHA-256 checksum](./dist/agents/configurations.json.sha256).
+
+Version 1 declares model and MCP paths, skill targets and aliases, subagents, hooks, startup definitions, plugin hosts, launch candidates and instruction discovery. A missing capability has no declared contract. Consumers resolve home-relative templates and any supported environment overrides locally. A path alone grants no write permission. Only metadata from reviewed sources belongs here. Never upload user files, credentials, installation state, settings values or local overrides.
+
+Agent Gateway pins a Registry commit, verifies the digest and generates the resource files used by the native app and CLI. The public model, MCP and offer formats remain independent.
+
 ## Free model flags
 
 Each v3 index entry, provider shard and corresponding pack row carries the same three model statistics. Filter providers by `has_free_models`. The `free` flag belongs only to model deployments. Declare it in the model extension TOML and keep all derived fields out of provider source files.

@@ -1,0 +1,42 @@
+{
+  "id": "theiaai-theiaide",
+  "name": "TheiaIDE",
+  "category": "ide",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://theia-ide.org/docs/user_ai/",
+  "evidence": "official-source",
+  "verified_at": "2026-07-22",
+  "note": "Arca 当前只管理 Theia IDE 固定读取的共享 ~/.agents/skills。MCP 配置根可由 THEIA_CONFIG_DIR 与具体产品配置覆盖，因此不写入静态 settings.json。",
+  "launcher": {
+    "kind": "app",
+    "candidates": [
+      "TheiaIDE"
+    ]
+  },
+  "capabilities": {
+    "mcp": {
+      "global": null,
+      "project": null,
+      "format": "unknown",
+      "key": "",
+      "codec": "standard",
+      "layout": "map",
+      "transports": []
+    },
+    "skills": {
+      "target_id": "agents-user",
+      "global_dir": "~/.agents/skills",
+      "aliases": [],
+      "docs": "https://github.com/eclipse-theia/theia/blob/master/packages/ai-core/README.md",
+      "evidence": "official-source",
+      "verified_at": "2026-07-22",
+      "probes": [
+        {
+          "kind": "path",
+          "path": "/Applications/TheiaIDE.app"
+        }
+      ]
+    }
+  }
+}

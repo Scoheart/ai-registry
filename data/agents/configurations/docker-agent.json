@@ -1,0 +1,47 @@
+{
+  "id": "docker-agent",
+  "name": "Docker Agent",
+  "category": "cli",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://github.com/docker/docker-agent",
+  "evidence": "official-source",
+  "verified_at": "2026-07-22",
+  "note": "MCP 与 Models 属于 agent YAML；Arca 仅把它登记为 ~/.agents/skills 的共享 Skills consumer。",
+  "launcher": {
+    "kind": "cli",
+    "candidates": [
+      "docker-agent"
+    ],
+    "args": []
+  },
+  "capabilities": {
+    "mcp": {
+      "global": null,
+      "project": null,
+      "format": "unknown",
+      "key": "",
+      "codec": "standard",
+      "layout": "map",
+      "transports": []
+    },
+    "skills": {
+      "target_id": "agents-user",
+      "global_dir": "~/.agents/skills",
+      "aliases": [],
+      "docs": "https://github.com/docker/docker-agent/blob/main/docs/features/skills/index.md",
+      "evidence": "official-source",
+      "verified_at": "2026-07-22",
+      "probes": [
+        {
+          "kind": "command",
+          "name": "docker-agent"
+        },
+        {
+          "kind": "path",
+          "path": "~/.config/cagent"
+        }
+      ]
+    }
+  }
+}

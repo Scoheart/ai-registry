@@ -1,0 +1,39 @@
+{
+  "id": "qoder-cli-cn",
+  "name": "Qoder CLI CN",
+  "category": "cli",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://docs.qoder.cn/",
+  "evidence": "official",
+  "verified_at": "2026-10-28",
+  "note": "Plugins 只读展示已核验的 Qoder CLI CN Bun 内置插件、代码与文件 Skill、Security、Sites，以及原生全局 v2 插件登记。默认目录 ~/.qoder-cn；启用、会话、账号策略、初始化和连接状态仍由原生 CLI 管理。",
+  "probes": [
+    {
+      "kind": "command",
+      "name": "qoderclicn"
+    },
+    {
+      "kind": "path",
+      "path": "~/.local/bin/qoderclicn"
+    }
+  ],
+  "launcher": {
+    "kind": "cli",
+    "candidates": [
+      "qoderclicn"
+    ],
+    "args": []
+  },
+  "capabilities": {
+    "mcp": {
+      "global": null,
+      "project": null,
+      "format": "unknown",
+      "key": "",
+      "codec": "standard",
+      "layout": "map",
+      "transports": []
+    }
+  }
+}

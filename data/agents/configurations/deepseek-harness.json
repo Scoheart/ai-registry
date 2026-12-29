@@ -1,0 +1,60 @@
+{
+  "id": "deepseek-harness",
+  "name": "DeepSeek Harness",
+  "category": "cli",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://github.com/deepseek-ai/deepseek-harness/blob/fcc0ad462172522aaf5c93a7b2e01f6b9f0b0159/packages/mcp/mcp-client/README.md",
+  "evidence": "official-source",
+  "verified_at": "2026-11-10",
+  "note": "在配置文件页选择已初始化的 CLI Profile。Models 与 MCPs 使用该 Profile，Skills 和 Instructions 为用户级共享资源。HOME 层声明只读，动态表达式及无法核验的继承拒写。",
+  "launcher": {
+    "kind": "cli",
+    "candidates": [
+      "dsh"
+    ],
+    "args": [
+      "web"
+    ]
+  },
+  "capabilities": {
+    "mcp": {
+      "project": null,
+      "format": "yaml",
+      "key": "servers",
+      "codec": "deepseek-harness",
+      "layout": "cordis-patch",
+      "transports": [
+        "stdio",
+        "http"
+      ],
+      "global": "~/.dsh/profiles/web/cordis.patch.yml"
+    },
+    "models": {
+      "paths": [
+        "~/.dsh/profiles/web/cordis.patch.yml"
+      ],
+      "root_env": "DSH_HOME",
+      "root": "~/.dsh"
+    },
+    "skills": {
+      "target_id": "dsh-user",
+      "global_dir": "~/.dsh/skills",
+      "aliases": [
+        {
+          "target_id": "agents-user",
+          "global_dir": "~/.agents/skills"
+        }
+      ],
+      "docs": "https://github.com/deepseek-ai/deepseek-harness/blob/fcc0ad462172522aaf5c93a7b2e01f6b9f0b0159/packages/skill/skill-filesystem/README.md",
+      "evidence": "official-source",
+      "verified_at": "2026-11-06",
+      "probes": [
+        {
+          "kind": "command",
+          "name": "dsh"
+        }
+      ]
+    }
+  }
+}

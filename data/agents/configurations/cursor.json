@@ -1,0 +1,61 @@
+{
+  "id": "cursor",
+  "name": "Cursor",
+  "category": "ide",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://docs.cursor.com/context/model-context-protocol",
+  "evidence": "official",
+  "verified_at": "2026-07-14",
+  "note": "官方文档已核验；Arca 仅管理用户级全局配置。",
+  "launcher": {
+    "kind": "app",
+    "candidates": [
+      "Cursor"
+    ],
+    "bundle_ids": [
+      "com.todesktop.230313mzl4w4u92"
+    ]
+  },
+  "capabilities": {
+    "mcp": {
+      "global": "~/.cursor/mcp.json",
+      "project": ".cursor/mcp.json",
+      "format": "json",
+      "key": "mcpServers",
+      "codec": "url_inferred",
+      "layout": "map",
+      "transports": [
+        "stdio",
+        "http"
+      ]
+    },
+    "skills": {
+      "target_id": "cursor-user",
+      "global_dir": "~/.cursor/skills",
+      "aliases": [
+        {
+          "target_id": "agents-user",
+          "global_dir": "~/.agents/skills"
+        }
+      ],
+      "docs": "https://cursor.com/docs/skills",
+      "evidence": "official",
+      "verified_at": "2026-07-16",
+      "probes": [
+        {
+          "kind": "command",
+          "name": "cursor"
+        },
+        {
+          "kind": "path",
+          "path": "/Applications/Cursor.app"
+        },
+        {
+          "kind": "path",
+          "path": "~/Library/Application Support/Cursor"
+        }
+      ]
+    }
+  }
+}

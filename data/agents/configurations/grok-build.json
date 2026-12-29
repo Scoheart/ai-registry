@@ -1,0 +1,72 @@
+{
+  "id": "grok-build",
+  "name": "Grok Build",
+  "category": "cli",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://docs.x.ai/build/features/mcp-servers",
+  "evidence": "official",
+  "verified_at": "2026-07-20",
+  "note": "官方文档已核验；Arca 分别局部管理用户级 MCP 与 Model 字段，并保留其他模型、认证、权限和工具设置。",
+  "launcher": {
+    "kind": "cli",
+    "candidates": [
+      "grok"
+    ],
+    "args": []
+  },
+  "capabilities": {
+    "mcp": {
+      "global": "~/.grok/config.toml",
+      "project": ".grok/config.toml",
+      "format": "toml",
+      "key": "mcp_servers",
+      "codec": "standard",
+      "layout": "map",
+      "transports": [
+        "stdio",
+        "http"
+      ]
+    },
+    "models": {
+      "paths": [
+        "~/.grok/config.toml"
+      ]
+    },
+    "skills": {
+      "target_id": "grok-user",
+      "global_dir": "~/.grok/skills",
+      "aliases": [],
+      "docs": "https://docs.x.ai/build/features/skills-plugins-marketplaces",
+      "evidence": "official",
+      "verified_at": "2026-07-21",
+      "probes": [
+        {
+          "kind": "command",
+          "name": "grok"
+        },
+        {
+          "kind": "path",
+          "path": "~/.grok"
+        }
+      ]
+    },
+    "startup_agents": {
+      "target_id": "grok-agents-user",
+      "cli_flag": "--agent",
+      "config_file": "~/.grok/config.toml",
+      "config_format": "toml",
+      "config_key": "agent.name",
+      "global_dir": "~/.grok/agents",
+      "file_format": "claude-markdown",
+      "builtins": [
+        {
+          "id": "grok-build",
+          "name": "Grok Build",
+          "description": "Grok 默认主开发会话",
+          "is_default": true
+        }
+      ]
+    }
+  }
+}

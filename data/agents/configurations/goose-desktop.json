@@ -1,0 +1,56 @@
+{
+  "id": "goose-desktop",
+  "name": "Goose",
+  "category": "desktop",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://github.com/aaif-goose/goose/blob/591edd47cf2cfea4957d720c607cf2a4def8673d/crates/goose/src/config/paths.rs",
+  "evidence": "official-source",
+  "verified_at": "2026-10-04",
+  "note": "官方当前源码确认 macOS 使用 Block/goose/config/config.yaml；与 Goose CLI 共享 MCP 与 Skills。Models 可从已有 Goose 配置入口管理，不建立第二套模型投影。",
+  "launcher": {
+    "kind": "app",
+    "candidates": [
+      "Goose",
+      "goose"
+    ]
+  },
+  "capabilities": {
+    "mcp": {
+      "project": null,
+      "format": "yaml",
+      "key": "extensions",
+      "codec": "goose",
+      "layout": "map",
+      "transports": [
+        "stdio",
+        "http"
+      ],
+      "global": "~/Library/Application Support/Block/goose/config/config.yaml",
+      "identity_field": "name"
+    },
+    "skills": {
+      "target_id": "agents-user",
+      "global_dir": "~/.agents/skills",
+      "aliases": [
+        {
+          "target_id": "claude-user",
+          "global_dir": "~/.claude/skills"
+        }
+      ],
+      "docs": "https://goose-docs.ai/docs/guides/context-engineering/using-skills/",
+      "evidence": "official",
+      "verified_at": "2026-10-04",
+      "probes": [
+        {
+          "kind": "path",
+          "path": "/Applications/Goose.app"
+        },
+        {
+          "kind": "path",
+          "path": "/Applications/goose.app"
+        }
+      ]
+    }
+  }
+}

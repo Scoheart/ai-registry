@@ -1,0 +1,55 @@
+{
+  "id": "raycast",
+  "name": "Raycast",
+  "category": "desktop",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://manual.raycast.com/ai/skills",
+  "evidence": "official",
+  "verified_at": "2026-07-22",
+  "note": "Arca 只管理官方 Skills 目录；MCP、Models 与加密导出仍由 Raycast 管理。",
+  "launcher": {
+    "kind": "app",
+    "candidates": [
+      "Raycast"
+    ]
+  },
+  "capabilities": {
+    "mcp": {
+      "global": null,
+      "project": null,
+      "format": "unknown",
+      "key": "",
+      "codec": "standard",
+      "layout": "map",
+      "transports": []
+    },
+    "skills": {
+      "target_id": "raycast-user",
+      "global_dir": "~/.config/raycast/skills",
+      "aliases": [
+        {
+          "target_id": "claude-user",
+          "global_dir": "~/.claude/skills"
+        },
+        {
+          "target_id": "config-agents-user",
+          "global_dir": "~/.config/agents/skills"
+        },
+        {
+          "target_id": "agents-user",
+          "global_dir": "~/.agents/skills"
+        }
+      ],
+      "docs": "https://manual.raycast.com/ai/skills",
+      "evidence": "official",
+      "verified_at": "2026-07-22",
+      "probes": [
+        {
+          "kind": "path",
+          "path": "/Applications/Raycast.app"
+        }
+      ]
+    }
+  }
+}

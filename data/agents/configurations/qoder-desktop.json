@@ -1,0 +1,58 @@
+{
+  "id": "qoder-desktop",
+  "name": "Qoder",
+  "category": "desktop",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://docs.qoder.com/qoder/connectors",
+  "evidence": "official",
+  "verified_at": "2026-09-05",
+  "note": "新版 Qoder Desktop（0.1.x），独立于 Qoder IDE。用户级 MCP 与 CLI 共用 ~/.qoder/settings.json；0.1.8 起个人计划支持自定义模型 Base URL，Arca 可自动写入原生 providers；重启后在会话中选用。",
+  "launcher": {
+    "kind": "app",
+    "candidates": [
+      "Qoder Desktop",
+      "Qoder"
+    ],
+    "bundle_ids": [
+      "com.qoder.app"
+    ]
+  },
+  "capabilities": {
+    "mcp": {
+      "global": "~/.qoder/settings.json",
+      "project": null,
+      "format": "json",
+      "key": "mcpServers",
+      "codec": "qoder",
+      "layout": "map",
+      "transports": [
+        "stdio",
+        "http"
+      ]
+    },
+    "models": {
+      "paths": [
+        "~/.qoder/settings.json"
+      ]
+    },
+    "skills": {
+      "target_id": "qoder-user",
+      "global_dir": "~/.qoder/skills",
+      "aliases": [],
+      "docs": "https://docs.qoder.com/zh/extensions/skills",
+      "evidence": "official",
+      "verified_at": "2026-11-02",
+      "probes": [
+        {
+          "kind": "path",
+          "path": "/Applications/Qoder.app"
+        },
+        {
+          "kind": "path",
+          "path": "~/.qoder"
+        }
+      ]
+    }
+  }
+}

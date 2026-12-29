@@ -1,0 +1,49 @@
+{
+  "id": "openclaw",
+  "name": "OpenClaw",
+  "category": "cli",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://docs.openclaw.ai/tools/skills",
+  "evidence": "official",
+  "verified_at": "2026-09-07",
+  "note": "管理默认状态目录中的用户级 Skills；MCP/Models 的 JSON5、$include 与 SecretRef 需独立适配，当前不写入。自定义状态目录时请调整 Skills 路径。",
+  "launcher": {
+    "kind": "cli",
+    "candidates": [
+      "openclaw"
+    ],
+    "args": [
+      "tui"
+    ]
+  },
+  "capabilities": {
+    "mcp": {
+      "global": null,
+      "project": null,
+      "format": "unknown",
+      "key": "",
+      "codec": "standard",
+      "layout": "map",
+      "transports": []
+    },
+    "skills": {
+      "target_id": "openclaw-user",
+      "global_dir": "~/.openclaw/skills",
+      "aliases": [],
+      "docs": "https://docs.openclaw.ai/tools/skills",
+      "evidence": "official",
+      "verified_at": "2026-09-07",
+      "probes": [
+        {
+          "kind": "command",
+          "name": "openclaw"
+        },
+        {
+          "kind": "path",
+          "path": "~/.openclaw/openclaw.json"
+        }
+      ]
+    }
+  }
+}

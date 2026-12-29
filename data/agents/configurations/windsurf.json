@@ -1,0 +1,66 @@
+{
+  "id": "windsurf",
+  "name": "Devin",
+  "category": "ide",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://docs.devin.ai/desktop/cascade/mcp",
+  "evidence": "official",
+  "verified_at": "2026-10-30",
+  "note": "Devin Desktop 的 Cascade MCP 使用独立的 mcp_config.json；插件附带 MCP 只读显示。使用 XDG_CONFIG_HOME 或自定义路径时，请在配置页选择实际文件。",
+  "launcher": {
+    "kind": "app",
+    "candidates": [
+      "Devin"
+    ]
+  },
+  "capabilities": {
+    "mcp": {
+      "global": "~/.config/devin/mcp_config.json",
+      "project": null,
+      "format": "json",
+      "key": "mcpServers",
+      "codec": "windsurf",
+      "layout": "map",
+      "transports": [
+        "stdio",
+        "http"
+      ]
+    },
+    "skills": {
+      "target_id": "devin-desktop-user",
+      "global_dir": "~/.config/devin/skills",
+      "aliases": [
+        {
+          "target_id": "agents-user",
+          "global_dir": "~/.agents/skills"
+        },
+        {
+          "target_id": "copilot-user",
+          "global_dir": "~/.copilot/skills"
+        },
+        {
+          "target_id": "claude-user",
+          "global_dir": "~/.claude/skills"
+        }
+      ],
+      "docs": "https://docs.devin.ai/desktop/cascade/skills",
+      "evidence": "official",
+      "verified_at": "2026-10-30",
+      "probes": [
+        {
+          "kind": "command",
+          "name": "devin-desktop"
+        },
+        {
+          "kind": "path",
+          "path": "/Applications/Devin.app"
+        },
+        {
+          "kind": "path",
+          "path": "~/Applications/Devin.app"
+        }
+      ]
+    }
+  }
+}

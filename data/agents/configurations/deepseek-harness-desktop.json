@@ -1,0 +1,61 @@
+{
+  "id": "deepseek-harness-desktop",
+  "name": "DeepSeek Harness",
+  "category": "desktop",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://github.com/deepseek-ai/deepseek-harness/blob/fcc0ad462172522aaf5c93a7b2e01f6b9f0b0159/packages/mcp/mcp-client/README.md",
+  "evidence": "official-source",
+  "verified_at": "2026-11-10",
+  "note": "Desktop 使用独立 desktop Profile；MCP 通过 @deepseek-ai/dsh-mcp-client 插件项接入。Models 与 CLI 分开，用户 Skills 和 Instructions 共用原生 home；内置与插件来源只读，原生账户/凭据由 Harness 管理。",
+  "launcher": {
+    "kind": "app",
+    "candidates": [
+      "DeepSeek Harness"
+    ]
+  },
+  "capabilities": {
+    "mcp": {
+      "project": null,
+      "format": "yaml",
+      "key": "servers",
+      "codec": "deepseek-harness",
+      "layout": "cordis-patch",
+      "transports": [
+        "stdio",
+        "http"
+      ],
+      "global": "~/.dsh/profiles/desktop/cordis.patch.yml"
+    },
+    "models": {
+      "paths": [
+        "~/.dsh/profiles/desktop/cordis.patch.yml"
+      ],
+      "root_env": "DSH_HOME",
+      "root": "~/.dsh"
+    },
+    "skills": {
+      "target_id": "dsh-user",
+      "global_dir": "~/.dsh/skills",
+      "aliases": [
+        {
+          "target_id": "agents-user",
+          "global_dir": "~/.agents/skills"
+        }
+      ],
+      "docs": "https://github.com/deepseek-ai/deepseek-harness/blob/fcc0ad462172522aaf5c93a7b2e01f6b9f0b0159/packages/skill/skill-filesystem/README.md",
+      "evidence": "official-source",
+      "verified_at": "2026-11-06",
+      "probes": [
+        {
+          "kind": "path",
+          "path": "/Applications/DeepSeek Harness.app"
+        },
+        {
+          "kind": "path",
+          "path": "~/Applications/DeepSeek Harness.app"
+        }
+      ]
+    }
+  }
+}

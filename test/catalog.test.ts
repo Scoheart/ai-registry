@@ -147,11 +147,23 @@ test('source data and public artifacts have separate, canonical locations', () =
       .filter((name) => !name.startsWith('.'))
       .sort();
   assert.deepEqual(files('data'), ['agents', 'mcps', 'models']);
-  assert.deepEqual(files('data/agents'), ['offers']);
+  // Both contracts have an exact file list. Unknown entries still fail the offers assertion.
+  const agentInputs = files('data/agents');
+  const agentArtifacts = files('dist/agents');
+  const config = (name: string) => name.startsWith('configuration');
+  assert.deepEqual(agentInputs.filter(config), ['configuration-index.json', 'configurations']);
+  assert.deepEqual(agentArtifacts.filter(config), ['configurations.json', 'configurations.json.sha256']);
+  assert.deepEqual(
+    agentInputs.filter((name) => !config(name)),
+    ['offers'],
+  );
   assert.deepEqual(files('data/mcps'), ['offers', 'servers.json']);
   assert.deepEqual(files('data/models'), ['icons', 'labs', 'models', 'offers', 'pricing-rules.json', 'providers']);
   assert.deepEqual(files('dist'), ['agents', 'mcps', 'models']);
-  assert.deepEqual(files('dist/agents'), ['offers.json', 'offers.json.sha256']);
+  assert.deepEqual(
+    agentArtifacts.filter((name) => !config(name)),
+    ['offers.json', 'offers.json.sha256'],
+  );
   assert.deepEqual(files('dist/mcps'), ['offers.json', 'offers.json.sha256', 'servers.json', 'servers.json.sha256']);
   for (const name of [
     'icons',

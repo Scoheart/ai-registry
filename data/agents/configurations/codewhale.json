@@ -1,0 +1,64 @@
+{
+  "id": "codewhale",
+  "name": "CodeWhale",
+  "category": "cli",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://github.com/Hmbown/CodeWhale/blob/main/docs/MCP.md",
+  "evidence": "official-source",
+  "verified_at": "2026-07-22",
+  "note": "使用 CodeWhale 用户级配置；Arca 不写项目 overlay 或凭据。自定义 CODEWHALE_HOME 时请在 Agent 配置中同步目标路径。",
+  "launcher": {
+    "kind": "cli",
+    "candidates": [
+      "codewhale",
+      "codewhale-tui"
+    ],
+    "args": []
+  },
+  "capabilities": {
+    "mcp": {
+      "global": "~/.codewhale/mcp.json",
+      "project": null,
+      "format": "json",
+      "key": "servers",
+      "codec": "standard",
+      "layout": "map",
+      "transports": [
+        "stdio",
+        "http"
+      ]
+    },
+    "skills": {
+      "target_id": "codewhale-user",
+      "global_dir": "~/.codewhale/skills",
+      "aliases": [
+        {
+          "target_id": "agents-user",
+          "global_dir": "~/.agents/skills"
+        },
+        {
+          "target_id": "claude-user",
+          "global_dir": "~/.claude/skills"
+        }
+      ],
+      "docs": "https://github.com/Hmbown/CodeWhale/blob/main/docs/CONFIGURATION.md",
+      "evidence": "official",
+      "verified_at": "2026-07-22",
+      "probes": [
+        {
+          "kind": "command",
+          "name": "codewhale"
+        },
+        {
+          "kind": "command",
+          "name": "codewhale-tui"
+        },
+        {
+          "kind": "path",
+          "path": "~/.codewhale"
+        }
+      ]
+    }
+  }
+}

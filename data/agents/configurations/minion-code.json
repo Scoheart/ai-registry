@@ -1,0 +1,57 @@
+{
+  "id": "minion-code",
+  "name": "Minion Code",
+  "category": "cli",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://github.com/femto/minion-code",
+  "evidence": "official-source",
+  "verified_at": "2026-07-22",
+  "note": "Arca 当前只管理官方 native 与 Claude 兼容 Skills 目录；MCP 仅支持显式 --config 文件，因此不提供静态 writer。",
+  "launcher": {
+    "kind": "cli",
+    "candidates": [
+      "mcode",
+      "minion-code"
+    ],
+    "args": []
+  },
+  "capabilities": {
+    "mcp": {
+      "global": null,
+      "project": null,
+      "format": "unknown",
+      "key": "",
+      "codec": "standard",
+      "layout": "map",
+      "transports": []
+    },
+    "skills": {
+      "target_id": "minion-user",
+      "global_dir": "~/.minion/skills",
+      "aliases": [
+        {
+          "target_id": "claude-user",
+          "global_dir": "~/.claude/skills"
+        }
+      ],
+      "docs": "https://github.com/femto/minion-code/blob/main/minion_code/skills/skill_loader.py",
+      "evidence": "official-source",
+      "verified_at": "2026-07-22",
+      "probes": [
+        {
+          "kind": "command",
+          "name": "mcode"
+        },
+        {
+          "kind": "command",
+          "name": "minion-code"
+        },
+        {
+          "kind": "path",
+          "path": "~/.minion"
+        }
+      ]
+    }
+  }
+}

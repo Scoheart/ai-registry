@@ -1,0 +1,59 @@
+{
+  "id": "freehand",
+  "name": "Freehand",
+  "category": "cli",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://github.com/microsoft/FreeHand/blob/main/docs/usage.md#mcp-servers",
+  "evidence": "official",
+  "verified_at": "2026-12-12",
+  "probes": [
+    {
+      "kind": "command",
+      "name": "freehand"
+    },
+    {
+      "kind": "path",
+      "path": "~/.freehand/config.json"
+    }
+  ],
+  "launcher": {
+    "kind": "cli",
+    "candidates": [
+      "freehand"
+    ],
+    "args": []
+  },
+  "capabilities": {
+    "mcp": {
+      "global": "~/.freehand/config.json",
+      "project": null,
+      "format": "json",
+      "key": "mcp_servers",
+      "codec": "url_inferred",
+      "layout": "map",
+      "transports": [
+        "stdio",
+        "http"
+      ]
+    },
+    "skills": {
+      "target_id": "freehand-user",
+      "global_dir": "~/.freehand/skills",
+      "aliases": [],
+      "docs": "https://github.com/microsoft/FreeHand/blob/main/docs/usage.md",
+      "evidence": "official",
+      "verified_at": "2026-12-12",
+      "probes": [
+        {
+          "kind": "command",
+          "name": "freehand"
+        },
+        {
+          "kind": "path",
+          "path": "~/.freehand/config.json"
+        }
+      ]
+    }
+  }
+}

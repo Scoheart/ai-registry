@@ -1,0 +1,42 @@
+{
+  "id": "agentkube",
+  "name": "Agentkube",
+  "category": "desktop",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://agentkube.mintlify.app/agents/mcp",
+  "evidence": "official",
+  "verified_at": "2026-07-22",
+  "note": "官方远程配置仅证实 SSE；Arca 保留每项 enabled 和未知策略字段。",
+  "probes": [
+    {
+      "kind": "path",
+      "path": "/Applications/Agentkube.app"
+    },
+    {
+      "kind": "path",
+      "path": "~/.agentkube"
+    }
+  ],
+  "launcher": {
+    "kind": "app",
+    "candidates": [
+      "Agentkube",
+      "AgentKube"
+    ]
+  },
+  "capabilities": {
+    "mcp": {
+      "global": "~/.agentkube/mcp.json",
+      "project": null,
+      "format": "json",
+      "key": "mcpServers",
+      "codec": "agentkube",
+      "layout": "map",
+      "transports": [
+        "stdio",
+        "http"
+      ]
+    }
+  }
+}

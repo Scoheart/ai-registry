@@ -1,0 +1,31 @@
+{
+  "id": "lmstudio",
+  "name": "LM Studio",
+  "category": "desktop",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://lmstudio.ai/docs/app/plugins/mcp",
+  "evidence": "official",
+  "verified_at": "2026-07-14",
+  "note": "官方文档已核验；Arca 仅管理用户级全局配置。",
+  "launcher": {
+    "kind": "app",
+    "candidates": [
+      "LM Studio"
+    ]
+  },
+  "capabilities": {
+    "mcp": {
+      "global": "~/.lmstudio/mcp.json",
+      "project": null,
+      "format": "json",
+      "key": "mcpServers",
+      "codec": "url_inferred",
+      "layout": "map",
+      "transports": [
+        "stdio",
+        "http"
+      ]
+    }
+  }
+}

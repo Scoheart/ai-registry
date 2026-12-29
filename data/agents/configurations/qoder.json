@@ -1,0 +1,53 @@
+{
+  "id": "qoder",
+  "name": "Qoder",
+  "category": "ide",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://docs.qoder.com/user-guide/chat/model-context-protocol",
+  "evidence": "official",
+  "verified_at": "2026-07-27",
+  "note": "Qoder IDE 的 My Servers 使用 ~/.qoder/mcp.json；不要与新 Qoder Desktop / Qoder CLI 的 ~/.qoder/settings.json 混用。",
+  "launcher": {
+    "kind": "app",
+    "candidates": [
+      "Qoder IDE",
+      "Qoder"
+    ],
+    "bundle_ids": [
+      "com.qoder.ide"
+    ]
+  },
+  "capabilities": {
+    "mcp": {
+      "global": "~/.qoder/mcp.json",
+      "project": null,
+      "format": "json",
+      "key": "mcpServers",
+      "codec": "qoder",
+      "layout": "map",
+      "transports": [
+        "stdio",
+        "http"
+      ]
+    },
+    "skills": {
+      "target_id": "qoder-user",
+      "global_dir": "~/.qoder/skills",
+      "aliases": [],
+      "docs": "https://docs.qoder.com/zh/extensions/skills",
+      "evidence": "official",
+      "verified_at": "2026-07-21",
+      "probes": [
+        {
+          "kind": "path",
+          "path": "/Applications/Qoder.app"
+        },
+        {
+          "kind": "path",
+          "path": "~/Library/Application Support/Qoder"
+        }
+      ]
+    }
+  }
+}

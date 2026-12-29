@@ -1,0 +1,72 @@
+{
+  "id": "codebuddy-cn-ide",
+  "name": "CodeBuddy CN",
+  "category": "ide",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://www.codebuddy.cn/docs/ide/User-guide/MCP",
+  "evidence": "official-source",
+  "verified_at": "2026-10-30",
+  "note": "已核验 4.12.2 原生插件、内置资源及用户级 Skills。Genie 默认使用 ~/.codebuddy；普通 IDE 扩展目录按当前 App 独立区分。原生 MCP 使用 ~/.codebuddy/mcp.json，模型与 MCP 设置通过原生界面管理。",
+  "probes": [
+    {
+      "kind": "path",
+      "path": "/Applications/CodeBuddy CN.app"
+    },
+    {
+      "kind": "path",
+      "path": "~/Applications/CodeBuddy CN.app"
+    }
+  ],
+  "launcher": {
+    "kind": "app",
+    "candidates": [
+      "CodeBuddy CN"
+    ],
+    "bundle_ids": [
+      "com.tencent.codebuddycn"
+    ]
+  },
+  "capabilities": {
+    "mcp": {
+      "global": null,
+      "project": null,
+      "format": "unknown",
+      "key": "",
+      "codec": "standard",
+      "layout": "map",
+      "transports": []
+    },
+    "skills": {
+      "target_id": "codebuddy-user",
+      "global_dir": "~/.codebuddy/skills",
+      "aliases": [
+        {
+          "target_id": "claude-user",
+          "global_dir": "~/.claude/skills"
+        },
+        {
+          "target_id": "agents-user",
+          "global_dir": "~/.agents/skills"
+        },
+        {
+          "target_id": "openclaw-user",
+          "global_dir": "~/.openclaw/skills"
+        }
+      ],
+      "docs": "https://www.codebuddy.ai/docs/ide/Features/Skills",
+      "evidence": "official-source",
+      "verified_at": "2026-10-30",
+      "probes": [
+        {
+          "kind": "path",
+          "path": "/Applications/CodeBuddy CN.app"
+        },
+        {
+          "kind": "path",
+          "path": "~/Applications/CodeBuddy CN.app"
+        }
+      ]
+    }
+  }
+}

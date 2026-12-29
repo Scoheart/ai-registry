@@ -1,0 +1,55 @@
+{
+  "id": "copilot-cli",
+  "name": "GitHub Copilot CLI",
+  "category": "cli",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://docs.github.com/en/copilot/how-tos/use-copilot-agents/coding-agent/extend-coding-agent-with-mcp",
+  "evidence": "official",
+  "verified_at": "2026-07-14",
+  "note": "官方文档已核验；Arca 仅管理用户级全局配置。",
+  "launcher": {
+    "kind": "cli",
+    "candidates": [
+      "copilot"
+    ],
+    "args": []
+  },
+  "capabilities": {
+    "mcp": {
+      "global": "~/.copilot/mcp-config.json",
+      "project": ".github/mcp.json",
+      "format": "json",
+      "key": "mcpServers",
+      "codec": "copilot",
+      "layout": "map",
+      "transports": [
+        "stdio",
+        "http"
+      ]
+    },
+    "skills": {
+      "target_id": "copilot-user",
+      "global_dir": "~/.copilot/skills",
+      "aliases": [
+        {
+          "target_id": "agents-user",
+          "global_dir": "~/.agents/skills"
+        }
+      ],
+      "docs": "https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-command-reference#skills-reference",
+      "evidence": "official",
+      "verified_at": "2026-07-16",
+      "probes": [
+        {
+          "kind": "command",
+          "name": "copilot"
+        },
+        {
+          "kind": "path",
+          "path": "~/.copilot"
+        }
+      ]
+    }
+  }
+}

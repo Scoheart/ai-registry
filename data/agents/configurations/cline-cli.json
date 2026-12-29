@@ -1,0 +1,50 @@
+{
+  "id": "cline-cli",
+  "name": "Cline CLI",
+  "category": "cli",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://github.com/cline/cline/blob/39ff2359f7e08231281539696e48a166ce49270c/sdk/packages/shared/src/storage/paths.ts",
+  "evidence": "official-source",
+  "verified_at": "2026-10-04",
+  "note": "当前官方源码解析用户级 ~/.cline/data/settings/cline_mcp_settings.json；不采用文档中尚未修正的 ~/.cline/mcp.json。与 Cline 插件共享目标，嵌套 transport 与策略字段由现有 codec 保留。",
+  "launcher": {
+    "kind": "cli",
+    "candidates": [
+      "cline"
+    ],
+    "args": []
+  },
+  "capabilities": {
+    "mcp": {
+      "project": null,
+      "format": "json",
+      "key": "mcpServers",
+      "codec": "cline",
+      "layout": "map",
+      "transports": [
+        "stdio",
+        "http"
+      ],
+      "global": "~/.cline/data/settings/cline_mcp_settings.json"
+    },
+    "skills": {
+      "target_id": "cline-user",
+      "global_dir": "~/.cline/skills",
+      "aliases": [],
+      "docs": "https://docs.cline.bot/customization/skills",
+      "evidence": "official",
+      "verified_at": "2026-10-04",
+      "probes": [
+        {
+          "kind": "command",
+          "name": "cline"
+        },
+        {
+          "kind": "path",
+          "path": "~/.cline"
+        }
+      ]
+    }
+  }
+}

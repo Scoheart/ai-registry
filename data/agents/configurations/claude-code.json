@@ -1,0 +1,91 @@
+{
+  "id": "claude-code",
+  "name": "Claude Code",
+  "category": "cli",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://docs.anthropic.com/en/docs/claude-code/mcp",
+  "evidence": "official",
+  "verified_at": "2026-07-14",
+  "note": "官方文档已核验；Arca 仅管理用户级全局配置。",
+  "launcher": {
+    "kind": "cli",
+    "candidates": [
+      "claude"
+    ],
+    "args": []
+  },
+  "capabilities": {
+    "mcp": {
+      "global": "~/.claude.json",
+      "project": ".mcp.json",
+      "format": "json",
+      "key": "mcpServers",
+      "codec": "explicit_type",
+      "layout": "map",
+      "transports": [
+        "stdio",
+        "http"
+      ]
+    },
+    "models": {
+      "paths": [
+        "~/.claude/settings.json"
+      ]
+    },
+    "skills": {
+      "target_id": "claude-user",
+      "global_dir": "~/.claude/skills",
+      "aliases": [],
+      "docs": "https://code.claude.com/docs/en/skills",
+      "evidence": "official",
+      "verified_at": "2026-07-16",
+      "probes": [
+        {
+          "kind": "command",
+          "name": "claude"
+        },
+        {
+          "kind": "path",
+          "path": "~/.claude"
+        }
+      ]
+    },
+    "subagents": {
+      "target_id": "claude-code-user",
+      "global_dir": "~/.claude/agents",
+      "format": "markdown",
+      "docs": "https://code.claude.com/docs/en/subagents",
+      "evidence": "official",
+      "verified_at": "2026-11-02",
+      "probes": [
+        {
+          "kind": "command",
+          "name": "claude"
+        },
+        {
+          "kind": "path",
+          "path": "~/.claude"
+        }
+      ]
+    },
+    "hooks": {
+      "target_id": "claude-code-user",
+      "config_file": "~/.claude/settings.json",
+      "format": "claude"
+    },
+    "startup_agents": {
+      "target_id": "claude-agents-user",
+      "cli_flag": "--agent",
+      "config_file": "~/.claude/settings.json",
+      "config_format": "json",
+      "config_key": "agent",
+      "global_dir": "~/.claude/agents",
+      "file_format": "claude-markdown",
+      "builtins": []
+    },
+    "plugins": {
+      "host": "claude"
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "dirac",
+  "name": "Dirac",
+  "category": "cli",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://github.com/dirac-run/dirac",
+  "evidence": "official-source",
+  "verified_at": "2026-07-22",
+  "note": "官方明确不支持 MCP；Arca 只管理内置全局 Skill 创建流程使用的共享 ~/.agents/skills。",
+  "launcher": {
+    "kind": "cli",
+    "candidates": [
+      "dirac"
+    ],
+    "args": []
+  },
+  "capabilities": {
+    "mcp": {
+      "global": null,
+      "project": null,
+      "format": "unknown",
+      "key": "",
+      "codec": "standard",
+      "layout": "map",
+      "transports": []
+    },
+    "skills": {
+      "target_id": "agents-user",
+      "global_dir": "~/.agents/skills",
+      "aliases": [
+        {
+          "target_id": "dirac-user",
+          "global_dir": "~/.dirac/skills"
+        },
+        {
+          "target_id": "claude-user",
+          "global_dir": "~/.claude/skills"
+        },
+        {
+          "target_id": "ai-user",
+          "global_dir": "~/.ai/skills"
+        }
+      ],
+      "docs": "https://github.com/dirac-run/dirac/blob/main/src/core/storage/skillsStorage.ts",
+      "evidence": "official-source",
+      "verified_at": "2026-07-22",
+      "probes": [
+        {
+          "kind": "command",
+          "name": "dirac"
+        },
+        {
+          "kind": "path",
+          "path": "~/.dirac"
+        }
+      ]
+    }
+  }
+}

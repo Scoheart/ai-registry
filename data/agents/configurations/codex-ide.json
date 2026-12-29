@@ -1,0 +1,59 @@
+{
+  "id": "codex-ide",
+  "name": "Codex",
+  "category": "plugin",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://learn.chatgpt.com/docs/config-file/config-basic",
+  "evidence": "official",
+  "verified_at": "2026-10-04",
+  "note": "官方文档确认 IDE 扩展与 Codex CLI 共用配置层；只管理用户级 MCP 与共享 Skills。Models 可从已有 Codex CLI 配置入口管理。",
+  "launcher": {
+    "kind": "app",
+    "candidates": [
+      "Visual Studio Code"
+    ],
+    "host_name": "VS Code"
+  },
+  "capabilities": {
+    "mcp": {
+      "project": null,
+      "format": "toml",
+      "key": "mcp_servers",
+      "codec": "codex",
+      "layout": "map",
+      "transports": [
+        "stdio",
+        "http"
+      ],
+      "global": "~/.codex/config.toml"
+    },
+    "models": {
+      "paths": [
+        "~/.codex/config.toml"
+      ]
+    },
+    "skills": {
+      "target_id": "agents-user",
+      "global_dir": "~/.agents/skills",
+      "aliases": [],
+      "docs": "https://developers.openai.com/codex/skills",
+      "evidence": "official",
+      "verified_at": "2026-10-04",
+      "probes": [
+        {
+          "kind": "path",
+          "path": "~/Library/Application Support/Code/User/globalStorage/openai.chatgpt"
+        }
+      ]
+    },
+    "hooks": {
+      "target_id": "codex-user",
+      "config_file": "~/.codex/hooks.json",
+      "format": "codex"
+    },
+    "plugins": {
+      "host": "codex"
+    }
+  }
+}

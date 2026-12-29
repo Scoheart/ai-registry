@@ -1,0 +1,30 @@
+{
+  "id": "minimax-code",
+  "name": "MiniMax Code",
+  "category": "cli",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://agent.minimax.io/download",
+  "evidence": "official-source",
+  "verified_at": "2026-07-16",
+  "note": "配置契约已从官方签名的 MiniMax Code 3.0.51 应用包核验；Arca 仅管理 ~/.mavis/mcp.json 中的 mcpServers。",
+  "capabilities": {
+    "mcp": {
+      "global": "~/.mavis/mcp.json",
+      "project": null,
+      "format": "json",
+      "key": "mcpServers",
+      "codec": "explicit_type",
+      "layout": "map",
+      "transports": [
+        "stdio",
+        "http"
+      ]
+    },
+    "models": {
+      "paths": [
+        "~/.mavis/config.yaml"
+      ]
+    }
+  }
+}

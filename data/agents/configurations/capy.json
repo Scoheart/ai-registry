@@ -1,0 +1,28 @@
+{
+  "id": "capy",
+  "name": "Capy",
+  "category": "desktop",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://docs.capy.ai/welcome",
+  "evidence": "official",
+  "verified_at": "2026-10-02",
+  "note": "Capy 是云端与本机编码 Agent，不是模型推理 Provider。其公开 API 管理线程、任务和评审；MCP、模型及 Drive Skills 在 Capy 内配置。未确认可由 Arca 安全写入的用户级配置文件；Arca 仅展示并提供桌面启动入口。",
+  "launcher": {
+    "kind": "app",
+    "candidates": [
+      "Capy"
+    ]
+  },
+  "capabilities": {
+    "mcp": {
+      "global": null,
+      "project": null,
+      "format": "unknown",
+      "key": "",
+      "codec": "standard",
+      "layout": "map",
+      "transports": []
+    }
+  }
+}

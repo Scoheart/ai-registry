@@ -1,0 +1,41 @@
+{
+  "id": "cortex-code-desktop",
+  "name": "Cortex Code",
+  "category": "desktop",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://docs.snowflake.com/en/user-guide/cortex-code/cortex-code-desktop/plugins",
+  "evidence": "official-source",
+  "verified_at": "2026-10-30",
+  "note": "官方 Cortex Code.app 1.23.1（com.snowflake.coco）的独立桌面原生插件与内置 Skills 只读观察；不与 CoCo CLI loader 或普通 IDE 扩展混同，不提供 MCP/Model/Skills writer。",
+  "probes": [
+    {
+      "kind": "path",
+      "path": "/Applications/Cortex Code.app"
+    },
+    {
+      "kind": "path",
+      "path": "~/Applications/Cortex Code.app"
+    }
+  ],
+  "launcher": {
+    "kind": "app",
+    "candidates": [
+      "Cortex Code"
+    ],
+    "bundle_ids": [
+      "com.snowflake.coco"
+    ]
+  },
+  "capabilities": {
+    "mcp": {
+      "global": null,
+      "project": null,
+      "format": "unknown",
+      "key": "",
+      "codec": "standard",
+      "layout": "map",
+      "transports": []
+    }
+  }
+}

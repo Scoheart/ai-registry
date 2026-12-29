@@ -1,0 +1,53 @@
+{
+  "id": "codebuddy-code",
+  "name": "CodeBuddy CLI",
+  "category": "cli",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://www.codebuddy.ai/docs/cli/mcp",
+  "evidence": "official-source",
+  "verified_at": "2026-10-30",
+  "note": "官方 npm 2.178.1；MCP 原生优先读取 ~/.codebuddy/.mcp.json，其次 mcp.json 和用户根 .codebuddy.json。Arca 默认管理首选路径，其他实际路径需显式配置，不迁移原文件。原生项目级暂停状态不由 Arca 写入。",
+  "launcher": {
+    "kind": "cli",
+    "candidates": [
+      "codebuddy"
+    ],
+    "args": []
+  },
+  "capabilities": {
+    "mcp": {
+      "global": "~/.codebuddy/.mcp.json",
+      "project": null,
+      "format": "json",
+      "key": "mcpServers",
+      "codec": "explicit_type",
+      "layout": "map",
+      "transports": [
+        "stdio",
+        "http"
+      ]
+    },
+    "skills": {
+      "target_id": "codebuddy-user",
+      "global_dir": "~/.codebuddy/skills",
+      "aliases": [],
+      "docs": "https://www.codebuddy.ai/docs/cli/skills",
+      "evidence": "official-source",
+      "verified_at": "2026-10-30",
+      "probes": [
+        {
+          "kind": "command",
+          "name": "codebuddy"
+        }
+      ]
+    },
+    "startup_agents": {
+      "target_id": "codebuddy-agents-user",
+      "cli_flag": "--agent",
+      "global_dir": "~/.codebuddy/agents",
+      "file_format": "claude-markdown",
+      "builtins": []
+    }
+  }
+}

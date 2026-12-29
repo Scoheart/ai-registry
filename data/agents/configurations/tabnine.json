@@ -1,0 +1,32 @@
+{
+  "id": "tabnine",
+  "name": "Tabnine",
+  "category": "plugin",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://docs.tabnine.com/main/getting-started/tabnine-agent/mcp-intro-and-setup",
+  "evidence": "official",
+  "verified_at": "2026-07-14",
+  "note": "官方文档已核验；HTTP headers 位于 requestInit.headers，Arca 保留 requestInit 的其它字段。",
+  "launcher": {
+    "kind": "app",
+    "candidates": [
+      "Visual Studio Code"
+    ],
+    "host_name": "VS Code"
+  },
+  "capabilities": {
+    "mcp": {
+      "global": "~/.tabnine/mcp_servers.json",
+      "project": null,
+      "format": "json",
+      "key": "mcpServers",
+      "codec": "tabnine",
+      "layout": "map",
+      "transports": [
+        "stdio",
+        "http"
+      ]
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "junie",
+  "name": "JetBrains Junie",
+  "category": "plugin",
+  "enabled": true,
+  "builtin": true,
+  "docs": "https://www.jetbrains.com/help/junie/model-context-protocol-mcp.html",
+  "evidence": "official",
+  "verified_at": "2026-07-14",
+  "note": "官方文档已核验；Arca 仅管理用户级全局配置。",
+  "capabilities": {
+    "mcp": {
+      "global": "~/.junie/mcp/mcp.json",
+      "project": ".junie/mcp/mcp.json",
+      "format": "json",
+      "key": "mcpServers",
+      "codec": "url_inferred",
+      "layout": "map",
+      "transports": [
+        "stdio",
+        "http"
+      ]
+    }
+  }
+}

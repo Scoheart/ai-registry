@@ -1,0 +1,38 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-29T14:40:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://trigger.dev/pricing 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-29T14:40:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "trigger-dev-free-5usd-usage-credits-monthly-20261229",
+  "model": "",
+  "models": [],
+  "platform": "Trigger.dev",
+  "product": "Trigger.dev",
+  "providers": [
+    {
+      "action_url": "https://trigger.dev/pricing",
+      "name": "Trigger.dev"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-29 巡查回官方页核验：['https://trigger.dev/pricing']",
+  "summary": "绑卡：绑卡口径官方未明示；$5 usage credits/month; 20 concurrent runs；周期：monthly；范围：Background tasks / AI agent compute on managed infra; official pricing FAQ confirms $5/month and upgrade needed once used; card requirement not confirmed on official page read (third-party reports conflict on card verification to unlock credits)。verified 2026-12-29；证据 ['https://trigger.dev/pricing']",
+  "title": "Trigger.dev：Trigger.dev Free: $5 usage credits every month",
+  "type": "免费层",
+  "url": "https://trigger.dev/pricing"
+}

@@ -1,0 +1,38 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-29T14:40:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://www.inngest.com/pricing 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-29T14:40:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "inngest-free-50k-executions-monthly-no-card-20261229",
+  "model": "",
+  "models": [],
+  "platform": "Inngest",
+  "product": "Inngest",
+  "providers": [
+    {
+      "action_url": "https://www.inngest.com/pricing",
+      "name": "Inngest"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-29 巡查回官方页核验：['https://www.inngest.com/pricing']",
+  "summary": "绑卡：免绑卡（官方明示）；50,000 executions/month; 500k events/month; 5 seats; 5 concurrent steps；周期：monthly；范围：Durable execution / background jobs orchestration; execution pauses at quota, no metered overage on Free。verified 2026-12-29；证据 ['https://www.inngest.com/pricing']",
+  "title": "Inngest：Inngest Free: 50k executions/month, no credit card",
+  "type": "免费层",
+  "url": "https://www.inngest.com/pricing"
+}

@@ -1,0 +1,38 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-29T14:40:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://www.cockroachlabs.com/cockroachdb/pricing/ 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-29T14:40:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "cockroachdb-basic-free-50m-ru-10gib-monthly-20261229",
+  "model": "",
+  "models": [],
+  "platform": "CockroachDB",
+  "product": "CockroachDB",
+  "providers": [
+    {
+      "action_url": "https://www.cockroachlabs.com/cockroachdb/pricing/",
+      "name": "CockroachDB"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-29 巡查回官方页核验：['https://www.cockroachlabs.com/cockroachdb/pricing/', 'https://docs.cockroachlabs.com/docs/cockroachcloud/plan-your-cluster-basic']",
+  "summary": "绑卡：绑卡口径官方未明示；50 million Request Units/month + 10 GiB storage/month (~$15 usage)；周期：monthly；范围：Serverless distributed SQL (Basic); card requirement not confirmed in official pricing snippet read, set null。verified 2026-12-29；证据 ['https://www.cockroachlabs.com/cockroachdb/pricing/', 'https://docs.cockroachlabs.com/docs/cockroachcloud/plan-your-cluster-basic']",
+  "title": "CockroachDB：CockroachDB Basic: 50M RUs + 10 GiB storage free monthly",
+  "type": "免费层",
+  "url": "https://www.cockroachlabs.com/cockroachdb/pricing/"
+}

@@ -1,0 +1,38 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-29T14:40:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://prod.imagekit.io/plans/ 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-29T14:40:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "imagekit-forever-free-20gb-bandwidth-3gb-storage-monthly-20261229",
+  "model": "",
+  "models": [],
+  "platform": "ImageKit",
+  "product": "ImageKit",
+  "providers": [
+    {
+      "action_url": "https://prod.imagekit.io/plans/",
+      "name": "ImageKit"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-29 巡查回官方页核验：['https://prod.imagekit.io/plans/']",
+  "summary": "绑卡：绑卡口径官方未明示；20 GB bandwidth/month; 3 GB DAM storage; 500 video units/month; 650 extension units; 2 users；周期：monthly bandwidth；范围：Image/video CDN, transformations and DAM; card requirement not stated on official plans page snippet read。verified 2026-12-29；证据 ['https://prod.imagekit.io/plans/']",
+  "title": "ImageKit：ImageKit Forever Free: 20GB bandwidth/month, 3GB DAM storage",
+  "type": "免费层",
+  "url": "https://prod.imagekit.io/plans/"
+}

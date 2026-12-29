@@ -1,0 +1,38 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-29T14:40:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://ably.com/compare/replicache-vs-ably 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-29T14:40:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "ably-free-6m-messages-500-mau-monthly-no-card-20261229",
+  "model": "",
+  "models": [],
+  "platform": "Ably",
+  "product": "Ably",
+  "providers": [
+    {
+      "action_url": "https://ably.com/compare/replicache-vs-ably",
+      "name": "Ably"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-29 巡查回官方页核验：['https://ably.com/compare/replicache-vs-ably']",
+  "summary": "绑卡：免绑卡（官方明示）；6,000,000 messages/month; 200 peak concurrent connections/channels on official compare page (newer MAU packaging reported elsewhere as 500 MAU/500 connections - verify at ingest)；周期：monthly；范围：Realtime pub/sub messaging; official Ably page states free package 6M monthly messages, no credit card required。verified 2026-12-29；证据 ['https://ably.com/compare/replicache-vs-ably']",
+  "title": "Ably：Ably Free: 6M messages/month, no credit card",
+  "type": "免费层",
+  "url": "https://ably.com/compare/replicache-vs-ably"
+}

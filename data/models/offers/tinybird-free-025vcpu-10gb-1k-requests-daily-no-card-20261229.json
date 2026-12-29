@@ -1,0 +1,38 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-29T14:40:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://www.tinybird.co/pricing 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-29T14:40:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "tinybird-free-025vcpu-10gb-1k-requests-daily-no-card-20261229",
+  "model": "",
+  "models": [],
+  "platform": "Tinybird",
+  "product": "Tinybird",
+  "providers": [
+    {
+      "action_url": "https://www.tinybird.co/pricing",
+      "name": "Tinybird"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-29 巡查回官方页核验：['https://www.tinybird.co/pricing', 'https://www.tinybird.co/docs/forward/pricing/free']",
+  "summary": "绑卡：免绑卡（官方明示）；0.25 vCPU (burst 3x); 10 GB storage; 1,000 requests/day/org; $25 LLM credits per billing cycle per docs；周期：ongoing / daily request cap；范围：Managed ClickHouse analytics API; official pricing and free-plan docs。verified 2026-12-29；证据 ['https://www.tinybird.co/pricing', 'https://www.tinybird.co/docs/forward/pricing/free']",
+  "title": "Tinybird：Tinybird Free: 0.25 vCPU, 10GB, 1k requests/day, no credit card",
+  "type": "免费层",
+  "url": "https://www.tinybird.co/pricing"
+}

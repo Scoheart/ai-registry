@@ -155,14 +155,14 @@ test('source data and public artifacts have separate, canonical locations', () =
   assert.deepEqual(agentArtifacts.filter(config), ['configurations.json', 'configurations.json.sha256']);
   assert.deepEqual(
     agentInputs.filter((name) => !config(name)),
-    ['offers'],
+    ['gateway', 'offers'],
   );
   assert.deepEqual(files('data/mcps'), ['offers', 'servers.json']);
   assert.deepEqual(files('data/models'), ['icons', 'labs', 'models', 'offers', 'pricing-rules.json', 'providers']);
   assert.deepEqual(files('dist'), ['agents', 'mcps', 'models']);
   assert.deepEqual(
     agentArtifacts.filter((name) => !config(name)),
-    ['offers.json', 'offers.json.sha256'],
+    ['gateway.json', 'gateway.json.sha256', 'offers.json', 'offers.json.sha256'],
   );
   assert.deepEqual(files('dist/mcps'), ['offers.json', 'offers.json.sha256', 'servers.json', 'servers.json.sha256']);
   for (const name of [

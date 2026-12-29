@@ -3,6 +3,7 @@ import { join } from 'node:path';
 
 import { z } from 'zod';
 
+import { readGateway } from './gateway.ts';
 import { compareAscii } from './shared/constants.ts';
 import { publicPageUrl } from './shared/url.ts';
 import { writeSnapshot } from './snapshots.ts';
@@ -209,6 +210,8 @@ export async function readAgentConfig(root: string) {
 }
 export async function writeAgentSnapshot(root: string) {
   const snapshot = await readAgentConfig(root);
+  const gateway = await readGateway(root, snapshot);
+  await writeSnapshot(join(root, 'dist', 'agents', 'gateway.json'), JSON.stringify(gateway, null, 2) + '\n');
   await writeSnapshot(join(root, 'dist', 'agents', 'configurations.json'), JSON.stringify(snapshot, null, 2) + '\n');
   return snapshot.agents.length;
 }

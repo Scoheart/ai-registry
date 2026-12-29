@@ -204,3 +204,9 @@ The publishing build verifies the checked-in index, shards and packs before comp
 For model submissions, provide explicit `connections` or a supported SDK with the API URL. A documentation page belongs in `doc`. Only set `models_url` for an actual model list on the primary origin. An inferred list address is a candidate, not proof of availability. Missing capabilities remain unknown. Context pricing uses `cost.tiers` when present, with `context_over_200k` retained for older consumers.
 
 Pull requests run read-only validation. Single-commit MCP data updates rebuild only the MCP snapshot, and single-commit offer updates rebuild only the three offer snapshots. A retry against a changed main branch rebuilds all catalogs.
+
+### Agent Gateway directory
+
+`npm run build:agents` also publishes [gateway.json](./dist/agents/gateway.json) and its [checksum](./dist/agents/gateway.json.sha256). Edit the five files under `data/agents/gateway/` to maintain discovery-only clients, backend identities, provider policies, protocol paths and reusable templates. Promote an identity to a native configuration by removing its discovery entry and adding its configuration in the same change. Backend identities carry display labels and client IDs. Executable selection, write access and model availability stay under local adapter control.
+
+Desktop and CLI pin this directory, the native configuration profiles, the model index and packs, and the MCP catalog to one commit. Runtime consumes a checked projection of the backend identities from that revision. Template selection produces a draft for review. Hooks and plugin selectors are limited to the declared kinds and sources. Personal configurations, accounts, credentials, assignments and activity stay on the device.

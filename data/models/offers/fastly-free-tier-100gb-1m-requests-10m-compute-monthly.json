@@ -1,0 +1,38 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-29T08:40:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://www.fastly.com/pricing 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-29T08:40:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "fastly-free-tier-100gb-1m-requests-10m-compute-monthly",
+  "model": "",
+  "models": [],
+  "platform": "Fastly",
+  "product": "Fastly",
+  "providers": [
+    {
+      "action_url": "https://www.fastly.com/pricing",
+      "name": "Fastly"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-29 巡查回官方页核验：['https://www.fastly.com/pricing']",
+  "summary": "绑卡：绑卡口径官方未明示；0-100GB bandwidth free (all regions), 0-1M delivery requests free, 0-5 TLS domains free, 0-100,000 image requests free, Compute 0-10M requests free + 0-100M vCPU-ms free, Object Storage 0-5GB free, KV 0-1GB free, DDoS 0-500,000 requests free；周期：monthly allowances on usage rate card；范围：Edge CDN + serverless Compute, not model API. Official pricing page does not state card policy; third-party sources conflict (one says card required since Nov 2025).。verified 2026-12-29；证据 ['https://www.fastly.com/pricing']",
+  "title": "Fastly：Fastly monthly free allowances",
+  "type": "免费层",
+  "url": "https://www.fastly.com/pricing"
+}

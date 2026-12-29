@@ -1,0 +1,38 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-29T08:40:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://www.algolia.com/pricing/free-plan 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-29T08:40:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "algolia-free-plan-10k-search-requests-50k-records-monthly-no-card",
+  "model": "",
+  "models": [],
+  "platform": "Algolia",
+  "product": "Algolia",
+  "providers": [
+    {
+      "action_url": "https://www.algolia.com/pricing/free-plan",
+      "name": "Algolia"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-29 巡查回官方页核验：['https://www.algolia.com/pricing/free-plan', 'https://www.algolia.com/policies/free-plan-details']",
+  "summary": "绑卡：免绑卡（官方明示）；10K search requests/month, 50K records, 5K recommendation requests/month, 5K crawls/month；周期：monthly, ongoing；范围：Hosted search/discovery API, not model inference. Official page: \"No credit card required\".。verified 2026-12-29；证据 ['https://www.algolia.com/pricing/free-plan', 'https://www.algolia.com/policies/free-plan-details']",
+  "title": "Algolia：Algolia Free plan",
+  "type": "免费层",
+  "url": "https://www.algolia.com/pricing/free-plan"
+}

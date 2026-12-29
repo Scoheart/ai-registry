@@ -1,0 +1,38 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-29T08:40:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://www.backblaze.com/cloud-storage/b2-ai-integrations 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-29T08:40:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "backblaze-b2-first-10gb-storage-free",
+  "model": "",
+  "models": [],
+  "platform": "Backblaze B2",
+  "product": "Backblaze B2",
+  "providers": [
+    {
+      "action_url": "https://www.backblaze.com/cloud-storage/b2-ai-integrations",
+      "name": "Backblaze B2"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-29 巡查回官方页核验：['https://www.backblaze.com/blog/when-is-cold-storage-the-right-choice-for-your-data/', 'https://www.backblaze.com/cloud-storage/b2-ai-integrations']",
+  "summary": "绑卡：绑卡口径官方未明示；First 10GB storage free, free egress up to 3x average monthly storage, then $6.95/TB/month；周期：ongoing monthly allowance；范围：S3-compatible object storage, not compute/inference. Card policy not stated on official pages read; official pricing page itself was not opened, evidence is official blog/integrations pages.。verified 2026-12-29；证据 ['https://www.backblaze.com/blog/when-is-cold-storage-the-right-choice-for-your-data/', 'https://www.backblaze.com/cloud-storage/b2-ai-integrations']",
+  "title": "Backblaze B2：Backblaze B2 first 10GB free",
+  "type": "免费层",
+  "url": "https://www.backblaze.com/cloud-storage/b2-ai-integrations"
+}

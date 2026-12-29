@@ -1,0 +1,38 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-29T08:40:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://www.helicone.ai/pricing 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-29T08:40:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "helicone-hobby-free-10k-requests-monthly",
+  "model": "",
+  "models": [],
+  "platform": "Helicone",
+  "product": "Helicone",
+  "providers": [
+    {
+      "action_url": "https://www.helicone.ai/pricing",
+      "name": "Helicone"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-29 巡查回官方页核验：['https://www.helicone.ai/pricing']",
+  "summary": "绑卡：绑卡口径官方未明示；10,000 requests/month, 1GB storage, 1 seat/1 org, 7-day retention, 10 logs/min ingestion；周期：monthly, ongoing；范围：LLM observability/AI gateway; page banner says now part of Experiential Labs. Official pricing page does not state card policy.。verified 2026-12-29；证据 ['https://www.helicone.ai/pricing']",
+  "title": "Helicone：Helicone Hobby free plan",
+  "type": "免费层",
+  "url": "https://www.helicone.ai/pricing"
+}

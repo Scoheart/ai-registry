@@ -1,0 +1,38 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-29T08:40:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://buildkite.com/pricing/ 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-29T08:40:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "buildkite-free-plan-2000-linux-vcpu-minutes-monthly-no-card",
+  "model": "",
+  "models": [],
+  "platform": "Buildkite",
+  "product": "Buildkite",
+  "providers": [
+    {
+      "action_url": "https://buildkite.com/pricing/",
+      "name": "Buildkite"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-29 巡查回官方页核验：['https://buildkite.com/pricing/']",
+  "summary": "绑卡：免绑卡（官方明示）；Up to 5 users, 10 concurrent jobs, up to 2,000 Linux vCPU minutes/month, 250k test executions/month, 1GB/month OpenTelemetry traces; also 30-day all-access trial；周期：monthly, ongoing (plus one-time 30-day all-access trial)；范围：CI/CD orchestration + hosted agents. Official pricing page: \"No credit card required\" / \"Start Free or Pro with 30 days of the all-access trial. No credit card or commitment.\"。verified 2026-12-29；证据 ['https://buildkite.com/pricing/']",
+  "title": "Buildkite：Buildkite Free plan",
+  "type": "免费层",
+  "url": "https://buildkite.com/pricing/"
+}

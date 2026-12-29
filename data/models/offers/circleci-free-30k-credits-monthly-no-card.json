@@ -1,0 +1,38 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-29T08:40:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://circleci.com/pricing/ 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-29T08:40:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "circleci-free-30k-credits-monthly-no-card",
+  "model": "",
+  "models": [],
+  "platform": "CircleCI",
+  "product": "CircleCI",
+  "providers": [
+    {
+      "action_url": "https://circleci.com/pricing/",
+      "name": "CircleCI"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-29 巡查回官方页核验：['https://circleci.com/pricing/']",
+  "summary": "绑卡：免绑卡（官方明示）；30,000 free credits/month (expire monthly, no rollover; ~3,000 min at Linux Medium 10 credits/min), 5 active users, 30x concurrency, 2GB storage, 1GB network; open-source projects up to 400,000 credits/month Linux/Arm/Docker；周期：monthly, ongoing；范围：CI/CD compute, no GPU on Free. Official page: \"No credit card required\".。verified 2026-12-29；证据 ['https://circleci.com/pricing/']",
+  "title": "CircleCI：CircleCI Free plan",
+  "type": "免费层",
+  "url": "https://circleci.com/pricing/"
+}

@@ -1,0 +1,38 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-29T08:40:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://www.meilisearch.com/pricing 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-29T08:40:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "meilisearch-cloud-14day-free-trial-no-card",
+  "model": "",
+  "models": [],
+  "platform": "Meilisearch Cloud",
+  "product": "Meilisearch Cloud",
+  "providers": [
+    {
+      "action_url": "https://www.meilisearch.com/pricing",
+      "name": "Meilisearch Cloud"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-29 巡查回官方页核验：['https://www.meilisearch.com/pricing']",
+  "summary": "绑卡：免绑卡（官方明示）；14-day free trial of managed Cloud (then from ~$20/month, XS 0.5 vCPU/1GB RAM + 32GiB disk)；周期：one-time 14 days；范围：Managed search (full-text/vector/hybrid), not model inference. Official pricing page: \"No credit card required to start\" and FAQ \"14-day free trial. No credit card required to start.\"。verified 2026-12-29；证据 ['https://www.meilisearch.com/pricing']",
+  "title": "Meilisearch Cloud：Meilisearch Cloud 14-day free trial",
+  "type": "免费层",
+  "url": "https://www.meilisearch.com/pricing"
+}

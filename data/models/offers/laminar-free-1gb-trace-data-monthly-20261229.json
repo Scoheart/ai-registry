@@ -1,0 +1,38 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-29T20:25:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://laminar.sh/docs/platform/usage-limits 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-29T20:25:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "laminar-free-1gb-trace-data-monthly-20261229",
+  "model": "",
+  "models": [],
+  "platform": "Laminar",
+  "product": "Laminar",
+  "providers": [
+    {
+      "action_url": "https://laminar.sh/docs/platform/usage-limits",
+      "name": "Laminar"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-29 巡查回官方页核验：['https://laminar.sh/docs/platform/usage-limits', 'https://laminar.sh/blog/laminar-vs-braintrust']",
+  "summary": "绑卡：绑卡口径官方未明示；1 GB compressed trace data per billing cycle, 1 project, 1 seat；周期：monthly；范围：Agent observability; 7-day data access, no overage, no Signals, includes 14-day Pro trial。verified 2026-12-29；证据 ['https://laminar.sh/docs/platform/usage-limits', 'https://laminar.sh/blog/laminar-vs-braintrust']",
+  "title": "Laminar：Laminar Free: 1 GB trace data",
+  "type": "免费层",
+  "url": "https://laminar.sh/docs/platform/usage-limits"
+}

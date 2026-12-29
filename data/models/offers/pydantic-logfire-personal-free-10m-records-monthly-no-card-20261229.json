@@ -1,0 +1,38 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-29T20:25:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://pydantic.dev/pricing 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-29T20:25:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "pydantic-logfire-personal-free-10m-records-monthly-no-card-20261229",
+  "model": "",
+  "models": [],
+  "platform": "Pydantic",
+  "product": "Pydantic",
+  "providers": [
+    {
+      "action_url": "https://pydantic.dev/pricing",
+      "name": "Pydantic"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-29 巡查回官方页核验：['https://pydantic.dev/pricing', 'https://pydantic.dev/logfire']",
+  "summary": "绑卡：免绑卡（官方明示）；10M telemetry records/month ($20 free usage), 3 projects；周期：monthly；范围：LLM/app observability; ingestion pauses at limit, hard-capped $0。verified 2026-12-29；证据 ['https://pydantic.dev/pricing', 'https://pydantic.dev/logfire']",
+  "title": "Pydantic：Pydantic Logfire Personal free: 10M records/month",
+  "type": "免费层",
+  "url": "https://pydantic.dev/pricing"
+}

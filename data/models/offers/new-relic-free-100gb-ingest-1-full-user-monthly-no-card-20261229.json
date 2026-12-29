@@ -1,0 +1,38 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-29T20:25:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://newrelic.com/pricing/free-tier 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-29T20:25:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "new-relic-free-100gb-ingest-1-full-user-monthly-no-card-20261229",
+  "model": "",
+  "models": [],
+  "platform": "New Relic",
+  "product": "New Relic",
+  "providers": [
+    {
+      "action_url": "https://newrelic.com/pricing/free-tier",
+      "name": "New Relic"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-29 巡查回官方页核验：['https://newrelic.com/pricing/free-tier', 'https://newrelic.com/pricing']",
+  "summary": "绑卡：免绑卡（官方明示）；100 GB data ingest/month, 1 full platform user, unlimited basic users；周期：monthly；范围：Observability platform; >=8-day retention; ingest stops at cap until next month or upgrade。verified 2026-12-29；证据 ['https://newrelic.com/pricing/free-tier', 'https://newrelic.com/pricing']",
+  "title": "New Relic：New Relic free tier: 100 GB ingest + 1 full platform user",
+  "type": "免费层",
+  "url": "https://newrelic.com/pricing/free-tier"
+}

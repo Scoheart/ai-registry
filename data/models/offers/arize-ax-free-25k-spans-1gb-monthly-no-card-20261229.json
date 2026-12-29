@@ -1,0 +1,38 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-29T20:25:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://arize.com/pricing/ 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-29T20:25:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "arize-ax-free-25k-spans-1gb-monthly-no-card-20261229",
+  "model": "",
+  "models": [],
+  "platform": "Arize AI",
+  "product": "Arize AI",
+  "providers": [
+    {
+      "action_url": "https://arize.com/pricing/",
+      "name": "Arize AI"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-29 巡查回官方页核验：['https://arize.com/pricing/', 'https://arize.com/docs/ax/security-and-settings/pricing-and-usage']",
+  "summary": "绑卡：免绑卡（官方明示）；25k trace spans/month, 1 GB ingestion/month, 10 Signal issues/month；周期：monthly；范围：AI agent observability/evaluation SaaS; 15-day retention, unlimited users/evals。verified 2026-12-29；证据 ['https://arize.com/pricing/', 'https://arize.com/docs/ax/security-and-settings/pricing-and-usage']",
+  "title": "Arize AI：Arize AX Free: 25k spans/month",
+  "type": "免费层",
+  "url": "https://arize.com/pricing/"
+}

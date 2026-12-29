@@ -1,12 +1,12 @@
 {
   "id": "zro-moonmath-free-daily-glm53-deepseek-flash-20261108",
-  "title": "Zro（MoonMath.ai）免费档：GLM-5.3 Flash / DeepSeek V4.1 Flash 每日免费额度（OpenAI 兼容）",
-  "model": "GLM-5.3 Flash / DeepSeek V4.1 Flash",
+  "title": "Zro（MoonMath.ai）免费档：DeepSeek V4.1 Flash 每日额度（256K 上下文，免费请求可能留存）",
+  "model": "DeepSeek V4.1 Flash（deepseek-v4.1-flash）",
   "type": "额度",
   "deadline": null,
   "url": "https://x.com/Akasheth_/status/2119116133324435595",
-  "summary": "MoonMath.ai 旗下面向编程 Agent 的私有推理服务 Zro 提供 Free 计划：$0/月，GLM-5.3 Flash 与 DeepSeek V4.1 Flash 每天含免费用量、每日重置；OpenAI 兼容（/v1 Completions/Responses）及 Anthropic Messages 接口，零请求留存、不拿请求训练。官方文档提供 zro CLI 一键接 Claude Code/Codex/OpenCode/Cursor/Cline 等。每日具体额度官网未写明数字。也可 npm i -g @moonmath-ai/zro 后 zro login、zro launch opencode；Quickstart 写着「订阅或买包」，如免费档调不通需买 $5 用量包；其他模型付费。",
-  "source": "X @Akasheth_；官方 https://zro.moonmath.ai/pricing 核实",
+  "summary": "官方现行定价仅将 DeepSeek V4.1 Flash（deepseek-v4.1-flash）列入 $0/月 Free 每日额度，日额度数量、重置具体时刻和卡要求未公布；免费上下文上限 256K tokens，GLM 等其他模型不再列为免费。OpenAI Completions/Responses 和 Anthropic Messages 兼容。官方隐私及服务条款明确：免费日额度请求可能保留内容与日志，零请求留存及不训练条款不适用于该额度；不要发送机密、私有代码或个人敏感数据。付费订阅和用量包另计，不因免费档不可用而自动充值。",
+  "source": "https://zro.moonmath.ai/pricing · https://zro.moonmath.ai/docs/privacy · https://zro.moonmath.ai/terms · https://zro.moonmath.ai/docs/models/deepseek-v4.1-flash",
   "collected_at": "2026-11-08T02:45:00+08:00",
   "expired": false,
   "source_post_id": "2119116133324435595",
@@ -20,11 +20,7 @@
   "models": [
     {
       "name": "DeepSeek V4.1 Flash",
-      "action_url": "https://zro.moonmath.ai/docs"
-    },
-    {
-      "name": "GLM-5.3 Flash",
-      "action_url": "https://zro.moonmath.ai/docs"
+      "action_url": "https://zro.moonmath.ai/docs/models/deepseek-v4.1-flash"
     }
   ],
   "scenes": [
@@ -37,29 +33,20 @@
   "platform": "MoonMath / Zro",
   "claim_guide": [
     {
-      "step": "打开入口",
-      "detail": "打开该平台的官网、控制台或文档中给出的注册页。可用的官方入口包括：Zro（MoonMath.ai）：https://zro.moonmath.ai/pricing",
+      "step": "核对当前免费资格",
+      "detail": "阅读官方现行 Free 档条款及隐私政策，确认免费额度和模型；不要自动充值。",
       "url": "https://zro.moonmath.ai/pricing"
     },
     {
-      "step": "登录或注册",
-      "detail": "打开登录或注册页，优先点「Continue with Google / 使用 Google 登录」。没有谷歌按钮时，再用邮箱注册（推荐 Gmail），然后到邮箱查收验证邮件或验证码。不要勾选不必要的营销订阅。遇到手机验证、绑卡、实名或人机验证且无法继续时，请自行在该页完成，不要寻找绕过方法",
-      "url": "https://zro.moonmath.ai/pricing"
-    },
-    {
-      "step": "领取额度或创建 API Key",
-      "detail": "如何领取：打开 https://zro.moonmath.ai/pricing 点 Start free → 注册/登录账号（Free 计划 $0，官网未要求订阅）→ Account → API keys 新建 sk- 开头的 Key → base URL 填 https://zro.moonmath.ai/v1（Claude Code 用 https://zro.moonmath.ai），模型 deepseek-v4.1-flash 或 glm-5.3-flash。也可 npm i -g @moonmath-ai/zro 后 zro login、zro launch opencode。免费额度每天重置，具体数字未公开。Quickstart 写着「订阅或买包」，如免费档调不通需买 $5 用量包。其他模型付费。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
-    },
-    {
-      "step": "建议的密钥设置",
-      "detail": "能设过期时间就选大约一周，能设额度上限就设较低上限。若页面只有「永久」或没有限额选项，按实际界面创建，并尽快把密钥放到安全的地方，而不是聊天记录里"
-    },
-    {
-      "step": "验证是否成功",
-      "detail": "回到控制台查看免费额度、余额、模型列表或订单/密钥列表，确认对应项目已经出现。如果是 API，把密钥放到环境变量里，按官方文档发一条最小请求。能正常返回即表示领取成功"
+      "step": "仅使用明确免费模型",
+      "detail": "按照官方文档创建自己的 Key；选择 deepseek-v4.1-flash，不发送私有代码、机密和个人敏感信息。",
+      "url": "https://zro.moonmath.ai/docs"
     }
   ],
   "claim_steps": [
-    "打开 https://zro.moonmath.ai/pricing 点 Start free → 注册/登录账号（Free 计划 $0，官网未要求订阅）→ Account → API keys 新建 sk- 开头的 Key → base URL 填 https://zro.moonmath.ai/v1（Claude Code 用 https://zro.moonmath.ai），模型 deepseek-v4.1-flash 或 glm-5.3-flash。"
-  ]
+    "确认 Free 档和每日剩余额度，使用官方说明注册/创建 Key。",
+    "仅调用明确免费模型 deepseek-v4.1-flash；不启用付费回退，不提交敏感内容。"
+  ],
+  "free_terms": "仅 DeepSeek V4.1 Flash 免费每日用量，256K 上下文；每日额度数量未公开；免费请求不享受零留存和不训练承诺。",
+  "updated_at": "2026-12-29T13:09:31.163503+00:00"
 }

@@ -1,0 +1,18 @@
+{
+  "id": "heli-free-models-20-daily-20261230",
+  "title": "Heli：13 个免费模型，零余额每天 20 次 API 请求",
+  "summary": "俄罗斯聚合模型 API；官方 12 月 30 日免费目录列 12 个 chat 与 1 个 embedding（例如 z-ai/glm-5.3:free、prime-intellect/intellect-4:free、nvidia/nemotron-3.5-lightning:free、nvidia/nemotron-3.5-embed-8b:free）。经邮箱验证，零余额可按账号共享 4 RPM/20 请求每日，无需充值；充值后 10 RPM/60 每日，不属于无条件免费档；当前官方页面与较早社区 10 RPM/100 每日说法不同，以官方为准。免费目录动态变化，仅用明确 :free ID，OpenAI-compatible https://getheli.ru/v1；429/404 模型侧错误不消耗日额度，超限 429。用于测试和原型，不保证全球地域可用、稳定性或永久免费；模型 liquid/lfm-3-1.7b:free 可能保存请求和输出，不发送敏感或商业数据。付费模型需正余额，勿使用自动付费回退。匿名 /v1/models 返回 401，按文档需 Key，未实测推理。",
+  "url": "https://getheli.ru/free",
+  "platform": "Heli",
+  "product": "OpenAI-compatible API free models",
+  "type": "每日免费额度",
+  "free_terms": "邮箱验证，零余额 4 RPM/20 请求/日/账号，12 chat + 1 embedding；充值后的 10 RPM/60 日不计免费。",
+  "source": "https://getheli.ru/free · https://getheli.ru/docs · https://getheli.ru/security · https://getheli.ru/legal/terms",
+  "barriers": [
+    "need_signup",
+    "need_key"
+  ],
+  "collected_at": "2026-12-30T01:00:00Z",
+  "expired": false,
+  "deadline": null
+}

@@ -1,0 +1,38 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-30T20:20:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://keenable.ai/pricing 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-30T20:20:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "keenable-search-api-free-100k-requests-monthly-no-card-20261230",
+  "model": "",
+  "models": [],
+  "platform": "Keenable",
+  "product": "Keenable",
+  "providers": [
+    {
+      "action_url": "https://keenable.ai/pricing",
+      "name": "Keenable"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-30 巡查回官方页核验：https://keenable.ai/pricing",
+  "summary": "Every organization gets 100,000 search/fetch requests per month free (resets monthly on org creation day, 10 RPS default), then $4/1,000. Official pricing FAQ: no credit card to start; card only to buy credits/auto top-up. Docs caveat: disposable/privacy-mail signups start at 1,000/month until a card is saved. Keyless shared pool 1,000 req/hour/IP also free. 绑卡：免绑卡（官方明示）；条款：100K requests/month recurring, no card (regular email); $4/1,000 after。verified 2026-12-30。",
+  "title": "Keenable Search API: 100K free requests/month, no card",
+  "type": "免费层",
+  "url": "https://keenable.ai/pricing"
+}

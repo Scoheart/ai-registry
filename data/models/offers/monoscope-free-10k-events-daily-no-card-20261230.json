@@ -1,0 +1,38 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-30T20:20:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://www.monoscopehq.com/pricing/?workload=25,20 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-30T20:20:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "monoscope-free-10k-events-daily-no-card-20261230",
+  "model": "",
+  "models": [],
+  "platform": "Monoscope",
+  "product": "Monoscope",
+  "providers": [
+    {
+      "action_url": "https://www.monoscopehq.com/pricing/?workload=25,20",
+      "name": "Monoscope"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-30 巡查回官方页核验：https://www.monoscopehq.com/pricing/?workload=25,20",
+  "summary": "Official pricing page: Free up to 10k events/day (request/response bodies included, 1 user/project owner, 30 days logs/traces, 13 months metrics), no credit card; over limit it samples rather than cutting off. Cloud $29/month for 20M events. Self-hosted Community Edition AGPL-3.0 free. 绑卡：免绑卡（官方明示）；条款：10k events/day recurring, no card, 1 user。verified 2026-12-30。",
+  "title": "Monoscope Free: 10k events/day, no card",
+  "type": "免费层",
+  "url": "https://www.monoscopehq.com/pricing/?workload=25,20"
+}

@@ -9881,6 +9881,194 @@
           }
         }
       }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "com.scoheart/toolercat",
+        "description": "Free remote MCP with 22 web/data tools; no sign-up or API key.",
+        "title": "ToolerCat",
+        "version": "1.0.0",
+        "websiteUrl": "https://toolercat.com/api/mcp-server/",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://toolercat.com/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "com.scoheart/catalog": {
+          "description": "Free remote MCP server with 22 web/data tools; no sign-up, API key or payment; 3,000 tool calls/IP/day resetting 00:00 UTC. Official page: free, no sign-up/API key/payment; 22 tools; 3,000 tool calls/IP/day resetting 00:00 UTC, plus an overall daily limit. Verified 2026-12-31 (Beijing). Not in repo servers.json (269 servers) or mcps/offers (115). Evidence: https://toolercat.com/api/mcp-server/",
+          "arca": {
+            "name": "toolercat",
+            "tags": [
+              "tools",
+              "web"
+            ],
+            "remote": 0
+          }
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "com.scoheart/fieldgrid",
+        "description": "Key-free remote MCP with 18 read-only web-data tools.",
+        "title": "FieldGrid",
+        "version": "1.0.0",
+        "websiteUrl": "https://github.com/fieldgridapi/fieldgrid-mcp",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://fg-api.viewcourier.com/mcp",
+            "headers": [
+              {
+                "name": "Authorization",
+                "value": "Bearer {FIELDGRID_API_KEY}",
+                "variables": {
+                  "FIELDGRID_API_KEY": {
+                    "isRequired": false,
+                    "isSecret": true
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "_meta": {
+        "com.scoheart/catalog": {
+          "description": "Key-free remote MCP with 18 read-only web-data tools; free tier 50 tool calls/day/IP; optional Bearer key for higher limits. Official repo README: key-free remote MCP, 18 read-only web-data tools; free tier 50 tool calls/day/IP plus shared daily cap; Pro $19/mo 10,000 calls/month. Local Apify-backed variant needs own APIFY_TOKEN and is not the free route. Not in repo. Evidence: https://github.com/fieldgridapi/fieldgrid-mcp",
+          "arca": {
+            "name": "fieldgrid",
+            "tags": [
+              "web",
+              "data"
+            ],
+            "remote": 0
+          },
+          "gateway": {
+            "auth": "bearer"
+          }
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "com.scoheart/hproxy",
+        "description": "Free proxy list, checker and IP lookup MCP tools; no key needed.",
+        "title": "HProxy",
+        "version": "1.0.0",
+        "websiteUrl": "https://github.com/hproxy-com/hproxy-mcp",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://mcp.hproxy.com/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "com.scoheart/catalog": {
+          "description": "Free proxy list, checker and IP lookup MCP tools; no key or account for the 3 free tools. Official repo: free proxy list/checker/IP lookup, no key/account/install; checker limits per IP 120 burst then 5/s and 300,000 proxies/day. Note: server itself dates to 2026-09-30 in registry, newly promoted Dec 2026; still unrecorded in repo. Public proxies warning applies. Evidence: https://github.com/hproxy-com/hproxy-mcp",
+          "arca": {
+            "name": "hproxy",
+            "tags": [
+              "proxy",
+              "network"
+            ],
+            "remote": 0
+          }
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "com.scoheart/domain-audit-free",
+        "description": "Free MCP for email-security, AI-readiness and domain audits.",
+        "title": "Domain Audit Free",
+        "version": "1.0.0",
+        "websiteUrl": "https://domain-audit-free.timotheebusch.workers.dev/mcp-server",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://domain-audit-free.timotheebusch.workers.dev/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "com.scoheart/catalog": {
+          "description": "Free remote MCP for email-security, AI-readiness and full domain audits; no account, API key or payment. Official site: free, no account/API key/payment; 3 tools (email security, AI readiness, full domain audit); no numeric rate limit published, asks reasonable use, batches limited to 10 requests. Published to official MCP registry 2026-12-28 per author post (lead only). Not in repo. Evidence: https://domain-audit-free.timotheebusch.workers.dev/mcp-server",
+          "arca": {
+            "name": "domain-audit-free",
+            "tags": [
+              "domain",
+              "audit"
+            ],
+            "remote": 0
+          }
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "com.scoheart/nene-video",
+        "description": "Free MCP video planning with preview keyframes and storyboards.",
+        "title": "NENE Video",
+        "version": "1.0.0",
+        "websiteUrl": "https://nene.video/can-claude-make-videos",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://mcp.nene.video/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "com.scoheart/catalog": {
+          "description": "Free MCP video planning: preview keyframes (3/hr/IP), storyboards and motion code; watermark-free MP4 export is paid. Official page (updated 2026-12-16): connecting 100% free, zero API key/login; free preview keyframe image 3/hr/IP, storyboard and motion-code tools free; watermark-free MP4 export is paid one-time packs from $9.90, so free scope is preview/planning only. Not in repo. Evidence: https://nene.video/can-claude-make-videos",
+          "arca": {
+            "name": "nene-video",
+            "tags": [
+              "video"
+            ],
+            "remote": 0
+          }
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "com.scoheart/logbrew",
+        "description": "Hosted MCP included on every LogBrew tier, including Free.",
+        "title": "LogBrew",
+        "version": "1.0.0",
+        "websiteUrl": "https://logbrew.co/en/pricing",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://logbrew.co/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "com.scoheart/catalog": {
+          "description": "Hosted MCP included on every tier including Free ($0/mo, no card to start); account sign-in with per-project approval for write actions. Official pricing: Free $0/mo, start without a card; 100,000 errors, 50 GB logs/actions, 50 GB app metrics, 50M trace spans/month, 30-day retention, unlimited members/projects; hosted MCP included on every tier including Free. Not in repo servers/offers. Evidence: https://logbrew.co/en/pricing https://docs.logbrew.co",
+          "arca": {
+            "name": "logbrew",
+            "tags": [
+              "observability",
+              "logs"
+            ],
+            "remote": 0
+          }
+        }
+      }
     }
   ]
 }

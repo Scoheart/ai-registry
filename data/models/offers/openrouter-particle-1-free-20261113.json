@@ -7,8 +7,8 @@
   "type": "API",
   "deadline": null,
   "url": "https://openrouter.ai/particle-ai/particle-1:free",
-  "source": "OpenRouter 官方模型接口 /api/v1/models（2026-11-13 08:10 北京抓取，04:10 那轮还没有）；2026-12-02 状态更新：官方 /api/v1/models 已无 :free 变体（本轮 2026-12-02 09:10 核验）",
-  "summary": "据 OpenRouter 官方 GET https://openrouter.ai/api/v1/models 核验：2026-12-03 15:00 档起，先前下架的 particle-ai/particle-1:free 已重新出现在零价目录；21:00 档再次抓取仍在名单中，端点接口仍返回 1 条零价端点。输入输出均为 $0。门槛只需 OpenRouter 账号与 API Key，不用绑卡，受免费模型限速约束。官方未另发重新上架公告，也未公布新的免费截止时间。这是托管推理接口，不是开源权重。",
+  "source": "https://openrouter.ai/api/v1/models",
+  "summary": "2026-12-30 核验，particle-ai/particle-1:free 的输入和输出均为零价，可通过 OpenRouter 的聊天接口调用。受账户的免费模型共享限流约束，官方未公布截止时间。请选择完整的免费型号，避免误用同名付费版。",
   "claim_steps": [
     "登录 OpenRouter，在 Keys 页面创建 API Key（建议设低额度上限）",
     "在模型页确认 particle-ai/particle-1:free 价格仍为 $0",
@@ -63,13 +63,9 @@
   "category": "providers",
   "collected_at": "2026-11-13T08:20:00+08:00",
   "expired": false,
-  "auto_claim": {
-    "status": "needs_user",
-    "note": "官方目录已无 particle-ai/particle-1:free 可用端点，不能再按免费线路调用。未实际发推理请求。",
-    "at": "2026-12-02T09:10:00+08:00"
-  },
-  "update_note": "2026-12-03 15:00 档起官方零价目录重新出现 particle-ai/particle-1:free；21:00 档再次抓取仍在零价名单，endpoints 仍返回 1 条零价端点。取消过期标记。",
-  "updated_at": "2026-12-03T21:16:53+08:00",
-  "last_verified_at": "2026-12-03T21:16:53+08:00",
+  "auto_claim": null,
+  "update_note": "2026-12-02 曾下架，12 月 3 日重新上架，12 月 30 日复核仍在官方零价目录。",
+  "updated_at": "2026-12-30T11:06:00Z",
+  "last_verified_at": "2026-12-30T11:06:00Z",
   "section": "provider"
 }

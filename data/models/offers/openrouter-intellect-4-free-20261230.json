@@ -1,0 +1,43 @@
+{
+  "id": "openrouter-intellect-4-free-20261230",
+  "title": "OpenRouter 上的 INTELLECT-4 免费聊天线路",
+  "platform": "OpenRouter",
+  "product": "OpenRouter",
+  "model": "prime-intellect/intellect-4:free",
+  "type": "API",
+  "category": "providers",
+  "section": "provider",
+  "deadline": null,
+  "expired": false,
+  "url": "https://openrouter.ai/prime-intellect/intellect-4:free",
+  "summary": "INTELLECT-4 免费版于 2026-12-19 上架。输入和输出均为零价，受 OpenRouter 免费模型的通用限流约束。此版本与其他免费模型共享请求额度，达到上限后请等待额度恢复。去掉 :free 后缀会选中另一条收费线路。",
+  "source": "https://openrouter.ai/api/v1/models",
+  "claim_steps": [
+    "登录 OpenRouter，使用已有的 API Key 或在 Keys 页面创建一把。",
+    "在模型页核实免费版本仍然在线，输入和输出单价均为零。",
+    "在聊天请求中指定 prime-intellect/intellect-4:free，保留完整后缀。"
+  ],
+  "claim_guide": [
+    {
+      "step": "核对免费请求额度",
+      "detail": "同一账户的免费模型受共享限流约束，换用其他密钥不会增加额度。",
+      "url": "https://openrouter.ai/docs/api/reference/limits"
+    }
+  ],
+  "providers": [
+    {
+      "name": "OpenRouter",
+      "action_url": "https://openrouter.ai/keys"
+    }
+  ],
+  "models": [
+    {
+      "name": "prime-intellect/intellect-4:free",
+      "action_url": "https://openrouter.ai/prime-intellect/intellect-4:free"
+    }
+  ],
+  "agents": [],
+  "scenes": ["chat", "coding"],
+  "barriers": ["need_key"],
+  "collected_at": "2026-12-30T11:05:00Z"
+}

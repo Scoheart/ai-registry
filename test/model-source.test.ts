@@ -8,6 +8,7 @@ import { test, type TestContext } from 'node:test';
 import { root } from '../scripts/paths.ts';
 import { modelOverrides, resolveModel } from '../src/model-inheritance.ts';
 import { formatSource, modelFile, parseSource, providerSources, readModelSources } from '../src/model-source.ts';
+import { compilePublicCatalog } from '../src/public-catalog.ts';
 
 function workspace(t: TestContext) {
   const dir = mkdtempSync(join(tmpdir(), 'registry-source-'));
@@ -320,6 +321,46 @@ test('CLI price edits preserve authored V2 metadata and migrate complete extensi
   assert.equal(submit().status, 'unchanged');
   assert.equal(git('rev-parse', 'HEAD'), head);
   assert.equal(git('status', '--porcelain'), '');
+});
+
+test('OpenRouter uses the standard free chat tier for INTELLECT-4 and publishes its shared rate limits', () => {
+  const { overlay } = readModelSources(join(root, 'data/models/providers'));
+  const model = overlay.openrouter.models?.['prime-intellect/intellect-4:free'];
+  assert.equal(model?.type, 'chat');
+  assert.equal(model.free, true);
+  assert.equal(model.free_conditions, undefined);
+  assert.equal(model._existing_only, true);
+  const offer = JSON.parse(
+    readFileSync(join(root, 'data/models/offers/openrouter-intellect-4-free-20261230.json'), 'utf8'),
+  );
+  assert.equal(offer.model, 'prime-intellect/intellect-4:free');
+  assert.match(offer.summary, /限流/);
+  assert.equal(overlay.openrouter.models?.['prime-intellect/intellect-4']?.free, undefined);
+  assert.deepEqual(model.cost, { input: 0, output: 0 });
+  assert.deepEqual(model.modalities, { input: ['text'], output: ['text'] });
+});
+
+test('OpenRouter marks only the listed Particle-1 free deployment and inherits upstream prices', () => {
+  const { overlay } = readModelSources(join(root, 'data/models/providers'));
+  const id = 'particle-ai/particle-1';
+  const free = id + ':free';
+  const paid = { name: 'Particle-1', cost: { input: 1, output: 2 } };
+  const compile = (listed: boolean) => {
+    const models = {
+      [id]: paid,
+      ...(listed ? { [free]: { name: 'Particle-1 (free)', cost: { input: 0, output: 0 } } } : {}),
+    };
+    return compilePublicCatalog({ openrouter: { name: 'OpenRouter', models } }, { openrouter: overlay.openrouter })
+      .openrouter.models;
+  };
+  const models = compile(true);
+  assert.equal(models[free].free, true);
+  assert.equal(models[free].type, 'chat');
+  assert.deepEqual(models[free].cost, { input: 0, output: 0 });
+  assert.equal(overlay.openrouter.models?.[free]?.cost, undefined);
+  assert.equal(models[id].free, undefined);
+  assert.deepEqual(models[id].cost, paid.cost);
+  assert.equal(compile(false)[free], undefined);
 });
 
 test('FLOPMesh and Rapid Router publish only their reviewed free chat deployments at explicit zero rates', () => {

@@ -1,0 +1,38 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-30T14:20:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://cerebrium.ai/pricing 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-30T14:20:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "cerebrium-hobby-free-plan-serverless-gpu-20261230",
+  "model": "",
+  "models": [],
+  "platform": "Cerebrium",
+  "product": "Cerebrium Hobby",
+  "providers": [
+    {
+      "action_url": "https://cerebrium.ai/pricing",
+      "name": "Cerebrium"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-30 巡查回官方页核验：https://cerebrium.ai/pricing",
+  "summary": "Hobby 免费档平台费 $0/月：3 seats、最多 3 个部署应用、500 containers + 5 concurrent GPUs、1 天日志保留；GPU 计算按秒计费，官方定价页未声明免费算力额度。Serverless GPU 部署自有模型，非托管模型目录。verified 2026-12-30。",
+  "title": "Cerebrium Hobby free plan: $0 platform fee, serverless GPU billed per second",
+  "type": "免费层",
+  "url": "https://cerebrium.ai/pricing"
+}

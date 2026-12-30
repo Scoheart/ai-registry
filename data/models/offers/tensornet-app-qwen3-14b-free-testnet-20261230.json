@@ -1,0 +1,14 @@
+{
+  "id": "tensornet-app-qwen3-14b-free-testnet-20261230",
+  "title": "TensorNet App：Qwen3 14B 测试网免 Key 每日 200 请求",
+  "summary": "官方公开页、/limits 与匿名 /v1/models 均已核实（HTTP 200）：当前唯一 ID qwen/qwen3-14b；OpenAI-compatible API https://api.tensornet.app/v1，免账号、Key、信用卡。每人 6 RPM、200 次/日、2 并发，全体共享 3,000 次/日、6 并发，UTC 00:00 重置。输入最多 24,000 字符（非 tokens）、输出 1,024 tokens，未设置 max_tokens 默认 512。免费仅在 FLOP 公共测试网运行期间有效，约每两天可能停机至一小时（503），达到限额 429；不支持图像、tool calls、自定义采样，stream 仅完成时一次返回，usage 为估算。供应商声称不保存提示和回答，但测试网记录校验和、大小和时刻；勿发送敏感数据，不得自动化垃圾信息。未调用实际推理；具体终止日期未知。",
+  "url": "https://api.tensornet.app/",
+  "platform": "TensorNet App",
+  "product": "Public Qwen3 14B chat API",
+  "type": "匿名每日免费额度",
+  "free_terms": "6 RPM、200 次/人/日、2 并发；全体共享 3,000 次/日，免费依赖 FLOP 测试网，免 Key/免卡。",
+  "source": "https://api.tensornet.app/ · https://api.tensornet.app/limits · https://api.tensornet.app/v1/models",
+  "collected_at": "2026-12-30T01:00:00Z",
+  "expired": false,
+  "deadline": null
+}

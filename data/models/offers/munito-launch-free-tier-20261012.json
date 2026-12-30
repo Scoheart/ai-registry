@@ -5,8 +5,8 @@
   "type": "额度",
   "deadline": null,
   "url": "https://x.com/munitoai/status/2109409403611054184",
-  "summary": "Munito 欧洲开源模型推理平台保留 Free tier，OpenAI / Anthropic 兼容 API。官方 Rate limits 当前列出每组织 deepseek-ai/deepseek-v4.1-flash-1214、deepseek-ai/deepseek-v4.1-flash-1017、zai-org/glm-5.3-flash 各 100 万 Tokens/日，其他聊天模型各 400 万；DeepSeek-V4.1-Flash-1017 Abliterated 无免费档。deepseek-ai/deepseek-v4-flash 已于 12 月 26 日成为 1214 的别名，适用 1214 限额，不能作为独立模型额度叠加。GLM-5.3-Flash 计划 2026-12-29 转为 1214 别名，1017 计划 2027-01-05 转为该别名；切换前后实际模型和价格安排见官方停用文档。每日输入含缓存读取、输出均计入日额度，UTC 00:00 重置；免费单次输入+输出最多 256,000 tokens，使用低优先级剩余算力，过量 429、拥挤可 503。仍需账号/验证和 Inference API Key；免费档结束日未公布。",
-  "source": "https://docs.munito.ai/rate-limits · https://docs.munito.ai/deprecations · 原发布 munitoai（2026-12-28 复核）",
+  "summary": "Munito 欧洲开源模型推理平台保留 Free tier，OpenAI / Anthropic 兼容 API。官方 Rate limits 现列每组织 deepseek-ai/deepseek-v4.1-flash-1214、deepseek-ai/deepseek-v4.1-flash-1017 各 100 万 Tokens/日，其他聊天模型各 400 万；DeepSeek-V4.1-Flash-1017 Abliterated 无免费档。官方 Deprecations 确认 zai-org/glm-5.3-flash 已于 2026-12-29 成为 1214 别名（匿名 GET /models 已无旧 ID），deepseek-ai/deepseek-v4-flash 自 12-26 同样别名，两者适用 1214 限额，不另计额度；GLM 旧 ID 计费至 2027-01-11 保留旧价格，从 01-12 按 1214 价格；旧 V4 Flash 01-09 起按 1214 价格。1017、Inkling 2 Mini、Gemma 4 12B 计划 2027-01-05 转为 1214 别名，01-19 起按 1214 价格；Harrier OSS v1 0.6B embedding 计划 01-05 移除且无替代，不把聊天模型当 embedding。输入含缓存读取、输出均计入日额度，UTC 00:00 重置；免费单次总上下文 256K，低优先级，超限 429、拥挤 503。需账号及 Inference API Key；免费档结束日未公布。",
+  "source": "https://docs.munito.ai/rate-limits · https://docs.munito.ai/deprecations · https://api.munito.ai/inference/v1/models（2026-12-30 复核）",
   "collected_at": "2026-10-12T06:44:13+08:00",
   "expired": false,
   "source_post_id": "2109409403611054184",
@@ -64,5 +64,5 @@
       "detail": "回到控制台确认免费档与模型实际资格、剩余日额度；免费额度耗尽时该模型返回 429，UTC 零点重置。未实际调用不等于已领取。"
     }
   ],
-  "free_terms": "按组织每款聊天模型分别计，当前指定三款各 100 万 Tokens/日，其他聊天模型各 400 万/日；旧 V4 Flash 已成为 1214 别名，不另计额度；Abliterated 无免费档；UTC 00:00 重置，单次总上下文 256K，低优先级。GLM-5.3 与 1017 计划转别名的日期见官方文档。"
+  "free_terms": "当前 1214、1017 各 100 万 Tokens/组织/日，其他聊天模型各 400 万；GLM-5.3-Flash 与旧 V4 Flash 均为 1214 别名，不另计额度；Abliterated 无免费档；UTC 00:00 重置、单次 256K、低优先级。2027-01-05 的计划变更待届时复核。"
 }

@@ -5,8 +5,8 @@
   "type": "API",
   "deadline": null,
   "url": "https://amd-aim.github.io/radeon-cloud-docs/guides/token-factory/",
-  "summary": "AMD 中国区 Radeon Cloud Token Factory 在开发和试用场景提供免费模型 API（OpenAI 兼容及 Anthropic Messages），不适用于生产，禁止转售。登录控制台取得 Key；按账户和 Key 限制每分钟请求数及并发数，使用量以 points（不是货币或平台 credits）计入每日上限，每日北京时间 00:00 重置。达到限额返回 429，Retry-After 与响应头提供剩余额度；实际每日点数及速率以控制台为准。模型列表动态变化，以官方目录与认证 GET /v1/models 为准。官方未承诺永久免费、固定额度或截止时刻。",
-  "source": "https://amd-aim.github.io/radeon-cloud-docs/guides/token-factory/ · https://amd-aim.github.io/radeon-cloud-docs/api/terms/",
+  "summary": "AMD 中国区 Radeon Cloud Token Factory 为试用、评估、开源开发等场景提供免费模型 API（OpenAI 兼容及 Anthropic Messages），非生产且禁止转售。登录控制台取得 Key；官方典型两层限制：平台每 Key 30 RPM、8 并发，可信客户 IP 120 RPM；网关每账户 20 RPM（60 秒滑窗），每日北京时间 00:00 按账户重置 points（不是货币或平台 credits）。聊天、embedding、speech 和 decision 共享每日和分钟额度。Qwen3.8-Flash-Next 的 >=128K 长输入及 Inkling-2-Mini 的 >=64K 文本输入分别限制每 Key/账户 1 并发；业务容量另限。429 按 Retry-After 等待，响应头及认证 GET /v1/usage 返回账号实际额度，虽字段名含 _usd 但为 points；官方示例仅示意，不能承诺固定每日 5 pts、60 RPM 或美元额度。模型清单动态，以官方目录及认证 GET /v1/models 为准。未承诺永久免费。",
+  "source": "https://amd-aim.github.io/radeon-cloud-docs/guides/token-factory/ · https://amd-aim.github.io/radeon-cloud-docs/api/terms/ · https://amd-aim.github.io/radeon-cloud-docs/api/usage/ · https://amd-aim.github.io/radeon-cloud-docs/api/rate-limits/",
   "collected_at": "2026-10-15T15:45:00+08:00",
   "expired": false,
   "source_post_id": "2110627177163309082",
@@ -76,5 +76,5 @@
     "仅用于试用或开发，按控制台每日 points 额度及速率限制调用",
     "接口地址 https://developer.amd.com.cn/radeon/api/v1"
   ],
-  "free_terms": "免费试用和开发用途，非生产、不得转售；中国站，需登录和 Key。按 pts 计每日上限、北京时间 00:00 重置；账户及 Key 限制 RPM 和并发，具体额度见控制台。"
+  "free_terms": "试用和开发免费，非生产、不得转售；中国站需登录及 Key。典型每账户 20 RPM、每 Key 30 RPM/8 并发，两层皆需通过；账户每日 pts 北京时间 00:00 重置，实际额度由认证 GET /v1/usage 或控制台提供。"
 }

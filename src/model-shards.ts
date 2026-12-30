@@ -182,7 +182,7 @@ const safeDirectory = (path: string) => requireRegularDirectory(path, 'Unsafe mo
 // can be used for comparison or for retiring previously managed files.
 export async function readModelSnapshot(directory: string): Promise<CatalogFeed | undefined> {
   const indexFile = join(directory, 'index.json');
-  const indexStat = await statIfPresent(indexFile);
+  const indexStat = await requireFileOrMissing(indexFile, 'Unsafe model shard output.');
   if (!indexStat) {
     if (await statIfPresent(indexFile + '.sha256')) throw new Error('Invalid previous model index.');
     return undefined;

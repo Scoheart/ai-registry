@@ -321,3 +321,29 @@ test('CLI price edits preserve authored V2 metadata and migrate complete extensi
   assert.equal(git('rev-parse', 'HEAD'), head);
   assert.equal(git('status', '--porcelain'), '');
 });
+
+test('FLOPMesh and Rapid Router publish only their reviewed free chat deployments at explicit zero rates', () => {
+  const { overlay: providers } = readModelSources(join(root, 'data/models/providers'));
+  for (const [id, base_url, count] of [
+    ['flopmesh', 'https://api.flopmesh.com/v1', 5],
+    ['rapid-router', 'https://rapidrouter.ai/api/v1', 2],
+  ] as const) {
+    const entry = providers[id];
+    assert.ok(
+      entry.connections?.some(
+        (c) =>
+          c.protocol === 'openai-compatible' &&
+          c.base_url === base_url &&
+          c.auth_required &&
+          c.catalog_pricing !== false,
+      ),
+    );
+    const free = Object.values(entry.models ?? {}).filter((m) => m.free === true);
+    assert.equal(free.length, count);
+    for (const m of free) {
+      assert.deepEqual(m.cost, { input: 0, output: 0 });
+      assert.ok(m.free_conditions);
+      assert.deepEqual(m.modalities, { input: id === 'flopmesh' ? ['text'] : ['text', 'image'], output: ['text'] });
+    }
+  }
+});

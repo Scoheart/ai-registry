@@ -1,0 +1,38 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-30T02:45:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://about.codecov.io/pricing/ 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-30T02:45:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "codecov-developer-free-250-private-uploads-monthly-20261230",
+  "model": "",
+  "models": [],
+  "platform": "Codecov",
+  "product": "Codecov",
+  "providers": [
+    {
+      "action_url": "https://about.codecov.io/pricing/",
+      "name": "Codecov"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-30 巡查回官方页核验：['https://about.codecov.io/pricing/']",
+  "summary": "免费 Developer 层：1 用户、无限 public/private 仓库、每月 250 次 private repo uploads、public uploads 无限，含 PR comments/status checks/API access/patch coverage。绑卡要求官方定价页未明示（其 Pro 14 天试用明示免绑卡）。范围为代码覆盖率报告，按月计量。verified 2026-12-30，证据为官方定价页。",
+  "title": "Codecov Developer free plan: 1 user, 250 private repo uploads per month, unlimited public",
+  "type": "免费层",
+  "url": "https://about.codecov.io/pricing/"
+}

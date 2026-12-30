@@ -1,0 +1,38 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-30T02:45:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://rollbar.com/pricing 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-30T02:45:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "rollbar-free-5k-occurrences-1k-replays-monthly-no-card-20261230",
+  "model": "",
+  "models": [],
+  "platform": "Rollbar",
+  "product": "Rollbar",
+  "providers": [
+    {
+      "action_url": "https://rollbar.com/pricing",
+      "name": "Rollbar"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-30 巡查回官方页核验：['https://rollbar.com/pricing', 'https://rollbar.com/llms.txt']",
+  "summary": "免绑卡免费层 $0/月：每月 5K occurrences + 1K session replays、无限用户与项目、30 天数据保留。范围为错误监控，按月重置。verified 2026-12-30，证据为官方定价页及官方 llms.txt 明示 no credit card required。",
+  "title": "Rollbar Free plan: 5,000 occurrences and 1,000 session replays per month, no credit card",
+  "type": "免费层",
+  "url": "https://rollbar.com/pricing"
+}

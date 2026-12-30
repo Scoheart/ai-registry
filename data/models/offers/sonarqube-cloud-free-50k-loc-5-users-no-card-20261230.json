@@ -1,0 +1,38 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-30T02:45:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://www.sonarsource.com/plans-and-pricing/ 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-30T02:45:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "sonarqube-cloud-free-50k-loc-5-users-no-card-20261230",
+  "model": "",
+  "models": [],
+  "platform": "SonarQube Cloud",
+  "product": "SonarQube Cloud",
+  "providers": [
+    {
+      "action_url": "https://www.sonarsource.com/plans-and-pricing/",
+      "name": "SonarQube Cloud"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-30 巡查回官方页核验：['https://www.sonarsource.com/plans-and-pricing/']",
+  "summary": "免绑卡、无到期的免费层：私有项目合计最高 50k LOC、最多 5 用户、public 仓库无限扫描，官方页明示 No card, no expiry。范围为代码质量/安全静态分析（云托管）。verified 2026-12-30，证据为 Sonar 官方 Plans & Pricing 页。",
+  "title": "SonarQube Cloud Free: private projects up to 50k lines of code, 5 users, no card",
+  "type": "免费层",
+  "url": "https://www.sonarsource.com/plans-and-pricing/"
+}

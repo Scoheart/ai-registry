@@ -1,0 +1,38 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-30T02:45:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://docs.redpanda.com/cloud-data-platform/get-started/cluster-types/serverless/ 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-30T02:45:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "redpanda-serverless-free-trial-100usd-credits-no-card-20261230",
+  "model": "",
+  "models": [],
+  "platform": "Redpanda Cloud",
+  "product": "Redpanda Cloud",
+  "providers": [
+    {
+      "action_url": "https://docs.redpanda.com/cloud-data-platform/get-started/cluster-types/serverless/",
+      "name": "Redpanda Cloud"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-30 巡查回官方页核验：['https://docs.redpanda.com/cloud-data-platform/get-started/cluster-types/serverless/', 'https://www.redpanda.com/redpanda-cloud']",
+  "summary": "免绑卡试用额度：Serverless free trial 每位客户 $100 credits（官方文档载首 30 天内使用；营销页另载 14-day free trial、no credit card required，两处天数口径不一，以文档 30 天为准并注明）。范围为托管 Kafka 兼容流式平台（serverless 集群），额度/天数到期后集群 suspended、7 天宽限期加卡恢复。verified 2026-12-30，证据为 Redpanda 官方文档与产品页。",
+  "title": "Redpanda Serverless free trial: $100 credits, no credit card required",
+  "type": "免费层",
+  "url": "https://docs.redpanda.com/cloud-data-platform/get-started/cluster-types/serverless/"
+}

@@ -1,0 +1,38 @@
+{
+  "agents": [],
+  "auto_claim": {
+    "at": "2026-12-30T02:45:00+08:00",
+    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
+    "status": "needs_user"
+  },
+  "barriers": [
+    "need_signup"
+  ],
+  "category": "providers",
+  "claim_steps": [
+    "打开官方页 https://www.twilio.com/en-us/products/connections/pricing 确认活动仍在并阅读资格",
+    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+  ],
+  "collected_at": "2026-12-30T02:45:00+08:00",
+  "deadline": null,
+  "expired": false,
+  "id": "segment-connections-free-1000-mtu-500k-reverse-etl-monthly-20261230",
+  "model": "",
+  "models": [],
+  "platform": "Twilio Segment",
+  "product": "Twilio Segment",
+  "providers": [
+    {
+      "action_url": "https://www.twilio.com/en-us/products/connections/pricing",
+      "name": "Twilio Segment"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "source": "2026-12-30 巡查回官方页核验：['https://www.twilio.com/en-us/products/connections/pricing']",
+  "summary": "免费层 $0/月：每月 1,000 visitors/MTU、500,000 Reverse ETL records，官方页标注 Pricing current as of December 2026、Free 永久免费封顶 1,000。绑卡要求官方页未明示。范围为客户数据管道/CDP，按月计量。verified 2026-12-30，证据为 Twilio 官方 Connections 定价页。",
+  "title": "Twilio Segment Connections Free: 1,000 monthly tracked users and 500K Reverse ETL records",
+  "type": "免费层",
+  "url": "https://www.twilio.com/en-us/products/connections/pricing"
+}

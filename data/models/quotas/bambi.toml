@@ -1,0 +1,24 @@
+version = 1
+
+[[pools]]
+model_ids = [ "afriklang-realtime-en", "afriklang-realtime-fr", "afriklang-stt-en", "afriklang-stt-fr", "afriklang-tts", "afriklang-tts-en", "afriklang-tts-fr", "afriklang_asr_wo1" ]
+status = "documented"
+benefit = "trial"
+pool = "default"
+overage = "unknown"
+
+[[pools.plans]]
+id = "sandbox"
+valid_days = 30
+
+[[pools.plans.limits]]
+unit = "minutes"
+amount = 50
+period = "once"
+scope = "account"
+
+[[pools.plans.limits]]
+unit = "concurrency"
+amount = 1
+period = "instant"
+scope = "account"

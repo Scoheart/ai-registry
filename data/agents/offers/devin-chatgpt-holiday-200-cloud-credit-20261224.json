@@ -22,5 +22,25 @@
       "detail": "通过官方价格页打开专属活动入口，核对现有套餐资格和额度，不为此购买套餐。",
       "url": "https://app.devin.ai/chatgpt"
     }
-  ]
+  ],
+  "free_quota": {
+    "status": "documented",
+    "pool": "devin-cloud-holiday",
+    "benefit": "promotion",
+    "overage": "unknown",
+    "plans": [
+      {
+        "id": "eligible_chatgpt_plan",
+        "limits": [
+          {
+            "unit": "usd",
+            "amount": 200,
+            "period": "once",
+            "scope": "account"
+          }
+        ],
+        "valid_days": 30
+      }
+    ]
+  }
 }

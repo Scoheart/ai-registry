@@ -1,0 +1,65 @@
+version = 1
+
+[[pools]]
+model_ids = [ "gemini-omni-flash-1.2" ]
+status = "documented"
+pool = "terms-1"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 50
+unit = "requests"
+period = "hour"
+scope = "unknown"
+
+[[pools]]
+model_ids = [ "kling-4.0-flash" ]
+status = "documented"
+pool = "terms-2"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 50
+unit = "requests"
+period = "hour"
+scope = "unknown"
+
+[[pools]]
+model_ids = [ "krea-3" ]
+status = "documented"
+pool = "terms-3"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 50
+unit = "requests"
+period = "hour"
+scope = "unknown"
+
+[[pools]]
+model_ids = [ "qwen-image-3" ]
+status = "documented"
+pool = "terms-4"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 50
+unit = "requests"
+period = "hour"
+scope = "unknown"

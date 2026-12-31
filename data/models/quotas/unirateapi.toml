@@ -1,0 +1,49 @@
+version = 1
+
+[[pools]]
+model_ids = [ "api/convert" ]
+status = "documented"
+pool = "terms-1"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 200
+unit = "requests"
+period = "day"
+scope = "unknown"
+
+[[pools]]
+model_ids = [ "api/historical/rates" ]
+status = "documented"
+pool = "terms-2"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 200
+unit = "requests"
+period = "day"
+scope = "unknown"
+
+[[pools]]
+model_ids = [ "api/rates" ]
+status = "documented"
+pool = "terms-3"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 200
+unit = "requests"
+period = "day"
+scope = "unknown"

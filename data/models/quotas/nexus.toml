@@ -1,0 +1,18 @@
+version = 1
+
+[[pools]]
+model_ids = [ "DeepSeek-V4-Flash", "DeepSeek-V4.1-Flash-20261214", "GLM-5.3-Flash", "MiniMax-M3", "Qwen3.8-27B", "gpt-oss-120b", "gpt-oss-20b", "nexus/auto" ]
+status = "documented"
+benefit = "grant"
+pool = "default"
+overage = "unknown"
+
+[[pools.plans]]
+id = "new_workspace"
+valid_days = 30
+
+[[pools.plans.limits]]
+unit = "usd"
+amount = 1
+period = "once"
+scope = "unknown"

@@ -158,7 +158,15 @@ test('source data and public artifacts have separate, canonical locations', () =
     ['gateway', 'offers'],
   );
   assert.deepEqual(files('data/mcps'), ['offers', 'servers.json']);
-  assert.deepEqual(files('data/models'), ['icons', 'labs', 'models', 'offers', 'pricing-rules.json', 'providers']);
+  assert.deepEqual(files('data/models'), [
+    'icons',
+    'labs',
+    'models',
+    'offers',
+    'pricing-rules.json',
+    'providers',
+    'quotas',
+  ]);
   assert.deepEqual(files('dist'), ['agents', 'mcps', 'models']);
   assert.deepEqual(
     agentArtifacts.filter((name) => !config(name)),
@@ -188,7 +196,7 @@ test('publishes a checked model snapshot and every referenced source icon', () =
     version: number;
     providers: Record<string, unknown>;
   };
-  assert.equal(snapshot.version, 3);
+  assert.equal(snapshot.version, 4);
   const icons = [
     ...new Set(
       Object.keys(snapshot.providers).flatMap((id) => {
@@ -363,7 +371,7 @@ test('published identity catalogs and API snapshots are consistent', (t) => {
       JSON.parse(readFileSync(join(published, 'providers', id + '.json'), 'utf8')),
     ]),
   );
-  assert.equal(index.version, 3);
+  assert.equal(index.version, 4);
   same(catalog.providers, api, 'Catalog providers differ from API');
   same(catalog.models, models, 'Catalog models differ from models snapshot');
 

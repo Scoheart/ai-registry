@@ -1,0 +1,33 @@
+version = 1
+
+[[pools]]
+model_ids = [ "harajuku" ]
+status = "documented"
+pool = "terms-1"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 200
+unit = "credits"
+period = "month"
+scope = "unknown"
+
+[[pools]]
+model_ids = [ "harajuku-pro" ]
+status = "documented"
+pool = "terms-2"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 200
+unit = "credits"
+period = "month"
+scope = "unknown"

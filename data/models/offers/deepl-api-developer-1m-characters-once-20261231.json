@@ -1,0 +1,36 @@
+{
+  "id": "deepl-api-developer-1m-characters-once-20261231",
+  "title": "DeepL API Developer：一次性 100 万字符免费翻译额度",
+  "summary": "官方帮助中心确认新 Developer API 试用档共 100 万字符，耗尽不重置，继续翻译需自行升级 Growth 付费档；不含语音转文字翻译及网页/桌面 Pro 服务。旧 API Free 的 50 万字符/月仍为已订阅旧套餐口径，不能再新购，不能视为新账号月度额度。信用卡要求、具体地区和失效日未确认。官方条款保留长期存储输入和翻译输出的权利，不提交个人数据或敏感内容。",
+  "url": "https://support.deepl.com/hc/en-us/articles/360021200939-DeepL-API-plans",
+  "platform": "DeepL",
+  "product": "DeepL API Developer",
+  "type": "一次性免费 API 试用",
+  "free_terms": "100 万字符总额度，不按月重置；耗尽需升级付费档，不自动继续免费；不含语音转文字翻译。",
+  "source": "https://support.deepl.com/hc/en-us/articles/360021200939-DeepL-API-plans · https://support.deepl.com/hc/en-us/articles/360020685720-Usage-count-and-billing-in-DeepL-API · https://www.deepl.com/en/pro-license",
+  "provider_id": "deepl",
+  "collected_at": "2026-12-31T07:06:00Z",
+  "expired": false,
+  "deadline": null,
+  "free_quota": {
+    "status": "verified",
+    "pool": "developer-trial",
+    "benefit": "trial",
+    "overage": "reject",
+    "source": "https://support.deepl.com/hc/en-us/articles/360021200939-DeepL-API-plans",
+    "checked_at": "2026-12-31",
+    "plans": [
+      {
+        "id": "developer",
+        "limits": [
+          {
+            "unit": "characters",
+            "amount": 1000000,
+            "scope": "account",
+            "period": "once"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -37,3 +37,30 @@ test('Gateway catalog binds public identities and editable suggestions to one re
   ])
     assert.throws(() => compileGateway({ ...data, ...invalid }, agents));
 });
+
+test('every native and discovered identity owns public resources, including distinct Devin surfaces', async () => {
+  const agents = await readAgentConfig(root);
+  const data = await readGateway(root, agents);
+  const ids = [...agents.agents.map((a) => a.id), ...Object.keys(data.discovery)].sort();
+  assert.deepEqual(Object.keys(data.links).sort(), ids);
+  const { windsurf, ...others } = data.links;
+  assert.equal(windsurf.website, 'https://devin.ai/');
+  assert.equal(windsurf.access.url, 'https://devin.ai/download');
+  assert.equal(windsurf.github, null);
+  assert.equal(others.devin.github, 'https://github.com/CognitionAI/devin-cli');
+  const invalid = (links: unknown) => assert.throws(() => compileGateway({ ...data, links }, agents));
+  invalid(others);
+  invalid({ ...data.links, unknown: windsurf });
+  for (const url of [
+    'http://example.org',
+    'https://localhost',
+    'https://127.0.0.1',
+    'https://example.org/?token=x',
+    'https://user@example.org/',
+    'file:///tmp/foo',
+  ]) {
+    invalid({ ...others, windsurf: { ...windsurf, website: url } });
+  }
+  invalid({ ...others, windsurf: { ...windsurf, github: 'https://github.com.evil.org/a/b' } });
+  invalid({ ...others, windsurf: { ...windsurf, guides: { mcp: 'javascript:alert(1)' } } });
+});

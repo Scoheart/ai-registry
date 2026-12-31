@@ -1,0 +1,32 @@
+version = 1
+
+[[pools]]
+model_ids = [ "cohere/aya-expanse-32b", "cohere/aya-vision-32b", "cohere/command-a", "cohere/command-a-plus", "cohere/command-a-reasoning", "cohere/command-a-translate", "cohere/command-a-vision", "cohere/command-r-08-2024", "cohere/command-r-plus-08-2024", "cohere/command-r7b-12-2024", "cohere/north-mini-code", "cohere/north-small-translate", "cohere/tiny-aya-earth", "cohere/tiny-aya-fire", "cohere/tiny-aya-global", "cohere/tiny-aya-water", "meta/muse-ember-1.1:free", "qwen/qwen-plus-2025-07-28:free", "qwen/qwen3-coder-plus:free", "qwen/qwen3-max:free", "qwen/qwen3-omni-flash:free", "qwen/qwen3-vl-plus:free", "qwen/qwen3.5-397b-a17b:free", "qwen/qwen3.5-flash:free", "qwen/qwen3.5-omni-flash:free", "qwen/qwen3.5-omni-plus:free", "qwen/qwen3.5-plus:free", "qwen/qwen3.6-27b:free", "qwen/qwen3.6-35b-a3b:free", "qwen/qwen3.6-max-preview:free", "qwen/qwen3.6-plus:free", "qwen/qwen3.7-flash:free", "qwen/qwen3.7-max:free", "qwen/qwen3.7-plus:free", "qwen/qwen3.8-max-preview:free", "qwen/qwen3.8-max:free", "qwen/qwen3.8-omni-flash:free", "recursive/flint-v1.1:free", "reflection/beam-contributor:free", "sensenova/sensenova-6.8-flash-lite", "stealth/glyph-cluster:free", "stealth/iceman:free", "subquadratic/subq-savant-1.4:free" ]
+pool = "free-text"
+status = "verified"
+benefit = "allowance"
+overage = "reject"
+source = "https://docs.xkiro.com/guides/pricing/"
+checked_at = "2026-12-31"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 500000
+unit = "tokens"
+period = "day"
+scope = "account"
+reset = "calendar"
+timezone = "UTC"
+
+[[pools.plans]]
+id = "telegram_verified"
+
+[[pools.plans.limits]]
+amount = 1000000
+unit = "tokens"
+period = "day"
+scope = "account"
+reset = "calendar"
+timezone = "UTC"

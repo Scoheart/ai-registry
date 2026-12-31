@@ -1,0 +1,30 @@
+version = 1
+
+[[pools]]
+model_ids = [ "ask", "correct", "document", "extract", "illustrate", "ocr", "ocr-translate", "translate" ]
+status = "documented"
+benefit = "allowance"
+pool = "default"
+overage = "unknown"
+
+[[pools.plans]]
+id = "email"
+
+[[pools.plans.limits]]
+unit = "credits"
+amount = 100
+period = "day"
+scope = "unknown"
+reset = "calendar"
+timezone = "UTC"
+
+[[pools.plans]]
+id = "instant_key"
+
+[[pools.plans.limits]]
+unit = "credits"
+amount = 50
+period = "day"
+scope = "unknown"
+reset = "calendar"
+timezone = "UTC"

@@ -1,0 +1,39 @@
+{
+  "id": "mesharc-mcp-1000-credits-once-20261231",
+  "title": "MeshArc：网页搜索、抓取与 MCP 一次性 1,000 credits，免卡",
+  "summary": "官方定价、入门文档（12 月 30 日更新）确认每个已验证邮箱一次性 1,000 credits，免卡，非按月续期。网页普通抓取 1 credit、浏览器渲染 4、搜索 8/次；两项目、每次运行最多 500 页，余额耗尽停止，不自动收费。REST、SDK 和远程 MCP 共用积分；远程 https://mcp.mesharc.dev/mcp 登录授权，读取已保存数据可用只读连接，发起实时搜索/抓取需相应权限。结构化抽取使用自有模型 Key，模型提供商费用另计。额度有效期及适用地区未公布。",
+  "url": "https://mesharc.dev/pricing",
+  "platform": "MeshArc",
+  "product": "Web scraping / search API and MCP",
+  "type": "一次性免费试用额度",
+  "free_terms": "1,000 credits 一次性，免卡，按已验证邮箱发放；普通抓取 1、浏览器渲染 4、搜索 8/次；余额用完停止。",
+  "source": "https://mesharc.dev/pricing · https://mesharc.dev/docs/getting-started · https://mesharc.dev/docs/sdks · https://mesharc.dev/legal/terms",
+  "collected_at": "2026-12-31T07:06:00Z",
+  "expired": false,
+  "deadline": null,
+  "section": "provider",
+  "barriers": [
+    "need_signup"
+  ],
+  "free_quota": {
+    "status": "verified",
+    "pool": "signup-credits",
+    "benefit": "trial",
+    "overage": "reject",
+    "source": "https://mesharc.dev/docs/getting-started",
+    "checked_at": "2026-12-31",
+    "plans": [
+      {
+        "id": "free",
+        "limits": [
+          {
+            "unit": "credits",
+            "amount": 1000,
+            "scope": "account",
+            "period": "once"
+          }
+        ]
+      }
+    ]
+  }
+}

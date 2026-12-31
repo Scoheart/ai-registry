@@ -1,0 +1,45 @@
+{
+  "id": "reelpenny-developer-api-1usd-signup-20261231",
+  "title": "ReelPenny 开发者 API：新账户 $1 数字人视频试用额度",
+  "summary": "新注册账户自动获独立 API 钱包 $1，按 $0.20/分钟折合约 300 秒基础数字人视频，1 并发；视频生成、实时流与语音按实际调用费率计费，其他服务不能直接按 300 秒换算。API 钱包与网页 Studio 分钟包独立；无需订阅，没有自动续费，赠送额度不可兑换现金。官方资料列开发者 API 额度有效期 365 天，未单独说明新用户赠送额度是否例外。官方开源 MCP 可调用同一 API，不另赠额度。未确认是否所有地区免卡。",
+  "url": "https://reelpenny.com/docs/",
+  "platform": "ReelPenny",
+  "product": "ReelPenny Developer API",
+  "provider_id": "reelpenny",
+  "type": "新用户一次性试用额度",
+  "free_terms": "新注册自动赠 $1 独立 API 信用额，约 300 秒基础视频，1 并发；账户创建后获取 API Key。非月度刷新，无订阅或自动续费；绑卡及赠送额度期限是否有例外未确认。",
+  "source": "https://reelpenny.com/facts.json · https://reelpenny.com/docs/ · https://reelpenny.com/pricing/ · https://github.com/Harvester-dev38/reelpenny-mcp-server",
+  "barriers": [
+    "need_signup"
+  ],
+  "collected_at": "2026-12-31T01:00:00Z",
+  "expired": false,
+  "deadline": null,
+  "free_quota": {
+    "status": "documented",
+    "pool": "developer-api-signup",
+    "benefit": "trial",
+    "overage": "unknown",
+    "source": "https://reelpenny.com/docs/",
+    "checked_at": "2026-12-31",
+    "plans": [
+      {
+        "id": "free",
+        "limits": [
+          {
+            "unit": "usd",
+            "amount": 1,
+            "scope": "account",
+            "period": "once"
+          },
+          {
+            "unit": "concurrency",
+            "amount": 1,
+            "scope": "account",
+            "period": "instant"
+          }
+        ]
+      }
+    ]
+  }
+}

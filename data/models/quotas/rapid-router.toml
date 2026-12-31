@@ -1,0 +1,45 @@
+version = 1
+
+[[pools]]
+model_ids = [ "google/gemma-4-26b-a4b-it:free", "google/gemma-4-31b-it:free" ]
+pool = "free-chat"
+status = "verified"
+benefit = "allowance"
+overage = "reject"
+source = "https://rapidrouter.ai/pricing"
+checked_at = "2026-12-31"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 50
+unit = "requests"
+period = "day"
+scope = "account"
+reset = "calendar"
+timezone = "Asia/Kolkata"
+
+[[pools.plans.limits]]
+amount = 60
+unit = "requests"
+period = "minute"
+scope = "key"
+
+[[pools.plans.limits]]
+amount = 8
+unit = "concurrency"
+period = "instant"
+scope = "account"
+
+[[pools.plans.limits]]
+amount = 30
+unit = "requests"
+period = "minute"
+scope = "global_model"
+
+[[pools.plans.limits]]
+amount = 15000
+unit = "input_tokens"
+period = "minute"
+scope = "global_model"

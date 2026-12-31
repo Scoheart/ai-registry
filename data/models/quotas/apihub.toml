@@ -1,0 +1,17 @@
+version = 1
+
+[[pools]]
+model_ids = [ "MiniMax-M3", "claude-fable-5-2", "claude-haiku-5-5", "claude-opus-5-5", "claude-sonnet-5-5", "deepseek-v4-flash", "gemini-3.6-flash", "gemini-4-neon", "glm-5.3", "gpt-6.2-sol", "gpt-6.3-astra", "grok-4.7", "kimi-k3.1-pro" ]
+status = "documented"
+benefit = "trial"
+pool = "default"
+overage = "unknown"
+
+[[pools.plans]]
+id = "trial"
+
+[[pools.plans.limits]]
+unit = "credits"
+amount = "undisclosed"
+period = "once"
+scope = "account"

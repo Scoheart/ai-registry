@@ -19,6 +19,25 @@ const label = z
       ),
   );
 const docs = z.string().refine((s) => publicPageUrl(s.split('#')[0]) !== null);
+const page = z.string().refine((raw) => {
+  if (!/^https:\/\/[a-z0-9.-]+(?:[/?#]|$)/i.test(raw) || /[\s\\<>\x00-\x1f]/u.test(raw) || raw.length > 2048)
+    return false;
+  const u = URL.parse(raw);
+  if (!u || !publicPageUrl(raw.split('#')[0]) || u.port || !/\.[a-z]{2,}$/i.test(u.hostname)) return false;
+  return (
+    !u.search ||
+    (u.hostname === 'play.google.com' && /^\?id=[\w.]+$/.test(u.search)) ||
+    (u.hostname === 'qoder.com' && u.search === '?product=qoderwake') ||
+    (u.hostname === 'marketplace.visualstudio.com' && /^\?itemName=[\w.-]+$/.test(u.search))
+  );
+});
+const resources = z.strictObject({
+  website: page,
+  access: z.strictObject({ kind: z.enum(['download', 'install', 'readme', 'web', 'product', 'directory']), url: page }),
+  docs: page,
+  github: page.regex(/^https:\/\/github\.com\/[\w-]+\/[\w.-]+$/).nullable(),
+  guides: z.partialRecord(z.enum(['models', 'mcp', 'skills', 'subagents', 'hooks', 'startup', 'plugins']), page),
+});
 const metadata = { id, name: label, summary: label };
 const template = z.discriminatedUnion('category', [
   z.strictObject({ ...metadata, category: z.enum(['skills', 'subagents', 'startup']), instructions: label }),
@@ -93,6 +112,7 @@ const provider = z.strictObject({
 const schema = z.strictObject({
   version: z.literal(1),
   discovery: z.record(id, discovery),
+  links: z.record(id, resources),
   backends: z.record(id, z.strictObject({ agent: id, label })),
   protocols: z.array(z.strictObject({ id, label, endpoint_path: path })).min(1),
   providers: z.record(providerID, provider),
@@ -105,6 +125,16 @@ export function compileGateway(input: unknown, agents: Agents) {
   for (const key of Object.keys(result.discovery)) {
     if (ids.has(key)) throw new Error('Discovery identity already has a native profile');
     ids.add(key);
+  }
+  if (Object.keys(result.links).length !== ids.size || [...ids].some((key) => !Object.hasOwn(result.links, key)))
+    throw new Error('Agent link coverage mismatch');
+  for (const item of agents.agents) {
+    const guides = result.links[item.id].guides;
+    guides.mcp ??= page.parse(item.docs);
+    for (const key of ['skills', 'subagents'] as const) {
+      const guide = item.capabilities[key]?.docs;
+      if (guide) guides[key] ??= page.parse(guide);
+    }
   }
   const targets = new Set<string>();
   for (const row of Object.values(result.backends)) {
@@ -144,7 +174,7 @@ export function compileGateway(input: unknown, agents: Agents) {
 
 export async function readGateway(root: string, agents: Agents) {
   const fields = await Promise.all(
-    ['discovery', 'backends', 'protocols', 'providers', 'templates'].map(async (name) => {
+    ['discovery', 'links', 'backends', 'protocols', 'providers', 'templates'].map(async (name) => {
       const value: unknown = JSON.parse(
         await readFile(join(root, 'data', 'agents', 'gateway', name + '.json'), 'utf8'),
       );

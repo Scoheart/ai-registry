@@ -1,0 +1,33 @@
+version = 1
+
+[[pools]]
+model_ids = [ "analyze" ]
+status = "documented"
+pool = "terms-1"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 100
+unit = "credits"
+period = "month"
+scope = "unknown"
+
+[[pools]]
+model_ids = [ "extract" ]
+status = "documented"
+pool = "terms-2"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 100
+unit = "credits"
+period = "month"
+scope = "unknown"

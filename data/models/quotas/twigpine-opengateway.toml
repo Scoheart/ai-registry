@@ -1,0 +1,14 @@
+version = 1
+
+[[pools]]
+model_ids = [ "nvidia/nemotron-3.5-super-vl:free" ]
+pool = "free-models"
+status = "verified"
+benefit = "zero_price"
+overage = "throttle"
+source = "https://twigpine.com/opengateway/docs"
+checked_at = "2026-12-31"
+
+[[pools.plans]]
+id = "free"
+limits = []

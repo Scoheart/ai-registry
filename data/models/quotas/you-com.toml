@@ -1,0 +1,28 @@
+version = 1
+
+[[pools]]
+model_ids = [ "beam-501b-a23b", "deepseek-v4-pro", "deepseek-v4.1-flash", "deepseek-v4.1-flash-1017", "deepseek-v4.1-flash-1214", "ergo-1.0", "glm-5.3", "glm-5.3-flash", "glm-5.4", "gpt-oss-120b", "kimi-k3", "kimi-k3.1-pro", "mercury-3", "minimax-m3", "muse-ember-1.0", "muse-ember-1.1", "muse-spark-1.3", "muse-wonder-1.0", "qwen3.8-flash", "qwen3.8-max", "qwen4-max" ]
+status = "documented"
+benefit = "grant"
+pool = "default"
+overage = "unknown"
+
+[[pools.plans]]
+id = "signup"
+valid_days = 60
+
+[[pools.plans.limits]]
+unit = "usd"
+amount = 10
+period = "once"
+scope = "account"
+
+[[pools.plans]]
+id = "verified_total"
+valid_days = 60
+
+[[pools.plans.limits]]
+unit = "usd"
+amount = 100
+period = "once"
+scope = "account"

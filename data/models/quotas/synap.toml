@@ -1,0 +1,17 @@
+version = 1
+
+[[pools]]
+model_ids = [ "qwen3-coder-30b" ]
+status = "documented"
+pool = "terms-1"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 25
+unit = "requests"
+period = "day"
+scope = "unknown"

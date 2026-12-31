@@ -1,0 +1,18 @@
+version = 1
+
+[[pools]]
+model_ids = [ "inference-bge-m3", "inference-bge-reranker", "inference-deepseek-ocr", "inference-deepseek-v32", "inference-deepseek-v4-flash", "inference-gemma4-31b", "inference-glm5", "inference-glm5-flash", "inference-llama4-maverick", "inference-qwen3-vl-235b" ]
+status = "documented"
+benefit = "trial"
+pool = "default"
+overage = "unknown"
+
+[[pools.plans]]
+id = "evaluation"
+valid_days = 30
+
+[[pools.plans.limits]]
+unit = "tokens"
+amount = 1000000
+period = "once"
+scope = "account"

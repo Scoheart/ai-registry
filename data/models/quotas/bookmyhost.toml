@@ -1,0 +1,17 @@
+version = 1
+
+[[pools]]
+model_ids = [ "all-minilm-l6-v2", "bge-m3", "flux.2-klein-4b", "indic-parler-tts", "llama-3.1-8b", "llama-3.3-70b", "qwen2.5-vl-7b-instruct", "qwen3-8b", "qwen3-coder-30b", "whisper-hinglish", "whisper-large-v3" ]
+status = "documented"
+benefit = "grant"
+pool = "default"
+overage = "unknown"
+
+[[pools.plans]]
+id = "signup"
+
+[[pools.plans.limits]]
+unit = "inr"
+amount = 200
+period = "once"
+scope = "account"

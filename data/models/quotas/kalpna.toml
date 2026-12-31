@@ -1,0 +1,17 @@
+version = 1
+
+[[pools]]
+model_ids = [ "kalpna-shruti-1" ]
+status = "documented"
+pool = "terms-1"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 10
+unit = "requests"
+period = "minute"
+scope = "unknown"

@@ -1,0 +1,33 @@
+version = 1
+
+[[pools]]
+model_ids = [ "black-forest-labs/flux.2-klein-4b" ]
+status = "documented"
+pool = "terms-1"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 5000
+unit = "tokens"
+period = "day"
+scope = "unknown"
+
+[[pools]]
+model_ids = [ "qwen/qwen3.5-9b" ]
+status = "documented"
+pool = "terms-2"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 5000
+unit = "tokens"
+period = "day"
+scope = "unknown"

@@ -1,0 +1,40 @@
+version = 1
+
+[[pools]]
+model_ids = [ "cohere/north-mini-code:free", "deepseek/deepseek-v4.1-flash-1214:free", "google/gemma-4-26b-a4b-it:free", "google/gemma-4-31b-it:free", "liquid/lfm-3-1.7b:free", "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free", "nvidia/nemotron-3-ultra-550b-a55b:free", "nvidia/nemotron-3.5-embed-1b:free", "nvidia/nemotron-3.5-embed-8b:free", "nvidia/nemotron-3.5-lightning:free", "nvidia/nemotron-3.5-rerank-8b:free", "nvidia/nemotron-3.5-super-vl:free", "particle-ai/particle-1:free", "prime-intellect/intellect-4:free", "recursive/flint-v1.1:free", "z-ai/glm-5.3:free" ]
+pool = "free-variants"
+status = "verified"
+benefit = "allowance"
+overage = "reject"
+source = "https://openrouter.ai/docs/api/reference/limits"
+checked_at = "2026-12-31"
+
+[[pools.plans]]
+id = "standard"
+
+[[pools.plans.limits]]
+amount = 50
+unit = "requests"
+period = "day"
+scope = "account"
+
+[[pools.plans.limits]]
+amount = 20
+unit = "requests"
+period = "minute"
+scope = "account"
+
+[[pools.plans]]
+id = "higher_credit_tier"
+
+[[pools.plans.limits]]
+amount = 1000
+unit = "requests"
+period = "day"
+scope = "account"
+
+[[pools.plans.limits]]
+amount = 20
+unit = "requests"
+period = "minute"
+scope = "account"

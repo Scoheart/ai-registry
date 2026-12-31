@@ -1,0 +1,17 @@
+version = 1
+
+[[pools]]
+model_ids = [ "extract/contact", "extract/education", "extract/experience", "extract/skills", "match", "normalize/skill", "normalize/title", "parse/jd", "parse/resume", "redact", "score/requirements" ]
+status = "documented"
+pool = "default"
+benefit = "grant"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 100
+unit = "credits"
+period = "once"
+scope = "account"

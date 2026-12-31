@@ -7,6 +7,7 @@ import { compileCatalogFeed } from '../src/compile.ts';
 import { readVerifiedModelSnapshot, writeModelShards } from '../src/model-shards.ts';
 import { readModelSourcesAsync } from '../src/model-source.ts';
 import { checkSnapshot, linkedProviders, projectApplication } from '../src/public-catalog.ts';
+import { loadQuotas } from '../src/quota-source.ts';
 import { compareAscii, sha256 } from '../src/shared/constants.ts';
 import { mapConcurrent, writeChangedFile } from '../src/shared/fs.ts';
 import { writeMcpSnapshots, writeOfferSnapshots, writeSnapshot } from '../src/snapshots.ts';
@@ -74,6 +75,7 @@ if (previous) {
 
 const { catalog: combined, gaps } = standardCatalog(primary, merged, sources);
 const shards = linkedProviders(primary, catalog, bases, links);
+await loadQuotas(root, shards);
 await writeModelShards(modelDist, shards, { verified });
 
 const definitions = { labs: sources.labs, models: sources.definitions };

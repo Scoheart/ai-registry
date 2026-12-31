@@ -1,0 +1,18 @@
+version = 1
+
+[[pools]]
+model_ids = [ "claude-haiku-4-5", "claude-sonnet-4-5", "gemma-4-31b", "llama3.1-8b", "llama3.3-70b", "llama4-maverick", "mistral-7b", "mistral-large2", "openai-gpt-4.1" ]
+status = "documented"
+benefit = "trial"
+pool = "default"
+overage = "unknown"
+
+[[pools.plans]]
+id = "card_required_for_ai"
+valid_days = 30
+
+[[pools.plans.limits]]
+unit = "usd"
+amount = 400
+period = "once"
+scope = "account"

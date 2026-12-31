@@ -1,0 +1,33 @@
+version = 1
+
+[[pools]]
+model_ids = [ "transcribe-sync" ]
+status = "documented"
+pool = "terms-1"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 60
+unit = "requests"
+period = "minute"
+scope = "unknown"
+
+[[pools]]
+model_ids = [ "translate" ]
+status = "documented"
+pool = "terms-2"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 60
+unit = "requests"
+period = "minute"
+scope = "unknown"

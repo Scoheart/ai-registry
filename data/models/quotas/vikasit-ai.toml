@@ -1,0 +1,17 @@
+version = 1
+
+[[pools]]
+model_ids = [ "vikasit-nova" ]
+status = "documented"
+pool = "terms-1"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 2000000
+unit = "tokens"
+period = "day"
+scope = "unknown"

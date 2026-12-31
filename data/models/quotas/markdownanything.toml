@@ -1,0 +1,17 @@
+version = 1
+
+[[pools]]
+model_ids = [ "markdown-anything-convert" ]
+status = "documented"
+pool = "terms-1"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 500
+unit = "credits"
+period = "month"
+scope = "unknown"

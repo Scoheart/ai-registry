@@ -47,7 +47,7 @@ test('writes complete UTF-8 provider shards and a verified deterministic index',
   await writeModelShards(dir, catalog);
   const indexBytes = await readFile(join(dir, 'index.json'));
   const index = JSON.parse(indexBytes.toString());
-  assert.equal(index.version, 3);
+  assert.equal(index.version, 4);
   assert.deepEqual(Object.keys(index.providers), ['alpha', 'beta']);
   assert.equal(await readFile(join(dir, 'index.json.sha256'), 'utf8'), hash(indexBytes) + '\n');
   assert.deepEqual(await readdir(join(dir, 'providers')), ['alpha.json', 'beta.json']);
@@ -93,7 +93,7 @@ test('writes complete UTF-8 provider shards and a verified deterministic index',
   assert.equal(beta.models['Org/V1.2:free'].canonical_model_id, 'Lab/Model-V1.2');
 });
 
-test('upgrades a verified v2 snapshot and rejects stale v3 summaries even with matching hashes', async (t) => {
+test('rejects a v2 snapshot and stale v4 summaries even with matching hashes', async (t) => {
   const dir = await workspace(t);
   const pack = hash('alpha')[0];
   const item = { name: 'Alpha', models: { trial: { name: 'Trial', free: true, free_until: '2027-01-31' } } };
@@ -121,10 +121,15 @@ test('upgrades a verified v2 snapshot and rejects stale v3 summaries even with m
     },
   };
   await writeSnapshot(file, JSON.stringify(legacy) + '\n');
+  await assert.rejects(readModelSnapshot(dir), /version/);
+  await rm(file);
+  await rm(file + '.sha256');
+  await rm(row);
+  await rm(join(dir, 'packs'), { recursive: true });
   await writeModelShards(dir, { alpha: item });
   const index = JSON.parse(await readFile(file, 'utf8'));
   const provider = (await readModelSnapshot(dir))!.alpha;
-  assert.equal(index.version, 3);
+  assert.equal(index.version, 4);
   assert(!Object.hasOwn(provider, 'free'));
   assert(!Object.hasOwn(index.providers.alpha, 'free'));
   assert.equal(index.providers.alpha.free_until, '2027-01-31');
@@ -349,4 +354,24 @@ test('readVerifiedModelSnapshot token reuses verified state and ignores mismatch
   await writeFile(join(other, 'index.json.sha256'), 'bad');
   // A token issued for `dir` must never bypass verification of `other`.
   await assert.rejects(writeModelShards(other, catalog, { verified }), /checksum/);
+});
+
+test('v4 distinguishes unknown quota from unlimited and rejects invalid or misplaced policies', async (t) => {
+  const dir = await workspace(t);
+  const trial = { name: 'Trial', free: true };
+  await writeModelShards(dir, { alpha: { name: 'A', models: { trial } } });
+  assert.deepEqual((await readModelSnapshot(dir))!.alpha.models.trial.free_quota, {
+    status: 'unknown',
+    reason: 'no_terms',
+  });
+  for (const patch of [
+    { free_quota: { status: 'unlimited' } },
+    { free: false, free_quota: { status: 'unknown', reason: 'no_terms' } },
+    { free_quota: { status: 'unknown', reason: 'no_terms', amount: 0 } },
+  ]) {
+    await assert.rejects(
+      writeModelShards(dir, { alpha: { name: 'A', models: { trial: { ...trial, ...patch } } } }),
+      /quota/iu,
+    );
+  }
 });

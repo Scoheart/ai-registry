@@ -1,0 +1,17 @@
+version = 1
+
+[[pools]]
+model_ids = [ "claude-fable-5-2", "claude-haiku-5-5", "claude-opus-5-5", "claude-opus-5-6", "claude-sonnet-5-5", "gpt-6-astra", "gpt-6-luna", "gpt-6-sol", "gpt-6.1-sol", "gpt-6.1-terra", "gpt-6.2-astra", "gpt-6.2-sol", "larouter-stt", "larouter-tts", "larouter-tts-hd" ]
+status = "documented"
+pool = "default"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 5000
+unit = "credits"
+period = "week"
+scope = "account"

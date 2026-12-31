@@ -1,0 +1,17 @@
+version = 1
+
+[[pools]]
+model_ids = [ "standard" ]
+status = "documented"
+pool = "terms-1"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 5000000
+unit = "characters"
+period = "month"
+scope = "unknown"

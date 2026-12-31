@@ -1,0 +1,23 @@
+version = 1
+
+[[pools]]
+model_ids = [ "free-ai" ]
+status = "documented"
+benefit = "allowance"
+pool = "default"
+overage = "unknown"
+
+[[pools.plans]]
+id = "per_ip"
+
+[[pools.plans.limits]]
+unit = "requests"
+amount = 10000
+period = "day"
+scope = "unknown"
+
+[[pools.plans.limits]]
+unit = "tokens"
+amount = 10000000
+period = "day"
+scope = "unknown"

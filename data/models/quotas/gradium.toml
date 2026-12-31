@@ -1,0 +1,49 @@
+version = 1
+
+[[pools]]
+model_ids = [ "default" ]
+status = "documented"
+pool = "terms-1"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 20000
+unit = "credits"
+period = "month"
+scope = "unknown"
+
+[[pools]]
+model_ids = [ "s2s-translate" ]
+status = "documented"
+pool = "terms-2"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 20000
+unit = "credits"
+period = "month"
+scope = "unknown"
+
+[[pools]]
+model_ids = [ "stt-translate" ]
+status = "documented"
+pool = "terms-3"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 20000
+unit = "credits"
+period = "month"
+scope = "unknown"

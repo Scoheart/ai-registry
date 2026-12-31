@@ -1,0 +1,38 @@
+{
+  "id": "nimbleway-api-5000-requests-monthly-20261231",
+  "title": "Nimble Web Data API：每月 5,000 次免费请求（免卡）",
+  "summary": "官网定价页列免费档每月 5,000 次请求，无需信用卡，可尝试所有 API，包含 Agent、Search、Extract、Crawl、Map、Extract Template 和 Media。具体不同功能的请求计数、并发、地区和耗尽行为未公布；不要把免费档解释为每个 API 各 5,000 次或者承诺全部功能按同一单位计费。独立的数据服务套餐不在免费档。",
+  "url": "https://www.nimbleway.com/pricing",
+  "platform": "Nimble",
+  "product": "Nimble Web Data API",
+  "type": "按月免费档",
+  "free_terms": "5,000 requests/月，可试用所有 API，免卡；具体计费换算和并发限制以控制台为准。",
+  "source": "https://www.nimbleway.com/pricing",
+  "barriers": [
+    "need_signup"
+  ],
+  "collected_at": "2026-12-31T01:00:00Z",
+  "expired": false,
+  "deadline": null,
+  "free_quota": {
+    "status": "documented",
+    "pool": "free-api-requests",
+    "benefit": "allowance",
+    "overage": "unknown",
+    "source": "https://www.nimbleway.com/pricing",
+    "checked_at": "2026-12-31",
+    "plans": [
+      {
+        "id": "free",
+        "limits": [
+          {
+            "unit": "requests",
+            "amount": 5000,
+            "scope": "unknown",
+            "period": "month"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,17 +1,17 @@
 {
   "id": "inferaft-deepseek-v41-flash-5m-daily-free-20261220",
-  "title": "Inferaft：DeepSeek V4.1 Flash 每日最高 1000 万 tokens 免费至 2027-01-08（Google 登录，前 25,000 workspace）",
+  "title": "Inferaft：每日免费文本 tokens 已于 2026-12-30 提前结束（原至 2027-01-08）",
   "platform": "Inferaft",
   "provider_id": "inferaft",
   "model_ids": [
     "deepseek-v4.1-flash"
   ],
-  "summary": "Inferaft 官方定价页 2026-12-26 复核（条款已变，取代此前每日 500 万至 2027-03-30 口径）：Google 登录免费档，DeepSeek V4.1 Flash（模型 ID deepseek-v4.1-flash）每日最高 1000 万 tokens、任意 5 小时最高 400 万，至 2027-01-08 UTC，限前 25,000 个 workspace 且受容量限制，2027-01-09 UTC 起恢复标准限额（标准限额数值官网未公布）。免费日额度每账号同时最多 2 个请求，付费请求优先。其他模型与 speed 通道需套餐或 credits。Base URL https://inferaft.com/v1。",
-  "free_terms": "Google sign-in; up to 10M DeepSeek V4.1 Flash tokens/day and up to 4M in any 5 hours through Jan 8, 2027 UTC, limited to the first 25,000 workspaces, subject to capacity; standard limits resume Jan 9 UTC; two concurrent requests per account on free daily tokens, paid requests prioritized (official pricing page, verified 2026-12-26).",
+  "summary": "官方定价页 FAQ 2026-12-31 复核确认：Free daily text tokens ended on December 30, 2026，提前于此前公布的 2027-01-08 UTC 截止。现文本请求需预付 credits、付费计划或 eligible pass（pass 资格官方未展开）。原免费口径（2026-12-26 复核）：Google 登录，DeepSeek V4.1 Flash 每日最高 1000 万 tokens、任意 5 小时最高 400 万，限前 25,000 个 workspace。Base URL https://inferaft.com/v1。",
+  "free_terms": "Ended early: free daily text tokens ended on December 30, 2026 (official pricing FAQ, verified 2026-12-31), ahead of the previously published Jan 8, 2027 UTC end. Text requests now require prepaid credits, a paid plan, or an eligible pass (pass eligibility not specified officially).",
   "url": "https://inferaft.com/pricing",
   "collected_at": "2026-12-20T08:10:00Z",
-  "deadline": "2027-01-08T23:59:59Z",
-  "expired": false,
+  "deadline": "2026-12-30T23:59:59Z",
+  "expired": true,
   "claim_guide": [
     {
       "step": "确认官方定价页免费条款",
@@ -42,5 +42,5 @@
     "chat",
     "coding"
   ],
-  "source": "2026-12-26 复核官方定价页 https://inferaft.com/pricing（FAQ 免费档与并发限制）。"
+  "source": "2026-12-31 复核官方定价页 https://inferaft.com/pricing（FAQ: Is there a free tier?）。"
 }

@@ -1,0 +1,33 @@
+version = 1
+
+[[pools]]
+model_ids = [ "carbon/forecast" ]
+status = "documented"
+pool = "terms-1"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 500
+unit = "requests"
+period = "month"
+scope = "unknown"
+
+[[pools]]
+model_ids = [ "generation/forecast" ]
+status = "documented"
+pool = "terms-2"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 500
+unit = "requests"
+period = "month"
+scope = "unknown"

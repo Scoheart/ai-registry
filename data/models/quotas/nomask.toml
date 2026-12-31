@@ -1,0 +1,33 @@
+version = 1
+
+[[pools]]
+model_ids = [ "mistral-nemo" ]
+status = "documented"
+pool = "terms-1"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 50
+unit = "requests"
+period = "minute"
+scope = "unknown"
+
+[[pools]]
+model_ids = [ "solar-mini-4-5" ]
+status = "documented"
+pool = "terms-2"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 50
+unit = "requests"
+period = "minute"
+scope = "unknown"

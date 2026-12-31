@@ -1,0 +1,17 @@
+version = 1
+
+[[pools]]
+model_ids = [ "deepseek/deepseek-v4.1-flash:free", "google/gemma-4-31b-it:free", "moonshotai/kimi-k3.1-pro:free", "nvidia/nemotron-3-ultra-550b-a55b:free", "nvidia/nemotron-3.5-embed-8b:free", "nvidia/nemotron-3.5-rerank-8b:free", "stepfun/step-5:free", "z-ai/glm-5.3-flash:free", "z-ai/glm-5.3:free" ]
+status = "documented"
+benefit = "zero_price"
+pool = "default"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+unit = "requests"
+amount = 1000
+period = "minute"
+scope = "key"

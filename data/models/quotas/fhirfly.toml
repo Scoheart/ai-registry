@@ -1,0 +1,17 @@
+version = 1
+
+[[pools]]
+model_ids = [ "ndc" ]
+status = "documented"
+pool = "terms-1"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 10000
+unit = "requests"
+period = "month"
+scope = "unknown"

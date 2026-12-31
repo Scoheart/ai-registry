@@ -1,0 +1,81 @@
+version = 1
+
+[[pools]]
+model_ids = [ "deepseek/deepseek-v4-flash:free" ]
+status = "documented"
+pool = "terms-1"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 200000
+unit = "tokens"
+period = "day"
+scope = "unknown"
+
+[[pools]]
+model_ids = [ "google/gemma-4-26b-a4b-it:free" ]
+status = "documented"
+pool = "terms-2"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 200000
+unit = "tokens"
+period = "day"
+scope = "unknown"
+
+[[pools]]
+model_ids = [ "openai/gpt-oss-120b:free" ]
+status = "documented"
+pool = "terms-3"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 200000
+unit = "tokens"
+period = "day"
+scope = "unknown"
+
+[[pools]]
+model_ids = [ "openai/gpt-oss-20b:free" ]
+status = "documented"
+pool = "terms-4"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 200000
+unit = "tokens"
+period = "day"
+scope = "unknown"
+
+[[pools]]
+model_ids = [ "vaaya/free" ]
+status = "documented"
+pool = "terms-5"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 200000
+unit = "tokens"
+period = "day"
+scope = "unknown"

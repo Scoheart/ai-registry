@@ -1,0 +1,17 @@
+version = 1
+
+[[pools]]
+model_ids = [ "baseten/bison-1", "baseten/elephant-1", "baseten/groundhog-1", "baseten/joey-1", "baseten/mammoth-1", "cloudflare/clef", "cloudflare/clef-flash", "cloudflare/clef-omni", "convaiinnovations/laya", "convaiinnovations/laya-free", "google/gemini-decision-1", "heygen/heygen-decision-1", "heygen/heygen-decision-1-turbo", "inception/mercury-decide", "inception/mercury-decide:free", "jaredpalmer/kev-4b", "liquid/d1", "liquid/d1-ultra", "liquid/d1.1", "liquid/d1.2", "liquid/d1.2-ultra", "microsoft/microsoft-decision-1", "microsoft/microsoft-decision-1.1", "morph/reflex", "nace-ai/drex-max", "nace-ai/drex-max-finance", "nace-ai/drex-v1.5", "nace-ai/drex-v2.0", "openai/gpt-6-luna-decisions", "parallel/decisions-fast", "perplexity/pplx-decider-flash-v1.2", "perplexity/pplx-decider-v1.2", "respan/span-01", "respan/span-01-lite", "respan/span-01-lite:free", "respan/span-02", "togethercomputer/tev1-4b-experimental", "typesafe/jev-1.13", "typesafe/jev-1.14", "upstage/solar-decide", "upstage/solar-decide-flash", "~liquid/d1-latest", "~liquid/d1-ultra-latest", "~perplexity/pplx-decider-flash-latest", "~perplexity/pplx-decider-latest", "~typesafe/jev-latest" ]
+status = "documented"
+pool = "default"
+benefit = "grant"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 100
+unit = "credits"
+period = "once"
+scope = "account"

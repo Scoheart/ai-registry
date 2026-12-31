@@ -1,0 +1,49 @@
+version = 1
+
+[[pools]]
+model_ids = [ "v1/parse/text" ]
+status = "documented"
+pool = "terms-1"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 1000
+unit = "credits"
+period = "month"
+scope = "unknown"
+
+[[pools]]
+model_ids = [ "v1/parse/upload" ]
+status = "documented"
+pool = "terms-2"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 1000
+unit = "credits"
+period = "month"
+scope = "unknown"
+
+[[pools]]
+model_ids = [ "v1/parse/url" ]
+status = "documented"
+pool = "terms-3"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 1000
+unit = "credits"
+period = "month"
+scope = "unknown"

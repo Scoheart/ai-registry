@@ -4,6 +4,7 @@ import { join } from 'node:path';
 import { z } from 'zod';
 
 import { secretPattern } from './compile.ts';
+import { validQuota, type FreeQuota } from './free-quota.ts';
 import { compareAscii } from './shared/constants.ts';
 import { mapConcurrent } from './shared/fs.ts';
 import { hasCredentialQuery } from './shared/url.ts';
@@ -25,6 +26,7 @@ const offer = z.looseObject({
   provider_id: text.optional(),
   model_ids: z.array(text).optional(),
   free_terms: text.optional(),
+  free_quota: z.custom<FreeQuota>(validQuota).optional(),
 });
 
 export type Offer = z.infer<typeof offer>;
@@ -64,7 +66,10 @@ export function validateOffer(topic: Topic, filename: string, input: unknown): O
   }
   checkPublic(input);
   // Preserve original field order so the generated Free details are stable.
-  return input as Offer;
+  const item = input as Offer;
+  return item.free_quota
+    ? item
+    : { ...item, free_quota: { status: 'unknown', reason: item.free_terms ? 'unresolved' : 'no_terms' } };
 }
 
 export async function readOffers(root: string): Promise<{ topic: Topic; items: Offer[] }[]> {

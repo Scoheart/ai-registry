@@ -1,0 +1,23 @@
+version = 1
+
+[[pools]]
+model_ids = [ "claude-opus-4", "claude-sonnet-4", "deepseek-chat", "gemini-2.5-flash", "gemini-2.5-pro", "gpt-4o", "gpt-4o-mini", "qwen-max" ]
+status = "documented"
+benefit = "allowance"
+pool = "default"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+unit = "tokens"
+amount = 1000000
+period = "unknown"
+scope = "account"
+
+[[pools.plans.limits]]
+unit = "requests"
+amount = 5
+period = "minute"
+scope = "unknown"

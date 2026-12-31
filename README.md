@@ -7,7 +7,7 @@ Maintain model, MCP and agent inputs in `data/`. The build writes public snapsho
 | `dist/models/api.json`, `models.json`, `catalog.json`                                               | Strict Models.dev V1 providers, model metadata and the combined pair          |
 | `dist/models/definitions.json`                                                                      | Registry lookup for V2 lab metadata and models, including V2-only definitions |
 | `dist/models/coverage.json`                                                                         | Fields that keep a provider or deployment out of the strict view              |
-| `dist/models/index.json`, `providers/<id>.json`, `packs/<pack>.jsonl`                               | Application v3 incremental and bulk downloads                                 |
+| `dist/models/index.json`, `providers/<id>.json`, `packs/<pack>.jsonl`                               | Application v4 incremental and bulk downloads                                 |
 | [`dist/models/icons/`](./dist/models/icons) and [icon manifest](./dist/models/icons.sha256)         | AI Gateway, Arca                                                              |
 | [`dist/mcps/servers.json`](./dist/mcps/servers.json) and [SHA-256](./dist/mcps/servers.json.sha256) | AI Gateway, Arca, and other consumers of the MCP Registry data format         |
 
@@ -23,7 +23,20 @@ Agent Gateway pins a Registry commit, verifies the digest and generates the reso
 
 ## Free model flags
 
-Each v3 index entry, provider shard and corresponding pack row carries the same three model statistics. Filter providers by `has_free_models`. The `free` flag belongs only to model deployments. Declare it in the model extension TOML and keep all derived fields out of provider source files.
+### Public free quotas
+
+The application catalog uses [provider quota pools](./data/models/quotas/) alongside the existing deployments. The strict Models.dev exports keep their upstream shape. The family list also includes `sov-omni-mini` from Models.dev revision `adfae62a947cb5c7bdbf073c569e9b9efedf8fd6`.
+
+Each free deployment carries `free_quota`. A pool ID is local to a provider. The models listed in one pool share its policy. Limits within a plan apply together. Plans are alternatives and must never be summed. A one-time grant may specify `valid_days` from activation. A calendar reset requires its time zone. A rolling window has no calendar time zone. Keep additional eligibility requirements and caveats in `free_conditions` and a public cutoff in `free_until`. The policy contains no customer balances or account state.
+
+- `verified` requires a reviewed public HTTPS source, UTC check date, explicit overage behavior and exact amounts for any published limits. Zero price alone does not establish eligibility.
+- `documented` captures collected terms. An unquantified benefit can use `amount = "undisclosed"`. Keep unconfirmed scope and period as `unknown`.
+- `unknown` distinguishes missing and unresolved terms. Never substitute zero or unlimited. New free models without a rule receive this status automatically. The compiler rejects dangling targets, overlapping pools, non-free targets and inconsistent policies.
+- Offers can carry an independent policy, including grants for other products. Associate model quotas only through exact published provider and deployment IDs. See [xKiro](./data/models/quotas/xkiro.toml) for alternative plans and [Rapid Router](./data/models/quotas/rapid-router.toml) for multiple limits.
+
+When editing [the contract](./src/free-quota.ts), publish matching standalone validators in AI Gateway, Free and Agent Gateway. The TypeScript consumers copy the module. Node build scripts use its type-stripped JavaScript. Validate all four against the exact same snapshot before release.
+
+Each v4 index entry, provider shard and corresponding pack row carries the same three model statistics. Filter providers by `has_free_models`. The `free` flag belongs only to model deployments. Declare it in the model extension TOML and keep all derived fields out of provider source files.
 
 | Field              | Meaning                                                                     |
 | ------------------ | --------------------------------------------------------------------------- |
@@ -184,7 +197,7 @@ through the index and fetch `providers/<id>.json` by the canonical provider ID.
 Verify the exact UTF-8 bytes and length before replacing cached content. Drop
 providers removed from the verified index.
 
-The builder verifies a previous v2 snapshot before upgrading it to v3. Strict v2 readers reject the new fields. Before publishing at a shared URL, upgrade those readers or pin them to a verified v2 revision, including all packs and shards.
+The builder and readers require v4. Verify each consumer against the same immutable v4 commit. Roll back using a matching prior application and data snapshot together.
 
 For bulk downloads, `pack` is the first lowercase hexadecimal character of the
 SHA-256 of the UTF-8 provider ID. Fetch `packs/<pack>.jsonl` for one of the 16

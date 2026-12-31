@@ -1,0 +1,17 @@
+version = 1
+
+[[pools]]
+model_ids = [ "-a-general", "-a-general-en", "-a-general-ko", "-a-general-th", "-a-general-zh", "-a-medical", "-a2-ja-general", "-a2-multi-general", "-a2-zh-general" ]
+status = "documented"
+benefit = "allowance"
+pool = "default"
+overage = "unknown"
+
+[[pools.plans]]
+id = "per_engine"
+
+[[pools.plans.limits]]
+unit = "minutes"
+amount = 60
+period = "month"
+scope = "unknown"

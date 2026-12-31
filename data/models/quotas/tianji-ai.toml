@@ -1,0 +1,29 @@
+version = 1
+
+[[pools]]
+model_ids = [ "deepseek-v4.1-flash", "gpt-5.3-codex", "gpt-5.5", "gpt-6-astra", "gpt-6.1-sol", "gpt-image-2", "muse-image", "muse-spark", "z-ai/glm-5.3-flash" ]
+status = "documented"
+benefit = "grant"
+pool = "default"
+overage = "unknown"
+
+[[pools.plans]]
+id = "invite"
+
+[[pools.plans.limits]]
+unit = "credits"
+amount = 10
+period = "once"
+scope = "account"
+
+[[pools.plans.limits]]
+unit = "concurrency"
+amount = 3
+period = "instant"
+scope = "unknown"
+
+[[pools.plans.limits]]
+unit = "requests"
+amount = 20
+period = "minute"
+scope = "unknown"

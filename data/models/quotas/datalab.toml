@@ -1,0 +1,65 @@
+version = 1
+
+[[pools]]
+model_ids = [ "accurate" ]
+status = "documented"
+pool = "terms-1"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 25
+unit = "requests"
+period = "minute"
+scope = "unknown"
+
+[[pools]]
+model_ids = [ "balanced" ]
+status = "documented"
+pool = "terms-2"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 25
+unit = "requests"
+period = "minute"
+scope = "unknown"
+
+[[pools]]
+model_ids = [ "fast" ]
+status = "documented"
+pool = "terms-3"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 25
+unit = "requests"
+period = "minute"
+scope = "unknown"
+
+[[pools]]
+model_ids = [ "lite" ]
+status = "documented"
+pool = "terms-4"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 25
+unit = "requests"
+period = "minute"
+scope = "unknown"

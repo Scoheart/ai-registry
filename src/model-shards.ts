@@ -2,6 +2,7 @@ import { mkdir, readFile, realpath, unlink } from 'node:fs/promises';
 import { join } from 'node:path';
 
 import { freeAccessSchema, secretPattern, type CatalogFeed } from './compile.ts';
+import { validModelQuotas } from './free-quota.ts';
 import { validCanonicalModelId } from './model-inheritance.ts';
 import { summarizeAccess, type ProviderAccess } from './public-catalog.ts';
 import { compareAscii, isReservedKey, isValidProviderId, sha256 } from './shared/constants.ts';
@@ -41,6 +42,7 @@ const modelFields = new Set([
   'free',
   'free_until',
   'free_conditions',
+  'free_quota',
   'limit',
   'cost',
   'type',
@@ -98,7 +100,7 @@ type BaseEntry = {
   pack: string;
 };
 export type ModelIndexEntry = BaseEntry & ProviderAccess;
-export type ModelIndex = { version: 3; providers: Record<string, ModelIndexEntry> };
+export type ModelIndex = { version: 4; providers: Record<string, ModelIndexEntry> };
 const packs = '0123456789abcdef'.split('');
 const packFor = (id: string) => sha256(id)[0];
 const strings = (value: unknown): value is string[] =>
@@ -131,17 +133,10 @@ function validAccess(provider: CatalogFeed[string]): boolean {
   );
 }
 
-function matchesEntry(
-  id: string,
-  provider: CatalogFeed[string],
-  bytes: Buffer,
-  entry: BaseEntry,
-  version: 2 | 3,
-): boolean {
+function matchesEntry(id: string, provider: CatalogFeed[string], bytes: Buffer, entry: BaseEntry): boolean {
   if (!validAccess(provider)) return false;
   const base = baseEntry(id, provider, bytes);
-  // Only a previously published v2 snapshot can omit the counters during migration.
-  if (version === 2) return counters.every((key) => !Object.hasOwn(provider, key)) && same(base, entry);
+  if (!validModelQuotas(provider.models)) return false;
   const summary = summarizeAccess(provider);
   return (
     counters.every((key) => provider[key] === summary[key]) &&
@@ -192,12 +187,10 @@ export async function readModelSnapshot(directory: string): Promise<CatalogFeed 
   if (checksumBytes.toString('utf8') !== sha256(bytes) + '\n') {
     throw new Error('Invalid previous model index checksum.');
   }
-  const index = parseJson(bytes, 'Invalid previous model index.') as
-    | ModelIndex
-    | { version: 2; providers: Record<string, BaseEntry> };
+  const index = parseJson(bytes, 'Invalid previous model index.') as ModelIndex;
   if (
     !index ||
-    (index.version !== 2 && index.version !== 3) ||
+    index.version !== 4 ||
     !index.providers ||
     typeof index.providers !== 'object' ||
     Array.isArray(index.providers)
@@ -248,7 +241,7 @@ export async function readModelSnapshot(directory: string): Promise<CatalogFeed 
       !provider.models ||
       typeof provider.models !== 'object' ||
       Array.isArray(provider.models) ||
-      !matchesEntry(id, provider, shard, entry, index.version)
+      !matchesEntry(id, provider, shard, entry)
     ) {
       throw new Error('Invalid previous model shard metadata.');
     }
@@ -287,7 +280,7 @@ export async function writeModelShards(
   catalog: CatalogFeed,
   options?: { verified?: VerifiedSnapshotToken },
 ): Promise<void> {
-  const index: ModelIndex = { version: 3, providers: Object.create(null) };
+  const index: ModelIndex = { version: 4, providers: Object.create(null) };
   const shards = new Map<string, Buffer>();
   const grouped = new Map(packs.map((pack) => [pack, [] as Buffer[]]));
   for (const id of Object.keys(catalog).sort(compareAscii)) {
@@ -320,7 +313,16 @@ export async function writeModelShards(
     ) {
       throw new Error('Invalid public free model summary.');
     }
-    const published = { ...provider, ...summary };
+    const models = Object.fromEntries(
+      Object.entries(provider.models).map(([key, model]) => [
+        key,
+        model.free === true && model.free_quota === undefined
+          ? { ...model, free_quota: { status: 'unknown', reason: model.free_conditions ? 'unresolved' : 'no_terms' } }
+          : model,
+      ]),
+    );
+    if (!validModelQuotas(models)) throw new Error('Invalid public free quota for ' + id);
+    const published = { ...provider, ...summary, models };
     const bytes = Buffer.from(JSON.stringify(canonical(published, false, true)) + '\n');
     shards.set(id, bytes);
     index.providers[id] = { ...baseEntry(id, provider, bytes), ...summary };

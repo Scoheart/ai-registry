@@ -1,0 +1,17 @@
+version = 1
+
+[[pools]]
+model_ids = [ "alignment", "bass", "dialogue", "diarization", "drum_kit", "drums", "effects", "guitar", "guitar_acoustic", "guitar_electric", "instrumental", "keys", "multi_voice", "music_detection", "music_fx", "music_identification", "music_removal", "other", "other-x-guitar", "piano", "residual", "speech_denoise", "speech_dereverb", "strings", "transcription", "vocals", "vocals_backing", "vocals_lead", "wind" ]
+status = "documented"
+pool = "default"
+benefit = "grant"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 10
+unit = "credits"
+period = "once"
+scope = "account"

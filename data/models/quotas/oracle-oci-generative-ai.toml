@@ -1,0 +1,17 @@
+version = 1
+
+[[pools]]
+model_ids = [ "cohere.command-a-03-2025", "cohere.command-a-reasoning", "cohere.command-a-vision", "cohere.embed-v4.0", "cohere.rerank-4.0-fast", "cohere.rerank-4.0-pro", "google.gemini-2.5-flash", "google.gemini-2.5-flash-lite", "google.gemini-2.5-pro", "meta.llama-3.3-70b-instruct", "meta.llama-4-maverick-17b-128e-instruct-fp8", "meta.llama-4-scout-17b-16e-instruct", "openai.gpt-oss-120b", "openai.gpt-oss-20b", "xai.grok-4.3" ]
+status = "documented"
+pool = "default"
+benefit = "grant"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 300
+unit = "usd"
+period = "once"
+scope = "account"

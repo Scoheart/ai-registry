@@ -1,12 +1,12 @@
 {
   "id": "wechat-miniprogram-growth-1b-tokens-20261110",
-  "title": "微信「小程序成长计划」二期：免费 10 亿 Token + 10 万张生图（至 12/31 报名）",
-  "model": "DeepSeek V4.1 Flash / 混元 hy4 / hy3",
+  "title": "微信小程序成长计划：二期 10 亿文本 Token + 10 万张图；三期 2027-01-01 起另有 14 亿视频 Token",
+  "model": "二期 hy4-flash / hy4 / deepseek-v4.1-flash 系列；三期 hy4-flash / hy4 / deepseek-v4.1-flash-1214 / hy-image-v3.5 / pixverse-video-v7",
   "type": "额度",
-  "deadline": "2026-12-31T23:59:59+08:00",
-  "url": "https://x.com/zzhhub/status/2120041040262627557",
-  "summary": "微信公众平台小程序开发者报名即得 10 亿文本 Token 与 10 万张生图额度，6 个月有效，可调用 DeepSeek V4.1 Flash、hy4、hy3。一个小程序账号只能参与一次；额度仅限小程序/云函数调用（ai.createModel(\"cloudbase\")），外部 IDE/工具调用不可用；二期活动期至 2026-12-31；仅限小程序与云开发服务端内使用。门槛：额度自动到账，无需绑卡。截止北京时间 2026-12-31 23:59。",
-  "source": "X @zzhhub；腾讯云开发文档 docs.cloudbase.net/ai/ai-inspire-plan 核实",
+  "deadline": null,
+  "url": "https://docs.cloudbase.net/ai/ai-inspire-plan",
+  "summary": "官方已公布三期规则：二期 2026-07-01 至 2026-12-31；三期 2027-01-01 至 2027-06-30（具体截止时刻未公布）。两期均有 10 亿生文 Token 和 10 万张生图额度，自成功申请起 6 个月有效。三期另有 pixverse-video-v7 的 14 亿视频 Token，须在成长计划页单独领取，不随 AI 资源包自动发放，视频额度独立有效期以实际领取规则为准。一个小程序账号全计划仅可参与一次，已领资源不能切换腾讯云账号或环境；不承诺二期用户可再领三期或额外视频额度。仅限小程序基础库、小程序发起的云函数/云托管、云开发控制台，其他来源不可用；单次生文输入最多 50k Token，超出可能触发风控。没有微信云开发环境或选用开发体验环境，可获 6 个月个人版；已有非开发体验环境可获 120 元云开发代金券（资格受腾讯云规则约束）。三期尚未开始；未报名者按官方日期检查实际入口。超额文本调用可能改由资源点套餐抵扣，图片和视频不支持该抵扣；不承诺通用模型 API 免费。",
+  "source": "https://docs.cloudbase.net/ai/ai-inspire-plan（2026-12-31 核验官方三期表与 FAQ）",
   "collected_at": "2026-11-10T14:50:00+08:00",
   "expired": false,
   "source_post_id": "2120041040262627557",
@@ -27,7 +27,8 @@
   ],
   "scenes": [
     "chat",
-    "image"
+    "image",
+    "video"
   ],
   "barriers": [
     "cn_account",
@@ -36,26 +37,24 @@
   "platform": "微信云开发 / CloudBase",
   "claim_guide": [
     {
-      "step": "打开控制台",
-      "detail": "打开该国内平台的控制台或活动页。请使用官方域名，不要从来路不明的短链接登录。可用的官方入口包括：腾讯云开发 CloudBase：https://docs.cloudbase.net/ai/ai-inspire-plan。注册/登录入口：https://docs.cloudbase.net/",
+      "step": "核对计划",
+      "detail": "二期至 2026-12-31，三期 2027-01-01 起；每个小程序账号只能参与一次，不重复领取。",
       "url": "https://docs.cloudbase.net/ai/ai-inspire-plan"
     },
     {
-      "step": "登录",
-      "detail": "按控制台提示填写本人信息，不要使用他人身份",
-      "url": "https://docs.cloudbase.net/ai/ai-inspire-plan",
-      "note": "通常需要国内手机号"
+      "step": "按官方入口报名",
+      "detail": "小程序管理员在微信公众平台办理；选择微信云开发环境。三期视频额度须在计划页面另行领取。",
+      "url": "https://mp.weixin.qq.com/"
     },
     {
-      "step": "创建 API Key（若需要接口）",
-      "detail": "领取成功后，如果要走 API，到控制台的密钥/API Key 管理页创建。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
-    },
-    {
-      "step": "验证是否成功",
-      "detail": "在费用中心或额度页看到赠送余额/免费额度，或在体验中心成功调用目标模型。再用官方示例发一条最小 API 请求（如已建 Key）"
+      "step": "核对用量",
+      "detail": "在云开发控制台确认到账及有效期，只从官方允许的来源调用。"
     }
   ],
   "claim_steps": [
-    "用小程序管理员账号登录微信公众平台→行业能力→小程序成长计划报名，无云开发环境会自动送 6 个月个人版"
-  ]
+    "微信公众平台 → 行业能力 → 小程序成长计划，核对当前期次、账号和环境资格。",
+    "三期从 2027-01-01 开始；按官方计划页单独核对视频模型额度领取入口。"
+  ],
+  "free_terms": "二期至 2026-12-31；三期 2027-01-01 至 06-30：10 亿文本 Token、10 万张生图，AI 包有效 6 个月；三期 14 亿视频 Token 单独领取。每小程序账号只参加一次，限小程序及指定云开发来源。",
+  "updated_at": "2026-12-31T04:00:00Z"
 }

@@ -1,0 +1,19 @@
+version = 1
+
+[[pools]]
+model_ids = [ "qai-hello-world" ]
+status = "documented"
+benefit = "allowance"
+pool = "default"
+overage = "unknown"
+
+[[pools.plans]]
+id = "sandbox"
+
+[[pools.plans.limits]]
+unit = "requests"
+amount = 100
+period = "day"
+scope = "account"
+reset = "calendar"
+timezone = "UTC"

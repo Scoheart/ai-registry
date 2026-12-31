@@ -1,0 +1,17 @@
+version = 1
+
+[[pools]]
+model_ids = [ "ai-studio", "ai-studio-single", "beard-style", "body-reshape", "cloth-v4", "fitzpatrick-scale-analyzer", "scarf", "shoes-transfer", "sod" ]
+status = "documented"
+benefit = "trial"
+pool = "default"
+overage = "unknown"
+
+[[pools.plans]]
+id = "initial_key"
+
+[[pools.plans.limits]]
+unit = "credits"
+amount = 40
+period = "once"
+scope = "unknown"

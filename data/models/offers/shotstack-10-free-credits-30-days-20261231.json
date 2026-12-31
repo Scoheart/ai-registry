@@ -1,0 +1,40 @@
+{
+  "id": "shotstack-10-free-credits-30-days-20261231",
+  "title": "Shotstack 新账号 10 credits：30 天免卡试用，含 AI 媒体生成",
+  "summary": "新账号注册无需信用卡，获一次性 10 credits，有效期 30 天；按基础按量计费换算为最多 10 分钟无水印生产视频渲染（不含额外 AI 生成）。Sandbox 水印测试视频渲染不扣 credits，但余额须至少 1 credit；AI 图像、视频、语音等生成无论环境均扣共享额度，按模型费率计。额度不足暂停渲染，需要自行购买才继续；生产环境不等同免费测试。未公布特殊地区门槛或其他续期优惠。",
+  "url": "https://shotstack.io/pricing/",
+  "platform": "Shotstack",
+  "product": "Shotstack Edit / Create API",
+  "type": "新用户一次性试用额度",
+  "free_terms": "10 credits，注册免卡，有效 30 天；测试水印渲染不扣额度但需 ≥1 credit；AI 生成扣同一额度，非永久额度。",
+  "source": "https://shotstack.io/pricing/ · https://shotstack.io/docs/guide/getting-started/request-api-keys/ · https://shotstack.io/product/create-api/",
+  "provider_id": "shotstack",
+  "barriers": [
+    "need_signup"
+  ],
+  "collected_at": "2026-12-30T19:07:00Z",
+  "expired": false,
+  "deadline": null,
+  "free_quota": {
+    "status": "verified",
+    "pool": "signup-credits",
+    "benefit": "trial",
+    "overage": "reject",
+    "source": "https://shotstack.io/pricing/",
+    "checked_at": "2026-12-31",
+    "plans": [
+      {
+        "id": "free",
+        "limits": [
+          {
+            "unit": "credits",
+            "amount": 10,
+            "scope": "account",
+            "period": "once"
+          }
+        ],
+        "valid_days": 30
+      }
+    ]
+  }
+}

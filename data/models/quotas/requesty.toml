@@ -1,0 +1,65 @@
+version = 1
+
+[[pools]]
+model_ids = [ "google/gemma-4-31b-it" ]
+status = "documented"
+pool = "terms-1"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 200
+unit = "requests"
+period = "day"
+scope = "unknown"
+
+[[pools]]
+model_ids = [ "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning" ]
+status = "documented"
+pool = "terms-2"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 200
+unit = "requests"
+period = "day"
+scope = "unknown"
+
+[[pools]]
+model_ids = [ "nvidia/nemotron-3-ultra-550b-a55b" ]
+status = "documented"
+pool = "terms-3"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 200
+unit = "requests"
+period = "day"
+scope = "unknown"
+
+[[pools]]
+model_ids = [ "nvidia/nemotron-3.5-lightning-30b-a3b" ]
+status = "documented"
+pool = "terms-4"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 200
+unit = "requests"
+period = "day"
+scope = "unknown"

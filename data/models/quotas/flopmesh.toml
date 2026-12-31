@@ -1,0 +1,14 @@
+version = 1
+
+[[pools]]
+model_ids = [ "qwen/qwen2.5-14b-instruct", "qwen/qwen3-14b", "qwen/qwen3-32b-fp8", "qwen/qwen3-4b", "qwen/qwen3-8b" ]
+pool = "free-testnet"
+status = "verified"
+benefit = "zero_price"
+overage = "reject"
+source = "https://flopmesh.com/flop-openrouter-litellm-broker-guide"
+checked_at = "2026-12-31"
+
+[[pools.plans]]
+id = "free_key"
+limits = []

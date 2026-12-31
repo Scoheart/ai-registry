@@ -1,0 +1,65 @@
+version = 1
+
+[[pools]]
+model_ids = [ "deepseek/deepseek-v4-flash" ]
+status = "documented"
+pool = "terms-1"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 100
+unit = "requests"
+period = "day"
+scope = "unknown"
+
+[[pools]]
+model_ids = [ "minimax/minimax-m2.7" ]
+status = "documented"
+pool = "terms-2"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 100
+unit = "requests"
+period = "day"
+scope = "unknown"
+
+[[pools]]
+model_ids = [ "tencent/hy3" ]
+status = "documented"
+pool = "terms-3"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 100
+unit = "requests"
+period = "day"
+scope = "unknown"
+
+[[pools]]
+model_ids = [ "xiaomi/mimo-v2.5" ]
+status = "documented"
+pool = "terms-4"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 100
+unit = "requests"
+period = "day"
+scope = "unknown"

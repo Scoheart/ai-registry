@@ -1,0 +1,49 @@
+version = 1
+
+[[pools]]
+model_ids = [ "gpt-5.6-luna:free" ]
+status = "documented"
+pool = "terms-1"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 3000000
+unit = "tokens"
+period = "month"
+scope = "unknown"
+
+[[pools]]
+model_ids = [ "gpt-6-luna:free" ]
+status = "documented"
+pool = "terms-2"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 3000000
+unit = "tokens"
+period = "month"
+scope = "unknown"
+
+[[pools]]
+model_ids = [ "mistral-medium-3.5:free" ]
+status = "documented"
+pool = "terms-3"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 3000000
+unit = "tokens"
+period = "month"
+scope = "unknown"

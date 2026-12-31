@@ -179,7 +179,7 @@ test('built standard and application catalogs agree with their indexes and provi
   assert.equal(app['app-only'].free_model_count, 0);
   assert.equal(app['app-only'].all_models_free, false);
   assert.equal(app.host.models.model.free, true);
-  assert.equal(index.version, 3);
+  assert.equal(index.version, 4);
   assert.deepEqual(index.providers.host.aliases, ['host-alias']);
   assert.deepEqual(Object.keys(index.providers).sort(), Object.keys(app).sort());
   assert.deepEqual(

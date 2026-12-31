@@ -1,0 +1,18 @@
+version = 1
+
+[[pools]]
+model_ids = [ "claude-fable-5", "claude-opus-5-5", "claude-sonnet-5", "deepseek-v4.1-flash", "gemini-3-flash", "glm-5.3", "gpt-5.5", "kimi-k2.7-code", "qwen3.7-plus" ]
+status = "documented"
+benefit = "trial"
+pool = "default"
+overage = "unknown"
+
+[[pools.plans]]
+id = "verified_after_topup"
+valid_days = 7
+
+[[pools.plans.limits]]
+unit = "usd"
+amount = 0.5
+period = "once"
+scope = "account"

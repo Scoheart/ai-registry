@@ -1,0 +1,65 @@
+version = 1
+
+[[pools]]
+model_ids = [ "form" ]
+status = "documented"
+pool = "terms-1"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 100
+unit = "pages"
+period = "day"
+scope = "unknown"
+
+[[pools]]
+model_ids = [ "high_quality" ]
+status = "documented"
+pool = "terms-2"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 100
+unit = "pages"
+period = "day"
+scope = "unknown"
+
+[[pools]]
+model_ids = [ "low_cost" ]
+status = "documented"
+pool = "terms-3"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 100
+unit = "pages"
+period = "day"
+scope = "unknown"
+
+[[pools]]
+model_ids = [ "native_text" ]
+status = "documented"
+pool = "terms-4"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 100
+unit = "pages"
+period = "day"
+scope = "unknown"

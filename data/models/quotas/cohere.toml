@@ -1,0 +1,33 @@
+version = 1
+
+[[pools]]
+model_ids = [ "cohere-transcribe-2.0" ]
+status = "documented"
+pool = "terms-1"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 1000
+unit = "requests"
+period = "month"
+scope = "unknown"
+
+[[pools]]
+model_ids = [ "cohere-transcribe-2.0-nano" ]
+status = "documented"
+pool = "terms-2"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 1000
+unit = "requests"
+period = "month"
+scope = "unknown"

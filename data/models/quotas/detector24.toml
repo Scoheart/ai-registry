@@ -1,0 +1,17 @@
+version = 1
+
+[[pools]]
+model_ids = [ "advanced-sentiment-analysis", "age-detection", "ai-edited-image-forgery", "ai-generated-image", "ai-generated-music", "ai-generated-text", "alcohol-detection", "bynn-cctv-abnormality-crime", "bynn-csam-text", "bynn-deepfake-image", "bynn-deepfake-video", "content-rating", "destruction-fire-detection", "document-classifier", "document-liveness", "document-tampering", "drugs-detection", "face-liveness", "face-occlusion-detection", "face-redaction", "face-redaction-minors", "fake-news-detection", "fraud-text-detection", "gambling-detection", "graphic-language-detection", "mental-health-detection", "military-detection", "minor-detection", "money-detection", "nudity-detection", "people-counting", "pii-solicitation-detection", "smoking-detection", "vehicle-detection", "video-content-rating", "vlm-ocr", "vlm-video-violence-detection", "vlm-violence-detection", "voice-deepfake-detection", "voice-safety-detection", "wanted-person-detection", "wanted-person-detection-image", "weapons-detection" ]
+status = "documented"
+benefit = "allowance"
+pool = "default"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+unit = "moderations"
+amount = 100
+period = "month"
+scope = "unknown"

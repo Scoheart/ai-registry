@@ -1,0 +1,81 @@
+version = 1
+
+[[pools]]
+model_ids = [ "llama-text-embed-v2" ]
+status = "documented"
+pool = "terms-1"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 10000000
+unit = "tokens"
+period = "month"
+scope = "unknown"
+
+[[pools]]
+model_ids = [ "multilingual-e5-large" ]
+status = "documented"
+pool = "terms-2"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 10000000
+unit = "tokens"
+period = "month"
+scope = "unknown"
+
+[[pools]]
+model_ids = [ "pinecone-sparse-english-v0" ]
+status = "documented"
+pool = "terms-3"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 10000000
+unit = "tokens"
+period = "month"
+scope = "unknown"
+
+[[pools]]
+model_ids = [ "text-embedding-3-large" ]
+status = "documented"
+pool = "terms-4"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 10000000
+unit = "tokens"
+period = "month"
+scope = "unknown"
+
+[[pools]]
+model_ids = [ "text-embedding-3-small" ]
+status = "documented"
+pool = "terms-5"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 10000000
+unit = "tokens"
+period = "month"
+scope = "unknown"

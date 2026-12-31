@@ -74,5 +74,24 @@
     "at": "2026-12-02T09:00:00+08:00"
   },
   "expired": false,
-  "collected_at": "2026-12-02T09:00:00+08:00"
+  "collected_at": "2026-12-02T09:00:00+08:00",
+  "free_quota": {
+    "status": "documented",
+    "pool": "offer",
+    "benefit": "allowance",
+    "overage": "unknown",
+    "plans": [
+      {
+        "id": "free",
+        "limits": [
+          {
+            "amount": 20,
+            "unit": "credits",
+            "period": "month",
+            "scope": "unknown"
+          }
+        ]
+      }
+    ]
+  }
 }

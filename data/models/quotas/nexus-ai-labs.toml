@@ -1,0 +1,17 @@
+version = 1
+
+[[pools]]
+model_ids = [ "claude-haiku-3.5", "claude-sonnet-4", "deepseek-r1", "gemini-2.5-pro", "gpt-4o", "gpt-4o-mini", "llama-3.3-70b", "mistral-large" ]
+status = "documented"
+benefit = "trial"
+pool = "default"
+overage = "unknown"
+
+[[pools.plans]]
+id = "trial"
+
+[[pools.plans.limits]]
+unit = "credits"
+amount = "undisclosed"
+period = "unknown"
+scope = "account"

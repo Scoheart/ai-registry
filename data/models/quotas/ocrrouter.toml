@@ -1,0 +1,17 @@
+version = 1
+
+[[pools]]
+model_ids = [ "tesseract/tesseract" ]
+status = "documented"
+pool = "terms-1"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 50000
+unit = "pages"
+period = "month"
+scope = "unknown"

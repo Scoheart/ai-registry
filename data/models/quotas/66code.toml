@@ -1,0 +1,17 @@
+version = 1
+
+[[pools]]
+model_ids = [ "claude-opus-5-5", "claude-sonnet-5-5", "deepseek-v4.1-flash", "gemini-4-hydrogen", "gpt-6.2-sol", "gpt-6.3-astra", "gpt-image-2.6-lite", "nano-banana-3" ]
+status = "documented"
+benefit = "grant"
+pool = "default"
+overage = "unknown"
+
+[[pools.plans]]
+id = "signup"
+
+[[pools.plans.limits]]
+unit = "cny"
+amount = 0.8
+period = "once"
+scope = "account"

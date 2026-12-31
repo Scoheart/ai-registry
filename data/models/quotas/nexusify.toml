@@ -1,0 +1,23 @@
+version = 1
+
+[[pools]]
+model_ids = [ "deepseek-v3.2", "gemini-2.5-flash", "gpt-4", "gpt-4o-mini", "grok-3", "kimi-k2.5", "llama-3.1-405b-instruct", "mistral-large-3", "qwen3-235b-a22b" ]
+status = "documented"
+benefit = "allowance"
+pool = "default"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+unit = "usd"
+amount = 25
+period = "week"
+scope = "unknown"
+
+[[pools.plans.limits]]
+unit = "requests"
+amount = 130
+period = "minute"
+scope = "unknown"

@@ -16,6 +16,9 @@ export const ModelFamilyValues = [
   // Munito OCR routes
   "munito-ocr",
 
+  // Salesforce Sovereign Intelligence (Models.dev adfae62a)
+  "sov-omni-mini",
+
   // Moonshot Kimi Flash (upstream Models.dev, 2026-12-22)
   "kimi-flash",
 

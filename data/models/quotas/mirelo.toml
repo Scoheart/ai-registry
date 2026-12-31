@@ -1,0 +1,49 @@
+version = 1
+
+[[pools]]
+model_ids = [ "sfx-1.6" ]
+status = "documented"
+pool = "terms-1"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 5000
+unit = "credits"
+period = "month"
+scope = "unknown"
+
+[[pools]]
+model_ids = [ "sfx-2.0" ]
+status = "documented"
+pool = "terms-2"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 5000
+unit = "credits"
+period = "month"
+scope = "unknown"
+
+[[pools]]
+model_ids = [ "sfx-2.1" ]
+status = "documented"
+pool = "terms-3"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 5000
+unit = "credits"
+period = "month"
+scope = "unknown"

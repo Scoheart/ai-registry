@@ -1,0 +1,17 @@
+version = 1
+
+[[pools]]
+model_ids = [ "free/deepseek-v4-pro-0813", "free/deepseek-v4.1-flash", "free/gemini-3.8-flash", "free/gemini-4-hydrogen", "free/glm-5.3-flash", "free/glm-5.3-flashx", "free/gpt-6-luna", "free/hy4", "free/hy4-flash", "free/kimi-k3", "free/mimo-v2.6-pro", "free/minimax-m3.1-flash", "free/muse-spark-1.3", "free/qwen-3.8-max" ]
+status = "documented"
+pool = "default"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 1000000
+unit = "tokens"
+period = "day"
+scope = "account"

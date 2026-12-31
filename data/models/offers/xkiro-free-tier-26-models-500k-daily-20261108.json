@@ -57,5 +57,42 @@
   "claim_steps": [
     "到 xkiro.com/register 注册→ 控制台创建 API Key → OpenAI SDK 填 base URL https://api.xkiro.com/v1，模型选 /v1/models 里access_tier=free 且输入输出标价 0 的 ID（如 qwen/qwen3.8-max:free）。"
   ],
-  "free_terms": "每账号 500K 免费 Tokens/UTC 日，Telegram 验证后 1M；公开模型列表当日 42 个免费文本路由，动态变化；耗尽 429。Qwen :free 共享 2 并发，GLM 分组 1；其他速率限制仍适用。"
+  "free_terms": "每账号 500K 免费 Tokens/UTC 日，Telegram 验证后 1M；公开模型列表当日 42 个免费文本路由，动态变化；耗尽 429。Qwen :free 共享 2 并发，GLM 分组 1；其他速率限制仍适用。",
+  "provider_id": "xkiro",
+  "free_quota": {
+    "pool": "free-text",
+    "status": "verified",
+    "benefit": "allowance",
+    "overage": "reject",
+    "source": "https://docs.xkiro.com/guides/pricing/",
+    "checked_at": "2026-12-31",
+    "plans": [
+      {
+        "id": "free",
+        "limits": [
+          {
+            "amount": 500000,
+            "unit": "tokens",
+            "period": "day",
+            "scope": "account",
+            "reset": "calendar",
+            "timezone": "UTC"
+          }
+        ]
+      },
+      {
+        "id": "telegram_verified",
+        "limits": [
+          {
+            "amount": 1000000,
+            "unit": "tokens",
+            "period": "day",
+            "scope": "account",
+            "reset": "calendar",
+            "timezone": "UTC"
+          }
+        ]
+      }
+    ]
+  }
 }

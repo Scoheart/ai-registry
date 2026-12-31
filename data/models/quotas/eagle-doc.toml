@@ -1,0 +1,49 @@
+version = 1
+
+[[pools]]
+model_ids = [ "anydoc/v2/processing" ]
+status = "documented"
+pool = "terms-1"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 20
+unit = "pages"
+period = "month"
+scope = "unknown"
+
+[[pools]]
+model_ids = [ "finance/v1/processing" ]
+status = "documented"
+pool = "terms-2"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 20
+unit = "pages"
+period = "month"
+scope = "unknown"
+
+[[pools]]
+model_ids = [ "invoice/v1/processing" ]
+status = "documented"
+pool = "terms-3"
+benefit = "allowance"
+overage = "unknown"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 20
+unit = "pages"
+period = "month"
+scope = "unknown"

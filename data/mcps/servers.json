@@ -10604,6 +10604,35 @@
           }
         }
       }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "com.scoheart/exhibitview-legaltech-intelligence",
+        "description": "Free read-only legaltech funding, acquisitions and conference research MCP; no key.",
+        "title": "ExhibitView Legaltech Intelligence",
+        "version": "1.0.0",
+        "websiteUrl": "https://mcp.exhibitview.net/",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://mcp.exhibitview.net/public/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "com.scoheart/catalog": {
+          "description": "Free public read-only MCP for legaltech funding/acquisitions and legal/legaltech conference research; no sign-in, token or API key, usage limits apply (numeric quota unknown). Free public read-only access, usage limits apply (numeric quota/reset unknown, not stated); no card/account; end date unknown/none stated. Covers legaltech funding/acquisitions Jan 1-Dec 22 2026 and legal/legaltech conferences Oct 2026-Dec 2027, updated every two weeks, source links per record. Verified 2027-01-01 Beijing (page crawled 2026-12-31 18:10 UTC). Auth: none (no sign-in, token or API key; optional OAuth endpoint exists per directory listings, not verified on official page opened). Verified 2027-01-01 official. Evidence: https://mcp.exhibitview.net/",
+          "arca": {
+            "name": "exhibitview-legaltech-intelligence",
+            "tags": [
+              "legal",
+              "data"
+            ],
+            "remote": 0
+          }
+        }
+      }
     }
   ]
 }

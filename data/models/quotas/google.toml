@@ -1,0 +1,77 @@
+version = 1
+
+[[pools]]
+model_ids = [ "gemini-live-1" ]
+pool = "gemini-live-1"
+status = "verified"
+benefit = "allowance"
+overage = "reject"
+source = "https://aistudio.google.com/docs/rate-limits"
+checked_at = "2026-12-31"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 5
+unit = "requests"
+period = "minute"
+scope = "project"
+
+[[pools.plans.limits]]
+amount = 65000
+unit = "tokens"
+period = "minute"
+scope = "project"
+
+[[pools.plans.limits]]
+amount = 20
+unit = "requests"
+period = "day"
+scope = "project"
+reset = "calendar"
+timezone = "America/Los_Angeles"
+
+[[pools.plans.limits]]
+amount = 5
+unit = "concurrency"
+period = "instant"
+scope = "project"
+
+[[pools]]
+model_ids = [ "gemini-live-duplex-1" ]
+pool = "gemini-live-duplex-1"
+status = "verified"
+benefit = "allowance"
+overage = "reject"
+source = "https://aistudio.google.com/docs/rate-limits"
+checked_at = "2026-12-31"
+
+[[pools.plans]]
+id = "free"
+
+[[pools.plans.limits]]
+amount = 5
+unit = "requests"
+period = "minute"
+scope = "project"
+
+[[pools.plans.limits]]
+amount = 65000
+unit = "tokens"
+period = "minute"
+scope = "project"
+
+[[pools.plans.limits]]
+amount = 5
+unit = "requests"
+period = "day"
+scope = "project"
+reset = "calendar"
+timezone = "America/Los_Angeles"
+
+[[pools.plans.limits]]
+amount = 1
+unit = "concurrency"
+period = "instant"
+scope = "project"

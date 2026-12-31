@@ -10357,6 +10357,166 @@
           }
         }
       }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "com.scoheart/shipstatic",
+        "description": "Free remote MCP for publishing static sites; no account or card for publish.",
+        "title": "ShipStatic",
+        "version": "1.0.0",
+        "websiteUrl": "https://docs.shipstatic.com/mcp",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://mcp.shipstatic.com"
+          }
+        ]
+      },
+      "_meta": {
+        "com.scoheart/catalog": {
+          "description": "Free remote MCP for publishing static sites; no account, signup, API key or card for publish, unclaimed sites expire after 3 days. Free, no account/signup/API key/card for publish; unclaimed site expires 3 days, claim link keeps permanently; free account keeps sites + subdomain; custom domain paid. Quota/rate limit: unknown (not stated on official docs page read). End date: unknown/none stated. Auth: none for deployments_upload; optional free account OAuth / SHIP_TOKEN for other 14 tools. Verified 2026-12-31 official. Evidence: https://docs.shipstatic.com/mcp https://mcp.shipstatic.com/ https://github.com/shipstatic/mcp",
+          "arca": {
+            "name": "shipstatic",
+            "tags": [
+              "hosting",
+              "deploy"
+            ],
+            "remote": 0
+          }
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "com.scoheart/saasfreetier",
+        "description": "Zero-auth read-only MCP over SaaS free tiers and billing cliffs.",
+        "title": "SaaSFreeTier",
+        "version": "1.0.0",
+        "websiteUrl": "https://freetier.shadow-lark.com/articles/remote-mcp-server-coding-agents-free-tiers",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://freetier.shadow-lark.com/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "com.scoheart/catalog": {
+          "description": "Zero-auth read-only remote MCP over SaaS free tiers: search, inspect and estimate billing cliffs; no signup or API key. Public read-only Streamable HTTP, 3 tools (search_free_tiers/get_free_tier/estimate_billing_cliff) over 868 free tiers; no card. Quota/reset/end date: unknown (not stated). Auth: none (zero signup, zero API keys). Verified 2026-12-31 official. Evidence: https://freetier.shadow-lark.com/articles/remote-mcp-server-coding-agents-free-tiers",
+          "arca": {
+            "name": "saasfreetier",
+            "tags": [
+              "free-tier",
+              "data"
+            ],
+            "remote": 0
+          }
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "com.scoheart/s0u7a",
+        "description": "Remote MCP, 89 tools; public web/DNS tools free, no signup.",
+        "title": "s0u7a.net",
+        "version": "1.0.0",
+        "websiteUrl": "https://s0u7a.net/en/blog/agent-friendly-site-design",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://s0u7a.net/mcp",
+            "headers": [
+              {
+                "name": "Authorization",
+                "value": "Bearer {S0U7A_API_KEY}",
+                "variables": {
+                  "S0U7A_API_KEY": {
+                    "isRequired": false,
+                    "isSecret": true
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "_meta": {
+        "com.scoheart/catalog": {
+          "description": "Remote MCP with 89 tools; public web/DNS/network tools free with no signup, account tools need an API key. 89 tools, 243 free browser tools no signup; public web/DNS/network tools free no card. Quota: unknown for MCP (inspector tool 120 req/h/IP stated, not MCP quota). End date unknown. Auth: none for public tools + initialize/tools/list; optional s0u7a API key Bearer / Roost token for account tools. Verified 2026-12-31 official. Evidence: https://s0u7a.net/en/blog/agent-friendly-site-design",
+          "arca": {
+            "name": "s0u7a",
+            "tags": [
+              "web",
+              "network"
+            ],
+            "remote": 0
+          },
+          "gateway": {
+            "auth": "bearer"
+          }
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "com.scoheart/panda-federation-public",
+        "description": "Keyless public MCP with 9 read-only public-data tools; $0 stated.",
+        "title": "Panda Federation",
+        "version": "1.0.0",
+        "websiteUrl": "https://pandafederation.com/mcp/remote/",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://mcp.pandafederation.com/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "com.scoheart/catalog": {
+          "description": "Keyless public remote MCP with 9 read-only public-data tools; $0 stated, no signup or card. $0 free forever stated, MIT, 9 read-only public-data tools, no card; shared upstream limits (Crossref/OpenAlex etc), numeric quota unknown; metadata at /metadata.json. End date: none stated. Auth: none (keyless, no signup). Verified 2026-12-31 official. Evidence: https://pandafederation.com/mcp/remote/",
+          "arca": {
+            "name": "panda-federation-public",
+            "tags": [
+              "data",
+              "research"
+            ],
+            "remote": 0
+          }
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "com.scoheart/weir",
+        "description": "X data MCP; 2,000 free credits/month, no card, resets on the 1st.",
+        "title": "Weir",
+        "version": "1.0.0",
+        "websiteUrl": "https://weirapp.io/pricing",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://api.weirapp.io/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "com.scoheart/catalog": {
+          "description": "X data MCP with 2,000 free credits/month, no card, resetting on the 1st without rollover; OAuth sign-in. 2,000 free credits/month, no card, reset 1st of month, no rollover (accounts before 2026-12-18 keep 5,000; some new email signups start 1,000); ~1,900 X posts. End date: none stated. Auth: OAuth sign-in to Weir (or API key); no X account/developer app needed. Verified 2026-12-31 official. Evidence: https://weirapp.io/pricing https://weirapp.io/x-mcp-server https://docs.weirapp.io/billing",
+          "arca": {
+            "name": "weir",
+            "tags": [
+              "social",
+              "data"
+            ],
+            "remote": 0
+          }
+        }
+      }
     }
   ]
 }

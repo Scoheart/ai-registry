@@ -10517,6 +10517,93 @@
           }
         }
       }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "com.scoheart/travelhub",
+        "description": "34 read-only travel tools, no API key.",
+        "title": "TravelHub",
+        "version": "1.0.0",
+        "websiteUrl": "https://travelh.io/tools/",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://mcp.travelh.io/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "com.scoheart/catalog": {
+          "description": "Remote MCP with 34 read-only travel tools across 12 services; no API key stated on official tools page, affiliate booking links at no extra cost; explicit price/quota/card/end date unknown. Official page (crawled 2026-12-31) verifies endpoint, 34 read-only tools across 12 travel services, no API key, affiliate booking links at no extra cost, never processes bookings/payments. Explicit $0 price, numeric quota/rate limit, card requirement and end date: not stated on official page read (unknown; no account/key implies no card to connect, not asserted as verified). Secondary listings say free/no paid tier/no published rate limits — not used as evidence. Auth: none (official tools page: Read-Only · No API Key; no sign-in stated). Verified 2026-12-31 official. Evidence: https://travelh.io/tools/",
+          "arca": {
+            "name": "travelhub",
+            "tags": [
+              "travel",
+              "data"
+            ],
+            "remote": 0
+          }
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "com.scoheart/corsair",
+        "description": "MCP gateway, Free $0 plan, 1,000 credits/month.",
+        "title": "Corsair",
+        "version": "1.0.0",
+        "websiteUrl": "https://corsair.dev/blog/free-mcp-servers-no-api-key",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://mcp.corsair.dev/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "com.scoheart/catalog": {
+          "description": "MCP gateway aggregator: Free $0 plan with 30 connections and 1,000 credits/month expiring at month end, free account sign-in, no per-app API key for listed free apps; card requirement unknown. Free plan $0: 30 connections, unlimited app actions, 1,000 credits/month (credit=$0.001; monthly credits expire end of month, no rollover; extra $1.50/1,000). ~29 apps free/no-key or free on Corsair's key with unpublished per-workspace call cap; paid-on-Corsair-key apps (Exa/Firecrawl/Tavily/Serper etc) spend credits. Card requirement: unknown (not stated on official pricing/blog read). End date: none stated. Auth: free Corsair account required to hold MCP address; sign-in via client (Claude Code /mcp sign in); no per-app API key for listed free apps. Verified 2026-12-31 official. Evidence: https://corsair.dev/blog/free-mcp-servers-no-api-key https://corsair.dev/pricing https://docs.corsair.dev/cloud/mcp",
+          "arca": {
+            "name": "corsair",
+            "tags": [
+              "gateway",
+              "integrations"
+            ],
+            "remote": 0
+          }
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "com.scoheart/irrigating-intelligence",
+        "description": "16 Australian data tools, free sandbox 250 calls/month.",
+        "title": "Irrigating Intelligence",
+        "version": "1.0.0",
+        "websiteUrl": "https://irrigatingintelligence.com/apis",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://irrigatingintelligence.com/api/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "com.scoheart/catalog": {
+          "description": "Hosted MCP with 16 Australian business/data tools; free sandbox 250 calls/month, 5 RPM, no card, X-API-Key free key. Free sandbox: 250 calls/month, 5 RPM, no card, no expiry stated. Auth: X-API-Key header (free sandbox key). Verified 2026-12-31 official. Evidence: https://irrigatingintelligence.com/apis",
+          "arca": {
+            "name": "irrigating-intelligence",
+            "tags": [
+              "data",
+              "australia"
+            ],
+            "remote": 0
+          }
+        }
+      }
     }
   ]
 }

@@ -1,0 +1,19 @@
+{
+  "id": "supertoken-account-free-models-20270102",
+  "title": "SuperToken：7 个注册账户免费模型（每日账户额度，具体上限未公布）",
+  "summary": "官方迁移后免费页列出独立 Free Models（按账户每日额度，00:00 UTC 重置），需注册并在控制台创建私有 Key，已不提供共享公开 Key。页面列出的原样模型 ID：st//zai-org/GLM-5.3-Flash、st/MiniMaxAI/MiniMax-M2.7、st/deepseek-ai/DeepSeek-V4-Flash-0731、supertoken/step-3.5-flash、supertoken/step-3.5-flash-2603、supertoken/step-3.7-flash、supertoken/step-5。注意页面类别标题示例为 st/*:FREE，但实际列出的 ID 如上；兼容 API https://api.supertoken.id/v1，POST /chat/completions，模型列表端点匿名返回 401，未创建 Key 或实测推理。账户日额度数值、绑卡要求、地区和截止时间未公布。共享 Free Tier 另一机制当前无模型，不能把其 2 亿 tokens 日池等同账户额度。超限可能 429。",
+  "url": "https://supertoken.id/en/free/",
+  "platform": "SuperToken",
+  "product": "Free Models",
+  "type": "每日免费额度",
+  "free_terms": "7 个官网列出的按账户免费模型，金额未公布，每日 UTC 00:00 重置；需账户和私有 Key。共享池 2 亿 tokens/日另计且当前无模型；未实测。",
+  "source": "https://std.ai.id/en/free/ · https://supertoken.id/en/free/（2027-01-02 复核）",
+  "barriers": [
+    "need_signup",
+    "need_key",
+    "card_unclear"
+  ],
+  "collected_at": "2027-01-01T16:00:00Z",
+  "expired": false,
+  "deadline": null
+}

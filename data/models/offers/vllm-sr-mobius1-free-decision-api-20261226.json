@@ -1,37 +1,26 @@
 {
   "id": "vllm-sr-mobius1-free-decision-api-20261226",
-  "title": "MOBIUS-1 决策模型免费托管 API（vLLM Semantic Router，仅研究评估）",
+  "title": "System Duo：免费 MOBIUS-1 决策与 OpenAI 兼容聊天 API（仅研究评估）",
   "platform": "vLLM Semantic Router",
   "product": "vLLM Semantic Router",
   "model": null,
   "type": "免费档",
   "deadline": null,
-  "url": "https://huggingface.co/vllm-sr/mobius-1-INT4",
-  "source": "vLLM Semantic Router 官方页面 https://huggingface.co/vllm-sr/mobius-1-INT4（2026-12-26 核实）",
-  "summary": "据官方模型卡 2026-12-26 核实：12-24 新发布 30B 多模态决策模型 MOBIUS-1（文本/图片/视频/PDF 输入，返回概率化决策，不生成文本），托管 System One API 提供免费 key（app.vllm-sr.ai），HF Space 免 key 可试；模型 ID vllm-sr/mobius-1，端点 POST https://app.vllm-sr.ai/v1/systemone（非 OpenAI chat 兼容）。限额（二手读官方 info 称 20 RPM/60K 输入 tokens/min）与仅限研究评估、禁止商用为待验证。A 持续免费 + H 无需账号。官方模型卡已核实，限额待验证。",
-  "free_terms": "Free hosted System One API key for the MOBIUS-1 decision model per official model card; model id vllm-sr/mobius-1, POST https://app.vllm-sr.ai/v1/systemone (not OpenAI chat compatible); rate limits and research-only terms pending verification (verified 2026-12-26).",
-  "claim_steps": [
-    "打开官方页面确认免费条款仍有效",
-    "按官网说明注册/安装后使用"
-  ],
-  "claim_guide": [
-    {
-      "step": "打开官方页面",
-      "detail": "确认免费条款仍有效。",
-      "url": "https://huggingface.co/vllm-sr/mobius-1-INT4"
-    },
-    {
-      "step": "注册或安装",
-      "detail": "按官网说明注册账号或安装后使用；本轮不代操作。"
-    }
-  ],
+  "url": "https://app.vllm-sr.ai/docs",
+  "source": "https://app.vllm-sr.ai/terms · https://app.vllm-sr.ai/docs/limits · https://app.vllm-sr.ai/docs/keys · https://app.vllm-sr.ai/docs/errors · https://app.vllm-sr.ai/api/info · https://app.vllm-sr.ai/pt/api/info（2027-01-02 复核）",
+  "summary": "官方 System Duo 文档、条款与两个公开 info 端点确认：无需账号即可获取同一免费 key，18 岁以上，仅限研究与评估，禁止商业使用。System One POST /v1/systemone 支持 vllm-sr/mobius-1（40 RPM、120,000 tokens/min）和 vllm-sr/mobius-1-flash（120 RPM、600,000 tokens/min），每模型每天 756,000 请求、648,000,000 tokens，每 key 共 2 并发。System Two 为 OpenAI 兼容 POST /v1/chat/completions，vllm-sr/auto，每 key 720 RPM、30,000,000 tokens/min、16 并发、每日 2,000,000 请求和 10,000,000,000 tokens；同网络上限 540 RPM、36 并发，实际容量可能更低。每日 00:00 UTC 重置，限额可变、超限 429。官方网页与在线 info 披露的 auto 路由池不一致，未固定内部模型身份。所有请求与响应会记录并可能用于训练评估，无关闭记录的请求头，禁止传敏感、保密或凭据信息。未创建 key 或实测推理。",
+  "free_terms": "Free research/evaluation only, no account or payment needed; one key for System One and System Two. Decision limits: 40/120 RPM and 120k/600k tokens/min respectively, 756k requests and 648M tokens/day per model, combined 2 concurrency. Chat key: 720 RPM, 30M tokens/min, 16 concurrency, 2M requests/day and 10B tokens/day; network: 540 RPM/36 concurrency. Daily reset at 00:00 UTC; 429 and variable capacity. No commercial use; requests/responses logged and used for analysis, training and evaluation.",
+  "claim_steps": [],
+  "claim_guide": [],
   "providers": [],
   "agents": [],
   "models": [],
   "scenes": [
     "api"
   ],
-  "barriers": [],
+  "barriers": [
+    "need_key"
+  ],
   "category": "models",
   "expired": false,
   "collected_at": "2026-12-26T08:05:00Z"

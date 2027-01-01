@@ -6,28 +6,13 @@
   "model_ids": [
     "deepseek-v4.1-flash"
   ],
-  "summary": "官方定价页 FAQ 2026-12-31 复核确认：Free daily text tokens ended on December 30, 2026，提前于此前公布的 2027-01-08 UTC 截止。现文本请求需预付 credits、付费计划或 eligible pass（pass 资格官方未展开）。原免费口径（2026-12-26 复核）：Google 登录，DeepSeek V4.1 Flash 每日最高 1000 万 tokens、任意 5 小时最高 400 万，限前 25,000 个 workspace。Base URL https://inferaft.com/v1。",
+  "summary": "官方定价页 FAQ 确认每日免费文本 tokens 于 2026-12-30 提前结束（原公告至 2027-01-08 UTC）。现文本请求需预付 credits、付费计划或 eligible pass（资格未知）。历史免费口径：DeepSeek V4.1 Flash 每日最高 1000 万 tokens、任意 5 小时最高 400 万，限前 25,000 个 workspace。已归档，不再提供旧领取指引。Base URL https://inferaft.com/v1。",
   "free_terms": "Ended early: free daily text tokens ended on December 30, 2026 (official pricing FAQ, verified 2026-12-31), ahead of the previously published Jan 8, 2027 UTC end. Text requests now require prepaid credits, a paid plan, or an eligible pass (pass eligibility not specified officially).",
   "url": "https://inferaft.com/pricing",
   "collected_at": "2026-12-20T08:10:00Z",
   "deadline": "2026-12-30T23:59:59Z",
   "expired": true,
-  "claim_guide": [
-    {
-      "step": "确认官方定价页免费条款",
-      "detail": "确认官网 FAQ 仍公布每日最高 1000 万、任意 5 小时最高 400 万 tokens，至 2027-01-08 UTC，限前 25,000 个 workspace。",
-      "url": "https://inferaft.com/pricing"
-    },
-    {
-      "step": "Google 登录并创建 Key",
-      "detail": "使用 Google 登录并创建 API Key；免费档无需套餐。如要求付款，请先核对是否选中免费模型。",
-      "url": "https://inferaft.com/"
-    },
-    {
-      "step": "配置接口",
-      "detail": "Base URL https://inferaft.com/v1，模型填 deepseek-v4.1-flash。注意 2027-01-09 UTC 起恢复标准限额，避免误调付费 speed 通道或其他模型。"
-    }
-  ],
+  "claim_guide": [],
   "product": "Inferaft",
   "model": "deepseek-v4.1-flash",
   "type": "每日免费额度",
@@ -42,5 +27,6 @@
     "chat",
     "coding"
   ],
-  "source": "2026-12-31 复核官方定价页 https://inferaft.com/pricing（FAQ: Is there a free tier?）。"
+  "source": "https://inferaft.com/pricing（2027-01-02 复核，FAQ: Is there a free tier?）",
+  "claim_steps": []
 }

@@ -1,23 +1,23 @@
 {
   "id": "daytona-200usd-free-compute-no-card-20261223",
-  "title": "Daytona：新账号 $200 free compute，免绑卡（不可用于GPU sandbox）",
+  "title": "Daytona Starter：个人组织最高 $200 一次性免费算力（邮箱验证 $100 免绑卡 + 绑卡 $100）",
   "platform": "Daytona",
   "product": "Daytona",
   "model": "",
   "type": "额度",
   "deadline": null,
-  "url": "https://www.daytona.io/",
-  "summary": "$200 one-time free compute; 一次性，官方页未公布到期日; 免绑卡（Tier1 邮箱验证；Tier2 需绑卡+$25充值）; 裸算力 sandbox（vCPU/RAM/disk）；官方 billing docs 明示 free credits 不可用于 GPU sandboxes，非推理API。官方页核实 2026-12-23。",
-  "source": "Daytona 官方页核实",
+  "url": "https://www.daytona.io/pricing",
+  "summary": "2027-01-01 官方定价页（https://www.daytona.io/pricing）复核条款变更：Daytona Starter（$0 + compute/month）面向个人组织的一次性 $200 免费算力已拆分为「验证邮箱获 $100（免绑卡）+ 绑卡获 $100」，不再是无卡直领 $200。支持最多 100 并发沙箱、7 张 GPU 卡、10 个 Windows 核心许可、10 个 Mac 预留、单会话最长 24 小时、最多 3 名成员，Linux OS 与临时 SSD 免费；按秒计费，官方页未公布到期日或区域限制。",
+  "source": "https://www.daytona.io/pricing (verified 2027-01-01)",
   "expired": false,
   "claim_steps": [
-    "打开官方页 https://www.daytona.io/ 确认活动仍在并阅读资格与条款",
-    "按官方流程注册/申请；出现绑卡、充值或后付费开关时先停下自行决定"
+    "打开官方页 https://www.daytona.io/pricing 确认最新条款（邮箱验证 $100 免绑卡，另 $100 需绑卡）",
+    "按官方流程注册并验证邮箱；若不希望绑卡，请勿绑定支付方式"
   ],
   "providers": [
     {
       "name": "Daytona",
-      "action_url": "https://www.daytona.io/"
+      "action_url": "https://www.daytona.io/pricing"
     }
   ],
   "agents": [],
@@ -29,7 +29,7 @@
   "auto_claim": {
     "status": "needs_user",
     "note": "注册/申请制免费算力，需本人账号，本轮未代为注册或领取。",
-    "at": "2026-12-23T14:30:00+08:00"
+    "at": "2027-01-01T04:00:00Z"
   },
-  "collected_at": "2026-12-23T14:30:00+08:00"
+  "collected_at": "2027-01-01T04:00:00Z"
 }

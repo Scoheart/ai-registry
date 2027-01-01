@@ -10969,9 +10969,311 @@
           }
         }
       }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "net.seemi/cloud",
+        "description": "Create and manage cloud databases and storage from your AI assistant.",
+        "title": "Seemi Cloud MCP server",
+        "version": "1.0.0",
+        "websiteUrl": "https://github.com/seemitech/seemi-cloud-mcp",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://cloudportal.seemi.net/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "com.scoheart/catalog": {
+          "gateway": {
+            "auth": "oauth"
+          },
+          "description": "Free tier, no card to start, OAuth login; free resource specs unknown. Verified 2027-01-02. official. Evidence: https://github.com/seemitech/seemi-cloud-mcp",
+          "arca": {
+            "name": "cloud",
+            "tags": [
+              "database",
+              "storage",
+              "cloud"
+            ],
+            "remote": 0
+          }
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "com.smarterdividends/dividends",
+        "description": "Live dividend data for U.S.-listed stocks, ETFs and funds; 26 read-only tools.",
+        "title": "Dividend MCP Server",
+        "version": "1.0.0",
+        "websiteUrl": "https://smarterdividends.com/dividend-mcp-server",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://smarterdividends.com/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "com.scoheart/catalog": {
+          "description": "Free, no API key/account/payment; keyless 1000 tool calls/day/IP. Verified 2027-01-02. official. Evidence: https://smarterdividends.com/dividend-mcp-server",
+          "arca": {
+            "name": "dividends",
+            "tags": [
+              "finance",
+              "dividends",
+              "no-key"
+            ],
+            "remote": 0
+          }
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "app.liveshoply/live-shoply-mcp",
+        "description": "Query LiveShoply plans, viewer-minute calculations, comparisons and FAQs; 4 read-only tools.",
+        "title": "LiveShoply Remote MCP Server",
+        "version": "1.0.0",
+        "websiteUrl": "https://liveshoply.app/blog/liveshoply-remote-mcp-server-for-ai-assistants/",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://liveshoply.app/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "com.scoheart/catalog": {
+          "description": "Public read-only, no API key or login; quota unknown. Verified 2027-01-02. official. Evidence: https://liveshoply.app/blog/liveshoply-remote-mcp-server-for-ai-assistants/",
+          "arca": {
+            "name": "live-shoply-mcp",
+            "tags": [
+              "live-shopping",
+              "no-key"
+            ],
+            "remote": 0
+          }
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "com.scoheart/wise-mcp",
+        "description": "Read selected Wise account information; read-only, quotes do not move funds.",
+        "title": "Wise MCP",
+        "version": "1.0.0",
+        "websiteUrl": "https://docs.wise.com/mcp/wise-mcp",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://mcp.wise.com/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "com.scoheart/catalog": {
+          "gateway": {
+            "auth": "oauth"
+          },
+          "description": "No extra charge to connect; requires existing Wise personal/business account, OAuth. Registry name unknown, catalog-local name. Verified 2027-01-02. official. Evidence: https://docs.wise.com/mcp/wise-mcp",
+          "arca": {
+            "name": "wise-mcp",
+            "tags": [
+              "finance",
+              "official",
+              "oauth"
+            ],
+            "remote": 0
+          }
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "io.github.leefast-ai/vela",
+        "description": "286 MIT free components/blocks/templates; Pro optional.",
+        "title": "Vela — React 19 + Tailwind v4 UI Design System",
+        "version": "1.0.0",
+        "websiteUrl": "https://github.com/leefast-ai/mcp-servers",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://vela.leefast.com/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "com.scoheart/catalog": {
+          "description": "Zero auth; 286 MIT free components, Pro paid optional. Verified 2027-01-02. official. Evidence: https://github.com/leefast-ai/mcp-servers",
+          "arca": {
+            "name": "vela",
+            "tags": [
+              "ui",
+              "design",
+              "no-key"
+            ],
+            "remote": 0
+          }
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "io.github.leefast-ai/audit",
+        "description": "Free real-time URL security/SEO/GEO scans.",
+        "title": "Audit — Security, Technical SEO & GEO Auditor",
+        "version": "1.0.0",
+        "websiteUrl": "https://github.com/leefast-ai/mcp-servers",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://audit.leefast.com/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "com.scoheart/catalog": {
+          "description": "Zero auth quick scan; free real-time URL scans. Verified 2027-01-02. official. Evidence: https://github.com/leefast-ai/mcp-servers",
+          "arca": {
+            "name": "audit",
+            "tags": [
+              "security",
+              "seo",
+              "no-key"
+            ],
+            "remote": 0
+          }
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "io.github.leefast-ai/crawl",
+        "description": "Web-to-markdown scraping and site mapping.",
+        "title": "Crawl — Web-to-Markdown Scraper & Site Mapper",
+        "version": "1.0.0",
+        "websiteUrl": "https://github.com/leefast-ai/mcp-servers",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://crawl.leefast.com/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "com.scoheart/catalog": {
+          "description": "API key optional; free trial, quota unknown. Verified 2027-01-02. official. Evidence: https://github.com/leefast-ai/mcp-servers",
+          "arca": {
+            "name": "crawl",
+            "tags": [
+              "scraping",
+              "markdown"
+            ],
+            "remote": 0
+          }
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "io.github.leefast-ai/parse",
+        "description": "Layout-aware PDF/table/math/OCR parsing.",
+        "title": "Parse — Layout-Aware PDF, Table, Math & OCR",
+        "version": "1.0.0",
+        "websiteUrl": "https://github.com/leefast-ai/mcp-servers",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://parse.leefast.com/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "com.scoheart/catalog": {
+          "description": "Requires prs_ API key; 30 free pages/month. Verified 2027-01-02. official. Evidence: https://github.com/leefast-ai/mcp-servers",
+          "arca": {
+            "name": "parse",
+            "tags": [
+              "pdf",
+              "ocr"
+            ],
+            "remote": 0
+          }
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "io.github.leefast-ai/vox",
+        "description": "Transcription, diarization and 15-language dubbing.",
+        "title": "Vox — GPU Transcribe, Diarize & Dubbing",
+        "version": "1.0.0",
+        "websiteUrl": "https://github.com/leefast-ai/mcp-servers",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://vox.leefast.com/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "com.scoheart/catalog": {
+          "description": "Requires vox_ API key; 180s free on signup (one-time). Verified 2027-01-02. official. Evidence: https://github.com/leefast-ai/mcp-servers",
+          "arca": {
+            "name": "vox",
+            "tags": [
+              "transcription",
+              "dubbing"
+            ],
+            "remote": 0
+          }
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "com.scoheart/remocn",
+        "description": "Search Remocn Remotion components, read docs, plan and preview videos; 4 read-only tools.",
+        "title": "Remocn MCP Server",
+        "version": "1.0.0",
+        "websiteUrl": "https://remocn.dev/docs/getting-started/mcp-server",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://remocn.dev/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "com.scoheart/catalog": {
+          "description": "Free, no API key/account/OAuth, MIT; does not render video. Registry name unknown, catalog-local name. Verified 2027-01-02. official. Evidence: https://remocn.dev/docs/getting-started/mcp-server",
+          "arca": {
+            "name": "remocn",
+            "tags": [
+              "remotion",
+              "video",
+              "no-key"
+            ],
+            "remote": 0
+          }
+        }
+      }
     }
   ],
   "metadata": {
-    "count": 304
+    "count": 314
   }
 }

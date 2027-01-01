@@ -10633,9 +10633,96 @@
           }
         }
       }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "com.ferntool/ip",
+        "description": "Free keyless network tools: IP, WHOIS, DNS, email checks, time zones, QR codes.",
+        "title": "FernTool",
+        "version": "1.0.0",
+        "websiteUrl": "https://www.ferntool.com/",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://www.ferntool.com/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "com.scoheart/catalog": {
+          "description": "Free keyless network-tools MCP (IP, WHOIS, DNS, email checks, time zones, QR codes; ~30 tools): no API key, no sign-up, no install; numeric fair-use quota unknown (third-party ~40 network queries/min not adopted), reset unknown, no card/account, end date unknown. Official registry name com.ferntool/ip; endpoint on official domain (GET returns 405, POST-only MCP). Verified 2027-01-01 official homepage. Evidence: https://www.ferntool.com/",
+          "arca": {
+            "name": "ferntool",
+            "tags": [
+              "network",
+              "data"
+            ],
+            "remote": 0
+          }
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "io.github.R7lab/r7lab-mcp-actors",
+        "description": "Zero-key Web3 safety, DeFi, gas, peg, ENS and GEO data tools, 15 free calls/hour.",
+        "title": "R7Lab MCP",
+        "version": "1.0.0",
+        "websiteUrl": "https://r7ai.xyz/",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://r7ai.xyz/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "com.scoheart/catalog": {
+          "description": "Zero-signup Web3/DeFi/GEO data MCP: 15 free calls/hour/IP, no API key, no card; overage via x402 pay-per-call $0.01 USDC (Base/Polygon), not card billing; reset hourly, end date unknown. Verified 2027-01-01 official GitHub README. Evidence: https://github.com/R7lab/r7lab-mcp-actors",
+          "arca": {
+            "name": "r7lab",
+            "tags": [
+              "web3",
+              "data"
+            ],
+            "remote": 0
+          }
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "io.github.kestreldatadev-lgtm/kestrel-data-mcp",
+        "description": "Zero-auth data tools: YouTube transcripts, jobs, SEC Form D, SEO audits, news.",
+        "title": "Kestrel Data MCP",
+        "version": "1.0.0",
+        "websiteUrl": "https://kestreldata.pages.dev/api/",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://kestreldata.pages.dev/api/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "com.scoheart/catalog": {
+          "description": "Zero-auth data-tools MCP (YouTube transcripts, jobs, SEC Form D, SEO audits, news): remote endpoint free keyless mode via public Edge API fallback, numeric quota/reset unknown, no card/account, end date unknown; full-volume mode for some tools is paid via Apify pay-per-event with optional APIFY_TOKEN, free mode is preview/fallback scope. Verified 2027-01-01 official site. Evidence: https://kestreldata.pages.dev",
+          "arca": {
+            "name": "kestrel-data",
+            "tags": [
+              "data",
+              "search"
+            ],
+            "remote": 0
+          }
+        }
+      }
     }
   ],
   "metadata": {
-    "count": 293
+    "count": 296
   }
 }

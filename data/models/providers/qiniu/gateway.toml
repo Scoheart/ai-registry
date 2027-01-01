@@ -2,3 +2,8 @@ version = 1
 icon = "qiniu-ai.png"
 id = "qiniu"
 homepage = "https://www.qiniu.com/"
+
+[[connections]]
+protocol = "openai-compatible"
+base_url = "https://api.qnaigc.com/v1"
+auth_required = true

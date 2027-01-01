@@ -1,0 +1,32 @@
+{
+  "id": "adaption-hosted-model-api-free-plan-25rpm-20270101",
+  "title": "Adaption Hosted Model API：Free plan（25 RPM / 250,000 TPM；额度数量未披露）",
+  "deadline": null,
+  "url": "https://docs.adaptionlabs.ai/inference-stacks/models/",
+  "summary": "Adaption 官方模型文档列出 hosted API 的 Free 计划速率上限为 25 RPM、250,000 TPM，并按每百万 tokens 以 credits 计价。官方 FAQ 另称组织余额每月会新增 credits、未使用余额不会过期，但没有公布每月数量，也未明确说明 Free 计划实际包含的 credits 数。新用户赠额、绑卡/付款要求、地区资格均未披露；目前没有已证实的截止日期。社区所称新用户 1,000 credits 与免绑卡未获官方资料证实，故不作为目录事实。具体 API 使用按 credits 计量，Free 速率限制不代表无限量或已确认的免费 token 配额。",
+  "claim_steps": [
+    "先阅读官方 hosted model API 定价与 Free 计划速率限制，并查看官方 FAQ 对 credits 余额的说明",
+    "在依赖 API 前，向 Adaption 官方资料核实账户当前 credits 余额及任何付款要求；如要求绑卡或付费，停止",
+    "不要将社区所称的 1,000 新用户 credits 或免绑卡当作已确认权益"
+  ],
+  "collected_at": "2027-01-01T04:30:00Z",
+  "expired": false,
+  "platform": "Adaption",
+  "category": "providers",
+  "product": "Adaption Hosted Model API",
+  "model": "Adaption hosted models (availability may vary by API key)",
+  "type": "Free plan / hosted API access",
+  "source": "Adaption 官方 hosted models 文档（Free 计划 25 RPM / 250,000 TPM、按 credits 计价；核验于 2027-01-01）：https://docs.adaptionlabs.ai/inference-stacks/models/ ；官方 FAQ（每月新增 credits、余额不因月末过期，但未披露数量；核验于 2027-01-01）：https://docs.adaptionlabs.ai/resources/faq/ ；API key 入门说明：https://docs.adaptionlabs.ai/introduction/getting-started",
+  "provider_id": "adaption",
+  "providers": [
+    {
+      "name": "Adaption AI",
+      "action_url": "https://docs.adaptionlabs.ai/inference-stacks/models/"
+    }
+  ],
+  "scenes": [
+    "api"
+  ],
+  "free_terms": "Free 计划速率上限：25 RPM、250,000 TPM。API 按每百万 tokens 计 credits。FAQ 称组织余额每月新增 credits且未用余额不会过期，但 Free 计划的具体额度、各账户适用条件、绑卡/付款要求、地区资格均未知。社区提及的 1,000 新用户 credits 和免绑卡未被官方证实。不要推断任何具体部署免费或 token 配额已确认。",
+  "section": "provider"
+}

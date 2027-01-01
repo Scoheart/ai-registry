@@ -1,0 +1,77 @@
+name: Verify registry deployment evidence (temporary)
+on:
+  push:
+    branches: [dot/verify-registry-20270101-2252]
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.ref == 'refs/heads/dot/verify-registry-20270101-2252'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: '06d869f555ead8a542e00513ec2cd10d3ee373bf'
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: '24'
+      - shell: bash
+        run: |
+          set -euo pipefail
+          base=06d869f555ead8a542e00513ec2cd10d3ee373bf
+          test "$(git rev-parse HEAD)" = "$base"
+          npm ci --ignore-scripts
+          git config user.name 'Registry evidence check'
+          git config user.email 'registry-check@users.noreply.github.com'
+          python3 - <<'PY'
+          import json, subprocess, pathlib, hashlib
+          items=json.loads("[{\"label\":\"qiniu-conatus\",\"p\":\"qiniu\",\"id\":\"qiniu/conatus-free\",\"source\":[\"https://api.qnaigc.com/v1/models\",\"https://www.qiniu.com/ai/free-models/conatus-2026\",\"https://www.qiniu.com/ai/model/qiniu/conatus-free\"],\"route\":\"https://api.qnaigc.com/v1\",\"fields\":{\"free\":true,\"free_until\":\"2027-01-31T23:59:00+08:00\",\"free_conditions\":\"Limited event until 2027-01-31 23:59 Beijing time; 100M tokens/day after real-name verification, 1B/day after one settled top-up over CNY 100; account-wide, resets at 00:00 Beijing time; exhausted quota rejects requests without paid fallback.\"},\"input\":{\"provider_id\":\"qiniu\",\"sources\":[\"https://api.qnaigc.com/v1/models\",\"https://www.qiniu.com/ai/free-models/conatus-2026\",\"https://www.qiniu.com/ai/model/qiniu/conatus-free\"],\"patch\":{\"connections\":[{\"protocol\":\"openai-compatible\",\"base_url\":\"https://api.qnaigc.com/v1\",\"auth_required\":true}],\"models\":{\"qiniu/conatus-free\":{\"free\":true,\"free_until\":\"2027-01-31T23:59:00+08:00\",\"free_conditions\":\"Limited event until 2027-01-31 23:59 Beijing time; 100M tokens/day after real-name verification, 1B/day after one settled top-up over CNY 100; account-wide, resets at 00:00 Beijing time; exhausted quota rejects requests without paid fallback.\"}}}},\"files\":[{\"path\":\"data/models/providers/qiniu/gateway.toml\",\"original\":\"version = 1\\nicon = \\\"qiniu-ai.png\\\"\\nid = \\\"qiniu\\\"\\nhomepage = \\\"https://www.qiniu.com/\\\"\\n\",\"content\":\"version = 1\\nicon = \\\"qiniu-ai.png\\\"\\nid = \\\"qiniu\\\"\\nhomepage = \\\"https://www.qiniu.com/\\\"\\n\\n[[connections]]\\nprotocol = \\\"openai-compatible\\\"\\nbase_url = \\\"https://api.qnaigc.com/v1\\\"\\nauth_required = true\\n\"},{\"path\":\"data/models/providers/qiniu/extensions/qiniu/conatus-free.toml\",\"original\":\"version = 1\\nfree = true\\nfree_until = \\\"2026-12-31\\\"\\nfree_conditions = \\\"Free until 2026-12-31: 100M tokens/day after real-name verification; 1B/day after a single top-up over CNY 100.\\\"\\n\",\"content\":\"version = 1\\nfree = true\\nfree_until = \\\"2027-01-31T23:59:00+08:00\\\"\\nfree_conditions = \\\"Limited event until 2027-01-31 23:59 Beijing time; 100M tokens/day after real-name verification, 1B/day after one settled top-up over CNY 100; account-wide, resets at 00:00 Beijing time; exhausted quota rejects requests without paid fallback.\\\"\\n\"}]},{\"label\":\"vercel-s3-pro\",\"p\":\"vercel\",\"id\":\"fish-audio/s3-pro\",\"route\":\"https://ai-gateway.vercel.sh/v1\",\"source\":[\"https://ai-gateway.vercel.sh/v1/models\",\"https://vercel.com/ai-gateway/models/fish-audio/s3-pro\"],\"fields\":{\"free\":false,\"free_conditions\":null},\"input\":{\"provider_id\":\"vercel\",\"sources\":[\"https://ai-gateway.vercel.sh/v1/models\",\"https://vercel.com/ai-gateway/models/fish-audio/s3-pro\"],\"patch\":{\"connections\":[{\"protocol\":\"openai-compatible\",\"base_url\":\"https://ai-gateway.vercel.sh/v1\",\"auth_required\":true}],\"models\":{\"fish-audio/s3-pro\":{\"free\":false,\"free_conditions\":null}}}},\"files\":[{\"path\":\"data/models/providers/vercel/extensions/fish-audio/s3-pro.toml\",\"original\":\"version = 1\\nfree = true\\nfree_conditions = \\\"Free on Vercel AI Gateway as a launch offer until 2026-12-31.\\\"\\n\",\"content\":\"version = 1\\nfree = false\\n_clear = [ \\\"free_conditions\\\" ]\\n\"}]},{\"label\":\"vercel-transcribe-2-pro\",\"p\":\"vercel\",\"id\":\"fish-audio/transcribe-2-pro\",\"route\":\"https://ai-gateway.vercel.sh/v1\",\"source\":[\"https://ai-gateway.vercel.sh/v1/models\",\"https://vercel.com/ai-gateway/models/fish-audio/transcribe-2-pro\"],\"fields\":{\"free\":false,\"free_conditions\":null},\"input\":{\"provider_id\":\"vercel\",\"sources\":[\"https://ai-gateway.vercel.sh/v1/models\",\"https://vercel.com/ai-gateway/models/fish-audio/transcribe-2-pro\"],\"patch\":{\"connections\":[{\"protocol\":\"openai-compatible\",\"base_url\":\"https://ai-gateway.vercel.sh/v1\",\"auth_required\":true}],\"models\":{\"fish-audio/transcribe-2-pro\":{\"free\":false,\"free_conditions\":null}}}},\"files\":[{\"path\":\"data/models/providers/vercel/extensions/fish-audio/transcribe-2-pro.toml\",\"original\":\"version = 1\\nfree = true\\nfree_conditions = \\\"Free on Vercel AI Gateway as a launch offer until 2026-12-31.\\\"\\n\",\"content\":\"version = 1\\nfree = false\\n_clear = [ \\\"free_conditions\\\" ]\\n\"}]},{\"label\":\"opencode-crux-alpha-free\",\"p\":\"opencode\",\"id\":\"crux-alpha-free\",\"route\":\"https://opencode.ai/inference/openai/v1\",\"source\":[\"https://opencode.ai/inference/openai/v1/models\",\"https://opencode.ai/docs/console/models/\"],\"fields\":{\"free\":true,\"free_conditions\":\"Limited-time zero-usage-price trial, available only via the OpenCode client; hosted outside the US/EU and unavailable in the US. Data may be retained or used for model improvement; do not submit sensitive or confidential data.\"},\"input\":{\"provider_id\":\"opencode\",\"sources\":[\"https://opencode.ai/inference/openai/v1/models\",\"https://opencode.ai/docs/console/models/\"],\"patch\":{\"connections\":[{\"protocol\":\"openai-compatible\",\"base_url\":\"https://opencode.ai/inference/openai/v1\",\"auth_required\":true}],\"models\":{\"crux-alpha-free\":{\"free\":true,\"free_conditions\":\"Limited-time zero-usage-price trial, available only via the OpenCode client; hosted outside the US/EU and unavailable in the US. Data may be retained or used for model improvement; do not submit sensitive or confidential data.\"}}}},\"files\":[{\"path\":\"data/models/providers/opencode/models/crux-alpha-free.toml\",\"original\":null,\"content\":\"schema = 2\\n\"},{\"path\":\"data/models/providers/opencode/extensions/crux-alpha-free.toml\",\"original\":null,\"content\":\"version = 1\\nfree = true\\nfree_conditions = \\\"Limited-time zero-usage-price trial, available only via the OpenCode client; hosted outside the US/EU and unavailable in the US. Data may be retained or used for model improvement; do not submit sensitive or confidential data.\\\"\\n\"}]},{\"label\":\"opencode-muse-ember-1.1-free\",\"p\":\"opencode\",\"id\":\"muse-ember-1.1-free\",\"route\":\"https://opencode.ai/inference/openai/v1\",\"source\":[\"https://opencode.ai/inference/openai/v1/models\",\"https://opencode.ai/docs/console/models/\"],\"fields\":{\"free\":true,\"free_conditions\":\"Limited-time zero-usage-price access via the OpenCode client only; available in certain regions. Data retained for 30 days, not used for training.\"},\"input\":{\"provider_id\":\"opencode\",\"sources\":[\"https://opencode.ai/inference/openai/v1/models\",\"https://opencode.ai/docs/console/models/\"],\"patch\":{\"connections\":[{\"protocol\":\"openai-compatible\",\"base_url\":\"https://opencode.ai/inference/openai/v1\",\"auth_required\":true}],\"models\":{\"muse-ember-1.1-free\":{\"free\":true,\"free_conditions\":\"Limited-time zero-usage-price access via the OpenCode client only; available in certain regions. Data retained for 30 days, not used for training.\"}}}},\"files\":[{\"path\":\"data/models/providers/opencode/models/muse-ember-1.1-free.toml\",\"original\":null,\"content\":\"schema = 2\\n\"},{\"path\":\"data/models/providers/opencode/extensions/muse-ember-1.1-free.toml\",\"original\":null,\"content\":\"version = 1\\nfree = true\\nfree_conditions = \\\"Limited-time zero-usage-price access via the OpenCode client only; available in certain regions. Data retained for 30 days, not used for training.\\\"\\n\"}]},{\"label\":\"opencode-flint-v1.1-free\",\"p\":\"opencode\",\"id\":\"flint-v1.1-free\",\"route\":\"https://opencode.ai/inference/openai/v1\",\"source\":[\"https://opencode.ai/inference/openai/v1/models\",\"https://opencode.ai/docs/console/models/\"],\"fields\":{\"free\":true,\"free_conditions\":\"Limited-time zero-usage-price access via the OpenCode client only; data retained for 30 days and may be used to improve the model.\"},\"input\":{\"provider_id\":\"opencode\",\"sources\":[\"https://opencode.ai/inference/openai/v1/models\",\"https://opencode.ai/docs/console/models/\"],\"patch\":{\"connections\":[{\"protocol\":\"openai-compatible\",\"base_url\":\"https://opencode.ai/inference/openai/v1\",\"auth_required\":true}],\"models\":{\"flint-v1.1-free\":{\"free\":true,\"free_conditions\":\"Limited-time zero-usage-price access via the OpenCode client only; data retained for 30 days and may be used to improve the model.\"}}}},\"files\":[{\"path\":\"data/models/providers/opencode/models/flint-v1.1-free.toml\",\"original\":null,\"content\":\"schema = 2\\n\"},{\"path\":\"data/models/providers/opencode/extensions/flint-v1.1-free.toml\",\"original\":null,\"content\":\"version = 1\\nfree = true\\nfree_conditions = \\\"Limited-time zero-usage-price access via the OpenCode client only; data retained for 30 days and may be used to improve the model.\\\"\\n\"}]}]")
+          def git(*args): return subprocess.check_output(['git',*args], text=True).strip()
+          def emit(obj): print("REGISTRY_EVIDENCE "+json.dumps(obj, sort_keys=True), flush=True)
+          accepted=[]
+          for item in items:
+              head=git('rev-parse','HEAD')
+              assert not git('status','--porcelain')
+              files=item['files']
+              for f in files:
+                  p=pathlib.Path(f['path'])
+                  actual=p.read_text() if p.exists() else None
+                  assert actual==f['original'], 'baseline mismatch: '+f['path']
+              result=subprocess.run(['npm','run','catalog:submit','--','--verify-evidence'],input=json.dumps(item['input']),text=True,capture_output=True)
+              lines=result.stdout.splitlines()
+              print(result.stdout,flush=True)
+              if result.stderr: print(result.stderr[-4500:],flush=True)
+              status={}
+              try: status=json.loads(lines[-1])
+              except (ValueError,IndexError): pass
+              if result.returncode or status.get('status')!='committed':
+                  assert git('rev-parse','HEAD')==head and not git('status','--porcelain'), 'unexpected changes on failed gate'
+                  emit({'label':item['label'],'result':status.get('status','command_error'),'exit':result.returncode})
+                  continue
+              assert status.get('provider_id')==item['p'] and status.get('commit')==git('rev-parse','HEAD')
+              assert git('rev-parse','HEAD^')==head and not git('status','--porcelain')
+              assert set(git('diff','--name-only',head,'HEAD').splitlines())=={f['path'] for f in files}
+              for f in files:
+                  assert pathlib.Path(f['path']).read_text()==f['content'], 'unexpected TOML bytes'
+              accepted.append(item)
+              emit({'label':item['label'],'result':'committed','commit':status['commit'],'files':{f['path']:hashlib.sha256(pathlib.Path(f['path']).read_bytes()).hexdigest() for f in files}})
+          pathlib.Path('/tmp/registry-evidence-accepted.json').write_text(json.dumps(accepted))
+          emit({'phase':'evidence','accepted':[x['label'] for x in accepted],'total':len(items)})
+          PY
+          npm run lint
+          npm run check
+          npm run build
+          npm run audit:icons
+          npm test
+          python3 - <<'PY'
+          import json,pathlib,hashlib
+          accepted=json.loads(pathlib.Path('/tmp/registry-evidence-accepted.json').read_text())
+          for item in accepted:
+              shard=json.loads(pathlib.Path('dist/models/providers/'+item['p']+'.json').read_text())
+              obj=shard['models'][item['id']]
+              for k,v in item['fields'].items():
+                  assert obj.get(k)==v, (item['id'],k,obj.get(k),v)
+          print('REGISTRY_EVIDENCE '+json.dumps({'phase':'validated','accepted':[i['label'] for i in accepted],'fields_verified':True}))
+          PY

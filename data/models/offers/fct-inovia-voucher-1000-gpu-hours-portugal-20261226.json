@@ -1,21 +1,15 @@
 {
   "agents": [],
-  "auto_claim": {
-    "at": "2026-12-26T20:25:00+08:00",
-    "note": "本轮未代为注册或领取（资格/绑卡/登录确认卡边界），只记台账队列。",
-    "status": "needs_user"
-  },
   "barriers": [
     "need_signup",
     "need_verification"
   ],
   "category": "providers",
   "claim_steps": [
-    "打开官方页 https://www.fct.pt/en/fct-lanca-o-programa-inovia-vouchers-para-inovacao/ 确认活动仍在并阅读资格",
-    "按官方流程申请；出现绑卡、充值或实名时先停下自行决定"
+    "核对当前 FCT 项目页显示的有效状态、资格和剩余容量，再按官方项目页在线表单申请。"
   ],
   "collected_at": "2026-12-26T20:25:00+08:00",
-  "deadline": "2026-12-31",
+  "deadline": null,
   "expired": false,
   "id": "fct-inovia-voucher-1000-gpu-hours-portugal-20261226",
   "model": "",
@@ -24,16 +18,18 @@
   "product": "FCT InovIA",
   "providers": [
     {
-      "action_url": "https://www.fct.pt/en/fct-lanca-o-programa-inovia-vouchers-para-inovacao/",
-      "name": "FCT InovIA"
+      "name": "FCT InovIA",
+      "action_url": "https://www.fct.pt/financiamento/programas-de-financiamento/computacao/inovia-vouchers-para-inovacao/"
     }
   ],
   "scenes": [
     "api"
   ],
-  "source": "2026-12-26 巡查回官方页核验：https://www.fct.pt/en/fct-lanca-o-programa-inovia-vouchers-para-inovacao/",
-  "summary": "官方口径：每张初始 voucher = 50,000 CPU core-hours + 1,000 GPU hours + 1 TB 存储，6 个月有效，可申请追加；Deucalion / MareNostrum 5 超算；面向葡萄牙本土 startups/SME 及在葡公私机构，项目须创新且 pre-commercial；先到先得，批准后 3 个月内须启动，申请开放至 2026-12-31。裸超算 GPU，非模型 API；绑卡官方页未提。",
-  "title": "葡萄牙 FCT InovIA Voucher：1,000 GPU 小时超算额度",
+  "source": "https://www.fct.pt/financiamento/programas-de-financiamento/computacao/inovia-vouchers-para-inovacao/ · https://www.fct.pt/en/financiamento/programas-de-financiamento/computacao/inovia-vouchers-para-inovacao（2026-12-15 更新）",
+  "summary": "FCT 2026-12-15 更新的葡英双语现行项目页标为 Active/Ativo，开放至可用容量耗尽（不再以历史发布稿的 2026-12-31 为当前截止）。每张初始券 50,000 CPU 核小时、250 GPU 小时、10 TB 存储，3 个月有效，可经评估申请追加。Deucalion / MareNostrum 5 超算，面向葡萄牙本土初创/中小企业及在葡公私机构；项目需处于创新的商业化前阶段、非营利用途。按先到先得、至少 50% 配额优先初创与中小企业，获批后须在 3 个月内启动。历史稿的 1,000 GPU 小时、1 TB、6 个月和 12/31 截止不再作为现行规则；是否实际获批及剩余容量未核实。",
+  "title": "葡萄牙 FCT InovIA：250 GPU 小时、50,000 CPU 核小时和 10 TB 存储",
   "type": "额度",
-  "url": "https://www.fct.pt/en/fct-lanca-o-programa-inovia-vouchers-para-inovacao/"
+  "url": "https://www.fct.pt/financiamento/programas-de-financiamento/computacao/inovia-vouchers-para-inovacao/",
+  "free_terms": "符合资格并经审核的初始券：250 GPU 小时、50,000 CPU 核小时、10 TB，3 个月有效；开放至容量耗尽。",
+  "updated_at": "2027-01-01T01:09:23.690047Z"
 }

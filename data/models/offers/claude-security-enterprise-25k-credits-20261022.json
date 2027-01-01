@@ -5,10 +5,10 @@
   "type": "额度",
   "deadline": "2027-01-01T07:59:59+08:00",
   "url": "https://x.com/claudeai/status/2112962248218148878",
-  "summary": "Claude 官方宣布 Claude Security 改为持续扫描：连一次仓库先做深度基线扫描，之后随提交自动复扫并跟踪修复，在 Claude Enterprise 公测。仅限 Claude Enterprise 组织（含 AWS Marketplace 购买）；每月最高 $25,000 × 2 个月，截至 2026/12/31 UTC；只适用新版 Claude Security 项目；Help Center 写明首发优惠：符合条件的 Enterprise 组织每月最多 $25,000 免费用量额度，连续两个月，自动抵扣、当月不结转，优惠截至 2026/12/31（UTC）；门槛高：需要 Enterprise 计划、每人 premium seat，并开启按量计费。截止北京时间 2027-01-01 07:59。",
-  "source": "X @claudeai 官方 + Claude Help Center",
+  "summary": "Claude 官方宣布 Claude Security 改为持续扫描：连一次仓库先做深度基线扫描，之后随提交自动复扫并跟踪修复，在 Claude Enterprise 公测。仅限 Claude Enterprise 组织（含 AWS Marketplace 购买）；每月最高 $25,000 × 2 个月，截至 2026/12/31 UTC；只适用新版 Claude Security 项目；Help Center 写明首发优惠：符合条件的 Enterprise 组织每月最多 $25,000 免费用量额度，连续两个月，自动抵扣、当月不结转，优惠截至 2026/12/31（UTC）；门槛高：需要 Enterprise 计划、每人 premium seat，并开启按量计费。截止北京时间 2027-01-01 07:59。 2027-01-01 复核：官方完整条款确认即使组织未满两个月，促销也于 2026-12-31 UTC 结束，此后 Claude Security 用量按实际 token 成本收费。",
+  "source": "https://support.claude.com/en/articles/14661296-use-claude-security · https://x.com/claudeai/status/2112962248218148878",
   "collected_at": "2026-10-22T02:50:00+08:00",
-  "expired": false,
+  "expired": true,
   "source_post_id": "2112962248218148878",
   "post_time_bj": "2026-10-22T01:40:31+08:00",
   "product": "Claude Security",
@@ -29,22 +29,6 @@
   ],
   "barriers": [],
   "platform": "Anthropic",
-  "claim_guide": [
-    {
-      "step": "确认仅限 Enterprise",
-      "detail": "条目写明仅限 Claude Enterprise 组织（含经 AWS Marketplace 购买）。个人 Pro/Max 账号不能领这笔。打开 Claude Security 相关管理或说明页",
-      "url": "https://claude.ai/admin-settings/claude-security"
-    },
-    {
-      "step": "由组织管理员领取",
-      "detail": "用组织管理员账号登录，按页面在 Claude Security 项目中查看每月免费额度。条目写明每月最高 $25,000，连送两个月，截至 2026-12-31 UTC，且只适用新版 Claude Security 项目"
-    },
-    {
-      "step": "不要用错项目",
-      "detail": "把额度用在官方指定的 Claude Security 项目/工作流里，不要假定可以挪到任意 Claude API 调用"
-    },
-    {
-      "step": "验证是否成功"
-    }
-  ]
+  "free_terms": "已结束的 Enterprise 新版 Claude Security 促销；非个人/API 额度。",
+  "updated_at": "2027-01-01T01:09:23.690047Z"
 }

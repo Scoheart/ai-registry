@@ -1,27 +1,22 @@
 {
   "id": "fish-audio-s3-pro-free-20261202",
-  "title": "Fish Audio：S3 Pro 原生免费语音合成 API（至 2026-12-31）",
+  "title": "Fish Audio：S3 Pro 原生免费 API（原公告日期已到，续期待核实）",
   "platform": "Fish Audio",
   "product": "Fish Audio TTS API",
   "model": "s3-pro-free",
   "type": "免费档",
   "deadline": null,
   "url": "https://docs.fish.audio/developer-guide/models-pricing/models/s3-pro#free-tier-s3-pro-free",
-  "source": "Fish Audio 官方发布：https://fish.audio/blog/fish-audio-s3-pro/；官方模型卡：https://docs.fish.audio/developer-guide/models-pricing/models/s3-pro#free-tier-s3-pro-free",
-  "summary": "Fish Audio 的原生 s3-pro-free 与 S3 Pro 为同一模型，按公平使用规则以零价格提供测试、原型验证和开发。官博注明免费供应至 2026-12-31，未公布时区或具体截止时刻。使用同一语音合成接口并指定 model: s3-pro-free；latency: low 虽被接受，实际按 balanced 执行。官方将其列为 s2.1-pro-free 的替代版本；不意味着旧 ID 继续免费。",
+  "source": "Fish Audio 官方发布：https://fish.audio/blog/fish-audio-s3-pro/；官方模型卡：https://docs.fish.audio/developer-guide/models-pricing/models/s3-pro#free-tier-s3-pro-free · https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits（2027-01-01复核）",
+  "summary": "2027-01-01 复核：官博的原活动日期已过，但官方模型卡、定价文档仍列 s3-pro-free 为零价；未找到明确续期或下线公告，未实际调用验证。不能保证原免费路线继续可用，勿使用付费 s3-pro 回退。Fish Audio 的原生 s3-pro-free 与 S3 Pro 为同一模型，按公平使用规则以零价格提供测试、原型验证和开发。官博注明免费供应至 2026-12-31，未公布时区或具体截止时刻。使用同一语音合成接口并指定 model: s3-pro-free；latency: low 虽被接受，实际按 balanced 执行。官方将其列为 s2.1-pro-free 的替代版本；不意味着旧 ID 继续免费。",
   "claim_steps": [
-    "在 Fish Audio 官方网站注册或登录，并在账户控制台创建自己的 API 密钥。",
-    "参照官方模型卡，在语音合成请求中指定 s3-pro-free；适用公平使用限制。"
+    "先核对官方控制台该独立 s3-pro-free 路线当前可用及收费状态；原公告期限已过，不保证仍免费。",
+    "确认免费资格后方可按模型卡使用自己的 API key，禁止自动付费回退。"
   ],
   "claim_guide": [
     {
-      "step": "获取 API 密钥",
-      "detail": "登录 Fish Audio 官方站点，在账户控制台创建密钥并安全保存。",
-      "url": "https://fish.audio/"
-    },
-    {
-      "step": "选择免费模型",
-      "detail": "参照官方模型卡发送 s3-pro-free；不要将可接受的 low 参数视作免费低延迟保障。",
+      "step": "核对当前资格",
+      "detail": "官方模型卡仍列免费，但发布公告日期已到；先核实控制台和账单规则，不自动回退付费模型。",
       "url": "https://docs.fish.audio/developer-guide/models-pricing/models/s3-pro#free-tier-s3-pro-free"
     }
   ],

@@ -1,12 +1,12 @@
 {
   "id": "scaledown-50m-free-tokens-openrouter-20261013",
-  "title": "ScaleDown：官方定价页仍写新账号 5000 万免费 token、免绑卡；文档现写 free for December",
+  "title": "ScaleDown：官方仍列新账号 5000 万免费 Token，12 月活动已过",
   "model": "ScaleDown Summarize / Extract / Classify / Compress",
   "type": "额度",
   "deadline": null,
   "url": "https://www.scaledown.ai/",
-  "summary": "本轮核验 ScaleDown 官方页面后更新（原条目写直连 Key 需联系销售，已过时）。官方定价页/首页仍写：API 为每百万 token $0.05，新账号起步 5000 万免费 token、无需信用卡，含 Compress / Summarize / Extract / Classify，1M 上下文、无档位。文档 Introduction 写「Log in or sign up at scaledown.ai and create a key from your dashboard. It’s self-serve, and free for December」，并列出第五款模型 Toolcall；Quickstart 写 OpenAI 兼容接口，Base URL 为 https://api.scaledown.ai/v1。不要把这句话理解成官方已取消 5000 万之后的 $0.05 计价：定价页本轮仍列出该单价。据 X 上的报道（例如 12/1 转述帖）称「整个 12 月免费、免绑卡」，与定价页并不完全一致，请以控制台余额与账单为准，不要假设本月无限额免费用。本轮 OpenRouter 官方模型目录仍有 scaledown/summarize、scaledown/extract，输入约 $0.04/百万 token、输出 $0；未再看到 classify/compress 的 OpenRouter 免费输出条目。注册入口为 https://scaledown.ai/auth。这是任务专用约束解码模型，不是通用聊天模型。",
-  "source": "本轮 2026-12-01 核验官方定价页 https://www.scaledown.ai/ 与 https://www.scaledown.ai/pricing 、文档 https://docs.scaledown.ai/introduction 及 quickstart；OpenRouter 模型目录；另有据 X 上的报道称整个 12 月免费。",
+  "summary": "2027-01-01 官网定价页复核仍写起步 5000 万免费 tokens、免卡，超出后 API 每百万 $0.05；文档原写 free for December，该日期已过，未见无限额度续期依据。定价页明确覆盖 Compress、Summarize、Extract、Classify 四款模型；文档另列 Toolcall，但不保证包含在起步赠额内。OpenRouter 公开模型列表仍列 summarize/extract 输入 $0.04/百万、输出 $0，另有 toolcall-fast 和 toolcall:free 独立记录，非原生赠额。实际账户余额/激活需自行确认，不开启自动充值。",
+  "source": "https://scaledown.ai/pricing · https://docs.scaledown.ai/introduction · https://openrouter.ai/api/v1/models（2027-01-01复核）",
   "collected_at": "2026-10-13T20:54:17+08:00",
   "expired": false,
   "source_post_id": "2109983552427495683",
@@ -45,7 +45,7 @@
   "claim_guide": [
     {
       "step": "核对官方定价与文档",
-      "detail": "定价页仍写 5000 万免费 token、之后 $0.05/百万、免绑卡。文档 Introduction 另有 “free for December” 一句，不要据此认定本月可以无限额免费用。",
+      "detail": "定价页仍明确 5000 万起步额度；12 月活动日期已过，不保证无限免费。",
       "url": "https://www.scaledown.ai/pricing"
     },
     {
@@ -56,7 +56,7 @@
     },
     {
       "step": "按文档调用",
-      "detail": "Base URL 使用 https://api.scaledown.ai/v1。文档列出 Classify、Extract、Toolcall、Summarize、Compress。",
+      "detail": "Base URL 见文档；Toolcall 是否计入起步赠额未核实。",
       "url": "https://docs.scaledown.ai/quickstart"
     },
     {
@@ -66,16 +66,12 @@
     }
   ],
   "claim_steps": [
-    "打开 https://www.scaledown.ai/pricing 与 https://docs.scaledown.ai/introduction，确认定价页仍写 5000 万免费 token、免绑卡，以及文档中的 free for December 表述",
+    "核对官方定价页的 5000 万起步赠额；不要认为 12 月活动已续期。",
     "在 https://scaledown.ai/auth 注册或登录，于控制台自助创建 API Key，不要去联系销售或开通企业档",
-    "按文档把 Base URL 设为 https://api.scaledown.ai/v1，调用 Classify / Extract / Toolcall / Summarize / Compress",
+    "按文档使用 Base URL；Toolcall 是否计入起步赠额未核实。",
     "也可在 OpenRouter 使用仍在架的 scaledown/summarize 或 scaledown/extract（输入按量、输出 $0）；不要假设 classify/compress 仍在 OpenRouter",
     "不要为这份起步赠额去绑卡或升级；赠额用尽后是否开始按 $0.05 计费以控制台为准，用尽即停、不要打开自动充值"
   ],
   "category": "providers",
-  "auto_claim": {
-    "status": "needs_user",
-    "note": "官方写自助注册、起步赠额免绑卡，但登录/注册需要本人在场，本轮不能代填凭据。文档虽写 free for December，定价页仍列出 $0.05/百万，不要为此去绑卡或打开自动充值。",
-    "at": "2026-12-01T22:20:00+08:00"
-  }
+  "auto_claim": null
 }

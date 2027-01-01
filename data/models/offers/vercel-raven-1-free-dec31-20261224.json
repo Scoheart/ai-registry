@@ -1,12 +1,12 @@
 {
   "id": "vercel-raven-1-free-dec31-20261224",
-  "title": "Vercel AI Gateway：LangChain raven-1 轨迹决策模型限免至 12 月 31 日",
-  "summary": "官方 12 月 18 日公布 langchain/raven-1 限时零用量费用至 2026-12-31，具体时区和时刻未知。用于 Agent 轨迹评测，5M 上下文，每请求最多 10 个布尔、多选或评分问题，结构化轨迹和证据片段，支持 ATIF 等 JSON 格式而非普通文本。经 AI SDK 决策接口、OpenAI 兼容 Decisions API 或 TypeSafe API，需 AI Gateway key 或 OIDC。其他模型回退按自身费率计费；活动未公布具体限额或支付方式要求，勿为此绑卡，不提交敏感轨迹。",
+  "title": "Vercel AI Gateway：LangChain raven-1 限时免费活动已结束（归档）",
+  "summary": "LangChain 官方 Vercel 接入文档明确免费期于 2027-01-01 00:00 UTC（北京时间 08:00）结束；1 月 1 日至 2 月 1 日 00:00 UTC 按请求及输入用量费用享 25% 折扣。2027-01-01 Vercel 公共模型 API 返回 langchain/raven-1 的 input 0.0000000018 美元/Token、request 0.0005625 美元/请求、output 0，已非零费用活动。部分 Vercel 展示页仍显示 Free，与当前 API 及 LangChain 截止日期不一致，勿依赖旧标记。轨迹评测模型，5M 上下文，每请求最多 10 个结构化问题；支持 ATIF 等轨迹格式。其他回退模型按自身费率计费。",
   "url": "https://vercel.com/changelog/raven-1-now-available-on-ai-gateway-for-free",
   "collected_at": "2026-12-24T01:00:00Z",
-  "expired": false,
-  "deadline": null,
-  "free_terms": "Free usage for langchain/raven-1 through Dec 31, 2026; exact cutoff unknown. 5M context, up to 10 structured decision questions, no raw text state; authenticate via existing AI Gateway key or OIDC. Fallback models are billed at their own rates.",
+  "expired": true,
+  "deadline": "2027-01-01T00:00:00Z",
+  "free_terms": "免费启动活动已于 2027-01-01 00:00 UTC 结束；之后为限时付费折扣，不属于免费额度。",
   "provider_id": "vercel",
   "model_ids": [
     "langchain/raven-1"
@@ -19,5 +19,5 @@
   "barriers": [
     "need_key"
   ],
-  "source": "https://vercel.com/changelog/raven-1-now-available-on-ai-gateway-for-free ; https://vercel.com/ai-gateway/models/langchain/raven-1 ; https://vercel.com/docs/ai-gateway/modalities/decision"
+  "source": "https://vercel.com/changelog/raven-1-now-available-on-ai-gateway-for-free ; https://vercel.com/ai-gateway/models/langchain/raven-1 ; https://vercel.com/docs/ai-gateway/modalities/decision ; https://docs.langchain.com/langsmith/trajectory-model-vercel ; https://ai-gateway.vercel.sh/v1/models (2027-01-01 verified)"
 }

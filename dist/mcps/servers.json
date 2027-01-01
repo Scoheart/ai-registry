@@ -10720,9 +10720,164 @@
           }
         }
       }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "io.github.akiba-labs/free-agent-tools",
+        "description": "Free no-auth remote MCP with small deterministic business, travel and calculator tools.",
+        "title": "Free Agent Tools",
+        "version": "1.0.0",
+        "websiteUrl": "https://free-agent-tools.vercel.app",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://free-agent-tools.vercel.app/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "com.scoheart/catalog": {
+          "description": "Free, no API key, no account, no card stated; streamable HTTP, read-only idempotent tools (README: 39 tools). Quota, reset, region and deadline not published. Verified 2027-01-01 official. Evidence: https://github.com/akiba-labs/free-agent-tools",
+          "arca": {
+            "name": "free-agent-tools",
+            "tags": [
+              "business",
+              "japan",
+              "calculators",
+              "read-only"
+            ],
+            "remote": 0
+          }
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "io.github.founden-bot/boutiqo-europe-boutique-hotels-mcp",
+        "description": "Remote MCP for searching boutique hotels across 60 European cities, read-only.",
+        "title": "Boutiqo European Boutique Hotels",
+        "version": "1.0.0",
+        "websiteUrl": "https://boutiqo.co/ai-assistants",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://boutiqo.co/api/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "com.scoheart/catalog": {
+          "description": "No account, no API key, no OAuth, no card stated; streamable HTTP JSON-RPC 2.0, 5 read-only tools. Quota, reset, region and deadline not published. Verified 2027-01-01 official. Evidence: https://github.com/founden-bot/boutiqo-europe-boutique-hotels-mcp",
+          "arca": {
+            "name": "boutiqo-europe-boutique-hotels",
+            "tags": [
+              "travel",
+              "hotels",
+              "europe",
+              "read-only"
+            ],
+            "remote": 0
+          }
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "app.rwalp/rwalp-mcp",
+        "description": "Tokenized US stock and ETF on-chain LP pool data across five chains via remote MCP.",
+        "title": "RWA LP Pools API & Remote MCP Server",
+        "version": "1.0.0",
+        "websiteUrl": "https://rwalp.app/docs",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://rwalp.app/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "com.scoheart/catalog": {
+          "description": "Free $0, zero signup, no API key, 60 req/min per IP; 4 of 5 tools free (get_pro_market_signals is Pro: 300 req/min, 500k req/month UTC). Deadline and region not published. Verified 2027-01-01 official. Evidence: https://rwalp.app/docs",
+          "arca": {
+            "name": "rwalp-mcp",
+            "tags": [
+              "finance",
+              "crypto",
+              "rwa",
+              "liquidity-pools"
+            ],
+            "remote": 0
+          }
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "host.beacon/beacon",
+        "description": "Publish sites and run Workers via remote MCP, with a no-card free account tier.",
+        "title": "Beacon",
+        "version": "1.0.0",
+        "websiteUrl": "https://beacon.host/",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://beacon.host/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "com.scoheart/catalog": {
+          "description": "MCP no account/no key to publish (24h retention, 10 new sites/hour/IP, 4MB/1000 files per publish_site call). Free account $0, no card, no trial, no time limit: 25 Workers, 20,000 worker requests/day, 1x100MiB D1, 10GB storage, 60 publishes/hour. Verified 2027-01-01 official. Evidence: https://beacon.host/ https://beacon.host/pricing",
+          "arca": {
+            "name": "beacon",
+            "tags": [
+              "hosting",
+              "publishing",
+              "workers",
+              "agents"
+            ],
+            "remote": 0
+          }
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "com.postcardsim/postcard-sim",
+        "description": "Free public read-only travel eSIM plans, compatibility and roaming savings via MCP.",
+        "title": "Postcard SIM",
+        "version": "1.0.0",
+        "websiteUrl": "https://postcardsim.com/guides/travel-esim-api-mcp-ai-guide",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://postcardsim.com/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "com.scoheart/catalog": {
+          "description": "Free, public, read-only, streamable HTTP, no authentication, no keys or registration, 22 tools v1.6.0; checkout only generates human-paid Stripe link. Quota, reset, region and deadline not published. Verified 2027-01-01 official. Evidence: https://postcardsim.com/guides/travel-esim-api-mcp-ai-guide",
+          "arca": {
+            "name": "postcard-sim",
+            "tags": [
+              "travel",
+              "esim",
+              "roaming",
+              "read-only"
+            ],
+            "remote": 0
+          }
+        }
+      }
     }
   ],
   "metadata": {
-    "count": 296
+    "count": 301
   }
 }

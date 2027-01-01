@@ -10875,9 +10875,103 @@
           }
         }
       }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "io.github.kenjiyoshidahome2026-bit/ortho-earth",
+        "description": "Read-only Ortho Earth globe docs, API signatures, setup recipes and compatibility checks.",
+        "title": "Ortho Earth",
+        "version": "1.0.0",
+        "websiteUrl": "https://www.ortho-earth.com/mcp",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://www.ortho-earth.com/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "com.scoheart/catalog": {
+          "description": "Official page: streamable HTTP stateless, no authentication, no API key, no account; quota/reset/card/region/deadline unknown (not stated) Verified 2027-01-01 official. Evidence: https://www.ortho-earth.com/mcp",
+          "arca": {
+            "name": "ortho-earth",
+            "tags": [
+              "maps",
+              "documentation",
+              "development",
+              "read-only",
+              "no-key"
+            ],
+            "remote": 0
+          }
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "io.github.taytruongcnx/forgekit-mcp-server",
+        "description": "Deterministic engineering utilities: bin packing, API diffs, QA fuzzing and compliance.",
+        "title": "ForgeKit Remote MCP Server",
+        "version": "1.0.0",
+        "websiteUrl": "https://dev.to/taytruong/building-a-zero-install-remote-mcp-server-on-cloudflare-workers-streamable-http-official-mcp-4pna",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://mcp.forgecraft-api.workers.dev/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "com.scoheart/catalog": {
+          "description": "Author post 2027-01-01: remote streamable HTTP, endpoint config shown with no key/header, published to Official MCP Registry; user quota/reset/card/region/deadline unknown (author $0/mo hosting cost is not a user quota guarantee) Verified 2027-01-01 official. Evidence: https://dev.to/taytruong/building-a-zero-install-remote-mcp-server-on-cloudflare-workers-streamable-http-official-mcp-4pna",
+          "arca": {
+            "name": "forgekit-mcp-server",
+            "tags": [
+              "developer-tools",
+              "deterministic",
+              "no-key",
+              "engineering"
+            ],
+            "remote": 0
+          }
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "io.github.specforge-dev/specforge-mcp",
+        "description": "OpenAPI diffs, deterministic mocks, webhook HMAC tools and live HTTPS replay.",
+        "title": "SpecForge MCP",
+        "version": "1.0.0",
+        "websiteUrl": "https://specforge.dev/mcp",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://replay.specforge.dev/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "com.scoheart/catalog": {
+          "description": "Author post: zero-install remote streamable HTTP, keyless tools/list; replay inbox 25 events free (Pro $19/mo 2500, Team $39/mo 25000); other-tool quota/reset/card/region/deadline unknown Verified 2027-01-01 official. Evidence: https://dev.to/xyzyrai/7-deterministic-tools-to-give-claude-code-cursor-vs-code-via-one-remote-mcp-server-openapi-180f",
+          "arca": {
+            "name": "specforge-mcp",
+            "tags": [
+              "developer-tools",
+              "openapi",
+              "webhooks",
+              "no-key"
+            ],
+            "remote": 0
+          }
+        }
+      }
     }
   ],
   "metadata": {
-    "count": 301
+    "count": 304
   }
 }

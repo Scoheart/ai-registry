@@ -1,12 +1,12 @@
 {
   "id": "sarashina-free-beta-api-20261013",
-  "title": "软银旗下 SB Intuitions 开放 Sarashina 免费公测：6 个日语模型 API + 网页对话全免费",
-  "model": "Sarashina3 mini / nano / guard / embedding / rerank / translate",
+  "title": "SB Intuitions Sarashina：10 个日语 AI 模型 API 免费公测（30–120 RPM）",
+  "model": "sarashina3.2-mini-thinking / sarashina3.2v-nano-thinking / sarashina3-nano / sarashina3-guard / sarashina3-embedding / sarashina3.2v-embedding / sarashina3-rerank / sarashina3.2-translate / sarashina3.2-tts / sarashina3.2-asr",
   "type": "API",
   "deadline": null,
-  "url": "https://x.com/durantimi/status/2110019718610669666",
-  "summary": "软银子公司 SB Intuitions 于 10 月 13 日开放「Sarashina 服务」免费 Beta：可用 Google 账号直接登录，无需申请，API 和网页聊天都免费。日语能力强，适合日语对话、翻译、RAG。免费 Beta，结束时间未定；提供 6 个模型：对话用 sarashina3-mini（128k 上下文，支持工具调用、结构化输出）和 sarashina3-nano（轻量高速），另有安全审核 guard、向量 embedding、重排 rerank、日英互译 translate；Chat Completions 接口为 OpenAI 风格（，Bearer Key）；有速率。限额：按模型限速（6 或 60 RPM）。注意 Beta 期间输入输出可能被用于改进模型，别传敏感内容。",
-  "source": "x @durantimi + SB Intuitions 官方新闻稿（PR TIMES）+ docs.sarashina.ai",
+  "url": "https://docs.sarashina.ai/",
+  "summary": "官方 API 文档确认 Sarashina 仍为免费公测，从原6种扩至10种。按合同主体和模型分别限制每分钟请求：120 RPM 为 sarashina3-nano、sarashina3-guard、sarashina3-embedding、sarashina3.2v-embedding；60 RPM 为 sarashina3.2-mini-thinking、sarashina3.2v-nano-thinking、sarashina3-rerank、sarashina3.2-translate、sarashina3.2-asr；30 RPM 为 sarashina3.2-tts。固定60秒计数窗、超出429并带 Retry-After。旧 Sarashina3 mini 于2026-11-27停止服务，后继为3.2 mini thinking。聊天 OpenAI 兼容 https://api.sarashina.ai/v1，其他任务走对应 API。需登录控制台创建 API Key，免费测试期间可能使用数据改进模型，避免敏感内容；注册送额度、绑卡条件、适用地区、具体截止日未确认。",
+  "source": "https://docs.sarashina.ai/ · https://docs.sarashina.ai/models · https://docs.sarashina.ai/rate-limits · https://www.sbintuitions.co.jp/en/news/press/20261013_01/（2027-01-02 复核）",
   "collected_at": "2026-10-13T22:58:00+08:00",
   "expired": false,
   "source_post_id": "2110019718610669666",
@@ -47,12 +47,12 @@
     },
     {
       "step": "登录或注册",
-      "detail": "打开登录或注册页，优先点「Continue with Google / 使用 Google 登录」。没有谷歌按钮时，再用邮箱注册（推荐 Gmail），然后到邮箱查收验证邮件或验证码。不要勾选不必要的营销订阅。遇到手机验证、绑卡、实名或人机验证且无法继续时，请自行在该页完成，不要寻找绕过方法",
+      "detail": "登录官方控制台，按实际账号资格及官方条款操作。",
       "url": "https://sarashina.ai/"
     },
     {
       "step": "领取额度或创建 API Key",
-      "detail": "免费 Beta，结束时间未定。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+      "detail": "免费公测中；在 API Keys 栏创建密钥，自行安全保存。"
     },
     {
       "step": "建议的密钥设置",
@@ -60,10 +60,12 @@
     },
     {
       "step": "验证是否成功",
-      "detail": "回到控制台查看免费额度、余额、模型列表或订单/密钥列表，确认对应项目已经出现。如果是 API，把密钥放到环境变量里，按官方文档发一条最小请求。能正常返回即表示领取成功"
+      "detail": "按官方对应模型和限率核实，勿输入敏感数据。"
     }
   ],
   "claim_steps": [
-    "模型页 https://api.sarashina.ai/v1"
-  ]
+    "登录 https://chat.sarashina.ai/ 控制台创建 API Key",
+    "核对 https://docs.sarashina.ai/models 和 https://docs.sarashina.ai/rate-limits，按对应 API 使用"
+  ],
+  "free_terms": "免费公测 10 个模型，按主体与模型分别 30/60/120 RPM；固定60秒刷新，超额429；具体结束日未知。"
 }

@@ -1,12 +1,12 @@
 {
   "id": "voyage-ai-200m-free-embedding-tokens-20261024",
-  "title": "Voyage AI：每个账号免费 2 亿 token，用 voyage-4 系列嵌入和 rerank 模型",
-  "model": "voyage-4-large / voyage-4 / voyage-4-lite / voyage-context-4 / rerank-3",
+  "title": "Voyage AI：指定 Embedding / Rerank 模型前 2 亿 tokens 免费",
+  "model": "voyage-4-large / voyage-4 / voyage-4-lite / voyage-context-4 / voyage-code-4 / voyage-finance-2 / voyage-law-2 / voyage-multimodal-3.5 / voyage-multimodal-3 / rerank-3 / rerank-3-lite",
   "type": "额度",
   "deadline": null,
-  "url": "https://x.com/Avatar8Ops/status/2113708133356859488",
-  "summary": "Voyage AI 官方定价页写明：voyage-4 系列文本嵌入、voyage-multimodal-3.5 和 rerank 模型每个账号前 2 亿 token 免费（多模态另送 1500 亿像素），旧版 multilingual/law/finance 模型送 5000 万。每账号一次性：voyage-4 系列/rerank 前 2 亿 token 免费；Batch API 不适用；Batch API 不吃免费额度；做 RAG/向量检索可以白嫖很久。",
-  "source": "X @Avatar8Ops",
+  "url": "https://docs.voyageai.com/docs/pricing",
+  "summary": "官方当前定价逐项列出非周期性免费额度：voyage-4-large、voyage-4、voyage-4-lite、voyage-context-4、voyage-code-4 前 2 亿 tokens；voyage-finance-2、voyage-law-2 前 5000 万 tokens；voyage-multimodal-3.5 和 voyage-multimodal-3 前 2 亿文本 tokens 与 1500 亿像素；rerank-3 和 rerank-3-lite 前 2 亿 tokens。价目表不保证不同模型额度可叠加，具体余额看控制台。官方旧版模型表明确不提供免费 tokens，包括 voyage-multilingual-2、voyage-code-3；未列出 voyage-code-2 的免费资格，不推测。Batch API 不适用免费额度，成功批处理照价计费。后续用量有费用。免费领用绑卡条件未确认；官方 FAQ 说明预付费及退出 Voyage 数据训练/留存均需要已绑定支付方式（后者还须组织管理员）；不要用敏感数据。",
+  "source": "https://docs.voyageai.com/docs/pricing · https://docs.voyageai.com/docs/faq（2027-01-02 复核）",
   "collected_at": "2026-10-24T03:50:00+08:00",
   "expired": false,
   "source_post_id": "2113708133356859488",
@@ -46,7 +46,7 @@
     },
     {
       "step": "领取额度或创建 API Key",
-      "detail": "每账号一次性：voyage-4 系列/rerank 前 2 亿 token 免费。Batch API 不适用。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
+      "detail": "按官方定价核对精确模型及控制台免费余额；Batch API 不免费，超出免费额度收费。"
     },
     {
       "step": "建议的密钥设置",
@@ -54,7 +54,8 @@
     },
     {
       "step": "验证是否成功",
-      "detail": "回到控制台查看免费额度、余额、模型列表或订单/密钥列表，确认对应项目已经出现。如果是 API，把密钥放到环境变量里，按官方文档发一条最小请求。能正常返回即表示领取成功"
+      "detail": "在控制台核查指定模型的免费余额、价格及限额；不要以请求成功替代免费验证。"
     }
-  ]
+  ],
+  "free_terms": "指定新模型前2亿 tokens；finance-2/law-2 5000万；指定多模态另1500亿像素；非每月额度、Batch API 不免费、旧版模型表无免费额度。"
 }

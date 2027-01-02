@@ -5,8 +5,8 @@
   "type": "额度",
   "deadline": null,
   "url": "https://exa.ai/pricing/",
-  "summary": "Starter 免费方案：新团队注册日完整发放 $10；只有用户的首个团队可获每月 $10 余额，每个自然月首日重置，不累计或结转（精确时区未公布）。首个团队完成控制台新手引导另获一次性 $10，奖励不过期。官网标明无需支付方式；使用账户及 API Key。额度按标准 API 费率消耗，$10 约等于 2,500 次基础 Lite Search（每次最多 10 个结果，不含额外结果、内容提取或其他费用）。团队共享限制：普通 Search/Answer 10 QPS、Deep Search 5 QPS、Contents 100 QPS、Agent 启动 5 QPS/50 活跃任务。Starter 不含 Snapshot 或付费计划专有功能。团队余额或单 Key 预算耗尽返回 HTTP 402；自动充值是独立设置，月度上限为 0 或空表示不限额而非关闭。",
-  "source": "https://exa.ai/pricing/ · https://exa.ai/docs/admin/billing#starter-plan-credits",
+  "summary": "Starter 免费方案：新团队注册日完整发放 $10；只有用户的首个团队可获每月 $10 余额，每个自然月首日重置，不累计或结转（精确时区未公布）。首个团队完成控制台新手引导另获一次性 $10，奖励不过期。官方现行定价确认可能要求添加信用卡做账户验证，但不要求付款；不要把免费额度理解为保证免卡。使用账户及 API Key。额度按标准 API 费率消耗，$10 约等于 2,500 次基础 Lite Search（每次最多 10 个结果，不含额外结果、内容提取或其他费用）。团队共享限制：普通 Search/Answer 10 QPS、Deep Search 5 QPS、Contents 100 QPS、Agent 启动 5 QPS/50 活跃任务。Starter 不含 Snapshot 或付费计划专有功能。团队余额或单 Key 预算耗尽返回 HTTP 402；自动充值是独立设置，月度上限为 0 或空表示不限额而非关闭。",
+  "source": "https://exa.ai/pricing · https://exa.ai/docs/admin/billing#starter-plan-credits（2027-01-02 复核）",
   "collected_at": "2026-10-23T15:41:25+08:00",
   "expired": false,
   "source_post_id": "2113527504782680117",
@@ -39,7 +39,7 @@
   "claim_guide": [
     {
       "step": "开户及确认资格",
-      "detail": "进入官方控制台完成注册及首个团队的新手引导；按控制台确认可用余额和计划。",
+      "detail": "注册时部分账户可能要求信用卡验证，但不要求付款；完成首个团队新手引导，并按控制台核实余额。",
       "url": "https://dashboard.exa.ai/"
     },
     {
@@ -48,5 +48,5 @@
       "url": "https://exa.ai/docs/admin/billing"
     }
   ],
-  "free_terms": "首团队 $10/月，自然月首日重置、不结转；首次完成 onboarding 另 $10 一次性不过期。Starter 无需支付方式，按标准 API 费率消耗；具体账户可用额度须在控制台确认。"
+  "free_terms": "首团队 $10/月，自然月首日重置、不结转；首次完成 onboarding 另 $10 一次性不过期。Starter 无需付款，部分账户可能须绑卡验证，按标准 API 费率消耗；具体账户可用额度须在控制台确认。"
 }

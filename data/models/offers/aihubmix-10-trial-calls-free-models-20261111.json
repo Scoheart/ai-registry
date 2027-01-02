@@ -4,11 +4,11 @@
   "auto_claim": null,
   "agents": [],
   "models": [],
-  "deadline": "",
+  "deadline": null,
   "id": "aihubmix-10-trial-calls-free-models-20261111",
-  "title": "AIHubMix：新账号免绑卡赠送 10 次免费模型试用（71 个 -free 模型）",
+  "title": "AIHubMix：新账号免绑卡共享 10 次免费模型试用（现行免费页列 40 个）",
   "url": "https://aihubmix.com/models/free",
-  "summary": "据 AIHubMix 官方免费模型页核实：该页列出 71 个由平台承担推理费用的免费模型，兼容 Chat Completions、Messages 和 Responses。每个账号在首次充值前有 10 次试用调用，不需要信用卡，试用次数不过期。只有充值至少 $1 之后，才会改为每天 100 次、每分钟 10 次、每天 100 万 Token 的长期日限额。未充值时不要把「每天 100 次」当成已经生效的额度。接口示例为 https://aihubmix.com/v1。日限额 100 次 / 10 RPM / 100 万 Token 需先充值至少 $1 才会生效（试用阶段不要充值，除非你自己决定）；模型 ID 以 -free 结尾，例如 coding-glm-5.3-flash-free。限额：未充值前总共 10 次免费模型试用且不过期。门槛：注册即可，无需绑卡。",
+  "summary": "2027-01-02 复核官方免费页（更新标记 2027-01-01）：目前目录标题列 40 个由平台承担推理费用的模型，旧 71 个数量已过时；支持 Chat Completions、Messages 和 Responses，官方以实际免费目录为准。注册首次充值前共享总共 10 次试用，无需信用卡且不过期；耗尽 API 返回试用已用完提示。仅一次充值至少 $1 后才切换为全目录共享每天 100 次、每分钟 10 次、每天 100 万 tokens；个别模型按更高请求权重计数，例如 coding-glm-5.3-free、coding-glm-5.3-flash-free 仅 50 次/日、5 次/分钟（已充值账户）。到上限时 429，等待重置。未充值不要误认为拥有每日额度。Base URL https://aihubmix.com/v1，选择官方 -free ID，未实测认证推理。",
   "claim_steps": [
     "打开 https://aihubmix.com/models/free 注册账号并创建 API Key",
     "把客户端 base_url 设为 https://aihubmix.com/v1，模型选用以 -free 结尾的 ID",
@@ -31,7 +31,7 @@
       "detail": "未充值：总共 10 次试用，不过期，无需信用卡。如果只想白嫖，就只用这 10 次，不要去充值"
     }
   ],
-  "model": "71 个 -free 模型（如 coding-glm-5.3-flash-free 等，以目录为准）",
+  "model": "官方免费页标题列 40 个 -free 模型（动态目录，以官方模型页为准）",
   "type": "API",
   "source": "https://aihubmix.com/models/free",
   "product": "AIHubMix 10 trial calls on free models",
@@ -47,5 +47,7 @@
   ],
   "barriers": [
     "need_key"
-  ]
+  ],
+  "free_terms": "免卡注册共享 10 次试用，不到期；仅 $1 或以上充值后共享 100 加权请求/日、10 加权请求/分钟、100 万 tokens/日，部分模型更严，非免充值免费额度。",
+  "last_verified_at": "2027-01-02T04:00:00Z"
 }

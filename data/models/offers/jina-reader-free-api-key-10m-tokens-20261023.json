@@ -1,12 +1,12 @@
 {
   "id": "jina-reader-free-api-key-10m-tokens-20261023",
-  "title": "Jina Reader API：免注册 20 RPM，免费 API Key 500 RPM 并送免费 token",
-  "model": "Jina Reader / Embedding / Reranker（ReaderLM-v2 等）",
+  "title": "Jina AI：人工创建新 Key 赠 1000 万 tokens，免费额度仅非商业用途",
+  "model": "Reader / Search / Embeddings / Reranker / OCR / Decisions",
   "type": "API",
   "deadline": null,
-  "url": "https://x.com/hodu382759/status/2113642349603553746",
-  "summary": "在网址前加 r.jina.ai 即可把网页转成干净 Markdown 喂给模型。官方页确认新用户自动生成的 Key 自带免费 token（帖子称新 Key 送 1000 万 token），可通用于 Embedding/Reranker 等 API，适合 RAG、爬虫和 Agent 查资料。新 Key 自带免费 token（帖称 1000 万），用完需购买；不注册每分钟 20 次，申请免费 API Key 后 Reader 每分钟 500 次、搜索 s.jina.ai 每分钟 100 次。限额：无 Key 20 RPM。",
-  "source": "X @hodu382759",
+  "url": "https://jina.ai/api-key/",
+  "summary": "官网明确人工创建合资格免费 Key 一次性附 10M tokens，共享 Reader、Search、Embeddings、Reranker、OCR、Decision 等 API。免费试用仅非商业用途（CC-BY-NC）；每日免费 Key 发放总量有限，达到后新 Key 无赠额，自动化脚本、Bot、Agent 创建的 Key 不赠 tokens；不得自动化批量领用。Reader 无 Key 20 RPM；免费 Key Reader 500 RPM、Search 100 RPM，按输出或各端点费率扣共享余额。额度耗尽需要主动购买，Key 无到期日，赠额独立有效期待核实。官网 MCP https://mcp.jina.ai/v1 使用相同 API Key，未验证独立赠额。没有新建 Key、付费或验证私人账号。",
+  "source": "https://jina.ai/api-key/ · https://jina.ai/pricing/ · https://jina.ai/reader/ · https://jina.ai/segmenter（2027-01-02 复核）",
   "collected_at": "2026-10-23T23:41:57+08:00",
   "expired": false,
   "source_post_id": "2113642349603553746",
@@ -25,31 +25,11 @@
     "chat"
   ],
   "barriers": [
-    "zero_signup"
+    "need_key"
   ],
   "platform": "Jina AI",
-  "claim_guide": [
-    {
-      "step": "打开入口",
-      "detail": "打开该平台的官网、控制台或文档中给出的注册页。可用的官方入口包括：Jina AI：https://jina.ai/reader/",
-      "url": "https://jina.ai/reader/"
-    },
-    {
-      "step": "登录或注册",
-      "detail": "打开登录或注册页，优先点「Continue with Google / 使用 Google 登录」。没有谷歌按钮时，再用邮箱注册（推荐 Gmail），然后到邮箱查收验证邮件或验证码。不要勾选不必要的营销订阅。遇到手机验证、绑卡、实名或人机验证且无法继续时，请自行在该页完成，不要寻找绕过方法",
-      "url": "https://jina.ai/reader/"
-    },
-    {
-      "step": "领取额度或创建 API Key",
-      "detail": "新 Key 自带免费 token（帖称 1000 万），用完需购买。若界面没有这些选项，不要强行寻找隐藏开关，按页面实际能填的项创建即可。密钥通常只显示一次，请立刻复制并自行妥善保存，不要发到聊天、网页或截图里"
-    },
-    {
-      "step": "建议的密钥设置",
-      "detail": "能设过期时间就选大约一周，能设额度上限就设较低上限。若页面只有「永久」或没有限额选项，按实际界面创建，并尽快把密钥放到安全的地方，而不是聊天记录里"
-    },
-    {
-      "step": "验证是否成功",
-      "detail": "回到控制台查看免费额度、余额、模型列表或订单/密钥列表，确认对应项目已经出现。如果是 API，把密钥放到环境变量里，按官方文档发一条最小请求。能正常返回即表示领取成功"
-    }
-  ]
+  "claim_guide": [],
+  "free_terms": "人工新 Key 一次性 10M tokens，非商业用途；每日有限发放，自动化创建不赠。Reader keyless 20 RPM，免费 Key Reader 500 RPM/Search 100 RPM。",
+  "last_verified_at": "2027-01-02T10:00:00Z",
+  "claim_steps": []
 }

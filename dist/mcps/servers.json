@@ -11271,9 +11271,328 @@
           }
         }
       }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "com.scoheart/google-drive",
+        "description": "Official Google Drive remote MCP server for files.",
+        "title": "Google Drive",
+        "version": "1.0.0",
+        "websiteUrl": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://drivemcp.googleapis.com/mcp/v1"
+          }
+        ]
+      },
+      "_meta": {
+        "com.scoheart/catalog": {
+          "description": "Official GA remote MCP, OAuth 2.0; Standard Tier free 5,000 requests/day/project/product, no billing account or credit card required. Registry name unknown, catalog-local name. Verified 2027-01-02. Evidence: https://developers.google.com/workspace/guides/configure-mcp-servers and https://developers.google.com/workspace/guides/quota-pricing",
+          "arca": {
+            "name": "google-drive",
+            "tags": [
+              "google",
+              "productivity",
+              "official"
+            ],
+            "remote": 0
+          },
+          "gateway": {
+            "auth": "oauth"
+          }
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "com.scoheart/google-docs",
+        "description": "Official Google Docs remote MCP server for documents.",
+        "title": "Google Docs",
+        "version": "1.0.0",
+        "websiteUrl": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://docsmcp.googleapis.com/mcp/v1"
+          }
+        ]
+      },
+      "_meta": {
+        "com.scoheart/catalog": {
+          "description": "Official GA remote MCP, OAuth 2.0; Standard Tier free 5,000 requests/day/project/product, no billing account or credit card required. Registry name unknown, catalog-local name. Verified 2027-01-02. Evidence: https://developers.google.com/workspace/guides/configure-mcp-servers and https://developers.google.com/workspace/guides/quota-pricing",
+          "arca": {
+            "name": "google-docs",
+            "tags": [
+              "google",
+              "productivity",
+              "official"
+            ],
+            "remote": 0
+          },
+          "gateway": {
+            "auth": "oauth"
+          }
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "com.scoheart/google-sheets",
+        "description": "Official Google Sheets remote MCP server for spreadsheets.",
+        "title": "Google Sheets",
+        "version": "1.0.0",
+        "websiteUrl": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://sheetsmcp.googleapis.com/mcp/v1"
+          }
+        ]
+      },
+      "_meta": {
+        "com.scoheart/catalog": {
+          "description": "Official GA remote MCP, OAuth 2.0; Standard Tier free 5,000 requests/day/project/product, no billing account or credit card required. Registry name unknown, catalog-local name. Verified 2027-01-02. Evidence: https://developers.google.com/workspace/guides/configure-mcp-servers and https://developers.google.com/workspace/guides/quota-pricing",
+          "arca": {
+            "name": "google-sheets",
+            "tags": [
+              "google",
+              "productivity",
+              "official"
+            ],
+            "remote": 0
+          },
+          "gateway": {
+            "auth": "oauth"
+          }
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "com.scoheart/google-slides",
+        "description": "Official Google Slides remote MCP server for presentations.",
+        "title": "Google Slides",
+        "version": "1.0.0",
+        "websiteUrl": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://slidesmcp.googleapis.com/mcp/v1"
+          }
+        ]
+      },
+      "_meta": {
+        "com.scoheart/catalog": {
+          "description": "Official GA remote MCP, OAuth 2.0; Standard Tier free 5,000 requests/day/project/product, no billing account or credit card required. Registry name unknown, catalog-local name. Verified 2027-01-02. Evidence: https://developers.google.com/workspace/guides/configure-mcp-servers and https://developers.google.com/workspace/guides/quota-pricing",
+          "arca": {
+            "name": "google-slides",
+            "tags": [
+              "google",
+              "productivity",
+              "official"
+            ],
+            "remote": 0
+          },
+          "gateway": {
+            "auth": "oauth"
+          }
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "com.scoheart/google-chat",
+        "description": "Official Google Chat remote MCP server for spaces and messages.",
+        "title": "Google Chat",
+        "version": "1.0.0",
+        "websiteUrl": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://chatmcp.googleapis.com/mcp/v1"
+          }
+        ]
+      },
+      "_meta": {
+        "com.scoheart/catalog": {
+          "description": "Official GA remote MCP, OAuth 2.0; Standard Tier free 5,000 requests/day/project/product, no billing account or credit card required. Registry name unknown, catalog-local name. Verified 2027-01-02. Evidence: https://developers.google.com/workspace/guides/configure-mcp-servers and https://developers.google.com/workspace/guides/quota-pricing",
+          "arca": {
+            "name": "google-chat",
+            "tags": [
+              "google",
+              "productivity",
+              "official"
+            ],
+            "remote": 0
+          },
+          "gateway": {
+            "auth": "oauth"
+          }
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "com.scoheart/google-tasks",
+        "description": "Official Google Tasks remote MCP server for task lists.",
+        "title": "Google Tasks",
+        "version": "1.0.0",
+        "websiteUrl": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://tasksmcp.googleapis.com/mcp/v1"
+          }
+        ]
+      },
+      "_meta": {
+        "com.scoheart/catalog": {
+          "description": "Official GA remote MCP, OAuth 2.0; Standard Tier free 5,000 requests/day/project/product, no billing account or credit card required. Registry name unknown, catalog-local name. Verified 2027-01-02. Evidence: https://developers.google.com/workspace/guides/configure-mcp-servers and https://developers.google.com/workspace/guides/quota-pricing",
+          "arca": {
+            "name": "google-tasks",
+            "tags": [
+              "google",
+              "productivity",
+              "official"
+            ],
+            "remote": 0
+          },
+          "gateway": {
+            "auth": "oauth"
+          }
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "com.scoheart/google-people",
+        "description": "Official Google People remote MCP server for contacts.",
+        "title": "Google People",
+        "version": "1.0.0",
+        "websiteUrl": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://people.googleapis.com/mcp/v1"
+          }
+        ]
+      },
+      "_meta": {
+        "com.scoheart/catalog": {
+          "description": "Official GA remote MCP, OAuth 2.0; People quota unknown (quota page lists 8 GA servers excluding People); Standard Tier requires no billing account or credit card. Registry name unknown, catalog-local name. Verified 2027-01-02. Evidence: https://developers.google.com/workspace/guides/configure-mcp-servers and https://developers.google.com/workspace/guides/quota-pricing",
+          "arca": {
+            "name": "google-people",
+            "tags": [
+              "google",
+              "productivity",
+              "official"
+            ],
+            "remote": 0
+          },
+          "gateway": {
+            "auth": "oauth"
+          }
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "io.github.Jobicy/remote-jobs",
+        "description": "Remote job search MCP, 15 read-only tools.",
+        "title": "Jobicy Remote Jobs",
+        "version": "1.0.0",
+        "websiteUrl": "https://jobicy.com/agents",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://jobicy.com/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "com.scoheart/catalog": {
+          "description": "Free public read-only, no account/API key; numeric quota unknown. Verified 2027-01-02. Evidence: https://jobicy.com/agents",
+          "arca": {
+            "name": "remote-jobs",
+            "tags": [
+              "jobs",
+              "no-key"
+            ],
+            "remote": 0
+          }
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "io.github.hilling-cybersec/safecli",
+        "description": "Public domain/security checks and guide search MCP.",
+        "title": "SafeCLI",
+        "version": "1.0.0",
+        "websiteUrl": "https://safecli.org/docs/agents",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://safecli.org/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "com.scoheart/catalog": {
+          "description": "Public checks and search_docs free, no account/API key; private monitoring paid (OAuth). Numeric quota unknown. Verified 2027-01-02. Evidence: https://safecli.org/docs/agents",
+          "arca": {
+            "name": "safecli",
+            "tags": [
+              "security"
+            ],
+            "remote": 0
+          }
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "com.scoheart/treg",
+        "description": "Treg MCP server with free daily call quota.",
+        "title": "Treg",
+        "version": "1.0.0",
+        "websiteUrl": "https://treg.to/free/mcp-server",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://treg.to/mcp/"
+          }
+        ]
+      },
+      "_meta": {
+        "com.scoheart/catalog": {
+          "description": "350 free calls/day/team, resets 00:00 UTC, no credit card; OAuth or Treg key bearer. Registry name unknown, catalog-local name. Verified 2027-01-02. Evidence: https://treg.to/free/mcp-server",
+          "arca": {
+            "name": "treg",
+            "tags": [
+              "free-tier"
+            ],
+            "remote": 0
+          },
+          "gateway": {
+            "auth": "oauth"
+          }
+        }
+      }
     }
   ],
   "metadata": {
-    "count": 314
+    "count": 324
   }
 }

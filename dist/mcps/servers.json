@@ -11590,9 +11590,259 @@
           }
         }
       }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "io.github.rbreen983/stepthrough-mcp",
+        "description": "Stateless Streamable HTTP MCP server for submitting and discovering AI tools, no account or key requ",
+        "title": "Stepthrough MCP",
+        "version": "1.0.0",
+        "websiteUrl": "https://ynteractive.com/content/ai-tools/submit-api",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://ynteractive.com/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "com.scoheart/catalog": {
+          "description": "Free, no API key, no account, no card; submit set has 20 tools, bare https://ynteractive.com/mcp exposes full set; rate limit unknown. Evidence: https://ynteractive.com/content/ai-tools/submit-api Verified 2027-01-02 Official submit variant https://ynteractive.com/mcp?set=submit (query key not allowed in catalog endpoint, base recorded).",
+          "arca": {
+            "name": "stepthrough-mcp",
+            "tags": [
+              "directory",
+              "submission",
+              "no-auth"
+            ],
+            "remote": 0
+          }
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "io.github.jarrenmopar-star/dotship",
+        "description": "Free builder-name namespace claim tools: name check, scoring, templates, connector configs and devic",
+        "title": "DotShip MCP",
+        "version": "1.0.0",
+        "websiteUrl": "https://dotship-mcp.vercel.app",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://dotship-mcp.vercel.app/api/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "com.scoheart/catalog": {
+          "description": "Free claim, no card, nothing charged on official page; 16 MCP tools named on site (page also mentions 23 tools+resources); claims human-reviewed, never auto-registered; rate limit unknown. Evidence: https://dotship-mcp.vercel.app Verified 2027-01-02",
+          "arca": {
+            "name": "dotship",
+            "tags": [
+              "identity",
+              "namespace",
+              "no-auth"
+            ],
+            "remote": 0
+          }
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "com.scoheart/leadsets",
+        "description": "B2B people and company search, enrichment, email verification and website scraping via 8 MCP tools.",
+        "title": "Leadsets MCP",
+        "version": "1.0.0",
+        "websiteUrl": "https://www.leadsets.ai",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://mcp.leadsets.ai"
+          }
+        ]
+      },
+      "_meta": {
+        "com.scoheart/catalog": {
+          "description": "Registry name unknown, using com.scoheart/leadsets. Free: 1,000 free enrichments + 100 free search records one-time, no card; scraping not in Free; OAuth or API key header. Evidence: https://github.com/leadsets/leadsets-mcp Verified 2027-01-02",
+          "arca": {
+            "name": "leadsets",
+            "tags": [
+              "b2b",
+              "enrichment",
+              "email-verification"
+            ],
+            "remote": 0
+          },
+          "gateway": {
+            "auth": "oauth"
+          }
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "com.scoheart/velopact",
+        "description": "Browser-encrypted document signing rooms and PDF tools exposed as 11 core MCP tools (90 on /mcp/all)",
+        "title": "Velopact MCP",
+        "version": "1.0.0",
+        "websiteUrl": "https://velopact.com/developers",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://velopact.com/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "com.scoheart/catalog": {
+          "description": "Registry core name unknown, using com.scoheart/velopact. Free plan: no signup, no card, up to 10 encrypted signing rooms/month, 108 browser tools, 11 core MCP tools; no API key required. Evidence: https://velopact.com/pricing and https://velopact.com/developers Verified 2027-01-02",
+          "arca": {
+            "name": "velopact",
+            "tags": [
+              "signing",
+              "pdf",
+              "no-auth"
+            ],
+            "remote": 0
+          }
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "com.scoheart/replynodes",
+        "description": "Hosted MCP server with native OAuth (scope mcp:read) or API key access.",
+        "title": "ReplyNodes MCP",
+        "version": "1.0.0",
+        "websiteUrl": "https://replynodes.com/mcp/",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://mcp.replynodes.com/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "com.scoheart/catalog": {
+          "description": "Registry name unknown, using com.scoheart/replynodes. Free: 500 one-time credits, no credit card; native OAuth via ?auth=required, issuer auth.replynodes.com. Offer already in known-offers, not re-reported. Evidence: https://replynodes.com/mcp/ Verified 2027-01-02",
+          "arca": {
+            "name": "replynodes",
+            "tags": [
+              "oauth"
+            ],
+            "remote": 0
+          },
+          "gateway": {
+            "auth": "oauth"
+          }
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "com.scoheart/hunter",
+        "description": "Find and verify professional emails, domain search, company discovery and enrichment via hosted MCP.",
+        "title": "Hunter MCP",
+        "version": "1.0.0",
+        "websiteUrl": "https://hunter.io/mcp",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://mcp.hunter.io/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "com.scoheart/catalog": {
+          "description": "Registry name unknown, using com.scoheart/hunter. MCP free on all plans incl. Free; Free plan 50 credits/month (find 1, verify 0.5, enrichment 0.2, company search free); OAuth or X-API-Key header; card requirement for Free signup unknown. Offer already in known-offers, not re-reported. Evidence: https://hunter.io/agents.md and https://hunter.io/mcp Verified 2027-01-02",
+          "arca": {
+            "name": "hunter",
+            "tags": [
+              "email-finder",
+              "email-verification",
+              "enrichment"
+            ],
+            "remote": 0
+          },
+          "gateway": {
+            "auth": "oauth"
+          }
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "com.auroraoval/aurora-radar",
+        "description": "Keyless read-only MCP with 4 tools for live aurora, solar wind and cloud conditions.",
+        "title": "AuroraOval Aurora Radar MCP",
+        "version": "1.0.0",
+        "websiteUrl": "https://auroraoval.com/",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://auroraoval.com/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "com.scoheart/catalog": {
+          "description": "Free Live Sky Radar $0 forever, no card, keyless; official rate limit unknown (60 req/min/IP seen only in third-party listings). Evidence: https://auroraoval.com/?gps=1 Verified 2027-01-02",
+          "arca": {
+            "name": "aurora-radar",
+            "tags": [
+              "aurora",
+              "weather",
+              "no-auth"
+            ],
+            "remote": 0
+          }
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "com.traktrain/mcp",
+        "description": "Beat store, music videos and sales analytics via 40 MCP tools with OAuth 2.1 or API key.",
+        "title": "Traktrain MCP",
+        "version": "1.0.0",
+        "websiteUrl": "https://traktrain.com",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://traktrain.com/mcp/v1"
+          }
+        ]
+      },
+      "_meta": {
+        "com.scoheart/catalog": {
+          "description": "Free $0 forever plan includes MCP at 300 req/hr, 10GB storage, 3 trial music videos; card requirement unknown. Evidence: https://github.com/traktrain/traktrain-agent Verified 2027-01-02",
+          "arca": {
+            "name": "mcp",
+            "tags": [
+              "music",
+              "beat-store",
+              "analytics"
+            ],
+            "remote": 0
+          },
+          "gateway": {
+            "auth": "oauth"
+          }
+        }
+      }
     }
   ],
   "metadata": {
-    "count": 324
+    "count": 332
   }
 }

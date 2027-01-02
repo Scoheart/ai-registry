@@ -11840,6 +11840,125 @@
           }
         }
       }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "io.github.dldkhy/starhall-tarot-mcp",
+        "description": "Free zero-auth tarot readings, card meanings and birth-card tools in English and Chinese.",
+        "title": "Starhall Tarot MCP",
+        "version": "1.0.0",
+        "websiteUrl": "https://starhalltarot.com",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://starhalltarot.com/api/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "com.scoheart/catalog": {
+          "description": "Free, zero-auth, no API key/OAuth/headers, 4 read-only tools; rate limit unknown. Evidence: https://github.com/dldkhy/starhall-tarot-mcp Verified 2027-01-02",
+          "arca": {
+            "name": "starhall-tarot-mcp",
+            "tags": [
+              "tarot",
+              "no-auth"
+            ],
+            "remote": 0
+          }
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "com.chinatripteam/china-travel-planner",
+        "description": "Free read-only China travel tools: visa-free entry, itineraries and practical travel guides.",
+        "title": "China Trip Team MCP",
+        "version": "1.0.0",
+        "websiteUrl": "https://chinatripteam.com/",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://chinatripteam.com/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "com.scoheart/catalog": {
+          "description": "Free, read-only, no API key/OAuth, 3 tools backed by official NIA/MFA/12306 references; rate limit unknown. Evidence: https://github.com/Aoyi21/china-trip-team-mcp Verified 2027-01-02",
+          "arca": {
+            "name": "china-travel-planner",
+            "tags": [
+              "travel",
+              "china",
+              "no-auth"
+            ],
+            "remote": 0
+          }
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "com.joingiftback/giftback",
+        "description": "Free no-account gift registries, wishlists, Secret Santa and White Elephant tools, 14 tools.",
+        "title": "GiftBack MCP",
+        "version": "1.0.0",
+        "websiteUrl": "https://joingiftback.com",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://joingiftback.com/api/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "com.scoheart/catalog": {
+          "description": "Free, no API key/OAuth/account, 14 tools + 6 prompts; rate limit unknown. Evidence: https://github.com/JohnLemonNFT/giftback-open-data Verified 2027-01-02",
+          "arca": {
+            "name": "giftback",
+            "tags": [
+              "registry",
+              "wishlist",
+              "no-auth"
+            ],
+            "remote": 0
+          }
+        }
+      }
+    },
+    {
+      "server": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "com.siliconfloor/silicon-floor",
+        "description": "Free read-only AI and semiconductor stock research: filings, ownership, financials and signals.",
+        "title": "Silicon Floor MCP",
+        "version": "1.0.0",
+        "websiteUrl": "https://siliconfloor.com/docs/mcp",
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://siliconfloor.com/mcp"
+          }
+        ]
+      },
+      "_meta": {
+        "com.scoheart/catalog": {
+          "description": "Free, no sign-up/key, 19 read-only tools, up to 300 requests/minute/IP combined API+MCP. Evidence: https://siliconfloor.com/docs/mcp Verified 2027-01-02",
+          "arca": {
+            "name": "silicon-floor",
+            "tags": [
+              "finance",
+              "semiconductors",
+              "no-auth"
+            ],
+            "remote": 0
+          }
+        }
+      }
     }
   ]
 }
